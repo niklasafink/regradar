@@ -270,6 +270,38 @@
    "doppelt": [],
    "fmt": 5,
    "model": "google/gemini-2.5-flash"
+  },
+  "2026-11-30": {
+   "window": [
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-29"
+   ],
+   "keys": [
+    "abwicklung-von-wertpapiergeschaeften-aenderungen-in-der-settlement-discipline",
+    "bafin-va-nb-xbrl-taxonomie-1-2-0-zip",
+    "public-consultation-by-amla-on-the-methodology-for-setting-aml-cft-fines",
+    "public-consultation-draft-guidelines-on-outsourcing-reliance-on-customer-due-dil"
+   ],
+   "hook": "Neue XBRL-Taxonomie für Versicherer: Die BaFin aktualisiert die technische Grundlage für Meldungen.",
+   "folge": "Erstversicherungsunternehmen müssen sich mit der Version 1.2.0 der XBRL-Taxonomie vertraut machen. Sie bildet die technische Basis für die elektronische Übermittlung aufsichtsrechtlicher Daten und wird ab einem Stichtag verbindlich.",
+   "cover": "BaFin: Neue XBRL-Taxonomie für Versicherer",
+   "zeilen": [
+    "BaFin: Wertpapierfirmen müssen Prozesse für Settlement Discipline anpassen",
+    "AMLA: Konsultation zur Methodik für Geldwäsche-Strafen bis 25.02.2027",
+    "AMLA: Konsultation zu Leitlinien für Auslagerungen bis 26.02.2027"
+   ],
+   "frage": "Wie stellen Sie sicher, dass Ihre Systeme die neuen Taxonomie-Versionen fristgerecht umsetzen können?",
+   "top": "bafin-va-nb-xbrl-taxonomie-1-2-0-zip",
+   "kern": {
+    "bafin-va-nb-xbrl-taxonomie-1-2-0-zip": "Die BaFin hat die XBRL-Taxonomie 1.2.0 für die Versicherungsaufsichtsberichterstattung von Erstversicherungsunternehmen veröffentlicht, die für die Einreichung von VersBerV-Berichten relevant ist.",
+    "abwicklung-von-wertpapiergeschaeften-aenderungen-in-der-settlement-discipline": "Wertpapierfirmen müssen ihre Prozesse zur Erfassung und Meldung von Zuteilungs- und Bestätigungsinformationen an neue europäische Vorgaben zur Settlement Discipline anpassen.",
+    "public-consultation-by-amla-on-the-methodology-for-setting-aml-cft-fines": "Die AMLA konsultiert bis zum 25.02.2027 eine Methodik zur Festsetzung von Geldwäsche- und Terrorismusfinanzierungsstrafen, die die Bemessung von Bußgeldern beeinflussen wird.",
+    "public-consultation-draft-guidelines-on-outsourcing-reliance-on-customer-due-dil": "Die AMLA konsultiert bis zum 26.02.2027 Entwürfe von Leitlinien für Auslagerungen, die Nutzung von Sorgfaltspflichten und andere Drittparteivereinbarungen."
+   },
+   "doppelt": [],
+   "fmt": 5,
+   "model": "google/gemini-2.5-flash"
   }
  }
 }
