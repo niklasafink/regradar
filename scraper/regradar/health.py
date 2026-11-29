@@ -185,7 +185,17 @@ def collect_state(conn: sqlite3.Connection, steps_data: Optional[dict] = None) -
         "sources": sources,
         "big4": big4,
         "richFailed": rich_failed(),
+        "deadLinks": dead_links(),
     }
+
+
+def dead_links() -> list:
+    """Veröffentlichte Quellen, die der monatliche Link-Check als tot meldet (linkcheck.py)."""
+    try:
+        with open(os.path.join(DATA_DIR, "linkcheck.json"), encoding="utf-8") as f:
+            return json.load(f).get("dead", [])
+    except (OSError, ValueError):
+        return []
 
 
 def rich_failed() -> list:

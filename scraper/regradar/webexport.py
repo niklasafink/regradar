@@ -1431,6 +1431,14 @@ def export_sources(path: Optional[str] = None) -> dict:
     return {"path": path, "sources": len(sources)}
 
 
+# Tote Primärquellen (Meldung der Überwachung, linkcheck.py): nur der angezeigte
+# Link wird ersetzt, die Herkunft ("src") bleibt die der Originaladresse.
+MOVED_URLS = {
+    "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Konsultation/2021/kon_03_21_ZAIT.html":
+        "https://web.archive.org/web/20240629234339/https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Konsultation/2021/kon_03_21_ZAIT.html",
+}
+
+
 def export_web(conn: sqlite3.Connection, path: Optional[str] = None) -> dict:
     path = path or WEB_LIVE_PATH
     sources_info = export_sources()
@@ -1853,6 +1861,7 @@ def export_web(conn: sqlite3.Connection, path: Optional[str] = None) -> dict:
             entry["url"] = court["url"]
             if court["title"]:
                 entry["ti"] = {"de": court["title"], "en": ti.get("en") or title}
+        entry["url"] = MOVED_URLS.get(entry["url"], entry["url"])
         published = (r["publication_date"] or "")[:10]
         if published and _de_date(published) != date:
             entry["eff"] = _de_date(published)

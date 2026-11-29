@@ -132,4 +132,7 @@ cd "$SCRAPER"
 # 07.11.2026): je Meldung ein claude -p-Aufruf über das Abo-Kontingent, Ziel
 # unter 20.000 Tokens, max. 5 je Lauf und 40 je Tag; committet nur rich.json.
 /usr/bin/python3 richpages_auto.py || echo "richpages fehlgeschlagen (weiter)"
+# Tote Links: kleine Portion je Lauf, jeder veröffentlichte Link einmal im Monat
+# (ohne KI). Tote Kanzlei-Links entfallen, tote Quellen meldet die Überwachung.
+/usr/bin/python3 linkcheck.py || echo "linkcheck fehlgeschlagen (weiter)"
 exit $RC

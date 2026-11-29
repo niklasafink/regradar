@@ -669,6 +669,35 @@ class DoraKwgExtension(unittest.TestCase):
 
 
 
+class LinkCheck(unittest.TestCase):
+    def test_dead_unknown_and_ok(self):
+        from linkcheck import classify
+        u = "https://x.de/a/b"
+        self.assertEqual(classify(404, u, u, "")[0], "dead")
+        self.assertEqual(classify(200, u, "https://x.de/", "Start")[0], "dead")
+        self.assertEqual(classify(200, u, u, "Seite nicht gefunden")[0], "dead")
+        for code in (0, 202, 403, 429, 503):
+            self.assertEqual(classify(code, u, u, "")[0], "unknown", code)
+        self.assertEqual(classify(200, u, "https://x.de/login?next=a", "")[0], "unknown")
+        self.assertEqual(classify(200, u, u, "Rundschreiben 4040")[0], "ok")
+
+    def test_many_links_redirected_to_one_page(self):
+        from linkcheck import shared_targets
+        blog = "https://kpmg.com/de/de/themen/ueber-den-kpmg-blog.html"
+        state = {"https://k.de/%d" % i: {"res": "ok", "final": blog} for i in range(3)}
+        state["https://x.de/a"] = {"res": "ok", "final": "https://x.de/a/"}
+        self.assertEqual(sorted(shared_targets(state)), ["https://k.de/0", "https://k.de/1", "https://k.de/2"])
+
+    def test_portion_respects_month_and_host_limit(self):
+        import datetime as dt
+        from linkcheck import pick, PER_HOST
+        now = dt.datetime(2026, 11, 29)
+        urls = {"https://a.de/%02d" % i for i in range(20)} | {"https://b.de/1"}
+        got = pick(urls, {"https://b.de/1": {"at": "2026-11-20T00:00:00"}}, now, False)
+        self.assertEqual(len(got), PER_HOST)
+        self.assertNotIn("https://b.de/1", got)
+
+
 class NoticeDatesAndValidity(unittest.TestCase):
     def test_fedlex_changes_show_old_and_new_text(self):
         from richpages import fedlex_changes, fedlex_lines

@@ -44,6 +44,8 @@ export type HeartbeatState = {
   big4?: Big4State[];
   /** Meldungen, für die die Detailseite mehrfach gescheitert ist. */
   richFailed?: { slug: string; error: string }[];
+  /** Tote Primärquellen aus dem monatlichen Link-Check (scraper/linkcheck.py). */
+  deadLinks?: { url: string; why: string }[];
 };
 
 /** Big-4-Kanzlei: lastFoundAt = jüngster neu gefundener Artikel (kein Lebenszeichen);
@@ -59,7 +61,7 @@ export type Big4State = {
 };
 
 export type Problem = {
-  /** "pipeline" | "step:<name>" | "source:<id>" | "big4:<Kanzlei>" | "richpage:<slug>" */
+  /** "pipeline" | "step:<name>" | "source:<id>" | "big4:<Kanzlei>" | "richpage:<slug>" | "deadlink:<URL>" */
   key: string;
   label: string;
   since: string | null;
@@ -152,6 +154,9 @@ export function evaluate(state: HeartbeatState | null, now = Date.now()): Proble
       since: null,
       detail: r.error,
     });
+  }
+  for (const d of state.deadLinks ?? []) {
+    problems.push({ key: `deadlink:${d.url}`, label: `Toter Link: ${d.url}`, since: null, detail: d.why });
   }
   return problems;
 }
