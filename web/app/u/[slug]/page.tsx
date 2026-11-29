@@ -202,7 +202,7 @@ export default async function UpdatePage(
           </div>
 
           {rich ? (
-            <RichUpdateSections rich={rich} published={u.d} extra={extra} seed={[...slug].reduce((h, c) => (h * 31 + c.charCodeAt(0)) % 997, 7)} />
+            <RichUpdateSections rich={rich} beforeSources={<FrameworkContext fw={fw} />} published={u.d} extra={extra} seed={[...slug].reduce((h, c) => (h * 31 + c.charCodeAt(0)) % 997, 7)} />
           ) : u.s.de && (
             <div className="mt-5 space-y-3 text-base leading-relaxed text-slate-700">
               {u.s.de.split(/\n{2,}/).map((p) => (
@@ -239,7 +239,7 @@ export default async function UpdatePage(
               )}
             </dl>
           )}
-          <FrameworkContext fw={fw} />
+          {!rich && <FrameworkContext fw={fw} />}
         </article>
         {rich && <Toc items={richToc(rich)} />}
       </main>

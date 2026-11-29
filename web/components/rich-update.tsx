@@ -180,7 +180,7 @@ export function ImpactGroup({ title, items }: { title: string; items: RichImpact
 
 /** Angereicherte Abschnitte einer Detailseite (Server-Komponente, volles HTML für Suchmaschinen). */
 export function RichUpdateSections(
-  { rich, published, extra, seed }: { rich: RichUpdate; published: string; extra: { label: string; value: string }[]; seed: number },
+  { rich, published, extra, seed, beforeSources }: { rich: RichUpdate; published: string; extra: { label: string; value: string }[]; seed: number; beforeSources?: React.ReactNode },
 ) {
   const ia = rich.impact_analysis;
   const facts = [
@@ -311,6 +311,8 @@ export function RichUpdateSections(
           ))}
         </div>
       </section>
+
+      {beforeSources}
 
       {rich.sources && rich.sources.length > 0 && (
         <section id="quellen" className={SECTION}>
