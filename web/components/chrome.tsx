@@ -471,12 +471,11 @@ export function Footer({ hideSources = false }: { hideSources?: boolean } = {}) 
     <footer className="border-t border-slate-100 bg-white">
       <div className={`mx-auto max-w-6xl px-4 sm:px-6 ${hideSources ? "py-6" : "py-14"}`}>
         {!hideSources && (
-        <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
-          <div className="max-w-3xl">
+        <div className="grid gap-x-4 sm:grid-cols-[1fr_auto] sm:items-center">
             <p className="text-sm font-medium text-slate-900">
               {lang === "de" ? "Angebundene Quellen" : "Connected sources"}
             </p>
-            <p className="mt-3 text-sm leading-relaxed text-slate-500">
+            <p className="mt-3 text-sm leading-relaxed text-slate-500 sm:col-span-2">
               {SOURCES.map((s, i) => (
                 <span key={s.id}>
                   {i > 0 && <span aria-hidden> · </span>}
@@ -494,12 +493,11 @@ export function Footer({ hideSources = false }: { hideSources?: boolean } = {}) 
                 </span>
               ))}
             </p>
-          </div>
           <Link
             href="/quellen"
             data-fast-goal="footer_link_click"
             data-fast-goal-page="quellen"
-            className="inline-flex shrink-0 items-center rounded-full border border-slate-200 px-4 py-1.5 text-xs font-medium text-slate-600 transition-colors hover:border-slate-400 hover:text-slate-900"
+            className="mt-4 inline-flex items-center justify-self-start rounded-full border border-slate-200 px-4 py-1.5 text-xs font-medium text-slate-600 transition-colors hover:border-slate-400 hover:text-slate-900 sm:col-start-2 sm:row-start-1 sm:mt-0"
           >
             {lang === "de"
               ? `Alle ${SOURCES.length} Quellen im Detail →`
