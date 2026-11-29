@@ -17,12 +17,12 @@ export function launchBox(
   if (!show) return null;
   const title = "Neu: Rahmenwerke aus der Schweiz und aus Luxemburg";
   const body = "Regulatory Radar deckt jetzt auch die Schweiz (u. a. FINMA, GwG, FinfraG) und Luxemburg (u. a. CSSF) ab.";
-  const how = "Ohne eigene Auswahl bleibt Ihr Newsletter wie bisher. Für Meldungen aus diesen Rechtsräumen melden Sie sich erneut an und wählen sie dabei aus.";
+  const how = "Damit Sie diese Meldungen künftig auch bekommen: Geben Sie auf der Startseite noch einmal Ihre E-Mail-Adresse ein, klicken Sie zusätzlich die Flaggen Schweiz und Luxemburg an und bestätigen Sie den Link in der E-Mail.";
   return {
     html: `<div style="margin:16px 0 8px;border:1px solid #0f172a;border-radius:8px;padding:12px 14px;font-size:13px;line-height:1.55;color:#0f172a">
       <p style="margin:0 0 4px;font-weight:700">${title}</p>
-      <p style="margin:0">${body} ${how} <a href="${base}/" style="color:#0f172a;font-weight:600;white-space:nowrap">Rechtsräume wählen</a></p>
+      <p style="margin:0">${body} ${how} <a href="${base}/" style="color:#0f172a;font-weight:600;white-space:nowrap">Zur Startseite</a></p>
     </div>`,
-    text: [title, `${body} ${how}`, `Rechtsräume wählen: ${base}/`, ""],
+    text: [title, `${body} ${how}`, `Zur Startseite: ${base}/`, ""],
   };
 }
