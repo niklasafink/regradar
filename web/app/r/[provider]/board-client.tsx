@@ -50,14 +50,15 @@ export function Board({ p, frameworkCount, totalUpdates, listCount, topics, subn
   const me = useMe();
   const withProfile = hasProfile(me);
   const [relFilter, setRelFilter] = useRelFilter();
-  const fwKeys = [...new Set(byTopic.flatMap((t) => t.fws.map((f) => `f:${f.id}`)))];
+  // "sonstige" ist ein Sammelbereich ohne Rechtsakt: kein Status, bleibt beim Filtern sichtbar.
+  const fwKeys = [...new Set(byTopic.flatMap((t) => t.fws.filter((f) => f.id !== "sonstige").map((f) => `f:${f.id}`)))];
   const rel = useRelevance(fwKeys, withProfile);
   const relName = activeName(me);
   // Filter nach Einschlägigkeit: Themen ohne passende Rahmenwerke entfallen.
   const shown = !withProfile || relFilter === "alle"
     ? byTopic
     : byTopic
-        .map((t) => ({ ...t, fws: t.fws.filter((f) => relMatches(relFilter, rel[`f:${f.id}`])) }))
+        .map((t) => ({ ...t, fws: t.fws.filter((f) => f.id === "sonstige" || relMatches(relFilter, rel[`f:${f.id}`])) }))
         .filter((t) => t.fws.length > 0);
 
   const toggleTopic = (id: string) => {

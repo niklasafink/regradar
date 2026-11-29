@@ -24,7 +24,7 @@ export const PRAXIS: PraxisItem[] = live.praxis ?? [];
 const SONSTIGE: Framework = {
   id: "sonstige", topic: "GOV", ents: ["CI", "AM", "IF", "PI", "INS", "OTH"], jur: "EU+DE",
   n: { de: "Sonstige einschlägige Meldungen", en: "Other relevant publications" },
-  ref: "",
+  ref: "Ohne Rahmenwerk-Zuordnung",
   about: {
     de: "Meldungen der Aufsicht und Gesetzgebung, die für Finanzinstitute einschlägig sind, aber keinem Rahmenwerk zugeordnet werden.",
     en: "Publications by supervisors and legislators that are relevant to financial institutions but not assigned to a framework.",

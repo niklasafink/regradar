@@ -32,7 +32,8 @@ export function RelevanceStatus({ target, className = "" }: { target: string; cl
     return () => { document.removeEventListener("mousedown", close); document.removeEventListener("keydown", esc); };
   }, [open]);
 
-  if (!me || !withProfile) return null;
+  // Sammelbereich ohne Rechtsakt: Status gibt es nur je Meldung.
+  if (!me || !withProfile || target === "f:sonstige") return null;
   const r = res[target];
   const name = activeName(me);
   const manual = r?.stufe === "nutzer";
