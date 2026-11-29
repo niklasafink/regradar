@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T12:08:45Z",
+  "generated_at": "2026-11-29T14:07:34Z",
   "updates": {
     "amla": [
       {
@@ -100,7 +100,15 @@
         },
         "url": "https://www.amla.europa.eu/policy/public-consultations/consultation-public-hearing-draft-rts-establishing-central-amlcft-database_en",
         "imp": "medium",
-        "deadline": "03.11.2026"
+        "deadline": "03.11.2026",
+        "adv": [
+          {
+            "f": "KPMG",
+            "ti": "AMLA startet Konsultation zu den Entwürfen für Standards für eine EU-weite AML/CFT-Datenbank",
+            "url": "https://kpmg.com/de/de/themen/finance-und-risk/regulatory-update-amla-startet-konsultation-zu-den-entwuerfen-fuer-standards-fuer-eine-eu-weite-aml-cft-datenbank.html",
+            "d": "06.10.2026"
+          }
+        ]
       },
       {
         "d": "01.10.2026",
@@ -450,15 +458,7 @@
           "en": "The Basel Committee on Banking Supervision (BCBS) has published a report on Information and Communication Technology (ICT) risk management. It analyzes practices to strengthen banks' operational resilience against non-malicious ICT incidents. The report aims to support banks in developing robust ICT risk management frameworks, which are a critical aspect of operational risk management.\n\nBased on a survey across 16 jurisdictions, the report identifies common root causes of ICT incidents, such as gaps in change control, system design, capacity management, and external dependencies. The most frequently reported management practices include ICT change management, third-party risk management, ICT continuity testing, ICT incident and problem management, and ICT project management and system development. This is particularly relevant for global and domestic systemically important banks (G-SIBs, D-SIBs) and other banks, such as digital-only banks.\n\nThe report is part of the BCBS's 2025-26 work program and serves as guidance for supervisors and banks to enhance resilience against ICT incidents."
         },
         "url": "https://www.bis.org/bcbs/publ/d611.htm",
-        "imp": "low",
-        "adv": [
-          {
-            "f": "KPMG",
-            "ti": "Basler Ausschuss veröffentlicht Bericht zum Risikomanagement in der Informations- und Kommunikationstechnologie",
-            "url": "https://klardenker.kpmg.de/financialservices-hub/regulatory-update/basler-ausschuss-veroeffentlicht-bericht-zum-risikomanagement-in-der-informations-und-kommunikationstechnologie/",
-            "d": "02.06.2026"
-          }
-        ]
+        "imp": "low"
       },
       {
         "d": "25.03.2026",
@@ -591,15 +591,7 @@
           "en": "The Basel Committee on Banking Supervision (BCBS) has issued a consultation on machine-readable Pillar 3 disclosures. The aim is to make data disclosed by banks (Pillar 3 disclosures) available in a standardised, machine-readable format.\n\nThis initiative seeks to facilitate the aggregation, processing, and comparison of data across banks, as most institutions currently publish this information only in PDF format. The proposal includes technical specifications for producing quantitative Pillar 3 disclosures, without altering the underlying disclosure requirements for banks. National supervisors will decide whether banks should publish machine-readable Pillar 3 disclosures on their own websites or via a centralised data repository.\n\nThe consultation has already closed, and the comments received have been published."
         },
         "url": "https://www.bis.org/bcbs/publ/d604.htm",
-        "imp": "medium",
-        "adv": [
-          {
-            "f": "KPMG",
-            "ti": "Basler Ausschuss für Bankenaufsicht startet Konsultation zu einem Standardformat für maschinenlesbare Offenlegungen gemäß Säule 3",
-            "url": "https://klardenker.kpmg.de/financialservices-hub/regulatory-update/basler-ausschuss-fuer-bankenaufsicht-startet-konsultation-zu-einem-standardformat-fuer-maschinenlesbare-offenlegungen-gemaess-saeule-3/",
-            "d": "09.12.2025"
-          }
-        ]
+        "imp": "medium"
       },
       {
         "d": "28.10.2025",
@@ -1542,6 +1534,355 @@
         "refnum": "RS 2008/36"
       }
     ],
+    "sonstige": [
+      {
+        "d": "27.11.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "bafin.de",
+        "ti": {
+          "de": "Wettbewerbsfähigkeit braucht Stabilität",
+          "en": "Wettbewerbsfähigkeit braucht Stabilität"
+        },
+        "sl": "wettbewerbsfaehigkeit-braucht-stabilitaet",
+        "s": {
+          "de": "BaFin-Präsident Mark Branson hat sich in seiner Keynote beim Bayerischen Bankentag am 27.11.2026 in München zur Rolle der Finanzaufsicht geäußert. Wettbewerbsfähigkeit und Stabilität sind aus seiner Sicht keine Gegensätze. Ein stabiles und integres Finanzsystem sei vielmehr die Grundlage für Wettbewerbsfähigkeit. Der BaFin-Beitrag zur Rede nennt als Kernaufgabe der Behörde das Risikomanagement.\n\nResilienz entsteht laut Branson nicht durch zu viel Konzentration, sondern durch vielfältige Systeme mit intensivem Wettbewerb. Um diese Vielfalt zu erhalten und kleinere Akteure nicht durch überbordende Bürokratie zu belasten, fordert er eine konsequente Vereinfachung und Risikoorientierung in Regulierung und Aufsicht. Dafür setze sich die BaFin ein, was vor allem für kleinere Marktteilnehmer von Interesse ist. Konkrete Maßnahmen oder neue Vorgaben nennt der Auszug nicht.",
+          "en": "In his keynote at the Bavarian Banking Day (Bayerischer Bankentag) in Munich on 27 November 2026, BaFin President Mark Branson addressed the role of financial supervision. In his view, competitiveness and stability are not opposites. Rather, a stable financial system with integrity is the foundation for competitiveness. BaFin's article on the speech describes risk management as the authority's core task.\n\nAccording to Branson, resilience does not come from too much concentration but from diverse systems with intense competition. To preserve this diversity and avoid burdening smaller players with excessive bureaucracy, he calls for consistent simplification and a risk-based approach in regulation and supervision. He said BaFin is committed to this, which is of particular interest to smaller market participants. The excerpt does not mention any specific measures or new requirements."
+        },
+        "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Fachartikel/2026/fa_261127_bayerischer_bankentag_p.html",
+        "imp": "low"
+      },
+      {
+        "d": "25.11.2026",
+        "t": {
+          "de": "Rundschreiben",
+          "en": "Circular"
+        },
+        "src": "bafin.de",
+        "ti": {
+          "de": "BaFin-Hinweise zu KAGB-Änderungen durch das Fondsrisikobegrenzungsgesetz (RS 17/2026 WA)",
+          "en": "BaFin guidance on KAGB changes under the Fund Risk Limitation Act (Circular 17/2026 WA)"
+        },
+        "sl": "rundschreiben-17-2026-wa",
+        "s": {
+          "de": "Das BaFin-Rundschreiben 17/2026 (WA) erläutert die Auslegung der Regelungen, die das Fondsrisikobegrenzungsgesetz (FRiG) in das KAGB eingeführt hat. Ein Schwerpunkt ist die Pflicht nach § 30a KAGB, für jedes offene Investmentvermögen mindestens zwei geeignete Liquiditätsmanagementinstrumente (LMT) auszuwählen. Anleger dürfen nicht wählen, welches LMT aktiviert wird, da darüber ausschließlich die KVG entscheidet; zusätzliche Liquiditätsmaßnahmen sind zulässig. Laut Inhaltsverzeichnis behandelt das Rundschreiben außerdem einzelne LMTs (u. a. Rücknahmebeschränkung, Rückgabefristverlängerung, Rückgabegebühr, Swing/Dual Pricing, Sachauskehr) sowie Änderungen beim Erlaubnisverfahren und bei der Kreditvergabe.\n\nAdressaten sind erlaubnispflichtige Kapitalverwaltungsgesellschaften (KVGen) nach dem KAGB; zivilrechtliche Fragen bleiben unberührt. Die KVG kann festlegen, ob ein aktiviertes LMT auch bereits erklärte, noch nicht ausgeführte Rückgaben erfasst, muss dies aber im Verkaufsprospekt bzw. in den Angaben nach § 307 KAGB darlegen. Über Aktivierung und Deaktivierung sind Anleger grundsätzlich zu informieren, außer bei LMTs als Dauermaßnahme; bei ETFs gilt ein aktiviertes LMT auch gegenüber Authorised Participants. Die Meldepflicht nach § 35 Abs. 2 Nr. 2 KAGB wird durch Einreichung von Anlagebedingungen und Verkaufsprospekt bzw. bei Spezialfonds der Angaben nach § 307 KAGB erfüllt, und die vorgeschriebenen LMTs sind aufsichtlich auch bei Spezialfonds unabhängig von der Anlegerzustimmung bindend.\n\nDas Rundschreiben gilt mit seiner Veröffentlichung.",
+          "en": "BaFin Circular 17/2026 (WA) explains how to interpret the rules that the Fund Risk Limitation Act (Fondsrisikobegrenzungsgesetz, FRiG) introduced into the German Investment Code (KAGB). One focus is the obligation under section 30a KAGB to select at least two appropriate liquidity management tools (LMTs) for each open-ended fund. Investors may not choose which LMT is activated, as this decision rests solely with the management company (KVG); additional liquidity measures are permitted. According to the table of contents, the circular also covers individual LMTs (including redemption gates, extended notice periods, redemption fees, swing/dual pricing and redemption in kind) as well as changes to the authorisation procedure and to lending.\n\nThe circular is addressed to KVGs requiring authorisation under the KAGB and does not deal with civil law implications. A KVG may determine whether an activated LMT also applies to redemption requests already submitted but not yet executed, but must disclose its approach in the sales prospectus or in the information under section 307 KAGB. Investors must generally be informed of activation and deactivation, except where an LMT is a permanent measure; for ETFs, an activated LMT also applies to authorised participants. The notification duty under section 35(2) no. 2 KAGB is met by filing the fund rules and sales prospectus or, for special funds (Spezialfonds), the section 307 information, and from a supervisory perspective the mandatory LMTs also bind special fund investors regardless of their consent.\n\nThe circular applies upon publication."
+        },
+        "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Rundschreiben/2026/rs_17_2026_hinweise_zu_aenderungen_im_kagb_durch_das_frig.html",
+        "imp": "high",
+        "refnum": "17/2026"
+      },
+      {
+        "d": "19.11.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "bafin.de",
+        "ti": {
+          "de": "Bilanzkontrolle 2027: Erlöse aus Verträgen mit Kunden im Fokus",
+          "en": "Bilanzkontrolle 2027: Erlöse aus Verträgen mit Kunden im Fokus"
+        },
+        "sl": "bilanzkontrolle-2027-erloese-aus-vertraegen-mit-kunden-im-fokus",
+        "s": {
+          "de": "Die BaFin hat die Schwerpunkte ihrer Bilanzkontrolle 2027 festgelegt. Nationaler Prüfungsschwerpunkt ist die Erlösrealisierung nach IFRS 15 „Erlöse aus Verträgen mit Kunden“. Geprüft werden Kernelemente des Fünf-Schritte-Modells, etwa die Identifizierung von Leistungsverpflichtungen, die Ermittlung des Transaktionspreises und Zeitpunkt bzw. Zeitraum der Erlösrealisierung. Hinzu kommen komplexe Sonderthemen wie die Einstufung als Prinzipal oder Agent.\n\nDer nationale Schwerpunkt betrifft kapitalmarktorientierte Unternehmen. Laut IASB funktionieren die Regelungen des IFRS 15 insgesamt wie beabsichtigt (Ergebnis von Ende 2024). Die BaFin hat dennoch wiederholt Abschlussfehler festgestellt, weil die Vorgaben unzureichend beachtet wurden.\n\nBei ihren Stichprobenprüfungen der Abschlüsse des Geschäftsjahres 2026 berücksichtigt die BaFin auch die im Oktober 2026 festgelegten Prüfungsschwerpunkte der ESMA und der nationalen Enforcement-Behörden. Für IFRS-Abschlüsse sind dies die Auswirkungen geopolitischer Risiken und Unsicherheiten sowie Restrukturierungsrückstellungen und die Restrukturierung von Schulden.",
+          "en": "BaFin has set the priorities for its 2027 financial reporting enforcement. The national focus is revenue recognition under IFRS 15 “Revenue from Contracts with Customers”. Reviews will cover core elements of the five-step model, such as identifying performance obligations, determining the transaction price and the point in time or period over which revenue is recognised. They will also address complex topics such as classification as principal or agent.\n\nThe national focus concerns capital market-oriented companies. According to the IASB, the IFRS 15 requirements are generally working as intended (finding published at the end of 2024). BaFin has nevertheless repeatedly found errors in financial statements because these requirements were not adequately observed.\n\nIn its sample-based examinations of financial statements for the 2026 financial year, BaFin will also take into account the enforcement priorities set in October 2026 by ESMA together with national enforcers. For IFRS financial statements, these are the effects of geopolitical risks and uncertainties, as well as restructuring provisions and debt restructuring."
+        },
+        "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Meldung/2026/meldung_2026_11_19_bilanzkontrolle_2027.html",
+        "imp": "medium"
+      },
+      {
+        "d": "19.11.2026",
+        "t": {
+          "de": "Urteil",
+          "en": "Court decision"
+        },
+        "src": "eur-lex.europa.eu",
+        "ti": {
+          "de": "Herabsetzung der Regressforderung eines Kfz-Versicherers gegen Fahrer unter Drogeneinfluss (C-29/25)",
+          "en": "CJEU lacks jurisdiction: motor insurer's recourse after drug-impaired driving (C-29/25)"
+        },
+        "sl": "eugh-c-29-25-kooperativa-poistovna-a-s-vienna-insurance-group-gegen-o-a",
+        "s": {
+          "de": "Das Vorabentscheidungsersuchen des Krajský súd v Prešove betrifft die obligatorische Kraftfahrzeug-Haftpflichtversicherung und die Richtlinie 2009/103/EG. Im Ausgangsfall geht es um die Regressklage eines Versicherers gegen den Versicherungsnehmer, der unter dem Einfluss eines Betäubungsmittels gefahren war und einen Verkehrsunfall verursacht hatte. Nach nationaler Regelung und Rechtsprechung darf das Gericht den vom Versicherer geforderten Betrag nicht herabsetzen. Als unionsrechtliche Bezugspunkte nennt der Teaser zudem Art. 17 und 47 der Charta der Grundrechte der Europäischen Union sowie den Äquivalenzgrundsatz.\n\nDer Teaser weist als Ergebnis die Unzuständigkeit des Gerichtshofs aus. Eine inhaltliche Vorgabe des EuGH dazu, ob ein solcher Regressbetrag gerichtlich herabgesetzt werden können muss, lässt sich daraus nicht ableiten. Thematisch relevant ist die Rechtssache vor allem für Kfz-Haftpflichtversicherer im Zusammenhang mit Regressforderungen gegen Versicherungsnehmer. Die Gründe für die Unzuständigkeit werden im vorliegenden Text nicht erläutert.",
+          "en": "The request for a preliminary ruling from the Krajský súd v Prešove concerns compulsory motor vehicle liability insurance and Directive 2009/103/EC. The main proceedings involve an insurer's recourse action against a policyholder who caused a road accident while driving under the influence of a narcotic drug. Under national legislation and case law, the court may not reduce the amount claimed by the insurer. The teaser also cites Articles 17 and 47 of the Charter of Fundamental Rights of the European Union and the principle of equivalence.\n\nThe outcome stated in the teaser is that the Court of Justice lacks jurisdiction. It therefore provides no basis for concluding that the CJEU requires courts to be able to reduce such a recourse amount, or that it does not. In terms of subject matter, the case is mainly relevant to motor liability insurers in connection with recourse claims against policyholders. The text provided does not explain why the Court lacks jurisdiction."
+        },
+        "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:62025CJ0029",
+        "imp": "low",
+        "refnum": "C-29/25"
+      },
+      {
+        "d": "05.11.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "bafin.de",
+        "ti": {
+          "de": "Offene Immobilienfonds: BaFin erläutert Rücknahmestopps und Gating",
+          "en": "Open-ended real estate funds: BaFin explains redemption suspensions and gating"
+        },
+        "sl": "warum-die-ruecknahme-von-anteilen-stockt",
+        "s": {
+          "de": "Die BaFin erläutert, warum offene Immobilienfonds die Rücknahme von Anteilen aussetzen oder beschränken. 2026 haben bislang acht Fonds mit rund 2,9 Mrd. Euro Vermögen (unter 3 % des Markts) die Rücknahme ausgesetzt, vier davon werden aufgelöst, und ein weiterer Fonds hat ein Gating aktiviert. Als Gründe nennt der Beitrag den Zinsanstieg, gesunkene Preise vor allem bei Büroimmobilien, wenige Transaktionen und das Spannungsverhältnis zwischen Rückgaberecht und schwer liquidierbarem Vermögen. Die Liquidität im Gesamtmarkt liegt laut BaFin weiter über der gesetzlichen Mindestquote, einige Fonds stehen jedoch erheblich unter Druck.\n\nRelevant ist dies für Fondsgesellschaften mit offenen Immobilien-Publikumsfonds. Zu den Schutzmechanismen zählen die Mindestliquidität von 5 %, 24 Monate Mindesthaltedauer, eine zwölfmonatige Kündigungsfrist für nach dem 21.07.2013 erworbene Anteile, die auf höchstens 36 Monate begrenzte Aussetzung und als letzter Schritt die Abwicklung. Seit April 2026 müssen Fondsgesellschaften europaweit zudem grundsätzlich mindestens zwei Liquiditätsmanagementinstrumente vorsehen, etwa Rückgabegebühr oder Gating. Die BaFin wertet monatlich Mittelflüsse und Rückgabeankündigungen aus, prüft das Liquiditätsmanagement auch in Sonderprüfungen und achtet auf sachgerechte Bewertung, angemessene Verkäufe, Gleichbehandlung und zeitnahe Information der Anleger.",
+          "en": "BaFin explains why open-ended real estate funds are suspending or restricting unit redemptions. So far in 2026, eight funds with around EUR 2.9 billion in assets (less than 3% of the market) have suspended redemptions, four of them are being wound up, and one further fund has activated gating. The reasons cited are higher interest rates, falling prices especially for office property, low transaction volumes and the tension between redemption rights and illiquid assets. According to BaFin, liquidity across the market remains above the statutory minimum, but some funds are under considerable pressure.\n\nThis is relevant for management companies of open-ended retail real estate funds. Safeguards include the 5% minimum liquidity requirement, a 24-month minimum holding period, a twelve-month notice period for units acquired after 21 July 2013, suspension limited to a maximum of 36 months and, as a last step, liquidation of the fund. Since April 2026, management companies across Europe have also generally been required to provide for at least two liquidity management tools, such as a redemption fee or gating. BaFin analyses fund flows and redemption notices monthly, examines liquidity management, including in special audits, and monitors proper valuation, appropriate property sales, equal treatment of investors and timely investor information."
+        },
+        "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Fachartikel/2026/fa_261105_offene_immobilienfonds.html",
+        "imp": "medium"
+      },
+      {
+        "d": "05.11.2026",
+        "t": {
+          "de": "Urteil",
+          "en": "Court decision"
+        },
+        "src": "eur-lex.europa.eu",
+        "ti": {
+          "de": "Pflicht zur Kontoinformation bei europäischem Kontenpfändungsbeschluss (C-716/24)",
+          "en": "CJEU: Account preservation – third-country insolvency and account information (C-716/24)"
+        },
+        "sl": "eugh-c-716-24-vorlage-zur-vorabentscheidung-justizielle-zusammenarbeit-in-zivils",
+        "s": {
+          "de": "Der EuGH (Vierte Kammer) hat am 05.11.2026 in der Rechtssache C-716/24 über ein Vorabentscheidungsersuchen des OLG Frankfurt am Main zur Verordnung (EU) Nr. 655/2014 (Europäischer Beschluss zur vorläufigen Kontenpfändung) geurteilt. Es geht zum einen um den Ausschluss nach Art. 2 Abs. 2 Buchst. c für Forderungen gegen Schuldner in Insolvenz- oder ähnlichen Verfahren, hier mit Blick auf ein in einem Drittstaat eröffnetes Insolvenzverfahren. Zum anderen geht es darum, wie Gläubiger einen Antrag auf Einholung von Kontoinformationen nach Art. 14 begründen müssen und welche Gesichtspunkte dabei relevant sind, auch im Hinblick auf starke wirtschaftliche Verbindungen des Schuldners zum betreffenden Mitgliedstaat. Der vorliegende Auszug enthält die Antworten des Gerichtshofs nicht.\n\nIm Ausgangsfall will eine in Deutschland wohnende Gläubigerin Verluste aus Online-Glücksspielen vollstrecken, zu deren Erstattung die DX NV, eine Gesellschaft nach dem Recht von Curaçao, verurteilt wurde. Sie beantragt Informationen über vermutete Konten der Gesellschaft in Zypern und deren vorläufige Pfändung. Das Urteil betrifft ein Instrument, mit dem Gelder auf in Mitgliedstaaten geführten Bankkonten gesichert werden können, und ist damit vor allem für kontoführende Institute sowie für Unternehmen von Interesse, die Forderungen grenzüberschreitend durchsetzen.",
+          "en": "On 05.11.2026, the CJEU (Fourth Chamber) ruled in Case C-716/24 on a request for a preliminary ruling from the Higher Regional Court of Frankfurt am Main concerning Regulation (EU) No 655/2014 (European Account Preservation Order). One issue is the exclusion under Art. 2(2)(c) of claims against debtors subject to insolvency or similar proceedings, here with regard to insolvency proceedings opened in a third country. The other is how creditors must substantiate a request for account information under Art. 14 and which factors are relevant, including with regard to strong economic links between the debtor and the Member State concerned. The available excerpt does not contain the Court's answers.\n\nIn the main proceedings, a creditor resident in Germany seeks to enforce a decision ordering DX NV, a company incorporated under the law of Curaçao, to reimburse losses from online gambling. She requests information on accounts the company is presumed to hold in Cyprus and a preservation order covering them. The judgment concerns an instrument for preserving funds in bank accounts held in Member States. It is therefore mainly of interest to account-holding institutions and to companies enforcing claims across borders."
+        },
+        "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:62024CJ0716",
+        "imp": "medium",
+        "refnum": "C-716/24"
+      },
+      {
+        "d": "02.11.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "bafin.de",
+        "ti": {
+          "de": "BaFin-Monatsüberblick: Kompakt Oktober 2026",
+          "en": "BaFin monthly overview: October 2026"
+        },
+        "sl": "kompakt-oktober-2026",
+        "s": {
+          "de": "Die BaFin bündelt in ihrem Monatsüberblick für Oktober 2026 Links zu Artikeln, Reden, News und Maßnahmen; eine eigene neue Regelung enthält der Überblick nicht. Regulatorisch relevante Überschriften sind Konsultationen zu einer Mantelverordnung zum Millionenkreditmeldewesen und zu einer Änderungsverordnung zur Sachkunde bei Verbraucherdarlehen. Genannt werden zudem die Reduzierung von Rundschreiben im Zusammenhang mit Leitlinien der ESAs und der AMLA, die Übernahme der EBA-Leitlinien zur CRR-Definition der Anbieter von Nebendienstleistungen, eine konkretisierte Methodik zur Eigenmittelempfehlung und ein erhöhter Systemrisikopuffer im Zusammenhang mit österreichischen Gewerbeimmobilien.\n\nDer Überblick betrifft unter anderem Banken und Finanzdienstleister, Versicherer, Pensionsfonds und Wertpapierinstitute und verweist auch auf Maßnahmen wie Bußgelder, Anordnungen zusätzlicher Eigenmittel oder den Einsatz eines Sonderbeauftragten. In einer verlinkten Rede bezeichnet BaFin-Präsident Mark Branson eine glaubwürdige Einlagensicherung als unverzichtbar, warnt aber vor Moral Hazard und „Überversicherung“. Eine weitere europäische Harmonisierung dürfe nicht auf Kosten bewährter Schutzmechanismen gehen. Zudem unterstützt die BaFin die Kampagne „Machen wir Phishen Impossible!“ gegen Betrug im Zahlungsverkehr, die sich an Verbraucher richtet.\n\nDie Veranstaltungsvorschau nennt den WpHG-Compliance-Praktikerdialog (20.11.2026), den Börsentag Hamburg (21.11.2026) und die Jahreskonferenz der Versicherungsaufsicht (01.12.2026). Es folgen digitale Veranstaltungen zur IT-Aufsicht im Finanzsektor (08.12.2026) und zur Prävention von Geldwäsche und Terrorismusfinanzierung (10.12.2026), bei der es unter anderem um die Vorbereitung auf das neue Aufsichtsregime durch die AMLA geht.",
+          "en": "BaFin's monthly overview for October 2026 compiles links to articles, speeches, news and supervisory measures; the overview itself contains no new rules. Headlines of regulatory relevance include consultations on an omnibus regulation on the reporting of loans of one million euros or more and on an amending regulation on expertise requirements for consumer loans. It also lists a reduction in circulars in connection with ESA and AMLA guidelines, the adoption of the EBA guidelines on the CRR definition of ancillary services undertakings, a more detailed methodology for the own funds recommendation and an increased systemic risk buffer relating to Austrian commercial real estate.\n\nThe overview concerns, among others, banks and financial services providers, insurers, pension funds and investment firms. It also points to measures such as administrative fines, additional own funds requirements and the appointment of a special representative. In a linked speech, BaFin President Mark Branson calls credible deposit insurance indispensable but warns of moral hazard and \"over-insurance\". Further European harmonisation, he says, must not come at the expense of proven protection mechanisms. BaFin is also supporting the consumer-facing campaign \"Machen wir Phishen Impossible!\" against payment fraud.\n\nThe events listed are the practitioners' dialogue for WpHG compliance officers (20 November 2026), the Hamburg Börsentag investor fair (21 November 2026) and the annual insurance supervision conference (1 December 2026). Digital events follow on IT supervision in the financial sector (8 December 2026) and on the prevention of money laundering and terrorist financing (10 December 2026), with topics including preparation for the new supervisory regime under AMLA."
+        },
+        "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Fachartikel/2026/fa_261102_bafin_kompakt_oktober.html",
+        "imp": "low"
+      },
+      {
+        "d": "28.10.2026",
+        "t": {
+          "de": "Konsultation",
+          "en": "Consultation"
+        },
+        "src": "bafin.de",
+        "ti": {
+          "de": "Konsultation 11/2026 - Rundschreiben XX/2026 (VA): Erkennbarkeit des Versicherers im White-Label-Modell",
+          "en": "Konsultation 11/2026 - Rundschreiben XX/2026 (VA): Erkennbarkeit des Versicherers im White-Label-Modell"
+        },
+        "sl": "konsultation-11-2026-rundschreiben-xx-2026-va-erkennbarkeit-des-versicherers-im",
+        "s": {
+          "de": "Die BaFin stellt unter der Nummer 11/2026 den Entwurf eines Rundschreibens (VA) zur Konsultation. Thema ist die Erkennbarkeit des Versicherers im White-Label-Modell. Zu den konkreten Anforderungen des Entwurfs enthält der vorliegende Auszug der Meldung keine Angaben.\n\nRelevant ist das Vorhaben dem Thema nach für Versicherer, die an White-Label-Modellen beteiligt sind, sowie für deren Partner in solchen Modellen. Der genaue Adressatenkreis geht aus dem Auszug nicht hervor.\n\nDie Frist für Stellungnahmen per E-Mail läuft laut BaFin bis zum 25.11.2026. Anzugeben sind das Geschäftszeichen „WVA 1-QB 4402/00201#00014“ und der Betreff „Stellungnahme im Rahmen der Konsultation 11/2026“.",
+          "en": "BaFin is consulting on a draft circular (VA) under consultation number 11/2026. It addresses whether the insurer can be identified in white-label models. The available excerpt of the announcement gives no details of the draft's specific requirements.\n\nGiven its subject, the project is relevant to insurers involved in white-label models and to their partners in such arrangements. The excerpt does not specify the exact scope of addressees.\n\nAccording to BaFin, the period for submitting comments by email runs until 25 November 2026. Submissions are to quote the reference “WVA 1-QB 4402/00201#00014” and the subject line “Stellungnahme im Rahmen der Konsultation 11/2026”."
+        },
+        "url": "https://www.bafin.de/SharedDocs/Downloads/DE/Konsultation/2026/dl_kon_11_2026_rs_erkennbarkeit_des_versicherers_im_white-label-modell.html",
+        "imp": "medium"
+      },
+      {
+        "d": "21.10.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "bafin.de",
+        "ti": {
+          "de": "Österreichische Gewerbeimmobilien: Bafin erhöht Systemrisikopuffer",
+          "en": "Österreichische Gewerbeimmobilien: Bafin erhöht Systemrisikopuffer"
+        },
+        "sl": "oesterreichische-gewerbeimmobilien-bafin-erhoeht-systemrisikopuffer",
+        "s": {
+          "de": "Die BaFin hebt per Allgemeinverfügung die reziproke Anwendung des österreichischen sektoralen Systemrisikopuffers für bestimmte mit Gewerbeimmobilien besicherte Kredite an. Die Quote steigt von 1 % auf 2 % und ab dem 01.07.2027 auf 3,5 %. Damit vollzieht die BaFin die Erhöhung durch die österreichische FMA nach, zu der der ESRB seine Empfehlung angepasst hat. Nach Einschätzung der FMA reichte 1 % nicht aus, um die identifizierten Risiken abzudecken.\n\nErfasst sind Risikopositionen gegenüber nichtfinanziellen Kapitalgesellschaften in Österreich aus dem Hochbau (NACE F 41), den vorbereitenden Baustellenarbeiten, der Bauinstallation und dem sonstigen Ausbaugewerbe (F 43) sowie dem Grundstücks- und Wohnungswesen (L 68). Gemeinnützige Bauvereinigungen sind ausgenommen. Anzuwenden ist der Puffer von den in der Verfügung bezeichneten Instituten und Gruppen, deren entsprechende Risikopositionen 100 Mio. Euro überschreiten. Maßnahme und Schwelle gelten auf Einzel-, teilkonsolidierter und konsolidierter Basis. Auf (teil-)konsolidierter Ebene zählen Positionen aus Zweigstellen, direkter grenzüberschreitender Kreditvergabe und Tochterunternehmen.\n\nDie Allgemeinverfügung tritt einen Monat nach ihrer öffentlichen Bekanntgabe in Kraft; damit gilt zunächst die Quote von 2 %. Die Stufe von 3,5 % folgt ab dem 01.07.2027. Im vorangegangenen Anhörungsverfahren (14.09.2026 bis 28.09.2026) war unter anderem eine längere Umsetzungsfrist gefordert worden.",
+          "en": "By general administrative act, BaFin is raising the rate at which it reciprocates Austria's sectoral systemic risk buffer for certain loans secured by commercial real estate. The rate rises from 1% to 2%, and to 3.5% from 1 July 2027. This follows the increase by the Austrian FMA, for which the ESRB has amended its recommendation. According to the FMA, a 1% rate was not sufficient to cover the identified risks.\n\nThe measure covers exposures to non-financial corporations in Austria active in construction of buildings (NACE F 41), the F 43 category covering site preparation, construction installation and other finishing work, and real estate activities (L 68). Limited-profit housing associations are excluded. The buffer applies to the institutions and groups specified in the act whose relevant exposures exceed EUR 100 million. The measure and the threshold apply on an individual, sub-consolidated and consolidated basis. At (sub-)consolidated level, exposures held through branches, direct cross-border lending and subsidiaries are taken into account.\n\nThe general administrative act enters into force one month after its public notification, at which point the 2% rate applies first. The 3.5% rate follows from 1 July 2027. During the preceding consultation (14 to 28 September 2026), requests included a longer implementation period."
+        },
+        "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Meldung/2026/meldung_2026_10_21_allgemeinverfuegung_oesterreichischen_ssyrb.html",
+        "imp": "high"
+      },
+      {
+        "d": "13.10.2026",
+        "t": {
+          "de": "Konsultation",
+          "en": "Consultation"
+        },
+        "src": "bafin.de",
+        "ti": {
+          "de": "Konsultation 09/2026 - Entwurf einer Verordnung zur Änderung der Immobiliar-Darlehensvergabe-Sachkunde-Verordnung",
+          "en": "Konsultation 09/2026 - Entwurf einer Verordnung zur Änderung der Immobiliar-Darlehensvergabe-Sachkunde-Verordnung"
+        },
+        "sl": "konsultation-09-2026-entwurf-einer-verordnung-zur-aenderung-der-immobiliar-darle",
+        "s": {
+          "de": "Die BaFin konsultiert unter der Nummer 09/2026 den Entwurf einer Verordnung zur Änderung der Immobiliar-Darlehensvergabe-Sachkunde-Verordnung. Der vorliegende Auszug nennt keine einzelnen Änderungen und beschreibt auch den Adressatenkreis nicht näher. Diese Details sind anhand des als PDF veröffentlichten Entwurfs zu prüfen, insbesondere wenn die Sachkunde bei der Vergabe von Immobiliardarlehen für das eigene Institut relevant ist.\n\nStellungnahmen waren bis zum 27.10.2026 per E-Mail an Konsultation-09-26@bafin.de erbeten. Als Betreff war „Stellungnahme im Rahmen der Konsultation - 09/2026“ vorgegeben.",
+          "en": "Under reference 09/2026, BaFin is consulting on a draft ordinance amending the Immobiliar-Darlehensvergabe-Sachkunde-Verordnung, the German ordinance on expertise in real estate lending. The available excerpt does not set out the individual amendments or specify who is affected. These details need to be checked in the draft published as a PDF, particularly if expertise requirements for real estate lending are relevant to your institution.\n\nComments were requested by 27.10.2026 by email to Konsultation-09-26@bafin.de. The specified subject line was \"Stellungnahme im Rahmen der Konsultation - 09/2026\"."
+        },
+        "url": "https://www.bafin.de/SharedDocs/Downloads/DE/Konsultation/2026/dl_kon_09_2026_vdarlsachkv_aenderungen.html",
+        "imp": "medium"
+      },
+      {
+        "d": "01.10.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "bafin.de",
+        "ti": {
+          "de": "BaFin-Monatsüberblick: Kompakt September 2026",
+          "en": "BaFin monthly review: September 2026"
+        },
+        "sl": "kompakt-september-2026",
+        "s": {
+          "de": "Die BaFin bündelt in ihrem Rückblick auf September 2026 Links zu Artikeln, Reden, Interviews sowie ausgewählten Meldungen und Maßnahmen. Genannt werden u. a. ein Rundschreiben zu wichtigen Funktionsträgern nach KWG und PfandBG, eine Verordnung zu Wertpapierinstituten und Schwarmfinanzierungsdienstleistern und die Ersetzung der Aufsichtsmitteilung zum Arbeitgeber-Sicherungsfall. Weitere Überschriften betreffen die Anwendung künftiger ESMA-Leitlinien zu Produktnachträgen für Basisprospekte, Transparenz bei Erlaubnisverfahren für AIF-KVGen und eine geplante Erhöhung im Zusammenhang mit dem Systemrisikopuffer Österreich. Zu diesen Punkten enthält der vorliegende Auszug keine näheren Inhalte.\n\nZum LSI-Stresstest 2026 erläutert Exekutivdirektor Nikolas Speer, dass die harte Kernkapitalquote im Krisenszenario um etwa 3,8 Prozentpunkte sinkt und nun das Adressrisiko im Vordergrund steht, vor allem bei Unternehmenskrediten und Gewerbeimmobilien. Institute mit solider Kapitalausstattung oder geringen im Stresstest identifizierten Risiken erhalten künftig keine zusätzliche Eigenmittelempfehlung (P2G). Die Zahl der Datenpunkte wurde um bis zu einem Drittel reduziert, mit der rund der Hälfte der Institute offenstehenden Proportionalitätslösung um bis zu zwei Drittel; auf qualitative Fragen wurde verzichtet. Für Versicherer weist Exekutivdirektorin Julia Wiens auf steigende Beschwerdezahlen hin, besonders in der Kfz-Versicherung, häufig wegen Dauer und Art der Bearbeitung.\n\nDie Veranstaltungsvorschau nennt u. a. den Praktikerdialog für WpHG-Compliance-Beauftragte (20.11.2026) und die Jahreskonferenz der Versicherungsaufsicht im Dezember 2026. Digital folgen die Veranstaltung „IT-Aufsicht im Finanzsektor“ (08.12.2026) und die Fachtagung zur Prävention von Geldwäsche und Terrorismusfinanzierung (10.12.2026), u. a. zur Vorbereitung auf das neue AMLA-Aufsichtsregime.",
+          "en": "BaFin's review of September 2026 compiles links to articles, speeches, interviews and selected news and measures. Items include a circular on key function holders under the KWG and PfandBG, a regulation concerning investment firms and crowdfunding service providers, and the replacement of the supervisory notice on the employer protection event (Arbeitgeber-Sicherungsfall). Other headlines cover the application of forthcoming ESMA guidelines on supplements to base prospectuses, transparency in authorisation procedures for AIF management companies, and a planned increase relating to the Austrian systemic risk buffer. The available excerpt gives no further detail on these items.\n\nOn the 2026 LSI stress test, Chief Executive Director Nikolas Speer explains that the CET1 ratio falls by about 3.8 percentage points in the adverse scenario and that credit risk is now in the foreground, mainly for corporate loans and commercial real estate. Institutions with solid capital or low risks identified in the stress test will no longer receive an additional Pillar 2 Guidance (P2G). Data points were cut by up to one third, or by up to two thirds under a proportionality option open to around half of the institutions, and qualitative questions were dropped. For insurers, Chief Executive Director Julia Wiens points to rising complaint numbers, particularly in motor insurance, often due to how long claims or requests take to process and how they are handled.\n\nThe event preview includes the practitioners' dialogue for WpHG compliance officers (20 November 2026) and the annual insurance supervision conference in December 2026. Two digital events follow: one on IT supervision in the financial sector (8 December 2026) and a conference on preventing money laundering and terrorist financing (10 December 2026), covering among other things preparation for the new AMLA supervisory regime."
+        },
+        "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Fachartikel/2026/fa_bj_261001_bafin_kompakt_september.html",
+        "imp": "low"
+      },
+      {
+        "d": "30.09.2026",
+        "t": {
+          "de": "Rundschreiben",
+          "en": "Circular"
+        },
+        "src": "bafin.de",
+        "ti": {
+          "de": "Pensionskassen und -fonds: Meldung des Sicherungsfalls beim Arbeitgeber (RS 13/2026 VA)",
+          "en": "Pensionskassen and pension funds: reporting employer insolvency events (Circular 13/2026 VA)"
+        },
+        "sl": "rundschreiben-13-2026-va-mitteilung-des-sicherungsfalls-bei-einem-arbeitgeber-du",
+        "s": {
+          "de": "Das BaFin-Rundschreiben 13/2026 (VA) beschreibt, wie der Sicherungsfall bei einem Arbeitgeber nach § 9 Abs. 3a Satz 1 BetrAVG mitzuteilen ist. Die Mitteilung geht an die Aufsicht und an den Pensions-Sicherungs-Verein (PSVaG) und muss auch die Auswirkungen auf die Einrichtung beschreiben. Die BaFin erwartet, ohne schuldhaftes Zögern zunächst über den Sicherungsfall und die bereits vorliegenden Informationen zu den Auswirkungen unterrichtet zu werden. Dafür ist das Dokument „Meldung des Sicherungsfalls bei einem Arbeitgeber.docx“ zu verwenden. Fehlende Angaben sind schnellstmöglich nachzuliefern, wobei das Anschreiben den Zeithorizont und die Gründe der Verzögerung nennen soll.\n\nBetroffen sind Pensionskassen sowie, bei versicherungsförmigen Pensionsplänen, Pensionsfonds (§ 9 Abs. 3b i. V. m. Abs. 3a Satz 1 BetrAVG). Für nicht versicherungsförmige Pensionspläne ist keine Mitteilung erforderlich, da Vermögen und Verbindlichkeiten kraft Gesetzes auf den PSVaG übergehen. Die Mitteilung ist an das zuständige Aufsichtsreferat zu richten, und die BaFin kann weitere Informationen anfordern. Der PSVaG bittet um eine Kopie des ausgefüllten Dokuments.\n\nDas Rundschreiben gilt ab dem 30.09.2026 und ersetzt die bisherige gleichnamige Aufsichtsmitteilung. Stellt die BaFin fest, dass die Voraussetzungen des § 9 Abs. 3a Satz 2 BetrAVG für eine Entscheidung zur Übertragung von Vermögen und Verbindlichkeiten nicht vorliegen, erhalten die Einrichtung und der PSVaG darüber keine weitere Mitteilung.",
+          "en": "BaFin Circular 13/2026 (VA) sets out how to report an insolvency insurance event (Sicherungsfall) at an employer under section 9(3a) sentence 1 of the German Occupational Pensions Act (BetrAVG). The notification goes to the supervisory authority and the Pensions-Sicherungs-Verein (PSVaG) and must also describe the effects on the reporting institution. BaFin expects to be informed without culpable delay, initially of the event and of the information already available on its effects. The document “Meldung des Sicherungsfalls bei einem Arbeitgeber.docx” must be used. Missing information is to be supplied as quickly as possible, and the cover letter should state the expected timing and the reasons for the delay.\n\nThe circular applies to Pensionskassen and, for insurance-type pension plans, to pension funds (section 9(3b) in conjunction with (3a) sentence 1 BetrAVG). No notification is required for non-insurance-type pension plans, as the assets and liabilities pass to the PSVaG by operation of law. Notifications must be sent to the responsible BaFin supervisory section, and BaFin may request further information. The PSVaG asks to receive a copy of the completed document.\n\nThe circular applies from 30 September 2026 and replaces the previous supervisory notice of the same name. If BaFin finds that the conditions under section 9(3a) sentence 2 BetrAVG for a decision on transferring assets and liabilities are not met, neither the institution nor the PSVaG will receive any further notice of this."
+        },
+        "url": "https://www.bafin.de/SharedDocs/Downloads/DE/Rundschreiben/dl_rs_13_2026_mitteilung_sicherungsfall_va.html",
+        "imp": "high",
+        "refnum": "13/2026"
+      },
+      {
+        "d": "30.09.2026",
+        "t": {
+          "de": "Rundschreiben",
+          "en": "Circular"
+        },
+        "src": "bafin.de",
+        "ti": {
+          "de": "Pensionskassen/-fonds: Mitteilung des Sicherungsfalls beim Arbeitgeber (RS 13/2026 VA)",
+          "en": "Pensionskassen/pension funds: reporting employer insolvency events (Circular 13/2026 VA)"
+        },
+        "sl": "rundschreiben-13-2026-va",
+        "s": {
+          "de": "Das BaFin-Rundschreiben 13/2026 (VA) beschreibt, was die Aufsicht erwartet, wenn eine Pensionskasse den Sicherungsfall bei einem Arbeitgeber mitteilt, dessen Versorgungszusage sie durchführt. Nach § 9 Abs. 3a Satz 1 BetrAVG ist die verantwortliche Aufsichtsbehörde und der PSVaG unverzüglich zu informieren und die Auswirkung auf die Pensionskasse zu beschreiben. Die BaFin erwartet, ohne schuldhaftes Zögern zunächst den Sicherungsfall und die bereits vorliegenden Informationen zu den Auswirkungen zu erhalten. Das Rundschreiben ersetzt die bisherige gleichnamige Aufsichtsmitteilung.\n\nEs richtet sich an Pensionskassen und, bei versicherungsförmigen Pensionsplänen, entsprechend an Pensionsfonds. Sind bei einem Pensionsfonds nicht versicherungsförmige Pläne betroffen, ist keine Mitteilung erforderlich, weil Vermögen und Verbindlichkeiten kraft Gesetzes auf den PSVaG übergehen. Zu verwenden ist das Formular „Meldung des Sicherungsfalls bei einem Arbeitgeber“, das an das zuständige Aufsichtsreferat geht. Der PSVaG bittet um eine Kopie des ausgefüllten Dokuments, und die BaFin kann weitere Informationen anfordern.\n\nDas Rundschreiben gilt ab dem 30.09.2026. Fehlende Angaben sollen schnellstmöglich nachgeliefert werden. Das Anschreiben zur Mitteilung soll dann den Zeithorizont der Nachlieferung und eine Begründung für die Verzögerung enthalten.",
+          "en": "BaFin Circular 13/2026 (VA) sets out the supervisor's expectations for a Pensionskasse reporting an insolvency insurance event (Sicherungsfall) at an employer whose pension commitment it administers. Under section 9(3a) sentence 1 BetrAVG, it must immediately notify the competent supervisory authority and the PSVaG, the insolvency insurance institution, and describe the impact on the Pensionskasse. BaFin expects to be told without culpable delay about the event and to receive the information on its effects that is already available. The circular replaces the previous supervisory notice of the same name.\n\nIt applies to Pensionskassen and, correspondingly, to Pensionsfonds with insurance-type pension plans. No notification is required where a Pensionsfonds' non-insurance-type plans are affected, because the assets and liabilities pass to the PSVaG by operation of law. The form “Meldung des Sicherungsfalls bei einem Arbeitgeber” must be used and sent to the responsible BaFin supervisory section. The PSVaG asks for a copy of the completed document, and BaFin may request further information.\n\nThe circular applies from 30 September 2026. Any missing information should be submitted as soon as possible. In that case, the cover letter should state the timeframe for the follow-up submission and the reason for the delay."
+        },
+        "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Rundschreiben/2026/rs_13_2026_mitteilung_sicherungsfall_va.html",
+        "imp": "high",
+        "refnum": "13/2026"
+      },
+      {
+        "d": "25.09.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "bafin.de",
+        "ti": {
+          "de": "Bedeutung des deutschen Stromindex steigt",
+          "en": "Bedeutung des deutschen Stromindex steigt"
+        },
+        "sl": "bedeutung-des-deutschen-stromindex-steigt",
+        "s": {
+          "de": "Der deutsche Stromindex Phelix-DE hat laut BaFin die Schwelle von 50 Mrd. Euro überschritten. Die BaFin erläutert dazu, dass immer mehr Finanzkontrakte mit Bezug zu Phelix-DE gehandelt werden. Berechnet und veröffentlicht wird der Index von der Energiebörse European Energy Exchange AG (EEX), die damit sein Administrator ist.\n\nDie Tätigkeit von Administratoren solcher Indizes regelt die EU-Referenzwerteverordnung (Verordnung (EU) 2016/1011, BMR). Diese sieht vor, dass das Überschreiten bestimmter Schwellenwerte bekannt gegeben wird. Relevant ist dies vor allem im Zusammenhang mit der EEX als Administrator und mit Finanzkontrakten, die auf Phelix-DE Bezug nehmen. Neue Pflichten für Nutzer des Index nennt die Meldung nicht.",
+          "en": "According to BaFin, the German electricity index Phelix-DE has exceeded the threshold of EUR 50 billion. BaFin explains that more and more financial contracts referencing Phelix-DE are being traded. The index is calculated and published by the energy exchange European Energy Exchange AG (EEX), which is therefore its administrator.\n\nThe activities of administrators of such indices are governed by the EU Benchmarks Regulation (Regulation (EU) 2016/1011, BMR). The regulation provides for public notice when certain thresholds are exceeded. This is mainly relevant in connection with EEX as administrator and with financial contracts referencing Phelix-DE. The notice does not mention any new obligations for users of the index."
+        },
+        "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Meldung/2026/meldung_2026_09_25_deutscher_stromindex.html",
+        "imp": "low"
+      },
+      {
+        "d": "24.09.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "bafin.de",
+        "ti": {
+          "de": "LSI-Stresstest 2026: Banken und Sparkassen mit robustem Kapitalpolster",
+          "en": "LSI-Stresstest 2026: Banken und Sparkassen mit robustem Kapitalpolster"
+        },
+        "sl": "lsi-stresstest-2026-banken-und-sparkassen-mit-robustem-kapitalpolster",
+        "s": {
+          "de": "BaFin und Deutsche Bundesbank haben die Ergebnisse des Stresstests 2026 für weniger bedeutende Institute (LSIs) vorgestellt. Im adversen Szenario, einer sehr schweren Krise infolge verschärfter geopolitischer Spannungen, sinkt die aggregierte harte Kernkapitalquote um rund 3,8 Prozentpunkte auf 14,6 Prozent, vor allem durch Wertberichtigungen bei Adress- und Marktrisiken. Mehrere Dutzend Institute könnten ihre Kapitalanforderungen nicht mehr einhalten, allerdings weniger als im Stresstest 2024.\n\nFür LSIs ist vor allem die Änderung bei der Pillar 2 Guidance relevant: Künftig erhalten nur noch Institute eine Eigenmittelempfehlung, deren Kapitalquoten im adversen Szenario unter die Total SREP Capital Requirements plus 500 Basispunkte fallen. Damit betrifft die Empfehlung künftig etwa 40 Prozent weniger Institute. Die Aufsicht hat auffällige Institute besonders im Blick und will bei Bedarf rechtzeitig Maßnahmen ergreifen. Sie will zudem die Geschäfts- und Kapitalplanung angesichts hoher Unsicherheit kritisch überprüfen, auch weil die im Frühjahr erhobenen Plandaten die jüngsten Entwicklungen nicht vollständig abbilden.\n\nIn der parallelen Umfrage unter 1.113 Banken und Sparkassen erwarten die Institute im Aggregat einen Anstieg der Gesamtkapitalrentabilität von 0,43 Prozent (2025) auf 0,64 Prozent (2028). Die harte Kernkapitalquote soll laut Planung von 18,4 auf 19,1 Prozent im Jahr 2028 steigen, wobei jedes fünfte Institut in den nächsten drei Jahren mit einem Rückgang rechnet. Die risikogewichteten Aktiva sollen stärker wachsen als die Bilanzsummen, was auf höhere Risikonahme hindeuten, aber auch regulatorisch bedingt sein könnte.",
+          "en": "BaFin and the Deutsche Bundesbank have presented the results of the 2026 stress test for less significant institutions (LSIs). In the adverse scenario, a very severe crisis triggered by escalating geopolitical tensions, the aggregate CET1 ratio falls by around 3.8 percentage points to 14.6 percent, mainly due to credit and market risk losses from value adjustments. Several dozen institutions could no longer meet their capital requirements, although fewer than in the 2024 stress test.\n\nThe change to Pillar 2 Guidance is particularly relevant for LSIs: in future, only institutions whose capital ratios in the adverse scenario fall below the Total SREP Capital Requirements plus 500 basis points will receive such guidance. As a result, about 40 percent fewer institutions will receive it. Supervisors are paying particular attention to institutions that stand out and will take timely measures if necessary. They also intend to critically review business and capital planning given the high uncertainty, not least because the planning data collected in spring do not fully reflect recent developments.\n\nIn the parallel survey of 1,113 banks and savings banks, institutions expect the aggregate return on total capital to rise from 0.43 percent (2025) to 0.64 percent (2028). Their plans show the CET1 ratio increasing from 18.4 to 19.1 percent in 2028, although one in five institutions expects it to decline over the next three years. Risk-weighted assets are expected to grow faster than total assets, which could indicate greater risk-taking but could also result from regulatory changes."
+        },
+        "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Pressemitteilung/2026/pm_2026_09_24_lsi-stresstest.html",
+        "imp": "medium"
+      },
+      {
+        "d": "15.09.2026",
+        "t": {
+          "de": "Leitlinien",
+          "en": "Guidelines"
+        },
+        "src": "bafin.de",
+        "ti": {
+          "de": "Produktnachträge für Basisprospekte: Bafin wendet zukünftige ESMA-Leitlinien an",
+          "en": "Produktnachträge für Basisprospekte: Bafin wendet zukünftige ESMA-Leitlinien an"
+        },
+        "sl": "produktnachtraege-fuer-basisprospekte-bafin-wendet-zukuenftige-esma-leitlinien-a",
+        "s": {
+          "de": "Die BaFin wendet die künftigen ESMA-Leitlinien zu produktändernden Nachträgen zu Basisprospekten bereits jetzt an. Die Leitlinien klären, wann ein Nachtrag als Einführung einer im Basisprospekt noch nicht beschriebenen neuen Wertpapierart anzusehen ist, was grundsätzlich nicht zulässig ist. Ziel ist eine einheitliche und effiziente Aufsicht und Anwendung der Bestimmungen. Die ESMA hat den Final Report am 09.09.2026 veröffentlicht, die Leitlinien stehen in Annex III.\n\nRelevant ist dies vor allem für Emittenten von Basisprospekten, die sich bei der Erstellung von Nachträgen schon jetzt an den Leitlinien orientieren können. Mit deren Anwendung gibt die BaFin ihre bisherige Verwaltungspraxis zu produktändernden Nachträgen auf. Sie bezeichnet die vorzeitige Anwendung als Erleichterung für die Marktteilnehmer.\n\nDie BaFin wendet die Leitlinien bereits vorzeitig an. Laut Meldung gelten die Leitlinien zwei Monate nach ihrer Veröffentlichung in allen EU-Amtssprachen auf der ESMA-Website.",
+          "en": "BaFin is already applying ESMA's forthcoming guidelines on supplements to base prospectuses that change products. The guidelines clarify when a supplement is to be regarded as introducing a new type of security not yet described in the base prospectus, which is generally not permitted. The aim is consistent and efficient supervision and application of the provisions. ESMA published the Final Report on 9 September 2026, with the guidelines set out in Annex III.\n\nThis is mainly relevant for issuers of base prospectuses, who can already follow the guidelines when drafting supplements. By applying them, BaFin is abandoning its previous administrative practice on product-changing supplements. It describes the early application as a relief for market participants.\n\nBaFin is applying the guidelines ahead of schedule. According to the announcement, the guidelines apply two months after their publication in all official EU languages on the ESMA website."
+        },
+        "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Meldung/2026/meldung_2026_09_15_produktnachtraege_basisprospekte_anwendung_esma-leitlinien.html",
+        "imp": "medium"
+      },
+      {
+        "d": "04.09.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "bafin.de",
+        "ti": {
+          "de": "BaFin: Mehr Beschwerden von Versicherten – Wiens zu KI und Kundennutzen",
+          "en": "BaFin: Policyholder complaints rising – Wiens on AI and customer value"
+        },
+        "sl": "die-zahl-der-beschwerden-steigt",
+        "s": {
+          "de": "BaFin-Exekutivdirektorin Julia Wiens berichtet in einem Podcast mit dem Branchenmagazin Pfefferminzia, dass sich immer mehr Versicherte bei der BaFin beschweren. In vielen Fällen liege dies an der Dauer und Art der Bearbeitung durch die Unternehmen. Besonders betroffen sei die Kfz-Versicherung. Im Einsatz von KI sieht Wiens viele Chancen für die Branche, etwa durch effizientere und schnellere Bearbeitung und bessere Erreichbarkeit. KI könne aber auch bestehende Risiken verstärken.\n\nRelevant ist dies vor allem für Versicherer, insbesondere mit Blick auf Schadenbearbeitung bzw. Kundenservice und den Kundennutzen ihrer Produkte. Laut BaFin gibt es deutliche Fortschritte in der Wohlverhaltensaufsicht: In der Lebensversicherung wurden beispielsweise Produkte ohne angemessenen Kundennutzen vom Markt genommen, Kosten im Bestand gesenkt und Versicherte rückwirkend kompensiert. Bei fondsgebundenen Produkten gegen laufenden Beitrag haben sich die Effektivkosten im Neugeschäft signifikant verbessert.",
+          "en": "In a podcast with the industry magazine Pfefferminzia, BaFin Chief Executive Director Julia Wiens says that more and more policyholders are complaining to BaFin. In many cases, the reason is how long insurers take to handle matters and the way they handle them. Motor insurance is particularly affected. Wiens sees many opportunities for the industry in the use of AI, such as more efficient and faster processing and better accessibility. However, AI could also amplify existing risks.\n\nThis is mainly relevant for insurers, particularly regarding claims handling or customer service and the value their products offer customers. BaFin reports significant progress in conduct supervision: in life insurance, for example, products without adequate customer value were withdrawn from the market, costs for existing business were reduced and policyholders were compensated retroactively. For regular-premium unit-linked products, effective costs in new business have improved significantly."
+        },
+        "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Fachartikel/2026/fa_bj_260904_pfefferminzia_wiens.html",
+        "imp": "low"
+      },
+      {
+        "d": "01.09.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "bafin.de",
+        "ti": {
+          "de": "BaFin Kompakt August 2026: Monatsüberblick zu Meldungen und Maßnahmen",
+          "en": "BaFin Compact August 2026: Monthly Overview of News and Measures"
+        },
+        "sl": "kompakt-august-2026",
+        "s": {
+          "de": "Die BaFin bündelt in ihrer Monatsübersicht Links zu Artikeln, Reden, Meinungsbeiträgen sowie ausgewählten News und Maßnahmen. Aufgeführt sind unter anderem die Veröffentlichung der MaRisk für Kleine und Mittlere Wertpapierinstitute, ein Rundschreiben zur Verwaltungspraxis bei Unternehmensübernahmen und mehrere Bußgeldfestsetzungen. Hinzu kommen Verbraucherwarnungen und eine Meldung, wonach ein Institut eine ordnungsgemäße Geschäftsorganisation sicherstellen muss. Zu diesen Punkten nennt die Übersicht im vorliegenden Auszug keine inhaltlichen Details.\n\nNäher ausgeführt sind zwei Krypto-Beiträge. Laut einer BaFin-Erhebung aus April 2026 mit 1.000 Befragten beantworteten Kryptowerte-Besitzer 57 % der 16 Wissensfragen richtig und 31 % falsch; 54 % von ihnen nahmen fälschlich an, Bitcoin schütze vor Inflation. Zudem lief die MiCAR-Übergangsfrist am 01.07.2026 EU-weit aus: In der EU ansässige Krypto-Dienstleister ohne MiCAR-Lizenz mussten ihre Tätigkeit einstellen, Drittstaatsunternehmen dürfen ihre Dienste in der EU nicht mehr aktiv anbieten. Im Interview nennt BaFin-Expertin Ruth Burkert als Instrumente gegen Mängel bei beaufsichtigten Unternehmen etwa Bußgelder, Neugeschäftsverbote, die Abberufung von Vorständen und im Extremfall den Entzug der Zulassung.\n\nAngekündigt werden unter anderem der Praktikerdialog für WpHG-Compliance-Beauftragte am 20.11.2026 in Frankfurt am Main sowie zwei digitale Veranstaltungen: zur IT-Aufsicht im Finanzsektor am 08.12.2026 und zur Prävention von Geldwäsche und Terrorismusfinanzierung am 10.12.2026. Bei letzterer geht es unter anderem um die Vorbereitung auf das neue Aufsichtsregime durch die AMLA.",
+          "en": "BaFin's monthly overview collects links to articles, speeches, opinion pieces and selected news and measures. Items listed include the publication of MaRisk for small and medium-sized investment firms, a circular on administrative practice regarding company takeovers and several administrative fines. It also lists consumer warnings and an item stating that an institution must ensure a proper business organisation. The available excerpt gives no substantive details on these items.\n\nTwo crypto articles are set out in more detail. In a BaFin survey of 1,000 people from April 2026, crypto-asset owners answered 57% of 16 knowledge questions correctly and 31% incorrectly; 54% of them wrongly assumed that Bitcoin protects against inflation. In addition, the MiCAR transitional period expired across the EU on 1 July 2026: EU-based crypto service providers without a MiCAR licence had to cease operations, and third-country firms may no longer actively offer their services in the EU. In an interview, BaFin expert Ruth Burkert names tools for addressing shortcomings at supervised firms, such as fines, bans on new business, removal of management board members and, in extreme cases, withdrawal of authorisation.\n\nAnnounced events include the practitioners' dialogue for WpHG compliance officers on 20 November 2026 in Frankfurt am Main and two digital events: one on IT supervision in the financial sector on 8 December 2026 and one on the prevention of money laundering and terrorist financing on 10 December 2026. Topics at the latter include preparing for the new supervisory regime under AMLA."
+        },
+        "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Fachartikel/2026/fa_bj_260803_bafin_kompakt_august.html",
+        "imp": "low"
+      }
+    ],
     "solvency": [
       {
         "d": "27.11.2026",
@@ -1598,6 +1939,25 @@
           "en": "This supervisory notice from BaFin supplements the guidance on the Solvency II Review and the interpretation of relevant legal norms. It is addressed to primary and reinsurance undertakings domiciled in Germany or a third country, with the exception of funeral expense funds, pension funds, small insurance undertakings, and certain reinsurance and primary/reinsurance undertakings.\n\nThe notice clarifies the transitional arrangement for proportionality measures under § 361 para. 3 VAG n.F., which can continue to be used for four years without notification, but will expire no later than January 30, 2031. As of January 30, 2027, the combination of the internal audit function with other key functions or a management position is no longer permitted. Narrative reports such as the RSR, SFCR, and ORSA report must be submitted in machine-readable electronic form from this date, with the submission deadlines for the RSR and SFCR already extended to 18 weeks for reports due after January 29, 2027.\n\nFor small and non-complex undertakings (SNCU), the RSR frequency is generally three years but can be set differently by BaFin. All undertakings must analyze in their ORSA whether the Solvency II Review leads to significant changes in technical provisions, own funds, and the Solvency Capital Requirement (SCR), and present this in the ORSA report. Furthermore, for users of the volatility adjustment, deviations of the risk profile from the underlying assumptions must be assessed."
         },
         "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Aufsichtsmitteilung/2026/aufsichtsmitteilung_09_2026_weitere_aenderungen_aus_dem_solvencyII_review_va.html",
+        "imp": "high"
+      },
+      {
+        "d": "29.10.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "bafin.de",
+        "ti": {
+          "de": "BaFin-Interview: Solvency-II-Review, Proportionalität und Vorverfahren",
+          "en": "BaFin interview: Solvency II review, proportionality and preliminary procedure"
+        },
+        "sl": "zeitvorsprung-fuer-die-unternehmen",
+        "s": {
+          "de": "Im BaFin-Interview erläutert Ludger Hanenberg von der Versicherungsaufsicht den Solvency-II-Review zu Proportionalität, makroprudenziellen Instrumenten und Gruppenvorgaben. In Säule 1 berücksichtigt die risikofreie Zinsstrukturkurve nun zusätzliche Marktdaten, und das Zinsrisiko der Standardformel erfasst auch sehr niedrige und negative Zinsen. Die Volatilitätsanpassung wird stärker am Risikoprofil ausgerichtet und wirkt stärker, kann aber im Einzelfall überkompensieren. Die BaFin erwartet daher, dass Unternehmen ihre Wirkung im Risikomanagement beurteilen. Aus ihrer Sicht hätten die Kapitalvorgaben teils risikoorientierter und das Säule-3-Berichtswesen schlanker ausfallen können.\n\nDie Schwellenwerte für den Anwendungsbereich von Solvency II wurden angehoben. Versicherer darunter fallen ab Januar 2027 unter die schlankeren Vorgaben von Solvency I. Kleine und nicht komplexe Versicherer (SNCU) können nach Anzeige bis zu zehn Proportionalitätsmaßnahmen nutzen, Non-SNCU mit BaFin-Genehmigung bis zu sieben davon. Große Versicherer oberhalb der maßgeblichen Größenschwellen können diese in der Regel nicht nutzen. Unternehmen sollen zudem ihren tatsächlichen Kapitalbedarf kennen, auch für Risiken, die regulatorisch nicht ausreichend abgebildet sind. National will die BaFin die Versicherungsberichterstattungs-Verordnung und die Pensionsfonds-Aufsichtsverordnung auf den Prüfstand stellen.\n\nIm Vorverfahren können Anzeigen und Anträge über das Melde-Portal der BaFin eingereicht werden. Vor dem 30.01.2027 erhalten die Unternehmen eine vorläufige Einschätzung, nach Inkrafttreten der neuen Proportionalitätsregelungen automatisch den förmlichen Bescheid. Nach dem 30.01.2027 eingereichte Anzeigen und Anträge prüft die BaFin innerhalb der gesetzlichen Fristen. Für Eingänge bis zum 30.07.2027 betragen diese übergangsweise vier statt zwei Monate.",
+          "en": "In a BaFin interview, Ludger Hanenberg of its insurance supervision discusses the Solvency II review, including proportionality, macroprudential tools and group rules. Under Pillar 1, the risk-free interest rate term structure now takes additional market data into account, and standard formula interest rate risk also reflects very low and negative rates. The volatility adjustment is more closely aligned with undertakings' risk profiles and will have a stronger effect, but may overcompensate in individual cases. BaFin therefore expects undertakings to assess its effect as part of risk management. In its view, some capital rules could have been more risk-based and Pillar 3 reporting could have been streamlined further.\n\nThe thresholds for the scope of Solvency II have been raised. Insurers below them will fall under the leaner Solvency I rules from January 2027. Small and non-complex undertakings (SNCUs) can use up to ten proportionality measures after notifying BaFin, while non-SNCUs can use up to seven of them with BaFin approval. Large insurers above the relevant size thresholds will generally be unable to use them. Undertakings should also know their actual capital needs, including for risks not adequately captured by regulatory requirements. At national level, BaFin will review the Insurance Reporting Regulation (Versicherungsberichterstattungs-Verordnung) and the Pension Fund Supervision Regulation (Pensionsfonds-Aufsichtsverordnung).\n\nUnder a preliminary procedure, notifications and applications can be submitted via BaFin's reporting portal. Undertakings will receive a preliminary assessment before 30 January 2027 and will automatically receive the formal decision once the new proportionality rules have entered into force. Notifications and applications filed after 30 January 2027 will be reviewed within the statutory time limits. For submissions received by 30 July 2027, these are temporarily four months instead of two."
+        },
+        "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Fachartikel/2026/fa_261029_solvency-ii-review_interview_hanenberg.html",
         "imp": "high"
       },
       {
@@ -3998,7 +4358,15 @@
           "en": "The Single Resolution Board (SRB) has published its list of consultations and requests to the industry for 2027. This list includes expected consultations, data requests, and deliverables stemming from EU legal acts, the SRB Expectations for Banks (EfB), and the ongoing shift towards bank-led testing and resolvability assessments.\n\nFrom 2027, the SRB will introduce a simplification by transitioning from annual requests to a three-year submission cycle for bank-specific deliverables. This change applies where no material resolvability concerns exist and aims to reduce administrative burden. Additionally, the SRB has immediately discontinued the quarterly Sign-off form on MREL eligibility of reported liabilities.\n\nThese changes are intended to ease the burden on the banking sector while maintaining resolvability. Banks demonstrating consistently satisfactory resolvability performance can expect a reduction in annual requests by up to one-third. Individual requirements will be communicated to banks via priority letters."
         },
         "url": "https://www.srb.europa.eu/en/content/srb-publishes-list-consultations-and-simplifies-its-requests-industry-2027",
-        "imp": "high"
+        "imp": "high",
+        "adv": [
+          {
+            "f": "KPMG",
+            "ti": "SRB veröffentlicht Liste der Konsultationen und Anforderungen an die Bankenbranche für das Jahr 2027",
+            "url": "https://kpmg.com/de/de/themen/finance-und-risk/regulatory-update-srb-veroeffentlicht-liste-der-konsultationen-und-anforderungen-an-die-bankenbranche-fuer-das-jahr-2027.html",
+            "d": "08.10.2026"
+          }
+        ]
       },
       {
         "d": "17.09.2026",
@@ -4215,7 +4583,15 @@
         },
         "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Rundschreiben/2026/rs_16_2026_mindestanforderungen_an_das_risikomanagement_von_kavg.html",
         "imp": "high",
-        "refnum": "16/2026"
+        "refnum": "16/2026",
+        "adv": [
+          {
+            "f": "KPMG",
+            "ti": "Bafin aktualisiert MaRisk für Kapitalverwaltungsgesellschaften",
+            "url": "https://kpmg.com/de/de/themen/finance-und-risk/regulatory-update-bafin-aktualisiert-marisk-fuer-kapitalverwaltungsgesellschaften.html",
+            "d": "19.11.2026"
+          }
+        ]
       },
       {
         "d": "02.11.2026",
@@ -4364,15 +4740,7 @@
         "url": "https://www.bafin.de/SharedDocs/Downloads/DE/Konsultation/2026/dl_kon_06_2026_kamarisk_aenderungen.html",
         "imp": "high",
         "deadline": "01.07.2026",
-        "refnum": "Konsultation 06/2026",
-        "adv": [
-          {
-            "f": "KPMG",
-            "ti": "BaFin startet Konsultation zu aktualisiertem Rundschreiben \"Mindestanforderungen an das Risikomanagement von Kapitalverwaltungsgesellschaften (KAMaRisk)\"",
-            "url": "https://klardenker.kpmg.de/financialservices-hub/regulatory-update/bafin-startet-konsultation-zu-aktualisiertem-rundschreiben-mindestanforderungen-an-das-risikomanagement-von-kapitalverwaltungsgesellschaften-kamarisk-2/",
-            "d": "23.06.2026"
-          }
-        ]
+        "refnum": "Konsultation 06/2026"
       },
       {
         "d": "14.04.2026",
@@ -4526,86 +4894,6 @@
         "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32026R2632",
         "imp": "high",
         "refnum": "32026R2632"
-      },
-      {
-        "d": "25.11.2026",
-        "t": {
-          "de": "Urteil",
-          "en": "Court decision"
-        },
-        "src": "eur-lex.europa.eu",
-        "ti": {
-          "de": "Vermögenssperre: Aufnahme und Beibehaltung auf Sanktionsliste nach Art. 3 VO 269/2014 (T-475/25)",
-          "en": "General Court: Petropavlovsk v Council – Russia sanctions listing (Ukraine) (T-475/25)"
-        },
-        "sl": "eug-t-475-25-petropavlovsk-plc-v-council-of-the-european-union",
-        "s": {
-          "de": "Die Rechtssache T-475/25, Petropavlovsk plc gegen Rat der EU, betrifft die Russland-Sanktionen (Ukraine), konkret die Aufnahme und Belassung der Klägerin auf der Liste der Personen und Organisationen, deren Gelder eingefroren werden. Thematisch geht es um den Begriff der Einrichtung, die in Wirtschaftssektoren tätig ist, die der russischen Regierung eine wesentliche Einnahmequelle bieten, sowie um die Frage eines Beurteilungsfehlers. Maßgeblich sind Art. 2 Abs. 1 Buchst. g des Beschlusses 2014/145/GASP und Art. 3 Abs. 1 Buchst. g der Verordnung (EU) Nr. 269/2014.\n\nRelevant ist das Verfahren vor allem für die Auslegung dieses Listungskriteriums im Rahmen der Finanzsanktionen. Die vorliegenden Angaben aus Titel und Teaser lassen nicht erkennen, wie das EuG entschieden hat. Ob sich Änderungen am Listeneintrag ergeben, lässt sich daraus daher nicht ableiten.",
-          "en": "Case T-475/25, Petropavlovsk plc v Council of the EU, concerns the restrictive measures relating to actions against Ukraine, specifically the inclusion and maintenance of the applicant on the list of persons and entities subject to an asset freeze. It addresses the concept of an entity involved in economic sectors providing a substantial source of revenue to the Russian Government, as well as the question of an error of assessment. The relevant provisions are Article 2(1)(g) of Decision 2014/145/CFSP and Article 3(1)(g) of Regulation (EU) No 269/2014.\n\nThe case is relevant mainly for the interpretation of this listing criterion under the financial sanctions regime. The available title and teaser do not indicate how the General Court ruled. It therefore cannot be determined from them whether the listing is affected."
-        },
-        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62025TJ0475",
-        "imp": "medium",
-        "refnum": "T-475/25"
-      },
-      {
-        "d": "12.11.2026",
-        "t": {
-          "de": "Urteil",
-          "en": "Court decision"
-        },
-        "src": "eur-lex.europa.eu",
-        "ti": {
-          "de": "Rechtmäßigkeit restriktiver Maßnahmen gegen eine Einzelperson (C-897/24 P)",
-          "en": "CJEU, C-897/24 P: Council of the EU v Plahotniuc"
-        },
-        "sl": "eugh-c-897-24-rat-der-europaeischen-union-gegen-vladimir-gheorghe-plahotniuc",
-        "s": {
-          "de": "Der EuGH führt die Entscheidung in der Rechtssache C-897/24 P zwischen dem Rat der Europäischen Union und Vladimir Gheorghe Plahotniuc. Das Kürzel „P“ kennzeichnet ein Rechtsmittelverfahren. Die vorliegenden Angaben enthalten weder den Streitgegenstand noch den Ausgang oder die Begründung. Ob die Entscheidung für Finanzunternehmen relevant ist, lässt sich daher nur anhand des Originaldokuments beurteilen.",
-          "en": "The Court of Justice lists a decision in Case C-897/24 P between the Council of the European Union and Vladimir Gheorghe Plahotniuc. The suffix \"P\" denotes appeal proceedings. The available information does not state the subject matter, outcome or reasoning. Its relevance for financial firms can therefore only be assessed using the original document."
-        },
-        "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:62024CJ0897",
-        "imp": "medium",
-        "refnum": "C-897/24"
-      },
-      {
-        "d": "11.11.2026",
-        "t": {
-          "de": "Urteil",
-          "en": "Court decision"
-        },
-        "src": "eur-lex.europa.eu",
-        "ti": {
-          "de": "Rechtmäßigkeit restriktiver Maßnahmen gegen A. D. Pumpyanskiy (T-583/25)",
-          "en": "EuG, T-583/25: Alexander Dmitrievich Pumpyanskiy gegen Rat der Europäischen Union."
-        },
-        "sl": "eug-t-583-25-alexander-dmitrievich-pumpyanskiy-gegen-rat-der-europaeischen-union",
-        "s": {
-          "de": "In der Rechtssache T-583/25, Alexander Dmitrievich Pumpyanskiy gegen den Rat der Europäischen Union, liegt eine Gerichtsentscheidung des EuG vor. Die vorliegenden Angaben nennen weder den Streitgegenstand noch den Ausgang des Verfahrens oder die Entscheidungsgründe. Ob die Entscheidung für Finanzunternehmen praktisch relevant ist, lässt sich auf dieser Grundlage nicht beurteilen.",
-          "en": "The General Court has a court decision in Case T-583/25, Alexander Dmitrievich Pumpyanskiy v Council of the European Union. The available information does not state the subject matter, the outcome or the grounds of the decision. On this basis, it is not possible to assess whether the decision has practical relevance for financial firms."
-        },
-        "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:62025TJ0583",
-        "imp": "medium",
-        "refnum": "T-583/25"
-      },
-      {
-        "d": "04.11.2026",
-        "t": {
-          "de": "Urteil",
-          "en": "Court decision"
-        },
-        "src": "eur-lex.europa.eu",
-        "ti": {
-          "de": "Sanktionsmaßnahmen gegen russische Schiffsklassifikationsgesellschaft (T-535/24)",
-          "en": "EuG, T-535/24: Russian Maritime Register of Shipping gegen Rat der Europäischen Union."
-        },
-        "sl": "eug-t-535-24-russian-maritime-register-of-shipping-gegen-rat-der-europaeischen-u",
-        "s": {
-          "de": "Es handelt sich um eine Gerichtsentscheidung des EuG in der Rechtssache T-535/24, Russian Maritime Register of Shipping gegen den Rat der Europäischen Union. Die vorliegenden Angaben enthalten weder den Streitgegenstand noch den Ausgang des Verfahrens oder die Gründe. Ob und für welche Unternehmen die Entscheidung relevant ist, lässt sich daher anhand dieser Angaben nicht beurteilen.",
-          "en": "This is a court decision of the General Court in Case T-535/24, Russian Maritime Register of Shipping v Council of the European Union. The available information does not state the subject matter, the outcome of the proceedings or the reasoning. It therefore does not allow an assessment of whether, or for which companies, the decision is relevant."
-        },
-        "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:62024TJ0535",
-        "imp": "low",
-        "refnum": "T-535/24"
       },
       {
         "d": "09.10.2026",
@@ -4975,15 +5263,7 @@
           "en": "BaFin is consulting on the draft of its circular “Minimum Requirements for Risk Management of Investment Firms” (WpI MaRisk). This circular is intended to provide the framework for the business organization and risk management of investment firms, based on Chapter 5, Section 1 of the German Investment Firms Act (WpIG).\n\nThe circular sets out requirements for strategies, procedures, corporate governance, risk-bearing capacity, internal control mechanisms, governance arrangements, and organizational structures. It is modular in structure, with a general section on risk management and business organization, and a special section on internal control mechanisms, the management of material risks (ongoing operations, other risks, liquidity risks, disorderly resolution), and risk reporting.\n\nThe WpI MaRisk apply to medium and small investment firms as defined in Section 2 (16) and (17) WpIG, including their foreign branches. They take into account the heterogeneous structure of the institutions and the diversity of services through numerous opening clauses that allow for simplified implementation depending on complexity and risk situation. BaFin expects an ongoing dialogue with practitioners and a continuous development of this circular. The consultation period runs until August 6, 2025."
         },
         "url": "https://www.bafin.de/SharedDocs/Downloads/DE/Konsultation/2025/dl_kon_15_2025_Rundschreiben_MaRisk.html",
-        "imp": "medium",
-        "adv": [
-          {
-            "f": "KPMG",
-            "ti": "BaFin startet Konsultation zu dem Entwurf ihres neuen Rundschreibens \"Mindestanforderungen an das Risikomanagement von Wertpapierinstituten“ (WpI MaRisk)\"",
-            "url": "https://klardenker.kpmg.de/financialservices-hub/regulatory-update/bafin-startet-konsultation-zu-dem-entwurf-ihres-neuen-rundschreibens-mindestanforderungen-an-das-risikomanagement-von-wertpapierinstituten-wpi-marisk/",
-            "d": "11.08.2025"
-          }
-        ]
+        "imp": "medium"
       }
     ],
     "mica": [
@@ -5204,15 +5484,7 @@
           "en": "The European Commission has launched a consultation on the functioning of the Markets in Crypto-Assets Regulation (MiCA). The aim is to gather feedback from stakeholders and the public to assess whether the current framework remains fit for purpose given the evolving crypto markets and global regulatory landscape.\n\nImplemented in 2024, MiCA established a harmonized EU framework for crypto-assets and related services, covering asset-referenced tokens and e-money tokens (stablecoins), their issuers, and service providers. The consultation targets digital asset issuers and service providers, financial institutions, technology providers, academia, think tanks, industry bodies, consumer organizations, and EU public authorities.\n\nThe consultation is open until August 31. The feedback gathered will inform the Commission's future policy work on digital assets."
         },
         "url": "https://finance.ec.europa.eu/news/commission-seeks-feedback-functioning-eu-crypto-assets-rules-2026-05-20_en",
-        "imp": "medium",
-        "adv": [
-          {
-            "f": "KPMG",
-            "ti": "Zwei Konsultationen zur Überprüfung der MiCAR gestartet",
-            "url": "https://klardenker.kpmg.de/financialservices-hub/regulatory-update/zwei-konsultationen-zur-ueberpruefung-der-micar-gestartet-2/",
-            "d": "21.05.2026"
-          }
-        ]
+        "imp": "medium"
       },
       {
         "d": "29.09.2025",
@@ -5251,15 +5523,7 @@
           "en": "BaFin has published guidance on crypto-asset services under the Markets in Crypto-Assets Regulation (MiCAR), which will be applicable from 30 December 2024. The guidance explains the licensable services related to asset-referenced tokens, e-money tokens, and other crypto-assets such as Bitcoin and Ether tokens.\n\nThe document details the definitions and distinctions of individual MiCAR services, including the custody and administration of crypto-assets for clients, the operation of a trading platform, the exchange of crypto-assets for fiat currency or other crypto-assets, and the execution of orders for crypto-assets on behalf of clients. BaFin draws comparisons to existing regulations in the German Banking Act (KWG) and MiFID II to facilitate interpretation. It clarifies that the custody and administration of own crypto-assets are not covered and that the definition for the exchange of crypto-assets for other crypto-assets contains a translation error in the German MiCAR version.\n\nThis guidance is relevant for all companies that provide or plan to offer crypto-asset services within the scope of MiCAR. It serves as an important guide for applying for relevant licenses and complying with the new regulatory requirements. KPMG highlights the publication in a specialized article."
         },
         "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Merkblatt/mb_250103_Kryptowerte_Dienstl.html",
-        "imp": "medium",
-        "adv": [
-          {
-            "f": "KPMG",
-            "ti": "BaFin-Merkblatt \"Kryptowerte-Dienstleistungen nach MiCAR\" veröffentlicht",
-            "url": "https://klardenker.kpmg.de/financialservices-hub/regulatory-update/bafin-merkblatt-kryptowerte-dienstleistungen-nach-micar-veroeffentlicht/",
-            "d": "10.01.2025"
-          }
-        ]
+        "imp": "medium"
       },
       {
         "d": "03.01.2025",
@@ -6238,6 +6502,65 @@
         "imp": "medium"
       },
       {
+        "d": "14.09.2026",
+        "t": {
+          "de": "Rundschreiben",
+          "en": "Circular"
+        },
+        "src": "bafin.de",
+        "ti": {
+          "de": "KWG und PfandBG: Bafin veröffentlicht Rundschreiben zu wichtigen Funktionsträgern",
+          "en": "KWG und PfandBG: Bafin veröffentlicht Rundschreiben zu wichtigen Funktionsträgern"
+        },
+        "sl": "kwg-und-pfandbg-bafin-veroeffentlicht-rundschreiben-zu-wichtigen-funktionstraege",
+        "s": {
+          "de": "Die BaFin hat zwei Rundschreiben veröffentlicht, die ihre Verwaltungspraxis bezüglich wichtiger Funktionsträger nach dem Kreditwesengesetz (KWG) und dem Pfandbriefgesetz (PfandBG) konkretisieren. Es handelt sich um das Rundschreiben 10/2026 (BA) zur Bestellung von Verwaltern des Refinanzierungsregisters gemäß §§ 22e ff. KWG und das Rundschreiben 11/2026 (BA) zur Bestellung von Treuhändern bei einer Pfandbriefbank gemäß §§ 7 ff. PfandBG.\n\nDie Rundschreiben legen die Erwartungen der BaFin an die Unabhängigkeit, Zuverlässigkeit und Expertise dieser Funktionsträger sowie deren Stellvertreter fest. Institute müssen der BaFin entsprechende Nachweise vorlegen. Das Rundschreiben zu den Treuhändern ersetzt die bisherigen FAQs zu diesem Thema.\n\nDie BaFin unterstützt die Institute bei der Zusammenstellung der erforderlichen Unterlagen wie Lebenslauf, Führungszeugnis und Unabhängigkeitserklärung. Zudem informieren die Rundschreiben über die Verwaltungsverfahren, die Vergütung der Funktionsträger und die anfallenden Gebühren für die Bestellung.",
+          "en": "The BaFin has published two circulars specifying its administrative practice regarding key function holders under the German Banking Act (KWG) and the Pfandbrief Act (PfandBG). These are Circular 10/2026 (BA) on the appointment of administrators of the refinancing register according to §§ 22e et seq. KWG and Circular 11/2026 (BA) on the appointment of trustees at a Pfandbrief bank according to §§ 7 et seq. PfandBG.\n\nThe circulars outline BaFin's expectations regarding the independence, reliability, and expertise of these function holders and their deputies. Institutions must provide BaFin with corresponding evidence. The circular concerning trustees replaces the previous FAQs on this topic.\n\nBaFin assists institutions in compiling the necessary documents, such as CVs, certificates of good conduct, and declarations of independence. Furthermore, the circulars provide information on administrative procedures, remuneration of function holders, and the fees incurred for their appointment."
+        },
+        "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Meldung/2026/meldung_2026_09_14_kwg_pfandbg_rundschreiben_zu_wichtigen_funktionstraegern.html",
+        "imp": "high"
+      },
+      {
+        "d": "14.09.2026",
+        "t": {
+          "de": "Rundschreiben",
+          "en": "Circular"
+        },
+        "src": "bafin.de",
+        "ti": {
+          "de": "BaFin-Rundschreiben zur Bestellung von Verwaltern des Refinanzierungsregisters (10/2026)",
+          "en": "BaFin Circular on the Appointment of Refinancing Register Administrators (10/2026)"
+        },
+        "sl": "rundschreiben-10-2026-ba-bestellung-von-verwaltern-des-refinanzierungsregisters",
+        "s": {
+          "de": "Dieses Rundschreiben der BaFin konkretisiert die Anforderungen an Verwalter von Refinanzierungsregistern gemäß §§ 22e ff. KWG und bietet praktische Hilfestellungen für die Zusammenstellung der erforderlichen Unterlagen. Es definiert die Kriterien für die Bestellung und Verlängerung der Bestellung dieser Verwalter, insbesondere hinsichtlich ihrer Unabhängigkeit, Zuverlässigkeit und Sachkunde.\n\nDas Rundschreiben richtet sich an Unternehmen, die ein Refinanzierungsregister führen möchten, sowie an Bewerber für das Amt des Verwalters. Es legt dar, dass Verwalter natürliche Personen sein müssen, die unabhängig vom registerführenden Unternehmen agieren, zuverlässig sind und über spezifische Kenntnisse im Bereich KWG, RefiRegV, BGB und InsO verfügen. Die BaFin ist für die Bestellung zuständig, die auf Vorschlag des registerführenden Unternehmens erfolgt.\n\nDas Rundschreiben ist ab dem 14.09.2026 gültig. Es enthält detaillierte Vorgaben zu den einzureichenden Unterlagen, wie Lebenslauf, Straffreiheitserklärung, Führungszeugnis und Unabhängigkeitserklärung, sowie Hinweise zur Vergütung und Gebührenpflichtigkeit der Bestellung.",
+          "en": "This BaFin circular specifies the requirements for administrators of refinancing registers in accordance with §§ 22e et seq. KWG and provides practical guidance for compiling the necessary documentation. It defines the criteria for the appointment and reappointment of these administrators, particularly regarding their independence, reliability, and expertise.\n\nThe circular is addressed to companies wishing to maintain a refinancing register and to applicants for the position of administrator. It stipulates that administrators must be natural persons who act independently of the register-keeping company, are reliable, and possess specific knowledge in the areas of KWG, RefiRegV, BGB, and InsO. BaFin is responsible for the appointment, which is made upon the proposal of the register-keeping company.\n\nThe circular is valid from September 14, 2026. It contains detailed requirements for the documents to be submitted, such as curriculum vitae, declaration of no criminal record, certificate of good conduct, and declaration of independence, as well as information on remuneration and the obligation to pay fees for the appointment."
+        },
+        "url": "https://www.bafin.de/SharedDocs/Downloads/DE/Rundschreiben/dl_rs_10_2026_bestellung_verw_refireg_ba.html",
+        "imp": "high",
+        "refnum": "10/2026"
+      },
+      {
+        "d": "14.09.2026",
+        "t": {
+          "de": "Rundschreiben",
+          "en": "Circular"
+        },
+        "src": "bafin.de",
+        "ti": {
+          "de": "BaFin-Rundschreiben zu Verwaltern des Refinanzierungsregisters (10/2026)",
+          "en": "BaFin Circular on Administrators of Refinancing Registers (10/2026)"
+        },
+        "sl": "rundschreiben-10-2026-ba",
+        "s": {
+          "de": "Das Rundschreiben 10/2026 (BA) der BaFin konkretisiert die Anforderungen an Verwalter von Refinanzierungsregistern gemäß §§ 22e ff. KWG und bietet praktische Hilfestellungen für die Zusammenstellung der erforderlichen Unterlagen.\n\nEs richtet sich an Unternehmen, die ein Refinanzierungsregister führen möchten, sowie an Bewerber für das Amt des Verwalters. Die BaFin legt dar, dass Verwalter unabhängig, zuverlässig und sachkundig sein müssen und das 75. Lebensjahr noch nicht vollendet haben dürfen. Insbesondere wird auf die Unabhängigkeit vom registerführenden Unternehmen, die Zuverlässigkeit hinsichtlich straf- und ordnungswidrigkeitenrechtlicher Aspekte sowie die erforderliche Sachkunde in Bezug auf KWG, RefiRegV, BGB und InsO eingegangen.\n\nDie Bestellung erfolgt durch die BaFin auf Vorschlag des registerführenden Unternehmens, in der Regel für fünf Jahre oder bis zur Vollendung des 75. Lebensjahres des Verwalters. Das Rundschreiben ist seit dem 14.09.2026 in Kraft und listet detailliert die einzureichenden Unterlagen auf, darunter Lebenslauf, Straffreiheitserklärung, Führungszeugnis und Auszug aus dem Gewerbezentralregister.",
+          "en": "BaFin Circular 10/2026 (BA) specifies the requirements for administrators of refinancing registers in accordance with §§ 22e et seq. KWG and provides practical guidance for compiling the necessary documentation.\n\nIt is addressed to companies wishing to maintain a refinancing register and to applicants for the administrator position. BaFin states that administrators must be independent, reliable, and competent, and must not have reached the age of 75. Special emphasis is placed on independence from the register-keeping company, reliability regarding criminal and administrative offenses, and the required expertise concerning KWG, RefiRegV, BGB, and InsO.\n\nThe appointment is made by BaFin upon proposal by the register-keeping company, typically for five years or until the administrator reaches the age of 75. The circular has been in effect since September 14, 2026, and details the documents to be submitted, including a CV, declaration of no criminal record, certificate of good conduct, and an extract from the central trade register."
+        },
+        "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Rundschreiben/2026/rs_10_2026_bestellung_verwalter_refinanzierungsreg_ba.html",
+        "imp": "high",
+        "refnum": "10/2026"
+      },
+      {
         "d": "11.09.2026",
         "t": {
           "de": "Durchführungs-VO",
@@ -6350,15 +6673,7 @@
           "en": "The Banking Directive Implementation and Bureaucracy Reduction Act (BRUBEG) transposes EU Directive 2024/1619 into German law. This directive amends Directive 2013/36/EU (CRD V) and addresses supervisory powers, sanctions, third-country branches, and the consideration of environmental, social, and governance (ESG) risks.\n\nThe act is relevant for credit institutions as it introduces new requirements for supervision and reporting. At the same time, it aims to reduce bureaucracy. The implementation of ESG risk considerations is a crucial aspect that will require financial institutions to make corresponding adjustments to their risk management systems.\n\nThe act was enacted on March 25, 2026, and published in the Federal Law Gazette on March 30, 2026."
         },
         "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/81",
-        "imp": "high",
-        "adv": [
-          {
-            "f": "KPMG",
-            "ti": "Bankenrichtlinienumsetzungs- und Bürokratieentlastungsgesetz (BRUBEG) im BGBl. veröffentlicht",
-            "url": "https://klardenker.kpmg.de/financialservices-hub/regulatory-update/bankenrichtlinienumsetzungs-und-buerokratieentlastungsgesetz-brubeg-im-bgbl-veroeffentlicht/",
-            "d": "31.03.2026"
-          }
-        ]
+        "imp": "high"
       },
       {
         "d": "25.02.2026",
@@ -6583,48 +6898,6 @@
         "refnum": "Aufsichtsmitteilung 01/2022"
       }
     ],
-    "sonstige": [
-      {
-        "d": "19.11.2026",
-        "t": {
-          "de": "Urteil",
-          "en": "Court decision"
-        },
-        "src": "eur-lex.europa.eu",
-        "ti": {
-          "de": "Herabsetzung der Regressforderung eines Kfz-Versicherers gegen Fahrer unter Drogeneinfluss (C-29/25)",
-          "en": "CJEU lacks jurisdiction: motor insurer's recourse after drug-impaired driving (C-29/25)"
-        },
-        "sl": "eugh-c-29-25-kooperativa-poistovna-a-s-vienna-insurance-group-gegen-o-a",
-        "s": {
-          "de": "Das Vorabentscheidungsersuchen des Krajský súd v Prešove betrifft die obligatorische Kraftfahrzeug-Haftpflichtversicherung und die Richtlinie 2009/103/EG. Im Ausgangsfall geht es um die Regressklage eines Versicherers gegen den Versicherungsnehmer, der unter dem Einfluss eines Betäubungsmittels gefahren war und einen Verkehrsunfall verursacht hatte. Nach nationaler Regelung und Rechtsprechung darf das Gericht den vom Versicherer geforderten Betrag nicht herabsetzen. Als unionsrechtliche Bezugspunkte nennt der Teaser zudem Art. 17 und 47 der Charta der Grundrechte der Europäischen Union sowie den Äquivalenzgrundsatz.\n\nDer Teaser weist als Ergebnis die Unzuständigkeit des Gerichtshofs aus. Eine inhaltliche Vorgabe des EuGH dazu, ob ein solcher Regressbetrag gerichtlich herabgesetzt werden können muss, lässt sich daraus nicht ableiten. Thematisch relevant ist die Rechtssache vor allem für Kfz-Haftpflichtversicherer im Zusammenhang mit Regressforderungen gegen Versicherungsnehmer. Die Gründe für die Unzuständigkeit werden im vorliegenden Text nicht erläutert.",
-          "en": "The request for a preliminary ruling from the Krajský súd v Prešove concerns compulsory motor vehicle liability insurance and Directive 2009/103/EC. The main proceedings involve an insurer's recourse action against a policyholder who caused a road accident while driving under the influence of a narcotic drug. Under national legislation and case law, the court may not reduce the amount claimed by the insurer. The teaser also cites Articles 17 and 47 of the Charter of Fundamental Rights of the European Union and the principle of equivalence.\n\nThe outcome stated in the teaser is that the Court of Justice lacks jurisdiction. It therefore provides no basis for concluding that the CJEU requires courts to be able to reduce such a recourse amount, or that it does not. In terms of subject matter, the case is mainly relevant to motor liability insurers in connection with recourse claims against policyholders. The text provided does not explain why the Court lacks jurisdiction."
-        },
-        "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:62025CJ0029",
-        "imp": "low",
-        "refnum": "C-29/25"
-      },
-      {
-        "d": "05.11.2026",
-        "t": {
-          "de": "Urteil",
-          "en": "Court decision"
-        },
-        "src": "eur-lex.europa.eu",
-        "ti": {
-          "de": "Pflicht zur Kontoinformation bei europäischem Kontenpfändungsbeschluss (C-716/24)",
-          "en": "CJEU: Account preservation – third-country insolvency and account information (C-716/24)"
-        },
-        "sl": "eugh-c-716-24-vorlage-zur-vorabentscheidung-justizielle-zusammenarbeit-in-zivils",
-        "s": {
-          "de": "Der EuGH (Vierte Kammer) hat am 05.11.2026 in der Rechtssache C-716/24 über ein Vorabentscheidungsersuchen des OLG Frankfurt am Main zur Verordnung (EU) Nr. 655/2014 (Europäischer Beschluss zur vorläufigen Kontenpfändung) geurteilt. Es geht zum einen um den Ausschluss nach Art. 2 Abs. 2 Buchst. c für Forderungen gegen Schuldner in Insolvenz- oder ähnlichen Verfahren, hier mit Blick auf ein in einem Drittstaat eröffnetes Insolvenzverfahren. Zum anderen geht es darum, wie Gläubiger einen Antrag auf Einholung von Kontoinformationen nach Art. 14 begründen müssen und welche Gesichtspunkte dabei relevant sind, auch im Hinblick auf starke wirtschaftliche Verbindungen des Schuldners zum betreffenden Mitgliedstaat. Der vorliegende Auszug enthält die Antworten des Gerichtshofs nicht.\n\nIm Ausgangsfall will eine in Deutschland wohnende Gläubigerin Verluste aus Online-Glücksspielen vollstrecken, zu deren Erstattung die DX NV, eine Gesellschaft nach dem Recht von Curaçao, verurteilt wurde. Sie beantragt Informationen über vermutete Konten der Gesellschaft in Zypern und deren vorläufige Pfändung. Das Urteil betrifft ein Instrument, mit dem Gelder auf in Mitgliedstaaten geführten Bankkonten gesichert werden können, und ist damit vor allem für kontoführende Institute sowie für Unternehmen von Interesse, die Forderungen grenzüberschreitend durchsetzen.",
-          "en": "On 05.11.2026, the CJEU (Fourth Chamber) ruled in Case C-716/24 on a request for a preliminary ruling from the Higher Regional Court of Frankfurt am Main concerning Regulation (EU) No 655/2014 (European Account Preservation Order). One issue is the exclusion under Art. 2(2)(c) of claims against debtors subject to insolvency or similar proceedings, here with regard to insolvency proceedings opened in a third country. The other is how creditors must substantiate a request for account information under Art. 14 and which factors are relevant, including with regard to strong economic links between the debtor and the Member State concerned. The available excerpt does not contain the Court's answers.\n\nIn the main proceedings, a creditor resident in Germany seeks to enforce a decision ordering DX NV, a company incorporated under the law of Curaçao, to reimburse losses from online gambling. She requests information on accounts the company is presumed to hold in Cyprus and a preservation order covering them. The judgment concerns an instrument for preserving funds in bank accounts held in Member States. It is therefore mainly of interest to account-holding institutions and to companies enforcing claims across borders."
-        },
-        "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:62024CJ0716",
-        "imp": "medium",
-        "refnum": "C-716/24"
-      }
-    ],
     "consumer": [
       {
         "d": "19.11.2026",
@@ -6760,15 +7033,7 @@
           "en": "This law transposes Directive (EU) 2023/2225 on consumer credit agreements into German law. It was published in the Federal Law Gazette (BGBl. I No. 139) on 18.05.2026 and came into force on 12.05.2026.\n\nThe regulations affect various areas, including the Civil Code, the law of obligations, data protection, the Industrial Code, and supervisory regulations. Financial institutions offering consumer credit agreements are directly affected by the changes and must adapt their processes and contracts accordingly.\n\nThe Federal Ministry of Justice and Consumer Protection was responsible for drafting this law."
         },
         "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/139",
-        "imp": "high",
-        "adv": [
-          {
-            "f": "KPMG",
-            "ti": "Gesetz zur Umsetzung der Verbraucherkreditverträge-Richtlinie im BGBl. veröffentlicht",
-            "url": "https://klardenker.kpmg.de/financialservices-hub/regulatory-update/gesetz-zur-umsetzung-der-verbraucherkreditvertraege-richtlinie-im-bgbl-veroeffentlicht/",
-            "d": "18.05.2026"
-          }
-        ]
+        "imp": "high"
       },
       {
         "d": "23.04.2026",
@@ -8152,7 +8417,15 @@
           "en": "The EBA has published its revised Guidelines on internal governance under the Capital Requirements Directive (CRD). This revision reflects the changes introduced by CRD VI, which include a mapping of duties and responsibilities for members of the management body and key function holders, as well as a dedicated governance framework for third-country branches.\n\nThe Guidelines provide further clarity on internal governance arrangements, including the responsibilities of the management body, organisational structures, the management of conflicts of interest (including in relation to the combination of Chair and executive functions), and key aspects of internal control frameworks. They introduce a more proportionate and risk-based approach to governance requirements, ensuring that expectations remain aligned with institutions' size, nature, and complexity. The changes aim to reduce unnecessary operational and compliance burdens while safeguarding sound governance across the EU banking sector.\n\nCompared to the consultation paper, key changes in the final Guidelines include a reduced level of detail for the mapping of duties and individual statements, greater proportionality in provisions applicable to third-country branches, clearer and simpler provisions on conflicts of interest, and reduced granularity in requirements related to monitoring diversity and inclusion."
         },
         "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-publishes-revised-guidelines-internal-governance-delivering-greater-proportionality-and",
-        "imp": "high"
+        "imp": "high",
+        "adv": [
+          {
+            "f": "KPMG",
+            "ti": "EBA veröffentlicht überarbeitete Leitlinien zur internen Governance",
+            "url": "https://kpmg.com/de/de/themen/finance-und-risk/regulatory-update-eba-veroeffentlicht-ueberarbeitete-leitlinien-zur-internen-governance.html",
+            "d": "05.11.2026"
+          }
+        ]
       }
     ],
     "chbankrs": [
@@ -8586,12 +8859,6 @@
         "deadline": "12.08.2026",
         "adv": [
           {
-            "f": "KPMG",
-            "ti": "ESAs konsultieren Änderungsvorschläge zur Taxonomie-Verordnung",
-            "url": "https://klardenker.kpmg.de/financialservices-hub/regulatory-update/esas-konsultieren-aenderungsvorschlaege-zur-taxonomie-verordnung/",
-            "d": "07.07.2026"
-          },
-          {
             "f": "PwC",
             "ti": "Accounting and Reporting Blog: Konsultationen zur Vereinfachung der EU-Taxonomie",
             "url": "https://blogs.pwc.de/de/accounting-and-reporting/article/255637/konsultationen-zur-vereinfachung-der-eu-taxonomie/",
@@ -8616,15 +8883,7 @@
           "en": "EIOPA is consulting on proposed enhancements to insurance corporate disclosures under the EU Taxonomy framework. The aim is to increase transparency, simplify reporting, and better align requirements with other sustainable finance frameworks and those applicable to other financial institutions.\n\nKey amendments include revising the 'underwriting KPI' for (re)insurers by narrowing the denominator to Taxonomy-eligible lines of business and renaming it to 'Adaptation Underwriting KPI'. Furthermore, the introduction of a new 'Green Insured Activities KPI' is proposed to measure the ratio of Taxonomy-aligned insured activities. This KPI would cover all policies sold to companies reporting under the Taxonomy Regulation, as well as retail insurance policies for housing and transport.\n\nThe consultation period ends on 12 August 2026, with a public hearing scheduled for 16 July. These proposals are in response to a European Commission request to the ESAs for technical advice on simplifying and improving the Disclosures Delegated Act under the Taxonomy Regulation."
         },
         "url": "https://www.eiopa.europa.eu/eiopa-consults-enhancements-insurance-corporate-disclosures-under-eu-taxonomy-environmentally-2026-07-01_en",
-        "imp": "medium",
-        "adv": [
-          {
-            "f": "KPMG",
-            "ti": "ESAs konsultieren Änderungsvorschläge zur Taxonomie-Verordnung",
-            "url": "https://klardenker.kpmg.de/financialservices-hub/regulatory-update/esas-konsultieren-aenderungsvorschlaege-zur-taxonomie-verordnung/",
-            "d": "07.07.2026"
-          }
-        ]
+        "imp": "medium"
       },
       {
         "d": "24.06.2026",
@@ -8665,12 +8924,6 @@
         "url": "https://finance.ec.europa.eu/news/commission-seeks-feedback-revision-criteria-sustainable-economic-activities-2026-03-17_en",
         "imp": "medium",
         "adv": [
-          {
-            "f": "KPMG",
-            "ti": "EU-Kommission veröffentlicht Entwürfe zu Anpassungen an den technischen Bewertungskriterien für die EU-Taxonomie-Verordnung",
-            "url": "https://klardenker.kpmg.de/financialservices-hub/regulatory-update/eu-kommission-veroeffentlicht-entwuerfe-zu-anpassungen-an-den-technischen-bewertungskriterien-fuer-die-eu-taxonomie-verordnung/",
-            "d": "23.03.2026"
-          },
           {
             "f": "PwC",
             "ti": "Accounting and Reporting Blog: EU-Taxonomie: Öffentliches Feedback zur Anpassung des Klima- und Umweltrechtsakts",
@@ -9560,15 +9813,7 @@
           "en": "BaFin clarifies its expectations for Account Servicing Payment Service Providers (ASPSPs) and Payment Initiation Service Providers/Account Information Service Providers (PISPs/AISPs) regarding PSD2 account access interfaces. This concerns the publication of statistics, 'screen scraping' of redirection pages, and the reporting of interface problems.\n\nSpecifically, ASPSPs are expected to publish statistics on the availability and performance of their dedicated interfaces for at least the last four quarters. Furthermore, BaFin clarifies that 'screen scraping' or 're-engineering' of redirection pages by PISPs/AISPs is not permissible if the ASPSP has chosen a redirection or decoupled approach and it is free of obstacles. Any blocking of such access by ASPSPs is not objectionable from a supervisory perspective.\n\nASPSPs must report failures of their dedicated interfaces to BaFin without delay, unless it is a mere one-off disruption. PISPs/AISPs must also report disruptions and the use of customer interfaces as a fallback solution to BaFin immediately via email, specifying the date, duration, and affected services."
         },
         "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Aufsichtsmitteilung/2024/Aufsichtsmitteilung_zu_PSD2_Kontozugangsschnittstellen.html",
-        "imp": "medium",
-        "adv": [
-          {
-            "f": "KPMG",
-            "ti": "BaFin verdeutlicht Erwartungshaltung zu PSD2-Kontozugangsschnittstellen",
-            "url": "https://klardenker.kpmg.de/financialservices-hub/regulatory-update/bafin-verdeutlicht-erwartungshaltung-zu-psd2-kontozugangsschnittstellen/",
-            "d": "15.10.2024"
-          }
-        ]
+        "imp": "medium"
       },
       {
         "d": "04.02.2015",
@@ -9769,12 +10014,6 @@
         "imp": "medium",
         "adv": [
           {
-            "f": "KPMG",
-            "ti": "EU-Kommission veröffentlicht Delegierte Verordnung zur Übernahme der überarbeiteten ESRS in geltendes Recht und Delegierte Verordnung zu den Standards für die freiwillige Nachhaltigkeitsberichterstattung",
-            "url": "https://klardenker.kpmg.de/financialservices-hub/regulatory-update/eu-kommission-veroeffentlicht-delegierte-verordnung-zur-uebernahme-der-ueberarbeiteten-esrs-in-geltendes-recht-und-delegierte-verordnung-zu-den-standards-fuer-die-freiwillige-nachhaltigkeitsberichters/",
-            "d": "07.07.2026"
-          },
-          {
             "f": "PwC",
             "ti": "Accounting and Reporting Blog: Europäische Kommission verabschiedet überarbeitete ESRS und VS",
             "url": "https://blogs.pwc.de/de/accounting-and-reporting/article/255687/europaeische-kommission-verabschiedet-ueberarbeitete-esrs-und-vs/",
@@ -9802,12 +10041,6 @@
         "imp": "high",
         "adv": [
           {
-            "f": "KPMG",
-            "ti": "EU-Kommission veröffentlicht Entwurf der Delegierten VO zur Übernahme der überarbeiteten ESRS in geltendes Recht und Entwurf der Delegierten VO zu den Standards für die freiwillige Nachhaltigkeitsberichterstattung",
-            "url": "https://klardenker.kpmg.de/financialservices-hub/regulatory-update/eu-kommission-veroeffentlicht-entwurf-der-delegierten-vo-zur-uebernahme-der-ueberarbeiteten-esrs-in-geltendes-recht-und-entwurf-der-delegierten-vo-zu-den-standards-fuer-die-freiwillige-nachhaltigkeits/",
-            "d": "07.05.2026"
-          },
-          {
             "f": "PwC",
             "ti": "Accounting and Reporting Blog: Überarbeitete ESRS: Europäische Kommission legt Entwürfe vor und startet den öffentlichen Feedbackprozess",
             "url": "https://blogs.pwc.de/de/accounting-and-reporting/article/254500/ueberarbeitete-esrs-europaeische-kommission-legt-entwuerfe-vor-und-startet-den-oeffentlichen-feedbackprozess/",
@@ -9834,12 +10067,6 @@
         "url": "https://finance.ec.europa.eu/news/commission-seeks-feedback-revised-sustainability-reporting-standards-2026-05-06_en",
         "imp": "high",
         "adv": [
-          {
-            "f": "KPMG",
-            "ti": "EU-Kommission veröffentlicht Entwurf der Delegierten VO zur Übernahme der überarbeiteten ESRS in geltendes Recht und Entwurf der Delegierten VO zu den Standards für die freiwillige Nachhaltigkeitsberichterstattung",
-            "url": "https://klardenker.kpmg.de/financialservices-hub/regulatory-update/eu-kommission-veroeffentlicht-entwurf-der-delegierten-vo-zur-uebernahme-der-ueberarbeiteten-esrs-in-geltendes-recht-und-entwurf-der-delegierten-vo-zu-den-standards-fuer-die-freiwillige-nachhaltigkeits/",
-            "d": "07.05.2026"
-          },
           {
             "f": "PwC",
             "ti": "Accounting and Reporting Blog: Überarbeitete ESRS: Europäische Kommission legt Entwürfe vor und startet den öffentlichen Feedbackprozess",
@@ -10449,6 +10676,47 @@
         "refnum": "Aufsichtsmitteilung 05/2020"
       }
     ],
+    "bmr": [
+      {
+        "d": "25.09.2026",
+        "t": {
+          "de": "Auslegung",
+          "en": "Guidance"
+        },
+        "src": "bafin.de",
+        "ti": {
+          "de": "Notifizierung signifikanter Referenzwerte nach Art. 24 Abs. 2 BMR (Verordnung (EU) 2016/1011)",
+          "en": "Notification of significant benchmarks under Article 24(2) BMR (Regulation (EU) 2016/1011)"
+        },
+        "sl": "notifizierung-signifikanter-referenzwerte-gemaess-artikel-24-absatz-2-der-verord",
+        "s": {
+          "de": "Die BaFin hat eine Notifizierung der European Energy Exchange AG erhalten, dass der Referenzwert „Phelix-DE“ den Schwellenwert von 50 Mrd. Euro gemäß Artikel 24 Absatz 1 der Referenzwerte-Verordnung (BMR) erreicht hat. Damit gilt dieser Referenzwert als signifikant im Sinne der BMR.\n\nDie BaFin veröffentlicht diese Erklärung gemäß Artikel 24 Absatz 2 BMR. Der Referenzwert „Phelix-DE“ wird nun als signifikanter Referenzwert eingestuft, was für die Nutzer und Administratoren dieses Referenzwerts erhöhte Anforderungen und Pflichten nach der BMR bedeutet.\n\nDie BaFin wird das ESMA-Register aktualisieren, um die verschiedenen Ausprägungen des „Phelix-DE“ als signifikanten Referenzwert aufzunehmen.",
+          "en": "The BaFin has received a notification from European Energy Exchange AG stating that the benchmark “Phelix-DE” has reached the threshold of EUR 50 billion according to Article 24(1) of the Benchmarks Regulation (BMR). Consequently, this benchmark is now considered significant under the BMR.\n\nBaFin is publishing this declaration in accordance with Article 24(2) BMR. The “Phelix-DE” benchmark is now classified as a significant benchmark, which entails increased requirements and obligations under the BMR for its users and administrators.\n\nBaFin will update the ESMA register to include the various forms of “Phelix-DE” as a significant benchmark."
+        },
+        "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Mitteilungen_nach_BMR/meldung_2026_09_25_eex_phelix-de.html",
+        "imp": "medium"
+      },
+      {
+        "d": "12.02.2026",
+        "t": {
+          "de": "Urteil",
+          "en": "Court decision"
+        },
+        "src": "curia.europa.eu",
+        "ti": {
+          "de": "EuGH-Urteil zu Informationspflichten bei kritischen Referenzwerten in Immobilienkrediten (C-471/24)",
+          "en": "ECJ judgment on information obligations for critical benchmarks in real estate loans (C-471/24)"
+        },
+        "sl": "judgment-of-the-court-in-case-c-471-24-pko-bp-critical-benchmark",
+        "s": {
+          "de": "Der Europäische Gerichtshof (EuGH) hat entschieden, dass die Informationspflicht einer Bank bei Immobilienkrediten mit variablem Zinssatz, der auf einem regulierten Referenzindex wie dem WIBOR basiert, nicht die Offenlegung der Methodik dieses Indexes gegenüber dem Verbraucher umfasst. Eine Vertragsklausel, die einen solchen Referenzindex enthält, führt grundsätzlich nicht allein zu einem erheblichen Ungleichgewicht zwischen den Parteien zum Nachteil des Verbrauchers.\n\nDiese Entscheidung ist relevant für Kreditinstitute, die Immobilienkredite mit variablen Zinssätzen anbieten, die an regulierte Referenzindizes gekoppelt sind. Sie stellt klar, dass die Banken nicht verpflichtet sind, detaillierte Informationen über die Berechnungsmethodik des Referenzindexes zu liefern, da diese Pflicht dem Administrator des Indexes obliegt. Die Bank muss lediglich auf die Veröffentlichung der Methodik durch den Administrator verweisen und darf keine irreführenden Informationen bereitstellen.\n\nDas Urteil des EuGH bindet das vorlegende polnische Gericht und dient als Richtschnur für andere nationale Gerichte bei vergleichbaren Sachverhalten. Es präzisiert die Anwendung der Richtlinie über missbräuchliche Klauseln in Verbraucherverträgen im Kontext von Referenzindizes, die einem umfassenden Rechtsrahmen der Union unterliegen.",
+          "en": "The European Court of Justice (ECJ) has ruled that a bank's obligation to provide information for real estate loans with a variable interest rate based on a regulated benchmark index, such as WIBOR, does not include disclosing the methodology of that index to the consumer. A contractual clause containing such a benchmark index does not, in principle, by itself lead to a significant imbalance between the parties to the detriment of the consumer.\n\nThis decision is relevant for credit institutions offering real estate loans with variable interest rates linked to regulated benchmark indices. It clarifies that banks are not obliged to provide detailed information on the calculation methodology of the benchmark index, as this duty lies with the index administrator. The bank merely needs to refer to the administrator's publication of the methodology and must not provide misleading information.\n\nThe ECJ's judgment is binding on the referring Polish court and serves as guidance for other national courts in similar cases. It clarifies the application of the Unfair Terms in Consumer Contracts Directive in the context of benchmark indices subject to a comprehensive Union legal framework."
+        },
+        "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2026-02/cp260014de.pdf",
+        "imp": "low",
+        "refnum": "C-471/24"
+      }
+    ],
     "chident": [
       {
         "d": "23.09.2026",
@@ -10738,7 +11006,15 @@
         },
         "url": "https://www.bafin.de/SharedDocs/Downloads/DE/Rundschreiben/dl_rs_11_2026_bestellung_treuhhaender_pfandbrief.html",
         "imp": "high",
-        "refnum": "11/2026"
+        "refnum": "11/2026",
+        "adv": [
+          {
+            "f": "KPMG",
+            "ti": "KWG und PfandBG: Bafin veröffentlicht Rundschreiben zu wichtigen Funktionsträgern",
+            "url": "https://kpmg.com/de/de/themen/finance-und-risk/regulatory-update-kwg-und-pfandbg-bafin-veroeffentlicht-rundschreiben-zu-wichtigen-funktionstraegern.html",
+            "d": "13.09.2026"
+          }
+        ]
       },
       {
         "d": "14.09.2026",
@@ -10758,7 +11034,15 @@
         },
         "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Rundschreiben/2026/rs_11_2026_bestellung_treuhaender_pfandbriefbank_ba.html",
         "imp": "high",
-        "refnum": "11/2026"
+        "refnum": "11/2026",
+        "adv": [
+          {
+            "f": "KPMG",
+            "ti": "KWG und PfandBG: Bafin veröffentlicht Rundschreiben zu wichtigen Funktionsträgern",
+            "url": "https://kpmg.com/de/de/themen/finance-und-risk/regulatory-update-kwg-und-pfandbg-bafin-veroeffentlicht-rundschreiben-zu-wichtigen-funktionstraegern.html",
+            "d": "13.09.2026"
+          }
+        ]
       },
       {
         "d": "03.05.2022",
@@ -11099,7 +11383,7 @@
           {
             "f": "KPMG",
             "ti": "GwG-Meldeverordnung (GwGMeldV) im Bundesgesetzblatt veröffentlicht",
-            "url": "https://klardenker.kpmg.de/financialservices-hub/regulatory-update/gwg-meldeverordnung-gwgmeldv-im-bundesgesetzblatt-veroeffentlicht/",
+            "url": "https://kpmg.com/de/de/themen/corporate-governance-und-compliance/regulatory-update-gwg-meldeverordnung-im-bundesgesetzblatt-veroeffentlicht.html",
             "d": "08.09.2025"
           }
         ]
@@ -11141,15 +11425,7 @@
           "en": "The BaFin has issued a general administrative act (Allgemeinverfügung) to revoke exemptions from provisions of the German Anti-Money Laundering Act (GwG). These exemptions were originally granted based on Section 1 (1) GwG in the versions applicable until August 20, 2008.\n\nThe revocation is necessary because the new EU Anti-Money Laundering Regulation (Regulation (EU) 2024/1624), which entered into force on July 9, 2024, does not contain a corresponding provision for such exemptions. While Article 6 of the EU Regulation provides new options for exemptions, these would likely be more restrictive and would need to be implemented by the German legislator. The continued existence of the old exemptions would no longer be compatible with directly applicable EU law as of July 10, 2027.\n\nThe revocation of all exemptions will take effect on July 10, 2027. Affected obliged entities thus have sufficient time to prepare for the new legal situation and the associated obligations. An appeal against the general administrative act can be filed with BaFin within one month of its announcement."
         },
         "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Aufsichtsrecht/Verfuegung/vf_20250630_ruecknahme_gwg_freistellung_gw.html",
-        "imp": "high",
-        "adv": [
-          {
-            "f": "KPMG",
-            "ti": "BaFin startet Konsultation zu einer Allgemeinverfügung bezüglich der Rücknahme von Freistellungen von Vorschriften des Geldwäschegesetzes (GwG)",
-            "url": "https://klardenker.kpmg.de/financialservices-hub/regulatory-update/bafin-startet-konsultation-zu-einer-allgemeinverfuegung-bezueglich-der-ruecknahme-von-freistellungen-von-vorschriften-des-geldwaeschegesetzes-gwg/",
-            "d": "16.06.2025"
-          }
-        ]
+        "imp": "high"
       }
     ],
     "chtbtf": [
@@ -12981,15 +13257,7 @@
           "en": "The BaFin has published a comparison version of the consultation draft to the final version of the 9th MaRisk amendment. This circular specifies the requirements for risk management in institutions based on Section 25a (1) KWG and further clarifies the provisions of Section 25b KWG (outsourcing) and Section 26c KWG (ESG risks). It establishes a flexible and practical framework for the design of risk management and provides a basis for the supervisory body's monitoring functions.\n\nThis circular is relevant for all institutions and sets the qualitative framework for interpreting key articles of the Banking Directive (CRD IV, most recently amended by CRD VI) regarding the organization and risk management of institutions. It requires the establishment of appropriate governance, management, and control processes, effective procedures for identifying, managing, monitoring, and communicating actual or potential risks, and adequate internal control mechanisms. Furthermore, institutions must have effective and comprehensive procedures and methods to ensure sufficient internal capital to cover all material risks (Internal Capital Adequacy Assessment Process).\n\nThe MaRisk amendment also integrates various EBA guidelines, including those on stress testing, non-performing and forborne exposures, outsourcing, loan origination and monitoring, internal governance, interest rate and credit spread risks, and ESG risks and environmental scenario analysis. The application of the requirements is proportional, with further simplifications provided for small and very small institutions. The publication date is June 30, 2026."
         },
         "url": "https://www.bafin.de/SharedDocs/Downloads/DE/Rundschreiben/dl_rs_0626_9_marisk_vergleichsfassung_konsultation.html",
-        "imp": "medium",
-        "adv": [
-          {
-            "f": "KPMG",
-            "ti": "Bafin veröffentlicht die überarbeiteten Mindestanforderungen an das Risikomanagement von Banken (9. MaRisk-Novelle)",
-            "url": "https://klardenker.kpmg.de/financialservices-hub/regulatory-update/bafin-veroeffentlicht-die-ueberarbeiteten-mindestanforderungen-an-das-risikomanagement-von-banken-9-marisk-novelle/",
-            "d": "07.07.2026"
-          }
-        ]
+        "imp": "medium"
       },
       {
         "d": "30.06.2026",
@@ -13009,15 +13277,7 @@
         },
         "url": "https://www.bafin.de/SharedDocs/Downloads/DE/Rundschreiben/dl_rs_0626_9_marisk.html",
         "imp": "high",
-        "refnum": "06/2026",
-        "adv": [
-          {
-            "f": "KPMG",
-            "ti": "Bafin veröffentlicht die überarbeiteten Mindestanforderungen an das Risikomanagement von Banken (9. MaRisk-Novelle)",
-            "url": "https://klardenker.kpmg.de/financialservices-hub/regulatory-update/bafin-veroeffentlicht-die-ueberarbeiteten-mindestanforderungen-an-das-risikomanagement-von-banken-9-marisk-novelle/",
-            "d": "07.07.2026"
-          }
-        ]
+        "refnum": "06/2026"
       },
       {
         "d": "30.06.2026",
@@ -13036,15 +13296,7 @@
           "en": "BaFin has published a comparison version of the 8th to the 9th MaRisk amendment. This document outlines the changes between the two versions of the Minimum Requirements for Risk Management (MaRisk). It includes a detailed comparison of sections on general risk management requirements, such as risk-bearing capacity, strategies, and the internal control system, as well as specific requirements for credit, trading, and real estate business.\n\nThe amendment is relevant for all financial institutions subject to MaRisk. They must review and implement the adjustments in risk management, particularly concerning data management, data quality, and aggregation of risk data (AT 4.3.4), as well as the use of models (AT 4.3.5) and group-wide risk management (AT 4.5). KPMG's expert contribution highlights the revision of MaRisk, underscoring the practical significance of this update.\n\nThe circular is dated 29.05.2024, with the comparison version itself indicating a status of 30.06.2026. This suggests future applicability or a pre-publication intended to give institutions time to prepare."
         },
         "url": "https://www.bafin.de/SharedDocs/Downloads/DE/Rundschreiben/dl_rs_0626_9_marisk_vergleichsfassung_8_marisk.html",
-        "imp": "medium",
-        "adv": [
-          {
-            "f": "KPMG",
-            "ti": "Bafin veröffentlicht die überarbeiteten Mindestanforderungen an das Risikomanagement von Banken (9. MaRisk-Novelle)",
-            "url": "https://klardenker.kpmg.de/financialservices-hub/regulatory-update/bafin-veroeffentlicht-die-ueberarbeiteten-mindestanforderungen-an-das-risikomanagement-von-banken-9-marisk-novelle/",
-            "d": "07.07.2026"
-          }
-        ]
+        "imp": "medium"
       },
       {
         "d": "01.04.2026",
@@ -13071,12 +13323,6 @@
             "ti": "Regulatory Blog: Konsultationspapier zur 9. MaRisk Novelle",
             "url": "https://blogs.pwc.de/de/regulatory/article/254011/konsultationspapier-zur-9-marisk-novelle/",
             "d": "07.04.2026"
-          },
-          {
-            "f": "KPMG",
-            "ti": "Konsultation der 9. MaRisk-Novelle: Auslagerung soll prinzipienorientierter ausgestaltet werden",
-            "url": "https://klardenker.kpmg.de/financialservices-hub/regulatory-update/marisk-novelle-auslagerung-soll-prinzipienorientierter-ausgestaltet-werden/",
-            "d": "02.04.2026"
           }
         ]
       },
@@ -13182,15 +13428,7 @@
           "en": "The European Supervisory Authorities (EBA, EIOPA, and ESMA) have published their first annual report on major ICT-related incidents in the EU financial sector. This report, based on the reporting mechanism established by DORA, indicates that ICT risks are increasingly borderless and interconnected. The authorities emphasize the need for financial entities to strengthen their cybersecurity measures in light of the development of AI-driven tools.\n\nDORA harmonizes reporting requirements for ICT incidents, ensuring that major incidents are notified to all competent authorities to enable a coordinated response. The report reveals that approximately one-third of the 3,383 reported incidents had cross-border impacts, while direct impacts on clients and transactions were generally limited. System failures and external events were the primary drivers, highlighting the importance of robust third-party risk management and effective oversight of outsourced services. Although only 10% of incidents were cybersecurity-related, it is crucial for financial entities to maintain the highest cybersecurity standards.\n\nThis report, based on Article 22(2) of the DORA regulation, will be published annually and provides data on the number, nature, impact, remedial actions, and costs of ICT incidents. A major ICT-related incident is defined as an event compromising the security of network and information systems with a high adverse impact on critical functions of a financial entity."
         },
         "url": "https://www.eiopa.europa.eu/esas-publish-first-report-dora-major-ict-related-incidents-2026-06-03_en",
-        "imp": "low",
-        "adv": [
-          {
-            "f": "KPMG",
-            "ti": "ESAs veröffentlichen ersten Bericht über schwerwiegende IKT-Vorfälle im Rahmen von DORA",
-            "url": "https://klardenker.kpmg.de/financialservices-hub/regulatory-update/esas-veroeffentlichen-ersten-bericht-ueber-schwerwiegende-ikt-vorfaelle-im-rahmen-von-dora/",
-            "d": "03.06.2026"
-          }
-        ]
+        "imp": "low"
       }
     ],
     "dataact": [
@@ -13232,15 +13470,7 @@
           "en": "The Kryptomärkteanzeigenverordnung (KMAnzV) specifies the notification requirements and the submission of documents under the Kryptomärkteaufsichtsgesetz (KMAG). It defines which information and documents companies must submit to BaFin to comply with the KMAG requirements.\n\nThis regulation is relevant for all companies falling under the KMAG that offer or issue crypto-asset services. They must adapt their internal processes and reporting channels to the new requirements to ensure timely and complete submission of the necessary notifications and documents. KPMG highlights the publication of the regulation in an expert article, underscoring its practical relevance for affected companies.\n\nThe regulation was published in the Federal Law Gazette on May 26, 2026, and has thus entered into force."
         },
         "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/153",
-        "imp": "high",
-        "adv": [
-          {
-            "f": "KPMG",
-            "ti": "Kryptomärkteanzeigenverordnung im BGBl. veröffentlicht",
-            "url": "https://klardenker.kpmg.de/financialservices-hub/regulatory-update/kryptomaerkteanzeigenverordnung-im-bgbl-veroeffentlicht-2/",
-            "d": "26.05.2026"
-          }
-        ]
+        "imp": "high"
       },
       {
         "d": "28.08.2025",
@@ -13259,15 +13489,7 @@
           "en": "The Kryptomärktemitteilungs-Verordnung (KMMV) specifies the notification obligations for the disclosure of insider information according to § 36 of the Kryptomärkteaufsichtsgesetz. It defines how and when relevant information about crypto markets must be published to ensure market transparency and investor protection.\n\nThis regulation is relevant for companies active in the crypto market and subject to the supervision of the Kryptomärkteaufsichtsgesetz. They must adapt their internal processes to disclose insider information promptly and correctly to ensure compliance and avoid potential sanctions.\n\nThe regulation was published in the Federal Law Gazette on August 28, 2025, and came into force on August 25, 2025. The Federal Financial Supervisory Authority is responsible for its implementation."
         },
         "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2025/197",
-        "imp": "high",
-        "adv": [
-          {
-            "f": "KPMG",
-            "ti": "Kryptomärktemitteilungs-Verordnung (KMMV) im BGBI. veröffentlicht",
-            "url": "https://klardenker.kpmg.de/financialservices-hub/regulatory-update/kryptomaerktemitteilungs-verordnung-kmmv-im-bgbi-veroeffentlicht/",
-            "d": "01.09.2025"
-          }
-        ]
+        "imp": "high"
       }
     ],
     "mmf": [
@@ -13333,28 +13555,6 @@
       }
     ],
     "chict": [],
-    "bmr": [
-      {
-        "d": "12.02.2026",
-        "t": {
-          "de": "Urteil",
-          "en": "Court decision"
-        },
-        "src": "curia.europa.eu",
-        "ti": {
-          "de": "EuGH-Urteil zu Informationspflichten bei kritischen Referenzwerten in Immobilienkrediten (C-471/24)",
-          "en": "ECJ judgment on information obligations for critical benchmarks in real estate loans (C-471/24)"
-        },
-        "sl": "judgment-of-the-court-in-case-c-471-24-pko-bp-critical-benchmark",
-        "s": {
-          "de": "Der Europäische Gerichtshof (EuGH) hat entschieden, dass die Informationspflicht einer Bank bei Immobilienkrediten mit variablem Zinssatz, der auf einem regulierten Referenzindex wie dem WIBOR basiert, nicht die Offenlegung der Methodik dieses Indexes gegenüber dem Verbraucher umfasst. Eine Vertragsklausel, die einen solchen Referenzindex enthält, führt grundsätzlich nicht allein zu einem erheblichen Ungleichgewicht zwischen den Parteien zum Nachteil des Verbrauchers.\n\nDiese Entscheidung ist relevant für Kreditinstitute, die Immobilienkredite mit variablen Zinssätzen anbieten, die an regulierte Referenzindizes gekoppelt sind. Sie stellt klar, dass die Banken nicht verpflichtet sind, detaillierte Informationen über die Berechnungsmethodik des Referenzindexes zu liefern, da diese Pflicht dem Administrator des Indexes obliegt. Die Bank muss lediglich auf die Veröffentlichung der Methodik durch den Administrator verweisen und darf keine irreführenden Informationen bereitstellen.\n\nDas Urteil des EuGH bindet das vorlegende polnische Gericht und dient als Richtschnur für andere nationale Gerichte bei vergleichbaren Sachverhalten. Es präzisiert die Anwendung der Richtlinie über missbräuchliche Klauseln in Verbraucherverträgen im Kontext von Referenzindizes, die einem umfassenden Rechtsrahmen der Union unterliegen.",
-          "en": "The European Court of Justice (ECJ) has ruled that a bank's obligation to provide information for real estate loans with a variable interest rate based on a regulated benchmark index, such as WIBOR, does not include disclosing the methodology of that index to the consumer. A contractual clause containing such a benchmark index does not, in principle, by itself lead to a significant imbalance between the parties to the detriment of the consumer.\n\nThis decision is relevant for credit institutions offering real estate loans with variable interest rates linked to regulated benchmark indices. It clarifies that banks are not obliged to provide detailed information on the calculation methodology of the benchmark index, as this duty lies with the index administrator. The bank merely needs to refer to the administrator's publication of the methodology and must not provide misleading information.\n\nThe ECJ's judgment is binding on the referring Polish court and serves as guidance for other national courts in similar cases. It clarifies the application of the Unfair Terms in Consumer Contracts Directive in the context of benchmark indices subject to a comprehensive Union legal framework."
-        },
-        "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2026-02/cp260014de.pdf",
-        "imp": "low",
-        "refnum": "C-471/24"
-      }
-    ],
     "nis2": [
       {
         "d": "06.01.2026",
@@ -13808,15 +14008,7 @@
         },
         "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Rundschreiben/2025/rs_rundschreiben_09_25_va.html",
         "imp": "high",
-        "refnum": "09/2025",
-        "adv": [
-          {
-            "f": "KPMG",
-            "ti": "BaFin aktualisiert MaGo-Rundschreiben",
-            "url": "https://klardenker.kpmg.de/financialservices-hub/regulatory-update/bafin-aktualisiert-mago-rundschreiben/",
-            "d": "21.07.2025"
-          }
-        ]
+        "refnum": "09/2025"
       },
       {
         "d": "29.01.2025",
@@ -13840,8 +14032,8 @@
         "adv": [
           {
             "f": "KPMG",
-            "ti": "BaFin-Konsultation: Überarbeitetes Rundschreiben 2/2017 (VA) – Mindestanforderungen an die Geschäftsorganisation von Versicherungsunternehmen",
-            "url": "https://klardenker.kpmg.de/financialservices-hub/regulatory-update/bafin-entwurf-mago-rundschreiben-sii-vu-2025/",
+            "ti": "BaFin veröffentlicht Entwurf des MaGo-Rundschreibens für SII-VU",
+            "url": "https://kpmg.com/de/de/themen/corporate-governance-und-compliance/regulatory-update-bafin-entwurf-mago-rundschreiben-sii-vu-2025.html",
             "d": "29.01.2025"
           }
         ]
@@ -14410,15 +14602,7 @@
         },
         "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Konsultation/2024/kon_12_24_RS_Uebernahme_EBA-GL_STS-Kriterien_BA.html",
         "imp": "medium",
-        "refnum": "Konsultation 12/2024",
-        "adv": [
-          {
-            "f": "KPMG",
-            "ti": "BaFin-Konsultation 12/2024: Entwurf eines Rundschreibens zur Konkretisierung der STS-Kriterien für Verbriefungen",
-            "url": "https://klardenker.kpmg.de/financialservices-hub/regulatory-update/bafin-konsultation-12-2024-entwurf-eines-rundschreibens-zur-konkretisierung-der-sts-kriterien-fuer-verbriefungen/",
-            "d": "11.12.2024"
-          }
-        ]
+        "refnum": "Konsultation 12/2024"
       },
       {
         "d": "01.07.2019",
