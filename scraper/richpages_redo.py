@@ -24,6 +24,8 @@ def newest(n):
 def one(slug):
     wd = os.path.join(HERE, "data", "rich_work", slug[:60]); os.makedirs(wd, exist_ok=True)
     page = rp.extract_page(slug)
+    if "fedlex.admin.ch" in (page["orig"] or ""):
+        raise RuntimeError("fedlex ohne abrufbaren Text, Analyse wäre geraten")
     source, note = rp.fetch_source(page["orig"], wd)
     data, usage = rp.run_model(page, source, note)
     dropped = rp.check(data, page, source)
@@ -48,11 +50,20 @@ if __name__ == "__main__":
     rich = json.load(open(RICH))
     with cf.ThreadPoolExecutor(3) as ex:
         futs = {ex.submit(one, s): s for s in slugs}
+        streak = 0
         for f in cf.as_completed(futs):
             try:
                 slug, rec, words = f.result()
             except Exception as e:  # noqa: BLE001
-                print("FEHLER", futs[f], e, flush=True); continue
+                print("FEHLER", futs[f], e, flush=True)
+                streak += 1
+                if streak >= 5:  # Kontingent oder Login weg: nicht weiter verbrennen
+                    print("ABBRUCH nach 5 Fehlern in Folge", flush=True)
+                    for g in futs:
+                        g.cancel()
+                    break
+                continue
+            streak = 0
             rich = json.load(open(RICH))  # Stundenlauf schreibt dieselbe Datei
             rich[slug] = rec
             json.dump(dict(sorted(rich.items())), open(RICH, "w"), ensure_ascii=False, indent=1)

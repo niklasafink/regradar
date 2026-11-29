@@ -352,7 +352,7 @@ def fetch_source(url, workdir):
         except Exception:  # noqa: BLE001
             pass
     for extra in _extra_blocks(url, workdir):
-        if all(extra[1] != b[1] for b in blocks):
+        if all(extra[1].split("?")[0] != b[1].split("?")[0] for b in blocks):
             blocks.append(extra)
     try:
         lg = _legal_excerpts(" ".join(b[2] for b in blocks))
