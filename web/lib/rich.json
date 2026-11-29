@@ -5036,6 +5036,419 @@
    "tokens": 56733
   }
  },
+ "atwiereg-2026-10-29-wiereg-novelle-und-wiereg-2027-neue-vermerkpflichten-jetzt-neues-registergesetz": {
+  "h1": "WiEReG-Novelle und WiEReG 2027 (BGBl. I Nr. 94/2026)",
+  "seo_title": "WiEReG 2027 und Novelle: Pflichten für Verpflichtete",
+  "meta_description": "WiEReG-Novelle gilt seit 05.11.2026: Nominees im § 11 Abs. 3, neues Verfahren bei berechtigtem Interesse. Das WiEReG 2027 folgt ab 10.07.2027.",
+  "lead": "Österreich hat am 29.10.2026 mit BGBl. I Nr. 94/2026 das bestehende WiEReG geändert und ein neues WiEReG 2027 erlassen[1]. Die Änderungen für Verpflichtete und Rechtsträger gelten seit dem 05.11.2026 [1], das neue Gesetz soll das bisherige am 10.07.2027 ersetzen.",
+  "aka": [
+   "WiEReG-Novelle 2026",
+   "Wirtschaftliche Eigentümer Registergesetz 2027",
+   "BGBl. I Nr. 94/2026",
+   "WiEReG berechtigtes Interesse",
+   "WiEReG Nominee-Vereinbarungen"
+  ],
+  "summary": "Seit dem 05.11.2026 erfasst § 11 Abs. 3 WiEReG neben wirtschaftlichen Eigentümern auch Nominees, Nominee-Direktoren und Nominatoren aus relevanten Nominee-Vereinbarungen sowie Rechtsträger in bestimmten Funktionen[1]. Verpflichtete müssen diese Erweiterung in ihrem Vermerkprozess bei unrichtigen Registerdaten abbilden.\n\nFür die Einsicht bei berechtigtem Interesse gelten zwölf Berechtigtengruppen und ein neues Verfahren mit Entscheidung binnen 12 oder 7 Werktagen, die sich verlängern kann[1]. Der Nachweis gilt grundsätzlich drei Jahre, die Auszüge sind eingeschränkt und der Rechtsträger darf von der Registerbehörde nichts über die Einsicht erfahren[1].\n\nRechtsträger müssen Nominee-Verhältnisse genauer melden und bei Funktionen wie Stifter oder Settlor den Anteil an den zugewendeten Vermögenswerten angeben[1]. Letzteres gilt für Meldungen, die nach dem 04.11.2026 übermittelt werden[1].\n\nOffenlegungen nach § 4a müssen nun auch sämtliche Änderungen umfassen und unverzüglich erfolgen[1]. Nach Löschung eines Rechtsträgers aus dem Stammregister sind die in § 3 Abs. 2 genannten Unterlagen mindestens fünf Jahre aufzubewahren[1].\n\nDas WiEReG 2027 knüpft an die Verordnung (EU) 2024/1624 an und definiert Rechtsträger, Nominee-Vereinbarungen und Werktage eigenständig[1]. Es ersetzt das bisherige Gesetz am 10.07.2027; Verpflichtete nutzen dann die Einsicht für ihre Sorgfaltsmaßnahmen und melden Unstimmigkeiten nach EU-Recht.\n\nAb dem neuen Gesetz gleicht das Register mindestens wöchentlich mit EU-Sanktionslisten ab, und Rechtsträger, also auch viele Institute selbst, müssen ihre Angaben mindestens jährlich prüfen.",
+  "overview": [
+   "Das Bundesgesetz hat fünf Artikel: einen Umsetzungshinweis, die Novelle des geltenden WiEReG, das neue WiEReG 2027 sowie Änderungen des Gebührengesetzes 1957 und des Finanzmarkt-Geldwäschegesetzes[1]. Die Novelle in Artikel 2 setzt Art. 11 bis 14 der Richtlinie (EU) 2024/1640 um[1]. Das WiEReG 2027 richtet das Register als Zentralregister im Sinne von Art. 10 Abs. 1 dieser Richtlinie ein[1]. Es dient der Aufbewahrung von Angaben nach der Verordnung (EU) 2024/1624 und zusätzlicher Daten nach § 6 Abs. 2 WiEReG 2027[1].",
+   "Für die Praxis gibt es zwei Stufen. Seit dem 05.11.2026 sind vor allem die Regeln zu Nominee-Vereinbarungen, Meldungen, Aufbewahrung, Behördenzugang, Sanktionsbezügen und Einsicht bei berechtigtem Interesse anzupassen[1]. Bis zum 10.07.2027 steht die Umstellung der KYC-Abläufe und Registerschnittstellen auf das WiEReG 2027 an. Die hier ausgewertete Fassung des Quelltexts ist gekürzt. Sie bildet die Novelle ab, vom WiEReG 2027 aber nur das Inhaltsverzeichnis, § 1, § 2 und den Anfang von § 3[1]."
+  ],
+  "facts": [
+   {
+    "label": "Fundstelle",
+    "value": "BGBl. I Nr. 94/2026"
+   },
+   {
+    "label": "Kundmachung",
+    "value": "29.10.2026"
+   },
+   {
+    "label": "Novelle in Kraft",
+    "value": "05.11.2026"
+   },
+   {
+    "label": "WiEReG 2027",
+    "value": "Ersetzt das bisherige Gesetz am 10.07.2027"
+   },
+   {
+    "label": "Entscheidung über Einsicht",
+    "value": "12 Werktage, mit gespeichertem Nachweis 7 Werktage; Verlängerung möglich"
+   },
+   {
+    "label": "Nachweis berechtigtes Interesse",
+    "value": "Grundsätzlich 3 Jahre gültig"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Banken",
+    "note": "Als Verpflichtete und oft als Rechtsträger",
+    "status": "betroffen",
+    "detail": "Vermerkprozess und KYC anpassen. AG, GmbH, Genossenschaften und Sparkassen mit Sitz im Inland sind Rechtsträger nach WiEReG 2027."
+   },
+   {
+    "name": "Versicherer",
+    "note": "Rechtsträger, je nach Status Verpflichtete",
+    "status": "betroffen",
+    "detail": "Versicherungsvereine auf Gegenseitigkeit, AG und SE mit Sitz im Inland zählen zu den Rechtsträgern nach WiEReG 2027."
+   },
+   {
+    "name": "EU-Verpflichtete",
+    "note": "Einsicht ohne Zugang über Registervernetzung",
+    "status": "teilweise",
+    "detail": "Ohne Zugang über die EU-Registervernetzung ist Einsicht möglich, wenn der Bedarf für Kundensorgfaltspflichten nachgewiesen wird."
+   },
+   {
+    "name": "Drittland-Firmen",
+    "note": "Einsicht für Kundensorgfaltspflichten",
+    "status": "teilweise",
+    "detail": "Unternehmen mit AML-Pflichten in Drittländern können Einsicht erhalten, wenn sie den Bedarf für Kunden oder potenzielle Kunden nachweisen."
+   }
+  ],
+  "changes": [
+   {
+    "ref": "§ 11 Abs. 3 WiEReG",
+    "title": "Erweiterter Personenkreis im Vermerkprozess",
+    "text": "Neben den wirtschaftlichen Eigentümern nennt die Norm jetzt jeweils auch Rechtsträger gemäß § 5 Abs. 1 Z 3c sowie Nominees, Nominee-Direktoren und Nominatoren aus relevanten Nominee-Vereinbarungen[1]. Die Änderung gilt seit dem 05.11.2026[1]. Sie betrifft die Vermerkpflicht der Verpflichteten bei unrichtigen Registerdaten. Institute müssen ihren Abgleich zwischen KYC-Erkenntnissen und Registerauszug auf diese Rollen ausdehnen. Dafür müssen die Rollen im Kundendatenbestand erkennbar sein."
+   },
+   {
+    "ref": "§ 5 Abs. 1 Z 3 lit. d",
+    "title": "Meldung von Nominee-Vereinbarungen",
+    "text": "Bisher war anzugeben, „ob der wirtschaftliche Eigentümer Treuhänder oder Treugeber“ ist[1]. Neu ist anzugeben, ob eine Nominee-Vereinbarung (Treuhandschaftsverhältnis) gemäß § 2a vorliegt und ob der wirtschaftliche Eigentümer Nominee, Nominee-Direktor oder Nominator (Treuhänder oder Treugeber) ist[1]. In § 9 Abs. 4 Z 7e ersetzt „Nominee-Vereinbarungen (Treuhandschaftsverhältnisse)“ das Wort „Treuhandschaften“; der Gesetzestext enthält dort den Tippfehler „Treuhandschaftsverhätnisse“[1]. Institute sollten Meldedaten und Registerfelder auf die neuen Rollen abstimmen."
+   },
+   {
+    "ref": "§ 5 Abs. 1 Z 3c",
+    "title": "Vermögensanteile bei Stifter- und Settlor-Funktion",
+    "text": "Neue sublit. cc: Nimmt ein Rechtsträger die Funktion eines Trustors oder Settlors, Stifters, Gründers oder eine vergleichbare Funktion bei trustähnlichen Vereinbarungen wahr, ist sein jeweiliger Anteil an den zugewendeten Vermögenswerten anzugeben[1]. Zu- und Nachstiftungen sowie vergleichbare Vorgänge sind zu berücksichtigen[1]. Der bisherige Schlussteil der Z 3c entfällt[1]. Die Neufassung gilt für Meldungen, die nach dem 04.11.2026 übermittelt werden[1]. Betroffene Meldepflichtige brauchen dafür eine nachvollziehbare Aufstellung aller Zuwendungen."
+   },
+   {
+    "ref": "§§ 3 Abs. 2, 4a",
+    "title": "Aufbewahrung nach Löschung und Änderungsmeldung",
+    "text": "Nach Löschung eines Rechtsträgers aus dem Stammregister müssen die in § 3 Abs. 2 genannten Dokumente und Informationen mindestens fünf Jahre aufbewahrt werden[1]. Zuständig sind die vom Rechtsträger dafür bestimmten Personen oder die Verwalter, Liquidatoren oder anderen an der Auflösung Beteiligten[1]. In § 4a ersetzt „diese, ihren Status sowie sämtliche Änderungen unverzüglich dem Rechtsträger gegenüber offenlegen“ die frühere Wendung „diese sowie ihren Status dem Rechtsträger gegenüber offenzulegen“[1]. Neu sind damit die Änderungen und das ausdrückliche Gebot der Unverzüglichkeit[1]."
+   },
+   {
+    "ref": "§ 10",
+    "title": "Zwölf Gruppen mit berechtigtem Interesse",
+    "text": "Einsicht erhält, wer sein berechtigtes Interesse mit Unterlagen, Informationen und Daten nachweist[1]. Der Zweck betrifft Geldwäsche, Vortaten, Terrorismusfinanzierung oder die Verhinderung der Sanktionsumgehung[1]. Erfasst sind unter anderem Medien, Zivilgesellschaft und Wissenschaft, voraussichtliche Transaktionspartner, bestimmte Behörden, AML-Produktanbieter sowie Drittland-Unternehmen und EU-Verpflichtete ohne Zugang über die Registervernetzung[1]. Für Drittland-Unternehmen und diese EU-Verpflichteten muss der Zugriff für Sorgfaltspflichten gegenüber Kunden oder potenziellen Kunden nötig sein[1]. Der Finanzminister kann per Verordnung weitere Berechtigte festlegen[1]. Der Rechtsträger darf von der Registerbehörde nicht informiert werden[1]."
+   },
+   {
+    "ref": "§ 10b Abs. 1 bis 4",
+    "title": "Prüffristen und Nachweis",
+    "text": "Die Registerbehörde entscheidet binnen 12 Werktagen, bei gespeichertem Nachweis ohne neues Interesse binnen 7 Werktagen[1]. Bei unerwartet vielen Anträgen sind höchstens zwei Verlängerungen um je 12 Werktage möglich[1]. Bei unvollständigen Anträgen kann sie Unterlagen nachfordern; die Frist ist dann bis zum Einlangen oder bis zum fruchtlosen Ablauf der Nachfrist gehemmt und verlängert sich um 7 Werktage[1]. Der Nachweis trägt eine Amtssignatur und gilt drei Jahre[1]. Beruht die Prüfung von Funktion oder Beruf auf dem Nachweis eines anderen Mitgliedstaats, gilt dessen Gültigkeitsdauer[1]. Für voraussichtliche Transaktionspartner (§ 10 Abs. 2 Z 3) wird kein Nachweis ausgestellt[1]."
+   },
+   {
+    "ref": "§ 10b Abs. 5; § 10a Abs. 3a",
+    "title": "Eingeschränkter Auszug",
+    "text": "Bei berechtigtem Interesse enthält der Auszug nach § 9 Abs. 5 statt des Geburtsdatums nur Geburtsmonat und -jahr und statt des Wohnsitzes nur das Wohnsitzland[1]. Die Angaben nach § 9 Abs. 4 Z 5 lit. d, Z 6 lit. d und Z 7b entfallen[1]. Historische Daten, auch zu gelöschten Rechtsträgern, erhalten auf Antrag nur die Gruppen nach § 10 Abs. 2 Z 1, 2, 5 und 12[1]. Auch in dem in § 10a Abs. 3a geregelten Fall zeigen Auszüge nur das Wohnsitzland[1]. Wer solche Auszüge für Kundenprüfungen nutzt, kann daraus weder volles Geburtsdatum noch Wohnanschrift ableiten."
+   },
+   {
+    "ref": "§ 10b Abs. 6 bis 12",
+    "title": "Ablehnung, Widerruf und Protokollierung",
+    "text": "Eine Ablehnung ist nur aus fünf Gründen zulässig: fehlende Unterlagen, kein Nachweis, begründete Zweckbedenken, nicht abgedeckter Zweck eines ausländischen Nachweises oder DSGVO-Verstoß bei Antragstellern im Drittland[1]. Auf schriftlichen Antrag ergeht ein Bescheid; über Beschwerden entscheidet das Bundesverwaltungsgericht[1]. Funktion oder Beruf kann frühestens nach 12 Monaten erneut geprüft werden, bei hinreichenden Zweifeln ist unverzüglich zu prüfen[1]. Bei nachträglichen Ablehnungsgründen wird der Nachweis widerrufen[1]. Inhaber müssen relevante Änderungen, auch von Funktion oder Beruf, mitteilen[1]. Die Behörde protokolliert die Einsichten[1]."
+   },
+   {
+    "ref": "§ 9 Abs. 2a",
+    "title": "Abruf durch Parteienvertreter und weitere Fälle",
+    "text": "Verpflichtete gemäß § 9 Abs. 1 Z 6 bis 9 dürfen bei berechtigtem Interesse eines voraussichtlichen Transaktionspartners (§ 10 Abs. 2 Z 3) namens und im Auftrag des Mandanten Auszüge nach § 10b Abs. 5 abrufen[1]. Der Mandant muss das Interesse dem berufsmäßigen Parteienvertreter mit geeigneten Dokumenten, Informationen und Daten nachweisen[1]. Ein berechtigtes Interesse besteht zudem bei Insolvenzverwaltern für das Insolvenzverfahren und bei Notaren als Gerichtskommissär für das Verlassenschaftsverfahren[1]."
+   },
+   {
+    "ref": "§ 12",
+    "title": "Behördenzugang und Sanktionsbezug",
+    "text": "Neu nennt § 12 Abs. 1 den Finanzminister für Aufgaben nach SanktG 2024, den Wirtschaftsminister für die Investitionskontrolle, die KommAustria, AMLA für gemeinsame Analysen, die EUStA, OLAF sowie Europol und Eurojust zur operativen Unterstützung[1]. Bei Rechtsanwalts- und Notariatskammern sind Aufgaben zu Geldwäsche, Terrorismusfinanzierung und gezielten finanziellen Sanktionen erfasst[1]. Verweise auf das frühere SanktG werden an mehreren Stellen auf das SanktG 2024 umgestellt[1]. Für Institute ist vor allem relevant, interne Normverweise zu aktualisieren."
+   },
+   {
+    "ref": "§ 18 Abs. 3; § 19 Abs. 12",
+    "title": "Inkrafttreten und Übergang",
+    "text": "Die in § 19 Abs. 12 aufgezählten Änderungen traten am 05.11.2026 in Kraft[1]. Auf Anträge nach § 10, die vor dem 05.11.2026 gestellt wurden, sind die §§ 10 und 10b bereits in der neuen Fassung anzuwenden[1]. § 5 Abs. 1 Z 3c neu gilt für Meldungen, die nach dem 04.11.2026 übermittelt werden[1]. Institute mit älteren, bei der Behörde anhängigen Einsichtsanträgen müssen daher mit Prüfung und Auszug nach neuem Recht rechnen."
+   },
+   {
+    "ref": "Art. 3 §§ 1 bis 3",
+    "title": "WiEReG 2027: Anwendungsbereich und Begriffe",
+    "text": "Rechtsträger sind aufgezählte juristische Personen mit Sitz im Inland, trustähnliche Stiftungen und Fonds sowie Express Trusts und ähnliche Rechtsvereinbarungen mit Inlandsbezug[1]. Ausländische Rechtsträger richten sich nach Art. 67 der Verordnung (EU) 2024/1624[1]. Das Gesetz definiert Nominee, nominellen Direktor, nominellen Anteilseigner und Nominator[1]. Bestimmte Treuhandverhältnisse werden wie nominelle Anteilseignerschaft behandelt[1]. Rechtsträger müssen Angaben einholen, um ihre Struktur zu verstehen und relevante Nominee-Vereinbarungen und Substiftungen beurteilen zu können[1]."
+   }
+  ],
+  "todos": [
+   "Den seit 05.11.2026 erweiterten Personenkreis nach § 11 Abs. 3 in Vermerkprozess, Arbeitsanweisung und KYC-Datenmodell abbilden.",
+   "Eigene WiEReG-Meldungen und Offenlegungen auf Nominee-Rollen, Vermögensanteile (Meldungen nach dem 04.11.2026) und unverzügliche Änderungsmitteilungen ausrichten.",
+   "Verfahren für Registereinsichten bei berechtigtem Interesse anpassen, soweit das Institut oder Konzerngesellschaften diesen Zugang nutzen.",
+   "Die Volltexte des WiEReG 2027 sowie der Artikel 4 und 5 im BGBl. auswerten und ein Umstellungsprojekt für KYC und Registerschnittstellen bis 10.07.2027 aufsetzen."
+  ],
+  "timeline": [
+   {
+    "date": "19.06.2024",
+    "label": "RL (EU) 2024/1640 im ABl.",
+    "kind": "schritt"
+   },
+   {
+    "date": "29.10.2026",
+    "label": "BGBl. I Nr. 94/2026 kundgemacht",
+    "kind": "kern"
+   },
+   {
+    "date": "05.11.2026",
+    "label": "WiEReG-Novelle in Kraft",
+    "kind": "schritt"
+   },
+   {
+    "date": "10.07.2027",
+    "label": "WiEReG 2027 löst WiEReG ab",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Artikel 1: Umsetzungshinweis",
+    "items": [
+     "Artikel 2 des Bundesgesetzes setzt Art. 11 bis 14 der Richtlinie (EU) 2024/1640 um[1].",
+     "Das Gesamtpaket ändert das WiEReG, das Gebührengesetz 1957 und das Finanzmarkt-Geldwäschegesetz und erlässt das WiEReG 2027[1]."
+    ]
+   },
+   {
+    "heading": "Artikel 2, Z 1 bis 11: Pflichten, Meldungen und Löschung (§§ 2a bis 7 WiEReG)",
+    "items": [
+     "Das Inhaltsverzeichnis spricht bei § 2a nun von „Nominee-Vereinbarungen“ im Plural und führt den neuen § 10b auf[1].",
+     "§ 3 Abs. 2 verlangt eine Aufbewahrung von mindestens fünf Jahren nach Löschung aus dem Stammregister, und § 4a verlangt, auch sämtliche Änderungen unverzüglich gegenüber dem Rechtsträger offenzulegen[1].",
+     "§ 5 Abs. 1 erfasst Nominee-Rollen ausdrücklich und verlangt bei Stifter-, Settlor-, Gründer- oder vergleichbarer Funktion eines Rechtsträgers den Anteil an den zugewendeten Vermögenswerten; der Schlussteil der Z 3c entfällt[1].",
+     "Nach § 5 Abs. 4 kann jeder Rechtsträger über das Unternehmensserviceportal einen Auszug nach § 10b Abs. 5 zu eigenen Daten abrufen, auf Antrag mit historischen Daten[1].",
+     "§ 5 Abs. 5 gilt nicht für Rechtsträger gemäß § 1 Abs. 2 Z 3 bis 4a, 9, 10, 11 und 13 in Liquidation, bei denen ein Abwickler keine natürliche Person ist[1].",
+     "Statistik Austria muss dafür sorgen, dass Daten zu wirtschaftlichen Eigentümern, Nominees, Nominee-Direktoren und Nominatoren einer Gesellschaft sowie die Rechtsträgerdaten nach Ablauf von zehn Jahren nach Beendigung gelöscht werden[1].",
+     "In § 7 Abs. 1 und weiteren Bestimmungen (§§ 9, 12, 14a) ersetzt „SanktG 2024“ den Ausdruck „SanktG“[1]."
+    ]
+   },
+   {
+    "heading": "Artikel 2, Z 12 bis 15: Zugang nach § 9 WiEReG",
+    "items": [
+     "§ 9 Abs. 2a regelt den Abruf durch Verpflichtete gemäß Abs. 1 Z 6 bis 9 für Mandanten, die voraussichtlich eine Transaktion mit einem Rechtsträger eingehen; das Interesse ist dem Parteienvertreter nachzuweisen[1].",
+     "Insolvenzverwalter haben für das Insolvenzverfahren und Notare als Gerichtskommissär für das Verlassenschaftsverfahren ein berechtigtes Interesse[1].",
+     "In § 9 Abs. 2b und Abs. 4 Z 5 lit. d werden ein Anführungszeichen gestrichen und ein Strichpunkt ergänzt, was redaktionell ist[1].",
+     "§ 9 Abs. 4 Z 7e ersetzt „Treuhandschaften“ durch Nominee-Vereinbarungen mit dem Klammerzusatz zu Treuhandschaftsverhältnissen[1]."
+    ]
+   },
+   {
+    "heading": "Artikel 2, Z 16: Einsicht bei berechtigtem Interesse (§ 10 WiEReG)",
+    "items": [
+     "Berechtigt sind Medientätige mit AML-Bezug, zivilgesellschaftliche Organisationen samt NGOs und Wissenschaftlern mit AML-Bezug sowie voraussichtliche Transaktionspartner, die eine Verbindung der Transaktion mit Geldwäsche, Vortaten oder Terrorismusfinanzierung verhindern wollen[1].",
+     "Weiter erfasst sind Drittland-Unternehmen und Drittland-AML-Behörden, jeweils mit Bedarfsnachweis, sowie EU-Gesellschaftsrechtsbehörden nach Richtlinie (EU) 2017/1132, Programmbehörden für Unionsmittel, Behörden für Aufbau- und Resilienzfazilität und Klima-Sozialfonds und Vergabebehörden[1].",
+     "AML-Produktanbieter brauchen den Zugang im Rahmen eines Vertrags mit Verpflichteten oder Behörden und dürfen entsprechende Produkte nur solchen Kunden anbieten[1].",
+     "EU-Verpflichtete und EU-AML-Behörden ohne Zugang über die Registervernetzung sind bei Bedarfsnachweis berechtigt, Verpflichtete für Kundensorgfaltspflichten und Behörden für einen bestimmten Fall[1].",
+     "Die Gruppen nach Z 1 bis 3 und 10 dürfen auch zur Verhinderung der Sanktionsumgehung Einsicht nehmen, und der Finanzminister kann weitere fallweise Berechtigte verordnen[1].",
+     "Natürliche Personen weisen sich per E-ID aus; andere geeignete Nachweise gibt es für bestimmte ausländische Staatsbürger und Verpflichtete aus Staaten ohne umgesetzten eIDAS-Nachweis sowie in begründeten Ausnahmen für Personen, die keine elektronischen Mittel nutzen können[1].",
+     "Bevollmächtigungen durch berechtigte Organisationen sind mit Name, Stammzahl und Sitz anzugeben, ihr Wegfall ist unverzüglich zu melden, und Benutzerkonten werden fünf Jahre nach dem letzten Login gelöscht[1]."
+    ]
+   },
+   {
+    "heading": "Artikel 2, Z 17 und 18: Verfahren der Einsicht (§§ 10a und 10b WiEReG)",
+    "items": [
+     "Geprüft werden Funktion oder Beruf und die Verbindung zum Rechtsträger; Letztere nicht bei Medien und Zivilgesellschaft. Nachweise anderer Mitgliedstaaten zur Funktion werden nach dem EU-Durchführungsrechtsakt beurteilt[1].",
+     "Die Frist beträgt 12 oder 7 Werktage mit möglichen Verlängerungen und Hemmung; die Behörde dokumentiert ihre Prüfschritte bei Nachforderungen[1].",
+     "Der Nachweis gilt grundsätzlich drei Jahre. Er wird bei gültigem Vornachweis und bei Transaktionspartnern nicht ausgestellt; bei Z 11 und 12 gilt er nicht als EU-Nachweis nach Art. 13 Abs. 6 Unterabs. 4 der Richtlinie[1].",
+     "Auszüge sind bei Geburtsdatum und Wohnsitz reduziert, bestimmte Angaben entfallen, und historische Daten gibt es nur für die Z 1, 2, 5 und 12[1].",
+     "Ablehnungen sind begründet mitzuteilen, mit Hinweis auf den Bescheid auf schriftlichen Antrag. Laut Text muss der Antrag eine Angabe gemäß § 10 Abs. 2 Z 1 oder 2 ZustG enthalten. Beschwerden gehen an das Bundesverwaltungsgericht[1].",
+     "Bei DSGVO-Auskünften werden für Medien und Zivilgesellschaft nur Funktion oder Beruf offengelegt. Zugriffe von AML-Behörden anderer Mitgliedstaaten oder bestimmter Drittlandsstellen bleiben zum Ermittlungsschutz verdeckt, höchstens fünf Jahre; für Drittlandsbehörden sind Verlängerungen um je ein Jahr vorgesehen[1].",
+     "Die Behörde informiert die EU-Kommission binnen eines Monats über Fristverlängerungen bei Antragsspitzen, bestimmte berechtigte Behörden und verordnete neue Kategorien[1]."
+    ]
+   },
+   {
+    "heading": "Artikel 2, Z 19 bis 29: Vermerk und Behördeneinsicht (§§ 11 und 12 WiEReG)",
+    "items": [
+     "§ 11 Abs. 3 wird um Rechtsträger nach § 5 Abs. 1 Z 3c sowie Nominees, Nominee-Direktoren und Nominatoren aus relevanten Nominee-Vereinbarungen ergänzt[1].",
+     "Rechtsanwalts- und Notariatskammern sowie ihre österreichischen Dachorganisationen sind für Aufsicht beziehungsweise Aufgaben zu AML, Terrorismusfinanzierung und gezielten finanziellen Sanktionen erfasst[1].",
+     "Neu hinzu kommen Finanzminister (SanktG 2024), Wirtschaftsminister (Investitionskontrolle), KommAustria, AMLA, EUStA, OLAF, Europol und Eurojust[1].",
+     "§ 12 Abs. 1 Z 8, 9 und 13 passen die Verweise auf das Sanktionenrecht an[1].",
+     "In § 12 Abs. 2 gelten § 9 Abs. 4, 5 und 8 sinngemäß, und der dritte Satz entfällt[1].",
+     "§ 12 Abs. 3 nennt zusätzlich den Finanzminister für SanktG-2024-Aufgaben; die Wendung zum Gesamtauszug über einen bestimmten wirtschaftlichen Eigentümer und der letzte Satz entfallen[1]."
+    ]
+   },
+   {
+    "heading": "Artikel 2, Z 30 bis 41: Weitere Änderungen (§§ 13 bis 20 WiEReG)",
+    "items": [
+     "§ 13 Abs. 1 und 3 gelten sinngemäß für Daten von Nominees, Nominee-Direktoren, Nominatoren und Rechtsträgern nach § 5 Abs. 1 Z 3c[1].",
+     "Nach § 14 Abs. 8 sind die übrigen Daten fünf Jahre nach Beendigung des Rechtsträgers aufzubewahren, danach sind alle personenbezogenen Daten zu löschen[1].",
+     "Nach § 14 Abs. 11 meldet die Registerbehörde der Kommission binnen eines Monats Änderungen bei zugangsberechtigten Behörden, Selbstverwaltungseinrichtungen und Verpflichtetenkategorien samt Art der Informationen[1]. § 14a Abs. 3 aktualisiert eine Ministeriumsbezeichnung[1].",
+     "Die Summe der Nutzungsentgelte darf die unbedingt erforderlichen Kosten für Datenqualität und Bereitstellung nicht überschreiten, und die Entgelte dürfen den wirksamen Zugang zu Auszügen nicht beeinträchtigen[1].",
+     "§ 18 Abs. 3 und § 19 Abs. 12 regeln Übergang und Inkrafttreten zum 05.11.2026[1].",
+     "§ 20 aktualisiert Verweise auf SanktG 2024, ergänzt Zustellgesetz und Investitionskontrollgesetz und fasst die Verweise auf EU-Richtlinien und EU-Verordnungen neu[1]."
+    ]
+   },
+   {
+    "heading": "Artikel 3, WiEReG 2027, 1. Abschnitt: Allgemeine Bestimmungen",
+    "items": [
+     "§ 1 Abs. 1 erfasst Angaben nach Art. 62, Erklärungen nach Art. 63 Abs. 4 und Informationen zu Nominee-Strukturen nach Art. 66 der Verordnung (EU) 2024/1624 sowie Daten nach § 6 Abs. 2[1].",
+     "Inländische juristische Personen sind OG, KG, AG, GmbH, Flexible Kapitalgesellschaft, Genossenschaften, Versicherungsvereine auf Gegenseitigkeit und kleine Versicherungsvereine, Sparkassen, EWIV, SE, SCE, sonstige firmenbuchpflichtige Rechtsträger und Vereine[1].",
+     "Erfasst sind auch Privatstiftungen, Stiftungen und Fonds nach BStFG 2015 oder entsprechendem Landesrecht sowie Express Trusts und ähnliche Vereinbarungen, wenn Trustee oder vergleichbare Person im Inland ansässig oder niedergelassen ist oder die Verwaltung vom Inland aus erfolgt[1].",
+     "Für ausländische Rechtsträger gilt Art. 67 der EU-Verordnung. Ein relevanter Immobilienerwerb liegt jedenfalls bei Vorgängen nach § 1 Abs. 1 und 2 GrEStG 1987 vor, und das Gesetz gilt sinngemäß[1].",
+     "§ 2 definiert Mitgliedstaat (EU und EWR), oberste Rechtsträger in Beteiligungsketten und Substiftung als von einer Privatstiftung errichteten Rechtsträger nach § 1 Abs. 2 Z 2 oder vergleichbaren ausländischen Rechtsträger[1].",
+     "Nominee ist ein nomineller Anteilseigner oder Direktor; der nominelle Direktor führt routinemäßig im eigenen Namen die Geschäfte vorbehaltlich von Weisungen. Nominee-Vereinbarungen können formell oder informell sein, und der Nominator erteilt direkt oder indirekt Weisungen[1].",
+     "Werktag ist Montag bis Freitag ohne Feiertage, Karfreitag sowie 24. und 31. Dezember[1]."
+    ]
+   },
+   {
+    "heading": "Artikel 3, WiEReG 2027, 2. bis 8. Abschnitt",
+    "items": [
+     "Der 2. Abschnitt regelt Pflichten der Rechtsträger, der rechtlichen und wirtschaftlichen Eigentümer und der Nominees (§§ 3 bis 5)[1].",
+     "Nach § 3 Abs. 1 holen Rechtsträger Angaben ein, um ihre Eigentums- und Kontrollstruktur zu verstehen und relevante Nominee-Vereinbarungen, Substiftungen oder Rechtsträger in bestimmten Funktionen beurteilen zu können[1].",
+     "Der 3. Abschnitt betrifft Meldungen, Compliance-Package und automatisierte Eintragung (§§ 6 bis 8)[1].",
+     "Der 4. Abschnitt umfasst Registerführung, Sanktionslistenabgleich, Einsichtsbeschränkung, Einsicht der Verpflichteten, berechtigtes Interesse, Behördeneinsicht, Auszüge und Unstimmigkeitsmeldungen (§§ 9 bis 17)[1].",
+     "Es folgen Aufsicht mit Nachschau, Behördenzusammenarbeit und Zwangsstrafen (§§ 18 bis 21), Strafbestimmungen (§ 22), Nutzungsentgelte (§ 23) und Schlussbestimmungen (§§ 24 bis 31)[1].",
+     "Laut Seitenstand gleicht das Register künftig mindestens wöchentlich mit EU-Sanktionslisten ab, Rechtsträger prüfen ihre Angaben mindestens jährlich, und Verpflichtete melden Unstimmigkeiten nach EU-Recht."
+    ]
+   },
+   {
+    "heading": "Artikel 4 und 5: Gebührengesetz 1957 und Finanzmarkt-Geldwäschegesetz",
+    "items": [
+     "Artikel 4 ändert das Gebührengesetz 1957[1].",
+     "Artikel 5 ändert das Finanzmarkt-Geldwäschegesetz; der Inhalt ist im ausgewerteten Textausschnitt nicht enthalten[1]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Was gilt seit dem 05.11.2026?",
+    "a": "Unter anderem der erweiterte § 11 Abs. 3, neue Nominee-Angaben, die unverzügliche Änderungsoffenlegung, die fünfjährige Aufbewahrung nach Löschung und das neue Verfahren bei berechtigtem Interesse[1]."
+   },
+   {
+    "q": "Wie schnell entscheidet die Registerbehörde über Einsichtsanträge?",
+    "a": "Binnen 12 Werktagen, bei gespeichertem Nachweis ohne anderes Interesse binnen 7. Bei Antragsspitzen sind zwei Verlängerungen um je 12 Werktage möglich; Nachforderungen hemmen die Frist und verlängern sie um 7 Werktage[1]."
+   },
+   {
+    "q": "Gelten die neuen Regeln für ältere Einsichtsanträge?",
+    "a": "Ja. Auf Anträge nach § 10, die vor dem 05.11.2026 gestellt wurden, sind die §§ 10 und 10b in der Fassung BGBl. I Nr. 94/2026 anzuwenden[1]."
+   },
+   {
+    "q": "Erfährt der Rechtsträger von einer Einsicht bei berechtigtem Interesse?",
+    "a": "Die Registerbehörde darf ihn nicht informieren[1]. Bei DSGVO-Auskunftsanträgen gelten Beschränkungen, etwa werden für Medien und Zivilgesellschaft nur Funktion oder Beruf offengelegt[1]."
+   }
+  ],
+  "impact": "hoch",
+  "open_points": [
+   "Der Quelltext ist gekürzt: Vom WiEReG 2027 liegt nur der Teil bis zum Anfang von § 3 Abs. 1 samt Inhaltsverzeichnis vor, Art. 4 und 5 fehlen inhaltlich. Das Datum 10.07.2027, die Sorgfaltsnutzung, Unstimmigkeitsmeldungen, der Wochenabgleich und die Jahresprüfung stammen nur aus dem Seitenstand.",
+   "Der Ausgangstext geänderter Normen (etwa §§ 2a, 4a, 5 Abs. 5, 11 Abs. 3, 13) fehlt. Auslöser, Fristen und Sanktionen des Vermerks sind nicht belegt; seine Einordnung folgt dem Seitenstand. Auch die Verpflichtetengruppen nach § 9 Abs. 1 Z 6 bis 9 sind nicht ersichtlich.",
+   "§ 19 Abs. 12 nennt beim Inkrafttreten § 20 Abs. 1 Z 16, 31 und 32, nicht aber die ebenfalls angefügte Z 33 (InvKG). Das sollte am authentischen Text nachgeprüft werden."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Abgleich KYC-Erkenntnisse gegen Registerdaten für den Vermerk",
+     "change": "§ 11 Abs. 3 erfasst seit dem 05.11.2026 zusätzlich Rechtsträger nach § 5 Abs. 1 Z 3c sowie Nominees, Nominee-Direktoren und Nominatoren aus relevanten Nominee-Vereinbarungen[1].",
+     "steps": [
+      "Die Geldwäscheprävention ergänzt die Abgleichkontrolle um jede dieser Rollen und dokumentiert, welche KYC-Felder mit welchen Registerangaben verglichen werden.",
+      "Der Fachbereich legt fest, wie eine Nominee-Vereinbarung als relevant eingestuft wird, und stützt die Kriterien auf den Gesetzestext des § 2a und § 11, der gesondert heranzuziehen ist.",
+      "Die Compliance zieht eine Stichprobe von Kundenfällen mit Treuhandverhältnissen seit dem 05.11.2026 und hält fest, ob ein erforderlicher Vermerk unterblieben ist.",
+      "Das Ergebnis ist eine aktualisierte Kontrollbeschreibung mit nachvollziehbarer Entscheidungsdokumentation je Abweichung."
+     ]
+    },
+    {
+     "name": "Qualitätssicherung der eigenen WiEReG-Meldungen",
+     "change": "Meldungen müssen Nominee-Verhältnisse und Rollen ausweisen[1]. Nach dem 04.11.2026 übermittelte Meldungen müssen bei Stifter-, Settlor- oder vergleichbarer Funktion eines Rechtsträgers den Vermögensanteil einschließlich Zu- und Nachstiftungen berücksichtigen[1].",
+     "steps": [
+      "Die Rechtsabteilung ermittelt für das Institut und seine Konzerngesellschaften alle Treuhand- und Nominee-Verhältnisse und dokumentiert die jeweilige Rolle.",
+      "Bei einschlägigen Strukturen berechnet das Rechnungswesen oder die zuständige Stelle die Vermögensanteile aus allen Zuwendungen und legt die Herleitung ab.",
+      "Die Compliance gleicht nach dem 04.11.2026 übermittelte Meldungen gegen diese Aufstellung ab und veranlasst bei Lücken eine Korrektur."
+     ]
+    },
+    {
+     "name": "Prüfung der Datentiefe von Auszügen bei berechtigtem Interesse",
+     "change": "Auszüge nach § 10b Abs. 5 zeigen nur Geburtsmonat und -jahr und das Wohnsitzland; bestimmte weitere Angaben fehlen[1].",
+     "steps": [
+      "Wer im Konzern auf diesem Weg Auszüge nutzt, etwa eine Drittland- oder EU-Einheit ohne Zugang über die Registervernetzung, legt fest, aus welchen anderen Quellen fehlende Identifizierungsdaten kommen.",
+      "Die KYC-Kontrolle verhindert, dass ein reduzierter Auszug als Nachweis für das volle Geburtsdatum oder die Wohnanschrift abgelegt wird.",
+      "Die Verantwortlichen dokumentieren Gültigkeit und Zweck des Interessensnachweises je Zugriff."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Antrag auf Einsicht bei berechtigtem Interesse",
+     "change": "Für Einheiten ohne anderen Zugang gelten Bedarfsnachweis, Identifizierung per E-ID, Werktagfristen, ein grundsätzlich dreijähriger Nachweis und Mitteilungspflichten bei Änderungen[1].",
+     "steps": [
+      "Die betroffene Einheit prüft, welche Kategorie des § 10 Abs. 2 sie nutzt, und hält die Belege zu Funktion und Verbindung zum Rechtsträger bereit[1].",
+      "Der Prozessverantwortliche plant 12 oder 7 Werktage samt möglicher Verlängerung und Nachforderung in Transaktions- und Onboardingzeitpläne ein[1].",
+      "Er überwacht Ablaufdaten, erfasst Bevollmächtigungen natürlicher Personen und meldet deren Wegfall unverzüglich[1].",
+      "Inhaber eines Nachweises melden Änderungen, die das Interesse entfallen lassen können, an die Registerbehörde[1].",
+      "Bei Ablehnung bewertet die Rechtsabteilung, ob ein Bescheid schriftlich beantragt und eine Beschwerde beim Bundesverwaltungsgericht geführt werden soll[1]."
+     ]
+    },
+    {
+     "name": "Änderungsmeldungen und Aufbewahrung bei Rechtsträgern",
+     "change": "§ 4a verlangt auch bei Änderungen eine unverzügliche Offenlegung gegenüber dem Rechtsträger, und nach dessen Löschung gilt eine Aufbewahrung von mindestens fünf Jahren[1].",
+     "steps": [
+      "Die Rechtsabteilung bestimmt anhand des vollständigen § 4a die Verpflichteten und informiert sie über die Änderungsoffenlegung.",
+      "Das Institut richtet als Rechtsträger einen Eingangskanal ein, der Änderungsmitteilungen mit Datum erfasst und an die Meldestelle weiterleitet.",
+      "Bei Liquidationen im Konzern benennt der Rechtsträger die aufbewahrenden Personen und dokumentiert Ablageort und Fristende."
+     ]
+    },
+    {
+     "name": "Umstellungsprojekt auf das WiEReG 2027",
+     "change": "Das neue Gesetz soll das bisherige am 10.07.2027 ablösen und knüpft an die Verordnung (EU) 2024/1624 an[1]. Verpflichtete nutzen dann die Einsicht für Sorgfaltsmaßnahmen und melden Unstimmigkeiten nach EU-Recht.",
+     "steps": [
+      "Die Geldwäscheprävention erstellt anhand des Volltexts eine Gap-Analyse, insbesondere zu §§ 3 bis 8, 10, 12 und 17 WiEReG 2027, und legt Verantwortliche fest.",
+      "IT und Fachbereich planen Anpassungen an KYC-Abläufen und Registerschnittstellen mit Test vor dem 10.07.2027.",
+      "Für Institute als Rechtsträger richtet die zuständige Stelle eine mindestens jährliche Prüfung der eigenen Angaben mit dokumentiertem Ergebnis ein.",
+      "Die Compliance bewertet, wie die laut Seitenstand mindestens wöchentlichen Sanktionsabgleiche des Registers in Screening und Eskalation einfließen, ohne eigene Kontrollen ungeprüft zu ersetzen."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Arbeitsanweisung wirtschaftliche Eigentümer und Registervermerk",
+     "change": "Begriffe und Rollen rund um Nominee-Vereinbarungen sowie der Personenkreis in § 11 Abs. 3 haben sich geändert[1].",
+     "steps": [
+      "Die Geldwäscheprävention ersetzt reine Treuhandbegriffe durch Nominee, Nominee-Direktor und Nominator und erläutert den Bezug zu Treuhänder und Treugeber.",
+      "Sie ergänzt die Vermerkregel um die neuen Rollen und beschreibt Zuständigkeit und Dokumentation.",
+      "Sie legt eine zweite Fassung zum 10.07.2027 an, die die Definitionen des § 2 WiEReG 2027 einschließlich Substiftung und Werktag übernimmt."
+     ]
+    },
+    {
+     "name": "Verweise auf Sanktionen- und Registerrecht",
+     "change": "Das WiEReG verweist nun auf das SanktG 2024 (BGBl. I Nr. 5/2025) und nennt neue behördliche Zugriffsberechtigte[1].",
+     "steps": [
+      "Die Rechtsabteilung sucht in Richtlinien und Vorlagen nach Verweisen auf das frühere SanktG im WiEReG-Kontext und aktualisiert sie.",
+      "Sie prüft die Änderungen in Art. 5 zum FM-GwG im Volltext und hält fest, welche internen Regelwerke anzupassen sind."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Erweitert Vermerkprozess und Arbeitsanweisungen, prüft Altfälle seit 05.11.2026 und steuert die Gap-Analyse zum WiEReG 2027.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Vertrieb / Markt",
+     "detail": "Erhebt in Onboarding und Aktualisierung Nominee-Rollen und eskaliert Abweichungen zum Register an die Geldwäscheprävention.",
+     "workload": "mittel"
+    },
+    {
+     "name": "IT",
+     "detail": "Ergänzt Rollenfelder im KYC-System und plant Anpassung und Test der Registerschnittstellen bis zum 10.07.2027.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Rechtsabteilung",
+     "detail": "Bewertet eigene Meldepflichten, Aufbewahrung bei Liquidationen, Normverweise sowie Art. 3 bis 5 im Volltext.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Datenschutz",
+     "detail": "Gleicht Lösch- und Aufbewahrungsregeln für eigene Registerdaten und Zugriffsnachweise mit dem internen Löschkonzept ab.",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, ris.bka.gv.at",
+    "url": "https://www.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_I_94/BGBLA_2026_I_94.html"
+   }
+  ],
+  "meta": {
+   "generated": "2026-11-29",
+   "model": "sonnet",
+   "source": "HTML, 1 Quelle(n), 340830 Zeichen, gekürzt auf 70120",
+   "dropped": 0,
+   "tokens": 65638
+  }
+ },
  "bcbs-2026-09-28-the-leverage-ratio-and-the-output-floor-complementarities-and-overlaps": {
   "h1": "Leverage Ratio und Output Floor ergänzen sich (FSI Occasional Paper No 29)",
   "seo_title": "Leverage Ratio und Output Floor: FSI Paper Nr. 29",
@@ -23937,6 +24350,239 @@
    "dropped": 0
   }
  },
+ "cra-2024-11-20-cyber-resilience-act-im-amtsblatt-veroeffentlicht": {
+  "h1": "Cyber Resilience Act im Amtsblatt (Verordnung (EU) 2024/2847)",
+  "seo_title": "Cyber Resilience Act (CRA): Pflichten und Fristen",
+  "meta_description": "Cyber Resilience Act, Verordnung (EU) 2024/2847: Meldepflichten für ausgenutzte Schwachstellen ab 11.09.2026, übrige Pflichten ab 11.12.2027.",
+  "lead": "Die Verordnung (EU) 2024/2847 verpflichtet Hersteller von Produkten mit digitalen Elementen zu Cybersicherheitsvorgaben. Die Meldepflichten für aktiv ausgenutzte Schwachstellen gelten ab 11.09.2026, die übrigen Pflichten ab 11.12.2027.",
+  "aka": [
+   "Cyber Resilience Act",
+   "CRA",
+   "Verordnung (EU) 2024/2847",
+   "Cyberresilienz-Verordnung",
+   "CRA Meldepflicht Schwachstellen"
+  ],
+  "summary": "Hersteller von Produkten mit digitalen Elementen müssen Security-by-Design umsetzen, Schwachstellen managen und die Vorgaben zur CE-Kennzeichnung erfüllen.\n\nDie Meldepflichten für aktiv ausgenutzte Schwachstellen gelten seit dem 11.09.2026. Betroffene Hersteller sollten jetzt nachweisen können, dass ihr Meldeprozess funktioniert.\n\nDie übrigen Pflichten gelten ab dem 11.12.2027. Institute sollten vorher klären, ob sie für eigene digitale Produkte als Hersteller im Sinne der Verordnung gelten.",
+  "overview": [
+   "Der Cyber Resilience Act (CRA) ist die Verordnung (EU) 2024/2847 zur Cybersicherheit von Produkten mit digitalen Elementen. Die Meldung zur Veröffentlichung im Amtsblatt datiert vom 20.11.2024. Die Verordnung richtet Pflichten an Hersteller solcher Produkte. Dazu gehören Security-by-Design, Schwachstellenmanagement und CE-Kennzeichnung.",
+   "Die Pflichten greifen gestuft. Die Meldepflichten für aktiv ausgenutzte Schwachstellen sind seit dem 11.09.2026 anwendbar. Die übrigen Pflichten folgen am 11.12.2027. Für Compliance-Officer in Finanzinstituten ist zuerst die Rollenfrage wichtig: Stellt das Institut selbst Produkte bereit, bei denen es als Hersteller einzuordnen ist? Diese Einordnung muss anhand des Originaltextes erfolgen. Der Volltext lag für diese Seite nicht vor. Die Darstellung beschränkt sich deshalb auf die Eckpunkte."
+  ],
+  "facts": [
+   {
+    "label": "Rechtsakt",
+    "value": "Verordnung (EU) 2024/2847 (Cyber Resilience Act)"
+   },
+   {
+    "label": "Datum der Meldung",
+    "value": "20.11.2024"
+   },
+   {
+    "label": "Gegenstand",
+    "value": "Cybersicherheit von Produkten mit digitalen Elementen"
+   },
+   {
+    "label": "Adressaten",
+    "value": "Hersteller von Produkten mit digitalen Elementen"
+   },
+   {
+    "label": "Meldepflichten",
+    "value": "Ab 11.09.2026 für aktiv ausgenutzte Schwachstellen"
+   },
+   {
+    "label": "Übrige Pflichten",
+    "value": "Ab 11.12.2027"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Institute als Anbieter",
+    "note": "Betroffen, soweit sie Hersteller sind",
+    "detail": "Wer eigene Produkte mit digitalen Elementen bereitstellt, sollte anhand der Verordnung klären, ob er als Hersteller gilt.",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "VO (EU) 2024/2847",
+    "title": "Security-by-Design für digitale Produkte",
+    "text": "Hersteller von Produkten mit digitalen Elementen müssen Security-by-Design umsetzen. Cybersicherheit wird damit zur Anforderung an das Produkt. Ein Institut, das als Hersteller einzuordnen ist, sollte seine Produktentwicklung bis zum 11.12.2027 darauf ausrichten und die Umsetzung dokumentieren."
+   },
+   {
+    "ref": "VO (EU) 2024/2847",
+    "title": "Pflicht zum Schwachstellenmanagement",
+    "text": "Die Verordnung verlangt von Herstellern ein Schwachstellenmanagement. Betroffene Institute müssen daraus ableiten, wie sie Schwachstellen in ihren Produkten erkennen, bewerten und behandeln. Diese Ausgestaltung ist eine Umsetzungsempfehlung. Die Einzelanforderungen sind im Originaltext nachzuschlagen."
+   },
+   {
+    "ref": "VO (EU) 2024/2847",
+    "title": "CE-Kennzeichnung",
+    "text": "Zu den Herstellerpflichten gehört die CE-Kennzeichnung. Institute mit Herstellerrolle sollten klären, welche Produkte betroffen sind und welche Voraussetzungen der Originaltext für die Kennzeichnung nennt. Als Planungstermin für die übrigen Pflichten gilt der 11.12.2027."
+   },
+   {
+    "ref": "VO (EU) 2024/2847",
+    "title": "Meldepflichten seit 11.09.2026",
+    "text": "Für aktiv ausgenutzte Schwachstellen gelten ab dem 11.09.2026 Meldepflichten. Dieser Termin ist bereits verstrichen. Institute mit Herstellerrolle sollten umgehend prüfen, ob ein Meldeprozess eingerichtet ist und ob seit dem Stichtag meldepflichtige Fälle aufgetreten sind. Meldeweg, Empfänger, Inhalte und Meldefristen sind dem Originaltext zu entnehmen."
+   },
+   {
+    "ref": "VO (EU) 2024/2847",
+    "title": "Übrige Pflichten ab 11.12.2027",
+    "text": "Die übrigen Pflichten der Verordnung gelten ab dem 11.12.2027. Betroffene Institute sollten Rollenklärung, Lückenanalyse und Umsetzung so planen, dass Produktentwicklung, Schwachstellenmanagement und CE-Kennzeichnung zu diesem Termin geregelt sind."
+   }
+  ],
+  "todos": [
+   "Das Produktportfolio auf Produkte mit digitalen Elementen durchsehen und je Produkt die Herstellerrolle anhand des Originaltextes bewerten und dokumentieren.",
+   "Bei Herstellerrolle sofort belegen, dass die seit dem 11.09.2026 geltenden Meldepflichten für aktiv ausgenutzte Schwachstellen erfüllt werden.",
+   "Seit dem 11.09.2026 bekannt gewordene Schwachstellen in betroffenen Produkten auf eine mögliche Meldepflicht nachprüfen.",
+   "Für die ab dem 11.12.2027 geltenden Pflichten eine Lückenanalyse mit Maßnahmenplan und Verantwortlichen erstellen."
+  ],
+  "timeline": [
+   {
+    "date": "20.11.2024",
+    "label": "CRA im Amtsblatt",
+    "kind": "kern"
+   },
+   {
+    "date": "11.09.2026",
+    "label": "Meldepflichten gelten",
+    "kind": "frist"
+   },
+   {
+    "date": "11.12.2027",
+    "label": "Übrige Pflichten gelten",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Gegenstand und Adressaten",
+    "items": [
+     "Die Verordnung (EU) 2024/2847 regelt die Cybersicherheit von Produkten mit digitalen Elementen.",
+     "Die hier dargestellten Pflichten richten sich an die Hersteller dieser Produkte."
+    ]
+   },
+   {
+    "heading": "Pflichten der Hersteller",
+    "items": [
+     "Hersteller müssen Security-by-Design umsetzen.",
+     "Hersteller müssen ein Schwachstellenmanagement betreiben.",
+     "Zu den Pflichten gehört außerdem die CE-Kennzeichnung.",
+     "Für aktiv ausgenutzte Schwachstellen bestehen Meldepflichten."
+    ]
+   },
+   {
+    "heading": "Gestufte Geltung",
+    "items": [
+     "Die Meldepflichten für aktiv ausgenutzte Schwachstellen gelten ab dem 11.09.2026.",
+     "Die übrigen Pflichten gelten ab dem 11.12.2027."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Ab wann gelten die Pflichten des Cyber Resilience Act?",
+    "a": "Die Meldepflichten für aktiv ausgenutzte Schwachstellen gelten ab dem 11.09.2026. Die übrigen Pflichten gelten ab dem 11.12.2027."
+   },
+   {
+    "q": "Wen verpflichtet der Cyber Resilience Act?",
+    "a": "Er verpflichtet Hersteller von Produkten mit digitalen Elementen zu Security-by-Design, Schwachstellenmanagement und CE-Kennzeichnung."
+   },
+   {
+    "q": "Sind Finanzinstitute betroffen?",
+    "a": "Das hängt davon ab, ob ein Institut für ein Produkt als Hersteller gilt. Eine pauschale Aussage für Finanzinstitute lässt sich aus den vorliegenden Angaben nicht ableiten."
+   }
+  ],
+  "impact": "mittel",
+  "open_points": [
+   "Die Primärquelle auf EUR-Lex war nicht abrufbar (HTTP 202). Die Seite beruht nur auf den bisherigen Seitenangaben, hat keine Quellenverweise und ersetzt die Lektüre des Originals nicht.",
+   "Nicht belegt sind Definitionen, Anwendungsbereich, Ausnahmen, Übergangsregeln und das Zusammenspiel mit anderen Regelwerken, auch für Finanzinstitute.",
+   "Nicht belegt sind Meldefristen, Meldeempfänger, Konformitätsverfahren, Sanktionen, die einzelnen Produktanforderungen und die Artikelfundstellen."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Erfassung der Produkte und Herstellerrolle",
+     "change": "Die dargestellten Pflichten knüpfen an die Rolle als Hersteller eines Produkts mit digitalen Elementen an, deshalb braucht das Institut eine nachvollziehbare Einordnung seiner eigenen Produkte.",
+     "steps": [
+      "Die Fachbereiche erstellen gemeinsam mit der IT eine Liste der digitalen Produkte, die das Institut selbst entwickelt, entwickeln lässt oder anderen bereitstellt.",
+      "Die Rechtsabteilung bewertet je Produkt anhand der Definitionen im Originaltext der Verordnung (EU) 2024/2847, ob die Verordnung anwendbar ist und das Institut als Hersteller gilt.",
+      "Compliance dokumentiert das Ergebnis mit Begründung, auch bei negativem Befund, sodass die Einordnung für Prüfungen vorliegt.",
+      "Die Produktverantwortlichen legen neue oder wesentlich geänderte digitale Produkte erneut zur Einordnung vor, damit die Liste aktuell bleibt."
+     ]
+    },
+    {
+     "name": "Nachkontrolle der Meldefälle seit dem 11.09.2026",
+     "change": "Die Meldepflichten für aktiv ausgenutzte Schwachstellen gelten seit dem 11.09.2026, sodass bei Herstellerrolle schon jetzt Fälle meldepflichtig gewesen sein können.",
+     "steps": [
+      "Die IT stellt für betroffene Produkte alle seit dem 11.09.2026 bekannt gewordenen Schwachstellen mit Hinweisen auf eine aktive Ausnutzung zusammen.",
+      "Compliance gleicht diese Fälle mit den Meldevoraussetzungen im Originaltext ab und hält je Fall das Ergebnis fest.",
+      "Bei einer unterbliebenen Meldung bewertet die Rechtsabteilung das weitere Vorgehen und informiert den Vorstand über den Befund."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Meldung aktiv ausgenutzter Schwachstellen",
+     "change": "Institute mit Herstellerrolle benötigen seit dem 11.09.2026 einen Ablauf, der aktiv ausgenutzte Schwachstellen erkennt und zur Meldung bringt.",
+     "steps": [
+      "Die IT legt fest, über welche Quellen sie Hinweise auf eine aktive Ausnutzung erhält und wie sie diese bewertet.",
+      "Compliance entnimmt dem Originaltext Meldeweg, Empfänger, Inhalte und Fristen und überführt sie in eine verbindliche Arbeitsanweisung.",
+      "Das Institut benennt verantwortliche Personen mit Vertretung, die über die Meldung entscheiden und sie abgeben.",
+      "Die Beteiligten testen den Ablauf an einem Beispielfall und dokumentieren Ergebnis und offene Lücken."
+     ]
+    },
+    {
+     "name": "Entwicklung und Pflege digitaler Produkte",
+     "change": "Security-by-Design und Schwachstellenmanagement betreffen bei Herstellerrolle die Entwicklung und Betreuung der Produkte, wobei die übrigen Pflichten ab dem 11.12.2027 gelten.",
+     "steps": [
+      "Die IT vergleicht den heutigen Entwicklungsablauf mit den Anforderungen im Originaltext und erstellt daraus eine Liste der Lücken.",
+      "Die Produktverantwortlichen planen die Maßnahmen mit Terminen vor dem 11.12.2027 und weisen jeder Maßnahme eine verantwortliche Stelle zu.",
+      "Die Produktverantwortlichen klären die Voraussetzungen der CE-Kennzeichnung je Produkt und nehmen die nötigen Nachweise in die Freigabe auf.",
+      "Wirkt ein externer Entwickler mit, prüft die Rechtsabteilung, ob der Vertrag die nötigen Zulieferungen und Informationen zu Schwachstellen sichert."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Regelwerk zu Schwachstellen und Produktfreigabe",
+     "change": "Bei Herstellerrolle sollten die internen Vorgaben die Pflichten aus der Verordnung (EU) 2024/2847 mit ihren beiden Geltungsterminen abbilden.",
+     "steps": [
+      "Die IT ergänzt die Richtlinie zum Schwachstellenmanagement um die Bewertung und Meldung aktiv ausgenutzter Schwachstellen.",
+      "Die Produktverantwortlichen nehmen Security-by-Design und CE-Kennzeichnung als Prüfpunkte in die Vorgaben zur Produktfreigabe auf.",
+      "Compliance trägt die Termine 11.09.2026 und 11.12.2027 in das Rechtsinventar ein und ordnet jeder Pflicht eine verantwortliche Stelle zu."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Compliance steuert die Einordnung, pflegt das Rechtsinventar und überwacht bei Herstellerrolle die Meldepflichten und den Termin 11.12.2027.",
+     "workload": "mittel"
+    },
+    {
+     "name": "IT",
+     "detail": "Die IT erfasst digitale Produkte und verantwortet bei Herstellerrolle Schwachstellenmanagement, Security-by-Design und die fachliche Vorbereitung von Meldungen.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Rechtsabteilung",
+     "detail": "Die Rechtsabteilung bewertet anhand des Originaltextes Anwendungsbereich und Herstellerrolle und prüft betroffene Entwicklerverträge.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Produktmanagement / Fachbereiche",
+     "detail": "Die Fachbereiche melden ihre digitalen Produkte und planen bei Herstellerrolle die Anpassungen einschließlich CE-Kennzeichnung.",
+     "workload": "mittel"
+    }
+   ]
+  },
+  "sources": [],
+  "meta": {
+   "generated": "2026-11-29",
+   "model": "sonnet",
+   "source": "Quelle HTTP 202",
+   "dropped": 0,
+   "tokens": 11622
+  }
+ },
  "cra-2026-09-11-cyber-resilience-act-meldepflicht-startet": {
   "h1": "Cyber Resilience Act (CRA): Meldepflicht für Hersteller seit 11.09.2026",
   "seo_title": "CRA-Meldepflicht für Hersteller seit 11.09.2026",
@@ -26562,6 +27208,619 @@
    "source": "HTML, 15993 Zeichen, gekürzt auf 12000",
    "dropped": 1,
    "tokens": 11815
+  }
+ },
+ "csdr-2025-10-14-verkuerzung-des-abwicklungszyklus-auf-t-1-im-amtsblatt-veroeffentlicht": {
+  "h1": "T+1: Kürzerer Abwicklungszyklus für Wertpapiergeschäfte (VO (EU) 2025/2075)",
+  "seo_title": "T+1 ab 11.10.2027: CSDR-Änderung (VO (EU) 2025/2075)",
+  "meta_description": "T+1 gilt ab 11.10.2027: Die CSDR-Änderung verkürzt den verbindlichen Abwicklungszyklus von T+2. Bestimmte Wertpapierfinanzierungen sind ausgenommen.",
+  "lead": "Eine im Amtsblatt veröffentlichte Verordnung ändert die CSDR und verkürzt den verbindlichen Abwicklungszyklus für Wertpapiergeschäfte von T+2 auf T+1. Die Neuregelung gilt ab dem 11.10.2027.",
+  "aka": [
+   "T+1 Umstellung",
+   "CSDR T+1",
+   "Verordnung (EU) 2025/2075",
+   "Abwicklungszyklus T+1",
+   "T+1 Settlement EU"
+  ],
+  "summary": "Der verbindliche Abwicklungszyklus für Wertpapiergeschäfte sinkt durch eine Änderung der CSDR von T+2 auf T+1. Für die Abwicklung steht damit ein Geschäftstag weniger zur Verfügung.\n\nDie Verkürzung gilt ab dem 11.10.2027. Institute sollten Abläufe, Systeme und Schnittstellen so planen, dass sie zu diesem Termin T+1-fähig sind.\n\nBestimmte Wertpapierfinanzierungsgeschäfte sind ausgenommen, wenn sie entsprechend dokumentiert sind. Institute dürfen die Ausnahme deshalb nicht allein aus der Bezeichnung eines Geschäfts ableiten.",
+  "overview": [
+   "Die Verordnung mit der Kennung (EU) 2025/2075 ändert die CSDR. Im Kern verkürzt sie den verbindlichen Abwicklungszyklus für Wertpapiergeschäfte von T+2 auf T+1. T steht für den Handelstag. Die Neuregelung gilt ab dem 11.10.2027. Für bestimmte Wertpapierfinanzierungsgeschäfte besteht bei entsprechender Dokumentation eine Ausnahme.",
+   "Der Verordnungstext war für diese Darstellung nicht abrufbar. Sie beruht allein auf den Kurzangaben der Meldung. Die genaue Abgrenzung des Anwendungsbereichs, die Voraussetzungen der Ausnahme und die geänderten Artikel sollten Sie vor Umsetzungsentscheidungen im Amtsblatttext nachschlagen. Die Hinweise zu Kontrollen, Prozessen und Regelwerken weiter unten sind Umsetzungsempfehlungen der Redaktion. Sie sind keine belegten Einzelvorgaben der Verordnung."
+  ],
+  "facts": [
+   {
+    "label": "Kennung",
+    "value": "Verordnung (EU) 2025/2075"
+   },
+   {
+    "label": "Geänderter Rechtsakt",
+    "value": "CSDR"
+   },
+   {
+    "label": "Bisheriger Zyklus",
+    "value": "T+2"
+   },
+   {
+    "label": "Neuer Zyklus",
+    "value": "T+1"
+   },
+   {
+    "label": "Geltung ab",
+    "value": "11.10.2027"
+   },
+   {
+    "label": "Ausnahme",
+    "value": "Bestimmte Wertpapierfinanzierungsgeschäfte bei entsprechender Dokumentation"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Banken",
+    "note": "Bei eigenem oder Kunden-Wertpapiergeschäft",
+    "detail": "Relevant, soweit die Bank Wertpapiergeschäfte tätigt oder abwickelt, die dem verbindlichen Abwicklungszyklus unterliegen.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Wertpapierinstitute",
+    "note": "Bei erfassten Wertpapiergeschäften",
+    "detail": "Zu klären ist, welche eigenen und für Kunden ausgeführten Geschäfte künftig an T+1 abzuwickeln sind.",
+    "status": "betroffen"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "CSDR",
+    "title": "Abwicklungszyklus sinkt von T+2 auf T+1",
+    "text": "Bisher gilt ein verbindlicher Abwicklungszyklus von T+2, künftig von T+1. Das Zeitfenster zwischen Handel und Abwicklung wird um einen Geschäftstag kürzer. Institute sollten daraus ableiten, welche Arbeitsschritte heute den zweiten Tag nutzen. Diese Schritte müssen voraussichtlich früher beginnen, schneller laufen oder stärker automatisiert werden."
+   },
+   {
+    "ref": "",
+    "title": "Geltung ab dem 11.10.2027",
+    "text": "Die Verkürzung gilt ab dem 11.10.2027. Die Umsetzungsplanung sollte Anpassungen, Tests und die Abstimmung mit externen Beteiligten so terminieren, dass der Betrieb zu diesem Datum auf T+1 umgestellt ist. Zu klären ist auch, wie Geschäfte rund um den Stichtag behandelt werden. Die Meldung enthält dazu keine Angaben."
+   },
+   {
+    "ref": "",
+    "title": "Ausnahme für bestimmte Wertpapierfinanzierungen",
+    "text": "Bestimmte Wertpapierfinanzierungsgeschäfte sind bei entsprechender Dokumentation ausgenommen. Nicht belegt ist hier, welche Geschäftsarten erfasst sind und welche Anforderungen die Dokumentation erfüllen muss. Institute sollten beides im Verordnungstext nachschlagen, bevor sie Geschäfte in Systemen oder Verträgen als ausgenommen einstufen."
+   }
+  ],
+  "todos": [
+   "Verordnungstext im Amtsblatt auswerten, insbesondere Anwendungsbereich, geänderte Artikel und Voraussetzungen der Ausnahme.",
+   "Alle Abläufe und Systeme erfassen, die heute auf eine Abwicklung an T+2 ausgelegt sind.",
+   "Umsetzungs- und Testplan mit Verantwortlichen und Meilensteinen auf den 11.10.2027 ausrichten.",
+   "Wertpapierfinanzierungsgeschäfte identifizieren, für die die Ausnahme in Betracht kommt, und deren Dokumentation gegen den Verordnungstext abgleichen."
+  ],
+  "timeline": [
+   {
+    "date": "14.10.2025",
+    "label": "T+1-Verordnung im Amtsblatt",
+    "kind": "kern"
+   },
+   {
+    "date": "11.10.2027",
+    "label": "T+1 gilt",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Gegenstand: Änderung der CSDR",
+    "items": [
+     "Die Verordnung ändert die CSDR.",
+     "Sie verkürzt den verbindlichen Abwicklungszyklus für Wertpapiergeschäfte von T+2 auf T+1."
+    ]
+   },
+   {
+    "heading": "Geltungsbeginn",
+    "items": [
+     "Die Neuregelung gilt ab dem 11.10.2027.",
+     "Bis zu diesem Termin sollten Institute ihre Umstellung auf den kürzeren Zyklus abgeschlossen haben."
+    ]
+   },
+   {
+    "heading": "Ausnahme für Wertpapierfinanzierungsgeschäfte",
+    "items": [
+     "Bestimmte Wertpapierfinanzierungsgeschäfte sind von der Verkürzung ausgenommen.",
+     "Die Ausnahme ist an eine entsprechende Dokumentation geknüpft."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Ab wann gilt T+1?",
+    "a": "Die Verkürzung des verbindlichen Abwicklungszyklus von T+2 auf T+1 gilt ab dem 11.10.2027."
+   },
+   {
+    "q": "Gibt es Ausnahmen?",
+    "a": "Ja. Bestimmte Wertpapierfinanzierungsgeschäfte sind bei entsprechender Dokumentation ausgenommen. Die genauen Voraussetzungen sollten Sie im Verordnungstext nachschlagen."
+   },
+   {
+    "q": "Welcher Rechtsakt wird geändert?",
+    "a": "Die Verordnung ändert die CSDR und verkürzt dort den verbindlichen Abwicklungszyklus für Wertpapiergeschäfte."
+   }
+  ],
+  "impact": "hoch",
+  "open_points": [
+   "Die Primärquelle war nicht abrufbar (HTTP 202). Alle Fakten stammen aus der bestehenden Seite, die Kennung 2025/2075 aus deren Quellenlink. Quellenverweise fehlen deshalb.",
+   "Nicht belegt sind geänderte Artikel, erfasste Instrumente und Geschäfte, Adressaten, Art und Dokumentation der ausgenommenen Finanzierungsgeschäfte sowie Übergangsregeln.",
+   "Die Seite nennt als Meldungsdatum den 14.10.2025. Ob dies der Tag der Amtsblattveröffentlichung ist, sowie Verabschiedung und Inkrafttreten ließen sich nicht am Originaltext bestätigen."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Überwachung offener Geschäfte bis zur Abwicklung an T+1",
+     "change": "Der Abwicklungszyklus sinkt ab dem 11.10.2027 von T+2 auf T+1, sodass für das Erkennen und Beheben von Abweichungen weniger Zeit bleibt.",
+     "steps": [
+      "Die Abwicklungsfunktion erfasst alle Abgleiche und Freigaben, die heute erst nach dem Handelstag stattfinden, und dokumentiert deren Zeitpunkte in einer Übersicht.",
+      "Sie legt für jeden dieser Schritte einen neuen spätesten Zeitpunkt fest, der eine Abwicklung an T+1 ermöglicht.",
+      "Sie definiert, ab wann ein ungeklärtes Geschäft eskaliert wird und wer dann entscheidet.",
+      "Compliance gleicht das angepasste Kontrollkonzept mit dem Verordnungstext ab und hält offene Auslegungsfragen mit Verantwortlichen fest."
+     ]
+    },
+    {
+     "name": "Einstufung ausgenommener Wertpapierfinanzierungsgeschäfte",
+     "change": "Die Ausnahme gilt nur für bestimmte Wertpapierfinanzierungsgeschäfte mit entsprechender Dokumentation, weshalb jede Einstufung nachvollziehbar belegt sein sollte.",
+     "steps": [
+      "Die Rechtsabteilung leitet aus dem Verordnungstext die erfassten Geschäftsarten und die Dokumentationsanforderungen als Prüfkriterien ab.",
+      "Der Fachbereich gleicht seine Geschäftsarten und Vertragsunterlagen gegen diese Kriterien ab und hält je Geschäftsart das Ergebnis fest.",
+      "Die IT bildet mit dem Fachbereich ein Kennzeichen ab, das nur bei nachgewiesener Dokumentation eine vom T+1-Zyklus abweichende Behandlung zulässt.",
+      "Eine nachgelagerte Kontrolle gleicht als ausgenommen gekennzeichnete Geschäfte mit den Nachweisen ab und meldet fehlende Belege an die verantwortliche Stelle."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Nachhandelsprozess vom Abschluss bis zur Abwicklung",
+     "change": "Alle Schritte zwischen Geschäftsabschluss und Abwicklung müssen in einen um einen Geschäftstag kürzeren Zyklus passen.",
+     "steps": [
+      "Die Abwicklungsfunktion nimmt den Ist-Ablauf mit Uhrzeiten, manuellen Eingriffen und Übergaben auf und markiert alle Schritte, die T+2 voraussetzen.",
+      "Sie legt mit den beteiligten Bereichen einen Zielablauf fest, der Datenklärung und Bereitstellung von Geld und Wertpapieren rechtzeitig vor der Abwicklung vorsieht.",
+      "Die IT prüft für jede Schnittstelle und Stapelverarbeitung, ob ihre Laufzeit zum Zielablauf passt, und liefert eine Liste der nötigen Änderungen.",
+      "Die Projektleitung stimmt Zeitvorgaben mit Kunden, Gegenparteien und Dienstleistern ab und plant gemeinsame Tests vor dem 11.10.2027."
+     ]
+    },
+    {
+     "name": "Liquiditäts- und Wertpapierdisposition",
+     "change": "Bei Abwicklung an T+1 müssen Geld und Wertpapiere einen Geschäftstag früher verfügbar sein als bei T+2.",
+     "steps": [
+      "Die Disposition ermittelt, welche Bestands- und Liquiditätsinformationen heute erst nach der benötigten Zeit vorliegen würden.",
+      "Sie prüft, ob Beschaffungswege, einschließlich Währungsbeschaffung und Rückruf verliehener Wertpapiere, in den kürzeren Zyklus passen, und dokumentiert Engpässe.",
+      "Sie legt für jeden Engpass eine Maßnahme mit Verantwortlichem und Umsetzungstermin fest."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Arbeitsanweisungen zur Wertpapierabwicklung",
+     "change": "Regelungen und Fristen, die auf T+2 aufbauen, passen ab dem 11.10.2027 nicht mehr zum verbindlichen Abwicklungszyklus.",
+     "steps": [
+      "Die Abwicklungsfunktion durchsucht ihre Anweisungen nach T+2 und nach daraus abgeleiteten internen Fristen.",
+      "Sie aktualisiert Zeitvorgaben, Zuständigkeiten und Eskalationswege und legt die Fassung mit Wirkung zum Umstellungstermin zur Freigabe vor.",
+      "Sie beschreibt die Ausnahme für Wertpapierfinanzierungsgeschäfte mit den aus dem Verordnungstext abgeleiteten Nachweisanforderungen."
+     ]
+    },
+    {
+     "name": "Kunden-, Gegenpartei- und Dienstleisterverträge",
+     "change": "Vertragliche Fristen und Abwicklungsbedingungen können auf T+2 ausgerichtet sein und die Dokumentation für die Ausnahme berühren.",
+     "steps": [
+      "Die Rechtsabteilung ermittelt Vertragsmuster und Bedingungen mit Bezug auf T+2 oder davon abhängige Fristen und erstellt eine Änderungsliste.",
+      "Sie entscheidet je Dokument, ob eine Anpassung nötig ist, und plant die Umsetzung so, dass geänderte Regelungen zum 11.10.2027 wirken."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Zahlungsverkehr / Marktservice",
+     "detail": "Stellt, soweit dort die Abwicklung liegt, Abläufe, Abgleiche und Eskalationen auf T+1 um und koordiniert die Tests.",
+     "workload": "hoch"
+    },
+    {
+     "name": "IT",
+     "detail": "Passt Systeme, Schnittstellen, Verarbeitungsläufe und Geschäftskennzeichen an den kürzeren Zyklus an und testet sie.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Vertrieb / Markt",
+     "detail": "Klärt mit Handel und Kundenbetreuung, wie Geschäftsdaten früher vollständig vorliegen und welche Kunden neue Zeitvorgaben benötigen.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Rechtsabteilung",
+     "detail": "Wertet Anwendungsbereich und Ausnahme im Verordnungstext aus und passt betroffene Vertragsunterlagen an.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Die Compliance-Funktion verfolgt den Umsetzungsstand bis zum 11.10.2027 und hinterfragt die Nachweise für ausgenommene Geschäfte.",
+     "workload": "mittel"
+    }
+   ]
+  },
+  "sources": [],
+  "meta": {
+   "generated": "2026-11-29",
+   "model": "sonnet",
+   "source": "Quelle HTTP 202",
+   "dropped": 0,
+   "tokens": 11508
+  }
+ },
+ "csdr-2025-10-14-verordnung-eu-2025-2075-t-1-abwicklung-ab-11-10-2027": {
+  "h1": "T+1-Abwicklung in der EU: Änderung der CSDR (Verordnung (EU) 2025/2075)",
+  "seo_title": "T+1 in der EU: Verordnung (EU) 2025/2075 ab 11.10.2027",
+  "meta_description": "T+1 gilt ab 11.10.2027: Die VO (EU) 2025/2075 verkürzt die Abwicklung an EU-Handelsplätzen auf einen Geschäftstag. Ausnahmen gelten u. a. für Repos.",
+  "lead": "Die Verordnung (EU) 2025/2075 ändert die Verordnung (EU) Nr. 909/2014 (CSDR) und verkürzt den Abwicklungszyklus für die erfassten, an Handelsplätzen ausgeführten Geschäfte mit übertragbaren Wertpapieren auf T+1. Sie gilt ab dem 11.10.2027.",
+  "aka": [
+   "T+1 Verordnung",
+   "VO (EU) 2025/2075",
+   "CSDR T+1",
+   "Verkürzter Abwicklungszyklus",
+   "T+1 Settlement EU"
+  ],
+  "summary": "Ab dem 11.10.2027 ist bei den erfassten, an Handelsplätzen ausgeführten Geschäften mit übertragbaren Wertpapieren spätestens der erste Geschäftstag nach Abschluss der vorgesehene Abwicklungstag. Bisher war es von Ausnahmen abgesehen spätestens der zweite Geschäftstag[1].\n\nNicht unter die T+1-Vorgabe fallen privat abgeschlossene, aber an einem Handelsplatz ausgeführte Geschäfte sowie bilateral ausgeführte, aber einem Handelsplatz gemeldete Geschäfte. Ausgenommen ist auch das erste Geschäft bei der erstmaligen Einbuchung der Wertpapiere in den Effektengiro nach Art. 3 Abs. 2 CSDR[1].\n\nWertpapierleihe, Kauf-/Rückverkauf- und Verkauf-/Rückkaufgeschäfte sowie Pensionsgeschäfte sind nur ausgenommen, wenn sie als ein einziges Geschäft mit zwei verbundenen Vorgängen dokumentiert sind. Ohne diese Dokumentation sollen sie der T+1-Anforderung unterliegen[1].\n\nLaut Erwägungsgründen kann die Kommission bei einem erheblichen Risiko deutlich steigender Abwicklungsfehler erwägen, die Regeln zur Berechnung der Geldbußen anzupassen oder andere Maßnahmen zu ergreifen. ESMA soll die Abwicklungseffizienz überwachen und rund um die Umstellung häufiger berichten[1].\n\nInstitute müssen Handels-, Allokations-, Clearing- und Fonds-Abwicklungsprozesse sowie die Liquiditätssteuerung auf den kürzeren Zyklus umstellen.",
+  "overview": [
+   "Die „Verordnung (EU) 2025/2075 des Europäischen Parlaments und des Rates vom 8. Oktober 2025 zur Änderung der Verordnung (EU) Nr. 909/2014 in Bezug auf einen verkürzten Abwicklungszyklus in der Union“ wurde am 14.10.2025 im Amtsblatt veröffentlicht. Sie ist eine gezielte Änderung der CSDR. Im Kern fasst sie Art. 5 Abs. 2 neu. Außerdem ergänzt und ändert sie die Berichtsregeln in Art. 74 und fügt in Art. 75 Abs. 1 einen Prüfpunkt zur Ausnahme für bestimmte Wertpapierfinanzierungsgeschäfte ein[1].",
+   "Anlass ist der weltweite Trend zu kürzeren Abwicklungszeiträumen. Viele Drittländer sind auf T+1 übergegangen, stellen gerade um oder planen dies. ESMA kam in ihrem Bericht vom 18.11.2024 zu dem Schluss, dass T+1 in der Union Marktrisiken, vor allem Gegenpartei- und Volatilitätsrisiken, erheblich verringern würde. Zudem würde Kapital frei, das nicht mehr für Einschusszahlungen nötig ist. Die Kommission teilt diese Einschätzung. Der spätere Geltungsbeginn soll allen Beteiligten eine ausreichende, koordinierte und fristgerechte Umstellung ermöglichen[1]."
+  ],
+  "facts": [
+   {
+    "label": "Rechtsakt",
+    "value": "Verordnung (EU) 2025/2075 vom 08.10.2025, ABl. L vom 14.10.2025"
+   },
+   {
+    "label": "Geändertes Gesetz",
+    "value": "Verordnung (EU) Nr. 909/2014 (CSDR), Art. 5, 74 und 75"
+   },
+   {
+    "label": "Neuer Zyklus",
+    "value": "Spätestens erster Geschäftstag nach Abschluss (T+1), bisher grundsätzlich T+2"
+   },
+   {
+    "label": "Geltungsbeginn",
+    "value": "11.10.2027"
+   },
+   {
+    "label": "Inkrafttreten",
+    "value": "Am zwanzigsten Tag nach Veröffentlichung im Amtsblatt"
+   },
+   {
+    "label": "Wirkung",
+    "value": "In allen Teilen verbindlich und unmittelbar in jedem Mitgliedstaat"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Banken",
+    "note": "Bei erfassten Geschäften an Handelsplätzen",
+    "status": "betroffen",
+    "detail": "Für erfasste Wertpapiergeschäfte gilt T+1. Bei Wertpapierleihe und Repos entscheidet die Dokumentation über die Ausnahme."
+   },
+   {
+    "name": "Wertpapierfirmen",
+    "note": "Handel und Abwicklung unter T+1",
+    "status": "betroffen",
+    "detail": "Wer erfasste Geschäfte an Handelsplätzen ausführt, muss die Abwicklung auf den ersten Geschäftstag nach Abschluss ausrichten."
+   },
+   {
+    "name": "Kapitalverwalter",
+    "note": "Bei erfassten Fondstransaktionen",
+    "status": "betroffen",
+    "detail": "Erfasste Wertpapiergeschäfte für Fonds an Handelsplätzen folgen T+1. Fonds-Abwicklungsprozesse sind anzupassen."
+   },
+   {
+    "name": "Zentralverwahrer",
+    "note": "Abwicklung im kürzeren Zyklus",
+    "status": "betroffen",
+    "detail": "Der verkürzte Zyklus betrifft die Abwicklung. Freiwillige Abwicklung am Handelstag bleibt möglich, sofern technisch machbar."
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Art. 1 Nr. 1, Art. 5 Abs. 2 UAbs. 1",
+    "title": "Abwicklungszyklus sinkt von T+2 auf T+1",
+    "text": "Vorher (sinngemäß nach Erwägungsgrund 1): Von bestimmten Ausnahmen abgesehen war der vorgesehene Abwicklungstag spätestens der zweite Geschäftstag nach Abschluss. Nachher: Bei Geschäften mit übertragbaren Wertpapieren nach Art. 5 Abs. 1, die an Handelsplätzen ausgeführt werden, ist er „spätestens der erste Geschäftstag nach dem betreffenden Abschluss“[1]. Die Änderung ist materiell. Das Institut muss alle Schritte bis zur Abwicklung so takten, dass erfasste Geschäfte ab dem 11.10.2027 diesen Termin einhalten können[1]."
+   },
+   {
+    "ref": "Art. 5 Abs. 2 UAbs. 2 Buchst. a und b",
+    "title": "Ausnahmen für private und bilaterale Geschäfte",
+    "text": "Neue Fassung: Die T+1-Anforderung gilt nicht für Geschäfte, die privat abgeschlossen, aber an einem Handelsplatz ausgeführt werden (Buchst. a). Sie gilt auch nicht für Geschäfte, die bilateral ausgeführt, aber einem Handelsplatz gemeldet werden (Buchst. b)[1]. Den früheren Wortlaut gibt die Quelle nicht wieder. Ob sich diese Ausnahmen materiell ändern, lässt sich daher nicht beurteilen[1]. Für die Praxis muss das Institut diese Fälle in seinen Systemen eindeutig von den T+1-pflichtigen Geschäften unterscheiden können[1]."
+   },
+   {
+    "ref": "Art. 5 Abs. 2 UAbs. 2 Buchst. c",
+    "title": "Ausnahme für das erste Geschäft bei Ersteinbuchung",
+    "text": "Neue Fassung: Ausgenommen ist das erste Geschäft, wenn die betreffenden übertragbaren Wertpapiere nach Art. 3 Abs. 2 CSDR erstmals im Effektengiro eingebucht werden[1]. Den früheren Wortlaut gibt die Quelle nicht wieder[1]. Die Ausnahme ist ausdrücklich auf das erste Geschäft begrenzt. Das Institut sollte daraus ableiten, dass Folgegeschäfte nicht allein wegen der Ersteinbuchung ausgenommen sind[1]."
+   },
+   {
+    "ref": "Art. 5 Abs. 2 UAbs. 2 Buchst. d",
+    "title": "Bedingte Ausnahme für Wertpapierfinanzierungsgeschäfte",
+    "text": "Neue Fassung: Ausgenommen sind (i) Wertpapierleihgeschäfte nach Art. 3 Nr. 7, (ii) Kauf-/Rückverkauf- oder Verkauf-/Rückkaufgeschäfte nach Art. 3 Nr. 8 und (iii) Pensionsgeschäfte nach Art. 3 Nr. 9 der Verordnung (EU) 2015/2365. Bedingung ist die Dokumentation als ein einziges Geschäft aus zwei miteinander verbundenen Vorgängen[1]. Grund sind die nicht standardisierten Geschäfte und Abwicklungszeiträume. Die Bedingung soll Umgehungen verhindern. Nicht so dokumentierte Geschäfte sollen der T+1-Anforderung unterliegen[1]. Die Änderung ist materiell. Das Institut muss die Dokumentation je erfasstem Geschäft nachweisen können[1]."
+   },
+   {
+    "ref": "Erwägungsgrund 5",
+    "title": "Lombardgeschäfte brauchen keine Ausnahme",
+    "text": "Der Gesetzgeber hält für Lombardgeschäfte keine ausdrückliche Ausnahme für erforderlich. Sie sind keine Geschäfte mit übertragbaren Wertpapieren und unterliegen deshalb nicht der T+1-Anforderung[1]. Das ist eine Klarstellung in den Erwägungsgründen und kein eigener Ausnahmetatbestand im verfügenden Teil. Das Institut kann sie bei der Abgrenzung seiner Geschäftsarten heranziehen[1]."
+   },
+   {
+    "ref": "Art. 74 Abs. 1 Buchst. a Ziff. ia",
+    "title": "Neue Berichtskategorien eingefügt",
+    "text": "Vorher: Diese Ziffer wird neu eingefügt. Nachher: „die Kategorien von Geschäften, der vorgesehene Abwicklungstag für die Geschäfte und ob die Geschäfte an Handelsplätzen ausgeführt werden“[1]. Die Änderung ergänzt die Berichtsinhalte des Art. 74 materiell. Eine ausdrückliche neue Meldepflicht für Institute enthält der Änderungstext nicht[1]."
+   },
+   {
+    "ref": "Art. 74 Abs. 2 UAbs. 1 Buchst. d",
+    "title": "Bestimmte Berichte auf Verlangen der Kommission",
+    "text": "Vorher: Den früheren Wortlaut gibt die Quelle nicht wieder. Nachher: „die Berichte gemäß Absatz 1 Buchstabe a Ziffer ia sowie Buchstaben e, h, j und k auf Verlangen der Kommission“[1]. Damit ist auch der Bericht zur neuen Ziff. ia auf Verlangen der Kommission vorgesehen. Die Regel betrifft das Berichtswesen nach Art. 74. Eine unmittelbare Institutspflicht nennt der Änderungstext nicht[1]."
+   },
+   {
+    "ref": "Art. 75 Abs. 1 Buchst. aa",
+    "title": "Prüfpunkt zur Ausnahme für Finanzierungsgeschäfte",
+    "text": "Vorher: Der Buchstabe wird neu eingefügt. Nachher erfasst er die Auswirkungen der Ausnahme für bestimmte Wertpapierfinanzierungsgeschäfte von der T+1-Anforderung auf den Markt und die Rechtfertigung dieser Ausnahme[1]. Die Rechtfertigung der Ausnahme wird damit ausdrücklich zum Gegenstand des Art. 75. Institute sollten die Entwicklung beobachten und die Ausnahme in ihren Prozessen änderbar abbilden[1]."
+   },
+   {
+    "ref": "Art. 2",
+    "title": "Geltung ab dem 11.10.2027",
+    "text": "Die Verordnung tritt am zwanzigsten Tag nach ihrer Veröffentlichung im Amtsblatt in Kraft. Sie gilt ab dem 11.10.2027, ist in allen Teilen verbindlich und gilt unmittelbar in jedem Mitgliedstaat[1]. Der Geltungsbeginn wurde aufgeschoben, damit alle Beteiligten koordiniert und fristgerecht umstellen können[1]. Das Institut muss seine Umsetzung einschließlich Tests und Abstimmung mit Dritten vor diesem Datum abschließen[1]."
+   }
+  ],
+  "todos": [
+   "Umsetzungsprogramm T+1 mit Verantwortlichen und Meilensteinen aufsetzen, damit alle erfassten Prozesse vor dem 11.10.2027 umgestellt und getestet sind.",
+   "Geschäftsarten nach Art. 5 Abs. 2 CSDR neu klassifizieren und in den Systemen als T+1-pflichtig oder ausgenommen kennzeichnen.",
+   "Dokumentation von Wertpapierleihe, Kauf-/Rückverkauf-, Verkauf-/Rückkauf- und Pensionsgeschäften darauf prüfen, ob sie je ein einziges Geschäft aus zwei verbundenen Vorgängen abbildet, und Lücken schließen.",
+   "Handels-, Allokations-, Clearing- und Fonds-Abwicklungsprozesse sowie die Liquiditätssteuerung auf den kürzeren Zyklus umstellen.",
+   "Maßnahmen der Kommission zu Geldbußen und Berichte der ESMA zur Abwicklungseffizienz in das Regulatorik-Monitoring aufnehmen."
+  ],
+  "timeline": [
+   {
+    "date": "18.11.2024",
+    "label": "ESMA-Bericht zu T+1",
+    "kind": "schritt"
+   },
+   {
+    "date": "10.09.2025",
+    "label": "Standpunkt des EU-Parlaments",
+    "kind": "schritt"
+   },
+   {
+    "date": "29.09.2025",
+    "label": "Beschluss des Rates",
+    "kind": "schritt"
+   },
+   {
+    "date": "08.10.2025",
+    "label": "Verordnung erlassen",
+    "kind": "schritt"
+   },
+   {
+    "date": "14.10.2025",
+    "label": "Veröffentlichung im Amtsblatt",
+    "kind": "kern"
+   },
+   {
+    "date": "11.10.2027",
+    "label": "Geltungsbeginn T+1",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Erwägungsgründe 1 bis 4: Ausgangslage und Ziel",
+    "items": [
+     "Art. 5 Abs. 2 CSDR sah für die meisten an Handelsplätzen ausgeführten Wertpapiergeschäfte von Ausnahmen abgesehen die Abwicklung spätestens am zweiten Geschäftstag nach Abschluss vor (T+2)[1].",
+     "Längere Abwicklungszeiträume erhöhen das Risiko der Beteiligten und schränken die Möglichkeiten von Käufern und Verkäufern für andere Geschäfte ein[1].",
+     "Der weltweite Übergang zu kürzeren Zyklen führt zu Diskrepanzen zwischen EU-Märkten und globalen Märkten, deren Kosten mit weiteren Umstellungen steigen. Einige Kapitalmärkte nutzen für bestimmte Geschäfte bereits T+0, und auch Zentralverwahrer in der EU wickeln nicht unerheblich viele Geschäfte auf T+0-Basis ab[1].",
+     "Laut ESMA-Bericht vom 18.11.2024 senkt T+1 vor allem Gegenpartei- und Volatilitätsrisiken erheblich und setzt Kapital frei, das nicht mehr für Einschusszahlungen benötigt wird[1].",
+     "T+1 soll zudem die Kosten der Diskrepanz beseitigen, Standards und Marktpraktiken bei Kapitalmaßnahmen weiter harmonisieren und die Wettbewerbsfähigkeit der EU-Kapitalmärkte stärken[1].",
+     "Zentralverwahrer dürfen Geschäfte weiterhin freiwillig direkt am Handelstag abwickeln, sofern dies technisch machbar ist[1]."
+    ]
+   },
+   {
+    "heading": "Erwägungsgrund 5: Wertpapierfinanzierungsgeschäfte",
+    "items": [
+     "Wertpapierfinanzierungsgeschäfte dienen der flexiblen Steuerung von Liquiditäts- und Finanzierungsbedarf und werden laut Markttrends zunehmend an Handelsplätzen genutzt[1].",
+     "Wegen ihrer fehlenden Standardisierung, auch bei den Abwicklungszeiträumen, sollen bestimmte Geschäfte ausgenommen werden. Ihre Ausführung an Handelsplätzen soll nicht behindert werden[1].",
+     "Gegen Umgehungen gilt die Ausnahme nur bei Dokumentation als ein einziges Geschäft aus zwei verbundenen Vorgängen. Nicht dokumentierte Geschäfte sollen der T+1-Anforderung unterliegen[1].",
+     "Lombardgeschäfte sind keine Geschäfte mit übertragbaren Wertpapieren und benötigen deshalb keine ausdrückliche Ausnahme[1]."
+    ]
+   },
+   {
+    "heading": "Erwägungsgründe 6 und 7: Abwicklungsfehler und ESMA-Überwachung",
+    "items": [
+     "Die CSDR sieht Maßnahmen gegen gescheiterte Abwicklungen vor, darunter Geldbußen für ausfallende Teilnehmer. Deren Berechnungsparameter stehen in der Delegierten Verordnung (EU) 2017/389[1].",
+     "Es wird erwartet, dass die Kommission Marktentwicklungen, Umfang der Abwicklungsfehler und Bereitschaft der Branche verfolgt. Sie soll prüfen, ob durch den Übergang ein erhebliches Risiko eines wesentlichen Anstiegs der Abwicklungsfehler besteht[1].",
+     "Bei einem solchen Risiko kann die Kommission, falls erforderlich, eine Anpassung der Delegierten Verordnung (EU) 2017/389 oder andere geeignete Maßnahmen im Rahmen der CSDR-Befugnisse erwägen. Diese sollen finanzielle und nicht finanzielle Nachteile mindern[1].",
+     "Etwaige Anpassungen sollen befristet und verhältnismäßig sein und übermäßige Kosten für die Branche vermeiden[1].",
+     "ESMA soll die Abwicklungseffizienz beim Übergang überwachen und in den Monaten unmittelbar davor und danach häufiger berichten[1].",
+     "Besondere Aufmerksamkeit soll ESMA der Abwicklungseffizienz von Wertpapierfinanzierungsgeschäften an und außerhalb von Handelsplätzen widmen[1]."
+    ]
+   },
+   {
+    "heading": "Erwägungsgründe 8 bis 10: Rechtsrahmen und Vorbereitung",
+    "items": [
+     "Die CSDR ist entsprechend zu ändern. Das Ziel lässt sich besser auf Unionsebene erreichen, und die Verordnung geht nicht über das Erforderliche hinaus (Subsidiarität und Verhältnismäßigkeit)[1].",
+     "Der Geltungsbeginn wird aufgeschoben, damit alle Beteiligten ausreichend vorbereitet sind und koordiniert sowie fristgerecht auf T+1 übergehen können[1]."
+    ]
+   },
+   {
+    "heading": "Art. 1 Nr. 1: Neufassung von Art. 5 Abs. 2 CSDR",
+    "items": [
+     "Für erfasste Geschäfte an Handelsplätzen ist der vorgesehene Abwicklungstag spätestens der erste Geschäftstag nach Abschluss[1].",
+     "Ausgenommen sind privat abgeschlossene, aber an einem Handelsplatz ausgeführte Geschäfte sowie bilateral ausgeführte, aber einem Handelsplatz gemeldete Geschäfte[1].",
+     "Ausgenommen ist das erste Geschäft bei erstmaliger Einbuchung der Wertpapiere in den Effektengiro nach Art. 3 Abs. 2[1].",
+     "Wertpapierleihe, Kauf-/Rückverkauf- oder Verkauf-/Rückkaufgeschäfte und Pensionsgeschäfte nach Art. 3 Nr. 7 bis 9 der Verordnung (EU) 2015/2365 sind bei Dokumentation als einheitliches Geschäft mit zwei verbundenen Vorgängen ausgenommen[1]."
+    ]
+   },
+   {
+    "heading": "Art. 1 Nr. 2 und 3: Änderungen der Art. 74 und 75 CSDR",
+    "items": [
+     "Art. 74 Abs. 1 Buchst. a erhält eine neue Ziff. ia zu Geschäftskategorien, vorgesehenem Abwicklungstag und der Frage, ob die Geschäfte an Handelsplätzen ausgeführt werden[1].",
+     "Nach dem neu gefassten Art. 74 Abs. 2 UAbs. 1 Buchst. d betrifft die Regelung auf Verlangen der Kommission die Berichte nach Abs. 1 Buchst. a Ziff. ia sowie Buchst. e, h, j und k[1].",
+     "Der neue Art. 75 Abs. 1 Buchst. aa erfasst die Marktauswirkungen und die Rechtfertigung der Ausnahme für bestimmte Wertpapierfinanzierungsgeschäfte[1]."
+    ]
+   },
+   {
+    "heading": "Art. 2: Inkrafttreten und Anwendung",
+    "items": [
+     "Die Verordnung tritt am zwanzigsten Tag nach ihrer Veröffentlichung im Amtsblatt in Kraft[1].",
+     "Sie gilt ab dem 11.10.2027, ist in allen Teilen verbindlich und gilt unmittelbar in jedem Mitgliedstaat[1]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Ab wann gilt T+1 in der EU?",
+    "a": "Die Verordnung (EU) 2025/2075 gilt ab dem 11.10.2027. Ihr Inkrafttreten am zwanzigsten Tag nach der Veröffentlichung ist davon zu unterscheiden[1]."
+   },
+   {
+    "q": "Sind Repos von T+1 ausgenommen?",
+    "a": "Pensionsgeschäfte nach Art. 3 Nr. 9 der Verordnung (EU) 2015/2365 sind ausgenommen, wenn sie als ein einziges Geschäft aus zwei verbundenen Vorgängen dokumentiert sind. Nicht so dokumentierte Geschäfte an Handelsplätzen sollen unter T+1 fallen[1]."
+   },
+   {
+    "q": "Ist eine Abwicklung am Handelstag weiterhin möglich?",
+    "a": "Ja. T+1 ist der späteste vorgesehene Abwicklungstag. Laut Erwägungsgrund 4 hindert die Verkürzung Zentralverwahrer nicht daran, Geschäfte freiwillig am Handelstag abzuwickeln, sofern dies technisch machbar ist[1]."
+   },
+   {
+    "q": "Werden die Geldbußen für Abwicklungsfehler geändert?",
+    "a": "Diese Verordnung ändert die Delegierte Verordnung (EU) 2017/389 nicht. Laut Erwägungsgrund 6 kann die Kommission eine Anpassung erwägen, wenn sie ein erhebliches Risiko wesentlich steigender Abwicklungsfehler feststellt[1]."
+   }
+  ],
+  "impact": "hoch",
+  "open_points": [
+   "Die Quelle gibt den früheren Wortlaut von Art. 5 Abs. 2 und Art. 74 Abs. 2 UAbs. 1 Buchst. d nicht wieder und nennt keine Seitenzahlen. Offen bleibt, welche Ausnahmen schon bisher galten. Auch Adressaten und Turnus zu Art. 74 und 75 fehlen.",
+   "Der Verordnungstext regelt weder Allokation, Clearing, Fondsprozesse und Liquiditätssteuerung noch ausdrücklich den Umgang mit Geschäften rund um den Umstellungstag. Die Umsetzungsempfehlungen dazu sind keine Textvorgaben.",
+   "Die Quelle nennt kein Kalenderdatum für das Inkrafttreten. Sie lässt offen, ob die Kommission die Delegierte Verordnung (EU) 2017/389 anpasst oder andere Maßnahmen ergreift."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Bestimmung des vorgesehenen Abwicklungstags je Geschäft",
+     "change": "Für erfasste Geschäfte an Handelsplätzen darf der vorgesehene Abwicklungstag ab dem 11.10.2027 spätestens der erste statt wie bisher grundsätzlich der zweite Geschäftstag nach Abschluss sein[1].",
+     "steps": [
+      "Die IT stellt zusammen mit der Wertpapierabwicklung die Berechnung des vorgesehenen Abwicklungstags zum Stichtag auf den ersten Geschäftstag nach Abschluss um und dokumentiert alle betroffenen Systeme[1].",
+      "Die Wertpapierabwicklung richtet eine Plausibilitätskontrolle ein, die bei T+1-pflichtigen Geschäften jeden späteren vorgesehenen Abwicklungstag als Ausnahmefall zur Klärung ausweist[1].",
+      "Die IT testet vor dem 11.10.2027 Geschäfte rund um Wochenenden und Nicht-Geschäftstage und hält die Testergebnisse als Abnahmenachweis fest[1]."
+     ]
+    },
+    {
+     "name": "Klassifizierung der Ausnahmen nach Art. 5 Abs. 2 UAbs. 2 CSDR",
+     "change": "Die Neufassung nimmt private, aber an Handelsplätzen ausgeführte Geschäfte, bilaterale, einem Handelsplatz gemeldete Geschäfte, das erste Geschäft bei Ersteinbuchung und bestimmte dokumentierte Wertpapierfinanzierungsgeschäfte von T+1 aus[1].",
+     "steps": [
+      "Die Fachbereiche ordnen jede Geschäftsart einer T+1-Pflicht oder einem konkreten Ausnahmebuchstaben a bis d zu und legen das Ergebnis in einer Entscheidungsmatrix ab[1].",
+      "Die IT bildet die Matrix als Kennzeichen in den Handels- und Abwicklungssystemen ab, sodass jede genutzte Ausnahme nachvollziehbar ist[1].",
+      "Compliance kontrolliert stichprobenartig, ob die als ausgenommen gekennzeichneten Geschäfte die Voraussetzungen erfüllen, und dokumentiert Fehlzuordnungen mit Korrekturmaßnahme[1]."
+     ]
+    },
+    {
+     "name": "Dokumentationsnachweis für ausgenommene Wertpapierfinanzierungsgeschäfte",
+     "change": "Die Ausnahme für Wertpapierleihe, Kauf-/Rückverkauf-, Verkauf-/Rückkauf- und Pensionsgeschäfte setzt voraus, dass sie als ein einziges Geschäft aus zwei verbundenen Vorgängen dokumentiert sind. Das soll Umgehungen verhindern[1].",
+     "steps": [
+      "Die Rechtsabteilung prüft die genutzten Verträge und Bestätigungen darauf, ob beide Vorgänge erkennbar als ein einziges Geschäft verbunden sind, und erstellt eine Liste der Lücken[1].",
+      "Der Handel sorgt dafür, dass beide Vorgänge im System durch eine gemeinsame Referenz verknüpft werden, damit die Verbindung je Geschäft belegbar ist[1].",
+      "Die Abwicklung behandelt Geschäfte an Handelsplätzen ohne diesen Nachweis als T+1-pflichtig und meldet solche Fälle zur Bereinigung an den zuständigen Fachbereich[1]."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Allokation, Bestätigung, Clearing und Abwicklung",
+     "change": "Der verkürzte Zyklus lässt weniger Zeit zwischen Abschluss und vorgesehenem Abwicklungstag[1]. Handels-, Allokations- und Clearingprozesse sind auf diesen Zyklus umzustellen.",
+     "steps": [
+      "Die Wertpapierabwicklung erfasst alle Prozessschritte vom Abschluss bis zur Abwicklung mit heutiger Dauer und Annahmeschlusszeiten und benennt jeden Schritt, der nicht in T+1 passt[1].",
+      "Die IT und die Fachbereiche ersetzen manuelle Engpässe bei Allokation und Weiterleitung von Abwicklungsdaten möglichst durch automatisierte Abläufe und legen interne Fristen am Handelstag fest.",
+      "Das Institut stimmt Zeitpläne und Schnittstellen mit Zentralverwahrern, Clearingstellen, Verwahrstellen und Kunden ab und testet die Kette gemeinsam vor dem 11.10.2027."
+     ]
+    },
+    {
+     "name": "Fonds-Abwicklung",
+     "change": "Fonds-Abwicklungsprozesse müssen auf den kürzeren Wertpapierabwicklungszyklus umgestellt werden. Regeln für Fondsanteilgeschäfte als solche enthält der Verordnungstext nicht ausdrücklich[1].",
+     "steps": [
+      "Kapitalverwaltungsgesellschaften und beteiligte Dienstleister stellen die Abwicklungstermine der Fonds-Transaktionen den Zahlungsflüssen aus Anteilausgaben und Rücknahmen gegenüber und benennen zeitliche Lücken.",
+      "Das Produktmanagement bewertet für jede Lücke, ob Abläufe oder Annahmeschlusszeiten geändert werden müssen, und dokumentiert die Entscheidung.",
+      "Die Fondsabwicklung klärt mit Verwahrstellen und Vertriebspartnern die geänderten Termine und legt Eskalationswege für verspätete Lieferungen fest."
+     ]
+    },
+    {
+     "name": "Liquiditäts- und Finanzierungssteuerung",
+     "change": "Wertpapiere und Geld müssen für erfasste Geschäfte früher verfügbar sein[1]. Die Liquiditätssteuerung ist auf T+1 umzustellen. Bestimmte dokumentierte Finanzierungsgeschäfte behalten flexible Abwicklungszeiträume außerhalb dieser Vorgabe[1].",
+     "steps": [
+      "Treasury passt die Liquiditätsplanung an den früheren Abwicklungstermin an und ermittelt, zu welchen Zeitpunkten der Bedarf je Währung bekannt sein muss.",
+      "Treasury und Handel prüfen, ob Wertpapierleihe und Pensionsgeschäfte zur Deckung von Lieferverpflichtungen rechtzeitig verfügbar sind, und halten Engpassszenarien samt Gegenmaßnahmen fest[1].",
+      "Das Institut analysiert Geschäfte mit Märkten anderer Abwicklungszyklen auf Finanzierungs- und Lieferlücken und weist verbleibende Risiken an die Steuerungsgremien aus."
+     ]
+    },
+    {
+     "name": "Überwachung gescheiterter Abwicklungen",
+     "change": "Der Gesetzgeber hat das Risiko steigender Abwicklungsfehler beim Übergang im Blick. Die Kommission kann bei erheblichem Risiko eine befristete Anpassung der Geldbußenparameter oder andere Maßnahmen erwägen[1].",
+     "steps": [
+      "Die Wertpapierabwicklung erhebt vor der Umstellung eine Ausgangsquote gescheiterter Abwicklungen nach Ursache, damit Veränderungen unter T+1 messbar sind[1].",
+      "Das Institut überwacht rund um den 11.10.2027 Abwicklungsfehler und daraus entstehende Geldbußen engmaschig und eskaliert Häufungen an die Verantwortlichen[1].",
+      "Die Regulatorik beobachtet Maßnahmen der Kommission zur Delegierten Verordnung (EU) 2017/389 und Berichte der ESMA und bewertet jede Veröffentlichung auf Anpassungsbedarf[1]."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Arbeitsanweisungen zur Wertpapierabwicklung",
+     "change": "Anweisungen, die für erfasste Geschäfte an Handelsplätzen T+2 voraussetzen, passen ab dem 11.10.2027 nicht mehr zur neuen Fassung von Art. 5 Abs. 2 CSDR[1].",
+     "steps": [
+      "Der Fachbereich identifiziert alle Anweisungen mit T+2-Bezug und stellt Fristen, Zuständigkeiten und Eskalationen mit Wirkung zum 11.10.2027 auf T+1 um[1].",
+      "Er nimmt die Ausnahmen der Buchst. a bis d samt Dokumentationsbedingung als Entscheidungsregel in die Anweisungen auf[1].",
+      "Er legt die neue Fassung zur Freigabe vor und schult die betroffenen Mitarbeitenden vor dem Geltungsbeginn."
+     ]
+    },
+    {
+     "name": "Vertragsmuster und Kundenbedingungen",
+     "change": "Vertragliche Abwicklungsfristen müssen zum neuen Zyklus passen. Bei Finanzierungsgeschäften hängt die Ausnahme von der Dokumentation als einheitliches Geschäft ab[1].",
+     "steps": [
+      "Die Rechtsabteilung durchsucht Kundenbedingungen, Dienstleisterverträge und Handelsdokumentation nach T+2-Fristen und davon abgeleiteten Terminen und erstellt eine Änderungsliste.",
+      "Sie passt Muster für Wertpapierfinanzierungsgeschäfte so an, dass beide verbundenen Vorgänge eindeutig als ein einziges Geschäft dokumentiert sind[1].",
+      "Sie plant erforderliche Kundeninformationen und Vertragsänderungen so, dass sie bis zum 11.10.2027 wirksam sind[1]."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Zahlungsverkehr / Marktservice",
+     "detail": "Stellt Abwicklungsabläufe, Fristen und Fehlerüberwachung auf T+1 um und stimmt sich mit den Beteiligten der Abwicklungskette ab[1].",
+     "workload": "hoch"
+    },
+    {
+     "name": "IT",
+     "detail": "Passt die Berechnung des Abwicklungstags, Ausnahmekennzeichen, Verknüpfungen von Finanzierungsgeschäften und Schnittstellen an und testet sie vor dem 11.10.2027[1].",
+     "workload": "hoch"
+    },
+    {
+     "name": "Vertrieb / Markt",
+     "detail": "Richtet Handel und Allokation auf den kürzeren Zyklus aus, informiert Kunden über frühere Fristen und verknüpft die Vorgänge bei Finanzierungsgeschäften[1].",
+     "workload": "mittel"
+    },
+    {
+     "name": "Treasury",
+     "detail": "Stellt Liquiditätsplanung und Finanzierung auf den früheren Abwicklungstermin um.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Rechtsabteilung",
+     "detail": "Prüft die Dokumentation der Wertpapierfinanzierungsgeschäfte auf die Ausnahmebedingung und ändert Verträge mit T+2-Bezug[1].",
+     "workload": "mittel"
+    },
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Kontrolliert die richtige Anwendung der Ausnahmen und verfolgt Maßnahmen der Kommission sowie ESMA-Berichte zur Umstellung[1].",
+     "workload": "mittel"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, eur-lex.europa.eu",
+    "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:32025R2075"
+   }
+  ],
+  "meta": {
+   "generated": "2026-11-29",
+   "model": "sonnet",
+   "source": "HTML, 1 Quelle(n), 12750 Zeichen, gekürzt auf 12866",
+   "dropped": 0,
+   "tokens": 28474
   }
  },
  "csdr-2026-10-12-the-eba-publishes-final-report-on-draft-amendments-to-technical-standards-on-pru": {
