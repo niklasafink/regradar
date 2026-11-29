@@ -21,6 +21,8 @@ import urllib.request
 os.environ.setdefault("RICH_SRC_CHARS", "40000")
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import richpages as rp  # noqa: E402
+from regradar import db as dbmod  # noqa: E402
+from regradar.impact import sync_rich  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(HERE)
@@ -110,6 +112,12 @@ def main():
     json.dump(state, open(STATE, "w"), ensure_ascii=False, indent=1)
     if not added:
         return 0
+    # Ein Status je Meldung: der aus IMPACT.md (llm_impact), nicht der der Detailanalyse.
+    conn = dbmod.connect()
+    try:
+        sync_rich(conn, rich)
+    finally:
+        conn.close()
     json.dump(dict(sorted(rich.items())), open(RICH, "w"), ensure_ascii=False, indent=1)
     msg = f"Detailseiten: {added} neue Meldung(en) angereichert ({today})"
     for cmd in (["git", "add", "web/lib/rich.json"], ["git", "commit", "-m", msg], ["git", "push", "origin", "main"]):

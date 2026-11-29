@@ -699,6 +699,47 @@ class NoticeDatesAndValidity(unittest.TestCase):
         self.assertEqual(content_pairs({"chgwg": [new]}, {"chgwg": [cur]}, set()), [])
 
 
+class ImpactTest(unittest.TestCase):
+    def setUp(self):
+        import sqlite3
+        from regradar import impact
+        self.impact = impact
+        self.conn = sqlite3.connect(":memory:")
+        self.chat = impact._chat
+
+    def tearDown(self):
+        self.impact._chat = self.chat
+
+    def row(self, i):
+        return self.conn.execute("select impact, model from llm_impact where document_id=?", (i,)).fetchone()
+
+    def test_fallback_wird_gespeichert_und_erneut_versucht(self):
+        def kaputt(*a):
+            raise RuntimeError("Kontingent leer")
+        self.impact._chat = kaputt
+        self.assertEqual(self.impact.assess(self.conn, [(1, "x")]), {1: "medium"})
+        self.assertEqual(self.row(1), ("medium", "fallback"))
+        self.assertEqual(self.conn.execute("select count(*) from llm_impact_failures").fetchone()[0], 1)
+        self.impact._chat = lambda *a: self.impact.parse('```json {"1":{"impact":"hoch","grund":"g"}} ```', [1])
+        self.assertEqual(self.impact.assess(self.conn, [(1, "x")]), {1: "high"})
+        self.assertEqual(self.row(1), ("high", "haiku"))
+
+    def test_mehrere_json_objekte(self):
+        got = self.impact.parse('{"1":{"impact":"low"}}\n{"2":{"impact":"high"}} fertig', [1, 2])
+        self.assertEqual([got[1]["impact"], got[2]["impact"]], ["low", "high"])
+
+    def test_altes_urteil_bleibt_bei_fehlschlag(self):
+        self.impact._ensure_table(self.conn)
+        self.conn.execute("insert into llm_impact values (1,'low','r','alt','t',1)")
+        self.impact._chat = lambda *a: {}
+        self.assertEqual(self.impact.assess(self.conn, [(1, "x")]), {1: "low"})
+        self.assertEqual(self.row(1), ("low", "alt"))
+
+
+if __name__ == "__main__":
+    unittest.main()
+
+
 if __name__ == "__main__":
     unittest.main()
 

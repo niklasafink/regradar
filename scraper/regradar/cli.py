@@ -211,6 +211,11 @@ def main(argv=None):
             from .ecblist import export as ecb_export
             n = ecb_export(force="--force" in argv)
             print("EZB-Liste: {}".format("aktuell" if n < 0 else "{} Einträge".format(n)))
+        elif cmd == "impact":
+            from .impact import backfill, sync_rich
+            limit = int(argv[argv.index("--limit") + 1]) if "--limit" in argv else None
+            info = backfill(conn, limit, progress=lambda a, b: print("Impact {}/{}".format(a, b), flush=True))
+            print("Impact-Bestand: {}".format(info))
         elif cmd == "linkedin":
             import datetime as _dt
             from .linkedin import build as linkedin_build
