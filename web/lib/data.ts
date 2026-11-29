@@ -4532,6 +4532,25 @@ export const FRAMEWORKS: Framework[] = [
           en:"The package of two regulations and one directive amends around 19 legal acts including UCITS, AIFMD, MiFID II, MiFIR, CSDR, EMIR and MiCA, and replaces the Settlement Finality Directive with a regulation. Its core is direct ESMA supervision of significant market infrastructures and crypto-asset service providers; asset managers face no direct ESMA supervision but get harmonised distribution without national gold-plating and a depositary passport."}}
     ]},
 
+  { id:"vubericht", jur:"DE",
+    about:{de:"Nationales Berichtswesen der BaFin für Versicherer und Pensionsfonds: quantitative Meldungen im XBRL-Format mit eigener BaFin-Taxonomie. Es besteht neben dem Solvency-II-Berichtswesen.",
+           en:"BaFin's national reporting regime for insurers and pension funds: quantitative returns in XBRL using BaFin's own taxonomy. It exists alongside Solvency II reporting."},
+    topic:"INSU", ents:["INS"],
+    n:{de:"Nationales Berichtswesen Versicherer und Pensionsfonds (BerVersV, BerPensV)",en:"National reporting for insurers and pension funds (BerVersV, BerPensV)"},
+    sn:{de:"Nationales Berichtswesen",en:"National reporting"},
+    alias:"BerVersV, BerPensV, nationales Berichtswesen, NB-Meldung, XBRL-Taxonomie BaFin, Versicherungsberichterstattung",
+    ref:"BerVersV, BerPensV", cond:{k:"juris",any:["DE"]},
+    refUrl:"https://www.bafin.de/DE/unternehmen-maerkte/mvp-portal/va/mvp_va_node.html",
+    condL:{de:"nur bei Tätigkeit in Deutschland",en:"only when operating in Germany"},
+    /* Eintrag gegen bafin.de geprüft (Stand 29.11.2026). */
+    u:[
+      {d:"19.12.2024", t:{de:"Meldung",en:"News"}, src:"bafin.de",
+       url:"https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Meldung/2024/meldung_2024_12_19_Umstellung_XBRL.html",
+       ti:{de:"BaFin stellt das nationale Berichtswesen für Versicherer auf XBRL um",en:"BaFin moves national insurance reporting to XBRL"},
+       s:{de:"Quantitative Meldungen im nationalen Berichtswesen sind für Berichtsstichtage nach dem 31.12.2024 im XBRL-Format einzureichen, erstmals zum 1. Quartal 2025. Versicherer und Pensionsfonds prüfen, ob Meldesoftware und Einreichung über die MVP das Format abdecken.",
+          en:"Quantitative returns under national reporting must be filed in XBRL for reporting dates after 31 December 2024, first for Q1 2025. Insurers and pension funds check that their reporting software and MVP filing support the format."}}
+    ]},
+
   { id:"mago", jur:"DE",
     about:{de:"Aufsichtsrechtliche Mindestanforderungen an die Geschäftsorganisation von Versicherern unter Solvency II: Schlüsselfunktionen, Risikomanagement, interne Kontrollen, Ausgliederung. Die Neufassung 2025 ergänzt Nachhaltigkeitsrisiken, Rückversicherung und automatisierte Prozesse.",
            en:"BaFin's minimum requirements for the system of governance of Solvency II insurers: key functions, risk management, internal controls, outsourcing. The 2025 revision adds sustainability risks, reinsurance and automated processes."},

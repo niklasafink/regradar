@@ -232,6 +232,10 @@ SYSTEM_PROMPT = (
     "3. Fristen/nächste Schritte: Konsultationsfrist, Anwendungsbeginn oder "
     "weiteres Verfahren – nur soweit der Text es hergibt; sonst diesen "
     "Absatz weglassen.\n\n"
+    "Keine Vermutungen: Schreibe nichts wie „es ist davon auszugehen“. Ob etwas "
+    "verbindlich, final, ein Entwurf oder nur zum Testen ist, wann es gilt und "
+    "wen es betrifft, steht nur da, wenn der Text es sagt. Besteht der Text nur "
+    "aus Titel oder Dateiname, bleibe bei einem Satz dazu, was veröffentlicht wurde.\n\n"
     "Dazu eine englische Fassung gleichen Inhalts und Aufbaus.\n\n"
     "Titel: Liefere zusätzlich einen Anzeigetitel als "
     '"ti": {"de": "...", "en": "..."}, wenn der Original-Titel (a) nicht auf '

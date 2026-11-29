@@ -129,6 +129,7 @@ const FW_ABBR: Record<string, string> = {
   instant: "Instant-Payments-VO", mica: "MiCA", dltpilot: "DLT-Pilotregelung",
   aifmd2: "AIFMD II", eltif: "ELTIF 2.0", mmf: "MMFR", sfdr: "SFDR",
   itsrep: "COREP/FINREP", anacredit: "AnaCredit", crs: "CRS/FATCA/DAC8",
+  vubericht: "Nationales Berichtswesen (Versicherer)",
   solvency: "Solvency II", irrd: "IRRD", idd: "IDD", emir: "EMIR",
   bmr: "BMR", dsgvo: "DSGVO", aiact: "KI-VO (EU AI Act)", eidas2: "eIDAS 2",
   dma: "DMA", fida: "FiDA", csrd: "CSRD", lksg: "LkSG", consumer: "CCD II",

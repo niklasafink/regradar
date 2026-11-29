@@ -64765,6 +64765,237 @@
    "dropped": 1
   }
  },
+ "vubericht-2026-11-27-bafin-va-nb-xbrl-taxonomie-1-2-0-zip": {
+  "h1": "Entwurf XBRL-Taxonomie 1.2.0: Kapitalanlagemeldungen kleiner Versicherer und Pensionskassen",
+  "seo_title": "BaFin XBRL-Taxonomie 1.2.0: Entwurf für Versicherer",
+  "meta_description": "BaFin-Entwurf zur XBRL-Taxonomie 1.2.0: neue Formulare F.690.01 und F.691.01 für Kapitalanlagen kleiner Versicherer und Pensionskassen. Unverbindlich.",
+  "lead": "Die BaFin stellt einen unverbindlichen Entwurf der Taxonomie 1.2.0 für das nationale Berichtswesen zur Information und zum Testen bereit. Er zielt auf die Kapitalanlagemeldungen kleiner Versicherer und Pensionskassen.",
+  "aka": [
+   "Bafin_VA_NB_XBRL-Taxonomie_1.2.0",
+   "F.690.01 Streuung",
+   "F.691.01 Fonds",
+   "Nationales Berichtswesen XBRL",
+   "NB-Meldung BaFin"
+  ],
+  "summary": "Die Taxonomie 1.2.0 ist ein Entwurf und eine „konzeptionelle Orientierung“. Sie dient nur der Information und dem Testen und hat keine rechtliche Bindungswirkung[2]. Für Meldungen mit Stichtagen 2026 bleibt die Produktivversion 1.1.0 maßgeblich[2].\n\nDie BaFin prüft, wie sie die Kapitalanlageberichte kleiner Versicherer und Pensionskassen technisch anpasst. Betroffen sind vor allem F.660.01, F.670.01 und F.671.01 sowie neu F.690.01 und F.691.01[2].\n\nF.690.01 entspricht der bisherigen Anlage „Streuung“, F.691.01 der bisherigen Anlage „Fonds“[2]. Beide kommen im Einstiegspunkt für unterjährige Meldungen von Versicherungsunternehmen hinzu, dessen Formulargruppen von 11 auf 13 steigen[1].\n\nEs geht um das nationale Berichtswesen der BaFin, nicht um das Solvency-II-Berichtswesen, für das ein eigenes MVP-Fachverfahren besteht[5].",
+  "overview": [
+   "Seit Berichtsstichtagen 2025 melden Versicherer und Pensionsfonds die quantitativen Angaben des nationalen Berichtswesens an die BaFin im XBRL-Format. Die Taxonomie gibt vor, welche Formulare, Felder und Prüfregeln eine Meldedatei enthält. Version 1.0.0 gilt für Berichtszeiträume mit Ende 2025, Version 1.1.0 für Berichtszeiträume mit Ende 2026 (31.03.2026 bis 31.12.2026)[2].",
+   "Für Version 1.2.0 nennt die BaFin noch keinen Gültigkeitszeitraum. Sie hat Taxonomiepaket, Annotated Templates, Dictionary, Validierungsdatei, Excel-Formularbögen und eine Seite für ein Informationsblatt veröffentlicht[2]. Das Paket trägt im Ordnernamen den Zusatz „DEV“ und „progress_8“; Pfade und Metadaten nennen den 01.01.2027[1]. Daraus folgt kein verbindlicher Anwendungsbeginn."
+  ],
+  "facts": [
+   {
+    "label": "Status",
+    "value": "Entwurf, unverbindlich, für Information und Tests"
+   },
+   {
+    "label": "Veröffentlicht",
+    "value": "27.11.2026"
+   },
+   {
+    "label": "Produktiv für 2026",
+    "value": "Taxonomie 1.1.0"
+   },
+   {
+    "label": "Neue Formulare",
+    "value": "F.690.01 Streuung, F.691.01 Investmentvermögen"
+   },
+   {
+    "label": "Anwendungsbeginn",
+    "value": "von der BaFin nicht genannt"
+   },
+   {
+    "label": "Einreichung",
+    "value": "BaFin-MVP, Präfix NB"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Kleine Versicherer",
+    "note": "Kapitalanlagemeldung im Entwurf geändert",
+    "detail": "Adressaten der geprüften Anpassung bei den Berichten über Kapitalanlagen.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Pensionskassen",
+    "note": "Kapitalanlagemeldung im Entwurf geändert",
+    "detail": "Von der BaFin ausdrücklich neben kleinen Versicherungsunternehmen genannt.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Pensionsfonds",
+    "note": "Formulargruppen unverändert",
+    "detail": "Die Einstiegspunkte für Pensionsfonds haben gegenüber 1.1.0 dieselben Formulargruppen.",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "F.690.01",
+    "title": "Neues Formular zur Streuung des Sicherungsvermögens",
+    "text": "Vorher Anlage „Streuung“, nachher XBRL-Formular F.690.01 nach § 4 AnlV[2, 3]. Je Zeile werden Name, LEI und Art des Ausstellers oder Schuldners sowie Beträge des Sicherungsvermögens erfasst, aufgeteilt nach den Absätzen des § 4 AnlV. Der Spaltenkopf nennt die Grenzen von höchstens 30 % für öffentliche Aussteller nach § 4 Abs. 2 Satz 1 AnlV und höchstens 15 % für andere. Überschreitungen im Rahmen der Öffnungsklausel haben eine eigene Angabe[4]."
+   },
+   {
+    "ref": "F.691.01",
+    "title": "Neues Formular zu Investmentvermögen",
+    "text": "Vorher Anlage „Fonds“, nachher XBRL-Formular F.691.01 für Investmentvermögen nach § 2 Abs. 1 Nr. 15 und 16 AnlV[2, 3]. Je Fonds sind unter anderem ISIN, Verwaltungsgesellschaft und Sitzland, Inland oder EU, OGAW oder Spezial-AIF, Rückgabefrist, Marktrisikopotenzial, Ersterwerb, Transparenz, Bestände des Vorjahres und aktuell (Stückzahl, Buchwert, Zeitwert) sowie die Durchrechnung nach Anlageklassen und Bonitätsstufen vorgesehen[4]."
+   },
+   {
+    "ref": "F.670.01",
+    "title": "Zusammensetzung der Kapitalanlagen überarbeitet",
+    "text": "Die BaFin nennt F.670.01 als betroffen[2]. Im Vergleich mit 1.1.0 trägt der Titel zusätzlich den Verweis auf Anmerkung 2, und zahlreiche Positionsbezeichnungen sind ausgeschrieben statt abgekürzt[3]. Ob sich dahinter inhaltliche Änderungen verbergen, muss der Feld- und Regelabgleich zeigen."
+   },
+   {
+    "ref": "F.671.01",
+    "title": "Buch- und Zeitwerte, Bedeckung überarbeitet",
+    "text": "Auch F.671.01 ist als betroffen genannt[2]. Titel und Bezeichnungen sind gegenüber 1.1.0 neu gefasst, unter anderem mit zusätzlichem Verweis auf Anmerkung 2[3]."
+   },
+   {
+    "ref": "F.660.01",
+    "title": "Derivate und strukturierte Produkte",
+    "text": "Die BaFin nennt F.660.01 (derivative Finanzinstrumente, Vorkäufe, Vorverkäufe, strukturierte Produkte) als betroffen[2, 4]. In den Bezeichnungen der Annotated Templates zeigt unser Textvergleich keinen Unterschied zu 1.1.0[3]. Prüfen Sie deshalb Technik und Validierungsregeln gesondert."
+   },
+   {
+    "ref": "",
+    "title": "Übrige Einstiegspunkte",
+    "text": "Das Paket enthält vier Einstiegspunkte: Jahresmeldung und unterjährige Meldung, jeweils für Versicherungsunternehmen und Pensionsfonds. Nur bei der unterjährigen Meldung der Versicherungsunternehmen kommen Formulargruppen hinzu; keine entfällt[1]."
+   }
+  ],
+  "todos": [
+   "Entwurf nicht als Meldegrundlage verwenden."
+  ],
+  "timeline": [
+   {
+    "date": "31.03.2026",
+    "label": "1.1.0: erster Stichtag",
+    "kind": "schritt"
+   },
+   {
+    "date": "27.11.2026",
+    "label": "Entwurf 1.2.0",
+    "kind": "kern"
+   },
+   {
+    "date": "31.12.2026",
+    "label": "1.1.0: letzter Stichtag",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Status des Entwurfs",
+    "items": [
+     "Die BaFin bezeichnet den Entwurf als noch unverbindliche, nicht abschließende Planung[2].",
+     "Zweck ist die frühzeitige Information der Fachöffentlichkeit und das Testen[2]."
+    ]
+   },
+   {
+    "heading": "Gegenstand",
+    "items": [
+     "Geprüft wird eine Anpassung der technischen Methodik bei den Kapitalanlageberichten kleiner Versicherungsunternehmen und Pensionskassen[2].",
+     "F.690.01 und F.691.01 überführen die bisherigen Anlagen „Streuung“ und „Fonds“ in die Taxonomie[2]."
+    ]
+   },
+   {
+    "heading": "Einreichung im nationalen Berichtswesen",
+    "items": [
+     "Meldedateien werden als ZIP mit dem Namensschema NB_Registernummer_Einstiegspunkt_Berichtszeitraum über die MVP eingereicht; der Berichtszeitraum hat das Format JJJJMM[5].",
+     "Die Einstiegspunkte heißen JMVU, UMVU, JMPF und UMPF[5].",
+     "Das Paket darf nach den Vorgaben des Informationsblatts XBRL, xlsm-Dateien und PDF nur in den dort genannten Kombinationen enthalten[5]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Muss ich ab sofort nach Taxonomie 1.2.0 melden?",
+    "a": "Nein. Der Entwurf ist unverbindlich. Für Stichtage 2026 gilt die Produktivversion 1.1.0[2]."
+   },
+   {
+    "q": "Ist das eine Solvency-II-Meldung?",
+    "a": "Nein. Die Taxonomie gehört zum nationalen Berichtswesen. Für Solvency II führt die BaFin ein eigenes MVP-Fachverfahren[2, 5]."
+   },
+   {
+    "q": "Ab wann gilt Version 1.2.0?",
+    "a": "Das hat die BaFin auf ihrer Übersichtsseite nicht festgelegt[2]."
+   }
+  ],
+  "impact": "gering",
+  "open_points": [
+   "Gültigkeitszeitraum und Zeitpunkt der Produktivversion 1.2.0 sind nicht genannt.",
+   "Die Seite zum Informationsblatt zur 1.2.0 enthielt beim Abruf nur den Platzhalter „informationsblatt-folgt“.",
+   "Die Validierungsregeln wurden nicht gegen 1.1.0 abgeglichen; der Formularvergleich beruht auf Formulargruppen und Bezeichnungen."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Abgleich Streuungsmeldung F.690.01 gegen bisherige Anlage „Streuung“",
+     "change": "Die Angaben zur Streuung sollen laut Entwurf als XBRL-Formular statt als Anlage vorliegen, mit Feldern je Aussteller einschließlich LEI.",
+     "steps": [
+      "Das Meldewesen ordnet jede Spalte der bisherigen Anlage einer Spalte in F.690.01 zu und dokumentiert Lücken.",
+      "Die Kapitalanlage prüft, ob für jeden Aussteller und Schuldner ein LEI in den Stammdaten steht, und listet fehlende Kennungen.",
+      "Das Risikocontrolling gleicht die gemeldeten Beträge je Schuldner mit der internen Überwachung der Grenzen nach § 4 AnlV ab."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Testlauf mit Entwurfsformularen und Taxonomiepaket",
+     "change": "Mit dem Entwurf lässt sich die Datenlieferung für Fondsbestände vorab erproben, ohne dass eine Meldepflicht besteht.",
+     "steps": [
+      "Das Meldewesen befüllt die Excel-Formularbögen 1.2.0 für die unterjährige Meldung mit Daten eines abgeschlossenen Stichtags.",
+      "Die IT lädt das Taxonomiepaket in die Meldesoftware oder fragt beim Anbieter den Stand der Unterstützung ab.",
+      "Die Kapitalanlage klärt mit Verwaltungsgesellschaften und Depotbank, ob Rückgabefristen, Marktrisikopotenzial und Durchrechnungsdaten je Fonds geliefert werden."
+     ]
+    }
+   ],
+   "policies": [],
+   "departments": [
+    {
+     "name": "Meldewesen",
+     "detail": "Feldabgleich, Testbefüllung und Beobachtung der Produktivversion.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Kapitalanlage",
+     "detail": "Datenquellen für Aussteller- und Fondsangaben klären.",
+     "workload": "mittel"
+    },
+    {
+     "name": "IT",
+     "detail": "Unterstützung des Taxonomiepakets in der Meldesoftware prüfen.",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "BaFin: Taxonomie 1.2.0 (ZIP-Paket)",
+    "url": "https://www.bafin.de/SharedDocs/Downloads/DE/Anlage/dl_anlage_bafin_va_nb_xbrl_taxonomie_1.2.0.zip.html"
+   },
+   {
+    "label": "BaFin: Elektronische Meldungen an die Versicherungsaufsicht",
+    "url": "https://www.bafin.de/DE/unternehmen-maerkte/mvp-portal/va/mvp_va_node.html"
+   },
+   {
+    "label": "Annotated Templates 1.2.0",
+    "url": "https://www.bafin.de/SharedDocs/Downloads/DE/Anlage/dl_anlage_annotated_templates_1_2_0_taxonomie_va.html"
+   },
+   {
+    "label": "Excel-Formularbögen 1.2.0",
+    "url": "https://www.bafin.de/SharedDocs/Downloads/DE/Anlage/al_anlage_excel_formularboegen_1_2_0_taxonomie_va.html"
+   },
+   {
+    "label": "Informationsblatt zum MVP-Fachverfahren Versicherungsaufsicht (10.04.2026)",
+    "url": "https://www.bafin.de/SharedDocs/Downloads/DE/dl_mvp-portal_infoblatt_fachverfahren_VA.pdf?__blob=publicationFile&v=1"
+   }
+  ],
+  "meta": {
+   "generated": "2026-11-29",
+   "model": "manuell",
+   "source": "ZIP-Paket und BaFin-Begleitunterlagen",
+   "dropped": 0,
+   "tokens": 0
+  }
+ },
  "wpimarisk-2026-08-24-wpi-marisk-veroeffentlicht-eigene-risikomanagement-anforderungen-fuer-kleine-und": {
   "h1": "WpI MaRisk: Risikomanagement für Wertpapierinstitute (RS 09/2026 WA)",
   "seo_title": "WpI MaRisk 2027: Rundschreiben 09/2026 (WA) im Überblick",

@@ -352,6 +352,9 @@ FRAMEWORK_RULES = [
     ("sfdr", r"\bsfdr\b|offenlegungsverordnung|sustainab|nachhaltigkeitsbezogen|\besg\b|taxonomie-verordnung|taxonomy regulation|"
             r"taxonomy disclosures|taxonomie-offenlegung|taxonomy-related disclosure|taxonomiebezogene|"
             r"greenwashing|klimarisik|climate risk|eu-taxonomie|eu taxonomy|\bpais?\b|principal adverse impact|nachhaltigkeitspräferenz|sustainability preference"),
+    # Nationales BaFin-Berichtswesen der Versicherer (nicht Solvency II); vor
+    # "solvency", dessen "versicherungsunternehmen" sonst greift.
+    ("vubericht", r"nationale[snm]? berichtswesen|\bberversv\b|\bberpensv\b|versicherungsberichterstattung|va[-_ ]nb[-_ ]xbrl"),
     ("mago", r"\bmago\b|mindestanforderungen an die geschäftsorganisation"),
     ("solvency", r"solvency|solvabilität|versicherungsaufsicht|\bvag\b|\biorp\b|occupational retirement|insurance stress test|reinsurance|"
                 r"solvency ii|solvency 2|solvabilität ii|\borsa\b|\bscr\b|solvenzkapital|versicherungsunternehmen|insurance undertaking|rückversicher"),
@@ -777,6 +780,7 @@ AMLA_NON_FINANCIAL = re.compile(r"non-financial sector|nichtfinanzsektor|nichtfi
 # ESMA "calls for changes to make MiCA clearer" landete wegen "tokenisation"
 # im Teaser bei der DLT-Pilotregelung.
 TITLE_RULES = [
+    ("vubericht", r"va[-_ ]nb[-_ ]xbrl|nationale[snm]? berichtswesen|\bberversv\b|\bberpensv\b"),
     ("mica", r"\bmica\b|markets in crypto-?assets"),
     # BaFin-Meldeformate der Versicherungsaufsicht (Dateiname "Bafin_VA_NB_XBRL-Taxonomie_1.2.0.zip").
     ("solvency", r"(?:[ _]va[ _]|versicher|solvency).*xbrl|xbrl.*(?:versicher|solvency)"),

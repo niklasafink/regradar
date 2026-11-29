@@ -1,4 +1,5 @@
 import { RelevanceStatus } from "@/components/relevance-status";
+import { FrameworkContext } from "@/components/framework-context";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound, permanentRedirect, redirect } from "next/navigation";
@@ -238,6 +239,7 @@ export default async function UpdatePage(
               )}
             </dl>
           )}
+          <FrameworkContext fw={fw} />
         </article>
         {rich && <Toc items={richToc(rich)} />}
       </main>

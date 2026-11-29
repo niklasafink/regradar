@@ -1885,25 +1885,6 @@
     ],
     "solvency": [
       {
-        "d": "27.11.2026",
-        "t": {
-          "de": "Meldung",
-          "en": "News"
-        },
-        "src": "bafin.de",
-        "ti": {
-          "de": "Entwurf XBRL-Taxonomie 1.2.0: Kapitalanlagemeldung kleiner Versicherer",
-          "en": "Draft XBRL taxonomy 1.2.0: investment reporting of small insurers"
-        },
-        "sl": "bafin-va-nb-xbrl-taxonomie-1-2-0-zip",
-        "s": {
-          "de": "Die BaFin hat einen unverbindlichen Entwurf der XBRL-Taxonomie 1.2.0 für das nationale Berichtswesen zur Information und zum Testen veröffentlicht. Er betrifft die Kapitalanlagemeldungen kleiner Versicherungsunternehmen und Pensionskassen, vor allem die Formulare F.660.01, F.670.01 und F.671.01 sowie die neuen Formulare F.690.01 (bisher Anlage „Streuung“) und F.691.01 (bisher Anlage „Fonds“).\n\nFür Stichtage 2026 gilt weiter die Produktivversion 1.1.0. Einen Anwendungsbeginn für 1.2.0 nennt die BaFin nicht. Betroffene Institute können die neuen Felder gegen ihre bisherigen Anlagen abgleichen und die Datenlieferung testen.",
-          "en": "BaFin has published a non-binding draft of XBRL taxonomy 1.2.0 for national insurance reporting, for information and testing. It concerns investment reporting by small insurers and Pensionskassen, mainly forms F.660.01, F.670.01 and F.671.01 plus the new forms F.690.01 (previously the diversification annex) and F.691.01 (previously the funds annex).\n\nVersion 1.1.0 remains the production version for 2026 reporting dates. BaFin has not stated when 1.2.0 will apply. Affected firms can map the new fields to their current annexes and test data delivery."
-        },
-        "url": "https://www.bafin.de/SharedDocs/Downloads/DE/Anlage/dl_anlage_bafin_va_nb_xbrl_taxonomie_1.2.0.zip.html",
-        "imp": "low"
-      },
-      {
         "d": "24.11.2026",
         "t": {
           "de": "Leitlinien",
@@ -16315,6 +16296,27 @@
         },
         "url": "https://www.bafin.de/SharedDocs/Downloads/DE/Auslegungsentscheidung/dl_ae_interbankenentgelte_eckpunkte_bmf.html",
         "imp": "medium"
+      }
+    ],
+    "vubericht": [
+      {
+        "d": "27.11.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "bafin.de",
+        "ti": {
+          "de": "Entwurf XBRL-Taxonomie 1.2.0: Kapitalanlagemeldung kleiner Versicherer",
+          "en": "Draft XBRL taxonomy 1.2.0: investment reporting of small insurers"
+        },
+        "sl": "bafin-va-nb-xbrl-taxonomie-1-2-0-zip",
+        "s": {
+          "de": "Die BaFin hat einen unverbindlichen Entwurf der XBRL-Taxonomie 1.2.0 für das nationale Berichtswesen zur Information und zum Testen veröffentlicht. Er betrifft die Kapitalanlagemeldungen kleiner Versicherungsunternehmen und Pensionskassen, vor allem die Formulare F.660.01, F.670.01 und F.671.01 sowie die neuen Formulare F.690.01 (bisher Anlage „Streuung“) und F.691.01 (bisher Anlage „Fonds“).\n\nFür Stichtage 2026 gilt weiter die Produktivversion 1.1.0. Einen Anwendungsbeginn für 1.2.0 nennt die BaFin nicht. Betroffene Institute können die neuen Felder gegen ihre bisherigen Anlagen abgleichen und die Datenlieferung testen.",
+          "en": "BaFin has published a non-binding draft of XBRL taxonomy 1.2.0 for national insurance reporting, for information and testing. It concerns investment reporting by small insurers and Pensionskassen, mainly forms F.660.01, F.670.01 and F.671.01 plus the new forms F.690.01 (previously the diversification annex) and F.691.01 (previously the funds annex).\n\nVersion 1.1.0 remains the production version for 2026 reporting dates. BaFin has not stated when 1.2.0 will apply. Affected firms can map the new fields to their current annexes and test data delivery."
+        },
+        "url": "https://www.bafin.de/SharedDocs/Downloads/DE/Anlage/dl_anlage_bafin_va_nb_xbrl_taxonomie_1.2.0.zip.html",
+        "imp": "low"
       }
     ]
   },
