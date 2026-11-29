@@ -75,6 +75,8 @@ step big4  /usr/bin/python3 -m regradar big4
 # bevor der Export läuft; unsichere Fälle meldet die Gap-Report-Mail.
 step dedup /usr/bin/python3 -m regradar dedup
 if step export /usr/bin/python3 -m regradar export-web; then EXPORT_OK=1; else RC=1; fi
+# Protokoll, was nicht angezeigt wird und warum (Tabelle triage_log).
+[ "$EXPORT_OK" = 1 ] && { /usr/bin/python3 -m regradar.triage record || echo "triage fehlgeschlagen (weiter)"; }
 # Impact-Status für alle einschlägigen Meldungen ohne aktuelles KI-Urteil (auch nicht exportierte und frühere
 # Fehlschläge), über das Claude-Abo; begrenzt je Lauf.
 /usr/bin/python3 -m regradar impact --limit 100 || echo "impact fehlgeschlagen (weiter)"

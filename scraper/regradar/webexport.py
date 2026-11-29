@@ -1232,8 +1232,10 @@ def republications(selected: list) -> set:
     return drop
 
 
-def show_all(r) -> bool:
-    return r["source_id"] in SHOW_ALL_SOURCES and (r["first_seen_at"] or "") >= SHOW_ALL_SINCE
+def show_all(r, kept=frozenset()) -> bool:
+    """kept: nachgezogener Altbestand (triage.backlog)."""
+    return r["source_id"] in SHOW_ALL_SOURCES and (
+        (r["first_seen_at"] or "") >= SHOW_ALL_SINCE or r["document_id"] in kept)
 
 
 def notice_date(published: Optional[str], first_seen: Optional[str]) -> str:
@@ -1446,6 +1448,8 @@ def export_web(conn: sqlite3.Connection, path: Optional[str] = None) -> dict:
 
     from .courts import SOURCES as COURT_SOURCES, judge as judge_courts
     courts = judge_courts(conn)
+    from .triage import kept_ids
+    kept = kept_ids(conn)
     # Pressemitteilung (curia) entfällt, wenn das Urteil selbst (cjeu) exportiert wird.
     court_cases = {r["reference_number"] for r in rows
                    if r["source_id"] == "cjeu" and r["document_id"] in courts}
@@ -1615,7 +1619,7 @@ def export_web(conn: sqlite3.Connection, path: Optional[str] = None) -> dict:
                               qna_meta.get(qna_id, "") if qna_id else ""),
             forced="amla" if r["source_id"] == "amla" else None,
             source_id=r["source_id"], title=r["title"], url=r["canonical_url"])
-        if not fw_id and show_all(r) and _classify(
+        if not fw_id and show_all(r, kept) and _classify(
                 "x", forced="sonstige", source_id=r["source_id"], title=r["title"], url=r["canonical_url"]):
             fw_id = "sonstige"
         if not fw_id:
@@ -1685,7 +1689,7 @@ def export_web(conn: sqlite3.Connection, path: Optional[str] = None) -> dict:
                     r["title"], (r["publication_date"] or r["first_seen_at"] or "")[:10],
                     primaries.get((primary_src, fw_id), [])):
                 continue
-            if (not relevance.get(r["document_id"], True) and not show_all(r)
+            if (not relevance.get(r["document_id"], True) and not show_all(r, kept)
                     and r["document_id"] not in courts):
                 continue
             recent = _is_recent(r)
