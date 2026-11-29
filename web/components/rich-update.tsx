@@ -4,7 +4,7 @@ import type { TocItem } from "@/components/toc";
 import type { RichAudience, RichImpactAnalysis, RichImpactItem, RichUpdate } from "@/lib/rich";
 
 // Handschrift nur für die Strichgrafik des Zeitplans (zeigt einen Ablauf).
-const hand = Patrick_Hand({ subsets: ["latin"], weight: "400", variable: "--font-hand" });
+export const hand = Patrick_Hand({ subsets: ["latin"], weight: "400", variable: "--font-hand" });
 
 const SK = { fill: "none", stroke: "currentColor", strokeWidth: 1.6 } as const;
 const handText = { fontFamily: "var(--font-hand), 'Comic Sans MS', cursive" } as const;
@@ -34,7 +34,7 @@ function wrapLabel(s: string, max: number): string[] {
 /** Zeitstrahl: Strichgrafik, die den zeitlichen Ablauf zeigt.
     Texte dürfen nie überlappen: Punkte wechseln oben/unten, jedes Label bekommt höchstens
     den Abstand zum nächsten Label derselben Seite als Breite und wird darin umgebrochen. */
-function Timeline({ items, seed }: { items: RichUpdate["timeline"]; seed: number }) {
+export function Timeline({ items, seed }: { items: RichUpdate["timeline"]; seed: number }) {
   const n = items.length;
   const margin = Math.min(802 / (n + 1) - 1, 124);
   const step = n > 1 ? (800 - 2 * margin) / (n - 1) : 0;
@@ -125,11 +125,11 @@ export function richToc(rich: RichUpdate): TocItem[] {
   ];
 }
 
-const H2 = "font-heading text-xl font-bold tracking-tight text-slate-900";
-const SECTION = "mt-12 scroll-mt-24";
-const PILL = "inline-flex shrink-0 rounded-full px-2.5 py-0.5 text-xs font-medium";
+export const H2 = "font-heading text-xl font-bold tracking-tight text-slate-900";
+export const SECTION = "mt-12 scroll-mt-24";
+export const PILL = "inline-flex shrink-0 rounded-full px-2.5 py-0.5 text-xs font-medium";
 
-const STATUS_PILL: Record<RichAudience["status"], string> = {
+export const STATUS_PILL: Record<RichAudience["status"], string> = {
   betroffen: "bg-slate-900 text-white",
   teilweise: "border border-slate-300 text-slate-700",
   "nicht betroffen": "border border-slate-200 text-slate-400",
@@ -141,7 +141,7 @@ const LOAD_PILL = {
 } as const;
 
 /** Tabelle mit einer Spalte je Eintrag; ab fünf Einträgen auf zwei Zeilen verteilt. */
-function Grid({ n, children, className = "" }: { n: number; children: React.ReactNode; className?: string }) {
+export function Grid({ n, children, className = "" }: { n: number; children: React.ReactNode; className?: string }) {
   const cols = n <= 4 ? n : Math.ceil(n / 2);
   return (
     <div className={`overflow-hidden rounded-2xl border border-slate-200 ${className}`}>
@@ -158,7 +158,7 @@ function Grid({ n, children, className = "" }: { n: number; children: React.Reac
 /** "A/B" -> "A / B": Umbruch nach dem Schrägstrich möglich. */
 const slashSpace = (n: string) => n.replace(/\s*\/\s*/g, " / ");
 
-const CELL = "border-b border-r border-slate-100 px-4 py-3";
+export const CELL = "border-b border-r border-slate-100 px-4 py-3";
 
 function ImpactGroup({ title, items }: { title: string; items: RichImpactItem[] }) {
   if (items.length === 0) return null;

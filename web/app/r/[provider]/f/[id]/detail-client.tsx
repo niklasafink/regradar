@@ -88,7 +88,8 @@ export function FrameworkDetail({ p, f, t, parent, kids, siblings, aboutLong, cm
     <>
       <Chrome />
 
-      <main className="mx-auto max-w-6xl px-4 pb-24 sm:px-6">
+      {/* Gesamtübersicht in derselben Spaltenbreite wie die Meldungs-Detailseiten. */}
+      <main className={view === "all" ? "mx-auto max-w-4xl px-3 pb-24 sm:px-4" : "mx-auto max-w-6xl px-4 pb-24 sm:px-6"}>
         {/* Kopf, kompakt: Rücksprung, Thema und Bedingungen in einer Zeile */}
         <div className="mt-6 flex flex-wrap items-center gap-x-3 gap-y-1.5 text-xs">
           <Link
@@ -524,7 +525,7 @@ export function FrameworkDetail({ p, f, t, parent, kids, siblings, aboutLong, cm
         </div>
       </main>
 
-      <Footer />
+      <Footer hideSources={view === "all"} />
     </>
   );
 }

@@ -14,14 +14,14 @@ export type BaseOverview = {
   stand: string;
   sources: { label: string; url: string }[];
   what: string;
+  summary?: string[];
   audience: { name: string; detail: string }[];
   packages: {
     title: string; refs: string; obligations: string[]; steps: string[];
     documents: string[]; departments: string[];
   }[];
   mandates: { title: string; type: string; body: string; ref: string; due: string; package: string }[];
-  timeline: { date: string; label: string; ref: string }[];
-  open?: string[];
+  timeline: { date: string; label: string; ref: string; short?: string }[];
   /** Entwurf: nur sichtbar mit OVERVIEW_DRAFTS=1 (Freigabe = Feld entfernen). */
   draft?: boolean;
   /** Spätere Ergänzungen aus Meldungen, z. B. neuen RTS (update_plans). */
@@ -33,6 +33,8 @@ type Msg = { d: string; ti: Txt; href: string; owner?: Txt };
 export type OverviewData = {
   base?: BaseOverview;
   additions: PlanAddition[];
+  ref: string;
+  sources: { label: string; url: string }[];
   about: Txt[];
   dates: { date: string; label: Txt; href?: string; ref?: string }[];
   acts: { id: string; n: Txt; ref: string; count: number; latest?: Msg }[];
@@ -95,6 +97,16 @@ export function buildOverview(f: Framework, kids: Framework[], about: Txt[]): Ov
   return {
     base: base && { ...base, additions: undefined },
     additions,
+    ref: f.ref,
+    sources: [
+      ...new Map(
+        [
+          ...(base?.sources ?? []),
+          ...(f.refUrl ? [{ label: f.ref, url: f.refUrl }] : []),
+          ...entries.flatMap(({ u, msg }) => (u.url ? [{ label: `${msg.ti.de} (${u.src}, ${u.d})`, url: u.url }] : [])),
+        ].reverse().map((q) => [q.url, q]), // bei gleicher Adresse gewinnt der erste Eintrag
+      ).values(),
+    ].reverse(),
     about,
     dates: [...dates.values()].sort((a, b) => dt(a.date).getTime() - dt(b.date).getTime()),
     acts: kids.map((k) => {

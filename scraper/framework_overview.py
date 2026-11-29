@@ -35,7 +35,7 @@ MAX_CHARS = 450000  # rund 120.000 Tokens je Aufruf
 SYSTEM = """Du bist Fachredakteur von Regulatory Radar. Leser ist ein Compliance-Officer, der heute den GESAMTEN Rechtsakt in seinem Finanzinstitut umsetzen muss. Du erstellst aus dem Rechtstext (QUELLE) seinen Umsetzungsplan.
 
 Regeln:
-- Nur Fakten aus QUELLE. Nichts aus dem Gedächtnis. Was fehlt, nennst du in open.
+- Nur Fakten aus QUELLE. Nichts aus dem Gedächtnis. Was fehlt, lässt du weg.
 - Vollständig: Jede Pflicht, die ein Institut trifft, gehört in genau ein Paket. Pflichten, die nur Behörden, Mitgliedstaaten oder ausschließlich Nichtfinanzunternehmen treffen, lässt du weg.
 - Jeder Auftrag im Rechtstext an AMLA, EBA, ESMA, EIOPA oder die Kommission (RTS, ITS, delegierte Rechtsakte, Leitlinien), der Institute betrifft, steht in mandates und im passenden Paket.
 - Daten im Format TT.MM.JJJJ und nur, wenn sie in QUELLE stehen.
@@ -44,12 +44,13 @@ Regeln:
 - Deutsch, ganze Sätze, aktiv, kurz. Keine Gedankenstrich-Einschübe, keine Mittelpunkte, keine Versalien.
 
 Antworte nur mit einem JSON-Objekt:
+summary: 4 bis 6 Stichpunkte, die zusammen alles Relevante abdecken (was, für wen, Kernpflichten, Geltungsbeginn und Fristen), je 1 bis höchstens 3 Sätze.
 what: 2 bis 4 Sätze, was der Rechtsakt regelt und was er ablöst.
 audience: 2 bis 8 Objekte {name, detail}: welche Institute und in welchem Umfang.
 packages: 8 bis 16 Objekte in sinnvoller Umsetzungsreihenfolge {title (max. 80 Zeichen), refs (max. 80 Zeichen), obligations (3 bis 8 Stichpunkte: was gilt, mit den wichtigen Schwellen, Zahlen, Fristen), steps (3 bis 8 Stichpunkte: was das Institut tun muss und welches Ergebnis vorliegen soll), documents (0 bis 6 Namen von Richtlinien, Verfahren oder Nachweisen), departments (1 bis 5 Namen)}.
 mandates: Liste {title (max. 140 Zeichen: Gegenstand), type ("RTS"|"ITS"|"Leitlinien"|"delegierter Rechtsakt"|"Durchführungsrechtsakt"), body (wer erlässt), ref (Art. und Abs.), due (TT.MM.JJJJ oder leer), package (title des Pakets)}.
-timeline: Objekte {date, label (max. 120 Zeichen), ref}: Inkrafttreten, Geltungsbeginn, Übergangsfristen, Prüftermine.
-open: 0 bis 5 Sätze: was der Rechtstext offen lässt."""
+timeline: Objekte {date, short (max. 28 Zeichen, für eine Grafik), label (max. 120 Zeichen), ref}: Inkrafttreten, Geltungsbeginn, Übergangsfristen, Prüftermine.
+Sprich nie über deine Quelle oder ihre Lücken (verboten: „Die Quelle nennt nicht“, „Der Text enthält nicht“, Listen offener Punkte, Hinweise auf unklare Verweise)."""
 
 
 def legal_text(celex: str) -> tuple:
@@ -144,7 +145,7 @@ def update_plans() -> int:
 
 def check(data: dict, source: str) -> int:
     """Pflichtfelder prüfen; Daten, die nicht im Rechtstext stehen, entfernen."""
-    for key in ("what", "audience", "packages", "mandates", "timeline"):
+    for key in ("summary", "what", "audience", "packages", "mandates", "timeline"):
         if not data.get(key):
             raise RuntimeError("Feld fehlt: " + key)
     if isinstance(data["what"], list):
