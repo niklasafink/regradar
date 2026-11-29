@@ -203,7 +203,7 @@
       "workload": "hoch"
      },
      {
-      "name": "Compliance und Geldwäsche",
+      "name": "Compliance / Geldwäscheprävention",
       "detail": "Die Abteilung überarbeitet Rollen, Regelwerke, Berichts- und Meldewege. Der Geldwäschebeauftragte verantwortet die Regelwerke zur täglichen Umsetzung, Verdachtsmeldungen und den Behördenkontakt.",
       "workload": "hoch"
      },
@@ -213,7 +213,7 @@
       "workload": "gering"
      },
      {
-      "name": "Audit-Funktion",
+      "name": "Interne Revision",
       "detail": "Die verantwortliche Person nutzt unabhängige und direkte Berichtswege zum Leitungsorgan. Sie kann dort Bedenken äußern und bei spezifischen Risikoentwicklungen warnen.",
       "workload": "gering"
      },
@@ -457,7 +457,7 @@
     },
     "departments": [
      {
-      "name": "Geldwäschebeauftragter / AML",
+      "name": "Compliance / Geldwäscheprävention",
       "detail": "Der Geldwäschebeauftragte erstellt die unternehmensweite Risikobewertung. Die AML-Funktion überträgt die Risikokriterien aus Anh. I bis III und gestaltet PEP-Feststellung und Verdachtsmeldeverfahren mit.",
       "workload": "hoch"
      },
@@ -467,7 +467,7 @@
       "workload": "hoch"
      },
      {
-      "name": "Geschäftsleitung und Aufsicht",
+      "name": "Vorstand / Aufsichtsrat",
       "detail": "Das Leitungsorgan in Leitungsfunktion billigt die Strategien und die Risikobewertung. Ein vorhandenes Aufsichtsorgan erhält die Risikobewertung zur Kenntnis.",
       "workload": "gering"
      },
@@ -487,12 +487,12 @@
       "workload": "mittel"
      },
      {
-      "name": "IT und Datenmanagement",
+      "name": "IT",
       "detail": "Die IT stellt Daten zum Kundenstamm und zu den Risikovariablen bereit. Sie bildet die festgelegten Risikokriterien in den Systemen ab.",
       "workload": "mittel"
      },
      {
-      "name": "Auslagerungsmanagement",
+      "name": "Zentrales Auslagerungsmanagement",
       "detail": "Die Einheit passt die Vorgaben zu Auslagerung und Rückgriff auf Dritte an. Sie sorgt dafür, dass beteiligte Dienstleister das Regelwerk erhalten.",
       "workload": "mittel"
      }
@@ -666,7 +666,7 @@
     },
     "departments": [
      {
-      "name": "Compliance / Geldwäsche",
+      "name": "Compliance / Geldwäscheprävention",
       "detail": "Die Abteilung gestaltet Schulungen, Konfliktverfahren und Meldekanäle. Der Geldwäschebeauftragte billigt die Prüfungsinhalte und erhält die Meldungen enger Kundenbeziehungen.",
       "workload": "hoch"
      },
@@ -681,7 +681,7 @@
       "workload": "mittel"
      },
      {
-      "name": "Recht",
+      "name": "Rechtsabteilung",
       "detail": "Die Abteilung passt Verträge mit Vertretern und Vertriebspartnern an. Sie prüft die Meldekanäle und Schutzregeln anhand der RL (EU) 2019/1937.",
       "workload": "mittel"
      },
@@ -899,17 +899,17 @@
     },
     "departments": [
      {
-      "name": "Group Compliance / AML",
+      "name": "Compliance / Geldwäscheprävention",
       "detail": "Die Abteilung steuert Gruppenrisikobewertung, Gruppenvorgaben, Informationsaustausch und Drittlandsmaßnahmen. Sie unterstützt den Compliance-Manager bei Berichten und Mängelbehebung.",
       "workload": "hoch"
      },
      {
-      "name": "Leitungsorgan",
+      "name": "Vorstand / Aufsichtsrat",
       "detail": "Das Leitungsorgan des Mutterunternehmens befasst sich mit den Berichten des Compliance-Managers. Es trifft die vorbereiteten Entscheidungen zur Umsetzung der Gruppenanforderungen.",
       "workload": "mittel"
      },
      {
-      "name": "Recht",
+      "name": "Rechtsabteilung",
       "detail": "Die Abteilung bestimmt das anwendbare nationale Recht und prüft Notifizierungsausnahmen. Sie bewertet Hindernisse und Anforderungsunterschiede in Drittländern.",
       "workload": "hoch"
      },
@@ -929,7 +929,7 @@
       "workload": "hoch"
      },
      {
-      "name": "Personal / Schulung",
+      "name": "Personal",
       "detail": "Die Abteilung unterstützt Maßnahmen, damit die Mitarbeiter der Gruppe die Anforderungen der Verordnung kennen. Sie dokumentiert die Durchführung.",
       "workload": "gering"
      }
@@ -1163,17 +1163,17 @@
     },
     "departments": [
      {
-      "name": "Geldwäscheprävention",
+      "name": "Compliance / Geldwäscheprävention",
       "detail": "Sie prüft Auslagerungsverbote, Drittlandfälle und die Inanspruchnahme anderer Verpflichteter. Sie überwacht die Wirksamkeit der Verfahren und stellt die Nachweise für den Aufseher bereit.",
       "workload": "hoch"
      },
      {
-      "name": "Auslagerungsmanagement",
+      "name": "Zentrales Auslagerungsmanagement",
       "detail": "Es erfasst Auslagerungen, prüft die Qualifikation der Dienstleister und steuert die Mitteilung an den Aufseher. Es organisiert die Kontrollen nach Kritikalität.",
       "workload": "hoch"
      },
      {
-      "name": "Recht",
+      "name": "Rechtsabteilung",
       "detail": "Die Abteilung passt Auslagerungsverträge und Vereinbarungen zur Informationsübermittlung an. Sie prüft die Voraussetzungen der Ausnahmen.",
       "workload": "hoch"
      },
@@ -1424,27 +1424,27 @@
     },
     "departments": [
      {
-      "name": "Compliance und AML",
+      "name": "Compliance / Geldwäscheprävention",
       "detail": "Die Abteilung überarbeitet Auslöser, Risikologik, Screening, Abbruchregeln und Richtlinien. Sie prüft Verdachtsmeldungen, sichert die Nachweise und beobachtet die AMLA-Vorgaben.",
       "workload": "hoch"
      },
      {
-      "name": "Kundenannahme und Vertrieb",
+      "name": "Vertrieb / Markt",
       "detail": "Die Abteilung identifiziert alle erforderlichen Personen, prüft Vertretungsrechte und erhebt Angaben zu Zweck und Tätigkeit. Sie dokumentiert die Ergebnisse und aktualisiert die Akten bei Überarbeitungen.",
       "workload": "hoch"
      },
      {
-      "name": "IT und Datenmanagement",
+      "name": "IT",
       "detail": "Die Abteilung setzt Schwellenwertlogik, Transaktionsverknüpfung, Datenfelder und Schnittstellen um. Sie richtet eine nachvollziehbare Dokumentation ein.",
       "workload": "hoch"
      },
      {
-      "name": "Zahlungsverkehr und Kasse",
+      "name": "Zahlungsverkehr / Marktservice",
       "detail": "Die Abteilung wendet die Prüfauslöser auf Geldtransfers, Barzahlungen und weitere gelegentliche Transaktionen an. Sie stoppt Transaktionen, wenn die Bank die Anforderungen nach Art. 20 Abs. 1 nicht erfüllen kann.",
       "workload": "hoch"
      },
      {
-      "name": "Recht",
+      "name": "Rechtsabteilung",
       "detail": "Die Abteilung klärt die Beendigung von Geschäftsbeziehungen, den Erhalt von Geldbeträgen und den Schutz von Kundenvermögen. Sie prüft zudem die nationale Bargeldobergrenze.",
       "workload": "mittel"
      },
@@ -1645,7 +1645,7 @@
     },
     "departments": [
      {
-      "name": "Compliance / Geldwäsche",
+      "name": "Compliance / Geldwäscheprävention",
       "detail": "Die Abteilung passt KYC-Vorgaben, Verifizierungswege und Ausnahmeregeln an. Sie überwacht aufgeschobene Verifizierungen und die Wirksamkeit der Kontrollen.",
       "workload": "hoch"
      },
@@ -1655,17 +1655,17 @@
       "workload": "hoch"
      },
      {
-      "name": "IT und Datenmanagement",
+      "name": "IT",
       "detail": "Die Abteilung erweitert Datenfelder, Workflows und Kontosperren. Sie bindet elektronische Identifizierung und Datenwege für virtuelle IBANs an.",
       "workload": "hoch"
      },
      {
-      "name": "Zahlungsverkehr",
+      "name": "Zahlungsverkehr / Marktservice",
       "detail": "Die Abteilung erfasst Konstellationen mit virtuellen IBANs und organisiert den fristgerechten Datenaustausch mit anderen Instituten.",
       "workload": "mittel"
      },
      {
-      "name": "Vertrieb / Kundenbetreuung",
+      "name": "Vertrieb / Markt",
       "detail": "Die Abteilung holt die Angaben bei Kunden ein. Sie beachtet, dass die Bank grundsätzlich vor Geschäftsbeginn oder Transaktionsausführung verifizieren muss.",
       "workload": "mittel"
      },
@@ -1675,7 +1675,7 @@
       "workload": "gering"
      },
      {
-      "name": "Recht",
+      "name": "Rechtsabteilung",
       "detail": "Die Abteilung prüft und ergänzt die Verträge zu virtuellen IBANs, damit der Datenzugang fristgerecht gesichert ist.",
       "workload": "gering"
      }
@@ -1934,12 +1934,12 @@
     },
     "departments": [
      {
-      "name": "Geldwäscheprävention",
+      "name": "Compliance / Geldwäscheprävention",
       "detail": "Sie überarbeitet die Vorgaben, entscheidet über Zweifelsfälle und Ausnahmen und steuert Unstimmigkeitsmeldungen. Sie beobachtet delegierte Rechtsakte, Risikobewertungen und nationale Ausweitungen.",
       "workload": "hoch"
      },
      {
-      "name": "KYC und Onboarding",
+      "name": "Vertrieb / Markt",
       "detail": "Das Team ermittelt und überprüft wirtschaftliche Eigentümer nach den neuen Kriterien und fragt die Zentralregister ab. Es holt Registrierungsnachweise ein und dokumentiert Ersatzermittlungen.",
       "workload": "hoch"
      },
@@ -1954,7 +1954,7 @@
       "workload": "mittel"
      },
      {
-      "name": "IT und Datenmanagement",
+      "name": "IT",
       "detail": "Die IT erweitert das Datenmodell, parametrisiert Schwellen und bindet den Registerabgleich an. Sie richtet Fallmanagement, Fristen und Sperren ein.",
       "workload": "hoch"
      },
@@ -2164,7 +2164,7 @@
     },
     "departments": [
      {
-      "name": "Geldwäscheprävention",
+      "name": "Compliance / Geldwäscheprävention",
       "detail": "Sie gestaltet die laufende Überwachung und die Regeln zur Datenaktualisierung. Sie kontrolliert Produktabdeckung, Gruppeninformationen, Höchstfristen und Anlassprüfungen.",
       "workload": "hoch"
      },
@@ -2174,17 +2174,17 @@
       "workload": "hoch"
      },
      {
-      "name": "IT und Datenmanagement",
+      "name": "IT",
       "detail": "Die Abteilung passt Screening, Monitoring, Kundendatenhaltung und Schnittstellen an. Sie unterstützt Prüfläufe, Fälligkeitssteuerung und UN-Aufzeichnungen.",
       "workload": "hoch"
      },
      {
-      "name": "Markt und Kundenbetreuung",
+      "name": "Vertrieb / Markt",
       "detail": "Die Abteilung holt Informationen für Aktualisierungen bei Kunden ein. Sie meldet geänderte Umstände und maßgebliche Sachverhalte an die zuständige Stelle.",
       "workload": "hoch"
      },
      {
-      "name": "Operations und Zahlungsverkehr",
+      "name": "Zahlungsverkehr / Marktservice",
       "detail": "Die Abteilung liefert Daten zu versuchten und durchgeführten Transaktionen. Sie unterstützt die Erfassung der verwalteten Vermögenswerte in UN-Sanktionsfällen.",
       "workload": "mittel"
      }
@@ -2464,7 +2464,7 @@
       "workload": "hoch"
      },
      {
-      "name": "IT und Datenmanagement",
+      "name": "IT",
       "detail": "Die Abteilung passt KYC-, Monitoring- und Länderdaten an. Sie unterstützt Fristen, Kennzeichen sowie verlangte Beschränkungen und Meldungen technisch.",
       "workload": "hoch"
      },
@@ -2694,23 +2694,18 @@
     },
     "departments": [
      {
-      "name": "Compliance/Geldwäscheprävention",
+      "name": "Compliance / Geldwäscheprävention",
       "detail": "Sie passt PEP-Kriterien und Anweisungen an und berücksichtigt die AMLA-Leitlinien. Sie steuert Risikobewertung, Nachlauf und verstärkte Überprüfungen.",
       "workload": "hoch"
      },
      {
-      "name": "KYC und Kundenannahme",
-      "detail": "Sie stuft PEP und verbundene Personen ein und bestimmt die Herkunft von Vermögen und Geldern. Sie prüft zudem Begünstigte und wirtschaftliche Eigentümer von Policen.",
+      "name": "Vertrieb / Markt",
+      "detail": "Sie stuft PEP und verbundene Personen ein und bestimmt die Herkunft von Vermögen und Geldern. Sie prüft zudem Begünstigte und wirtschaftliche Eigentümer von Policen. Er leitet relevante Fälle rechtzeitig zur Prüfung und Freigabe weiter. Er führt freigabepflichtige Vorgänge erst nach dem Einverständnis aus.",
       "workload": "hoch"
      },
      {
       "name": "Führungsebene",
       "detail": "Sie entscheidet über ihr Einverständnis bei PEP-Transaktionen und PEP-Beziehungen. Vor Auszahlungen aus Policen mit erhöhtem Risiko nimmt sie die Unterrichtung entgegen.",
-      "workload": "mittel"
-     },
-     {
-      "name": "Markt und Vertrieb",
-      "detail": "Er leitet relevante Fälle rechtzeitig zur Prüfung und Freigabe weiter. Er führt freigabepflichtige Vorgänge erst nach dem Einverständnis aus.",
       "workload": "mittel"
      },
      {
@@ -2724,7 +2719,7 @@
       "workload": "mittel"
      },
      {
-      "name": "IT und Datenmanagement",
+      "name": "IT",
       "detail": "Sie ergänzt Beziehungs-, Status- und Policendaten. Sie richtet Workflows, Auszahlungssperren und Schnittstellen zur Überwachung ein.",
       "workload": "hoch"
      }
@@ -3001,7 +2996,7 @@
       "workload": "hoch"
      },
      {
-      "name": "IT und Datenmanagement",
+      "name": "IT",
       "detail": "Die IT erweitert KYC-System und Monitoring und richtet Sperren für anonyme Bestände ein. Sie setzt zudem die Ablehnungsregel im Acquiring um.",
       "workload": "hoch"
      },
@@ -3016,7 +3011,7 @@
       "workload": "mittel"
      },
      {
-      "name": "Recht",
+      "name": "Rechtsabteilung",
       "detail": "Die Abteilung passt Verträge mit Respondenten, Kontobedingungen und Händlerverträge an. Sie unterstützt bei Beendigungen von Geschäftsbeziehungen.",
       "workload": "mittel"
      },
@@ -3256,17 +3251,17 @@
     },
     "departments": [
      {
-      "name": "Geldwäscheprävention",
+      "name": "Compliance / Geldwäscheprävention",
       "detail": "Sie bewertet Verdachtsfälle, meldet über den Geldwäschebeauftragten an die FIU und beantwortet Ersuchen fristgerecht. Sie steuert Transaktionsstopps und die Schwellenmeldungen.",
       "workload": "hoch"
      },
      {
-      "name": "IT und Datenmanagement",
+      "name": "IT",
       "detail": "Die Abteilung passt Fallmanagement, Transaktionssperren, Zugriffsrechte und Meldedaten an. Sie testet Fristwarnungen und Kennzeichnungen.",
       "workload": "hoch"
      },
      {
-      "name": "Zahlungsverkehr und Abwicklung",
+      "name": "Zahlungsverkehr / Marktservice",
       "detail": "Die Abteilung hält verdächtige Transaktionen an und führt sie nur nach den Voraussetzungen des Art. 71 aus. Sie liefert Transaktionsdaten fristgerecht.",
       "workload": "mittel"
      },
@@ -3281,7 +3276,7 @@
       "workload": "mittel"
      },
      {
-      "name": "Recht",
+      "name": "Rechtsabteilung",
       "detail": "Die Abteilung regelt Ausnahmen vom Offenlegungsverbot und passt Verträge an. Sie überwacht nationale Bargeldgrenzen und deren mögliche Aussetzung.",
       "workload": "mittel"
      },
@@ -3498,7 +3493,7 @@
     },
     "departments": [
      {
-      "name": "Geldwäscheprävention",
+      "name": "Compliance / Geldwäscheprävention",
       "detail": "Sie erstellt die Austauschverfahren, prüft Zulässigkeit und Weitergaben und bewertet erhaltene Informationen. Sie steuert außerdem Meldungen aus Partnerschaften und die Kopienaufbewahrung.",
       "workload": "hoch"
      },
@@ -3518,7 +3513,7 @@
       "workload": "mittel"
      },
      {
-      "name": "Recht",
+      "name": "Rechtsabteilung",
       "detail": "Sie bewertet die Grundrechte, Verfahrensgarantien und Weitergabeausnahmen. Sie prüft Anforderungen von Strafverfolgungs- und Justizbehörden nach nationalem Recht.",
       "workload": "mittel"
      }
@@ -3735,7 +3730,7 @@
     },
     "departments": [
      {
-      "name": "Compliance/Geldwäscheprävention",
+      "name": "Compliance / Geldwäscheprävention",
       "detail": "Die Abteilung regelt Erforderlichkeit, Zweckbindung, automatisierte Entscheidungen und Aufbewahrung. Sie steuert Behördenanfragen und sichert Bewertungen, Meldungen und Nachweise zum Informationsaustausch.",
       "workload": "hoch"
      },
@@ -3750,7 +3745,7 @@
       "workload": "hoch"
      },
      {
-      "name": "Kundengeschäft und Onboarding",
+      "name": "Vertrieb / Markt",
       "detail": "Die Abteilung informiert Kunden und angehende Kunden. Sie bearbeitet mit benannten Prüfern automatisierte Entscheidungen, Erklärungen und Anfechtungen.",
       "workload": "mittel"
      },
@@ -3760,7 +3755,7 @@
       "workload": "mittel"
      },
      {
-      "name": "Recht",
+      "name": "Rechtsabteilung",
       "detail": "Die Abteilung prüft andere Aufbewahrungsfristen, behördliche Verlängerungen und anhängige Verfahren. Sie beobachtet die einschlägigen nationalen Vorschriften.",
       "workload": "mittel"
      }
@@ -4017,17 +4012,17 @@
     },
     "departments": [
      {
-      "name": "Compliance / Geldwäsche",
+      "name": "Compliance / Geldwäscheprävention",
       "detail": "Die Abteilung steuert Richtlinien und Fristenkontrollen. Sie bewertet die Kriterien des Art. 67 und verfolgt nationale Entscheidungen nach Art. 67 Abs. 7 und 8.",
       "workload": "hoch"
      },
      {
-      "name": "Recht / Gesellschaftssekretariat",
+      "name": "Rechtsabteilung",
       "detail": "Die Abteilung pflegt und meldet die Eigentümerangaben der Gruppe und prüft Trustee- und Nominee-Rollen. Sie bereinigt eigene Inhaberaktien.",
       "workload": "hoch"
      },
      {
-      "name": "KYC / Kunden-Onboarding",
+      "name": "Vertrieb / Markt",
       "detail": "Das Team unterrichtet betroffene ausländische juristische Personen und prüft Registrierungsnachweise vor der Fortsetzung der Beziehung oder Transaktion.",
       "workload": "mittel"
      },
@@ -4042,7 +4037,7 @@
       "workload": "mittel"
      },
      {
-      "name": "IT / Datenmanagement",
+      "name": "IT",
       "detail": "Die IT ergänzt Datenfelder, Fristensteuerung und Nachweisregeln. Sie passt Verwahr- und Abwicklungssysteme für Inhaberaktien an.",
       "workload": "mittel"
      }
@@ -4280,17 +4275,17 @@
     },
     "departments": [
      {
-      "name": "Compliance und AML",
+      "name": "Compliance / Geldwäscheprävention",
       "detail": "Die Abteilung prüft Schwelle und Auswahlstatus, koordiniert Datenlieferungen und Aufsichtsteam und stärkt das AML-Kontrollsystem. Sie überwacht auferlegte Maßnahmen und deren Fristen.",
       "workload": "hoch"
      },
      {
-      "name": "IT und Datenmanagement",
+      "name": "IT",
       "detail": "Die Abteilung stellt die Risikoindikatoren je Mitgliedstaat und Gruppe bereit. Sie ermöglicht kontrollierte Systemzugänge und Datenexporte.",
       "workload": "hoch"
      },
      {
-      "name": "Recht",
+      "name": "Rechtsabteilung",
       "detail": "Die Abteilung begleitet Untersuchungen, Anhörungen, Sanktionen, Veröffentlichungen und Rechtsbehelfe. Sie passt Verträge an und prüft nationales Recht.",
       "workload": "mittel"
      },
@@ -4300,7 +4295,7 @@
       "workload": "mittel"
      },
      {
-      "name": "Auslagerungsmanagement",
+      "name": "Zentrales Auslagerungsmanagement",
       "detail": "Die Abteilung erfasst Dienstleister mit operativen Aufgaben. Sie stellt mit der Rechtsabteilung deren Mitwirkung gegenüber der AMLA vertraglich sicher.",
       "workload": "mittel"
      },
@@ -4610,12 +4605,12 @@
     },
     "departments": [
      {
-      "name": "Geldwäscheprävention",
+      "name": "Compliance / Geldwäscheprävention",
       "detail": "Die Abteilung steuert Ersuchen, Aussetzungen, Monitoringaufträge und Rückmeldungen der Meldestelle. Sie bindet Risikohinweise in Kontrollen und Schulungen ein.",
       "workload": "hoch"
      },
      {
-      "name": "IT und Datenmanagement",
+      "name": "IT",
       "detail": "Die Abteilung stellt vollständige Bankkontendaten und Historien bereit. Sie unterstützt Registerabrufe, Fallmanagement und Prüferzugänge.",
       "workload": "hoch"
      },
@@ -4625,12 +4620,12 @@
       "workload": "hoch"
      },
      {
-      "name": "Zahlungsverkehr und Konten",
+      "name": "Zahlungsverkehr / Marktservice",
       "detail": "Die Abteilung führt Aussetzungen fristgerecht aus und unterstützt Monitoring. Sie hält Konto-, Transfer- und virtuelle IBAN-Daten korrekt.",
       "workload": "mittel"
      },
      {
-      "name": "Recht und Compliance",
+      "name": "Compliance / Rechtsabteilung",
       "detail": "Die Abteilung verfolgt die nationale Umsetzung und passt Richtlinien und Verträge an. Sie steuert Aufsichtsverfahren, Registerpflichten und Rechtsbehelfe.",
       "workload": "hoch"
      },
@@ -4640,7 +4635,7 @@
       "workload": "mittel"
      },
      {
-      "name": "Auslagerungsmanagement",
+      "name": "Zentrales Auslagerungsmanagement",
       "detail": "Das Team prüft Dienstleisterverträge und sichert Auskunftswege für Aufseher.",
       "workload": "mittel"
      },
@@ -5307,47 +5302,47 @@
   ],
   "departments": [
    {
-    "name": "Compliance und Geldwäsche",
+    "name": "Compliance / Geldwäscheprävention",
     "detail": "Die Funktion verantwortet Regelwerk, Risikobewertung, Sorgfaltsvorgaben, Monitoring, Sanktionsprüfung und Verdachtsmeldungen. Sie steuert zudem Gruppenvorgaben, Informationspartnerschaften und den Kontakt zu Aufsehern, AMLA und Meldestelle.",
     "workload": "hoch"
    },
    {
-    "name": "IT und Datenmanagement",
+    "name": "IT",
     "detail": "Die IT passt Datenmodelle, KYC, Monitoring, Screening, Fristensteuerung, Sperren und Meldeschnittstellen an. Sie sichert Zugriffe, Datenschutz, Archiv, Löschung und Datenlieferungen an Behörden und Register.",
     "workload": "hoch"
    },
    {
-    "name": "Kundengeschäft und KYC",
+    "name": "Vertrieb / Markt",
     "detail": "KYC, Vertrieb und Kundenbetreuung identifizieren Kunden und wirtschaftliche Eigentümer, gleichen Register ab und halten Daten aktuell. Sie wenden vereinfachte, verstärkte und PEP-bezogene Sorgfalt an und geben Verdachtsmomente weiter.",
     "workload": "hoch"
    },
    {
-    "name": "Zahlungsverkehr und Betrieb",
+    "name": "Zahlungsverkehr / Marktservice",
     "detail": "Zahlungsverkehr, Kasse, Kontoführung, Filialen, Acquiring und Archiv setzen Prüfauslöser, Transaktionsstopps, Bargeldregeln und Verbote anonymer Produkte um. Sie erfassen virtuelle IBAN, sichern Belege und liefern Transaktionsdaten.",
     "workload": "hoch"
    },
    {
-    "name": "Recht und Gesellschaftsrecht",
+    "name": "Rechtsabteilung",
     "detail": "Die Abteilung prüft nationales Recht, Drittlandfragen, Ausnahmen und Aufsichtsverfahren und passt Verträge an. Mit dem Unternehmenssekretariat steuert sie eigene Eigentümerangaben, Nominee-Angaben, Inhaberaktien und Bezugsscheine.",
     "workload": "hoch"
    },
    {
-    "name": "Spezial- und Produktbereiche",
+    "name": "Produktmanagement / Fachbereiche",
     "detail": "Produktmanagement und betroffene Einheiten für Korrespondenzbank-, Krypto-, Wertpapier-, Versicherungs-, Treuhand-, Auslandsgeschäft und Private Banking setzen ihre Sonderpflichten um. Neue Produkte, Technologien, Kundensegmente und Gebiete bringen sie vorab in die Risikobewertung ein.",
     "workload": "mittel"
    },
    {
-    "name": "Auslagerungsmanagement",
+    "name": "Zentrales Auslagerungsmanagement",
     "detail": "Die Einheit prüft Auslagerungsverbote und Eignung der Dienstleister, regelt Verträge und teilt Auslagerungen vorab dem Aufseher mit. Sie kontrolliert die Dienstleister regelmäßig und sichert Auskunfts- und Aufsichtswege.",
     "workload": "mittel"
    },
    {
-    "name": "Leitungs- und Aufsichtsorgane",
+    "name": "Vorstand / Aufsichtsrat",
     "detail": "Die Organe regeln Verantwortlichkeiten, billigen Strategien und Risikobewertung und befassen sich mit Berichten und Mängeln. Die Führungsebene erteilt erforderliche Einverständnisse, etwa bei PEP und neuen Korrespondenzbeziehungen nach Art. 36 oder 37.",
     "workload": "mittel"
    },
    {
-    "name": "Personal und Schulung",
+    "name": "Personal",
     "detail": "Die Abteilung organisiert risikogerechte Schulungen sowie Eignungs- und Leumundsprüfungen vor Tätigkeitsbeginn und in Wiederholung. Sie unterstützt Konfliktregeln, Ressourcenausstattung und den Schutz von Geldwäschebeauftragtem und Meldebeteiligten.",
     "workload": "mittel"
    },
@@ -5362,7 +5357,7 @@
     "workload": "mittel"
    },
    {
-    "name": "Finanzen und Einkauf",
+    "name": "Rechnungswesen / Einkauf",
     "detail": "Beide prüfen eigene Barzahlungen und Barannahmen gegen Obergrenze und Ausnahmen. Bei einschlägiger AMLA-Gebührenpflicht planen und zahlen die Finanzen die Gebühren und liefern Umsatzdaten.",
     "workload": "gering"
    }

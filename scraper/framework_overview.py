@@ -24,7 +24,7 @@ import urllib.request
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import richpages as rp  # noqa: E402
-from regradar import claudellm  # noqa: E402
+from regradar import claudellm, departments  # noqa: E402
 
 OUT = os.path.join(HERE, "..", "web", "lib", "overview.json")
 RICH = os.path.join(HERE, "..", "web", "lib", "rich.json")
@@ -95,6 +95,7 @@ def load(path: str) -> dict:
 
 
 def save(store: dict) -> None:
+    departments.apply(store)
     with io.open(OUT, "w", encoding="utf-8") as f:
         json.dump(dict(sorted(store.items())), f, ensure_ascii=False, indent=1)
 
