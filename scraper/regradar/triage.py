@@ -76,7 +76,7 @@ def explain(r, suppressed: set, irrelevant: set, court_no: set, backlog_no: dict
         return "einzelmassnahme", "Aufsichtspraxis"
     if w.EVENT_URL.search(url):
         return "veranstaltung", "URL einer Veranstaltungsseite"
-    if source in ("cjeu", "rii"):
+    if source in ("cjeu", "rii", "ris_at_courts"):
         if doc in court_no:
             return "urteil_ohne_institutsbezug", "KI-Prüfung (courts.py)"
         return "urteil_nicht_geprueft", "vor Stichtag oder noch offen"

@@ -6,6 +6,7 @@ je Entscheidung den Anfang des Volltexts, entscheidet über den Bezug und nennt
 Rahmenwerk und deutschen Titel. Urteile werden einmal geprüft und gespeichert (llm_court).
 Ohne Urteil der KI wird nichts exportiert; der nächste Lauf versucht es erneut.
 """
+import html
 import json
 import os
 import re
@@ -17,7 +18,9 @@ from typing import Dict, List, Optional
 from . import claudellm, http
 from .db import utcnow
 
-SOURCES = ("cjeu", "rii")
+SOURCES = ("cjeu", "rii", "ris_at_courts")
+AT_COURTS = "ris_at_courts"   # OGH, VfGH, VwGH: nur österreichische Rahmenwerke
+AT_FALLBACK_FW = "atsonstige"
 SINCE = "2026-11-01"  # Entscheidungsdatum; älteres würde den Newsletter fluten
 BATCH_SIZE = 5
 TEXT_CHARS = 3500     # für die Einordnung
@@ -57,15 +60,15 @@ def _ensure_table(conn: sqlite3.Connection) -> None:
                created_at TEXT NOT NULL)""")
 
 
-def frameworks() -> Dict[str, str]:
-    """id -> deutscher Name der EU- und DE-Rahmenwerke aus data.ts."""
+def frameworks(jurs: str = r"(?:EU|DE|EU\+DE)") -> Dict[str, str]:
+    """id -> deutscher Name der Rahmenwerke dieser Rechtsräume aus data.ts."""
     from .webexport import WEB_LIVE_PATH
     try:
         with open(os.path.join(os.path.dirname(WEB_LIVE_PATH), "data.ts"), encoding="utf-8") as f:
             txt = f.read()
     except OSError:
         return {}
-    parts = re.split(r'^\s*\{ ?id:"([a-z0-9_]+)", ?jur:"((?:EU|DE|EU\+DE))"', txt, flags=re.M)
+    parts = re.split(r'^\s*\{ ?id:"([a-z0-9_]+)", ?jur:"(' + jurs + r')"', txt, flags=re.M)
     out = {}
     for fw_id, block in zip(parts[1::3], parts[3::3]):
         m = re.search(r'\bn:\{ ?de:"((?:[^"\\]|\\.)*)"', block)
@@ -84,6 +87,13 @@ def web_url(url: str) -> str:
 
 
 def _decision_text(row) -> str:
+    if row["source_id"] == AT_COURTS:
+        from .adapters.base import strip_html
+        res, _ = http.get(row["canonical_url"])
+        text = html.unescape(strip_html(res.text())) if res and res.status == 200 else ""
+        # Kopf der RIS-Seite abschneiden; die Entscheidung beginnt mit dem Spruch.
+        start = max(text.find("Kopf"), 0)
+        return " ".join(text[start:].split())
     if row["source_id"] == "rii":
         from .adapters.rii import _parse_decision_zip
         res, _ = http.get(row["canonical_url"])
@@ -98,7 +108,8 @@ def _decision_text(row) -> str:
     return " ".join(text.split())
 
 
-def parse(content: str, ids: List[int], known: Dict[str, str]) -> Dict[int, dict]:
+def parse(content: str, ids: List[int], known: Dict[str, str],
+          fallback: str = FALLBACK_FW) -> Dict[int, dict]:
     try:
         data = json.loads(claudellm.only_json(content))
     except ValueError:
@@ -108,13 +119,13 @@ def parse(content: str, ids: List[int], known: Dict[str, str]) -> Dict[int, dict
         v = data.get(str(i)) if isinstance(data, dict) else None
         if not isinstance(v, dict) or not isinstance(v.get("relevant"), bool):
             continue
-        fw = v.get("framework") if v.get("framework") in known else FALLBACK_FW
+        fw = v.get("framework") if v.get("framework") in known else fallback
         out[i] = {"relevant": v["relevant"], "framework": fw,
                   "title": str(v.get("title") or "").strip()[:160]}
     return out
 
 
-def _ask(batch: list, known: Dict[str, str]) -> Dict[int, dict]:
+def _ask(batch: list, known: Dict[str, str], fallback: str = FALLBACK_FW) -> Dict[int, dict]:
     system = PROMPT + "\n\nRAHMENWERKE:\n" + "\n".join(
         "{}: {}".format(k, v) for k, v in sorted(known.items()))
     body = {"messages": [
@@ -125,7 +136,7 @@ def _ask(batch: list, known: Dict[str, str]) -> Dict[int, dict]:
     req = urllib.request.Request("https://invalid.local/", data=json.dumps(body).encode())
     with claudellm.urlopen(req, model="haiku") as resp:
         content = json.loads(resp.read())["choices"][0]["message"]["content"]
-    return parse(content, [i for i, _ in batch], known)
+    return parse(content, [i for i, _ in batch], known, fallback)
 
 
 def judge(conn: sqlite3.Connection, limit: Optional[int] = None) -> Dict[int, dict]:
@@ -133,14 +144,19 @@ def judge(conn: sqlite3.Connection, limit: Optional[int] = None) -> Dict[int, di
     _ensure_table(conn)
     rows = conn.execute(
         """SELECT document_id, source_id, external_id, title, summary, canonical_url FROM documents
-           WHERE source_id IN ('cjeu', 'rii') AND publication_date >= ?
+           WHERE source_id IN ('cjeu', 'rii', 'ris_at_courts') AND publication_date >= ?
              AND document_id NOT IN (SELECT document_id FROM llm_court)
            ORDER BY publication_date DESC""", (SINCE,)).fetchall()
-    known = frameworks()
-    if rows and claudellm.use_claude() and known:
-        rows = rows[:limit] if limit else rows
-        for start in range(0, len(rows), BATCH_SIZE):
-            chunk, texts = rows[start:start + BATCH_SIZE], {}
+    rows = rows[:limit] if limit else rows
+    # Österreichische Entscheidungen kennen nur österreichische Rahmenwerke.
+    groups = (([r for r in rows if r["source_id"] != AT_COURTS], r"(?:EU|DE|EU\+DE)", FALLBACK_FW),
+              ([r for r in rows if r["source_id"] == AT_COURTS], "AT", AT_FALLBACK_FW))
+    for group, jurs, fallback in groups:
+        known = frameworks(jurs)
+        if not (group and claudellm.use_claude() and known):
+            continue
+        for start in range(0, len(group), BATCH_SIZE):
+            chunk, texts = group[start:start + BATCH_SIZE], {}
             for r in chunk:
                 texts[r["document_id"]] = _decision_text(r)
             batch = [(r["document_id"], "{}\n{}\n{}".format(
@@ -149,7 +165,7 @@ def judge(conn: sqlite3.Connection, limit: Optional[int] = None) -> Dict[int, di
             if not batch:
                 continue
             try:
-                got = _ask(batch, known)
+                got = _ask(batch, known, fallback)
             except (urllib.error.URLError, OSError, ValueError, KeyError) as e:
                 print("Urteilsprüfung abgebrochen: {}".format(e))
                 break

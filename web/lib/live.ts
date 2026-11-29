@@ -32,10 +32,22 @@ const SONSTIGE: Framework = {
   cond: null, u: [],
 };
 
+/** Sammelbereich Österreich: einschlägige Meldungen, für die es noch kein österreichisches Rahmenwerk gibt. */
+const AT_SONSTIGE: Framework = {
+  id: "atsonstige", topic: "GOV", ents: ["CI", "AM", "IF", "PI", "INS", "OTH"], jur: "AT",
+  n: { de: "Österreich: Sonstige einschlägige Meldungen", en: "Austria: other relevant publications" },
+  ref: "Ohne Rahmenwerk-Zuordnung",
+  about: {
+    de: "Österreichische Gesetzgebung und höchstgerichtliche Entscheidungen mit Bezug zu Finanzinstituten, die noch keinem Rahmenwerk zugeordnet sind.",
+    en: "Austrian legislation and supreme court decisions relevant to financial institutions that are not yet assigned to a framework.",
+  },
+  cond: { k: "juris", any: ["AT"] }, u: [],
+};
+
 /** Rahmenwerke mit vorangestellten Live-Updates aus den Primärquellen. */
 export const FRAMEWORKS_LIVE: Framework[] = [
   ...FRAMEWORKS,
-  ...(live.updates[SONSTIGE.id]?.length ? [SONSTIGE] : []),
+  ...[SONSTIGE, AT_SONSTIGE].filter((f) => live.updates[f.id]?.length),
 ].map((f) => {
   const extra = live.updates[f.id];
   return extra?.length ? { ...f, u: [...extra, ...f.u] } : f;

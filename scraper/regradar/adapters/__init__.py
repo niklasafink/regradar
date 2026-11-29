@@ -1,4 +1,5 @@
 from .rss import RssAdapter
+from .at import RisLawAdapter, RisCourtAdapter, BmfAtAdapter
 from .eurlex import EurLexAdapter
 from .gii import GiiAdapter
 from .dip import DipAdapter
@@ -21,6 +22,9 @@ from .ch import (FinmaDocsAdapter, NsbAdapter, SixAdapter, OakAdapter, AmasAdapt
                  FedlexAdapter)
 
 ADAPTERS = {
+    "rislaw": RisLawAdapter,
+    "riscourt": RisCourtAdapter,
+    "bmfat": BmfAtAdapter,
     "ecfinance": EcFinanceAdapter,
     "rss": RssAdapter,
     "eurlex": EurLexAdapter,

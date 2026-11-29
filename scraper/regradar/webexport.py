@@ -894,6 +894,18 @@ EVERGREEN_URL = re.compile(BUNDESBANK_EVERGREEN, re.IGNORECASE)
 LEGISLATION_SOURCES = {"bgbl", "dip", "gii"}
 SOURCE_RULES["cssf_archive"] = SOURCE_RULES["cssf"]
 
+# ---------------------------------------------------------------- Österreich
+# Österreichische Quellen werden ausschließlich österreichischen Rahmenwerken
+# zugeordnet. Was noch keins hat, geht in den Sammelbereich "atsonstige"
+# (web/lib/live.ts). Neue at*-Rahmenwerke hier vor die letzte Regel setzen.
+SOURCE_RULES["ris_at"] = [
+    ("atgwg", r"finanzmarkt-geldwäschegesetz|fm-gwg|online-identifikation|sorgfaltspflichtenverordnung|"
+              r"geldwäscherei"),
+    ("atwiereg", r"wirtschaftliche[nr]? eigentümer|wiereg"),
+    ("atsonstige", r"[\s\S]"),
+]
+SOURCE_RULES["bmf_at"] = [("atwiereg", r"[\s\S]")]
+
 # ---------------------------------------------------------------- Schweiz
 # Welle 10 (28.11.2026). Schweizer Quellen werden ausschliesslich über diese
 # Regeln den ch*-Rahmenwerken zugeordnet (EXCLUSIVE_SOURCES). Reihenfolge =
@@ -1005,7 +1017,8 @@ SOURCE_RULES["fedlex"] = [
 # (kein Fallback auf FRAMEWORK_RULES): CSSF-Schreiben gehören nicht in
 # EU-Rahmenwerke wie DORA, die alle Zielgruppen sehen.
 EXCLUSIVE_SOURCES = {"cssf", "cssf_archive", "legilux", "chd", "crf_lu",
-                     "finma", "finma_docs", "ch_admin", "six_regulation", "oak_bv", "amas", "fedlex"}
+                     "finma", "finma_docs", "ch_admin", "six_regulation", "oak_bv", "amas", "fedlex",
+                     "ris_at", "bmf_at"}
 OFFTOPIC_DE = re.compile(
     r"beamten|besoldung|energiewirtschaft|energiebereich|agrar|tiergesundheit|"
     r"tierarznei|tierschutz|lebensmittel|landwirtschaft|forst|jagd|fischerei|"
@@ -1049,8 +1062,9 @@ TREATY_LAW = re.compile(
 
 
 LU_SOURCES = {"cssf", "cssf_archive", "legilux", "chd", "crf_lu"}
+AT_SOURCES = {"ris_at", "bmf_at"}
 # Schweizer und Luxemburger Scraper-Treffer, deren URL schon kuratiert in data.ts steht, entfallen.
-CURATED_DEDUP_SOURCES = LU_SOURCES | CH_SOURCES  # Treffer mit URL aus data.ts entfallen
+CURATED_DEDUP_SOURCES = LU_SOURCES | CH_SOURCES | AT_SOURCES  # Treffer mit URL aus data.ts entfallen
 _CURATED_URLS: Optional[set] = None
 
 
