@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import { HomeClient, type HomeData } from "./home-client";
 import { PROVIDERS } from "@/lib/data";
-import { FRAMEWORKS } from "@/lib/logic";
+import { FRAMEWORKS, subtypeFrameworks } from "@/lib/logic";
 import {
   HOME_DESCRIPTION, HOME_TITLE, ldGraph, organizationLd, pageMeta, webPageLd, websiteLd,
 } from "@/lib/seo";
+import { SUBTYPES } from "@/lib/subtypes";
 import { UPDATE_PAGES } from "@/lib/updates";
 
 export const metadata: Metadata = pageMeta({
@@ -24,6 +25,9 @@ export default function Home() {
         p.id,
         FRAMEWORKS.filter((f) => f.ents.includes(p.id)).reduce((n, f) => n + f.u.length, 0),
       ]),
+    ),
+    subtypeCounts: Object.fromEntries(
+      SUBTYPES.map((s) => [s.slug, subtypeFrameworks(s).reduce((n, f) => n + f.u.length, 0)]),
     ),
     recent: UPDATE_PAGES.slice(0, 6).map(({ slug, fw, u }) => ({
       slug,

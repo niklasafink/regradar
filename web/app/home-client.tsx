@@ -21,6 +21,8 @@ export interface HomeData {
   totalUpdates: number;
   /** Updates je Zielgruppe (Summe über deren Rahmenwerke, wie auf /r/<Zielgruppe>). */
   providerCounts: Record<string, number>;
+  /** Updates je Institutsart unter „Weitere Institute“ (Schlüssel: Slug). */
+  subtypeCounts: Record<string, number>;
   recent: {
     slug: string;
     fw: { n: Txt };
@@ -40,7 +42,7 @@ const impactPill = (i: Impact) =>
 const TILE =
   "flex items-center justify-between gap-3 rounded-2xl border border-slate-200 bg-white px-5 py-4 text-left shadow-[0_1px_2px_rgb(31_30_26/0.04),0_4px_14px_rgb(31_30_26/0.07)] transition-all hover:border-slate-900 hover:shadow-[0_2px_4px_rgb(31_30_26/0.05),0_8px_24px_rgb(31_30_26/0.1)]";
 
-export function HomeClient({ frameworkCount, totalUpdates, providerCounts, recent }: HomeData) {
+export function HomeClient({ frameworkCount, totalUpdates, providerCounts, subtypeCounts, recent }: HomeData) {
   const { lang } = useStore();
   const me = useMe();
   const rel = useRelevance(recent.slice(0, 40).map((r) => `u:${r.slug}`), hasProfile(me));
@@ -89,7 +91,9 @@ export function HomeClient({ frameworkCount, totalUpdates, providerCounts, recen
               const count = providerCounts[p.id] ?? 0;
               if (p.id === "OTH") {
                 return (
-                  <OtherInstitutesTile key={p.id} lang={lang} slug={p.slug} label={tx(lang, p.n)} className={TILE} />
+                  <OtherInstitutesTile
+                    key={p.id} lang={lang} slug={p.slug} label={tx(lang, p.n)} className={TILE} subtypeCounts={subtypeCounts}
+                  />
                 );
               }
               return (
