@@ -22,6 +22,7 @@ import re
 import urllib.request
 from typing import Dict, List, Optional
 
+from . import claudellm
 from .llmfilter import API_URL, api_key
 from .summarize import DEFAULT_MODEL
 from .webexport import WEB_LIVE_PATH
@@ -166,7 +167,7 @@ def _chat(key: str, model: str, items: List[dict], retry: str = "") -> dict:
         API_URL, data=json.dumps(payload).encode("utf-8"),
         headers={"Authorization": "Bearer {}".format(key),
                  "Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
+    with claudellm.urlopen(req, timeout=TIMEOUT, model="sonnet") as resp:
         body = json.loads(resp.read().decode("utf-8"))
     content = body["choices"][0]["message"]["content"].strip()
     content = content.removeprefix("```json").removeprefix("```").removesuffix("```")

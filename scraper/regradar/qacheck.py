@@ -23,6 +23,7 @@ import urllib.request
 from typing import Dict, List, Optional, Tuple
 
 from .db import utcnow
+from . import claudellm
 from .llmfilter import API_URL, api_key
 
 DEFAULT_MODEL = "google/gemini-2.5-flash-lite"
@@ -98,7 +99,7 @@ def _chat(model: str, key: str, system: str, user: str,
             "Authorization": "Bearer {}".format(key),
             "Content-Type": "application/json",
         })
-    with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
+    with claudellm.urlopen(req, timeout=TIMEOUT, model="sonnet") as resp:
         body = json.loads(resp.read().decode("utf-8"))
     content = body["choices"][0]["message"]["content"].strip()
     return content.removeprefix("```json").removeprefix("```").removesuffix("```").strip()

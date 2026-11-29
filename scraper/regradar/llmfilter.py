@@ -15,6 +15,8 @@ import urllib.error
 import urllib.request
 from typing import Dict, List, Optional, Tuple
 
+from . import claudellm
+
 API_URL = "https://openrouter.ai/api/v1/chat/completions"
 DEFAULT_MODEL = "google/gemini-2.5-flash-lite"
 BATCH_SIZE = 25
@@ -127,6 +129,8 @@ SYSTEM_PROMPT = (
 
 
 def api_key() -> Optional[str]:
+    if claudellm.use_claude():
+        return "claude-abo"   # nur Platzhalter, claude -p nutzt den Login
     return os.environ.get("OPENROUTER_API_KEY") or None
 
 
@@ -164,7 +168,7 @@ def _post_json(model: str, key: str, system: str, user: str):
             "Authorization": "Bearer {}".format(key),
             "Content-Type": "application/json",
         })
-    with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
+    with claudellm.urlopen(req, timeout=TIMEOUT) as resp:
         body = json.loads(resp.read().decode("utf-8"))
     content = body["choices"][0]["message"]["content"]
     # Manche Modelle verpacken JSON in Markdown-Zäune.

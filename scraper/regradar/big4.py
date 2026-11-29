@@ -29,7 +29,7 @@ import sqlite3
 import urllib.error
 from typing import Dict, List, Optional, Tuple
 
-from . import http
+from . import claudellm, http
 from .db import utcnow
 
 DELOITTE_SITEMAP = "https://www.deloittelegal.de/dl/sitemaps/sitemap_dl_de.xml"
@@ -391,7 +391,7 @@ def _llm_match(update_text: str, articles: List[sqlite3.Row]) -> Optional[Dict[i
         headers={"Authorization": "Bearer {}".format(key),
                  "Content-Type": "application/json"})
     try:
-        with urllib.request.urlopen(req, timeout=90) as resp:
+        with claudellm.urlopen(req, timeout=90) as resp:
             body = json.loads(resp.read().decode("utf-8"))
         content = body["choices"][0]["message"]["content"].strip()
         content = content.removeprefix("```json").removeprefix("```").removesuffix("```")

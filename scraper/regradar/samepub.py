@@ -204,7 +204,8 @@ def _ask_claude(system: str, user: str) -> dict:
         [exe, "-p", "--output-format", "json", "--model", "sonnet", "--system-prompt", system,
          "--tools", "", "--strict-mcp-config", "--setting-sources", "local",
          "--no-session-persistence", "--disable-slash-commands"],
-        input=user.encode(), capture_output=True, timeout=600, env=env, check=True)
+        input=user.encode(), capture_output=True, timeout=600, env=env, check=True,
+        cwd="/tmp")   # unter launchd scheitert claude im Projektordner (EPERM)
     text = json.loads(r.stdout)["result"]
     return json.loads(text[text.find("{"): text.rfind("}") + 1])
 
