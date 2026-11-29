@@ -1958,6 +1958,13 @@ class SwissSources(unittest.TestCase):
             ("GwG (SR 955.0): neue Fassung gilt ab 1.10.2026 Konsolidierte Fassung von GwG", "fedlex", "chgwg"),
             ("BVV 2 (SR 831.441.1): neue Fassung gilt ab 1.1.2027", "fedlex", "chbvg"),
             ("LiqV (SR 952.06): neue Fassung gilt ab 1.1.2027", "fedlex", "chbankrs"),
+            ("RVV-FINMA (SR 952.034.1): neue Fassung gilt ab 1.1.2027", "fedlex", "chbankrs"),
+            ("InsV-FINMA (SR 952.05): neue Fassung gilt ab 1.1.2027", "fedlex", "chbankrs"),
+            ("FINIV-FINMA (SR 954.111): neue Fassung gilt ab 1.1.2027", "fedlex", "chfidleg"),
+            ("FinfraV-FINMA (SR 958.111): neue Fassung gilt ab 1.1.2027", "fedlex", "chsix"),
+            ("AVO-FINMA (SR 961.011.1): neue Fassung gilt ab 1.1.2027", "fedlex", "chvag"),
+            ("KKV-FINMA (SR 951.312): neue Fassung gilt ab 1.1.2027", "fedlex", "chkag"),
+            ("Aufsichtsprüfverordnung FINMA (SR 956.161.1): neue Fassung gilt ab 1.1.2027", "fedlex", "chfinmag"),
         ]
         for title, src, expected in cases:
             self.assertEqual(_classify(title, source_id=src, title=title), expected, title)
