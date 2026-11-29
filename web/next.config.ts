@@ -57,7 +57,14 @@ const nextConfig: NextConfig = {
     "/api/linkedin/**": ["./assets/fonts/**/*", "./public/authorities/**/*", "./app/icon.svg"],
   },
   async headers() {
-    return [{ source: "/:path*", headers: SECURITY_HEADERS }];
+    return [
+      { source: "/:path*", headers: SECURITY_HEADERS },
+      // Logos ändern sich selten: ohne Rückfrage aus dem Cache, damit sie sofort da sind.
+      {
+        source: "/authorities/:file*",
+        headers: [{ key: "Cache-Control", value: "public, max-age=86400, stale-while-revalidate=604800" }],
+      },
+    ];
   },
   async redirects() {
     return Object.entries(PROVIDER_SLUGS).flatMap(([id, slug]) => [

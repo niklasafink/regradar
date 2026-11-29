@@ -235,7 +235,6 @@ export function AuthorityLogo({
       src={`/authorities/${file}`}
       alt={decorative ? "" : authority(src)}
       aria-hidden={decorative || undefined}
-      loading="lazy"
       className={`w-auto max-w-28 object-contain object-left ${className}`}
     />
   );
