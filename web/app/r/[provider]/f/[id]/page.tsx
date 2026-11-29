@@ -2,7 +2,7 @@ import { notFound } from "next/navigation";
 import { FrameworkDetail, type LinkedFramework } from "./detail-client";
 import { ABOUT_LONG, PROVIDERS, type Framework } from "@/lib/data";
 import {
-  dt, frameworkById, parentOf, providerById, providerSlug, topicById, visibleFrameworks,
+  dt, frameworkById, parentOf, relatedOf, providerById, providerSlug, topicById, visibleFrameworks,
 } from "@/lib/logic";
 import {
   breadcrumbLd, frameworkDescription, frameworkPath, frameworkTitle, ldGraph, SITE_URL, webPageLd,
@@ -11,6 +11,7 @@ import { updateHref } from "@/lib/updates";
 import { richBySlug } from "@/lib/rich";
 import { COMPARISONS } from "@/lib/comparisons";
 import { buildOverview } from "@/lib/overview";
+import { NORMS } from "@/lib/norms";
 
 /* Daten auf dem Server auflösen und nur dieses Rahmenwerk samt Unterrahmenwerken
    an die Client-Ansicht geben. */
@@ -95,6 +96,12 @@ export default async function Page({ params }: { params: Promise<{ provider: str
       aboutLong={aboutAll.length ? aboutAll : undefined}
       overview={buildOverview(f, rawKids, aboutAll.length ? aboutAll : [f.about])}
       cmp={COMPARISONS[f.id]}
+      norms={NORMS[f.id]}
+      related={relatedOf(f).map(({ kind, fw }) => ({
+        kind, id: fw.id, n: fw.n, jur: fw.jur,
+        // Eigene Zielgruppe, wenn das Ziel sie bedient, sonst seine kanonische Seite.
+        href: fw.ents.includes(p.id) ? `/r/${p.slug}/f/${fw.id}` : frameworkPath(fw),
+      }))}
     />
     </>
   );

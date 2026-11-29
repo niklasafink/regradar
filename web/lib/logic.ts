@@ -76,6 +76,21 @@ export const frameworkById = (id: string) => FRAMEWORKS.find((f) => f.id === id)
 /** Untergeordnete Rahmenwerke (z. B. EBA-Leitlinien zu einem Rechtsakt). */
 export const childrenOf = (id: string): Framework[] =>
   FRAMEWORKS.filter((f) => f.parent === id);
+/** Querverweise eines Rahmenwerks, inklusive der Rückrichtung. */
+export function relatedOf(f: Framework): { kind: "eu" | "national" | "pendant" | "verwandt"; fw: Framework }[] {
+  const out: { kind: "eu" | "national" | "pendant" | "verwandt"; fw: Framework }[] = [];
+  const seen = new Set<string>([f.id]);
+  const add = (kind: (typeof out)[number]["kind"], fw?: Framework) => {
+    if (fw && !seen.has(fw.id)) { seen.add(fw.id); out.push({ kind, fw }); }
+  };
+  f.eu?.forEach((id) => add("eu", frameworkById(id)));
+  FRAMEWORKS.filter((x) => x.eu?.includes(f.id)).forEach((x) => add("national", x));
+  f.verwandt?.forEach((id) => add("verwandt", frameworkById(id)));
+  FRAMEWORKS.filter((x) => x.verwandt?.includes(f.id)).forEach((x) => add("verwandt", x));
+  f.pendant?.forEach((id) => add("pendant", frameworkById(id)));
+  FRAMEWORKS.filter((x) => x.pendant?.includes(f.id)).forEach((x) => add("pendant", x));
+  return out;
+}
 export const parentOf = (f: Framework): Framework | undefined =>
   f.parent ? frameworkById(f.parent) : undefined;
 /** Anzeigename: Kinder mit Elternpfad, z. B. „CRR III › Ausfalldefinition". */

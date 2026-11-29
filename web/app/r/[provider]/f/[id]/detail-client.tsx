@@ -21,6 +21,20 @@ import type { Comparison, Framework, Provider, Topic, Txt, Update } from "@/lib/
 import { VersionCompare } from "@/components/version-compare";
 import { FrameworkOverview } from "@/components/framework-overview";
 import type { OverviewData } from "@/lib/overview";
+import { NormList } from "@/components/norm-list";
+import type { Norm } from "@/lib/norms";
+
+/** Querverweis zu einem anderen Rahmenwerk (vom Server vorbereitet). */
+export interface RelatedLink {
+  kind: "eu" | "national" | "pendant" | "verwandt";
+  id: string; n: Txt; jur: string; href: string;
+}
+const RELATED_LABEL: Record<RelatedLink["kind"], Txt> = {
+  eu: { de: "EU-Grundlage", en: "EU basis" },
+  national: { de: "Nationales Recht dazu", en: "National law" },
+  verwandt: { de: "Verwandt", en: "Related" },
+  pendant: { de: "Gegenstück in anderen Ländern", en: "Counterparts elsewhere" },
+};
 
 /** Update mit vorberechnetem Link auf die Einzelseite (/u/…). */
 
@@ -43,11 +57,13 @@ export interface FrameworkDetailProps {
   /** Fassungsvergleich alt gegen neu, falls für dieses Rahmenwerk gepflegt. */
   cmp?: Comparison;
   overview: OverviewData;
+  norms?: Norm[];
+  related: RelatedLink[];
 }
 
-export function FrameworkDetail({ p, f, t, parent, kids, siblings, aboutLong, cmp, overview }: FrameworkDetailProps) {
+export function FrameworkDetail({ p, f, t, parent, kids, siblings, aboutLong, cmp, overview, norms, related }: FrameworkDetailProps) {
   const { lang } = useStore();
-  const [view, setView] = useState<"chrono" | "cmp" | "all">("chrono");
+  const [view, setView] = useState<"chrono" | "cmp" | "norms" | "all">("chrono");
   // Rücksprung von den Themen-Unterseiten öffnet direkt die Gesamtübersicht.
   useEffect(() => {
     if (window.location.hash === "#gesamtuebersicht") setView("all");
@@ -189,13 +205,47 @@ export function FrameworkDetail({ p, f, t, parent, kids, siblings, aboutLong, cm
           </details>
         )}
 
+        {related.length > 0 && view !== "all" && (
+          <details className="group mt-2">
+            <summary className="inline-flex cursor-pointer list-none items-center gap-1 text-xs font-medium text-slate-900 underline-offset-2 hover:underline [&::-webkit-details-marker]:hidden">
+              {lang === "de" ? "Verknüpfte Rahmenwerke" : "Linked frameworks"}
+              <span className="num text-slate-400">{related.length}</span>
+              <ChevronDown aria-hidden className="size-3.5 text-slate-400 transition-transform group-open:rotate-180" />
+            </summary>
+            <dl className="mt-2 space-y-2.5 rounded-2xl border border-slate-200 bg-white px-4 py-3">
+              {(Object.keys(RELATED_LABEL) as RelatedLink["kind"][]).map((k) => {
+                const rows = related.filter((r) => r.kind === k);
+                if (!rows.length) return null;
+                return (
+                  <div key={k} className="flex flex-col gap-1.5 sm:flex-row sm:gap-4">
+                    <dt className="shrink-0 pt-0.5 text-xs text-slate-400 sm:w-44">{tx(lang, RELATED_LABEL[k])}</dt>
+                    <dd className="flex min-w-0 flex-wrap gap-1.5">
+                      {rows.map((r) => (
+                        <Link
+                          key={r.id}
+                          href={r.href}
+                          className="max-w-full rounded-full border border-slate-200 px-3 py-0.5 text-xs font-medium text-slate-700 hover:border-slate-900 hover:text-slate-900"
+                        >
+                          <span className="text-slate-400">{r.jur} </span>{tx(lang, r.n)}
+                        </Link>
+                      ))}
+                    </dd>
+                  </div>
+                );
+              })}
+            </dl>
+          </details>
+        )}
+
         {/* Ansicht: Chronologie, Fassungsvergleich (nur wo gepflegt), Gesamtübersicht */}
         <div
           role="group"
           aria-label={lang === "de" ? "Ansicht" : "View"}
           className="mt-5 inline-flex max-w-full flex-wrap rounded-3xl border border-slate-200 bg-white p-0.5 text-xs font-medium"
         >
-          {(cmp ? (["chrono", "cmp", "all"] as const) : (["chrono", "all"] as const)).map((v) => (
+          {(["chrono", "cmp", "norms", "all"] as const)
+            .filter((v) => (v !== "cmp" || cmp) && (v !== "norms" || norms))
+            .map((v) => (
             <button
               key={v}
               type="button"
@@ -209,12 +259,16 @@ export function FrameworkDetail({ p, f, t, parent, kids, siblings, aboutLong, cm
                 ? lang === "de" ? "Chronologie" : "Timeline"
                 : v === "cmp"
                   ? lang === "de" ? "Fassungsvergleich" : "Version comparison"
+                  : v === "norms"
+                    ? lang === "de" ? "Normenbestand" : "Rule register"
                   : lang === "de" ? "Gesamtübersicht" : "Full overview"}
             </button>
           ))}
         </div>
 
         {view === "all" && <FrameworkOverview data={overview} providerSlug={p.slug} />}
+
+        {view === "norms" && norms && <NormList norms={norms} lang={lang} />}
 
         {view === "cmp" && cmp && (
           <div className="mt-6">

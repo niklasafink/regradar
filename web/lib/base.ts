@@ -31,7 +31,7 @@ export interface Framework {
       (FINMA, Bundesrecht; nur sichtbar, wenn im Onboarding „Schweiz"
       gewählt ist); "INT" = internationale
       Standardsetzer (BIS/Basler Ausschuss), sichtbar für alle. */
-  id: string; topic: string; ents: string[]; jur: "EU" | "DE" | "EU+DE" | "LU" | "CH" | "INT";
+  id: string; topic: string; ents: string[]; jur: "EU" | "DE" | "EU+DE" | "LU" | "CH" | "AT" | "INT";
   n: Txt; ref: string;
   /** Umgangssprachliche Bezeichnungen und Abkürzungen (nur für die Suche). */
   alias?: string;
@@ -42,6 +42,13 @@ export interface Framework {
       sind eigene Rahmenwerke mit eigener Chronologie, erscheinen in der
       Übersicht aber nur als Chip unter der Elternkachel und erben dessen Abo. */
   parent?: string;
+  /** Querverweise zwischen Rahmenwerken; Rückrichtung wird abgeleitet.
+      `eu`: EU-Rahmenwerke, die nationales Recht umsetzt, vollzieht oder ergänzt.
+      `pendant`: funktionales Gegenstück in einem anderen Rechtsraum.
+      `verwandt`: eigenständiges Rahmenwerk im selben Rechtsraum. */
+  eu?: string[];
+  pendant?: string[];
+  verwandt?: string[];
   /** Kurzname für Chips unter der Elternkachel (nur bei `parent`). */
   sn?: Txt;
   about: Txt; cond: Cond | null; condL?: Txt; u: Update[];

@@ -37,6 +37,9 @@ export const LOGOS: Record<string, string> = {
   "finma.ch": "finma.svg",
   "snb.ch": "snb.svg",
   "admin.ch": "ch.svg",
+  "ris.bka.gv.at": "at.svg",
+  "bmf.gv.at": "at.svg",
+  "findok.bmf.gv.at": "at.svg",
   "fedlex.admin.ch": "ch.svg",
   "parlament.ch": "ch.svg",
   "sif.admin.ch": "ch.svg",
@@ -173,6 +176,7 @@ export const FRAMEWORK_AUTH: Record<string, string> = {
   consumer: "gesetze-im-internet.de",
   // Schweiz: FINMA für Aufsichtsrecht, sonst die zuständige Bundesstelle
   chfidleg: "finma.ch", chverhalten: "finma.ch", chkag: "finma.ch", chkonsol: "finma.ch",
+  atgwg: "ris.bka.gv.at", atwiereg: "ris.bka.gv.at",
   chgwg: "finma.ch", chsanktion: "seco.admin.ch", chcrypto: "finma.ch", chident: "finma.ch",
   chict: "finma.ch", chauslag: "finma.ch", chki: "finma.ch", chdsg: "edoeb.admin.ch",
   chtbtf: "admin.ch", chbankrs: "finma.ch", chdepo: "admin.ch", chfinmag: "finma.ch",
