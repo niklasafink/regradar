@@ -6,11 +6,11 @@
 import Link from "next/link";
 import { useMemo } from "react";
 import { PrintButton } from "@/components/print-button";
-import { CELL, Grid, H2, hand, PILL, SECTION, STATUS_PILL, Timeline } from "@/components/rich-update";
+import { CELL, Grid, H2, hand, ImpactGroup, LOAD_PILL, PILL, SECTION, STATUS_PILL, Timeline } from "@/components/rich-update";
 import { Toc } from "@/components/toc";
 import { daysUntil, fmtDate, tx } from "@/lib/core";
 import { useStore } from "@/lib/store";
-import type { OverviewData } from "@/lib/overview";
+import type { Department, OverviewData } from "@/lib/overview";
 
 const A = "text-blue-700 underline-offset-2 hover:underline";
 const H3 = "font-heading text-lg font-medium tracking-tight text-slate-900";
@@ -21,6 +21,22 @@ function Bullets({ items }: { items: string[] }) {
     <ul className="mt-1.5 list-disc space-y-1.5 pl-5">
       {items.map((s) => <li key={s}>{s}</li>)}
     </ul>
+  );
+}
+
+function Departments({ items }: { items: Department[] }) {
+  return (
+    <Grid n={Math.min(items.length, 6)} className="mt-3">
+      {items.map((d) => (
+        <li key={d.name} className={CELL}>
+          <div className="flex flex-wrap-reverse items-start gap-x-3 gap-y-1">
+            <b className="min-w-0 break-words font-semibold leading-snug text-slate-900">{d.name.replace(/\s*\/\s*/g, " / ")}</b>
+            <span className={`${PILL} ml-auto whitespace-nowrap ${LOAD_PILL[d.workload]}`}>Aufwand {d.workload}</span>
+          </div>
+          <p className="mt-1 text-sm text-slate-600">{d.detail}</p>
+        </li>
+      ))}
+    </Grid>
   );
 }
 
@@ -42,8 +58,8 @@ export function FrameworkOverview({ data, providerSlug }: { data: OverviewData; 
     { label: L("Rechtsgrundlage", "Legal basis"), value: data.ref },
     ...(next ? [{ label: L("Nächster Termin", "Next date"), value: fmtDate(lang, next.date) }] : []),
     ...(base ? [{ label: L("Umsetzungspakete", "Work packages"), value: String(base.packages.length) }] : []),
-    ...(base?.mandates.length ? [{ label: L("Aufträge für RTS, ITS, Leitlinien", "Mandates"), value: String(base.mandates.length) }] : []),
-    { label: L("Meldungen", "Updates"), value: String(data.analyses.length + data.others.length) },
+    ...(base?.mandates.length ? [{ label: L("RTS, ITS, Leitlinien u. a.", "RTS, ITS, guidelines"), value: String(base.mandates.length) }] : []),
+    { label: L("Meldungen", "Updates"), value: String(data.updates.length) },
     ...(base ? [{ label: L("Stand Umsetzungsplan", "Plan as of"), value: base.stand }] : []),
   ].filter((f) => f.value);
   const audience: { name: string; detail: string; status?: keyof typeof STATUS_PILL; href?: string }[] =
@@ -54,7 +70,7 @@ export function FrameworkOverview({ data, providerSlug }: { data: OverviewData; 
         // Ergänzungen ohne passendes Paket bekommen eigene Pakete am Ende.
         ...[...new Set(data.additions.map((a) => a.package))]
           .filter((t) => !base.packages.some((p) => p.title === t))
-          .map((title) => ({ title, refs: "", obligations: [], steps: [], documents: [], departments: [] })),
+          .map((title) => ({ title, refs: "", obligations: [], departments: [], impact: undefined })),
       ]
     : [];
   // Grafik nur mit Kurzlabels und höchstens sieben Terminen, sonst unlesbar; die Liste darunter ist vollständig.
@@ -62,11 +78,11 @@ export function FrameworkOverview({ data, providerSlug }: { data: OverviewData; 
     .filter((t, i, all) => t.short && all.findIndex((x) => x.date === t.date) === i && daysUntil(t.date) >= 0)
     .slice(0, 7)
     .map((t) => ({ date: t.date, label: t.short!, kind: "schritt" as const }));
-  const updates = [...data.analyses, ...data.others.map((m) => ({ ...m, areas: [] }))];
+  const { updates } = data;
 
   const sections = [
     ["kurz", L("Kurz gesagt", "In short"), true],
-    ["relevanz", L("Für wen relevant", "Who is affected"), audience.length > 0],
+    ["relevanz", L("Für wen relevant", "Who is affected"), audience.length > 0 || !!base?.departments?.length],
     ["worum", L("Worum es geht", "Scope"), true],
     ["zeitplan", L("Zeitplan", "Timeline"), upcoming.length > 0],
     ["pakete", L("Umsetzungsplan", "Implementation plan"), !!base],
@@ -103,7 +119,7 @@ export function FrameworkOverview({ data, providerSlug }: { data: OverviewData; 
           <PrintButton className="rounded-full border border-slate-200 px-3 py-0.5 font-medium text-slate-600 transition-colors hover:border-slate-900 hover:text-slate-900" />
         </div>
 
-        {audience.length > 0 && (
+        {(audience.length > 0 || !!base?.departments?.length) && (
           <section id="relevanz" className={SECTION}>
             <h2 className={H2}>{L("Für wen relevant", "Who is affected")}</h2>
             <Grid n={Math.min(audience.length, 6)} className="mt-4">
@@ -120,6 +136,12 @@ export function FrameworkOverview({ data, providerSlug }: { data: OverviewData; 
                 </li>
               ))}
             </Grid>
+            {!!base?.departments?.length && (
+              <>
+                <h3 className={`mt-6 ${H3}`}>{L("Betroffene Abteilungen", "Departments affected")}</h3>
+                <Departments items={base.departments} />
+              </>
+            )}
           </section>
         )}
 
@@ -165,48 +187,54 @@ export function FrameworkOverview({ data, providerSlug }: { data: OverviewData; 
             {packages.map((p, i) => {
               const mandates = base.mandates.filter((m) => m.package === p.title);
               return (
-                <div key={p.title} className="mt-10">
-                  <h3 className={H3}>{i + 1}. {p.title}</h3>
-                  {p.refs && <p className="mt-0.5 text-sm text-slate-500">{p.refs}</p>}
-                  <div className="mt-3 pl-5">
-                    {p.obligations.length > 0 && (
-                      <>
-                        <h4 className="font-semibold text-slate-900">{L("Was gilt", "Requirements")}</h4>
-                        <Bullets items={p.obligations} />
-                        <h4 className="mt-4 font-semibold text-slate-900">{L("Zu tun", "To do")}</h4>
-                        <Bullets items={p.steps} />
-                      </>
-                    )}
-                    {data.additions.filter((a) => a.package === p.title).map((a) => (
-                      <div key={a.href + a.obligations[0]} className="mt-4 rounded-2xl bg-slate-50 px-5 py-4">
-                        <p className="text-sm text-slate-500">
-                          {L("Ergänzt am", "Added")} {fmtDate(lang, a.d)}
-                          {a.status === "Entwurf" && <b className="font-semibold text-slate-900">, {L("Entwurf, noch nicht verbindlich", "draft, not yet binding")}</b>}
-                          {": "}
-                          <Link href={a.href} className={A}>{tx(lang, a.ti)}</Link>
-                        </p>
-                        <Bullets items={a.obligations} />
-                        {a.steps.length > 0 && (
-                          <>
-                            <h4 className="mt-3 font-semibold text-slate-900">{L("Zusätzlich zu tun", "Additional actions")}</h4>
-                            <Bullets items={a.steps} />
-                          </>
-                        )}
-                      </div>
-                    ))}
-                    {p.documents.length > 0 && (
-                      <p className="mt-4 text-sm"><b className="font-semibold text-slate-900">{L("Dokumente und Nachweise", "Documents")}:</b> {p.documents.join(", ")}</p>
-                    )}
-                    {p.departments.length > 0 && (
-                      <p className="mt-1.5 text-sm"><b className="font-semibold text-slate-900">{L("Zuständig", "Owners")}:</b> {p.departments.join(", ")}</p>
-                    )}
-                    {mandates.length > 0 && (
-                      <p className="mt-1.5 text-sm">
-                        <b className="font-semibold text-slate-900">{L("Dazu noch Vorgaben", "Further measures")}:</b>{" "}
-                        {mandates.map((m) => `${m.type} (${m.ref})`).join(", ")}, <a href="#rechtsakte" className={A}>{L("siehe Liste", "see list")}</a>
+                <div key={p.title} className="mt-12 border-t border-slate-200 pt-6 first-of-type:mt-6">
+                  <h3 className="font-heading text-lg font-bold tracking-tight text-slate-900">
+                    {i + 1}. {p.title}
+                    {p.refs && <span className="font-sans text-sm font-normal tracking-normal text-slate-500"> ({p.refs})</span>}
+                  </h3>
+                  {p.obligations.length > 0 && (
+                    <>
+                      <h4 className="mt-3 font-semibold text-slate-900">{L("Was gilt", "Requirements")}</h4>
+                      <Bullets items={p.obligations} />
+                    </>
+                  )}
+                  {data.additions.filter((a) => a.package === p.title).map((a) => (
+                    <div key={a.href + a.obligations[0]} className="mt-4 rounded-2xl bg-slate-50 px-5 py-4">
+                      <p className="text-sm text-slate-500">
+                        {L("Ergänzt am", "Added")} {fmtDate(lang, a.d)}
+                        {a.status === "Entwurf" && <b className="font-semibold text-slate-900">, {L("Entwurf, noch nicht verbindlich", "draft, not yet binding")}</b>}
+                        {": "}
+                        <Link href={a.href} className={A}>{tx(lang, a.ti)}</Link>
                       </p>
-                    )}
-                  </div>
+                      <Bullets items={a.obligations} />
+                      {a.steps.length > 0 && (
+                        <>
+                          <h4 className="mt-3 font-semibold text-slate-900">{L("Zusätzlich zu tun", "Additional actions")}</h4>
+                          <Bullets items={a.steps} />
+                        </>
+                      )}
+                    </div>
+                  ))}
+                  {p.impact && (
+                    <>
+                      <ImpactGroup title={L("Kontrollen", "Controls")} items={p.impact.controls} />
+                      <ImpactGroup title={L("Prozesse", "Processes")} items={p.impact.processes} />
+                      <ImpactGroup title="Policies" items={p.impact.policies} />
+                      <ImpactGroup title={L("IT und Daten", "IT and data")} items={p.impact.systems} />
+                    </>
+                  )}
+                  {p.departments.length > 0 && (
+                    <>
+                      <h4 className="mt-8 font-heading text-lg font-medium tracking-tight text-slate-900">{L("Betroffene Abteilungen", "Departments affected")}</h4>
+                      <Departments items={p.departments} />
+                    </>
+                  )}
+                  {mandates.length > 0 && (
+                    <p className="mt-4 text-sm">
+                      <b className="font-semibold text-slate-900">{L("Dazu RTS, ITS und Leitlinien", "Related RTS, ITS and guidelines")}:</b>{" "}
+                      {mandates.map((m) => `${m.type} (${m.act} ${m.ref})`).join(", ")}, <a href="#rechtsakte" className={A}>{L("Stand in der Liste", "status in the list")}</a>
+                    </p>
+                  )}
                 </div>
               );
             })}
@@ -216,31 +244,58 @@ export function FrameworkOverview({ data, providerSlug }: { data: OverviewData; 
         {(data.acts.length > 0 || !!base?.mandates.length) && (
           <section id="rechtsakte" className={SECTION}>
             <h2 className={H2}>{L("RTS, ITS und Leitlinien", "RTS, ITS and guidelines")}</h2>
-            {data.acts.length > 0 && (
-              <ul className="mt-3 border-t border-slate-200">
-                {data.acts.map((a) => (
-                  <li key={a.id} className={ROW}>
-                    <span className="num min-w-0 break-words text-sm text-slate-500">{a.ref}</span>
-                    <div className="min-w-0">
-                      <Link href={`/r/${providerSlug}/f/${a.id}`} className="block font-heading font-semibold text-slate-900 underline-offset-2 hover:underline">{tx(lang, a.n)}</Link>
-                      {a.latest && (
-                        <p>{L("Neueste Meldung", "Latest")} {fmtDate(lang, a.latest.d)}: <Link href={a.latest.href} className={A}>{tx(lang, a.latest.ti)}</Link></p>
-                      )}
-                    </div>
-                  </li>
-                ))}
-              </ul>
-            )}
             {!!base?.mandates.length && (
               <>
-                <h3 className={`mt-8 ${H3}`}>{L("Aufträge im Rechtstext", "Mandates in the legal text")}</h3>
+                <p className="mt-2 text-sm text-slate-500">
+                  {L("Alle Vorgaben, die laut den Rechtsakten zusätzlich ergehen sollen oder können, mit dem Stand aus unseren Meldungen. Sie zeigen, was Ihr Institut zusätzlich zum Basisrechtsakt umsetzen oder beobachten muss.",
+                     "All further measures the legal acts require or allow, with the status from our updates: what to implement or monitor on top of the basic act.")}
+                </p>
+                {(["erlassen", "Entwurf vorgelegt", "Konsultation", undefined] as const).map((state) => {
+                  const rows = base.mandates.filter((m) => m.status === state);
+                  if (!rows.length) return null;
+                  const title = {
+                    erlassen: L("Erlassen", "Adopted"),
+                    "Entwurf vorgelegt": L("Finaler Entwurf vorgelegt, noch nicht erlassen", "Final draft submitted"),
+                    Konsultation: L("Entwurf in oder nach Konsultation", "Consultation draft"),
+                    offen: L("Noch ohne Entwurf in unseren Meldungen", "No draft in our updates yet"),
+                  }[state ?? "offen"];
+                  return (
+                    <div key={title} className="mt-8">
+                      <h3 className={H3}>{title} ({rows.length})</h3>
+                      <ul className="mt-3 border-t border-slate-200">
+                        {rows.map((m) => (
+                          <li key={`${m.act}${m.ref}${m.title}`} className={ROW}>
+                            <span className="min-w-0 break-words text-sm text-slate-500">
+                              <b className="block font-semibold text-slate-900">{m.type}</b>
+                              {m.act} {m.ref}
+                            </span>
+                            <div className="min-w-0">
+                              <b className="block font-heading font-semibold text-slate-900">{m.title}</b>
+                              <p className="text-sm">{[m.body, m.due && `${L("Termin laut Rechtsakt", "due")} ${fmtDate(lang, m.due)}`, m.note].filter(Boolean).join(", ")}</p>
+                              {m.slug && data.linked[m.slug] && (
+                                <p className="text-sm"><Link href={data.linked[m.slug].href} className={A}>{tx(lang, data.linked[m.slug].ti)} ({fmtDate(lang, data.linked[m.slug].d)})</Link></p>
+                              )}
+                            </div>
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  );
+                })}
+              </>
+            )}
+            {data.acts.length > 0 && (
+              <>
+                {!!base && <h3 className={`mt-8 ${H3}`}>{L("Bestehende Leitlinien und RTS mit eigener Seite", "Existing guidelines and RTS with their own page")}</h3>}
                 <ul className="mt-3 border-t border-slate-200">
-                  {base.mandates.map((m, i) => (
-                    <li key={i} className={ROW}>
-                      <span className="text-sm text-slate-500">{m.ref}</span>
+                  {data.acts.map((a) => (
+                    <li key={a.id} className={ROW}>
+                      <span className="num min-w-0 break-words text-sm text-slate-500">{a.ref}</span>
                       <div className="min-w-0">
-                        <b className="block font-heading font-semibold text-slate-900">{m.title}</b>
-                        {[m.type, m.body, m.due && `${L("fällig", "due")} ${fmtDate(lang, m.due)}`].filter(Boolean).join(", ")}
+                        <Link href={`/r/${providerSlug}/f/${a.id}`} className="block font-heading font-semibold text-slate-900 underline-offset-2 hover:underline">{tx(lang, a.n)}</Link>
+                        {a.latest && (
+                          <p>{L("Neueste Meldung", "Latest")} {fmtDate(lang, a.latest.d)}: <Link href={a.latest.href} className={A}>{tx(lang, a.latest.ti)}</Link></p>
+                        )}
                       </div>
                     </li>
                   ))}
@@ -262,11 +317,6 @@ export function FrameworkOverview({ data, providerSlug }: { data: OverviewData; 
                   </span>
                   <div className="min-w-0">
                     <Link href={m.href} className="block font-heading font-semibold text-slate-900 underline-offset-2 hover:underline">{tx(lang, m.ti)}</Link>
-                    {m.areas.map((a) => (
-                      <p key={a.area} className="mt-1 text-sm">
-                        <b className="font-semibold text-slate-900">{a.area}:</b> {a.items.map((x) => x.name).join("; ")}
-                      </p>
-                    ))}
                   </div>
                 </li>
               ))}

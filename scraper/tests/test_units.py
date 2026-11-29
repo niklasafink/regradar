@@ -816,6 +816,16 @@ class ImpactTest(unittest.TestCase):
 
 
 class FrameworkPlanTest(unittest.TestCase):
+    def test_article_numbers_and_split(self):
+        import framework_deepen as fd
+        self.assertEqual(fd.article_numbers("Art. 20 Abs. 1 Buchst. g, Art. 42, 44 bis 46"), [20, 42, 44, 45, 46])
+        self.assertEqual(fd.article_numbers("Art. 9, Art. 10, Anh. I bis III"), [9, 10])
+        self.assertEqual(fd.article_numbers("Art. 22 Abs. 1 und 3 bis 6, Art. 23 Abs. 1 bis 3, Art. 51 bis 53"), [22, 23, 51, 52, 53])
+        self.assertEqual(fd.article_numbers("Art. 2 Abs. 1 Nr. 34 bis 36, Art. 42"), [2, 42])
+        self.assertEqual(fd.article_numbers("Art. 62 bis 64 (ohne Art. 67 Abs. 4), Art. 68"), [62, 63, 64, 68])
+        text = "Artikel 1 Gegenstand siehe Artikel 2 Absatz 3. Artikel 2 Begriffe. Geschehen zu Brüssel"
+        self.assertEqual(sorted(fd.split_articles(text)), [1, 2])
+
     def test_new_child_messages_are_pending_once(self):
         import framework_overview as fo
         ts = '{ id:"amlrts", jur:"EU", parent:"amla",\n n:1 },\n{ id:"dorarmf", jur:"EU", parent:"dora",'

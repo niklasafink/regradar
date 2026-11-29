@@ -6,10 +6,11 @@
 import type { Txt } from "./base";
 import type { Framework, Update } from "./data";
 import { dt } from "./logic";
-import { richBySlug, type RichAudience } from "./rich";
+import { richBySlug, type RichAudience, type RichImpactItem } from "./rich";
 import { updateHref } from "./updates";
 import BASE from "./overview.json";
 
+export type Department = { name: string; detail: string; workload: "hoch" | "mittel" | "gering" };
 export type BaseOverview = {
   stand: string;
   sources: { label: string; url: string }[];
@@ -17,10 +18,17 @@ export type BaseOverview = {
   summary?: string[];
   audience: { name: string; detail: string }[];
   packages: {
-    title: string; refs: string; obligations: string[]; steps: string[];
-    documents: string[]; departments: string[];
+    title: string; refs: string; obligations: string[];
+    impact?: Record<"controls" | "processes" | "policies" | "systems", RichImpactItem[]>;
+    departments: Department[];
   }[];
-  mandates: { title: string; type: string; body: string; ref: string; due: string; package: string }[];
+  /** Betroffene Abteilungen über alle Pakete. */
+  departments?: Department[];
+  mandates: {
+    title: string; type: string; body: string; ref: string; due: string; act?: string; package?: string;
+    /** Stand laut Meldungen; fehlt, wenn keine Meldung zum Auftrag vorliegt. */
+    status?: "Konsultation" | "Entwurf vorgelegt" | "erlassen"; note?: string; slug?: string;
+  }[];
   timeline: { date: string; label: string; ref: string; short?: string }[];
   /** Entwurf: nur sichtbar mit OVERVIEW_DRAFTS=1 (Freigabe = Feld entfernen). */
   draft?: boolean;
@@ -38,12 +46,12 @@ export type OverviewData = {
   about: Txt[];
   dates: { date: string; label: Txt; href?: string; ref?: string }[];
   acts: { id: string; n: Txt; ref: string; count: number; latest?: Msg }[];
-  analyses: (Msg & { areas: { area: string; items: { name: string; change: string }[] }[] })[];
-  others: Msg[];
+  updates: Msg[];
+  /** Meldung je Auftrag: Slug -> Link, Titel, Datum. */
+  linked: Record<string, Msg>;
   audience: (Pick<RichAudience, "name" | "status" | "detail"> & { href: string })[];
 };
 
-const AREAS = [["controls", "Kontrollen"], ["processes", "Prozesse"], ["policies", "Richtlinien"]] as const;
 /** Quellenverweise [1] gehören zur Quellenliste der Einzelseite. */
 const noCites = (s: string) => s.replace(/\s*\[\d+(?:\s*,\s*\d+)*\]/g, "");
 const byDateDesc = (a: { d: string }, b: { d: string }) => dt(b.d).getTime() - dt(a.d).getTime();
@@ -70,8 +78,6 @@ export function buildOverview(f: Framework, kids: Framework[], about: Txt[]): Ov
   }
 
   const audience = new Map<string, OverviewData["audience"][number]>();
-  const analyses: OverviewData["analyses"] = [];
-  const others: Msg[] = [];
   for (const { msg, rich } of entries) {
     // Neueste Meldung zuerst: je Institutsgruppe zählt der jüngste Stand.
     for (const a of rich?.audience ?? []) {
@@ -79,12 +85,6 @@ export function buildOverview(f: Framework, kids: Framework[], about: Txt[]): Ov
         audience.set(a.name, { name: a.name, status: a.status, detail: noCites(a.detail), href: msg.href });
       }
     }
-    const areas = AREAS.map(([key, area]) => ({
-      area,
-      items: (rich?.impact_analysis?.[key] ?? []).map((x) => ({ name: noCites(x.name), change: noCites(x.change) })),
-    })).filter((x) => x.items.length);
-    if (areas.length) analyses.push({ ...msg, areas });
-    else others.push(msg);
   }
 
   // Slug aus rich.json kann im Eltern-Rahmenwerk liegen oder in einem Kind.
@@ -113,8 +113,11 @@ export function buildOverview(f: Framework, kids: Framework[], about: Txt[]): Ov
       const latest = entries.find((e) => e.msg.href.startsWith(`/u/${k.id}-`))?.msg;
       return { id: k.id, n: k.n, ref: k.ref, count: k.u.length, ...(latest ? { latest } : {}) };
     }),
-    analyses,
-    others,
+    updates: entries.map((e) => e.msg),
+    linked: Object.fromEntries((base?.mandates ?? []).flatMap((m) => {
+      const msg = m.slug ? bySlug.get(m.slug) : undefined;
+      return msg ? [[m.slug!, msg]] : [];
+    })),
     audience: base ? [] : [...audience.values()].slice(0, 12),
   };
 }

@@ -134,7 +134,7 @@ export const STATUS_PILL: Record<RichAudience["status"], string> = {
   teilweise: "border border-slate-300 text-slate-700",
   "nicht betroffen": "border border-slate-200 text-slate-400",
 };
-const LOAD_PILL = {
+export const LOAD_PILL = {
   hoch: "bg-slate-900 text-white",
   mittel: "border border-slate-300 text-slate-700",
   gering: "border border-slate-200 text-slate-400",
@@ -160,7 +160,7 @@ const slashSpace = (n: string) => n.replace(/\s*\/\s*/g, " / ");
 
 export const CELL = "border-b border-r border-slate-100 px-4 py-3";
 
-function ImpactGroup({ title, items }: { title: string; items: RichImpactItem[] }) {
+export function ImpactGroup({ title, items }: { title: string; items: RichImpactItem[] }) {
   if (items.length === 0) return null;
   return (
     <div className="mt-8">

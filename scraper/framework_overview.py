@@ -30,6 +30,7 @@ OUT = os.path.join(HERE, "..", "web", "lib", "overview.json")
 RICH = os.path.join(HERE, "..", "web", "lib", "rich.json")
 DATA_TS = os.path.join(HERE, "..", "web", "lib", "data.ts")
 BATCH = 8  # Meldungen je Aufruf
+STATES = ("Konsultation", "Entwurf vorgelegt", "erlassen")
 MAX_CHARS = 450000  # rund 120.000 Tokens je Aufruf
 
 SYSTEM = """Du bist Fachredakteur von Regulatory Radar. Leser ist ein Compliance-Officer, der heute den GESAMTEN Rechtsakt in seinem Finanzinstitut umsetzen muss. Du erstellst aus dem Rechtstext (QUELLE) seinen Umsetzungsplan.
@@ -73,7 +74,9 @@ Je Meldung entscheidest du: Fügt ihr Dokument Pflichten für Institute hinzu od
 - package ist wörtlich ein Pakettitel aus dem Plan. Passt keiner, nimm einen kurzen neuen Titel.
 - obligations und steps: 1 bis 5 Stichpunkte, je 1 bis höchstens 3 kurze Sätze, höchstens 350 Zeichen. Deutsch, aktiv.
 
-Antworte nur mit JSON: {"additions": [{"slug", "status", "package", "obligations": [], "steps": []}]}"""
+Zusätzlich: Ändert eine Meldung den Stand eines Auftrags (RTS, ITS, Leitlinie, Rechtsakt) aus AUFTRÄGE, nennst du ihn in status mit der Nummer des Auftrags und status "Konsultation", "Entwurf vorgelegt" oder "erlassen".
+
+Antworte nur mit JSON: {"additions": [{"slug", "status", "package", "obligations": [], "steps": []}], "status": [{"id", "status", "note", "slug"}]}"""
 
 
 def ask(system: str, user: str) -> dict:
@@ -130,8 +133,17 @@ def update_plans() -> int:
             msgs = [{"slug": s, **{k: rich[s].get(k) for k in ("h1", "summary", "changes", "impact_analysis", "timeline")}}
                     for s in batch]
             found = ask(UPDATE_SYSTEM, "PAKETE:\n" + json.dumps(
-                [{k: p[k] for k in ("title", "refs", "obligations")} for p in plan["packages"]], ensure_ascii=False)
+                # Gekürzt: Der volle Plan wäre je Aufruf mehrfach so groß.
+                [{"title": p["title"], "refs": p["refs"], "obligations": [o[:160] for o in p["obligations"]]}
+                 for p in plan["packages"]], ensure_ascii=False)
+                + "\n\nAUFTRÄGE:\n" + json.dumps(
+                    [{"id": n, **{k: m.get(k) for k in ("type", "ref", "title", "status")}}
+                     for n, m in enumerate(plan.get("mandates", []))], ensure_ascii=False)
                 + "\n\nMELDUNGEN:\n" + json.dumps(msgs, ensure_ascii=False))
+            for s in found.get("status") or []:
+                if s.get("slug") in batch and s.get("status") in STATES and str(s.get("id", "")).isdigit() \
+                        and int(s["id"]) < len(plan.get("mandates", [])):
+                    plan["mandates"][int(s["id"])].update(status=s["status"], note=s.get("note", ""), slug=s["slug"])
             if not isinstance(found.get("additions"), list):
                 raise RuntimeError(fw + ": Antwort ohne additions")
             new = valid_additions(found["additions"], plan, batch)
