@@ -814,6 +814,19 @@ class ImpactTest(unittest.TestCase):
         self.assertEqual(self.row(1), ("low", "alt"))
 
 
+
+class FrameworkPlanTest(unittest.TestCase):
+    def test_new_child_messages_are_pending_once(self):
+        import framework_overview as fo
+        ts = '{ id:"amlrts", jur:"EU", parent:"amla",\n n:1 },\n{ id:"dorarmf", jur:"EU", parent:"dora",'
+        scope = fo.scope_of("amla", ts)
+        self.assertEqual(scope, {"amla", "amlrts"})
+        rich = {"amlrts-2026-11-02-b": {}, "amla-2026-11-01-a": {}, "dora-2026-11-01-c": {}}
+        self.assertEqual(fo.pending({}, scope, rich), ["amla-2026-11-01-a", "amlrts-2026-11-02-b"])
+        self.assertEqual(fo.pending({"processed": ["amla-2026-11-01-a"]}, scope, rich), ["amlrts-2026-11-02-b"])
+        ok = {"slug": "a", "package": "P", "status": "final", "obligations": ["x"]}
+        self.assertEqual(len(fo.valid_additions([ok, {**ok, "slug": "fremd"}, {**ok, "status": "?"}], {}, ["a"])), 1)
+
 if __name__ == "__main__":
     unittest.main()
 

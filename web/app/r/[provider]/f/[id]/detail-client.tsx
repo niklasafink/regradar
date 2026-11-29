@@ -19,6 +19,8 @@ import { RelevanceFilter } from "@/components/relevance-filter";
 import { useState } from "react";
 import type { Comparison, Framework, Provider, Topic, Txt, Update } from "@/lib/base";
 import { VersionCompare } from "@/components/version-compare";
+import { FrameworkOverview } from "@/components/framework-overview";
+import type { OverviewData } from "@/lib/overview";
 
 /** Update mit vorberechnetem Link auf die Einzelseite (/u/…). */
 
@@ -40,11 +42,12 @@ export interface FrameworkDetailProps {
   aboutLong?: Txt[];
   /** Fassungsvergleich alt gegen neu, falls für dieses Rahmenwerk gepflegt. */
   cmp?: Comparison;
+  overview: OverviewData;
 }
 
-export function FrameworkDetail({ p, f, t, parent, kids, siblings, aboutLong, cmp }: FrameworkDetailProps) {
+export function FrameworkDetail({ p, f, t, parent, kids, siblings, aboutLong, cmp, overview }: FrameworkDetailProps) {
   const { lang } = useStore();
-  const [view, setView] = useState<"chrono" | "cmp">("chrono");
+  const [view, setView] = useState<"chrono" | "cmp" | "all">("chrono");
 
   // Slider als Filter: „Alle" (Hauptstandard + alle Unterrahmenwerke), der
   // Hauptstandard selbst oder ein einzelnes Unterrahmenwerk.
@@ -181,30 +184,32 @@ export function FrameworkDetail({ p, f, t, parent, kids, siblings, aboutLong, cm
           </details>
         )}
 
-        {/* Ansicht: Chronologie oder Fassungsvergleich (nur wo ein Vergleich gepflegt ist) */}
-        {cmp && (
-          <div
-            role="group"
-            aria-label={lang === "de" ? "Ansicht" : "View"}
-            className="mt-5 inline-flex rounded-full border border-slate-200 bg-white p-0.5 text-xs font-medium"
-          >
-            {(["chrono", "cmp"] as const).map((v) => (
-              <button
-                key={v}
-                type="button"
-                aria-pressed={view === v}
-                onClick={() => setView(v)}
-                className={`rounded-full px-3.5 py-1.5 transition-colors ${
-                  view === v ? "bg-slate-900 text-white" : "text-slate-600 hover:text-slate-900"
-                }`}
-              >
-                {v === "chrono"
-                  ? lang === "de" ? "Chronologie" : "Timeline"
-                  : lang === "de" ? "Fassungsvergleich" : "Version comparison"}
-              </button>
-            ))}
-          </div>
-        )}
+        {/* Ansicht: Chronologie, Fassungsvergleich (nur wo gepflegt), Gesamtübersicht */}
+        <div
+          role="group"
+          aria-label={lang === "de" ? "Ansicht" : "View"}
+          className="mt-5 inline-flex max-w-full flex-wrap rounded-3xl border border-slate-200 bg-white p-0.5 text-xs font-medium"
+        >
+          {(cmp ? (["chrono", "cmp", "all"] as const) : (["chrono", "all"] as const)).map((v) => (
+            <button
+              key={v}
+              type="button"
+              aria-pressed={view === v}
+              onClick={() => setView(v)}
+              className={`rounded-full px-3.5 py-1.5 transition-colors ${
+                view === v ? "bg-slate-900 text-white" : "text-slate-600 hover:text-slate-900"
+              }`}
+            >
+              {v === "chrono"
+                ? lang === "de" ? "Chronologie" : "Timeline"
+                : v === "cmp"
+                  ? lang === "de" ? "Fassungsvergleich" : "Version comparison"
+                  : lang === "de" ? "Gesamtübersicht" : "Full overview"}
+            </button>
+          ))}
+        </div>
+
+        {view === "all" && <FrameworkOverview data={overview} providerSlug={p.slug} />}
 
         {view === "cmp" && cmp && (
           <div className="mt-6">
@@ -214,7 +219,7 @@ export function FrameworkDetail({ p, f, t, parent, kids, siblings, aboutLong, cm
 
         {/* Slider als Filter: Alle, Hauptstandard, je ein Unterrahmenwerk */}
         {kids.length > 0 && (
-          <Carousel opts={{ align: "start" }} plugins={CHILD_SLIDER_PLUGINS} className={`mt-5 flex items-center gap-3 ${view === "cmp" ? "hidden" : ""}`}>
+          <Carousel opts={{ align: "start" }} plugins={CHILD_SLIDER_PLUGINS} className={`mt-5 flex items-center gap-3 ${view !== "chrono" ? "hidden" : ""}`}>
             <div className="min-w-0 flex-1">
             <CarouselContent>
               <CarouselItem className="basis-auto">
@@ -276,7 +281,7 @@ export function FrameworkDetail({ p, f, t, parent, kids, siblings, aboutLong, cm
           </Carousel>
         )}
 
-        <div className={`mt-8 grid items-start gap-6 lg:grid-cols-[minmax(0,1fr)_290px] ${view === "cmp" ? "hidden" : ""}`}>
+        <div className={`mt-8 grid items-start gap-6 lg:grid-cols-[minmax(0,1fr)_290px] ${view !== "chrono" ? "hidden" : ""}`}>
           {/* Update-Verlauf als Zeitleiste */}
           <div>
             {ups.length === 0 && (

@@ -10,6 +10,7 @@ import {
 import { updateHref } from "@/lib/updates";
 import { richBySlug } from "@/lib/rich";
 import { COMPARISONS } from "@/lib/comparisons";
+import { buildOverview } from "@/lib/overview";
 
 /* Daten auf dem Server auflösen und nur dieses Rahmenwerk samt Unterrahmenwerken
    an die Client-Ansicht geben. */
@@ -36,7 +37,9 @@ export default async function Page({ params }: { params: Promise<{ provider: str
   const t = topicById(f.topic)!;
   const parent = parentOf(f);
   const visible = visibleFrameworks(p.id, null);
-  const kids = visible.filter((x) => x.parent === f.id).map(withHrefs);
+  const rawKids = visible.filter((x) => x.parent === f.id);
+  const kids = rawKids.map(withHrefs);
+  const aboutAll = [...(ABOUT_LONG[f.id] ?? []), ...(COMPARISONS[f.id]?.about ?? [])];
   const siblings = visible
     .filter((x) => x.topic === f.topic && x.id !== f.id && !x.parent)
     .map((x) => ({ id: x.id, n: x.n, latest: x.latest }));
@@ -89,7 +92,8 @@ export default async function Page({ params }: { params: Promise<{ provider: str
       parent={parent ? { id: parent.id, n: parent.n } : undefined}
       kids={kids}
       siblings={siblings}
-      aboutLong={[...(ABOUT_LONG[f.id] ?? []), ...(COMPARISONS[f.id]?.about ?? [])].filter(Boolean).length ? [...(ABOUT_LONG[f.id] ?? []), ...(COMPARISONS[f.id]?.about ?? [])] : undefined}
+      aboutLong={aboutAll.length ? aboutAll : undefined}
+      overview={buildOverview(f, rawKids, aboutAll.length ? aboutAll : [f.about])}
       cmp={COMPARISONS[f.id]}
     />
     </>

@@ -20,6 +20,7 @@ import urllib.request
 
 os.environ.setdefault("RICH_SRC_CHARS", "40000")
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import framework_overview  # noqa: E402
 import richpages as rp  # noqa: E402
 from regradar import db as dbmod  # noqa: E402
 from regradar.impact import sync_rich  # noqa: E402
@@ -137,8 +138,13 @@ def main():
     finally:
         conn.close()
     json.dump(dict(sorted(rich.items())), open(RICH, "w"), ensure_ascii=False, indent=1)
+    # Neue Pflichten (z. B. aus einem RTS) in den Umsetzungsplan des Rahmenwerks übernehmen.
+    try:
+        framework_overview.update_plans()
+    except Exception as e:  # noqa: BLE001
+        log(f"Umsetzungsplan nicht ergänzt (nächster Lauf mit neuer Meldung holt es nach): {e}")
     msg = f"Detailseiten: {added} neue Meldung(en) angereichert ({today})"
-    for cmd in (["git", "add", "web/lib/rich.json"], ["git", "commit", "-m", msg], ["git", "push", "origin", "main"]):
+    for cmd in (["git", "add", "web/lib/rich.json", "web/lib/overview.json"], ["git", "commit", "-m", msg], ["git", "push", "origin", "main"]):
         r = subprocess.run(cmd, cwd=REPO, capture_output=True, text=True)
         if r.returncode != 0:
             log(f"{' '.join(cmd[:2])} fehlgeschlagen: {r.stderr.strip()[-300:]}")

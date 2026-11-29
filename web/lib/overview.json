@@ -1,0 +1,912 @@
+{
+ "amla": {
+  "what": "Die VO (EU) 2024/1624 regelt unmittelbar geltende Pflichten gegen Geldwäsche und Terrorismusfinanzierung. Sie regelt außerdem die Transparenz des wirtschaftlichen Eigentums und den Umgang mit anonymen Instrumenten. Bezugnahmen auf die RL (EU) 2015/849 gelten als Bezugnahmen auf diese Verordnung und die RL (EU) 2024/1640, die laut ihrem Titel die RL (EU) 2015/849 ändert und aufhebt. Die Verordnung gilt grundsätzlich ab dem 10.07.2027.",
+  "audience": [
+   {
+    "name": "Kreditinstitute",
+    "detail": "Sie sind vollständig verpflichtet. Das gilt auch für Zweigstellen in der Union, selbst bei Hauptsitz in einem Drittland. Zusätzliche Regeln betreffen etwa Korrespondenzbeziehungen, virtuelle IBAN und anonyme Konten."
+   },
+   {
+    "name": "Sonstige Finanzinstitute und Holdinggesellschaften",
+    "detail": "Erfasst sind Unternehmen mit bestimmten Tätigkeiten nach Anhang I der RL 2013/36/EU, einschließlich Wechselstuben. Hinzu kommen Beteiligungsgesellschaften, bestimmte Finanzholdings und Zentralverwahrer. Erfasst sind auch Zweigstellen von Finanzinstituten in der Union."
+   },
+   {
+    "name": "Lebensversicherer und Versicherungsvermittler",
+    "detail": "Erfasst sind Versicherer mit Lebensversicherung oder anderen Versicherungen mit Anlagezweck samt Versicherungsholdings. Vermittler solcher Produkte sind ausgenommen, wenn sie keine Prämien oder Kundengelder erheben und unter Verantwortung von Versicherern oder Vermittlern handeln."
+   },
+   {
+    "name": "Wertpapierfirmen und Investmentfonds",
+    "detail": "Erfasst sind Wertpapierfirmen, OGAW mit Verwaltungsgesellschaft, bestimmte selbstverwaltete Investmentgesellschaften sowie alternative Investmentfonds und ihre Verwalter. Für Fonds gelten Sonderregeln zur Auslagerung und zum wirtschaftlichen Eigentum."
+   },
+   {
+    "name": "Anbieter von Kryptowerte-Dienstleistungen",
+    "detail": "Sie gelten als Finanzinstitute. Bloße Beratung zu Kryptowerten zählt nicht als Krypto-Dienstleistung. Sonderregeln betreffen Schwellenwerte, Korrespondenzbeziehungen, Mantelgesellschaften und selbst gehostete Adressen."
+   },
+   {
+    "name": "Kreditgeber und Kreditvermittler",
+    "detail": "Kreditgeber sind Finanzinstitute. Kreditvermittler zählen dazu, wenn sie Gelder zum Kreditvertrag halten und nicht unter Verantwortung anderer handeln. Andere eigenständige Hypotheken- und Verbraucherkreditvermittler sind nach Art. 3 Nr. 3 Buchst. k verpflichtet."
+   },
+   {
+    "name": "Schwarmfinanzierungsdienstleister und -vermittler",
+    "detail": "Sie sind nach Art. 3 Nr. 3 Buchst. h verpflichtet. Als Kunde gilt, wer über die Plattform Finanzmittel sucht, und ebenso, wer sie bereitstellt."
+   }
+  ],
+  "packages": [
+   {
+    "title": "Governance und Compliance-Funktionen aufstellen",
+    "refs": "Art. 11",
+    "obligations": [
+     "Ein Mitglied des Leitungsorgans in Leitungsfunktion ist als Compliance-Manager zu benennen. Er sichert die Einhaltung der Verordnung, der VO (EU) 2023/1113 und aufsichtlicher Verwaltungsakte. Er sorgt für risikogerechte, umgesetzte Regeln und ausreichende Ressourcen.",
+     "Der Compliance-Manager nimmt Informationen über wesentliche Schwachstellen entgegen und behebt Mängel zeitnah. Er berichtet dem Leitungsorgan regelmäßig und mindestens jährlich. Er informiert über Prüfergebnisse und unterstützt ein kollektiv verantwortliches Organ bei Entscheidungen.",
+     "Das Leitungsorgan ernennt einen hierarchisch ausreichend hoch angesiedelten Geldwäschebeauftragten. Er verantwortet die tägliche Umsetzung einschließlich gezielter Finanzsanktionen. Er ist Kontaktstelle für Behörden und meldet Verdachtsfälle.",
+     "Eine Abberufung setzt die vorherige Unterrichtung des Leitungsorgans voraus. Das Institut informiert den Aufseher. Es gibt an, ob die Abberufung mit den Aufgaben nach der Verordnung zusammenhängt.",
+     "Die Compliance-Funktionen brauchen angemessene Ressourcen und die Befugnis, nötige Maßnahmen vorzuschlagen. Der Geldwäschebeauftragte ist vor Repressalien und unfairer Behandlung geschützt. Wirtschaftliche Interessen dürfen seine Entscheidungen nicht unzulässig beeinflussen.",
+     "Geldwäschebeauftragter und Audit-Verantwortlicher müssen unabhängig an Leitungs- und Aufsichtsorgan berichten und warnen können. Alle an der Umsetzung Beteiligten erhalten Zugang zu den nötigen Daten.",
+     "Bei passender Größe und Risikolage darf eine Person mehrere Compliance-Rollen oder weitere Funktionen übernehmen. Gruppenunternehmen mit geringem Risiko und passender Größe dürfen den Geldwäschebeauftragten eines anderen Gruppenunternehmens ernennen."
+    ],
+    "steps": [
+     "Benennen Sie den Compliance-Manager und den Geldwäschebeauftragten per Beschluss. Dokumentieren Sie Aufgaben, Stellung und Befugnisse.",
+     "Ermitteln Sie den Bedarf an Personal und Technik. Lassen Sie das Budget durch den Compliance-Manager sicherstellen.",
+     "Richten Sie direkte Berichtswege und einen Jahresberichtskalender ein. Verfolgen Sie festgestellte Mängel mit Fristen und Verantwortlichen.",
+     "Regeln Sie Abberufung, Schutz vor Benachteiligung und Informationszugang schriftlich. Begründen Sie eine Kumulation von Funktionen dokumentiert."
+    ],
+    "documents": [
+     "Bestellungsbeschlüsse",
+     "Funktionsbeschreibungen Compliance",
+     "Berichtsordnung",
+     "Jahresbericht des Compliance-Managers"
+    ],
+    "departments": [
+     "Geschäftsleitung",
+     "Compliance",
+     "Personal",
+     "Interne Revision"
+    ]
+   },
+   {
+    "title": "Unternehmensweite Risikobewertung und internes Regelwerk erstellen",
+    "refs": "Art. 9, Art. 10, Anh. I bis III",
+    "obligations": [
+     "Das Institut bewertet seine Risiken aus Geldwäsche und Terrorismusfinanzierung. Es bewertet auch das Risiko, gezielte Finanzsanktionen nicht umzusetzen oder dass diese umgangen werden. Maßstab sind Art, Komplexität, Risiken und Größe.",
+     "Mindestens einzubeziehen sind Anhänge I bis III, die Unions- und nationalen Risikobewertungen sowie einschlägige Sektorbewertungen. Hinzu kommen Veröffentlichungen internationaler Standardsetzer, der Kommission oder der AMLA, Behördeninformationen und Daten zum Kundenstamm.",
+     "Eine Risikobewertung ist vorab nötig bei neuen Produkten, Diensten, Geschäftsmodellen, Vertriebskanälen oder Technologien. Das gilt auch für neue Kundensegmente oder Gebiete. Das Institut muss die Risiken steuern und mindern.",
+     "Der Geldwäschebeauftragte erstellt die Bewertung, und das Leitungsorgan in Leitungsfunktion billigt sie. Ein vorhandenes Aufsichtsorgan wird informiert. Sie ist zu dokumentieren, regelmäßig und bei erheblichen Ereignissen zu prüfen und Aufsehern auf Anfrage vorzulegen.",
+     "Schriftliche, verhältnismäßige Strategien, Verfahren und Kontrollen decken alle erfassten Tätigkeiten ab. Sie sichern die Einhaltung dieser Verordnung, der VO (EU) 2023/1113 und aufsichtlicher Verwaltungsakte. Sie mindern auch das Sanktionsumgehungsrisiko.",
+     "Zu regeln sind Risikobewertung, Risikomanagement, Sorgfaltspflichten samt PEP-Feststellung, Verdachtsmeldungen, Auslagerung und Inanspruchnahme Dritter. Ebenso Aufbewahrung, Datenverarbeitung, Mängelsteuerung, Leumundsprüfung, interne Bekanntgabe und Schulung.",
+     "Interne Kontrollen und eine unabhängige Audit-Funktion testen das Regelwerk. Fehlt diese Funktion, kann ein externer Sachverständiger testen. Das Regelwerk ist aktuell zu halten und bei Schwachstellen zu verbessern.",
+     "Strategien billigt das Leitungsorgan in Leitungsfunktion. Verfahren und Kontrollen billigt mindestens der Compliance-Manager."
+    ],
+    "steps": [
+     "Entwickeln Sie eine Methodik mit allen Pflichtquellen und Risikofaktoren. Das Ergebnis ist eine gebilligte und dem Aufsichtsorgan mitgeteilte Risikobewertung.",
+     "Verankern Sie eine verpflichtende Vorabprüfung im Prozess für neue Produkte, Märkte und Technologien.",
+     "Führen Sie eine Lückenanalyse des Regelwerks gegen alle Themen des Art. 9 durch. Überarbeiten Sie die Dokumente und holen Sie die Billigungen ein.",
+     "Legen Sie Prüfanlässe, Aktualisierungsrhythmus und Versionierung fest.",
+     "Erstellen Sie einen Kontroll- und Auditplan. Beauftragen Sie bei Bedarf einen externen Sachverständigen."
+    ],
+    "documents": [
+     "Unternehmensweite Risikobewertung",
+     "Geldwäscherichtlinie",
+     "Verfahrens- und Kontrollhandbuch",
+     "Neuproduktprozess",
+     "Kontroll- und Auditplan"
+    ],
+    "departments": [
+     "Compliance",
+     "Geschäftsleitung",
+     "Risikomanagement",
+     "Interne Revision",
+     "Produktmanagement"
+    ]
+   },
+   {
+    "title": "Schulung, Mitarbeiterintegrität und Hinweisgeberschutz umsetzen",
+    "refs": "Art. 12 bis 14",
+    "obligations": [
+     "Mitarbeiter, Vertreter und Vertriebspartner, deren Funktion es erfordert, müssen die Anforderungen, die Risikobewertung und das interne Regelwerk kennen. Das umfasst auch den Datenschutz.",
+     "Dazu gehören spezielle fortlaufende Schulungen zum Erkennen verdächtiger Transaktionen und zum richtigen Verhalten. Sie müssen zu Funktion und Risiko passen und dokumentiert werden.",
+     "Direkt an der Einhaltung Beteiligte werden vor Tätigkeitsbeginn und danach regelmäßig geprüft. Geprüft werden Fähigkeiten, Fachwissen, Leumund und Integrität. Den Prüfinhalt billigt der Geldwäschebeauftragte, die Intensität der Folgeprüfungen richtet sich nach Aufgaben und Risiko.",
+     "Personen mit Compliance-bezogenen Aufgaben melden dem Geldwäschebeauftragten enge private oder berufliche Beziehungen zu Kunden und Interessenten. Sie werden von den Compliance-Aufgaben zu diesen Kunden entbunden.",
+     "Das Institut braucht Verfahren gegen Interessenkonflikte, die Compliance-Aufgaben beeinflussen können.",
+     "Für Verstöße und den Schutz von Meldenden gilt die RL (EU) 2019/1937. Interne Meldekanäle müssen deren Anforderungen erfüllen. Die Pflichten aus Art. 13 und die Kanalpflicht entfallen, wenn nur eine natürliche Person die Tätigkeiten ausführt."
+    ],
+    "steps": [
+     "Erstellen Sie ein rollen- und risikobezogenes Schulungskonzept einschließlich Vertriebspartnern. Führen Sie Teilnahmenachweise.",
+     "Definieren Sie Erst- und Wiederholungsprüfungen je Funktion. Lassen Sie den Inhalt vom Geldwäschebeauftragten billigen.",
+     "Führen Sie eine Meldung für Näheverhältnisse mit Aufgabenentzug und Vertretungsregel ein.",
+     "Passen Sie die Regeln zu Interessenkonflikten an.",
+     "Prüfen Sie den Hinweisgeberkanal auf die Anforderungen der RL (EU) 2019/1937 und auf die erfassten Verstöße."
+    ],
+    "documents": [
+     "Schulungskonzept und Nachweise",
+     "Verfahren zur Integritätsprüfung",
+     "Register der Näheverhältnisse",
+     "Richtlinie Interessenkonflikte",
+     "Hinweisgeberverfahren"
+    ],
+    "departments": [
+     "Personal",
+     "Compliance",
+     "Vertrieb",
+     "Recht"
+    ]
+   },
+   {
+    "title": "Gruppenvorgaben, Drittlandsstandorte und Auslandstätigkeit regeln",
+    "refs": "Art. 8, Art. 16, Art. 17",
+    "obligations": [
+     "Das Mutterunternehmen wendet die Vorgaben der Art. 9 bis 15 auf Zweigniederlassungen und Töchter in den Mitgliedstaaten an. Bei Hauptsitz in der Union gilt das auch in Drittländern. Es erstellt eine gruppenweite Risikobewertung und gruppenweite Regeln, die Verpflichtete umsetzen.",
+     "Die Gruppe braucht einen Compliance-Manager und, wenn die Tätigkeiten es rechtfertigen, einen Geldwäschebeauftragten. Der Umfang ist zu dokumentieren. Der Compliance-Manager berichtet der Leitung des Mutterunternehmens regelmäßig, legt jährlich einen Bericht vor und behebt Mängel.",
+     "Relevante Informationen für Sorgfaltspflichten und Risikomanagement sind gruppenintern auszutauschen. Dazu zählen Kundendaten, wirtschaftliche Eigentümer, Geschäftszweck und Verdachtsmeldungen samt Analysen, sofern die Meldestelle nichts anderes anweist.",
+     "Gruppenregeln sichern Vertraulichkeit, Datenschutz und Zweckbindung. Auch nicht verpflichtete Gruppenunternehmen dürfen nicht am relevanten Informationsfluss an Verpflichtete gehindert werden. Veröffentlichte Behördeninformationen aller Standortländer sind zu berücksichtigen.",
+     "Sind Drittlandsregeln weniger streng, gilt dort der Standard dieser Verordnung. Lässt das Drittlandsrecht dies nicht zu, trifft die Mutter Zusatzmaßnahmen und informiert die Heimataufseher. Diese können etwa Geschäftsbeziehungen oder Transaktionen untersagen oder die Einstellung der Geschäfte verlangen.",
+     "Vor erstmaliger Tätigkeit in einem anderen Mitgliedstaat ist der Heimataufseher bei ersten Umsetzungsschritten zu informieren, bei Niederlassungen mindestens drei Monate vorher. Die Aufnahme ist unverzüglich, Änderungen sind einen Monat vorher zu melden. Besondere Unionsverfahren oder Zulassungen gehen vor.",
+     "Jede Niederlassung wendet das Recht ihres Mitgliedstaats an, auch dessen zulässige Zusatzregeln. Für Fälle des Art. 38 Abs. 1 RL 2024/1640 gelten Sonderregeln nach Art. 8 Abs. 5. Eine zentrale Kontaktstelle muss die Rechtseinhaltung gewährleisten können."
+    ],
+    "steps": [
+     "Bestimmen Sie Mutterunternehmen und Gruppenkreis. Erfassen Sie alle Standorte und Auslandstätigkeiten.",
+     "Erstellen Sie die gruppenweite Risikobewertung und Gruppenrichtlinie auf Basis aller lokalen Bewertungen.",
+     "Besetzen Sie die Gruppenfunktionen und dokumentieren Sie deren Umfang.",
+     "Regeln Sie den gruppeninternen Informationsaustausch mit Datenschutzgarantien und Zugriffsrechten.",
+     "Führen Sie je Drittland einen Rechtsvergleich durch. Melden Sie nötige Zusatzmaßnahmen an den Aufseher.",
+     "Verankern Sie die Notifikationsfristen im Expansions- und Änderungsprozess."
+    ],
+    "documents": [
+     "Gruppenrichtlinie",
+     "Gruppenweite Risikobewertung",
+     "Verfahren zum Informationsaustausch",
+     "Drittland-Gap-Analyse",
+     "Notifikationsregister"
+    ],
+    "departments": [
+     "Konzern-Compliance",
+     "Recht",
+     "Datenschutz",
+     "Geschäftsleitung"
+    ]
+   },
+   {
+    "title": "Auslagerung und Inanspruchnahme anderer Verpflichteter neu ordnen",
+    "refs": "Art. 18, Art. 48 bis 50",
+    "obligations": [
+     "Auslagerungen sind dem Aufseher vor Ausführung mitzuteilen. Der Dienstleister gilt als Teil des Instituts, und das Institut haftet voll für dessen Handeln und Unterlassen. Es muss Ansatz und Risikominderung je Aufgabe nachweisen können.",
+     "Nicht auslagerbar sind Vorschlag und Billigung der Risikobewertung, Billigung des Regelwerks, Kundenrisikoprofil, Annahmeentscheidungen und Kriterien zur Verdachtserkennung. Auch Verdachts- und Schwellenmeldungen sind ausgenommen, außer an verpflichtete Gruppenunternehmen im selben Mitgliedstaat.",
+     "Nötig sind eine vorherige Eignungsprüfung, ein schriftlicher Vertrag und regelmäßige Kontrollen nach Kritikalität. Auch Unterauslagerungsnehmer wenden die Regeln des Instituts an. Qualität der Compliance und Aufsichtsmöglichkeiten dürfen nicht wesentlich leiden.",
+     "Auslagerung in nach Art. 29 bis 31 ermittelte Drittländer ist nur an Gruppendienstleister zulässig. Regeln zu Geldwäscheprävention, Sorgfalt und Aufzeichnungen müssen dieser Verordnung oder gleichwertigem Recht voll entsprechen. Die Heimataufsicht muss die Umsetzung auf Gruppenebene beaufsichtigen.",
+     "Bestimmte Fonds dürfen Risikoprofil, Annahmeentscheidung und Meldungen an einen Dienstleister auslagern. Das betrifft Fonds ohne Rechtspersönlichkeit oder nur mit Direktorium, die Zeichnung und Geldeinzug übertragen haben. Der Aufseher muss nach Mitteilung genehmigen.",
+     "Auf andere Verpflichtete darf sich das Institut nur bei Identifizierung, wirtschaftlichem Eigentümer und Geschäftszweck stützen. Diese müssen die Sorgfalts- und Aufzeichnungsregeln oder gleichwertige einhalten und angemessen beaufsichtigt sein. Die Verantwortung bleibt beim Institut.",
+     "Nötig sind eine schriftliche Vereinbarung und die Einholung aller erforderlichen Informationen. Kopien und Belege sind auf Verlangen umgehend, spätestens in fünf Arbeitstagen zu liefern. In der Gruppe kann unter Bedingungen ein internes Verfahren den Vertrag ersetzen.",
+     "Verpflichtete aus ermittelten Drittländern dürfen nicht in Anspruch genommen werden. Eigene Zweigniederlassungen und Töchter dort sind unter den Gruppenbedingungen des Art. 48 Abs. 3 zulässig. Bei Dritten in Drittländern sind geografische Risiken und Behördeninformationen zu beachten."
+    ],
+    "steps": [
+     "Inventarisieren Sie alle Auslagerungen und Drittbezüge. Trennen Sie beide Konstellationen und markieren Sie unzulässige Aufgaben.",
+     "Holen Sie unzulässig ausgelagerte Entscheidungen ins Institut zurück.",
+     "Passen Sie Verträge an, auch zu Unterauslagerung, Kontrollen, Prüfzugang und Lieferfristen.",
+     "Etablieren Sie Eignungsprüfung, Kontrollplan und Anzeige an den Aufseher.",
+     "Prüfen Sie Standorte gegen die Drittlandsakte. Beantragen Sie als betroffener Fonds die Genehmigung."
+    ],
+    "documents": [
+     "Auslagerungsregister",
+     "Auslagerungsverträge",
+     "Vereinbarungen zur Drittinanspruchnahme",
+     "Dienstleister-Kontrollplan",
+     "Anzeigen an den Aufseher"
+    ],
+    "departments": [
+     "Compliance",
+     "Auslagerungsmanagement",
+     "Recht",
+     "Einkauf"
+    ]
+   },
+   {
+    "title": "Auslöser, Kernmaßnahmen und Abbruchregeln der Sorgfaltsprüfung umsetzen",
+    "refs": "Art. 19 bis 21, Art. 25",
+    "obligations": [
+     "Sorgfaltspflichten gelten bei neuer Geschäftsbeziehung, Gelegenheitstransaktionen ab 10 000 EUR und Mitwirkung an Gründungen juristischer Personen oder Rechtsvereinbarungen. Sie gelten auch bei Verdacht, Datenzweifeln oder Zweifeln an Person oder Vertretungsmacht. Verbundene Transaktionen zählen zusammen.",
+     "Kredit- und Finanzinstitute prüfen gelegentliche Geldtransfers ab 1 000 EUR, außer Kryptoanbieter. Diese prüfen Gelegenheitstransaktionen ab 1 000 EUR voll. Darunter müssen sie mindestens den Kunden identifizieren und verifizieren.",
+     "Bei gelegentlichen Barzahlungen ab 3 000 EUR ist mindestens der Kunde zu identifizieren und zu verifizieren. Bei nationalen Bargeldgrenzen bis 3 000 EUR gilt das grundsätzlich nicht, außer in Fällen des Art. 80 Abs. 4 Buchst. b.",
+     "Pflicht sind Kunden- und Eigentümerprüfung, Geschäftszweck, Sanktionsprüfung, Tätigkeit oder Beruf, laufende Überwachung und PEP-Feststellung. Hinzu kommen die Prüfung der Hintergrundpersonen und der Vertretungsbefugten samt Berechtigung.",
+     "Vor Beziehung oder Gelegenheitstransaktion müssen Zweck und Art verstanden sein. Soweit nötig sind Beweggrund, Volumen, Herkunft und Bestimmung der Gelder sowie Tätigkeit einzuholen. In Fällen des Art. 74 ist die gewerbliche oder private Güternutzung zu klären.",
+     "Der Umfang richtet sich nach individueller Risikoanalyse, Risikobewertung und Anhängen I bis III. Die Angemessenheit muss jederzeit nachweisbar sein. Als Kunde gilt bei Zahlungsauslösung der Händler, bei Schwarmfinanzierung Mittelsuchende und Mittelgeber.",
+     "Sind Maßnahmen unmöglich, unterbleibt die Transaktion oder Beziehung, bestehende Beziehungen enden, und eine Verdachtsmeldung ist zu erwägen. Geldeingang bleibt zulässig, geschützte Vermögenswerte sind nicht zu veräußern. Bei Lebensversicherung kann statt Kündigung ein Transaktions- und Auszahlungsstopp gelten.",
+     "Maßnahmen, Entscheidungen, Belege, Begründungen und Ablehnungen sind aufzuzeichnen. Aufseher können E-Geld teilweise von Art. 20 Abs. 1 Buchst. a bis c befreien. Voraussetzung sind nachweislich geringes Risiko und alle Bedingungen, etwa höchstens 150 EUR ohne Wiederaufladung."
+    ],
+    "steps": [
+     "Bilden Sie alle Auslöser und Schwellen in Annahme-, Kassen- und Zahlungssystemen ab, einschließlich der Verknüpfung von Transaktionen.",
+     "Überarbeiten Sie Onboarding-Strecken, damit alle Kernmaßnahmen und Zweckangaben dokumentiert werden.",
+     "Entwickeln Sie ein Kundenrisikomodell. Die Entscheidungen über Risikoprofil und Annahme bleiben im Institut.",
+     "Definieren Sie Sperr-, Ablehnungs- und Beendigungsprozesse mit Prüfung einer Verdachtsmeldung.",
+     "Prüfen Sie eine E-Geld-Befreiung nur mit Entscheidung des Aufsehers und überwachen Sie diese Produkte ausreichend."
+    ],
+    "documents": [
+     "Richtlinie Kundensorgfalt",
+     "Kundenrisikomodell",
+     "Schwellenwertmatrix",
+     "Verfahren Ablehnung und Beendigung",
+     "Entscheidungsdokumentation"
+    ],
+    "departments": [
+     "Compliance",
+     "Kundenservice",
+     "Vertrieb",
+     "Operations",
+     "IT"
+    ]
+   },
+   {
+    "title": "Identifizierung und Verifizierung anpassen",
+    "refs": "Art. 22 Abs. 1 und 3 bis 6, Art. 23 Abs. 1 bis 3",
+    "obligations": [
+     "Bei natürlichen Personen sind mindestens alle Namen, Geburtsort, Geburtsdatum, Staatsangehörigkeit oder Status, gegebenenfalls nationale ID-Nummer und Aufenthaltsort zu erheben. Ohne feste Meldeadresse und Aufenthaltstitel zählt die Postanschrift. Die Steuer-ID ist zu erheben, falls verfügbar.",
+     "Bei juristischen Personen sind Rechtsform, Name, Sitz, abweichender Tätigkeitsschwerpunkt, Gründungsland, gesetzliche Vertreter und Nominees zu erheben. Register-, Steuernummer und Rechtsträgerkennung sind zu erheben, falls verfügbar. Für Trusts und andere rechtsfähige Organisationen gelten eigene Datensätze.",
+     "Verifiziert wird per Ausweisdokument, nötigenfalls mit verlässlichen unabhängigen Quellen. Alternativ dienen eID-Mittel nach VO 910/2014 mit Niveau substanziell oder hoch und einschlägige qualifizierte Vertrauensdienste.",
+     "Die Verifizierung von Kunden, wirtschaftlichen Eigentümern, Vertretern und Hintergrundpersonen erfolgt vor Beziehung oder Transaktion. Bei geringem Risiko ist Aufschub möglich. Zur Wahrung des Geschäftsablaufs darf sie dann bei Begründung der Beziehung schnellstmöglich abgeschlossen werden.",
+     "Kredit- und Finanzinstitute dürfen Konten, auch mit Wertpapierfunktion, vorab eröffnen. Sicherungen müssen Transaktionen ausschließen, bis Kunde und wirtschaftlicher Eigentümer vollständig nach Art. 20 Abs. 1 Buchst. a und b geprüft sind.",
+     "Für virtuelle IBAN sind Nutzer zu identifizieren und zu verifizieren und das zugehörige Konto zu erfassen. Das kontoführende Institut muss die Daten vom Aussteller erhalten können. Das gilt unverzüglich, spätestens fünf Arbeitstage nach Einholung der Informationen.",
+     "Bei Begünstigten nach Merkmalen oder Kategorien sind Daten zur späteren Identifizierung bei Auszahlung oder Rechtsausübung nötig. Bei Discretionary Trusts betrifft das Ermächtigungsobjekte und Letztbegünstigte bis zur Auswahl oder zum Eintritt."
+    ],
+    "steps": [
+     "Gleichen Sie Datenfelder und Formulare je Kundentyp mit den Mindestangaben ab.",
+     "Prüfen Sie Verifizierungsverfahren und eID-Anbieter auf die zulässigen Wege.",
+     "Richten Sie technische Transaktionssperren bis zum Abschluss der Prüfung ein.",
+     "Schließen Sie für virtuelle IBAN Datenlieferregeln mit Ausstellern und Kontoführern ab.",
+     "Legen Sie Wiedervorlagen für noch unbestimmte Begünstigte an."
+    ],
+    "documents": [
+     "Identifizierungsverfahren",
+     "Datenfeldkatalog",
+     "Vereinbarungen zu virtuellen IBAN"
+    ],
+    "departments": [
+     "Operations",
+     "Compliance",
+     "IT",
+     "Kundenservice"
+    ]
+   },
+   {
+    "title": "Wirtschaftliche Eigentümer ermitteln und mit Registern abgleichen",
+    "refs": "Art. 22 Abs. 2 und 7, Art. 23 Abs. 4, Art. 24, Art. 51 bis 61, Art. 67",
+    "obligations": [
+     "Eigentumsbeteiligung besteht ab 25 % an Anteilen, Stimmrechten oder sonstigen Beteiligungen. Indirekte Anteile werden je Kette multipliziert und über Ketten addiert, vorbehaltlich Art. 54. Alle Ebenen zählen.",
+     "Kontrolle ist parallel zum Eigentum zu prüfen. Sie umfasst 50 % plus eins sowie andere Wege wie Stimmenmehrheit, Bestellungsrechte, Veto- oder Ausschüttungsrechte, Absprachen, Familienbande oder Nominees. Mehrschichtige Strukturen und zwischengeschaltete Rechtsvereinbarungen folgen Art. 54 und 55.",
+     "Bei trustähnlichen juristischen Personen zählen Gründer, Leitungs- und Aufsichtsorgane, Begünstigte und Kontrollpersonen. Bei Trusts zählen Settlor, Trustees, Protektoren, Begünstigte und Kontrollpersonen. Hält eine juristische Person eine Position, zählen auch deren wirtschaftliche Eigentümer.",
+     "Für Begünstigtenkategorien und Discretionary Trusts gelten Art. 59 und 60. Bei Fonds zählt abweichend, wer mindestens 25 % der Anteile hält, die Anlagepolitik bestimmen oder beeinflussen kann oder anderweitig kontrolliert. Sonstige juristische Personen ohne berechenbares Eigentum folgen Art. 52 Abs. 4.",
+     "Einzuholen sind die Angaben nach Art. 62 Abs. 1. Bleibt der Eigentümer unermittelt oder zweifelhaft, wird dies festgehalten und die Führungsebene des Kunden identifiziert und verifiziert. Könnte der Kunde so von Zweifeln erfahren, unterbleibt die Verifizierung. Schritte und Schwierigkeiten sind aufzuzeichnen.",
+     "Eigentümer und Hintergrundpersonen sind nach Art. 22 Abs. 7 risikobasiert zu verifizieren. Eigentümerangaben sind zusätzlich im Zentralregister abzufragen. Bei neuen Beziehungen mit registrierten juristischen Personen oder Trustees ist ein Registrierungsnachweis oder aktueller Auszug einzuholen.",
+     "Registerunstimmigkeiten sind unverzüglich, spätestens in 14 Kalendertagen, mit Belegen und Begründung zu melden. Bei bloß geringfügigen oder erklärbar veralteten Daten darf stattdessen nachgefragt werden, nie bei erhöhtem Risiko. Falsche Angaben korrigiert der Kunde binnen 14 Tagen, sonst folgt die Meldung.",
+     "Nicht in der EU gegründete juristische Personen müssen vor Beziehungsbeginn registrieren, wenn Institut oder Kundenkategorie beziehungsweise Sektor die Risikokriterien des Art. 67 Abs. 2 erfüllen. Das Institut informiert sie. Zur Fortsetzung verlangt es Registrierungsnachweis oder Auszug."
+    ],
+    "steps": [
+     "Überarbeiten Sie die Ermittlungslogik für Eigentum und Kontrolle je Rechtsform. Testen Sie sie an mehrstufigen Strukturen.",
+     "Binden Sie Registerabfrage und Nachweisprüfung in das Onboarding ein.",
+     "Führen Sie einen Prozess für Unstimmigkeiten mit 14-Tage-Fristen und Risikoausschluss der Ausnahme ein.",
+     "Dokumentieren Sie den Rückgriff auf die Führungsebene samt Schutz vor Offenlegung von Zweifeln.",
+     "Prüfen Sie, ob Ihr Institut oder Kundensektoren unter Art. 67 Abs. 2 fallen. Richten Sie Hinweis und Nachweisanforderung ein.",
+     "Planen Sie die Überprüfung bestehender Kundenakten gegen die neuen Definitionen."
+    ],
+    "documents": [
+     "Arbeitsanweisung wirtschaftliche Eigentümer",
+     "Strukturdiagramme je Kunde",
+     "Protokoll der Ermittlungsschritte",
+     "Unstimmigkeitsmeldungen"
+    ],
+    "departments": [
+     "Compliance",
+     "KYC-Operations",
+     "Recht",
+     "IT"
+    ]
+   },
+   {
+    "title": "Laufende Überwachung, Datenaktualisierung und Sanktionsprüfung sicherstellen",
+    "refs": "Art. 20 Abs. 1 Buchst. d und f, Art. 26, Art. 27",
+    "obligations": [
+     "Beziehungen und Transaktionen sind fortlaufend gegen Kundenwissen, Risikoprofil und nötigenfalls Mittelherkunft und -bestimmung zu prüfen. Auffälligkeiten sind für die Bewertung nach Art. 69 Abs. 2 zu erkennen. Alle Produkte einer Beziehung sind abzudecken.",
+     "In Gruppen sind Informationen über Beziehungen desselben Kunden zu anderen Gruppenunternehmen zu berücksichtigen. Das gilt auch, wenn diese keine Verpflichteten sind.",
+     "Kundendaten sind risikobasiert zu aktualisieren. Das Höchstintervall beträgt ein Jahr bei Kunden mit erhöhtem Risiko und verstärkten Maßnahmen, sonst fünf Jahre.",
+     "Anlassprüfungen sind nötig bei geänderten Umständen oder relevanten neuen Erkenntnissen. Sie sind auch nötig, wenn eine Rechtspflicht den Kundenkontakt im Jahr zur Eigentümerprüfung oder nach RL 2011/16/EU verlangt.",
+     "Zu prüfen ist, ob Kunde oder wirtschaftlicher Eigentümer gezielt sanktioniert ist. Bei juristischen Personen zählt auch Kontrolle oder Eigentum von mehr als 50 % durch Gelistete, einzeln oder gemeinsam. Die Prüfung erfolgt regelmäßig, bei Kredit- und Finanzinstituten auch bei jeder Neulistung.",
+     "Bei UN-Sanktionen sind bis zur Anwendung der Unionssanktionen verwaltete Vermögenswerte sowie versuchte und ausgeführte Transaktionen aufzuzeichnen. Das gilt auch bei Kontrolle oder Eigentum von mehr als 50 % durch UN-Gelistete. Strengere Sanktionspflichten bleiben unberührt."
+    ],
+    "steps": [
+     "Überprüfen Sie Monitoring-Szenarien auf Abdeckung aller Produkte und Kundenprofile.",
+     "Binden Sie verfügbare Gruppeninformationen in das Monitoring ein.",
+     "Richten Sie Wiedervorlagen mit Höchstintervallen und Anlass-Triggern ein. Bauen Sie Rückstände ab.",
+     "Stellen Sie das Sanktionsscreening auf regelmäßige Läufe und Läufe bei Neulistungen um, einschließlich Eigentum und Kontrolle.",
+     "Schaffen Sie eine Kennzeichnung und Aufzeichnung für UN-Listungen vor der Unionsumsetzung."
+    ],
+    "documents": [
+     "Monitoring-Konzept",
+     "Verfahren Kundendatenaktualisierung",
+     "Sanktionsscreening-Verfahren",
+     "Protokoll zu UN-Listungen"
+    ],
+    "departments": [
+     "Compliance",
+     "Transaktionsüberwachung",
+     "IT",
+     "KYC-Operations"
+    ]
+   },
+   {
+    "title": "Vereinfachte und verstärkte Sorgfalt samt Drittlandsrisiken steuern",
+    "refs": "Art. 29 bis 31, Art. 33 bis 35, Art. 41",
+    "obligations": [
+     "Bei geringem Risiko sind verhältnismäßige Erleichterungen möglich, etwa weniger Zweckdaten, seltenere oder reduzierte Prüfungen oder Maßnahmen nach Art. 28. Die Verifizierung darf spätestens 60 Tage nach Beziehungsbeginn erfolgen. Ausreichendes Monitoring bleibt Pflicht.",
+     "Verfahren legen die Erleichterungen je Kundentyp und Bedingungen für Leistungen vor Verifizierung fest, etwa Limits. Zusätzliche Niedrigrisikofaktoren sind zu dokumentieren und die Voraussetzungen regelmäßig zu prüfen. Zweifel, Unstimmigkeiten, Wegfall des geringen Risikos, Verdacht oder vermutete Sanktionsumgehung schließen Erleichterungen aus.",
+     "Verstärkte Sorgfalt gilt in Fällen der Art. 29 bis 31 und 36 bis 46 sowie bei eigenem erhöhten Risiko. Herkunft, Bestimmung und Zweck sind bei komplexen, ungewöhnlich hohen, ungewöhnlich gemusterten oder scheinbar zwecklosen Transaktionen zu prüfen.",
+     "Verhältnismäßige Maßnahmen sind etwa Zusatzinformationen, Mittel- und Vermögensherkunft, Transaktionsgründe, Zustimmung der Führungsebene, intensiveres Monitoring oder eine Erstzahlung von einem Kundenkonto. Zu beachten sind Anhang III, AMLA-Leitlinien, Meldestellenhinweise und die Risikobewertung.",
+     "Für Hochrisikoländer nach Art. 29 gelten verstärkte Maßnahmen und festgelegte Gegenmaßnahmen, für Länder nach Art. 30 und 31 die jeweils bestimmten Maßnahmen. Gegenmaßnahmen können Meldepflichten, Geschäftsbeschränkungen, Niederlassungsverbote oder Korrespondenzbeendigungen umfassen. Mitgliedstaaten können Zusätzliches verlangen.",
+     "Bei Vermögensverwaltung ab 5 000 000 EUR mit personalisiertem Service für Kunden mit mindestens 50 000 000 EUR Vermögen ohne Privatwohnsitz gelten Zusatzpflichten. Dazu gehören spezifische Risikominderung, mehr Daten zur Mittelherkunft und die Steuerung von Interessenkonflikten.",
+     "Bei Drittstaatsangehörigen mit laufendem Antrag auf Aufenthaltsrecht gegen Investition sind mindestens Maßnahmen nach Art. 34 Abs. 4 Buchst. a, c, e und f anzuwenden. Verstärkte Drittlandsmaßnahmen gelten nicht automatisch für dortige eigene Standorte, die die Gruppenregeln nach Art. 17 voll einhalten."
+    ],
+    "steps": [
+     "Definieren Sie Kriterien, Maßnahmenkataloge und Ausschlussgründe für beide Sorgfaltsstufen.",
+     "Konfigurieren Sie die 60-Tage-Überwachung und Limits vor der Verifizierung.",
+     "Pflegen Sie die Länderliste anhand der delegierten Rechtsakte und nationaler Vorgaben. Verknüpfen Sie jedes Land mit den konkreten Maßnahmen.",
+     "Kennzeichnen Sie vermögende Kunden und Investorenaufenthaltsfälle in den Systemen.",
+     "Verankern Sie die Prüfung auffälliger Transaktionen mit Dokumentation."
+    ],
+    "documents": [
+     "Verfahren vereinfachte Sorgfalt",
+     "Verfahren verstärkte Sorgfalt",
+     "Länderrisikoliste",
+     "Freigaben der Führungsebene"
+    ],
+    "departments": [
+     "Compliance",
+     "Private Banking",
+     "Transaktionsüberwachung",
+     "Risikomanagement"
+    ]
+   },
+   {
+    "title": "PEP-Regeln und Versicherungsbegünstigte umsetzen",
+    "refs": "Art. 2 Abs. 1 Nr. 34 bis 36, Art. 42 bis 47",
+    "obligations": [
+     "PEP umfassen wichtige öffentliche Ämter in Mitgliedstaaten, Union, Drittländern und internationalen Organisationen. Für bestimmte regionale oder lokale Funktionen gilt eine Schwelle von 50 000 Einwohnern, die Mitgliedstaaten senken können. Erfasst sind auch definierte Familienangehörige und nahestehende Personen.",
+     "Vor Gelegenheitstransaktion, Aufnahme oder Fortführung ist die Zustimmung der Führungsebene nötig. Die Herkunft von Vermögen und Geldern ist angemessen zu klären. Geschäftsbeziehungen werden verstärkt überwacht.",
+     "Nach Amtsende ist das Restrisiko zu berücksichtigen. Mindestens zwölf Monate und bis zum Wegfall des Risikos gelten Maßnahmen nach Art. 34 Abs. 4. Das gilt entsprechend bei neuen Geschäften mit früheren Amtsträgern.",
+     "Die Regeln der Art. 42, 44 und 45 gelten auch für Familienangehörige und bekanntermaßen nahestehende Personen.",
+     "Bei Lebens- und Anlageversicherungen ist spätestens bei Auszahlung oder Abtretung zu klären, ob Begünstigte oder gegebenenfalls deren wirtschaftliche Eigentümer PEP sind. Bei erhöhtem Risiko wird die Führungsebene vor Auszahlung informiert und die gesamte Beziehung verstärkt geprüft.",
+     "Namentlich benannte Begünstigte sind festzuhalten. Bei Kategorien sind Daten zur späteren Identifizierung einzuholen. Die Identität von Begünstigten und gegebenenfalls deren Eigentümern wird bei Auszahlung verifiziert. Bei bekannter Abtretung ist der wirtschaftliche Eigentümer zum Abtretungszeitpunkt festzustellen."
+    ],
+    "steps": [
+     "Passen Sie PEP-Screening und Datenquellen an die Definitionen und veröffentlichten Ämterlisten an.",
+     "Richten Sie Freigabe, Herkunftsprüfung und verstärktes Monitoring als Pflichtschritte ein.",
+     "Führen Sie eine Nachlaufsteuerung mit mindestens zwölf Monaten und dokumentierter Risikobewertung ein.",
+     "Ergänzen Sie als Versicherer die Auszahlungs- und Abtretungsprozesse um Begünstigtenprüfung und Eskalation."
+    ],
+    "documents": [
+     "PEP-Verfahren",
+     "Freigabeprotokolle",
+     "Nachweise zur Vermögensherkunft",
+     "Auszahlungs-Checkliste Versicherung"
+    ],
+    "departments": [
+     "Compliance",
+     "Vertrieb",
+     "KYC-Operations",
+     "Leistungsabteilung Versicherung"
+    ]
+   },
+   {
+    "title": "Korrespondenzbeziehungen, Kryptorisiken und anonyme Instrumente absichern",
+    "refs": "Art. 36 bis 40, Art. 79 Abs. 1 und 2",
+    "obligations": [
+     "Bei grenzüberschreitenden Korrespondenzbeziehungen mit Drittlandsrespondenten sind Geschäft, Ruf, Aufsichtsqualität und Kontrollen zu bewerten. Vorab sind die Zustimmung der Führungsebene und dokumentierte Verantwortlichkeiten nötig. Bei Durchlaufkonten sind Kundenprüfung und Datenzugriff sicherzustellen.",
+     "Kryptoanbieter prüfen bei nicht in der EU ansässigen Respondenten zusätzlich Zulassung oder Eintragung. Sie erfüllen die Prüf-, Zustimmungs- und Durchlaufkontenpflichten nach Art. 37, aktualisieren die Daten und legen risikobasierte Maßnahmen fest. Beendigungen aus Gründen der Geldwäscheprävention sind bei allen Instituten zu dokumentieren.",
+     "Gibt die AMLA eine Empfehlung zu einem Respondenten ab, ist Neugeschäft nur bei nachweisbar angemessener Risikominderung zulässig. Bestandsdaten sind zu aktualisieren, sonst endet ohne ausreichende Minderung die Beziehung. Der Respondent wird informiert, jede Entscheidung dokumentiert und nach Rücknahme neu bewertet.",
+     "Korrespondenzbeziehungen mit Mantelgesellschaften sind verboten. Das Institut verhindert auch Beziehungen zu Instituten, die bekanntermaßen Mantelgesellschaften ihre Konten nutzen lassen. Kryptoanbieter müssen zudem die Nutzung ihrer Konten durch Mantelgesellschaften verhindern und unregulierte Dienste aufdecken.",
+     "Kryptoanbieter bewerten Transfers mit selbst gehosteten Adressen und haben dafür Regeln. Sie wenden risikoangemessen mindestens eine Maßnahme an: Identitätsprüfung der Beteiligten, Herkunfts- und Bestimmungsdaten, verstärktes Monitoring oder eine andere risikomindernde Maßnahme.",
+     "Anonyme oder anonymisierende Konten sind verboten, einschließlich Sparbücher, Schließfächer, Kryptokonten und Verschleierung durch Anonymitäts-Coins. Vor jeder Nutzung bestehender anonymer Konten, Sparbücher, Schließfächer oder Kryptokonten sind Inhaber und Begünstigte zu prüfen.",
+     "Kredit- und Finanzinstitute als Acquirer akzeptieren keine Zahlungen mit anonymen Guthabenkarten aus Drittländern. Eine Ausnahme setzt voraus, dass technische Regulierungsstandards sie bei nachweislich geringem Risiko zulassen."
+    ],
+    "steps": [
+     "Inventarisieren und bewerten Sie alle Korrespondenzbeziehungen. Holen Sie Freigaben und Verantwortlichkeitsmatrizen ein.",
+     "Richten Sie Mantelgesellschaftsprüfung, vertragliche Zusicherungen und bei Kryptoanbietern Erkennungskontrollen ein.",
+     "Definieren Sie einen Reaktionsprozess für AMLA-Empfehlungen.",
+     "Legen Sie als Kryptoanbieter Risikomodell und Maßnahmen für selbst gehostete Adressen fest.",
+     "Sperren Sie anonyme Bestände bis zur Prüfung und entfernen Sie anonymisierende Produktmerkmale.",
+     "Konfigurieren Sie als Acquirer die Ablehnung betroffener Guthabenkarten."
+    ],
+    "documents": [
+     "Richtlinie Korrespondenzbeziehungen",
+     "Respondenten-Dossiers",
+     "Verfahren selbst gehostete Adressen",
+     "Bestandsliste anonymer Instrumente"
+    ],
+    "departments": [
+     "Compliance",
+     "Korrespondenzbankgeschäft",
+     "Krypto-Operations",
+     "Zahlungsverkehr",
+     "IT"
+    ]
+   },
+   {
+    "title": "Verdachtsmeldungen, Schwellenmeldungen und Bargeldgrenze umsetzen",
+    "refs": "Art. 69 Abs. 1, 2, 6 und 7, Art. 71 bis 74, Art. 80",
+    "obligations": [
+     "Kenntnis, Verdacht oder berechtigter Grund zur Annahme eines Bezugs zu kriminellen Erträgen, Terrorismusfinanzierung oder Straftaten ist umgehend und betragsunabhängig zu melden. Das umfasst Versuche und Verdacht wegen unmöglicher Sorgfaltsprüfung. Bewertet werden alle bekannten Umstände, dringliche Fälle vorrangig.",
+     "Der Geldwäschebeauftragte meldet an die Meldestelle des Niederlassungsstaats. Leitung und Mitarbeiter kooperieren vollständig. Auskunftsersuchen sind binnen fünf Arbeitstagen zu beantworten. Die Stelle kann die Frist verlängern oder in dringenden Fällen auch unter 24 Stunden verkürzen.",
+     "Bekannt oder vermutet belastete Transaktionen erfolgen erst nach Meldung und Befolgung von Anweisungen. Ohne Gegenweisung binnen drei Arbeitstagen ist die Ausführung nach Risikobewertung möglich. Ist ein Aufschub unmöglich oder vereitelt er die Verfolgung, wird unmittelbar nach Ausführung informiert.",
+     "Weder Kunden noch Dritte dürfen von Bewertung, Meldung oder Analyse erfahren. Ausnahmen gelten für Behörden und Strafverfolgung sowie unter den Bedingungen des Art. 73 für Gruppen. Auch bei derselben Transaktion ist unter Bedingungen ein Austausch zwischen Instituten zulässig.",
+     "Geldwäschebeauftragter und beteiligtes Personal, Vermittler und Vertriebspartner sind vor Benachteiligung zu schützen. Gutgläubige Meldungen verletzen keine Geheimhaltungsbeschränkungen und lösen keine Haftung aus.",
+     "Kredit- und Finanzinstitute mit Diensten zu Verkauf oder Übertragung bestimmter Güter melden alle zugehörigen Kundentransaktionen fristgerecht. Erfasst sind private Käufe von Kfz ab 250 000 EUR sowie Wasser- und Luftfahrzeugen ab 7 500 000 EUR.",
+     "Dienstleister dürfen Barzahlungen höchstens bis 10 000 EUR annehmen oder leisten, verbunden gerechnet, bei niedrigeren nationalen Grenzen weniger. Für Zahlungen in Räumen von Kreditinstituten, E-Geld-Emittenten und Zahlungsdienstleistern gilt die Grenze nicht. Beträge darüber sind dort fristgerecht zu melden."
+    ],
+    "steps": [
+     "Definieren Sie Eskalation, Bewertung und Meldung mit Dokumentation auch bei Nichtmeldung.",
+     "Sichern Sie die Erreichbarkeit und Vertretung, damit auch verkürzte Antwortfristen eingehalten werden.",
+     "Bauen Sie eine Transaktionsanhaltung mit Zählung der drei Arbeitstage und Nachmeldung.",
+     "Verankern Sie das Weitergabeverbot in Kundenkommunikation, Systemrechten und Schulung.",
+     "Richten Sie die Güter- und Bargeldschwellenmeldungen mit den Fristen der Meldestelle ein.",
+     "Prüfen Sie eigene Barzahlungen und Kassenvorgänge gegen die nationale Obergrenze."
+    ],
+    "documents": [
+     "Verdachtsmeldeverfahren",
+     "Bewertungs- und Meldeakten",
+     "Anweisung zum Weitergabeverbot",
+     "Verfahren Schwellenmeldungen",
+     "Bargeldrichtlinie"
+    ],
+    "departments": [
+     "Compliance",
+     "Transaktionsüberwachung",
+     "Zahlungsverkehr",
+     "Kasse und Filialen"
+    ]
+   },
+   {
+    "title": "Teilnahme an Informationspartnerschaften regeln",
+    "refs": "Art. 69 Abs. 8 und 9, Art. 75",
+    "obligations": [
+     "Die Teilnahme ist möglich. Der Austausch ist nur zulässig, soweit er für Pflichten nach Kap. III und Art. 69 unbedingt erforderlich ist. Vorab sind die Aufseher zu informieren, die Mechanismen und Datenschutz-Folgenabschätzung vor Tätigkeitsbeginn überprüfen.",
+     "Ausgetauscht werden nur erforderliche Daten der Kategorien des Art. 75 Abs. 3. Informationen zu Verdachtstransaktionen setzen die Zustimmung der empfangenden Meldestelle voraus. Zulässig ist der Austausch nur zu den Kundengruppen nach Art. 75 Abs. 4 Buchst. f, etwa bei höherem Risiko.",
+     "Fremde Informationen sind selbst zu bewerten und dürfen nicht die einzige Grundlage der Pflichterfüllung sein. Jeder Austausch ist aufzuzeichnen. In Ablehnungs-, Beendigungs- oder Ausführungsentscheidungen genutzte Informationen sind mit Herkunftsvermerk zu dokumentieren.",
+     "Nötig sind Sicherheitsmaßnahmen einschließlich Pseudonymisierung, eine vorherige Datenschutz-Folgenabschätzung und menschliche Aufsicht bei KI- oder algorithmischen Ergebnissen. Weitergaben sind nur in den Ausnahmefällen des Art. 75 Abs. 5 erlaubt.",
+     "Vorab sind Regeln zu Datenumfang, Zugriff, Rollen und maßgeblichen Risikobewertungen festzulegen. Auf Verlangen der Aufsicht ist eine unabhängige Prüfung zu beauftragen und ihr Ergebnis mitzuteilen. Die Verantwortung bleibt bei den Teilnehmern.",
+     "Bei gemeinsam erkanntem Verdacht kann ein Teilnehmer für alle melden, mit Namen und Kontaktdaten aller Beteiligten und länderbezogen je Meldestelle. Ohne Sammelmeldung verweist jede Meldung auf die Partnerschaft. Kopien übermittelter Meldungen sind aufzubewahren."
+    ],
+    "steps": [
+     "Entscheiden Sie über eine Teilnahme und dokumentieren Sie die Entscheidung.",
+     "Erstellen Sie vor Beitritt Regelwerk und Datenschutz-Folgenabschätzung und informieren Sie die Aufsicht.",
+     "Richten Sie gesicherte Zugriffe, Austauschprotokoll und Herkunftskennzeichnung ein.",
+     "Vereinbaren Sie Zuständigkeiten für Sammelmeldungen und Zustimmungen der Meldestelle."
+    ],
+    "documents": [
+     "Richtlinie Informationsaustausch",
+     "Datenschutz-Folgenabschätzung",
+     "Austauschprotokoll",
+     "Aufsichtsunterrichtung"
+    ],
+    "departments": [
+     "Compliance",
+     "Datenschutz",
+     "IT-Sicherheit",
+     "Recht"
+    ]
+   },
+   {
+    "title": "Datenschutz, automatisierte Entscheidungen und Aufbewahrung umsetzen",
+    "refs": "Art. 76 bis 78",
+    "obligations": [
+     "Sensible Daten und Straftatendaten dürfen nur bei unbedingter Erforderlichkeit verarbeitet werden. Nötig sind Kundeninformation zu sensiblen Daten, verlässliche aktuelle Quellen, Diskriminierungsschutz und hohe Sicherheit. Straftatendaten brauchen zusätzlich Deliktbezug und Verfahren, die Verfahrensstände unterscheiden und Verfahrensrechte wahren.",
+     "Daten aus Pflichten dieser Verordnung dienen nur der Prävention von Geldwäsche und Terrorismusfinanzierung. Unvereinbare Weiterverarbeitung und kommerzielle Nutzung sind verboten.",
+     "Automatisierte oder KI-gestützte Entscheidungen dürfen nur Daten nach Kap. III nutzen. Entscheidungen zu Annahme, Fortführung, Ablehnung, Transaktionen und Sorgfaltsumfang brauchen sinnvolles menschliches Eingreifen. Kunden können Erklärung erhalten und anfechten, außer bei Bezug zu Verdachtsmeldungen.",
+     "Aufzubewahren sind Sorgfaltsunterlagen, Verdachtsbewertungen samt Meldungen, Transaktionsbelege und Partnerschaftsdaten. Sie dürfen nicht unkenntlich gemacht werden. Fundstellen statt Kopien sind nur bei sofortiger, unveränderbarer Verfügbarkeit und mit internen Verfahren zulässig.",
+     "Die Frist beträgt fünf Jahre ab Beziehungsende, Gelegenheitstransaktion oder Ablehnung. Danach sind personenbezogene Daten vorbehaltlich anderer Rechtsfristen zu löschen. Behörden können im Einzelfall bis zu fünf weitere Jahre verlangen.",
+     "Für Unterlagen zu am 10.07.2027 anhängigen Verfahren über mutmaßliche Geldwäsche oder Terrorismusfinanzierung ist ab dann eine Aufbewahrung von fünf Jahren erlaubt. Mitgliedstaaten können weitere fünf Jahre gestatten oder vorschreiben.",
+     "Systeme müssen Behörden rasch, vollständig, vertraulich und über sichere Kanäle Auskunft geben. Das betrifft bestehende Beziehungen und solche der letzten fünf Jahre samt Art der Beziehung."
+    ],
+    "steps": [
+     "Aktualisieren Sie Datenschutzhinweise, Rechtsgrundlagenkonzept, Zugriffsrechte und Sicherheitsmaßnahmen.",
+     "Inventarisieren Sie automatisierte Verfahren. Ergänzen Sie menschliche Prüfung, Erklärung und Anfechtung unter Wahrung des Weitergabeverbots.",
+     "Erstellen Sie ein Aufbewahrungs- und Löschkonzept mit Sperren für Verlängerungen.",
+     "Definieren Sie bei Fundstellenablage Kategorien und Abrufverfahren.",
+     "Testen Sie die Behördenauskunft über fünf Jahre Historie."
+    ],
+    "documents": [
+     "Datenschutzkonzept Geldwäscheprävention",
+     "Aufbewahrungs- und Löschkonzept",
+     "Register automatisierter Verfahren",
+     "Verfahren Behördenauskunft"
+    ],
+    "departments": [
+     "Datenschutz",
+     "Compliance",
+     "IT",
+     "Recht"
+    ]
+   },
+   {
+    "title": "Eigene Transparenzpflichten und Inhaberaktien erfüllen",
+    "refs": "Art. 62 bis 68, Art. 79 Abs. 3",
+    "obligations": [
+     "In der Union gegründete juristische Personen halten angemessene, richtige und aktuelle Eigentümerangaben nach Art. 62. Sie holen diese binnen 28 Tagen nach Gründung ein und aktualisieren binnen 28 Tagen nach Änderungen sowie jährlich. Verpflichteten legen sie die Angaben bei deren Sorgfaltsprüfung vor.",
+     "Die Registermeldung erfolgt unverzüglich nach Gründung und bei Änderungen spätestens in 28 Tagen. Die Aktualität wird mindestens jährlich geprüft. Behörden erhalten die Daten umgehend. Eigentümer und Strukturbeteiligte müssen die nötigen Informationen liefern.",
+     "Ohne ermittelbaren oder bei erheblich zweifelhaftem Eigentümer sind die Schritte aufzuzeichnen und eine begründete Erklärung samt Daten der Führungsebene zu liefern. Nach Auflösung gilt eine fünfjährige Aufbewahrung der Angaben nach Art. 63 Abs. 4. Die zuständige Person ist dem Register zu nennen.",
+     "Institute als Trustee oder in vergleichbarer Position mit Unionsbezug halten Basis-, Eigentümer- und Vertreterdaten und melden sie sofort an das Register. Änderungen folgen binnen 28 Tagen, Prüfungen jährlich. Sie legen Status und Daten offen und bewahren nach Ende fünf Jahre auf. Art. 64 regelt weitere Pflichten.",
+     "Nominelle Anteilseigner und Direktoren legen der Gesellschaft Status, Nominatoren und deren wirtschaftliche Eigentümer offen. Die Gesellschaft meldet diese ans Register und gibt sie Verpflichteten bei der Sorgfaltsprüfung.",
+     "Art. 63 und 64 gelten nicht für öffentlich-rechtliche Einrichtungen. Börsennotierte Gesellschaften sind nur unter allen Bedingungen des Art. 65 Buchst. a ausgenommen.",
+     "Nicht in der EU gegründete oder verwaltete Einheiten registrieren in den Fällen des Art. 67 und melden Änderungen binnen 28 Tagen. Bei Immobilienbestand am 10.07.2027 gilt grundsätzlich der 10.01.2028. Erwerbe vor dem 01.01.2014 sind ausgenommen, Mitgliedstaaten können ein früheres Datum beschließen.",
+     "Inhaberaktien dürfen grundsätzlich nicht ausgegeben werden. Bestände sind bis 10.07.2029 umzuwandeln, zu immobilisieren oder zu hinterlegen, sonst ruhen Stimm- und Ausschüttungsrechte. Ab 10.07.2030 folgt die Löschung. Ausnahmen gelten für notierte und intermediär verwahrte Aktien. Bezugsscheine für nicht intermediär verwahrte sind verboten."
+    ],
+    "steps": [
+     "Erfassen Sie die eigene Eigentums- und Kontrollstruktur je Gesellschaft. Prüfen Sie Ausnahmen und Registerstand.",
+     "Richten Sie eine Jahresprüfung und eine 28-Tage-Überwachung für Änderungen ein.",
+     "Ermitteln Sie Trustee- und Nomineerollen und legen Sie Melde- und Offenlegungsprozesse fest.",
+     "Prüfen Sie bei Drittlandseinheiten die Registrierungsfälle und den Immobilienbestand.",
+     "Prüfen Sie Aktiengattungen und Satzungen. Setzen Sie Umstellungen vor dem 10.07.2029 um."
+    ],
+    "documents": [
+     "Eigene Eigentümerdokumentation",
+     "Registermeldungen",
+     "Trustee- und Nominee-Verzeichnis",
+     "Maßnahmenplan Inhaberaktien"
+    ],
+    "departments": [
+     "Recht",
+     "Beteiligungsmanagement",
+     "Gesellschaftssekretariat",
+     "Compliance"
+    ]
+   }
+  ],
+  "mandates": [
+   {
+    "title": "Umfang interner Regeln und Kontrollen, Personal der Compliance, Kontrollebenen und externes Audit",
+    "type": "Leitlinien",
+    "body": "AMLA",
+    "ref": "Art. 9 Abs. 4",
+    "due": "10.07.2026",
+    "package": "Unternehmensweite Risikobewertung und internes Regelwerk erstellen"
+   },
+   {
+    "title": "Mindestinhalt der unternehmensweiten Risikobewertung und zusätzliche Informationsquellen",
+    "type": "Leitlinien",
+    "body": "AMLA",
+    "ref": "Art. 10 Abs. 4",
+    "due": "10.07.2026",
+    "package": "Unternehmensweite Risikobewertung und internes Regelwerk erstellen"
+   },
+   {
+    "title": "Mindestanforderungen an Gruppenregeln, Informationsaustausch, Bestimmung der Mutter und Anwendung auf verbundene Strukturen",
+    "type": "RTS",
+    "body": "AMLA (Entwurf), Annahme durch die Kommission",
+    "ref": "Art. 16 Abs. 4 und 5",
+    "due": "10.07.2026",
+    "package": "Gruppenvorgaben, Drittlandsstandorte und Auslandstätigkeit regeln"
+   },
+   {
+    "title": "Zusatz- und Mindestmaßnahmen, wenn Drittlandsrecht die Gruppenvorgaben nicht zulässt",
+    "type": "RTS",
+    "body": "AMLA (Entwurf), Annahme durch die Kommission",
+    "ref": "Art. 17 Abs. 3 und 4",
+    "due": "10.07.2026",
+    "package": "Gruppenvorgaben, Drittlandsstandorte und Auslandstätigkeit regeln"
+   },
+   {
+    "title": "Auslagerungsverhältnisse, Unterauslagerung, Rollen, Überwachung und aufsichtliche Erwartungen",
+    "type": "Leitlinien",
+    "body": "AMLA",
+    "ref": "Art. 18 Abs. 8",
+    "due": "10.07.2027",
+    "package": "Auslagerung und Inanspruchnahme anderer Verpflichteter neu ordnen"
+   },
+   {
+    "title": "Bedingungen, Rollen und Aufsichtspraxis bei Inanspruchnahme anderer Verpflichteter, auch bei Fernprüfung",
+    "type": "Leitlinien",
+    "body": "AMLA",
+    "ref": "Art. 50",
+    "due": "10.07.2027",
+    "package": "Auslagerung und Inanspruchnahme anderer Verpflichteter neu ordnen"
+   },
+   {
+    "title": "Niedrigere Schwellen für Risikobereiche sowie Kriterien für Gelegenheitstransaktionen, Geschäftsbeziehungen und Verbundenheit",
+    "type": "RTS",
+    "body": "AMLA (Entwurf), Annahme durch die Kommission",
+    "ref": "Art. 19 Abs. 9 und 10",
+    "due": "10.07.2026",
+    "package": "Auslöser, Kernmaßnahmen und Abbruchregeln der Sorgfaltsprüfung umsetzen"
+   },
+   {
+    "title": "Risikovariablen und Risikofaktoren bei Geschäftsbeziehungen und Gelegenheitstransaktionen",
+    "type": "Leitlinien",
+    "body": "AMLA",
+    "ref": "Art. 20 Abs. 3",
+    "due": "10.07.2026",
+    "package": "Auslöser, Kernmaßnahmen und Abbruchregeln der Sorgfaltsprüfung umsetzen"
+   },
+   {
+    "title": "Geldwäscheregeln bei Umsetzung der RL 2014/92/EU, auch zu stark von Risikominderungspraktiken betroffenen Beziehungen",
+    "type": "Leitlinien",
+    "body": "AMLA gemeinsam mit EBA",
+    "ref": "Art. 21 Abs. 4",
+    "due": "10.07.2027",
+    "package": "Auslöser, Kernmaßnahmen und Abbruchregeln der Sorgfaltsprüfung umsetzen"
+   },
+   {
+    "title": "Sorgfaltsdaten aller Stufen, vereinfachte Maßnahmen, E-Geld-Risikofaktoren, Verifizierungsquellen und eID-Attribute",
+    "type": "RTS",
+    "body": "AMLA (Entwurf), Annahme durch die Kommission",
+    "ref": "Art. 28 Abs. 1 und 4",
+    "due": "10.07.2026",
+    "package": "Identifizierung und Verifizierung anpassen"
+   },
+   {
+    "title": "Regelmäßige Überprüfung und bei Bedarf Aktualisierung der Sorgfalts-RTS",
+    "type": "RTS",
+    "body": "AMLA (Entwurf), Annahme durch die Kommission",
+    "ref": "Art. 28 Abs. 3 und 4",
+    "due": "",
+    "package": "Identifizierung und Verifizierung anpassen"
+   },
+   {
+    "title": "Laufende Überwachung von Geschäftsbeziehungen und Transaktionen",
+    "type": "Leitlinien",
+    "body": "AMLA",
+    "ref": "Art. 26 Abs. 5",
+    "due": "10.07.2026",
+    "package": "Laufende Überwachung, Datenaktualisierung und Sanktionsprüfung sicherstellen"
+   },
+   {
+    "title": "Drittländer mit hohem Risiko und Gegenmaßnahmen, Erlass binnen 20 Kalendertagen nach Feststellung",
+    "type": "delegierter Rechtsakt",
+    "body": "Kommission",
+    "ref": "Art. 29 Abs. 2, 5 und 7",
+    "due": "",
+    "package": "Vereinfachte und verstärkte Sorgfalt samt Drittlandsrisiken steuern"
+   },
+   {
+    "title": "Mögliche Beendigung nicht erforderlicher zusätzlicher Gegenmaßnahmen eines Mitgliedstaats",
+    "type": "Durchführungsrechtsakt",
+    "body": "Kommission",
+    "ref": "Art. 29 Abs. 7",
+    "due": "",
+    "package": "Vereinfachte und verstärkte Sorgfalt samt Drittlandsrisiken steuern"
+   },
+   {
+    "title": "Drittländer mit Einhaltungsmängeln und spezifische verstärkte Maßnahmen",
+    "type": "delegierter Rechtsakt",
+    "body": "Kommission",
+    "ref": "Art. 30 Abs. 2, 4 und 5",
+    "due": "",
+    "package": "Vereinfachte und verstärkte Sorgfalt samt Drittlandsrisiken steuern"
+   },
+   {
+    "title": "Drittländer mit spezifischer, ernsthafter Bedrohung und zugehörige Maßnahmen",
+    "type": "delegierter Rechtsakt",
+    "body": "Kommission",
+    "ref": "Art. 31 Abs. 1 und 6 bis 8",
+    "due": "",
+    "package": "Vereinfachte und verstärkte Sorgfalt samt Drittlandsrisiken steuern"
+   },
+   {
+    "title": "Mögliche Methode zur Ermittlung von Drittländern mit spezifischer Bedrohung",
+    "type": "Durchführungsrechtsakt",
+    "body": "Kommission",
+    "ref": "Art. 31 Abs. 9",
+    "due": "",
+    "package": "Vereinfachte und verstärkte Sorgfalt samt Drittlandsrisiken steuern"
+   },
+   {
+    "title": "Risiken, Trends und Methoden zu Gebieten außerhalb der Union, Überarbeitung mindestens alle zwei Jahre",
+    "type": "Leitlinien",
+    "body": "AMLA",
+    "ref": "Art. 32 Abs. 1 und 2",
+    "due": "10.07.2027",
+    "package": "Vereinfachte und verstärkte Sorgfalt samt Drittlandsrisiken steuern"
+   },
+   {
+    "title": "Feststellung und Bewertung eines Kundenvermögens von mindestens 50 000 000 EUR",
+    "type": "Leitlinien",
+    "body": "AMLA",
+    "ref": "Art. 34 Abs. 5",
+    "due": "10.07.2027",
+    "package": "Vereinfachte und verstärkte Sorgfalt samt Drittlandsrisiken steuern"
+   },
+   {
+    "title": "Zusätzliche unionsweite Hochrisikofälle und verstärkte Sorgfaltspflichten",
+    "type": "delegierter Rechtsakt",
+    "body": "Kommission",
+    "ref": "Art. 34 Abs. 7",
+    "due": "",
+    "package": "Vereinfachte und verstärkte Sorgfalt samt Drittlandsrisiken steuern"
+   },
+   {
+    "title": "Kriterien zu Bekanntermaßen-Nahestehenden und Risikohöhe von PEP-Kategorien, auch nach Amtsende",
+    "type": "Leitlinien",
+    "body": "AMLA",
+    "ref": "Art. 42 Abs. 2",
+    "due": "10.07.2027",
+    "package": "PEP-Regeln und Versicherungsbegünstigte umsetzen"
+   },
+   {
+    "title": "Ergänzung gemeinsamer, unionsweit bedeutsamer Kategorien wichtiger öffentlicher Ämter",
+    "type": "delegierter Rechtsakt",
+    "body": "Kommission",
+    "ref": "Art. 43 Abs. 3",
+    "due": "",
+    "package": "PEP-Regeln und Versicherungsbegünstigte umsetzen"
+   },
+   {
+    "title": "Bewertung und Risikominderung bei Krypto-Korrespondenzen, Mindestmaßnahmen bei fehlender Zulassung",
+    "type": "Leitlinien",
+    "body": "AMLA",
+    "ref": "Art. 37 Abs. 3",
+    "due": "10.07.2027",
+    "package": "Korrespondenzbeziehungen, Kryptorisiken und anonyme Instrumente absichern"
+   },
+   {
+    "title": "Risikominderung bei selbst gehosteten Adressen, Identitätsprüfung und Prüfung von Eigentum oder Kontrolle",
+    "type": "Leitlinien",
+    "body": "AMLA",
+    "ref": "Art. 40 Abs. 2",
+    "due": "10.07.2027",
+    "package": "Korrespondenzbeziehungen, Kryptorisiken und anonyme Instrumente absichern"
+   },
+   {
+    "title": "Niedrigere Eigentumsschwellen für Hochrisikogesellschaften, Frist gilt für die Risikobewertung der Kommission",
+    "type": "delegierter Rechtsakt",
+    "body": "Kommission",
+    "ref": "Art. 52 Abs. 2 und 3",
+    "due": "10.07.2029",
+    "package": "Wirtschaftliche Eigentümer ermitteln und mit Registern abgleichen"
+   },
+   {
+    "title": "Mögliche Liste nationaler trustähnlicher juristischer Personen",
+    "type": "Durchführungsrechtsakt",
+    "body": "Kommission",
+    "ref": "Art. 57 Abs. 4",
+    "due": "",
+    "package": "Wirtschaftliche Eigentümer ermitteln und mit Registern abgleichen"
+   },
+   {
+    "title": "Mögliche Liste nationaler Rechtsvereinbarungen mit Transparenzanforderungen wie Express Trusts",
+    "type": "Durchführungsrechtsakt",
+    "body": "Kommission",
+    "ref": "Art. 58 Abs. 5",
+    "due": "",
+    "package": "Wirtschaftliche Eigentümer ermitteln und mit Registern abgleichen"
+   },
+   {
+    "title": "Kategorien von Verstößen, haftende Personen, Schweregrad und Kriterien zur Sanktionshöhe",
+    "type": "delegierter Rechtsakt",
+    "body": "Kommission",
+    "ref": "Art. 68 Abs. 2",
+    "due": "10.07.2026",
+    "package": "Eigene Transparenzpflichten und Inhaberaktien erfüllen"
+   },
+   {
+    "title": "Format für Verdachtsmeldungen und Transaktionsaufzeichnungen",
+    "type": "ITS",
+    "body": "AMLA (Entwurf), Annahme durch die Kommission",
+    "ref": "Art. 69 Abs. 3 und 4",
+    "due": "10.07.2026",
+    "package": "Verdachtsmeldungen, Schwellenmeldungen und Bargeldgrenze umsetzen"
+   },
+   {
+    "title": "Indikatoren für verdächtige Tätigkeiten und Verhaltensweisen mit regelmäßiger Aktualisierung",
+    "type": "Leitlinien",
+    "body": "AMLA",
+    "ref": "Art. 69 Abs. 5",
+    "due": "10.07.2027",
+    "package": "Verdachtsmeldungen, Schwellenmeldungen und Bargeldgrenze umsetzen"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "09.07.2024",
+    "label": "Beginn der unbefristeten Befugnis der Kommission für delegierte Rechtsakte",
+    "ref": "Art. 85 Abs. 2"
+   },
+   {
+    "date": "10.07.2026",
+    "label": "Frist für erste AMLA-Entwürfe zu RTS und ITS sowie für erste AMLA-Leitlinien",
+    "ref": "Art. 9, 10, 16, 17, 19, 20, 26, 28, 69"
+   },
+   {
+    "date": "10.07.2026",
+    "label": "Frist für den delegierten Rechtsakt zu Verstößen und Sanktionskriterien",
+    "ref": "Art. 68 Abs. 2"
+   },
+   {
+    "date": "10.07.2027",
+    "label": "Allgemeiner Geltungsbeginn der Verordnung",
+    "ref": "Art. 90"
+   },
+   {
+    "date": "10.07.2027",
+    "label": "Frist für weitere AMLA-Leitlinien, teils gemeinsam mit der EBA, zeitgleich mit dem Geltungsbeginn",
+    "ref": "Art. 18, 21, 32, 34, 37, 40, 42, 50, 69"
+   },
+   {
+    "date": "10.07.2027",
+    "label": "Stichtag für Altunterlagen zu anhängigen Verfahren und für Immobilienbestand ausländischer Einheiten",
+    "ref": "Art. 67 Abs. 7, Art. 77 Abs. 4"
+   },
+   {
+    "date": "10.10.2027",
+    "label": "Mitgliedstaaten melden Arten juristischer Personen und trustähnlicher Rechtsvereinbarungen",
+    "ref": "Art. 56, 57 Abs. 3, 58 Abs. 4"
+   },
+   {
+    "date": "10.01.2028",
+    "label": "Registerfrist für ausländische Einheiten mit Immobilienbestand, vorbehaltlich Ausnahme und früheren nationalen Datums",
+    "ref": "Art. 67 Abs. 7"
+   },
+   {
+    "date": "10.07.2029",
+    "label": "Frist zur Umwandlung, Immobilisierung oder Hinterlegung betroffener Inhaberaktien, sonst ruhen Rechte",
+    "ref": "Art. 79 Abs. 3"
+   },
+   {
+    "date": "10.07.2029",
+    "label": "Geltungsbeginn für Fußballvermittler und Profifußballvereine, Kommissionsbewertung zu Eigentumsschwellen",
+    "ref": "Art. 90, Art. 52 Abs. 2"
+   },
+   {
+    "date": "10.07.2030",
+    "label": "Löschung nicht umgestellter Inhaberaktien mit Kapitalherabsetzung",
+    "ref": "Art. 79 Abs. 3"
+   },
+   {
+    "date": "10.07.2030",
+    "label": "Kommissionsberichte, etwa zur 25-%-Schwelle, zu Gütermeldungen und zur Bargeldgrenze",
+    "ref": "Art. 88"
+   },
+   {
+    "date": "10.07.2032",
+    "label": "Erste Überprüfung der Verordnung durch die Kommission, danach alle drei Jahre",
+    "ref": "Art. 87"
+   }
+  ],
+  "open": [
+   "Die Quelle nennt kein Veröffentlichungsdatum dieser Verordnung, sodass sich das Datum des Inkrafttretens am zwanzigsten Tag danach nicht angeben lässt.",
+   "Die Quelle zeigt nicht, ob die bis zum 10.07.2026 fälligen Entwürfe, Leitlinien und Rechtsakte vorliegen oder angenommen sind und was sie enthalten, weshalb Sie dies vor der Umsetzung prüfen müssen.",
+   "Eine ausdrückliche Übergangsregel, bis wann Bestandskunden die neuen Sorgfalts- und Eigentümeranforderungen erfüllen müssen, enthält der Text nicht.",
+   "Nationale Zusatzregeln und Wahlrechte, etwa zu Bargeldgrenzen, PEP-Schwellen oder verstärkter Sorgfalt, sowie konkrete Sanktionen und Meldefristen für Schwellenmeldungen ergeben sich nicht aus der Quelle.",
+   "Klärungsbedarf besteht beim Verweis auf Art. 4 in Art. 34 Abs. 5, beim Begriff Compliance-Beauftragter in Art. 11 Abs. 7, bei der unvollständigen KI-Verordnungsnummer in Art. 76 Abs. 5 und bei der Guthabenkartenausnahme, die Art. 28 Abs. 1 nicht ausdrücklich als RTS-Inhalt nennt."
+  ],
+  "sources": [
+   {
+    "label": "VO (EU) 2024/1624 auf EUR-Lex",
+    "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32024R1624"
+   }
+  ],
+  "stand": "29.11.2026",
+  "draft": true,
+  "additions": [
+   {
+    "slug": "amla-2026-11-26-consultation-on-the-draft-guidelines-on-outsourcing-reliance-on-customer-due-dil",
+    "status": "Entwurf",
+    "package": "Auslagerung und Inanspruchnahme anderer Verpflichteter neu ordnen",
+    "obligations": [
+     "Der Entwurf erfasst auch sonstige Drittbeziehungen wie Software oder Screening, bei denen das Institut die Funktion selbst ausführt. Auch das Leitungsorgan trägt letztlich Verantwortung. Je nach Größe überwacht eine dedizierte Rolle oder ein Organmitglied. Risiken fließen in die Risikobewertung nach Art. 10 ein.",
+     "Auslagerung und Reliance brauchen schriftliche Richtlinien, sonstige Drittbeziehungen risikobasiert detaillierte. Das Leitungsorgan prüft sie jährlich, bei Verhältnismäßigkeit seltener. In Gruppen entsteht der Rahmen beim Mutterunternehmen in der Union.",
+     "Vor jeder Vereinbarung sind Einstufung, Risikobewertung und Dienstleisterprüfung nötig. Ein Register aller Vereinbarungen nennt mindestens Name, Standort, Art und Aufgaben. Für Auslagerungen verlangt der Entwurf auf Einzel- und Gruppenebene weitere Angaben, etwa zu Eignung und Kritikalität.",
+     "Kritisch ist eine Funktion, deren Mangel oder Ausfall die Einhaltung der AMLR oder TFR wesentlich beeinträchtigen würde. In der Regel zählen dazu CDD, Transaktionsüberwachung, gezielte Finanzsanktionen, zulässig ausgelagerte Meldungen und interne Kontrollen.",
+     "Verträge oder gruppeninterne Verfahren erhalten Mindestinhalte, etwa Prüf- und Exit-Rechte. Bei kritischen Funktionen kommen u. a. KPIs hinzu. Automatisierung und KI Dritter müssen für Institut, Kontrollfunktionen, Prüfer und Aufsicht nachvollziehbar bleiben. Kontinuität, Audits und Exit sind risikobasiert abzusichern."
+    ],
+    "steps": [
+     "Alle Drittbeziehungen als Auslagerung, Reliance oder sonstige Beziehung einstufen. Richtlinien, Zuständigkeit und Berichte zur Risikobewertung an das Leitungsorgan anpassen. Die drei Arten auch in einer gemeinsamen Richtlinie klar trennen.",
+     "Register mit Rn. 31 und 44 abgleichen; DORA-Register sind nutzbar. Für Auslagerungen u. a. Registernummer oder LEI, Laufzeit, Begründung, Eignung, Gruppenzugehörigkeit, Kritikalität und bei kritischen Funktionen Unterauftragnehmer ergänzen.",
+     "Kritikalität nachvollziehbar dokumentieren und dabei Ausfallfolgen, Risikosteuerung, Konzentration, Datenzugang und Rückholzeit bewerten. Für Drittbeziehungen risikobasiert Kontrollen und Überprüfungen festlegen.",
+     "Verträge gegen Rn. 32, 45 und 46 prüfen, etwa zu Datenstandorten, Eskalation und Zugang. Bei kritischen Funktionen u. a. KPIs, Meldepflichten, unbeschränkte Prüfrechte, Störungsmeldung und Exit-Fristen ergänzen. Zusatzschutz bei Drittland-Dienstleistern belegbar machen.",
+     "Konsultation bis 26.02.2027 verfolgen (Anhörung 10.02.2027). Das Anwendungsdatum ist offen, für Art. 3 Abs. 3 Buchst. n und o gilt der 10.07.2029. Erfasst sind danach geschlossene, überprüfte oder geänderte Vereinbarungen. Die Ablösung einschlägiger EBA-Leitlinien einplanen."
+    ]
+   }
+  ],
+  "processed": [
+   "amla-2026-10-01-leitlinien-der-esas-und-der-amla-bafin-reduziert-rundschreiben",
+   "amla-2026-10-07-consultation-via-a-public-hearing-on-the-draft-rts-for-establishing-a-central-am",
+   "amla-2026-11-23-consultation-on-the-draft-rts-on-the-conditions-for-the-functioning-of-aml-cft-s",
+   "amla-2026-11-25-consultation-on-the-draft-guidelines-on-determining-the-base-amount-for-imposing",
+   "amla-2026-11-25-consultation-on-the-draft-guidelines-on-determining-the-minimum-base-amount-for",
+   "amla-2026-11-26-consultation-on-the-draft-guidelines-on-outsourcing-reliance-on-customer-due-dil"
+  ]
+ }
+}

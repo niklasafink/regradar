@@ -79,6 +79,8 @@ function Timeline({ items, seed }: { items: RichUpdate["timeline"]; seed: number
 
 /** Kurzfassung in Stichpunkten: jeder Satz ein Punkt. */
 function bullets(s: string): string[] {
+  // Neue Seiten trennen die Stichpunkte per Leerzeile (je bis 3 Sätze), ältere je Satz.
+  if (/\n/.test(s.trim())) return s.split(/\n+/).map((x) => x.trim()).filter(Boolean);
   // Nicht nach Abkürzungen trennen (Art., Abs., Buchst., Nr., Ziff., z. B., ggf., bzw., vgl.).
   return s.split(/(?<!\b(?:Art|Abs|Buchst|Nr|Ziff|lit|Anh|vgl|ggf|bzw|ca|inkl|ff|S)\.)(?<!z\. B\.)(?<=[.!?])(?:\[\d+\])*\s+(?=[A-ZÄÖÜ„"])/).map((x) => x.trim()).filter(Boolean);
 }
