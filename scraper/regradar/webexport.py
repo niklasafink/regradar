@@ -341,7 +341,8 @@ FRAMEWORK_RULES = [
               r"alternative investment fund|\bkvgs?\b|verwahrstelle|depositar|ogaw-richtlinie|ucits directive|spezialfonds|publikumsfonds|kreditfonds|loan-originating"),
     # ESG-Spezialrechtsakte vor CSRD/SFDR (deren Muster fangen "taxonom",
     # "esg" und "sustainab" generisch ab).
-    ("taxonomy", r"taxonomie(?!\s*4)|taxonomy(?!\s*(4|architecture|package|\d))|green asset ratio|\bgar\b|"
+    # (?<!xbrl.) : XBRL-Taxonomien sind Meldeformate, nicht die EU-Taxonomie.
+    ("taxonomy", r"(?<!xbrl.)taxonomie(?!\s*4)|(?<!xbrl.)taxonomy(?!\s*(4|architecture|package|\d))|green asset ratio|\bgar\b|"
                  r"criteria for sustainable economic activit|nachhaltige[rn]? wirtschaftstätigkeit"),
     ("esgrating", r"esg[- ]ratings?|esg rating regulation|esg-rating-verordnung|nachhaltigkeitsrating|"
                   r"rating providers?\b(?=[\s\S]*(esg|sustainab))"),
@@ -777,6 +778,8 @@ AMLA_NON_FINANCIAL = re.compile(r"non-financial sector|nichtfinanzsektor|nichtfi
 # im Teaser bei der DLT-Pilotregelung.
 TITLE_RULES = [
     ("mica", r"\bmica\b|markets in crypto-?assets"),
+    # BaFin-Meldeformate der Versicherungsaufsicht (Dateiname "Bafin_VA_NB_XBRL-Taxonomie_1.2.0.zip").
+    ("solvency", r"(?:[ _]va[ _]|versicher|solvency).*xbrl|xbrl.*(?:versicher|solvency)"),
 ]
 
 # Have-Your-Say-Initiativen, deren Startdatum lange zurückliegt, sind kein
@@ -1114,8 +1117,21 @@ SHADOW_SOURCES = {"esma_library": "esma"}
 # dieselbe Veröffentlichung unter verschiedenen Titeln.
 SAME_AUTHORITY_SOURCES = {"bis_cpmi": "bis", "bis_fsi": "bis", "bis_press": "bis", "finma_docs": "finma"}
 SHADOW_WINDOW_DAYS = 3
+# Weitergaben: Eine nationale Aufsicht veröffentlicht die Konsultation einer
+# EU-Behörde erneut, meist unter eigenem Rahmenwerk. Das Original hat Vorrang.
+REPUBLISHER_SOURCES = {"cssf", "cssf_archive"}
+ORIGINAL_SOURCES = {"amla", "eba", "esma", "eiopa"}
+REPUBLISH_WINDOW_DAYS = 7
+REPUBLISH_MIN_OVERLAP = 0.7
 # Nur Meldungen ab dem Schweiz-Start: ältere stehen in verschickten Mails.
 CONTENT_DEDUP_SINCE = "2026-11-27T00:00:00Z"
+# Von der BaFin wird alles gezeigt (Nutzerentscheidung 29.11.2026): ohne
+# KI-Relevanzfilter, ohne Rahmenwerk in den Sammelbereich; die Einordnung
+# übernimmt der Impact-Status. NOISE (Warnungen, Termine, Personalien) und
+# Einzelmaßnahmen (Aufsichtspraxis) bleiben getrennt. Nur ab jetzt: Altbestand
+# würde Website und Newsletter fluten.
+SHOW_ALL_SOURCES = {"bafin", "bafin_search"}
+SHOW_ALL_SINCE = "2026-11-29T00:00:00Z"
 
 
 def _curated_entries() -> dict:
@@ -1191,6 +1207,32 @@ def _is_shadow(title: Optional[str], date_iso: str,
         if inter / len(toks | p_toks) >= 0.5 or inter >= min(len(toks), len(p_toks)):
             return True
     return False
+
+
+def republications(selected: list) -> set:
+    """document_ids von Weitergaben, deren Original ebenfalls ausgewählt ist
+    (über Rahmenwerke hinweg, fast gleicher Originaltitel)."""
+    def day(r):
+        return (r["publication_date"] or r["first_seen_at"] or "")[:10]
+
+    originals = [(day(r), _title_tokens(r["title"])) for r, _, _ in selected
+                 if r["source_id"] in ORIGINAL_SOURCES]
+    drop = set()
+    for r, _, _ in selected:
+        if r["source_id"] not in REPUBLISHER_SOURCES or (r["first_seen_at"] or "") < CONTENT_DEDUP_SINCE:
+            continue
+        toks = _title_tokens(r["title"])
+        for o_day, o_toks in originals:
+            gap = _days_apart(day(r), o_day)
+            if (gap is not None and gap <= REPUBLISH_WINDOW_DAYS and toks and o_toks
+                    and len(toks & o_toks) / len(toks | o_toks) >= REPUBLISH_MIN_OVERLAP):
+                drop.add(r["document_id"])
+                break
+    return drop
+
+
+def show_all(r) -> bool:
+    return r["source_id"] in SHOW_ALL_SOURCES and (r["first_seen_at"] or "") >= SHOW_ALL_SINCE
 
 
 def notice_date(published: Optional[str], first_seen: Optional[str]) -> str:
@@ -1396,10 +1438,16 @@ def export_web(conn: sqlite3.Connection, path: Optional[str] = None) -> dict:
                   status, publication_date, consultation_deadline, canonical_url, summary,
                   reference_number, first_seen_at
            FROM documents
-           WHERE source_id NOT IN ('gii', 'rii')
+           WHERE source_id <> 'gii'
              AND document_id NOT IN
                  (SELECT item_id FROM dedup_suppressed WHERE kind='document')
            ORDER BY COALESCE(publication_date, substr(first_seen_at, 1, 10)) DESC""").fetchall()
+
+    from .courts import SOURCES as COURT_SOURCES, judge as judge_courts
+    courts = judge_courts(conn)
+    # Pressemitteilung (curia) entfällt, wenn das Urteil selbst (cjeu) exportiert wird.
+    court_cases = {r["reference_number"] for r in rows
+                   if r["source_id"] == "cjeu" and r["document_id"] in courts}
 
     # Aufsichtspraxis-Bestand (Bußgelder, Verwarnungen, Maßnahmen …): läuft
     # als eigene Liste in live.json — bewusst ohne Rahmenwerk, LLM-Summary
@@ -1413,6 +1461,8 @@ def export_web(conn: sqlite3.Connection, path: Optional[str] = None) -> dict:
     seen_praxis = set()
     praxis_keys = []  # (Titel-Schlüssel, first_seen_at) parallel zu praxis
     for r in rows:
+        if r["source_id"] in COURT_SOURCES:
+            continue
         praxis_text = "{} {}".format(r["title"] or "", r["summary"] or "")
         if r["source_id"] in PRAXIS_SOURCES:
             cat = _praxis_category(praxis_text, r["canonical_url"] or "")
@@ -1549,12 +1599,24 @@ def export_web(conn: sqlite3.Connection, path: Optional[str] = None) -> dict:
         # Dokumente der AMLA-Website gehören immer zum AMLA-Rahmenwerk;
         # Titel wie "Consultation on the draft RTS on Customer Due
         # Diligence" nennen weder Behörde noch Stichworte eindeutig.
+        if r["source_id"] in COURT_SOURCES:
+            court = courts.get(r["document_id"])
+            date = _de_date(notice_date(r["publication_date"], r["first_seen_at"]))
+            if court and date:
+                candidates.append((r, court["framework"], date))
+            continue
+        if r["source_id"] == "curia" and court_cases & set(
+                re.findall(r"\b[CT]-\d+/\d+\b", r["reference_number"] or "")):
+            continue
         qna_id = _eba_qna_id(r)
         fw_id = _classify(
             "{} {} {}".format(r["title"] or "", r["summary"] or "",
                               qna_meta.get(qna_id, "") if qna_id else ""),
             forced="amla" if r["source_id"] == "amla" else None,
             source_id=r["source_id"], title=r["title"], url=r["canonical_url"])
+        if not fw_id and show_all(r) and _classify(
+                "x", forced="sonstige", source_id=r["source_id"], title=r["title"], url=r["canonical_url"]):
+            fw_id = "sonstige"
         if not fw_id:
             if not FULL_EXPORT:
                 continue
@@ -1576,7 +1638,7 @@ def export_web(conn: sqlite3.Connection, path: Optional[str] = None) -> dict:
             LLM_BIS_PREFIX if r["source_id"] in BIS_SOURCES
             else LLM_CH_PREFIX if r["source_id"] in CH_SOURCES else "",
             _clean(r["title"], 200), _clean(r["summary"])))
-        for r, _, _ in candidates])
+        for r, _, _ in candidates if r["source_id"] not in COURT_SOURCES])
 
     from .big4 import related_articles
 
@@ -1622,7 +1684,8 @@ def export_web(conn: sqlite3.Connection, path: Optional[str] = None) -> dict:
                     r["title"], (r["publication_date"] or r["first_seen_at"] or "")[:10],
                     primaries.get((primary_src, fw_id), [])):
                 continue
-            if not relevance.get(r["document_id"], True):
+            if (not relevance.get(r["document_id"], True) and not show_all(r)
+                    and r["document_id"] not in courts):
                 continue
             recent = _is_recent(r)
             if not recent and per_fw.get(fw_id, 0) >= 2 * _cap(fw_id):
@@ -1677,6 +1740,8 @@ def export_web(conn: sqlite3.Connection, path: Optional[str] = None) -> dict:
     from .samepub import duplicates as samepub_duplicates
     same_pub = samepub_duplicates(conn, selected, _doc_type, _days_apart, _clean)
     selected = [x for x in selected if x[0]["document_id"] not in same_pub]
+    again = republications(selected)
+    selected = [x for x in selected if x[0]["document_id"] not in again]
 
     # Kappung je Rahmenwerk erst jetzt, nach den Dubletten: ältere Meldungen
     # bis zur Grenze, jüngere (RECENT_DAYS) vollständig.
@@ -1722,11 +1787,12 @@ def export_web(conn: sqlite3.Connection, path: Optional[str] = None) -> dict:
     # Für die Zusammenfassung zusätzlich die Original-URL mitgeben: summarize
     # ruft den Volltext der Primärquelle ab (fulltext.py), damit der Inhalt
     # der Meldung stimmt und nicht nur auf dem Teaser basiert.
-    urls = {r["document_id"]: r["canonical_url"] for r, _, _ in selected}
+    urls = {r["document_id"]: courts.get(r["document_id"], {}).get("url") or r["canonical_url"]
+            for r, _, _ in selected}
     from .summarize import summarize
     summaries = summarize(conn, [(i, t, urls[i]) for i, t in contexts])
 
-    # Impact-Urteil per LLM nach den Regeln in scraper/IMPACT.md; ohne
+    # Impact-Urteil per LLM (Haiku) nach den Regeln in scraper/IMPACT.md; ohne
     # Urteil greift im Frontend die Dokumenttyp-Heuristik (logic.ts).
     # Bei Sanktionen entscheidet die Art der Änderung (neue Listung vs.
     # Streichung/geänderte Begründung, IMPACT.md Nr. 7) — die steht nicht im
@@ -1777,6 +1843,11 @@ def export_web(conn: sqlite3.Connection, path: Optional[str] = None) -> dict:
         imp = impacts.get(r["document_id"])
         if imp:
             entry["imp"] = imp
+        court = courts.get(r["document_id"])
+        if court:
+            entry["url"] = court["url"]
+            if court["title"]:
+                entry["ti"] = {"de": court["title"], "en": ti.get("en") or title}
         published = (r["publication_date"] or "")[:10]
         if published and _de_date(published) != date:
             entry["eff"] = _de_date(published)

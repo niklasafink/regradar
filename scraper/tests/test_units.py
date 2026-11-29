@@ -699,6 +699,49 @@ class NoticeDatesAndValidity(unittest.TestCase):
         self.assertEqual(content_pairs({"chgwg": [new]}, {"chgwg": [cur]}, set()), [])
 
 
+class RepublicationAndXbrl(unittest.TestCase):
+    def test_cssf_republication_drops_in_favour_of_original(self):
+        from regradar.webexport import republications
+        def row(i, src, title, day):
+            return ({"document_id": i, "source_id": src, "title": title, "publication_date": day,
+                     "first_seen_at": "2026-11-28T00:00:00Z"}, "x", "")
+        t = ("Draft Guidelines on outsourcing, reliance on customer due diligence performed by "
+             "another obliged entity and other third-party arrangements")
+        sel = [row(1, "amla", "Consultation on the " + t, "2026-11-26"),
+               row(2, "cssf", "Public consultation " + t, "2026-11-27"),
+               row(3, "cssf", "Circular on the annual AML questionnaire", "2026-11-27")]
+        self.assertEqual(republications(sel), {2})
+        self.assertEqual(republications(sel[1:]), set())
+
+    def test_xbrl_reporting_taxonomy_is_not_eu_taxonomy(self):
+        from regradar.webexport import _classify
+        t = "Bafin_VA_NB_XBRL-Taxonomie_1.2.0.zip"
+        self.assertEqual(_classify(t, title=t, source_id="bafin"), "solvency")
+
+
+class Courts(unittest.TestCase):
+    def test_rii_date_is_parsed(self):
+        from regradar.adapters.rii import _to_iso
+        self.assertEqual(_to_iso("20261108"), "2026-11-08")
+
+    def test_cjeu_titles_and_case_numbers(self):
+        from regradar.adapters.cjeu import documents
+        b = lambda lang, t: {"celex": {"value": "62025CJ0325"}, "date": {"value": "2026-11-26"},
+                             "lang": {"value": lang}, "title": {"value": t}}
+        d = documents([b("ENG", "Judgment.#A v B.#x"),
+                       b("DEU", "Urteil vom 26. November 2026.#A gegen B.#Vorlage – Verbraucherkredit#Rechtssache C-325/25.")])
+        self.assertEqual(len(d), 1)
+        self.assertEqual(d[0].title, "EuGH, C-325/25: A gegen B.")
+        self.assertIn("Verbraucherkredit", d[0].extra["summary"])
+        self.assertIn("/DE/TXT/", d[0].detail_url)
+
+    def test_court_answer_unknown_framework_and_rii_url(self):
+        from regradar.courts import parse, web_url
+        got = parse('{"1":{"relevant":true,"framework":"erfunden","title":"T"},"2":{"relevant":"ja"}}', [1, 2], {"psd3": "x"})
+        self.assertEqual(got, {1: {"relevant": True, "framework": "sonstige", "title": "T"}})
+        self.assertIn("docid=JURE1&", web_url("https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-JURE1.zip"))
+
+
 class ImpactTest(unittest.TestCase):
     def setUp(self):
         import sqlite3
@@ -734,10 +777,6 @@ class ImpactTest(unittest.TestCase):
         self.impact._chat = lambda *a: {}
         self.assertEqual(self.impact.assess(self.conn, [(1, "x")]), {1: "low"})
         self.assertEqual(self.row(1), ("low", "alt"))
-
-
-if __name__ == "__main__":
-    unittest.main()
 
 
 if __name__ == "__main__":

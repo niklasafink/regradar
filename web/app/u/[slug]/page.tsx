@@ -188,6 +188,9 @@ export default async function UpdatePage(
               <time dateTime={isoDate(u.d)} className="num">{u.d}</time>, {fw.ref}, {fw.jur}
               {u.refnum ? `, ${u.refnum}` : ""}
             </span>
+            <Link href={backHref} className="text-blue-700 underline-offset-2 hover:underline print:hidden">
+              Alle Updates zu {fw.n.de}
+            </Link>
           </p>
 
           <div className="mt-2 flex items-start justify-between gap-4">

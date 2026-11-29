@@ -118,8 +118,8 @@ MONTHS = {"januar": 1, "january": 1, "jan": 1, "februar": 2, "february": 2, "feb
           "november": 11, "nov": 11, "dezember": 12, "december": 12, "dec": 12, "dez": 12}
 
 
-def sh(cmd, inp=None, timeout=120, env=None):
-    r = subprocess.run(cmd, input=inp, capture_output=True, timeout=timeout, env=env)
+def sh(cmd, inp=None, timeout=120, env=None, cwd=None):
+    r = subprocess.run(cmd, input=inp, capture_output=True, timeout=timeout, env=env, cwd=cwd)
     return r.returncode, r.stdout, r.stderr
 
 
@@ -268,6 +268,31 @@ def _legal_excerpts(text, limit_each=6000, max_arts=5):
     return f"Rechtsakt {celex[1:5]}/{int(celex[6:]) if celex[5]=='R' else celex[5:]}, zitierte Artikel (EUR-Lex)", url, "\n".join(parts)
 
 
+# Zusatzquellen, die die Meldung nur nennt, aber nicht direkt verlinkt (Seite verweist
+# auf die Startseite der Behörde). Schlüssel: Original-URL der Meldung.
+EXTRA_SOURCES = {
+    "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Meldung/2026/meldung_2026_02_10_allgemeinverfuegung_festsetzung_positionslimits.html": [
+        ("ESMA-Stellungnahme zu den Positionslimits (09.02.2026)",
+         "https://www.esma.europa.eu/sites/default/files/2026-02/ESMA74-2124877886-17364_Opinion_on_position_limits_on_EEX_German_Power_Base_contract.pdf"),
+        ("BaFin-Allgemeinverfügung",
+         "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Aufsichtsrecht/Verfuegung/vf-20260209-festsetzung-positionslimit-german-power-future.html"),
+    ],
+}
+
+
+def _extra_blocks(url, workdir):
+    out = []
+    for i, (lab, u) in enumerate(EXTRA_SOURCES.get(url, [])):
+        f = os.path.join(workdir, f"extra{i}.bin")
+        if get(u, f) != "200":
+            continue
+        data = open(f, "rb").read()
+        t = _pdf_text(f) if data[:4] == b"%PDF" else text_of(data.decode("utf-8", "ignore"))
+        if len(t) > 800:
+            out.append((lab, u, t))
+    return out
+
+
 def fetch_source(url, workdir):
     """Quelltext mit nummerierten Blöcken: '[Qn] Bezeichnung | URL' leitet jeden Beleg ein."""
     if not url:
@@ -326,6 +351,9 @@ def fetch_source(url, workdir):
                     blocks.append((_label_of(l, "Verlinktes Dokument"), l, t))
         except Exception:  # noqa: BLE001
             pass
+    for extra in _extra_blocks(url, workdir):
+        if all(extra[1] != b[1] for b in blocks):
+            blocks.append(extra)
     try:
         lg = _legal_excerpts(" ".join(b[2] for b in blocks))
         if lg:
@@ -446,7 +474,8 @@ def run_model(page, source, src_note):
     usage = {"input": 0, "cache_write": 0, "cache_read": 0, "output": 0}
     data, err = None, ""
     for _attempt in range(2):
-        rc, so, se = sh(cmd, inp=user.encode(), timeout=600, env=env)
+        # cwd=/tmp: unter launchd scheitert claude im Projektordner mit EPERM.
+        rc, so, se = sh(cmd, inp=user.encode(), timeout=600, env=env, cwd="/tmp")
         if rc != 0:
             raise RuntimeError(f"claude -p Exit {rc}: {se.decode()[-400:]} {so.decode()[-400:]}")
         res = json.loads(so)

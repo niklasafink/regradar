@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T23:07:15Z",
+  "generated_at": "2026-11-29T11:52:03Z",
   "sources": [
     {
       "id": "eurlex",
@@ -120,6 +120,14 @@
       "jurisdiction": "EU",
       "access": "HTML",
       "url": "https://curia.europa.eu/"
+    },
+    {
+      "id": "cjeu",
+      "name": "EuGH und EuG (alle Urteile, Cellar)",
+      "authority": "EuGH",
+      "jurisdiction": "EU",
+      "access": "API",
+      "url": "https://publications.europa.eu/"
     },
     {
       "id": "bmf",

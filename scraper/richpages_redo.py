@@ -4,7 +4,7 @@
 Aufruf: python3 scraper/richpages_redo.py [N] [--slug S ...]
 Schreibt web/lib/rich.json, committet nicht.
 """
-import concurrent.futures as cf, json, os, sys
+import concurrent.futures as cf, datetime as dt, json, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import richpages as rp  # noqa: E402
@@ -28,8 +28,19 @@ def one(slug):
     data, usage = rp.run_model(page, source, note)
     dropped = rp.check(data, page, source)
     words = len(json.dumps(data, ensure_ascii=False).split())
-    return slug, {**data, "meta": {"generated": "2026-11-26", "model": rp.MODEL, "source": note,
+    return slug, {**data, "meta": {"generated": dt.date.today().isoformat(), "model": rp.MODEL, "source": note,
                                    "dropped": len(dropped), "tokens": usage["total"]}}, words
+
+def align_impact():
+    """Ein Impact-Status je Meldung: der aus llm_impact (IMPACT.md)."""
+    from regradar import db
+    from regradar.impact import sync_rich
+    rich, conn = json.load(open(RICH)), db.connect()
+    try:
+        sync_rich(conn, rich)
+    finally:
+        conn.close()
+    json.dump(dict(sorted(rich.items())), open(RICH, "w"), ensure_ascii=False, indent=1)
 
 if __name__ == "__main__":
     args = sys.argv[1:]
@@ -42,6 +53,8 @@ if __name__ == "__main__":
                 slug, rec, words = f.result()
             except Exception as e:  # noqa: BLE001
                 print("FEHLER", futs[f], e, flush=True); continue
+            rich = json.load(open(RICH))  # Stundenlauf schreibt dieselbe Datei
             rich[slug] = rec
             json.dump(dict(sorted(rich.items())), open(RICH, "w"), ensure_ascii=False, indent=1)
             print(f"ok {slug[:60]} {rec['meta']['tokens']} Tokens {words} Wörter {rec['meta']['source']}", flush=True)
+    align_impact()

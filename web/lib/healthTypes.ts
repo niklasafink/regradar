@@ -42,6 +42,8 @@ export type HeartbeatState = {
   stepsLastOk: Partial<Record<StepName, string>>;
   sources: SourceState[];
   big4?: Big4State[];
+  /** Meldungen, für die die Detailseite mehrfach gescheitert ist. */
+  richFailed?: { slug: string; error: string }[];
 };
 
 /** Big-4-Kanzlei: lastFoundAt = jüngster neu gefundener Artikel (kein Lebenszeichen);
@@ -57,7 +59,7 @@ export type Big4State = {
 };
 
 export type Problem = {
-  /** "pipeline" | "step:<name>" | "source:<id>" | "big4:<Kanzlei>" */
+  /** "pipeline" | "step:<name>" | "source:<id>" | "big4:<Kanzlei>" | "richpage:<slug>" */
   key: string;
   label: string;
   since: string | null;
@@ -141,6 +143,14 @@ export function evaluate(state: HeartbeatState | null, now = Date.now()): Proble
       label: `Kanzlei ${b.firm}`,
       since: b.lastSuccessAt ?? null,
       detail: b.lastError ?? "Kein erfolgreicher Abruf",
+    });
+  }
+  for (const r of state.richFailed ?? []) {
+    problems.push({
+      key: `richpage:${r.slug}`,
+      label: `Detailseite fehlt: ${r.slug}`,
+      since: null,
+      detail: r.error,
     });
   }
   return problems;

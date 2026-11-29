@@ -184,7 +184,22 @@ def collect_state(conn: sqlite3.Connection, steps_data: Optional[dict] = None) -
         "stepsLastOk": steps_data.get("lastOk", {}),
         "sources": sources,
         "big4": big4,
+        "richFailed": rich_failed(),
     }
+
+
+def rich_failed() -> list:
+    """Meldungen ohne Detailseite nach mehreren Versuchen (richpages_auto.py)."""
+    try:
+        with open(os.path.join(DATA_DIR, "rich_state.json"), encoding="utf-8") as f:
+            state = json.load(f)
+        with open(os.path.join(os.path.dirname(os.path.dirname(DATA_DIR)), "web", "lib", "rich.json"),
+                  encoding="utf-8") as f:
+            done = set(json.load(f))
+    except (OSError, ValueError):
+        return []
+    return [{"slug": s, "error": e} for s, e in sorted(state.get("errors", {}).items())
+            if s not in done and state.get("attempts", {}).get(s, 0) >= 2]
 
 
 def _request(method: str, path: str, body: Optional[dict] = None) -> Tuple[Optional[dict], Optional[str]]:

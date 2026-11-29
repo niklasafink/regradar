@@ -32,7 +32,10 @@ CUTOFF = os.environ.get("RICH_CUTOFF", "2026-11-07")
 MAX_PER_RUN = int(os.environ.get("RICH_MAX_PER_RUN", "5"))
 MAX_PER_DAY = int(os.environ.get("RICH_MAX_PER_DAY", "40"))
 TOKEN_BUDGET = 120000
+# Ab so vielen Fehlversuchen wird die Seite gemeldet (Überwachungs-Mail) und nur noch
+# einmal am Tag erneut versucht. Nichts wird dauerhaft übersprungen.
 MAX_ATTEMPTS = 2
+RETRY_HOURS = 24
 
 
 def log(msg):
@@ -65,17 +68,28 @@ def load(path, default):
         return default
 
 
+def due(state, slug, now):
+    if state["attempts"].get(slug, 0) < MAX_ATTEMPTS:
+        return True
+    last = state.get("lastTry", {}).get(slug)
+    return not last or now - dt.datetime.fromisoformat(last) >= dt.timedelta(hours=RETRY_HOURS)
+
+
 def main():
     today = dt.date.today().isoformat()
     rich = load(RICH, {})
     state = load(STATE, {"days": {}, "attempts": {}, "tokens": {}})
+    state.setdefault("tokens", {})
+    errors, last_try = state.setdefault("errors", {}), state.setdefault("lastTry", {})
+    now = dt.datetime.now()
     done_today = state["days"].get(today, 0)
     if done_today >= MAX_PER_DAY:
         log(f"Tageslimit {MAX_PER_DAY} erreicht, nichts zu tun")
         return 0
     try:
         todo = [s for s in dict.fromkeys(deadline_slugs() + sitemap_slugs())
-                if s not in rich and state["attempts"].get(s, 0) < MAX_ATTEMPTS]
+                if s not in rich and due(state, s, now)]
+        todo.sort(key=lambda s: state["attempts"].get(s, 0) >= MAX_ATTEMPTS)  # neue zuerst
     except Exception as e:  # noqa: BLE001
         log(f"Sitemap nicht abrufbar: {e}")
         return 1
@@ -87,21 +101,25 @@ def main():
     added = 0
     for slug in todo:
         state["attempts"][slug] = state["attempts"].get(slug, 0) + 1
+        last_try[slug] = now.isoformat(timespec="seconds")
         try:
             wd = os.path.join(work, slug[:60])
             os.makedirs(wd, exist_ok=True)
             page = rp.extract_page(slug)
             if "fedlex.admin.ch" in (page["orig"] or ""):
-                # Kein abrufbarer Text: Eine Analyse wäre geraten.
-                state["attempts"][slug] = MAX_ATTEMPTS
+                # Kein abrufbarer Text: Eine Analyse wäre geraten. Wird gemeldet.
+                state["attempts"][slug] = max(state["attempts"][slug], MAX_ATTEMPTS)
+                errors[slug] = "Quelle fedlex.admin.ch liefert keinen abrufbaren Text"
                 continue
             source, note = rp.fetch_source(page["orig"], wd)
             data, usage = rp.run_model(page, source, note)
             dropped = rp.check(data, page, source)
         except Exception as e:  # noqa: BLE001
             log(f"FEHLER {slug}: {e}")
+            errors[slug] = str(e)[:300]
             continue
         state["tokens"][slug] = usage["total"]
+        errors.pop(slug, None)
         flag = "" if usage["total"] <= TOKEN_BUDGET else f" (über Budget {TOKEN_BUDGET})"
         log(f"ok {slug}: {usage['total']} Tokens{flag}, {len(dropped)} Daten verworfen, Quelle: {note}")
         rich[slug] = {**data, "meta": {"generated": today, "model": rp.MODEL, "source": note,
@@ -112,6 +130,8 @@ def main():
     json.dump(state, open(STATE, "w"), ensure_ascii=False, indent=1)
     if not added:
         return 0
+    # Während der Läufe geschriebene Einträge (richpages_redo, Impact) nicht überschreiben.
+    rich = {**load(RICH, {}), **{s: rich[s] for s in todo if s in rich}}
     # Ein Status je Meldung: der aus IMPACT.md (llm_impact), nicht der der Detailanalyse.
     conn = dbmod.connect()
     try:

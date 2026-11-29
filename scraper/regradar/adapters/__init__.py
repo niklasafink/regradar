@@ -7,6 +7,7 @@ from .amla import AmlaAdapter
 from .eiopa import EiopaAdapter
 from .bmf import BmfAdapter
 from .curia import CuriaAdapter
+from .cjeu import CjeuAdapter
 from .hys import HysAdapter
 from .ebaqna import EbaQnaAdapter
 from .esmalib import EsmaLibAdapter
@@ -30,6 +31,7 @@ ADAPTERS = {
     "eiopa": EiopaAdapter,
     "bmf": BmfAdapter,
     "curia": CuriaAdapter,
+    "cjeu": CjeuAdapter,
     "hys": HysAdapter,
     "ebaqna": EbaQnaAdapter,
     "esmalib": EsmaLibAdapter,
