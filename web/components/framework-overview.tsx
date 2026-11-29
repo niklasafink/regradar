@@ -142,8 +142,16 @@ export function FrameworkOverview({ data, providerSlug }: { data: OverviewData; 
                         <Link href={a.href} className="underline">{tx(lang, a.ti)}</Link>
                       </p>
                       <ul className="mt-1.5 list-disc space-y-1 pl-5">
-                        {[...a.obligations, ...a.steps].map((s) => <li key={s}>{s}</li>)}
+                        {a.obligations.map((s) => <li key={s}>{s}</li>)}
                       </ul>
+                      {a.steps.length > 0 && (
+                        <>
+                          <h3 className="mt-2 font-semibold text-slate-900">{L("Zusätzlich zu tun", "Additional actions")}</h3>
+                          <ul className="mt-1 list-disc space-y-1 pl-5">
+                            {a.steps.map((s) => <li key={s}>{s}</li>)}
+                          </ul>
+                        </>
+                      )}
                     </div>
                   ))}
                   {p.documents.length > 0 && (
