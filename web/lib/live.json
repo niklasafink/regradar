@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T16:05:43Z",
+  "generated_at": "2026-11-29T19:10:24Z",
   "updates": {
     "amla": [
       {
@@ -1892,16 +1892,16 @@
         },
         "src": "bafin.de",
         "ti": {
-          "de": "XBRL-Taxonomie für die Versicherungsaufsichtsberichterstattung (Version 1.2.0)",
-          "en": "XBRL Taxonomy for Insurance Supervisory Reporting (Version 1.2.0)"
+          "de": "Entwurf XBRL-Taxonomie 1.2.0: Kapitalanlagemeldung kleiner Versicherer",
+          "en": "Draft XBRL taxonomy 1.2.0: investment reporting of small insurers"
         },
         "sl": "bafin-va-nb-xbrl-taxonomie-1-2-0-zip",
         "s": {
-          "de": "Die BaFin hat eine neue XBRL-Taxonomie (Version 1.2.0) für die Versicherungsaufsichtsberichterstattung von Erstversicherungsunternehmen veröffentlicht. Diese Taxonomie ist für die Einreichung von Berichten relevant, die auf der Verordnung über die Berichterstattung von Versicherungsunternehmen gegenüber der Bundesanstalt für Finanzdienstleistungsaufsicht (Versicherungsberichterstattungsverordnung – VersBerV) basieren.\n\nDie Aktualisierung der Taxonomie ist für Erstversicherungsunternehmen von Bedeutung, da sie die technische Grundlage für die elektronische Übermittlung ihrer aufsichtsrechtlichen Daten bildet. Eine korrekte Anwendung der Taxonomie ist entscheidend für die Einhaltung der Meldepflichten und die reibungslose Kommunikation mit der Aufsichtsbehörde.\n\nEs ist davon auszugehen, dass die neue Taxonomie ab einem bestimmten Stichtag für die Einreichung der entsprechenden Berichte verbindlich wird. Unternehmen sollten sich frühzeitig mit den Änderungen vertraut machen, um eine fristgerechte und fehlerfreie Datenübermittlung sicherzustellen.",
-          "en": "The BaFin has published a new XBRL taxonomy (version 1.2.0) for the insurance supervisory reporting of primary insurance undertakings. This taxonomy is relevant for submitting reports based on the Regulation on the Reporting of Insurance Undertakings to the Federal Financial Supervisory Authority (Versicherungsberichterstattungsverordnung – VersBerV).\n\nThe update of the taxonomy is important for primary insurance undertakings, as it forms the technical basis for the electronic submission of their supervisory data. Correct application of the taxonomy is crucial for compliance with reporting obligations and smooth communication with the supervisory authority.\n\nIt is expected that the new taxonomy will become mandatory for the submission of the relevant reports from a specific cut-off date. Companies should familiarize themselves with the changes early on to ensure timely and error-free data submission."
+          "de": "Die BaFin hat einen unverbindlichen Entwurf der XBRL-Taxonomie 1.2.0 für das nationale Berichtswesen zur Information und zum Testen veröffentlicht. Er betrifft die Kapitalanlagemeldungen kleiner Versicherungsunternehmen und Pensionskassen, vor allem die Formulare F.660.01, F.670.01 und F.671.01 sowie die neuen Formulare F.690.01 (bisher Anlage „Streuung“) und F.691.01 (bisher Anlage „Fonds“).\n\nFür Stichtage 2026 gilt weiter die Produktivversion 1.1.0. Einen Anwendungsbeginn für 1.2.0 nennt die BaFin nicht. Betroffene Institute können die neuen Felder gegen ihre bisherigen Anlagen abgleichen und die Datenlieferung testen.",
+          "en": "BaFin has published a non-binding draft of XBRL taxonomy 1.2.0 for national insurance reporting, for information and testing. It concerns investment reporting by small insurers and Pensionskassen, mainly forms F.660.01, F.670.01 and F.671.01 plus the new forms F.690.01 (previously the diversification annex) and F.691.01 (previously the funds annex).\n\nVersion 1.1.0 remains the production version for 2026 reporting dates. BaFin has not stated when 1.2.0 will apply. Affected firms can map the new fields to their current annexes and test data delivery."
         },
         "url": "https://www.bafin.de/SharedDocs/Downloads/DE/Anlage/dl_anlage_bafin_va_nb_xbrl_taxonomie_1.2.0.zip.html",
-        "imp": "high"
+        "imp": "low"
       },
       {
         "d": "24.11.2026",
@@ -8449,6 +8449,48 @@
         "imp": "medium"
       },
       {
+        "d": "06.10.2026",
+        "t": {
+          "de": "Gesetz",
+          "en": "Law"
+        },
+        "src": "fedlex.admin.ch",
+        "ti": {
+          "de": "Verordnung der FINMA über die Kreditrisiken (KreV-FINMA, SR 952.033.21): neue Fassung gilt ab 05.10.2026",
+          "en": "Verordnung der FINMA über die Kreditrisiken (KreV-FINMA, SR 952.033.21): new version applies from 05.10.2026"
+        },
+        "sl": "krev-finma-sr-952-033-21-neue-fassung-gilt-ab-5-10-2026",
+        "s": {
+          "de": "Fedlex hat eine neue konsolidierte Fassung veröffentlicht: Verordnung der FINMA über die Kreditrisiken (KreV-FINMA, SR 952.033.21). Sie gilt ab 05.10.2026. Welche Bestimmungen sich ändern, zeigt der Vergleich im Original; prüfen Sie ihn gegen Ihre internen Vorgaben.",
+          "en": "Fedlex has published a new consolidated version: Verordnung der FINMA über die Kreditrisiken (KreV-FINMA, SR 952.033.21). It applies from 05.10.2026. Check the original for the amended provisions and compare them with your internal rules."
+        },
+        "url": "https://www.fedlex.admin.ch/eli/cc/2024/141/de?version=20261005",
+        "imp": "medium",
+        "eff": "05.10.2026",
+        "refnum": "SR 952.033.21"
+      },
+      {
+        "d": "15.07.2026",
+        "t": {
+          "de": "Gesetz",
+          "en": "Law"
+        },
+        "src": "fedlex.admin.ch",
+        "ti": {
+          "de": "Verordnung der FINMA über die Liquidität (LiqV-FINMA, SR 952.061): neue Fassung gilt ab 01.01.2027",
+          "en": "Verordnung der FINMA über die Liquidität (LiqV-FINMA, SR 952.061): new version applies from 01.01.2027"
+        },
+        "sl": "liqv-finma-sr-952-061-neue-fassung-gilt-ab-1-1-2027",
+        "s": {
+          "de": "Fedlex hat eine neue konsolidierte Fassung veröffentlicht: Verordnung der FINMA über die Liquidität (LiqV-FINMA, SR 952.061). Sie gilt ab 01.01.2027. Welche Bestimmungen sich ändern, zeigt der Vergleich im Original; prüfen Sie ihn gegen Ihre internen Vorgaben.",
+          "en": "Fedlex has published a new consolidated version: Verordnung der FINMA über die Liquidität (LiqV-FINMA, SR 952.061). It applies from 01.01.2027. Check the original for the amended provisions and compare them with your internal rules."
+        },
+        "url": "https://www.fedlex.admin.ch/eli/cc/2026/383/de?version=20270101",
+        "imp": "high",
+        "eff": "01.01.2027",
+        "refnum": "SR 952.061"
+      },
+      {
         "d": "18.06.2026",
         "t": {
           "de": "Gesetz",
@@ -8468,6 +8510,27 @@
         "imp": "medium",
         "eff": "01.10.2026",
         "refnum": "SR 952.0"
+      },
+      {
+        "d": "05.06.2026",
+        "t": {
+          "de": "Gesetz",
+          "en": "Law"
+        },
+        "src": "fedlex.admin.ch",
+        "ti": {
+          "de": "Verordnung der FINMA über die Risikoverteilung (RVV-FINMA, SR 952.034.1): neue Fassung gilt ab 01.01.2027",
+          "en": "Verordnung der FINMA über die Risikoverteilung (RVV-FINMA, SR 952.034.1): new version applies from 01.01.2027"
+        },
+        "sl": "rvv-finma-sr-952-034-1-neue-fassung-gilt-ab-1-1-2027",
+        "s": {
+          "de": "Fedlex hat eine neue konsolidierte Fassung veröffentlicht: Verordnung der FINMA über die Risikoverteilung (RVV-FINMA, SR 952.034.1). Sie gilt ab 01.01.2027. Welche Bestimmungen sich ändern, zeigt der Vergleich im Original; prüfen Sie ihn gegen Ihre internen Vorgaben.",
+          "en": "Fedlex has published a new consolidated version: Verordnung der FINMA über die Risikoverteilung (RVV-FINMA, SR 952.034.1). It applies from 01.01.2027. Check the original for the amended provisions and compare them with your internal rules."
+        },
+        "url": "https://www.fedlex.admin.ch/eli/cc/2026/247/de?version=20270101",
+        "imp": "high",
+        "eff": "01.01.2027",
+        "refnum": "SR 952.034.1"
       },
       {
         "d": "15.05.2026",
