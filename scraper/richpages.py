@@ -10,6 +10,7 @@ Ergebnis: OUTDIR/work/<slug>/result.json; Übernahme nach web/lib/rich.json (Fel
 """
 import concurrent.futures as cf
 import datetime as dt
+import difflib
 import html
 import json
 import os
@@ -293,10 +294,77 @@ def _extra_blocks(url, workdir):
     return out
 
 
+FEDLEX_PAGE = re.compile(r"fedlex\.admin\.ch/eli/cc/(.+?)/(\d{8})/de")
+
+
+def fedlex_lines(raw):
+    """Fedlex-HTML in Zeilen, ohne Fußnoten (dort steht nur die Änderungshistorie)."""
+    t = re.sub(r"(?s)<(script|style).*?</\1>", "", raw)
+    t = re.sub(r'(?s)<div class="footnotes">.*?</div>', "", t)
+    t = re.sub(r"(?s)<sup>.*?</sup>", "", t)  # Fußnotenzeichen verschieben sich je Fassung
+    t = re.sub(r"<(/h\d|/p|/tr|br\s*/?)>", "\n", t)
+    t = html.unescape(re.sub(r"<[^>]+>", " ", t))
+    return [s for s in (re.sub(r"\s+", " ", x).strip() for x in t.split("\n")) if s]
+
+
+def fedlex_changes(old, new):
+    """Geänderte Stellen zweier Fassungen als Vorher/Nachher, je mit dem letzten Artikel davor."""
+    out = []
+    for tag, i1, i2, j1, j2 in difflib.SequenceMatcher(a=old, b=new, autojunk=False).get_opcodes():
+        if tag == "equal":
+            continue
+        art = next((x for x in reversed(new[:j1 + 1]) if re.match(r"(Art\.|Anhang) ?\d", x)), "Titel/Einleitung")
+        out.append("Stelle: {}\nvorher: {}\nnachher: {}".format(
+            art[:120], " ".join(old[i1:i2]) or "(neu eingefügt)", " ".join(new[j1:j2]) or "(aufgehoben)"))
+    return "\n\n".join(out)
+
+
+def fedlex_source(url, workdir):
+    """fedlex.admin.ch ist eine JavaScript-Oberfläche. Den Wortlaut jeder Fassung gibt es
+    über SPARQL und Filestore; Quelle ist der Vergleich mit der vorherigen Fassung."""
+    from urllib.parse import urlencode
+    m = FEDLEX_PAGE.search(url)
+    if not m:
+        return "", "Fedlex-Adresse ohne Fassungsdatum"
+    act, cons = m.groups()
+    date = "{}-{}-{}".format(cons[:4], cons[4:6], cons[6:])
+    query = """PREFIX jolux: <http://data.legilux.public.lu/resource/ontology/jolux#>
+SELECT ?app ?file WHERE {{ ?c jolux:isMemberOf <https://fedlex.data.admin.ch/eli/cc/{}> ; jolux:dateApplicability ?app ;
+ jolux:isRealizedBy ?e . ?e jolux:language <http://publications.europa.eu/resource/authority/language/DEU> ;
+ jolux:isEmbodiedBy ?m . ?m jolux:isExemplifiedBy ?file .
+ FILTER(CONTAINS(STR(?file),"html")) }} ORDER BY DESC(?app) LIMIT 200""".format(act)
+    f = os.path.join(workdir, "fedlex.json")
+    code = get("https://fedlex.data.admin.ch/sparqlendpoint?" + urlencode({"query": query, "format": "application/sparql-results+json"}), f)
+    if code != "200":
+        return "", "Fedlex-SPARQL HTTP {}".format(code)
+    files = {}
+    for b in json.load(open(f))["results"]["bindings"]:
+        if b["app"]["value"] <= date:  # Datumsfilter in SPARQL verschluckt den Stichtag selbst
+            files.setdefault(b["app"]["value"], b["file"]["value"])
+    if date not in files or len(files) < 2:
+        return "", "Fedlex: Fassung oder Vorfassung nicht als HTML verfügbar"
+    texts = []
+    for i, d in enumerate([date, sorted(files, reverse=True)[1]]):
+        p = os.path.join(workdir, "fedlex{}.html".format(i))
+        if get(files[d], p) != "200":
+            return "", "Fedlex-Wortlaut nicht abrufbar"
+        texts.append((d, fedlex_lines(open(p, encoding="utf-8", errors="ignore").read())))
+    (new_d, new), (old_d, old) = texts
+    diff = fedlex_changes(old, new)
+    if not diff:
+        return "", "Fedlex: kein Textunterschied zur Vorfassung"
+    de = lambda d: ".".join(reversed(d.split("-")))
+    txt = "[Q1] Geänderte Stellen: Fassung ab {} gegenüber Fassung ab {} | {}\n{}\n\n[Q2] Anfang der Fassung ab {} (Titel und Geltungsbereich) | {}\n{}".format(
+        de(new_d), de(old_d), url, diff[:DOC_CHARS], de(new_d), url, "\n".join(new)[:6000])
+    return txt, "Fedlex-Fassungsvergleich, {} Zeichen Änderungen, gekürzt auf {}".format(len(diff), len(txt))
+
+
 def fetch_source(url, workdir):
     """Quelltext mit nummerierten Blöcken: '[Qn] Bezeichnung | URL' leitet jeden Beleg ein."""
     if not url:
         return "", "keine Quelle"
+    if "fedlex.admin.ch" in url:
+        return fedlex_source(url, workdir)
     try:
         sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
         from regradar.fulltext import eurlex_text_url

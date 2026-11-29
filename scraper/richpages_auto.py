@@ -106,12 +106,10 @@ def main():
             wd = os.path.join(work, slug[:60])
             os.makedirs(wd, exist_ok=True)
             page = rp.extract_page(slug)
-            if "fedlex.admin.ch" in (page["orig"] or ""):
-                # Kein abrufbarer Text: Eine Analyse wäre geraten. Wird gemeldet.
-                state["attempts"][slug] = max(state["attempts"][slug], MAX_ATTEMPTS)
-                errors[slug] = "Quelle fedlex.admin.ch liefert keinen abrufbaren Text"
-                continue
             source, note = rp.fetch_source(page["orig"], wd)
+            if not source and "fedlex.admin.ch" in (page["orig"] or ""):
+                # Ohne Wortlaut wäre die Analyse geraten. Wird gemeldet.
+                raise RuntimeError(note)
             data, usage = rp.run_model(page, source, note)
             dropped = rp.check(data, page, source)
         except Exception as e:  # noqa: BLE001

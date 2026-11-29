@@ -4,7 +4,7 @@
 Discovery je Quelle:
   - PwC-Blogs            WordPress-RSS (blogs.pwc.de/…/feed/)
   - PwC Legal            serverseitiges HTML-Listing (article-teaser-Blöcke)
-  - KPMG Klardenker      serverseitiges HTML-Listing (regulatory-update-item)
+  - KPMG                 Sitemap kpmg.com/de/de, Beiträge „regulatory-update-…“
   - Deloitte Legal       Sitemap (sitemap_dl_de.xml) + og:title/description
                          der neuen Artikelseiten (Fetch-Budget pro Lauf)
   - Wald vor lauter Normen  WordPress-RSS
@@ -44,7 +44,14 @@ PWC_BLOG_FEEDS = [
 ]
 WVLN_FEED = "https://www.waldvorlauternormen.com/feed/"
 PWC_LEGAL_LIST = "https://legal.pwc.de/de/news/fachbeitraege"
-KPMG_LIST = "https://klardenker.kpmg.de/financialservices-hub/regulatory-update/"
+# Der Financial-Services-Hub auf klardenker.kpmg.de ist seit November 2026
+# abgeschaltet (alle Adressen leiten auf eine allgemeine Blog-Seite). Die
+# Beiträge liegen auf kpmg.com in wechselnden Themenordnern, deshalb läuft der
+# Abruf über die Sitemap und den Namensanfang statt über eine Listenseite.
+KPMG_SITEMAP = "https://kpmg.com/de/de/sitemap.xml"
+KPMG_ARTICLE = re.compile(r"<loc>(https://kpmg\.com/de/de/themen/[^<]*/regulatory-update-[^<]+\.html)</loc>")
+KPMG_DEAD = "klardenker.kpmg.de/financialservices-hub/"
+KPMG_FETCH_BUDGET = 100
 
 MATCH_MODEL_ENV = "OPENROUTER_MODEL"
 MATCH_BATCH_MAX = 20         # Artikel pro LLM-Anfrage
@@ -252,27 +259,51 @@ def _scrape_pwc_legal(conn) -> int:
     return new
 
 
+def _title_key(title: str) -> str:
+    return re.sub(r"[^a-z0-9äöüß]", "", (title or "").lower().replace("regulatory update", ""))
+
+
 def _scrape_kpmg(conn) -> int:
-    html, err = _fetch(KPMG_LIST)
-    if not html:
-        _note_status(conn, "KPMG", [err or KPMG_LIST])
+    xml, err = _fetch(KPMG_SITEMAP)
+    if not xml:
+        _note_status(conn, "KPMG", [err or KPMG_SITEMAP])
         return 0
-    new = 0
-    seen = 0
-    for m in re.finditer(
-            r'<div class="regulatory-update-item">\s*<a href="([^"]+)">\s*<h3\b[^>]*>(.*?)</h3>\s*</a>\s*'
-            r'<div class="post-meta">\s*(\d{2}\.\d{2}\.\d{4})', html, re.S):
-        url, h3, date_de = m.groups()
-        seen += 1
+    urls = KPMG_ARTICLE.findall(xml)
+    if not urls:
+        _note_status(conn, "KPMG", ["Sitemap geladen, aber kein Artikel erkannt (Struktur geändert?): " + KPMG_SITEMAP])
+        return 0
+    # Alte, tote Adressen: Treffer mit gleichem Titel ziehen auf die neue um.
+    dead = {_title_key(r[1]): r[0] for r in conn.execute(
+        "SELECT article_id, title FROM big4_articles WHERE firm='KPMG' AND url LIKE ?",
+        ("%" + KPMG_DEAD + "%",))}
+    todo = [u for u in dict.fromkeys(urls)
+            if not conn.execute("SELECT 1 FROM big4_articles WHERE url=?", (u,)).fetchone()]
+    new = parsed = 0
+    for url in todo[:KPMG_FETCH_BUDGET]:
+        page = _get(url)
+        if not page:
+            continue
+        tm = re.search(r'<meta property="og:title" content="([^"]*)"', page)
+        # Redaktionsdatum aus dem Seitenkopf. „datePublished“ ist bei
+        # umgezogenen Beiträgen das Umzugsdatum und damit unbrauchbar.
+        dm = re.search(r'id="heroCsiMonth"[^>]*>\s*(\d{2})-(\d{2})-(\d{4})', page)
+        if not tm or not dm:
+            continue
+        parsed += 1
         import html as html_mod
-        # Regulator-Flag-Div aus der Überschrift entfernen, Rest ist der Titel.
-        h3 = re.sub(r"<div[^>]*>.*?</div>", " ", h3, flags=re.S)
-        title = html_mod.unescape(" ".join(re.sub(r"<[^>]+>", " ", h3).split()))
-        d, mo, y = date_de.split(".")
-        if _upsert(conn, "KPMG", url.split("?")[0], title, None, "{}-{}-{}".format(y, mo, d)):
+        title = html_mod.unescape(tm.group(1))
+        old = dead.pop(_title_key(title), None)
+        if old is not None:
+            conn.execute("UPDATE big4_articles SET url=? WHERE article_id=?", (url, old))
+            conn.commit()   # nicht über die folgenden Abrufe hinweg sperren
+            continue
+        sm = re.search(r'<meta property="og:description" content="([^"]*)"', page)
+        if _upsert(conn, "KPMG", url, title, html_mod.unescape(sm.group(1)) if sm else None,
+                   "{}-{}-{}".format(dm.group(3), dm.group(2), dm.group(1))):
             new += 1
-    conn.commit()
-    _note_status(conn, "KPMG", [] if seen else ["Seite geladen, aber kein Artikel erkannt (Layout geändert?): " + KPMG_LIST])
+        conn.commit()
+    _note_status(conn, "KPMG", ["Artikelseiten geladen, aber Titel oder Datum nicht erkannt (Layout geändert?): " + todo[0]]
+                 if todo and not parsed else [])
     return new
 
 
@@ -345,7 +376,7 @@ def scrape(conn: sqlite3.Connection) -> dict:
     stats["pwc_blogs"] = _scrape_rss(conn, "PwC", PWC_BLOG_FEEDS)
     print("→ PwC Legal …", flush=True)
     stats["pwc_legal"] = _scrape_pwc_legal(conn)
-    print("→ KPMG Klardenker …", flush=True)
+    print("→ KPMG …", flush=True)
     stats["kpmg"] = _scrape_kpmg(conn)
     print("→ Deloitte Legal …", flush=True)
     stats["deloitte"] = _scrape_deloitte(conn)
@@ -435,8 +466,8 @@ def related_articles(conn: sqlite3.Connection, document_id: int, framework: str,
         "SELECT article_id, firm, url, title, teaser, published "
         "FROM big4_articles WHERE framework=? "
         "AND article_id NOT IN (SELECT item_id FROM dedup_suppressed WHERE kind='big4') "
-        "ORDER BY published DESC",
-        (framework,)).fetchall()
+        "AND url NOT LIKE ? ORDER BY published DESC",
+        (framework, "%" + KPMG_DEAD + "%")).fetchall()
     candidates = [a for a in candidates if _within_window(a["published"], doc_date)]
     if not candidates:
         return []

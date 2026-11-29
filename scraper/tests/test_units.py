@@ -670,6 +670,12 @@ class DoraKwgExtension(unittest.TestCase):
 
 
 class NoticeDatesAndValidity(unittest.TestCase):
+    def test_fedlex_changes_show_old_and_new_text(self):
+        from richpages import fedlex_changes, fedlex_lines
+        old = fedlex_lines("<p>Art. 1 Zweck</p><p>Frist<sup>1</sup> 30 Tage</p>")
+        new = fedlex_lines('<p>Art. 1 Zweck</p><p>Frist<sup>7</sup> 60 Tage</p><div class="footnotes">AS 2026</div>')
+        self.assertEqual(fedlex_changes(old, new), "Stelle: Art. 1 Zweck\nvorher: Frist 30 Tage\nnachher: Frist 60 Tage")
+
     def test_future_source_date_becomes_notice_date(self):
         from regradar.webexport import notice_date
         self.assertEqual(notice_date("2027-09-26", "2026-11-28T00:00:00Z"), "2026-11-28")
@@ -1181,6 +1187,22 @@ class Big4Status(unittest.TestCase):
         row = conn.execute("SELECT * FROM big4_status WHERE firm='KPMG'").fetchone()
         self.assertIsNone(row["last_success_at"])
         self.assertIn("kein Artikel erkannt", row["last_error"])
+
+    def test_kpmg_sitemap_uses_editorial_date_and_moves_old_links(self):
+        from unittest import mock
+        from regradar import big4
+        conn = self._conn()
+        base = "https://kpmg.com/de/de/themen/finance-und-risk/regulatory-update-"
+        big4._upsert(conn, "KPMG", "https://" + big4.KPMG_DEAD + "regulatory-update/alt/", "Alter Beitrag", None, "2026-07-07")
+        pages = {big4.KPMG_SITEMAP: "<loc>{0}alt.html</loc><loc>{0}neu.html</loc><loc>https://kpmg.com/de/de/themen/x/anderes.html</loc>".format(base)}
+        for slug, title in (("alt", "Alter Beitrag"), ("neu", "Neuer Beitrag")):
+            pages[base + slug + ".html"] = ('<meta property="og:title" content="%s"/>"datePublished" : "2026-11-23"'
+                                            '<span id="heroCsiMonth">18-08-2025</span>' % title)
+        with mock.patch.object(big4, "_fetch", side_effect=lambda u: (pages[u], None)):
+            self.assertEqual(big4._scrape_kpmg(conn), 1)
+        rows = {r["url"]: r["published"] for r in conn.execute("SELECT url, published FROM big4_articles")}
+        self.assertEqual(rows, {base + "alt.html": "2026-07-07", base + "neu.html": "2025-08-18"})
+        self.assertIsNone(conn.execute("SELECT last_error FROM big4_status").fetchone()[0])
 
 
 class GapReportRelevance(unittest.TestCase):
