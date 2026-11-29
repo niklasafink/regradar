@@ -470,6 +470,462 @@
    "tokens": 9163
   }
  },
+ "aifmd2-2024-03-26-aifmd-ii-richtlinie-eu-2024-927-gilt-seit-16-04-2026": {
+  "h1": "AIFMD II: Neue Regeln für AIFM und OGAW (Richtlinie (EU) 2024/927)",
+  "seo_title": "AIFMD II: Richtlinie (EU) 2024/927 im Überblick",
+  "meta_description": "AIFMD II: Umsetzungsfrist 16.04.2026. Neue Regeln zu Delegation, mindestens zwei LMT, Kreditfonds, Meldewesen und Verwahrstellen für AIFM und OGAW.",
+  "lead": "Die Richtlinie (EU) 2024/927 ändert die AIFM-Richtlinie 2011/61/EU und die OGAW-Richtlinie 2009/65/EG für Fondsverwalter und Verwahrstellen. Die Mitgliedstaaten mussten sie bis zum 16.04.2026 umsetzen.",
+  "aka": [
+   "AIFMD II",
+   "AIFMD 2",
+   "Richtlinie (EU) 2024/927",
+   "AIFM-Änderungsrichtlinie",
+   "AIFMD Review"
+  ],
+  "summary": "AIFM, die eine Zulassung beantragen, müssen Geschäftsleitung, Zeiteinsatz, Ressourcen und Übertragungen detailliert offenlegen. Mindestens zwei in der Union ansässige Vollzeitkräfte sollen die Geschäfte führen, und die Übertragungsregeln erfassen auch Nebendienstleistungen[1].\n\nVerwalter offener AIF und OGAW sollen mindestens zwei Liquiditätsmanagement-Instrumente (LMT) aus der harmonisierten Liste in den Fondsdokumenten verankern. Für Geldmarktfonds kann eines genügen. Eine Aussetzung von Zeichnungen und Rücknahmen ist der Aufsicht unverzüglich mitzuteilen[1].\n\nFür die Kreditvergabe durch AIF entsteht ein gemeinsamer Rahmen mit Kreditprozessen, Risikostreuung, Hebelgrenzen, Kreditverboten für nahestehende Personen und Risikoselbstbehalt. Reine Strategien zur Kreditvergabe mit anschließendem Verkauf sind unzulässig, und kreditvergebende AIF sollen grundsätzlich geschlossen sein[1].\n\nDie aufsichtliche Berichterstattung wird erweitert, unter anderem um Angaben zu Übertragungen. OGAW werden zur aufsichtlichen Berichterstattung verpflichtet, und technische Standards sollen Inhalt und Format vereinheitlichen[1].\n\nZentralverwahrer werden bei Verwahrdienstleistungen in die Verwahrkette einbezogen, und unter engen Bedingungen kann eine Verwahrstelle aus einem anderen Mitgliedstaat zugelassen werden. Anleger sollen mehr Informationen zu Kosten, LMT und Kreditportfolios erhalten[1].\n\nDie Umsetzungsfrist endete am 16.04.2026, die Vorgaben zu Art. 20a OGAW-Richtlinie gelten ab dem 16.04.2027. Den Geltungsbeginn der neuen Meldepflichten, auch für AIFM, sollten Institute vor der Projektplanung an der Schlussvorschrift der Richtlinie abgleichen.",
+  "overview": [
+   "Berichtigt oder ergänzt werden keine Einzelfehler. Es handelt sich um die Richtlinie (EU) 2024/927 des Europäischen Parlaments und des Rates vom 13.03.2024 zur Änderung der Richtlinien 2011/61/EU und 2009/65/EG im Hinblick auf Übertragungsvereinbarungen, Liquiditätsrisikomanagement, die aufsichtliche Berichterstattung, die Erbringung von Verwahr- und Hinterlegungsdienstleistungen und die Kreditvergabe durch alternative Investmentfonds. Sie wurde am 26.03.2024 im Amtsblatt veröffentlicht. Anlass ist die Überprüfung der AIFM-Richtlinie durch die Kommission. Danach sind die Ziele Marktintegration, Anlegerschutz und Finanzstabilität größtenteils erreicht, in mehreren Feldern besteht aber Änderungsbedarf. Der EU-Markt für AIF erreichte Ende 2022 einen Nettoinventarwert von 6,8 Billionen EUR, davon rund 86 % bei professionellen Anlegern[1].",
+   "Die Darstellung beruht auf einem gekürzten Quelltext. Er enthält die Erwägungsgründe (ErwG) vollständig, vom verfügenden Teil aber nur Art. 1 Nr. 1 bis 3 bis in die Mitte von Art. 7 Abs. 2 AIFM-Richtlinie[1]. Aussagen aus Erwägungsgründen sind unten als ErwG gekennzeichnet. Sie erklären Zweck und Inhalt der Regeln. Für die verbindlichen Tatbestände, Schwellen und Ausnahmen brauchen Institute den Normtext und das nationale Umsetzungsrecht."
+  ],
+  "facts": [
+   {
+    "label": "Rechtsakt",
+    "value": "Richtlinie (EU) 2024/927 vom 13.03.2024"
+   },
+   {
+    "label": "Veröffentlichung",
+    "value": "Amtsblatt der EU, Reihe L, 26.03.2024"
+   },
+   {
+    "label": "Geändert",
+    "value": "Richtlinien 2011/61/EU (AIFMD) und 2009/65/EG (OGAW)"
+   },
+   {
+    "label": "Umsetzungsfrist",
+    "value": "16.04.2026"
+   },
+   {
+    "label": "Späterer Stichtag",
+    "value": "16.04.2027: OGAW-Vorgaben zu Art. 20a; ESMA-Entwürfe für RTS/ITS zur Annex-IV-Meldung"
+   },
+   {
+    "label": "LMT-Mindestzahl",
+    "value": "Zwei Instrumente; bei Geldmarktfonds kann eines genügen"
+   }
+  ],
+  "audience": [
+   {
+    "name": "AIFM",
+    "note": "Zulassung, Delegation, LMT, Kredite, Meldung",
+    "detail": "Verwalter von AIF sind Hauptadressaten. Die LMT-Pflicht trifft offene AIF, die Kreditregeln treffen AIFM, deren AIF Kredite vergeben.",
+    "status": "betroffen"
+   },
+   {
+    "name": "OGAW-Verwalter",
+    "note": "Delegation, LMT, Meldung, Substanz",
+    "detail": "OGAW-Verwaltungsgesellschaften und Investmentgesellschaften erhalten weitgehend angeglichene Regeln. Die Kreditfondsregeln gelten für AIF.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Verwahrstellen",
+    "note": "Zentralverwahrer und grenzüberschreitend",
+    "detail": "Betroffen durch die Einbindung von Zentralverwahrern, erweiterte Behördenkooperation, Drittstaatenanforderungen und das Verbot, Kredite vom AIF zu erhalten.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Zentralverwahrer",
+    "note": "Teil der Verwahrkette",
+    "detail": "Erbringen sie Verwahrdienstleistungen für AIF oder OGAW, werden sie in die Verwahrkette einbezogen. Eine Ex-ante-Prüfung durch die Verwahrstelle soll entfallen.",
+    "status": "teilweise"
+   },
+   {
+    "name": "Fondsvertrieb",
+    "note": "Abgrenzung zur Übertragung",
+    "detail": "Vertrieb im Namen des Verwalters gilt als Übertragung. Vertrieb im eigenen Namen nach MiFID II oder über Versicherungsanlageprodukte nach IDD fällt nicht darunter.",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Art. 1 Nr. 1 (Art. 4 Abs. 1 AIFMD)",
+    "title": "Neue Definitionen zu Kreditvergabe und Kreditfonds",
+    "text": "Kreditvergabe ist die Kreditgewährung direkt durch den AIF als ursprünglichen Kreditgeber oder indirekt über Dritte oder Zweckgesellschaften, wenn AIFM oder AIF vor Erlangung des Kreditrisikos an Strukturierung oder Merkmalen mitwirken. Kreditvergebend ist ein AIF, dessen Strategie hauptsächlich in der Kreditvergabe besteht oder dessen vergebene Kredite nominal mindestens 50 % des Nettoinventarwerts ausmachen. Ein Gesellschafterdarlehen setzt eine direkte oder indirekte Beteiligung von mindestens 5 % an Kapital oder Stimmrechten voraus. Es darf nicht unabhängig von diesen Kapitalinstrumenten an Dritte verkauft werden. Neu definiert sind auch Kapital des AIF, hebelfinanzierter AIF und Zentralverwahrer. Institute müssen jeden AIF danach einordnen[1]."
+   },
+   {
+    "ref": "Art. 4 Abs. 1 Buchst. ag AIFMD",
+    "title": "Professioneller Anleger mit Verweis auf MiFID II",
+    "text": "Nachher: Professioneller Anleger ist jeder Anleger, der nach Anh. II der Richtlinie 2014/65/EU als professioneller Kunde angesehen wird oder auf Antrag so behandelt werden kann. Der bisherige Wortlaut steht nicht im Quelltext. Ob die Änderung materiell oder redaktionell ist, lässt sich daraus nicht ableiten. Die Einstufung wirkt unter anderem auf die Sachauskehr, die nur gegenüber professionellen Anlegern aktiviert werden soll (ErwG 31). Institute sollten ihre Anlegerklassifizierung gegen die Fassung abgleichen[1]."
+   },
+   {
+    "ref": "Art. 6 Abs. 4 und 5 AIFMD",
+    "title": "Erweiterter Katalog erlaubter Tätigkeiten",
+    "text": "Neu in Abs. 4 Buchst. b Ziff. iv: jede Funktion oder Tätigkeit, die der AIFM bereits für verwaltete AIF oder für Dienstleistungen nach Abs. 4 ausübt, darf er für Dritte erbringen, wenn potenzielle Interessenkonflikte angemessen ausgeräumt werden. Laut ErwG 6 zählen dazu etwa Personal- und IT-Dienste sowie IT für Portfolio- und Risikomanagement. Neu sind in Abs. 4 zudem Buchst. c (Verwaltung von Referenzwerten nach Verordnung (EU) 2016/1011) und Buchst. d (Kreditdienstleistungen nach Richtlinie (EU) 2021/2167), jeweils unter diesen Regelwerken (ErwG 4). In Abs. 5 wird Buchst. b gestrichen und Buchst. e angefügt: Verwaltung von Referenzwerten, die in den eigenen AIF verwendet werden. Einleitung und gestrichener Text von Abs. 5 fehlen im Auszug[1]."
+   },
+   {
+    "ref": "Art. 6 Abs. 6 AIFMD",
+    "title": "MiFID-II-Pflichten für bestimmte Dienstleistungen",
+    "text": "Neue Fassung: Erbringt ein AIFM Dienstleistungen nach Abs. 4 Buchst. a und b zu Instrumenten aus Anh. I Abschnitt C MiFID II, gelten Art. 15, Art. 16 mit Ausnahme von Abs. 5 UAbs. 1 sowie Art. 23, 24 und 25 der Richtlinie 2014/65/EU. Für Vermögenswerte, die keine Finanzinstrumente sind, gelten nach ErwG 7 die Anforderungen der AIFM-Richtlinie. Der frühere Wortlaut steht nicht im Auszug. Institute müssen je Dienstleistung und Instrument festlegen, welches Pflichtenprogramm greift, und die genannten MiFID-Artikel ihren Kontrollen zuordnen[1]."
+   },
+   {
+    "ref": "Art. 7 Abs. 2 AIFMD; ErwG 8",
+    "title": "Erweiterte Angaben im Zulassungsantrag und Substanz",
+    "text": "Anzugeben sind für die tatsächlichen Geschäftsleiter Funktion, Titel, Position, interne und externe Berichtslinien und Zuständigkeiten, Zeitaufwand je Aufgabe und unterstützende Ressourcen, ferner Name und Kennung des AIFM. Hinzu kommen qualifizierte Beteiligungen samt Höhe, ein Geschäftsplan mit Organisation, Ressourcen und Erfüllung der Pflichten, auch nach Art. 3 Abs. 1, Art. 6 Abs. 1 Buchst. a und Art. 13 SFDR, die Vergütungspolitik und Angaben zu (Weiter-)Übertragungen. Nach ErwG 8 sollen mindestens zwei natürliche Personen mit Aufenthalt in der Union die Geschäfte führen: auf Vollzeitbasis beim AIFM beschäftigt oder geschäftsführende bzw. Leitungsorganmitglieder. Je nach Größe und Komplexität kann mehr nötig sein[1]."
+   },
+   {
+    "ref": "ErwG 10 bis 12, 37, 39, 48 bis 51",
+    "title": "Übertragung: Reporting, Reichweite und Vertrieb",
+    "text": "Verwalter sollen je AIF bzw. OGAW melden: Beauftragte, übertragene Tätigkeiten mit Beschreibung, Betrag und Prozentanteil der Vermögenswerte bei übertragenem Portfoliomanagement, Überwachung und Kontrolle, Weiterübertragungen sowie Beginn und Ende. Erfasst sind Übertragungen von Portfolio- oder Risikomanagement. Die Anteilswerte allein belegen nicht, ob Substanz oder Kontrolle angemessen sind. Die Übertragungsregeln gelten für alle Anhangfunktionen und Nebendienstleistungen. OGAW-Verwalter sollen Übertragungen mit objektiven Gründen rechtfertigen. Für OGAW sollen delegierte Rechtsakte Übertragungsbedingungen und Briefkastenfirma regeln. Vertrieb im Namen des Verwalters ist Übertragung, Vertrieb im eigenen Namen nach MiFID II oder IDD nicht[1]."
+   },
+   {
+    "ref": "ErwG 29 bis 33 und 52 bis 56",
+    "title": "Liquiditätsmanagement-Instrumente",
+    "text": "AIFM offener AIF und OGAW sollen mindestens zwei Instrumente aus Anh. V Nr. 2 bis 8 AIFMD bzw. Anh. IIa Nr. 2 bis 8 OGAW-Richtlinie wählen und in Vertragsbedingungen oder Satzung aufnehmen. Geldmarktfonds nach Verordnung (EU) 2017/1131 können sich auf eines beschränken. Die Auswahl muss zu Strategie, Liquiditätsprofil und Rücknahmepolitik passen. Aussetzung und Abspaltung illiquider Anlagen bleiben unter außergewöhnlichen Umständen möglich, wenn das Anlegerinteresse dies rechtfertigt. Aussetzungen sind unverzüglich zu melden, Side Pockets angemessene Zeit vor Aktivierung oder Deaktivierung. Andere LMT sind zu melden, wenn ihr Einsatz vom normalen Geschäftsverlauf laut Fondsdokumenten abweicht. Sachauskehr nur für Aufträge professioneller Anleger[1]."
+   },
+   {
+    "ref": "ErwG 13 bis 18, 21, 22",
+    "title": "Kreditfonds: Prozesse, Grenzen, Struktur",
+    "text": "Alle AIFM mit kreditvergebenden Aktivitäten ihrer AIF brauchen wirksame, proportionale und regelmäßig überprüfte Verfahren zur Kreditgewährung, auch wenn der AIF die 50-%-Definition nicht erfüllt. Kreditrisikobewertung und Portfolioüberwachung erfassen auch über Dritte erlangte Risiken. Für kreditvergebende AIF sind Risikostreuung, Grenzen bei Finanzinstituten als Kreditnehmer und Hebelobergergrenzen für offene und geschlossene AIF nach Commitment-Methode vorgesehen, unabhängig vom Anlegerkreis. Die Aufsicht darf strengere Grenzen setzen. Offene Struktur ist nur zulässig, wenn Anforderungen erfüllt sind, etwa ein Liquiditätsmanagement, das Inkongruenzen minimiert. ESMA soll RTS-Kriterien erarbeiten. Die Zahlenwerte der Grenzen enthält der Auszug nicht[1]."
+   },
+   {
+    "ref": "ErwG 19, 20, 23",
+    "title": "Kreditverbote, Selbstbehalt und Übergang",
+    "text": "Keine Kredite vom AIF an AIFM und dessen Mitarbeiter, Verwahrstelle und deren Beauftragte, Beauftragte des AIFM und deren Mitarbeiter sowie Gruppenunternehmen des AIFM. Bei Übertragung von Krediten an Dritte ist ein Risikoselbstbehalt vorgesehen. Verboten ist das Verwalten von AIF, die Kredite allein zum Weiterverkauf vergeben. Ausnahmen vom Selbstbehalt sollen etwa bei Grenz- oder Rechtsverstößen durch das Halten, Liquidation, geänderter Lage des Kreditnehmers oder Portfolioumbau greifen. Der AIFM begründet sie auf Anfrage der Aufsicht. Für Alt-AIF sind Übergangsregeln mit Opt-in vorgesehen. Kreditregeln sollen nur für nach Inkrafttreten vergebene Kredite gelten, ausgenommen Hebel- und Anlagegrenzen und die Pflicht zur geschlossenen Struktur[1]."
+   },
+   {
+    "ref": "ErwG 24 bis 28, 57 bis 60",
+    "title": "Aufsichtliche Berichterstattung",
+    "text": "Für AIFM sollen Beschränkungen auf bedeutende Transaktionen, Engagements oder Gegenparteien entfallen und weitere Datenkategorien hinzukommen. Hält ESMA eine vollständige regelmäßige Portfoliooffenlegung für gerechtfertigt, soll die Richtlinie die Ausweitung ermöglichen. OGAW werden zur Berichterstattung verpflichtet. RTS sollen Inhalt, Formulare, Verfahren, Häufigkeit und Termine festlegen, bei AIFM unter Ersatz des Formblatts im delegierten Rechtsakt zu Art. 24. ITS regeln Format, Datenstandards und Verfahren. Zur Übertragung dürfen RTS nur standardisieren und nichts hinzufügen. Doppelmeldungen, etwa zu MiFIR, Verordnung (EU) 2019/834 und EZB-Statistikverordnungen, könnten entfallen[1]."
+   },
+   {
+    "ref": "ErwG 34, 40 bis 42, 45, 61",
+    "title": "Verwahrstellen und Drittstaaten",
+    "text": "Zentralverwahrer mit Verwahrdienstleistungen für AIF oder OGAW gehören zur Verwahrkette. Vor einer Übertragung an sie soll keine Ex-ante-Sorgfaltsprüfung stattfinden. Mitgliedstaaten können erlauben, für AIF eine Verwahrstelle aus einem anderen Mitgliedstaat zu bestellen: nur unter Bedingungen, mit vorheriger Genehmigung und nach Einzelfallprüfung, dass einschlägige Verwahrdienste im AIF-Herkunftsstaat fehlen. Die Verwahrstelle muss dann auch mit den Behörden des AIF und des AIFM kooperieren. Nicht-EU-AIF, Nicht-EU-AIFM und Drittstaaten-Verwahrstellen sollen weder in Hochrisikostaaten nach Richtlinie (EU) 2015/849 noch in steuerlich unkooperativen Staaten sitzen, teils mit Schonfrist[1]."
+   },
+   {
+    "ref": "ErwG 9, 38, 43, 65, 66",
+    "title": "Anlegerschutz, Kosten, ESG und Fondsnamen",
+    "text": "AIFM sollen vom AIFM getragene und dann dem AIF oder seinen Anlagen belastete Gebühren und Kosten offenlegen und regelmäßig berichten, ebenso die Zusammensetzung des Kreditportfolios. Mitgliedstaaten sollen faires und ehrliches Handeln bei Kosten verlangen. Preisbildungsverfahren und Entschädigung bei unangemessenen Kosten ordnet ErwG 65 den vorgeschlagenen Änderungen zur Kleinanlegerstrategie zu. Institute sollten sie daher nicht ungeprüft als Pflicht dieser Richtlinie behandeln. ESG-Risiken sind in Governance und Risikomanagement einzubeziehen. Fondsnamen sollen fair, klar und nicht irreführend sein, ESMA soll Leitlinien erarbeiten. Ein unabhängiger oder nicht geschäftsführender Direktor wird empfohlen, soweit national möglich[1]."
+   }
+  ],
+  "todos": [
+   "Alle AIF anhand der neuen Definitionen als kreditvergebend, kreditaktiv oder ohne Kreditaktivität einstufen und das Ergebnis mit Berechnung zur 50-%-Schwelle dokumentieren.",
+   "Für jeden offenen AIF und OGAW prüfen, ob die LMT-Auswahl in Vertragsbedingungen oder Satzung steht und die Meldewege an die Aufsicht funktionieren.",
+   "Übertragungsregister je Fonds auf die Meldefelder aus ErwG 11 und 49 erweitern, einschließlich Nebendienstleistungen und Weiterübertragungen.",
+   "Geltungsbeginn der Meldepflichten, Übergangsregeln und Zahlenwerte der Kreditfondsgrenzen am vollständigen Richtlinientext und am nationalen Umsetzungsrecht verifizieren.",
+   "Stand der RTS/ITS zur Meldung verfolgen und das Datenprojekt auf die ESMA-Entwürfe bis 16.04.2027 ausrichten."
+  ],
+  "timeline": [
+   {
+    "date": "07.12.2017",
+    "label": "ESRB-Empfehlung",
+    "kind": "schritt"
+   },
+   {
+    "date": "09.08.2022",
+    "label": "EZB-Stellungnahme",
+    "kind": "schritt"
+   },
+   {
+    "date": "13.03.2024",
+    "label": "Richtlinie erlassen",
+    "kind": "schritt"
+   },
+   {
+    "date": "26.03.2024",
+    "label": "AIFMD II im Amtsblatt",
+    "kind": "kern"
+   },
+   {
+    "date": "16.04.2026",
+    "label": "Umsetzungsfrist",
+    "kind": "frist"
+   },
+   {
+    "date": "16.04.2027",
+    "label": "OGAW Art. 20a, ESMA-Entwürfe",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Erwägungsgründe 1 bis 3: Anlass und Marktbild",
+    "items": [
+     "Die Überprüfung der Kommission sieht Handlungsbedarf bei Kreditvergabe, Übertragung, Verwahrung, Aufsichtsdaten und LMT; für Übertragung, Verwahrstellen, Meldewesen und LMT soll auch das OGAW-Recht angepasst werden[1].",
+     "Auf dem Unionsmarkt für AIF werden Unternehmen in der Union mehr als 250 Mrd. EUR an privaten Krediten bereitgestellt, 30 % des der Branche zugewiesenen Gesamtkapitals entfallen auf Investoren aus der Union[1].",
+     "Der aggregierte AIF-Markt der Union wuchs von 2020 bis 2022 um mehr als 15 %, und Ende 2020 entfiel ein Drittel der EWR-Fondsbranche auf AIF[1]."
+    ]
+   },
+   {
+    "heading": "Erwägungsgründe 4 bis 12: Tätigkeiten, Substanz und Übertragung",
+    "items": [
+     "Zur Verwaltung von AIF können die Kreditvergabe im Namen des AIF und die Verwaltung von Verbriefungszweckgesellschaften gehören[1].",
+     "AIFM und OGAW-Verwalter dürfen bereits für eigene Fonds ausgeübte Funktionen auch für Dritte erbringen, wenn sie Interessenkonflikte angemessen bewältigen[1].",
+     "Schon im Zulassungsantrag sind die personellen und technischen Ressourcen auch für die Aufsicht über Beauftragte darzulegen; mindestens zwei in der Union ansässige Vollzeitkräfte sollen die Geschäfte führen[1].",
+     "Verwalter von Kleinanleger-AIF sollen zu einem unabhängigen oder nicht geschäftsführenden Direktor angehalten werden, soweit Recht oder Branchenstandards das ermöglichen; er braucht unabhängiges Urteil, Sachkenntnis und Erfahrung[1].",
+     "Ein Vertrieb im eigenen Namen nach MiFID II oder IDD unterliegt trotz Vertriebsvereinbarung nicht den Übertragungsregeln, ein Vertrieb im Namen des Verwalters schon[1].",
+     "Übertragungen von Portfolio- oder Risikomanagement werden regelmäßig und je Fonds gemeldet; Übertragungsregeln gelten auch für sämtliche Nebendienstleistungen[1]."
+    ]
+   },
+   {
+    "heading": "Erwägungsgründe 13 bis 23: Kreditvergabe durch AIF",
+    "items": [
+     "Die Richtlinie soll das Recht von AIF zur Kreditvergabe anerkennen und harmonisieren; nationale Produktrahmen dürfen für bestimmte AIF-Kategorien strenger sein[1].",
+     "Mitgliedstaaten sollen Verbraucherkredite durch AIF in ihrem Gebiet untersagen dürfen; im Übrigen gelten für solche Kredite unter anderem die Richtlinien 2008/48/EG und (EU) 2021/2167[1].",
+     "Indirekte Kreditvergabe über Dritte oder Zweckgesellschaften zählt, wenn AIF oder AIFM an Strukturierung oder Merkmalen des Kredits beteiligt sind[1].",
+     "Vorgesehen sind Kreditprozesse, Diversifizierung, Grenzen für Finanzinstitute als Kreditnehmer, Hebelobergrenzen nach Commitment-Methode, Kreditverbote und Risikoselbstbehalt[1].",
+     "Die Produktregeln in Kapitel II der Verordnungen (EU) Nr. 345/2013 und (EU) Nr. 346/2013 sowie die Verordnung (EU) 2015/760 sollen den allgemeineren AIFMD-Regeln vorgehen[1].",
+     "Die geschlossene Struktur ist der Grundsatz; für Ausnahmen soll ESMA RTS-Entwürfe zu Art, Liquiditätsprofil und Risikopositionen der Fonds ausarbeiten[1]."
+    ]
+   },
+   {
+    "heading": "Erwägungsgründe 24 bis 33 und 52 bis 60: Meldewesen und LMT",
+    "items": [
+     "ESAs und EZB sollen den Datenbedarf der Aufsichtsbehörden bewerten, gegebenenfalls unterstützt durch nationale Behörden[1].",
+     "Meldedaten sollen bei Bedarf an zuständige Behörden, ESAs bzw. ESMA und ESRB gehen, an das ESZB nur für statistische Zwecke[1].",
+     "Mindestens zwei LMT sind auszuwählen und zu aktivieren, wenn der Anlegerschutz dies erfordert; Geldmarktfonds können sich auf eines beschränken[1].",
+     "Anleger sollen die Einsatzbedingungen der LMT erfahren; bei Sachauskehr ist zudem dem Risiko der Ungleichbehandlung zwischen zurückgebenden und verbleibenden Anlegern zu begegnen[1].",
+     "RTS legen die Merkmale der LMT fest, ohne die Nutzung geeigneter Instrumente einzuschränken; ESMA-Leitlinien regeln Auswahl und Kalibrierung, die Hauptverantwortung bleibt bei AIFM bzw. OGAW[1]."
+    ]
+   },
+   {
+    "heading": "Erwägungsgründe 34 bis 37, 40 bis 42, 61 bis 64: Verwahrung und Aufsicht",
+    "items": [
+     "Zentralverwahrer werden in die Verwahrkette einbezogen, damit der Informationsfluss zur Verwahrstelle gesichert ist; eine Ex-ante-Sorgfaltsprüfung soll entfallen[1].",
+     "Die grenzüberschreitende Verwahrstellenbestellung ist nicht automatisch zu genehmigen, und die Kommission soll die Ausnahme samt Nutzen und Risiken bewerten[1].",
+     "Behörden des Aufnahmemitgliedstaats sollen beim Herkunftsstaat begründet Aufsichtsmaßnahmen anfragen können[1].",
+     "ESMA soll die Vorlage grenzüberschreitender Fälle mit Wirkung auf Anlegerschutz oder Finanzstabilität verlangen können und über Übertragungspraxis und Substanz berichten[1].",
+     "Der Informationsaustausch mit Steuerbehörden soll nach nationalem Recht verbessert werden; Informationen aus anderen Mitgliedstaaten dürfen nur mit ausdrücklicher Zustimmung der zuständigen Behörde offengelegt werden[1]."
+    ]
+   },
+   {
+    "heading": "Erwägungsgründe 38, 43 bis 51 und 65 bis 68: Anlegerschutz und OGAW-Angleichung",
+    "items": [
+     "Verwalter sollen die SFDR-Pflichten laufend nachweisen und ESG-Parameter in Governance und Risikomanagement einbeziehen; ESMA soll Vergütungsleitlinien zu ESG-Risiken aktualisieren[1].",
+     "ESMA darf Marktdaten aggregiert oder zusammengefasst offenlegen, und die Anforderungen an Drittstaatsunternehmen werden an AML- und Steuerstandards angepasst, einschließlich Informationsaustausch nach Art. 26 OECD-Musterabkommen[1].",
+     "Für OGAW gelten angeglichene Substanzregeln mit zwei in der Union ansässigen Vollzeitkräften sowie eine Rechtfertigungspflicht für Übertragungen[1].",
+     "Zuständige Behörden sollen einmalig Kostendaten für ESMA erheben; ESMA soll über Kostenhöhe, Gründe und Unterschiede berichten und zum Verständnis unangemessener Kosten beitragen[1].",
+     "Der Fondsname gilt als wesentliche vorvertragliche Information; spezielle Rechtsvorschriften zu Namen oder Vermarktung gehen den ESMA-Leitlinien vor[1].",
+     "ESMA soll risikobasiert arbeiten; die EZB hat am 09.08.2022 Stellung genommen[1]."
+    ]
+   },
+   {
+    "heading": "Artikel 1 Änderung der Richtlinie 2011/61/EU: Nr. 1 und 2",
+    "items": [
+     "Art. 4 Abs. 1 erhält eine neue Fassung zum professionellen Anleger sowie Definitionen zu Zentralverwahrer, Kapital des AIF, Kreditvergabe, Gesellschafterdarlehen, kreditvergebendem und hebelfinanziertem AIF[1].",
+     "Kapital des AIF ist das eingebrachte plus zugesagte, noch nicht eingeforderte Kapital, berechnet auf Basis der nach Abzug aller direkt oder indirekt von Anlegern getragenen Gebühren und Kosten investierbaren Beträge[1].",
+     "Hebelfinanziert ist ein AIF, dessen Risiko der AIFM durch Kreditaufnahme, Wertpapierleihe, in Derivaten eingebettete Hebel oder auf andere Weise erhöht[1].",
+     "Art. 6 Abs. 4 und 5 ändern den Tätigkeitskatalog, und Abs. 6 ordnet bestimmte MiFID-II-Artikel für Dienstleistungen zu Finanzinstrumenten an[1]."
+    ]
+   },
+   {
+    "heading": "Artikel 1 Nr. 3: Änderung von Art. 7 AIFMD (im Auszug unvollständig)",
+    "items": [
+     "Der Antrag beschreibt Geschäftsleiter, deren Berichtslinien, Zeiteinsatz und Ressourcen und enthält qualifizierte Beteiligungen, Geschäftsplan und Vergütungspolitik[1].",
+     "Zu jedem Beauftragten sind mindestens offizielle Bezeichnung, Kennung, Ansässigkeitsland und gegebenenfalls Aufsichtsbehörde anzugeben[1].",
+     "Zu Übertragungen ist ausführlich zu beschreiben, welche Ressourcen der AIFM für das tägliche Portfolio- oder Risikomanagement im eigenen Haus und für die Überwachung der Übertragung einsetzt; hier bricht der Auszug ab[1]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Wann ist ein AIF kreditvergebend?",
+    "a": "Wenn seine Strategie hauptsächlich in der Kreditvergabe besteht oder der Nominalwert seiner vergebenen Kredite mindestens 50 % des Nettoinventarwerts beträgt[1]."
+   },
+   {
+    "q": "Wie viele LMT sind erforderlich?",
+    "a": "Mindestens zwei aus der harmonisierten Liste, Nummern 2 bis 8 des jeweiligen Anhangs. Bei Geldmarktfonds kann eines genügen. Aussetzung und Side Pockets bleiben unter außergewöhnlichen Umständen möglich[1]."
+   },
+   {
+    "q": "Ist jeder Fondsvertrieb durch Dritte eine Übertragung?",
+    "a": "Nein. Vertrieb im Namen des Verwalters gilt als Übertragung. Vertrieb im eigenen Namen nach MiFID II oder über Versicherungsanlageprodukte nach IDD fällt nicht unter die Übertragungsregeln (ErwG 10 und 39)[1]."
+   },
+   {
+    "q": "Seit wann gilt AIFMD II?",
+    "a": "Die Umsetzungsfrist endete am 16.04.2026. Für die OGAW-Vorgaben zu Art. 20a ist der 16.04.2027 maßgeblich. Den Beginn der Meldepflichten sollten Sie am vollständigen Normtext abgleichen."
+   }
+  ],
+  "impact": "hoch",
+  "open_points": [
+   "Der Quelltext ist auf 70.111 von 195.034 Zeichen gekürzt und endet in Art. 7 Abs. 2 AIFMD. Es fehlen u. a. Hebel- und Konzentrationsgrenzen, Selbstbehaltsquote, Übergangsfristen, Anhänge, OGAW-Änderungsartikel und Schlussvorschriften.",
+   "Vor Veröffentlichung prüfen: Die bisherige Seite nennt das Meldewesen als seit 16.04.2026 geltend und 16.04.2027 nur für OGAW Art. 20a. Ob für die AIFM-Meldung (Art. 24) ebenfalls ein späterer Geltungsbeginn gilt, ist am Auszug nicht prüfbar.",
+   "Umsetzungs- und ESMA-Termine stammen nur von der bisherigen Seite. Zum nationalen Umsetzungsrecht und zum Stand von RTS, ITS und ESMA-Leitlinien enthalten die Unterlagen nichts."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Einstufung der AIF nach Kreditaktivität und 50-%-Schwelle",
+     "change": "Die neuen Definitionen erfassen direkte und mitgestaltete indirekte Kreditvergabe, und ein AIF wird über seine Hauptstrategie oder über vergebene Kredite von nominal mindestens 50 % des Nettoinventarwerts zum kreditvergebenden AIF[1].",
+     "steps": [
+      "Das Risikomanagement erfasst je AIF alle direkten Kredite und alle Kredite über Dritte oder Zweckgesellschaften und dokumentiert die Mitwirkung an Strukturierung oder Konditionen.",
+      "Das Fondscontrolling richtet eine wiederkehrende Berechnung des Kreditnominals im Verhältnis zum Nettoinventarwert mit internem Frühwarnwert ein.",
+      "Der Fachbereich kennzeichnet Gesellschafterdarlehen und belegt die Beteiligung von mindestens 5 % sowie die fehlende separate Veräußerbarkeit.",
+      "Compliance gibt je AIF eine Einstufung frei, aus der die anwendbaren Kreditregeln und offenen Prüfpunkte hervorgehen."
+     ]
+    },
+    {
+     "name": "Sperrprüfung für verbotene Kreditnehmer",
+     "change": "AIF sollen keine Kredite an AIFM und Mitarbeiter, Verwahrstelle und deren Beauftragte, Beauftragte des AIFM und deren Mitarbeiter sowie Gruppenunternehmen des AIFM vergeben (ErwG 19)[1].",
+     "steps": [
+      "Compliance baut eine Sperrliste aller genannten Personen und Unternehmen auf und legt die Datenverantwortlichen für laufende Aktualisierung fest.",
+      "Die Kreditbearbeitung gleicht jeden Kreditnehmer vor der Zusage gegen die Liste ab, auch bei Vergabe über Zweckgesellschaften, und dokumentiert das Ergebnis.",
+      "Das Risikomanagement prüft den Bestand auf Treffer und legt der Rechtsabteilung jeden Fall mit Vergabedatum zur Bewertung nach den Übergangsregeln vor."
+     ]
+    },
+    {
+     "name": "Selbstbehalt und Verbot der Vergabe zum Weiterverkauf",
+     "change": "Bei Übertragung vergebener Kredite ist ein Risikoselbstbehalt vorgesehen, Ausnahmen sind begründungspflichtig, und AIF zur Vergabe allein zum Weiterverkauf dürfen nicht verwaltet werden (ErwG 20)[1].",
+     "steps": [
+      "Das Portfoliomanagement lässt jeden Kreditverkauf vorab auf Selbstbehalt prüfen; Quote und Haltedauer entnimmt die Rechtsabteilung dem vollständigen Normtext.",
+      "Für jede Ausnahme hält der Fachbereich Grund, Nachweise und Entscheider fest, damit der AIFM sie auf Anfrage der Aufsicht begründen kann.",
+      "Compliance überwacht Verkaufsmuster je AIF und eskaliert Konstellationen, in denen Kredite systematisch nur zum Weiterverkauf entstehen."
+     ]
+    },
+    {
+     "name": "Hebel-, Diversifizierungs- und Kreditnehmergrenzen",
+     "change": "Kreditvergebende AIF unterliegen Hebelobergrenzen nach Commitment-Methode, abhängig von offener oder geschlossener Struktur, sowie Grenzen zur Risikostreuung und für Finanzinstitute als Kreditnehmer; die Aufsicht darf beim Hebel strenger sein (ErwG 17 und 18)[1].",
+     "steps": [
+      "Die Rechtsabteilung ermittelt die Zahlenwerte, Bezugsgrößen und Übergangsfristen aus dem Normtext und dem nationalen Recht, da der Auszug sie nicht enthält.",
+      "Das Risikomanagement berechnet den Hebel nach Commitment-Methode einschließlich derivativer Hebelwirkung und hinterlegt Limite im Überwachungssystem.",
+      "Compliance richtet Vorabprüfungen für neue Kredite ein und dokumentiert Verletzungen mit Ursache und Gegenmaßnahme."
+     ]
+    },
+    {
+     "name": "LMT-Auslöser und Behördenmeldungen",
+     "change": "Aussetzungen sind unverzüglich, Side Pockets angemessene Zeit vor Aktivierung oder Deaktivierung und sonstige außergewöhnliche LMT-Einsätze ebenfalls an die Heimataufsicht zu melden (ErwG 30 und 53)[1].",
+     "steps": [
+      "Das Liquiditätsrisikomanagement definiert je Fonds Auslöser, Entscheidungsgremium und Dokumentation für Aktivierung und Deaktivierung.",
+      "Compliance grenzt je Instrument den normalen Geschäftsverlauf laut Fondsdokumenten vom meldepflichtigen außergewöhnlichen Einsatz ab.",
+      "Compliance stellt Meldevorlagen, Zuständigkeiten und Vertretungen bereit und testet den Ablauf in einem Stressszenario.",
+      "Das Order-Management stellt sicher, dass Sachauskehr nur zur Erfüllung von Aufträgen professioneller Anleger aktiviert werden kann und Gleichbehandlung geprüft wird."
+     ]
+    },
+    {
+     "name": "Überwachung und Datenregister der Übertragungen",
+     "change": "Je Fonds sind Beauftragte, Tätigkeiten, betroffene Vermögenswerte, Kontrollmaßnahmen, Weiterübertragungen und Laufzeiten für die Aufsicht bereitzuhalten (ErwG 11 und 49)[1].",
+     "steps": [
+      "Das Auslagerungsmanagement ergänzt das Register um alle genannten Felder und die Zuordnung zu jedem AIF und OGAW.",
+      "Das Fondscontrolling definiert, wie Betrag und Prozentanteil bei übertragenem Portfoliomanagement berechnet und plausibilisiert werden.",
+      "Die zuständigen Einheiten beschreiben je Beauftragten Überwachung und Kontrolle mit Nachweisen und bewerten Angemessenheit unabhängig vom Anteilswert."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Kreditvergabe und Kreditportfoliosteuerung",
+     "change": "AIFM mit kreditvergebenden Aktivitäten brauchen wirksame Verfahren für Gewährung, Kreditrisikobewertung, Verwaltung und Überwachung, auch bei über Dritte erlangten Risiken[1].",
+     "steps": [
+      "Kredit- und Risikoeinheiten beschreiben den Ablauf von Anbahnung bis Verwertung mit Kompetenzen und Prüfschritten, proportional zum Kreditumfang.",
+      "Der AIFM legt einen Überprüfungsturnus fest und dokumentiert Ergebnisse und Anpassungen für das Leitungsorgan.",
+      "Vor Verbraucherkrediten prüft die Rechtsabteilung nationale Verbote und das anwendbare Verbraucherkreditrecht je Zielmarkt."
+     ]
+    },
+    {
+     "name": "Aufsichtliche Berichterstattung AIFM und OGAW",
+     "change": "Der Datenumfang wächst, OGAW werden berichtspflichtig, und RTS sowie ITS legen Inhalte, Formate, Häufigkeit und Termine fest[1]. ESMA legt die Entwürfe zur Annex-IV-Meldung bis zum 16.04.2027 vor.",
+     "steps": [
+      "Das Meldewesen inventarisiert Datenquellen für Übertragungen, Engagements, Gegenparteien und Transaktionen ohne Beschränkung auf bedeutende Positionen und listet Datenlücken.",
+      "Die IT plant die Meldestrecke änderbar, weil Formate und Datenstandards erst durch technische Standards feststehen.",
+      "Die Rechtsabteilung bestätigt den verbindlichen Geltungsbeginn je Meldepflicht, bevor das Projekt Meldetermine festlegt.",
+      "Das Meldewesen führt bestehende Meldungen fort, auch wo die Richtlinie Doppelungen nur als abbaubar bezeichnet."
+     ]
+    },
+    {
+     "name": "Zulassung und Drittdienstleistungen",
+     "change": "Zulassungsanträge verlangen detaillierte Substanzangaben, und der erweiterte Tätigkeitskatalog ermöglicht Dienste für Dritte unter Konflikt-, MiFID-II- oder Spezialregeln[1].",
+     "steps": [
+      "Vor einem Antrag erstellt der AIFM je Geschäftsleiter eine Übersicht zu Rolle, Berichtslinien, Zeiteinsatz und Ressourcen.",
+      "Das Produktmanagement bewertet neue Drittleistungen auf Erlaubnisumfang, Interessenkonflikte und anwendbares Regime und holt vor Start die nötige Freigabe ein.",
+      "Compliance ordnet bei Diensten zu Finanzinstrumenten die MiFID-II-Artikel 15, 16, 23, 24 und 25 den Kontrollen zu und beachtet die Ausnahme zu Art. 16 Abs. 5 UAbs. 1."
+     ]
+    },
+    {
+     "name": "Verwahrkette und Verwahrstellenauswahl",
+     "change": "Zentralverwahrer gehören bei Verwahrdienstleistungen zur Verwahrkette, und eine Verwahrstelle aus einem anderen Mitgliedstaat kommt nur unter Bedingungen mit Genehmigung in Betracht[1].",
+     "steps": [
+      "Die Verwahrstelle erfasst alle Zentralverwahrer in der Kette und sichert den Informationsfluss zu den Fondsbeständen ab.",
+      "Die Verwahrstelle passt ihr Due-Diligence-Verfahren für die Übertragung an Zentralverwahrer entsprechend dem nationalen Recht an.",
+      "Wer eine ausländische Verwahrstelle bestellen will, prüft die nationale Option, belegt das fehlende Angebot passend zur Anlagestrategie und holt vorab die Genehmigung ein.",
+      "Compliance prüft Drittstaatensitze gegen die Hochrisikoliste und die Liste steuerlich unkooperativer Staaten samt etwaiger Schonfrist."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Fondsdokumente und Liquiditätsrisikorichtlinie",
+     "change": "Vertragsbedingungen oder Satzung müssen die gewählten LMT enthalten, und Anleger sollen die Einsatzbedingungen kennen[1].",
+     "steps": [
+      "Die Rechtsabteilung gleicht jedes offene Fondsdokument auf mindestens zwei zulässige Instrumente ab und dokumentiert die Geldmarktfonds-Ausnahme, wo sie genutzt wird.",
+      "Das Risikomanagement begründet die Auswahl mit Strategie, Liquiditätsprofil und Rücknahmepolitik und regelt die Kalibrierung unter Einbezug der ESMA-Leitlinien.",
+      "Das Produktmanagement aktualisiert die Anlegerinformationen zu den Einsatzbedingungen und stimmt erforderliche Verfahren mit der Aufsicht ab."
+     ]
+    },
+    {
+     "name": "Übertragungs-, Governance- und Vertriebsrichtlinie",
+     "change": "Übertragungsregeln erfassen auch Nebendienstleistungen, OGAW-Übertragungen brauchen objektive Gründe, und der Vertrieb ist nach Handeln im fremden oder eigenen Namen abzugrenzen[1].",
+     "steps": [
+      "Das Auslagerungsmanagement erweitert den Anwendungsbereich der Richtlinie auf alle Anhangfunktionen und Nebendienstleistungen.",
+      "Für OGAW wird je Übertragung eine objektive Begründung dokumentiert, die der Aufsicht vorgelegt werden kann.",
+      "Die Rechtsabteilung klassifiziert jede Vertriebsvereinbarung und führt Vertrieb im Namen des Verwalters als Übertragung.",
+      "Die Geschäftsleitung bestätigt die Mindestbesetzung mit zwei qualifizierenden Personen und bewertet den zusätzlichen Ressourcenbedarf."
+     ]
+    },
+    {
+     "name": "Kosten-, Namens-, ESG- und Konfliktregeln",
+     "change": "Kosteninformationen werden ausgeweitet, Fondsnamen dürfen nicht irreführen, und ESG-Risiken sowie Konflikte aus Drittleistungen gehören in die Governance[1].",
+     "steps": [
+      "Das Fondscontrolling erfasst alle vom AIFM getragenen und später dem AIF oder dessen Anlagen zugerechneten Kosten für die Anlegerberichte.",
+      "Das Produktmanagement prüft jeden Fondsnamen gegen Strategie und Anlegerdokumente und berücksichtigt die ESMA-Leitlinien sowie vorrangige Spezialvorschriften.",
+      "Compliance ergänzt Risiko-, Vergütungs- und Konfliktregeln um ESG-Risiken und Drittleistungen und dokumentiert die Nachweise zu SFDR-Pflichten."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Gap-Analyse zum nationalen Recht, LMT-Meldungen, Kreditverbote, Interessenkonflikte und Drittstaatenlisten.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Produktmanagement / Fachbereiche",
+     "detail": "Einstufung der Kreditfonds, LMT-Auswahl, Fondsstruktur, Anlegerinformationen, Kostenangaben und Fondsnamen. Dazu gehören Portfolio- und Risikomanagement.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Rechtsabteilung",
+     "detail": "Fondsbedingungen, Übertragungs- und Vertriebsverträge, MiFID-II-Zuordnung sowie Prüfung von Geltungsbeginn und Übergangsrecht.",
+     "workload": "hoch"
+    },
+    {
+     "name": "IT",
+     "detail": "Datenhaltung und Meldestrecken für erweitertes Reporting, Übertragungsdaten und Limitüberwachung.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Zentrales Auslagerungsmanagement",
+     "detail": "Übertragungsregister je Fonds, Weiterübertragungen, Laufzeiten, Kontrollbeschreibungen und objektive Gründe bei OGAW.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Vorstand / Aufsichtsrat",
+     "detail": "Substanz mit zwei Vollzeitkräften in der Union, Kreditstrategie, LMT-Entscheidungen, ESG-Governance und unabhängiges Mitglied.",
+     "workload": "mittel"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, eur-lex.europa.eu",
+    "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32024L0927"
+   }
+  ],
+  "meta": {
+   "generated": "2026-11-29",
+   "model": "sonnet",
+   "source": "HTML, 1 Quelle(n), 195034 Zeichen, gekürzt auf 70111",
+   "dropped": 0,
+   "tokens": 61626
+  }
+ },
  "aifmd2-2026-09-15-aif-kvgen-bafin-schafft-transparenz-bei-erlaubnisverfahren": {
   "h1": "AIF-KVG-Erlaubnis nach § 22 KAGB: BaFin-Rundschreiben 12/2026 (WA)",
   "seo_title": "AIF-KVG Erlaubnisverfahren: Rundschreiben 12/2026 (WA)",
@@ -21313,6 +21769,397 @@
    "tokens": 19540
   }
  },
+ "chvag-2025-12-09-berichterstattungspflicht-in-der-versicherungsvermittlung-jaehrlicher-bericht-bi": {
+  "h1": "Versicherungsvermittler: Jahresbericht an die FINMA bis 31. Mai (Art. 190b AVO)",
+  "seo_title": "Versicherungsvermittler: FINMA-Bericht bis 31. Mai",
+  "meta_description": "Registrierte Versicherungsvermittler berichten der FINMA jährlich bis 31. Mai über die Plattform EHP. Für das Geschäftsjahr 2026 gilt der 31.05.2027.",
+  "lead": "Registrierte Versicherungsvermittlerinnen und -vermittler müssen der FINMA jedes Jahr Kennzahlen und Informationen zu ihrer Tätigkeit liefern, spätestens am 31. Mai nach dem Geschäftsjahr. Für das Geschäftsjahr 2026 ist das der 31.05.2027.",
+  "aka": [
+   "FINMA Berichterstattung Versicherungsvermittler",
+   "Art. 190b AVO Berichterstattung",
+   "Art. 93 AVO-FINMA",
+   "EHP Erhebung Versicherungsvermittler",
+   "Jahresbericht Versicherungsvermittlung Schweiz"
+  ],
+  "summary": "Registrierte Versicherungsvermittler müssen der FINMA jährlich Bericht erstatten. Der Bericht zum abgelaufenen Geschäftsjahr muss spätestens am folgenden 31. Mai über die Erhebungs- und Gesuchsplattform (EHP) eingehen[1].\n\nBei angestellten natürlichen Personen läuft die Erhebung über das Einzelunternehmen, die Personengesellschaft oder die juristische Person, in deren Namen sie Versicherungsverträge anbieten oder abschließen. Daten zu gebundenen Vermittlern erhebt die FINMA indirekt im Rahmen ihrer Aufsicht über die Versicherungsunternehmen[1].\n\nArt und Umfang der Daten richten sich nach Größe, Art und Risiken der Vermittlertätigkeit. Die FINMA definiert und publiziert die Kennzahlen für das folgende Geschäftsjahr jeweils bis spätestens 30. September[1].\n\nFür das Geschäftsjahr 2026 hat die FINMA die zu erhebenden Kennzahlen in einer verlinkten Tabelle angekündigt. Sie behält sich punktuelle Anpassungen vor, falls die Auswertung der Erhebung 2025 wichtige Erkenntnisse liefert[1]. Nach der Fristenregel ist der Bericht für 2026 bis 31.05.2027 einzureichen.\n\nDie FINMA-Anleitung beschreibt den Weg in der EHP: Anmeldung mit Zwei-Faktor-Authentisierung, Zuweisung einer bearbeitenden Person, Ausfüllen, Validieren und Einreichen[3].",
+  "overview": [
+   "Das Versicherungsaufsichtsgesetz (VAG, SR 961.01) und die Aufsichtsverordnung (AVO, SR 961.011) verlangen von registrierten Versicherungsvermittlerinnen und -vermittlern einen jährlichen Bericht an die FINMA[1]. Art. 190b AVO regelt die Erhebung der für die Aufsicht wesentlichen Kennzahlen und Informationen und gibt der FINMA die Kompetenz für technische Ausführungsbestimmungen[1]. Art. 93 der Versicherungsverordnung FINMA (AVO-FINMA, SR 961.011.1) legt dazu den Stichtag, die Einreichungsfrist und den Termin für die Publikation der Kennzahlen fest[1].",
+   "Praktisch sind drei Punkte wichtig: Wer liefert die Daten, welche Kennzahlen verlangt die FINMA für das jeweilige Geschäftsjahr, und wer darf in der EHP bearbeiten und einreichen? Die FINMA stellt dazu eine Schritt-für-Schritt-Anleitung mit Datum 08.12.2025 bereit, die sich an die Berechtigungsverantwortliche Person (BVA) einer juristischen Person oder eines Einzelunternehmens richtet[3]. Eine französische Fassung der Anleitung liegt ebenfalls vor[4]. Für das Geschäftsjahr 2026 hat die FINMA den Erhebungsumfang vorab angekündigt, kann ihn aber noch punktuell ändern[1]."
+  ],
+  "facts": [
+   {
+    "label": "Einreichungsfrist",
+    "value": "Spätestens 31. Mai nach dem Geschäftsjahr; für 2026 bis 31.05.2027"
+   },
+   {
+    "label": "Stichtag",
+    "value": "Ende des Geschäftsjahres, laut FINMA der 31. Dezember"
+   },
+   {
+    "label": "Kanal",
+    "value": "Erhebungs- und Gesuchsplattform (EHP) der FINMA"
+   },
+   {
+    "label": "Rechtsgrundlagen",
+    "value": "VAG (SR 961.01), Art. 190b AVO (SR 961.011), Art. 93 AVO-FINMA (SR 961.011.1)"
+   },
+   {
+    "label": "Publikation Kennzahlen",
+    "value": "Jeweils bis 30. September für das folgende Geschäftsjahr"
+   },
+   {
+    "label": "Kontakt",
+    "value": "vermittler.aufsicht@finma.ch"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Vermittlerfirmen",
+    "note": "Jährlicher Bericht über die EHP",
+    "detail": "Registrierte Vermittler berichten jährlich. Für angestellte Vermittler läuft die Erhebung über das Unternehmen, in dessen Namen sie handeln.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Angestellte",
+    "note": "Erhebung über das Unternehmen",
+    "detail": "Bei angestellten natürlichen Personen erhebt die FINMA die Daten über Einzelunternehmen, Personengesellschaft oder juristische Person.",
+    "status": "teilweise"
+   },
+   {
+    "name": "Gebundene Vermittl.",
+    "note": "FINMA erhebt indirekt",
+    "detail": "Die FINMA erhebt die Kennzahlen im Rahmen ihrer ordentlichen Aufsicht über die Versicherungsunternehmen.",
+    "status": "teilweise"
+   },
+   {
+    "name": "Versicherer",
+    "note": "Datenweg für gebundene Vermittler",
+    "detail": "Über die ordentliche Aufsicht der Versicherungsunternehmen erhebt die FINMA indirekt die Daten zu gebundenen Vermittlern.",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "VAG, AVO",
+    "title": "Jährliche Berichtspflicht für registrierte Vermittler",
+    "text": "VAG und AVO verlangen, dass registrierte Versicherungsvermittlerinnen und -vermittler der FINMA jährlich Bericht erstatten. Die FINMA erhebt dabei die für die Aufsicht wesentlichen Kennzahlen und Informationen zur Tätigkeit[1]. Das Institut sollte die Meldung als wiederkehrende Pflicht mit fester Verantwortung führen.",
+    "title_note": ""
+   },
+   {
+    "ref": "Art. 190b Abs. 2 AVO",
+    "title": "Angestellte: Erhebung über das Unternehmen",
+    "text": "Bei natürlichen Personen in einem Anstellungsverhältnis erfolgt die Erhebung über das Einzelunternehmen, die Personengesellschaft oder die juristische Person, in deren Namen sie Versicherungsverträge anbieten oder abschließen. Zum Anstellungsverhältnis verweist die FINMA auf Art. 183 Buchst. c AVO[1]. Das Unternehmen muss deshalb wissen, welche registrierten Personen in diesem Sinn für es handeln, und deren Daten in seine Meldung einbeziehen können."
+   },
+   {
+    "ref": "Art. 190b Abs. 4 AVO",
+    "title": "Umfang richtet sich nach Größe, Art und Risiken",
+    "text": "Art und Umfang der Kennzahlen und Informationen richten sich nach Größe, Art und Risiken der Vermittlertätigkeit[1]. Die FINMA-Seite nennt dazu keine Schwellenwerte oder Stufen. Maßgeblich für die Datenvorbereitung sind deshalb die publizierte Kennzahlentabelle und das jeweilige Erhebungsformular."
+   },
+   {
+    "ref": "Art. 93 AVO-FINMA",
+    "title": "Stichtag, Frist 31. Mai und Publikation bis 30. September",
+    "text": "Der Bericht betrifft das abgelaufene Geschäftsjahr. Stichtag ist das Ende des Geschäftsjahres, laut FINMA der 31. Dezember. Er muss bis spätestens am folgenden 31. Mai eingereicht sein. Die FINMA definiert und publiziert die Kennzahlen und Informationen für das folgende Geschäftsjahr jeweils bis spätestens 30. September[1]. Für das Institut heißt das: den publizierten Umfang früh in die Datenerfassung übernehmen und die Einreichung vor dem 31. Mai terminieren."
+   },
+   {
+    "ref": "Art. 190b Abs. 5 AVO",
+    "title": "Einreichung über EHP, Formular Mitte Dezember",
+    "text": "Art. 190b Abs. 5 AVO ermächtigt die FINMA, technische Ausführungsbestimmungen zur Berichterstattung zu erlassen[1]. Die Daten sind bis spätestens 31. Mai über die EHP einzureichen. Dazu sendet die FINMA den Vermittlern jeweils Mitte Dezember ein Erhebungsformular zu[1]. Das Institut sollte ab Mitte Dezember den Eingang kontrollieren und den EHP-Zugang rechtzeitig sicherstellen."
+   },
+   {
+    "ref": "FINMA-Praxis",
+    "title": "Gebundene Vermittler: indirekte Erhebung",
+    "text": "Bei gebundenen Versicherungsvermittlerinnen und -vermittlern erhebt die FINMA die Kennzahlen und Informationen indirekt, im Rahmen ihrer ordentlichen Aufsicht über die Versicherungsunternehmen[1]. Versicherer sollten klären, welche Daten zu ihren gebundenen Vermittlern sie dafür bereithalten. Die Seite nennt hierzu weder Datenfelder noch eine eigene Frist."
+   },
+   {
+    "ref": "Geschäftsjahr 2025",
+    "title": "Angepasste Erhebung, Frist 31.05.2026",
+    "text": "Für 2025 führt die FINMA eine angepasste Erhebung durch. Vorgesehen ist, dass die Kennzahlen und Informationen weitgehend denen des Geschäftsjahrs 2024 entsprechen. Die Vermittler erhalten Mitte Dezember eine Information, dass die Erhebung auf der EHP veröffentlicht wird. Einreichungsfrist war der 31.05.2026[1]. Diese Frist ist inzwischen verstrichen. Das Institut sollte den Nachweis der Einreichung ablegen oder eine offene Meldung klären."
+   },
+   {
+    "ref": "Geschäftsjahr 2026",
+    "title": "Kennzahlen angekündigt, Anpassungen vorbehalten",
+    "text": "Die FINMA führt die für 2026 zu erhebenden Kennzahlen und Informationen in einer verlinkten Tabelle auf. Ergeben sich aus der Auswertung der Erhebung 2025 für die Aufsicht wichtige Erkenntnisse, kann sie den Umfang punktuell anpassen[1]. Nach der Fristenregel endet die Einreichung am 31.05.2027. Das Institut sollte die Tabelle mit seinen Datenquellen abgleichen und das Formular später auf Abweichungen kontrollieren."
+   },
+   {
+    "ref": "Anleitung Ziff. 2, Schritte 1 bis 7",
+    "title": "EHP-Zugang und Zuweisung der Bearbeitung",
+    "text": "Der Einstieg erfolgt über den Link in einer automatisierten E-Mail oder über https://ehp.finma.ch/gesamtumfrage. Nötig sind Benutzername, Passwort und ein sechsstelliger SMS-Code. Oben rechts ist das richtige Institut zu wählen. Im Feld „Manager/in“ wird festgelegt, wer die Erhebung bearbeitet und einreicht. Wählbar sind nur die BVA oder Benutzer mit entsprechenden Berechtigungen unter „Administration“[3]. Das Institut muss Rollen, Berechtigungen und die hinterlegten Zugänge vorab klären."
+   },
+   {
+    "ref": "Anleitung Ziff. 2, Schritte 8 bis 14",
+    "title": "Ausfüllen, validieren und einreichen",
+    "text": "Die Berichterstattung liegt unter der Kachel „Formulare“. Fehlt in Kapitel 3.5 ein Versicherungsunternehmen, ist „Anderes Versicherungsunternehmen“ zu wählen und der Name zu erfassen. Wurden keine Provisionen ausbezahlt, können die entsprechenden Felder leer bleiben. Veraltete oder unvollständige Adressdaten sind zu korrigieren. „Eingabe überprüfen“ zeigt Validierungsfehler. Nach dem Klick auf „Einreichen“ und der Bestätigung lautet der Status „Eingereicht an FINMA“[3]. Dieser Status eignet sich als Erledigungsnachweis."
+   }
+  ],
+  "todos": [
+   "Den Bericht für das Geschäftsjahr 2026 mit Frist 31.05.2027 und internem Vorlauftermin im Fristenkalender erfassen.",
+   "Die angekündigte Kennzahlentabelle für 2026 den internen Datenquellen zuordnen und Datenlücken mit Verantwortlichen und Termin schließen.",
+   "Ab Mitte Dezember den Eingang der FINMA-Zustellung kontrollieren und das Formular mit der angekündigten Tabelle abgleichen.",
+   "In der EHP BVA, Manager/in, Berechtigungen, SMS-Authentisierung und Adressdaten kontrollieren.",
+   "Für die Erhebung 2025 (Frist 31.05.2026) den Status „Eingereicht an FINMA“ dokumentieren oder eine offene Einreichung klären."
+  ],
+  "timeline": [
+   {
+    "date": "21.12.2023",
+    "label": "Kennzahlentabelle geändert",
+    "kind": "schritt"
+   },
+   {
+    "date": "08.12.2025",
+    "label": "Datum der EHP-Anleitung",
+    "kind": "schritt"
+   },
+   {
+    "date": "09.12.2025",
+    "label": "Berichterstattung an die FINMA",
+    "kind": "kern"
+   },
+   {
+    "date": "31.05.2026",
+    "label": "Frist Bericht GJ 2025",
+    "kind": "frist"
+   },
+   {
+    "date": "31.05.2027",
+    "label": "Frist Bericht GJ 2026",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Berichterstattungspflicht in der Versicherungsvermittlung",
+    "items": [
+     "VAG (SR 961.01) und AVO (SR 961.011) verlangen von registrierten Versicherungsvermittlerinnen und -vermittlern einen jährlichen Bericht an die FINMA[1].",
+     "Fragen zur Berichterstattungspflicht gehen an vermittler.aufsicht@finma.ch[1]."
+    ]
+   },
+   {
+    "heading": "Erhebung der wesentlichen Kennzahlen und Information",
+    "items": [
+     "Die FINMA erhebt nach Art. 190b Abs. 1 AVO jährlich die für die Aufsicht wesentlichen Kennzahlen und Informationen zur Tätigkeit der registrierten Vermittler[1].",
+     "Bei angestellten natürlichen Personen erfolgt die Erhebung nach Art. 190b Abs. 2 AVO über das Einzelunternehmen, die Personengesellschaft oder die juristische Person, in deren Namen sie Versicherungsverträge anbieten oder abschließen[1].",
+     "Zum Anstellungsverhältnis verweist die FINMA auf Art. 183 Buchst. c AVO[1].",
+     "Art und Umfang der Daten richten sich nach Art. 190b Abs. 4 AVO nach Größe, Art und Risiken der Vermittlertätigkeit[1]."
+    ]
+   },
+   {
+    "heading": "Technische Ausführungsbestimmungen",
+    "items": [
+     "Art. 190b Abs. 5 AVO gibt der FINMA die Kompetenz, technische Ausführungsbestimmungen zur Berichterstattung zu erlassen[1].",
+     "Nach Art. 93 AVO-FINMA ist der Bericht über das abgelaufene Geschäftsjahr bis spätestens am folgenden 31. Mai einzureichen. Stichtag ist das Ende des Geschäftsjahres am 31. Dezember[1].",
+     "Die FINMA definiert und publiziert die Kennzahlen für das folgende Geschäftsjahr jeweils bis spätestens 30. September[1].",
+     "Die Einreichung erfolgt über die EHP. Die FINMA sendet den Vermittlern dazu jeweils Mitte Dezember ein Erhebungsformular zu[1].",
+     "Daten zu gebundenen Vermittlern erhebt die FINMA indirekt über ihre ordentliche Aufsicht über die Versicherungsunternehmen[1]."
+    ]
+   },
+   {
+    "heading": "Berichterstattung für das Geschäftsjahr 2025",
+    "items": [
+     "Die FINMA führt eine angepasste Erhebung durch, deren Daten voraussichtlich weitgehend denen des Geschäftsjahrs 2024 entsprechen[1].",
+     "Die Vermittler erhalten Mitte Dezember eine Information zur Veröffentlichung der Erhebung auf der EHP[1].",
+     "Die Erhebung war bis 31.05.2026 einzureichen[1].",
+     "Die FINMA verlinkt eine Schritt-für-Schritt-Anleitung, die auf der Seite als zuletzt am 09.12.2025 geändert und in DE, FR, IT und EN verfügbar ausgewiesen ist[1]."
+    ]
+   },
+   {
+    "heading": "Berichterstattung für das Geschäftsjahr 2026: Ankündigung",
+    "items": [
+     "Eine verlinkte Tabelle führt die Kennzahlen und Informationen auf, die die FINMA für 2026 bei den registrierten Vermittlern erhebt[1].",
+     "Die FINMA behält sich punktuelle Anpassungen vor, wenn die Auswertung der Erhebung 2025 für die Aufsicht wichtige Erkenntnisse ergibt[1].",
+     "Die Seite weist für das Dokument „Kennzahlen und Informationen für die jährliche Berichterstattung“ den 21.12.2023 als letzte Änderung und die Sprachen DE, FR, IT und EN aus[1]."
+    ]
+   },
+   {
+    "heading": "Anleitung, 1 Einleitung",
+    "items": [
+     "Die Anleitung richtet sich an die Berechtigungsverantwortliche Person (BVA) einer juristischen Person oder eines Einzelunternehmens[3].",
+     "Sie führt durch die EHP, damit die jährliche Berichterstattung ausgefüllt und bei der FINMA eingereicht werden kann[3]."
+    ]
+   },
+   {
+    "heading": "Anleitung, 2 Schritt-für-Schritt-Anleitung",
+    "items": [
+     "Der Zugang erfolgt über die automatisierte E-Mail oder https://ehp.finma.ch/gesamtumfrage mit Benutzername, Passwort und sechsstelligem SMS-Code[3].",
+     "Nach der Wahl des Instituts oben rechts und des Menüs „Erhebungen“ wird über das Personensymbol in der Kachel das Feld „Manager/in“ gepflegt und gespeichert[3].",
+     "Als Manager/in sind nur die BVA oder Benutzer mit Berechtigungen unter „Administration“ wählbar. Dazu verweist die Anleitung auf Kapitel 3 der Online-Hilfe[3].",
+     "Die hinterlegten Personen öffnen die Erhebung und füllen das Formular unter „Formulare“ aus[3].",
+     "In Kapitel 3.5 lässt sich ein fehlender Versicherer über „Anderes Versicherungsunternehmen“ mit Namen erfassen. Ohne ausbezahlte Provisionen können die entsprechenden Felder leer bleiben[3].",
+     "Nach Korrektur der Adressdaten und erfolgreicher Prüfung über „Eingabe überprüfen“ wird das Dokument gespeichert, geschlossen und über „Einreichen“ übermittelt[3].",
+     "Vor der Übermittlung lässt sich noch abbrechen und korrigieren. Nach der Einreichung steht der Status auf „Eingereicht an FINMA“, und die Erhebung wird geschlossen[3]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Bis wann ist der Bericht für das Geschäftsjahr 2026 einzureichen?",
+    "a": "Der Bericht ist jeweils bis spätestens am 31. Mai nach dem Geschäftsjahr einzureichen[1]. Für das Geschäftsjahr 2026 ist das der 31.05.2027."
+   },
+   {
+    "q": "Wer meldet die Daten angestellter Vermittler?",
+    "a": "Die Erhebung läuft über das Einzelunternehmen, die Personengesellschaft oder die juristische Person, in deren Namen die angestellte Person Versicherungsverträge anbietet oder abschließt[1]."
+   },
+   {
+    "q": "Wie werden gebundene Vermittler erfasst?",
+    "a": "Die FINMA erhebt ihre Kennzahlen und Informationen indirekt, im Rahmen der ordentlichen Aufsicht über die Versicherungsunternehmen[1]."
+   },
+   {
+    "q": "Wer darf die Erhebung in der EHP bearbeiten?",
+    "a": "Die unter „Manager/in“ hinterlegten Personen. Wählbar sind nur die BVA oder Benutzer mit entsprechenden Berechtigungen unter „Administration“[3]."
+   }
+  ],
+  "impact": "mittel",
+  "open_points": [
+   "Der Inhalt der Kennzahlentabelle für 2026 und des Erhebungsformulars liegt nicht vor; einzelne Datenfelder sind daher offen. Die Tabelle trägt laut FINMA-Seite als letztes Änderungsdatum den 21.12.2023. Kennzahlen für spätere Geschäftsjahre nennt die Quelle nicht.",
+   "Die Quellen nennen keine Folgen verspäteter oder fehlender Einreichung, definieren gebundene Vermittler nicht und beschreiben deren indirekte Erhebung nicht näher. Die Anleitung nennt die Personengesellschaft nicht ausdrücklich.",
+   "Die Anleitung ist auf den 08.12.2025 datiert, die FINMA-Seite nennt 09.12.2025 als letzte Änderung. Die französische Fassung ist nur lückenhaft lesbar. Das FINMA-Porträt von 2017 enthält nichts zur Berichterstattung und wurde nicht verwendet."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Fristenkontrolle für den Bericht zum 31. Mai",
+     "change": "Der Bericht zum abgelaufenen Geschäftsjahr muss jeweils bis spätestens 31. Mai über die EHP eingereicht sein[1]. Für das Geschäftsjahr 2026 gilt der 31.05.2027.",
+     "steps": [
+      "Compliance erfasst die Frist 31.05.2027 mit einer verantwortlichen Person und Stellvertretung im Fristenkalender.",
+      "Die verantwortliche Person setzt interne Vorlauftermine für Datenlieferung, Qualitätssicherung, Validierung und Freigabe.",
+      "Compliance legt nach der Übermittlung den Status „Eingereicht an FINMA“ mit Datum als Nachweis ab[3]."
+     ]
+    },
+    {
+     "name": "Abgleich von Kennzahlentabelle und Erhebungsformular 2026",
+     "change": "Die FINMA hat die Kennzahlen für 2026 angekündigt, kann den Umfang aber nach Auswertung der Erhebung 2025 punktuell anpassen[1]. Ein einmaliger Abgleich mit der Ankündigung reicht deshalb nicht sicher aus.",
+     "steps": [
+      "Der Fachbereich ordnet jeder Position der Tabelle eine Datenquelle, eine verantwortliche Stelle und eine Berechnungsweise zu.",
+      "Nach Bereitstellung des Formulars vergleicht Compliance jede Position mit der Tabelle und führt eine Liste der Abweichungen.",
+      "Die verantwortlichen Stellen schließen neue Datenlücken mit festem Termin vor dem 31.05.2027.",
+      "Unklare Positionen klärt Compliance über vermittler.aufsicht@finma.ch und dokumentiert die Antwort[1]."
+     ]
+    },
+    {
+     "name": "Vollständigkeit der Versicherer- und Provisionsangaben",
+     "change": "Kapitel 3.5 des Formulars verlangt die Auswahl von Versicherungsunternehmen und enthält Felder im Zusammenhang mit Provisionen. Fehlende Versicherer sind über „Anderes Versicherungsunternehmen“ namentlich zu erfassen[3].",
+     "steps": [
+      "Der Fachbereich stellt eine Liste der relevanten Versicherungsunternehmen samt Provisionsdaten für das Geschäftsjahr zusammen.",
+      "Das Rechnungswesen stimmt die Provisionsangaben mit den Buchungsdaten ab und dokumentiert Differenzen mit Begründung.",
+      "Die bearbeitende Person erfasst nicht auffindbare Versicherer als „Anderes Versicherungsunternehmen“ mit Namen[3].",
+      "Leere Provisionsfelder gibt die prüfende Person nur frei, wenn belegt ist, dass keine Provisionen ausbezahlt wurden[3]."
+     ]
+    },
+    {
+     "name": "Validierung und Freigabe vor der Einreichung",
+     "change": "Vor der Übermittlung ist mit „Eingabe überprüfen“ zu kontrollieren, ob alle Angaben erfasst sind und keine Validierungsfehler bestehen[3]. Die technische Prüfung sollte um eine fachliche Freigabe ergänzt werden.",
+     "steps": [
+      "Die bearbeitende Person führt „Eingabe überprüfen“ aus und behebt alle Validierungsfehler[3].",
+      "Eine zweite Person gleicht wesentliche Kennzahlen mit den Quelldaten ab und dokumentiert die Freigabe als interne Empfehlung.",
+      "Die bearbeitende Person kontrolliert die Adressdaten und korrigiert oder ergänzt sie[3].",
+      "Nach „Einreichen“ und Bestätigung hält sie den Status „Eingereicht an FINMA“ fest[3]."
+     ]
+    },
+    {
+     "name": "EHP-Berechtigungen und Anmeldung",
+     "change": "Für die Anmeldung sind Benutzername, Passwort und ein SMS-Code nötig. Bearbeitung und Einreichung setzen die Zuweisung als Manager/in mit passender Berechtigung voraus[3].",
+     "steps": [
+      "Die BVA gleicht die Berechtigungen unter „Administration“ mit den aktuellen Zuständigkeiten ab und entfernt veraltete Zugänge.",
+      "Die vorgesehenen Personen testen vor der Bearbeitungsphase die Anmeldung einschließlich SMS-Code.",
+      "Die BVA wählt oben rechts das richtige Institut, trägt die zuständige Person als „Manager/in“ ein und speichert[3]."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Jährlicher Berichtszyklus Versicherungsvermittlung",
+     "change": "Der Zyklus hat feste Eckpunkte: Publikation der Kennzahlen für das Folgejahr bis 30. September, Erhebungsformular Mitte Dezember, Geschäftsjahresende am 31. Dezember und Einreichung bis 31. Mai[1].",
+     "steps": [
+      "Compliance sichtet nach dem 30. September die publizierten Kennzahlen für das Folgejahr und meldet neuen Datenbedarf an die Fachbereiche.",
+      "Die Fachbereiche richten die Datenerfassung möglichst vor Beginn des betroffenen Geschäftsjahres ein.",
+      "Ab Mitte Dezember kontrolliert die BVA E-Mail-Eingang und EHP und weist die Bearbeitung zu.",
+      "Nach dem Geschäftsjahresende erstellt der Fachbereich die Daten zum Stichtag, sodass Prüfung und Einreichung vor dem 31. Mai abgeschlossen sind."
+     ]
+    },
+    {
+     "name": "Datenbündelung für angestellte Vermittler",
+     "change": "Die FINMA erhebt Daten angestellter natürlicher Personen über das Unternehmen, in dessen Namen sie Versicherungsverträge anbieten oder abschließen[1]. Das Unternehmen braucht dafür einen vollständigen Personen- und Datenbestand.",
+     "steps": [
+      "Personal und Vertrieb führen eine abgestimmte Liste der registrierten Vermittler im Anstellungsverhältnis nach Art. 183 Buchst. c AVO.",
+      "Der Vertrieb ordnet die laut Formular benötigten Tätigkeitsdaten dem Unternehmen zu, in dessen Namen die Personen handeln.",
+      "Compliance gleicht Ein- und Austritte des Geschäftsjahres mit der Liste ab und dokumentiert, wie sie in den Daten behandelt wurden."
+     ]
+    },
+    {
+     "name": "Datenweg für gebundene Vermittler bei Versicherern",
+     "change": "Die FINMA erhebt Daten zu gebundenen Vermittlern indirekt im Rahmen der ordentlichen Aufsicht über die Versicherungsunternehmen[1]. Versicherer sind damit Teil des Datenwegs.",
+     "steps": [
+      "Versicherer benennen eine Stelle, die Anfragen der FINMA zu gebundenen Vermittlern koordiniert.",
+      "Diese Stelle dokumentiert, welche Daten zu gebundenen Vermittlern in welchen Systemen verfügbar sind.",
+      "Compliance klärt bei Unklarheiten über Umfang und Weg der Erhebung die Anforderungen mit der FINMA."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Arbeitsanweisung FINMA-Berichterstattung Versicherungsvermittlung",
+     "change": "Eine interne Arbeitsanweisung sollte Rechtsgrundlagen, Termine, Datenweg und die EHP-Schritte zusammenführen. Grundlage sind Art. 190b AVO, Art. 93 AVO-FINMA und die FINMA-Anleitung[1, 3].",
+     "steps": [
+      "Compliance beschreibt Meldepflichtige, Erhebung angestellter Personen über das Unternehmen und, bei Versicherern, den indirekten Weg für gebundene Vermittler.",
+      "Die Anweisung legt BVA, Manager/in, Datenlieferanten, Freigabe und Stellvertretungen fest.",
+      "Sie verankert den jährlichen Abgleich der publizierten Kennzahlen mit den Datenquellen.",
+      "Sie bestimmt, welche Nachweise zu Validierung und Einreichung abgelegt werden."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Überwacht die Frist 31. Mai, gleicht Kennzahlentabelle und Formular ab, koordiniert Rückfragen an die FINMA und sichert den Einreichungsnachweis.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Vertrieb / Markt",
+     "detail": "Liefert Tätigkeitsdaten und Angaben zu Versicherungsunternehmen, soweit Tabelle und Formular sie verlangen, und pflegt die Zuordnung der Vermittler.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Rechnungswesen / Einkauf",
+     "detail": "Stimmt als empfohlene Datenquelle die Provisionsangaben zum Kapitel 3.5 des Formulars mit den Buchungen ab.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Personal",
+     "detail": "Liefert Angaben zu Anstellungsverhältnissen registrierter Vermittler, weil deren Erhebung über das Unternehmen läuft.",
+     "workload": "gering"
+    },
+    {
+     "name": "IT",
+     "detail": "Unterstützt bei Bedarf die Datenauszüge aus internen Systemen für die publizierten Kennzahlen.",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, finma.ch",
+    "url": "https://www.finma.ch/de/ueberwachung/versicherungsvermittler/berichterstattung-an-die-finma/"
+   },
+   {
+    "label": "finma-ein-portraet",
+    "url": "https://www.finma.ch/~/media/finma/dokumente/dokumentencenter/myfinma/6finmapublic/finma-ein-portraet.pdf?sc_lang=de&hash=19B74823599D4A63B952EE93E938834E"
+   },
+   {
+    "label": "schrittfrschrittanleitung-zur-erfassung-der-berichterstattung-als-versicherungsvermittlerin-oder-ver",
+    "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/1bewilligung/versicherungsvermittler/schrittfrschrittanleitung-zur-erfassung-der-berichterstattung-als-versicherungsvermittlerin-oder-ver.pdf?sc_lang=de&hash=0B696677B808D9EF1E564F6612A7980B"
+   },
+   {
+    "label": "schrittfrschrittanleitung-zur-erfassung-der-berichterstattung-als-versicherungsvermittlerin-oder-ver",
+    "url": "https://www.finma.ch/fr/~/media/finma/dokumente/dokumentencenter/myfinma/1bewilligung/versicherungsvermittler/schrittfrschrittanleitung-zur-erfassung-der-berichterstattung-als-versicherungsvermittlerin-oder-ver.pdf?sc_lang=fr&hash=D115BF979506F4A03A98B4EA8F84C06D"
+   }
+  ],
+  "meta": {
+   "generated": "2026-11-29",
+   "model": "sonnet",
+   "source": "HTML, 4 Quelle(n), 39474 Zeichen, gekürzt auf 40531",
+   "dropped": 0,
+   "tokens": 40645
+  }
+ },
  "chvag-2026-11-23-finma-erhoeht-aufsichtsabgabe-fuer-versicherungsvermittler-ab-2027": {
   "h1": "Versicherungsvermittler: FINMA-Aufsichtsabgabe steigt 2027 auf CHF 1'575 (VAG)",
   "seo_title": "Aufsichtsabgabe Versicherungsvermittler 2027: CHF 1'575",
@@ -28628,6 +29475,470 @@
    "source": "HTML, 2 Quelle(n), 172228 Zeichen, gekürzt auf 74417",
    "dropped": 0,
    "tokens": 52502
+  }
+ },
+ "csrd-2026-02-26-omnibus-i-richtlinie-eu-2026-470-aendert-csrd-und-csddd": {
+  "h1": "Omnibus I: Änderungen an CSRD und CSDDD (Richtlinie (EU) 2026/470)",
+  "seo_title": "Omnibus I: neue CSRD- und CSDDD-Schwellen (2026/470)",
+  "meta_description": "CSRD-Pflicht nur noch über 450 Mio. EUR Umsatz und 1.000 Beschäftigte. CSDDD: Schwellen von 5.000 Beschäftigten und 1,5 Mrd. EUR, Anwendung ab 2029.",
+  "lead": "Die Richtlinie (EU) 2026/470 verengt die Nachhaltigkeitsberichterstattung auf sehr große Unternehmen, auch bei Kreditinstituten und Versicherern, und entschärft die CSDDD. Sie ist seit dem 18.03.2026 in Kraft; die CSRD-Änderungen sind bis 19.03.2027 und die CSDDD-Änderungen bis 26.07.2028 umzusetzen.",
+  "aka": [
+   "Omnibus I Richtlinie",
+   "Richtlinie (EU) 2026/470",
+   "CSRD Änderungsrichtlinie 2026",
+   "CSDDD Omnibus",
+   "Omnibus Nachhaltigkeitsberichterstattung"
+  ],
+  "summary": "Nach CSRD berichten sollen nur noch Unternehmen, Gruppen und Emittenten mit über 450 Mio. EUR Nettoumsatz und im Schnitt über 1.000 Beschäftigten. Das gilt auch für Kreditinstitute und Versicherer; kapitalmarktorientierte KMU sind ausgenommen[1].\n\nBisherige Erstanwender, die die neuen Kriterien verfehlen, fallen für Geschäftsjahre ab dem 01.01.2027 aus der Pflicht. Für Geschäftsjahre mit Beginn zwischen dem 01.01.2025 und dem 31.12.2026 dürfen die Mitgliedstaaten sie befreien[1].\n\nUnternehmen mit im Schnitt höchstens 1.000 Beschäftigten dürfen für die CSRD-Berichterstattung Angaben verweigern, die über die festgelegte Obergrenze hinausgehen. Datenerhebungen für andere Zwecke, etwa das Risikomanagement, erfasst diese Grenze nicht[1].\n\nDie ESRS werden grundlegend vereinfacht, sektorspezifische Standards und Standards für hinreichende Prüfungssicherheit entfallen. Die Frist für die Standards zur Bestätigung verschiebt sich auf den 01.07.2027[1].\n\nDie CSDDD-Schwellen steigen auf 5.000 Beschäftigte und 1,5 Mrd. EUR Umsatz, die Anwendung verschiebt sich auf den 26.07.2029. Klimaplan und unionsweite Haftungsregelung entfallen, die Obergrenze für Zwangsgelder liegt einheitlich bei 3 % des weltweiten Nettoumsatzes[1].",
+  "overview": [
+   "Berichtigt oder neu erlassen wird hier nichts Eigenständiges: Die „Richtlinie (EU) 2026/470 des Europäischen Parlaments und des Rates vom 24. Februar 2026 zur Änderung der Richtlinien 2006/43/EG, 2013/34/EU, (EU) 2022/2464 und (EU) 2024/1760 im Hinblick auf bestimmte Anforderungen an die Nachhaltigkeitsberichterstattung und die Sorgfaltspflichten von Unternehmen“ ist ein Änderungsrechtsakt. Sie wurde am 26.02.2026 im Amtsblatt veröffentlicht und betrifft neben CSRD (Richtlinie (EU) 2022/2464) und CSDDD (Richtlinie (EU) 2024/1760) auch die Richtlinie 2006/43/EG zur Abschlussprüfung und die Richtlinie 2013/34/EU[1]. Anlass ist die Vereinfachungsagenda der Kommission vom 11.02.2025. Ziel ist weniger Berichtsaufwand und mehr Wettbewerbsfähigkeit, wobei an den Zielen des europäischen Grünen Deals und des Aktionsplans zur Finanzierung nachhaltigen Wachstums festgehalten werden soll[1].",
+   "Für Institute zählen vor allem drei Prüfaufgaben. Erstens ist die eigene Berichtspflicht auf Einzel- und Gruppenebene anhand der neuen Schwellen zu bestimmen[1]. Zweitens müssen Datenanfragen an kleinere Unternehmen nach ihrem Zweck getrennt werden, weil die neue Obergrenze nur für die CSRD-Berichterstattung gilt[1]. Drittens ist die CSDDD-Betroffenheit mit neuen Schwellen, geändertem Pflichtenumfang und späterem Anwendungsbeginn neu zu planen[1]. Die folgende Darstellung stützt sich auf die Erwägungsgründe (ErwG). Der ausgewertete Quellenauszug endet zu Beginn des verfügenden Teils."
+  ],
+  "facts": [
+   {
+    "label": "Rechtsakt",
+    "value": "Richtlinie (EU) 2026/470 vom 24.02.2026, ABl. L vom 26.02.2026"
+   },
+   {
+    "label": "CSRD-Schwellen",
+    "value": "Über 450 Mio. EUR Nettoumsatz und im Schnitt über 1.000 Beschäftigte"
+   },
+   {
+    "label": "CSDDD-Schwellen",
+    "value": "Angehoben auf 5.000 Beschäftigte und 1,5 Mrd. EUR Umsatz"
+   },
+   {
+    "label": "Inkrafttreten",
+    "value": "18.03.2026"
+   },
+   {
+    "label": "Umsetzung",
+    "value": "CSRD-Änderungen bis 19.03.2027, CSDDD-Änderungen bis 26.07.2028"
+   },
+   {
+    "label": "CSDDD-Anwendung",
+    "value": "Für alle erfassten Unternehmen verschoben auf den 26.07.2029"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Kreditinstitute",
+    "note": "CSRD nur oberhalb der neuen Schwellen",
+    "detail": "Die Begrenzung auf über 450 Mio. EUR Nettoumsatz und über 1.000 Beschäftigte gilt auch für Kreditinstitute, unabhängig von der Rechtsform.",
+    "status": "teilweise"
+   },
+   {
+    "name": "Versicherer",
+    "note": "Gleiche Begrenzung wie bei Banken",
+    "detail": "Die Beschränkung der Einzelberichterstattung auf sehr große Unternehmen soll auch für Versicherungsunternehmen gelten.",
+    "status": "teilweise"
+   },
+   {
+    "name": "Emittenten",
+    "note": "Neue Schwellen und Anwendungsdaten",
+    "detail": "Auch für Emittenten gelten die neuen Größenkriterien. Bisherige Erstanwender darunter fallen für Geschäftsjahre ab 01.01.2027 heraus.",
+    "status": "teilweise"
+   },
+   {
+    "name": "Börsennotierte KMU",
+    "note": "Aus der CSRD-Pflicht ausgenommen",
+    "detail": "Kapitalmarktorientierte kleine und mittlere Unternehmen werden von der Nachhaltigkeitsberichterstattung ausgenommen. Freiwillige Berichte bleiben möglich.",
+    "status": "nicht betroffen"
+   },
+   {
+    "name": "Drittlandkonzerne",
+    "note": "Neue Umsatzschwellen nach Art. 40a",
+    "detail": "Die Schwelle für das Drittlandunternehmen steigt auf 450 Mio. EUR; für EU-Tochter oder Zweigniederlassung sind 200 Mio. EUR festgesetzt.",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "ErwG 7, 8, 11; RL 2013/34/EU",
+    "title": "CSRD-Anwendungsbereich stark verengt",
+    "text": "Vorher: Nach Art. 19a Abs. 1 mussten große Unternehmen und kapitalmarktorientierte KMU ohne Kleinstunternehmen auf Einzelebene berichten. Nachher: Die Pflicht soll auf Unternehmen mit über 450 Mio. EUR Nettoumsatz und im Geschäftsjahr durchschnittlich über 1.000 Beschäftigten begrenzt werden. Beide Kriterien müssen erfüllt sein. Der engere Bereich soll auch für Gruppen und Emittenten gelten, ebenso für Kreditinstitute und Versicherer. Die Angaben zu den wichtigsten immateriellen Ressourcen werden an dieselben Größen geknüpft. Maßgeblich ist die nationale Umsetzung. Die Änderung ist materiell: Institute müssen ihre Pflicht je Einheit neu feststellen[1]."
+   },
+   {
+    "ref": "ErwG 30–33; Art. 5 Abs. 2 CSRD",
+    "title": "Anwendungsdaten und Ausstieg der ersten Welle",
+    "text": "Vorher: Art. 5 Abs. 2 staffelte den Beginn nach Größe und nannte auch kapitalmarktorientierte KMU. Nachher: Die erste Gruppe nach Unterabs. 1 Buchst. a ist auf drei Geschäftsjahre ab dem 01.01.2024 begrenzt. Buchst. b gilt für Geschäftsjahre, die am oder nach dem 01.01.2027 beginnen. Wer unter Buchst. a, aber nicht unter den neuen Buchst. b fällt, ist ab diesen Geschäftsjahren nicht mehr erfasst. Für Beginne zwischen dem 01.01.2025 und dem 31.12.2026 dürfen Mitgliedstaaten befreien. Für Emittenten gilt Entsprechendes nach Unterabs. 3. Die Befreiung ist eine Option und braucht eine rechtssichere nationale Umsetzung[1]."
+   },
+   {
+    "ref": "ErwG 12, 21; Art. 19a Abs. 3",
+    "title": "Obergrenze für Datenanfragen in der Wertschöpfungskette",
+    "text": "Neu geschützt sind Unternehmen der Wertschöpfungskette mit durchschnittlich höchstens 1.000 Beschäftigten im vorangegangenen Geschäftsjahr. Berichtspflichtige dürfen für die CSRD-Berichterstattung keine Angaben anfordern, die die Beschränkungen überschreiten. Diese berücksichtigen den freiwilligen Standard. Geschützte Unternehmen dürfen Mehrangaben verweigern. Wer sie dennoch erbittet, muss die zusätzlichen Angaben benennen und auf das Ablehnungsrecht hinweisen. Eine Selbsterklärung zur Größe genügt, außer ihre offensichtliche Unrichtigkeit war bekannt oder musste bekannt sein. Die Grenze erfasst weder freiwilligen Austausch noch Erhebungen für Sorgfaltspflichten oder Risikomanagement. Schätzungen sind gegebenenfalls zulässig[1]."
+   },
+   {
+    "ref": "ErwG 18, 20, 21; Art. 29b",
+    "title": "ESRS-Überarbeitung, keine Sektorstandards",
+    "text": "Die Kommission wird innerhalb von sechs Monaten nach Inkrafttreten die ersten ESRS per delegiertem Rechtsakt grundlegend überarbeiten. Weniger wichtige Datenpunkte entfallen, quantitative haben möglichst Vorrang, Pflicht und Freiwilligkeit werden klarer getrennt und die Wesentlichkeit wird präzisiert. Vorher: Für sektorspezifische Standards bestand eine Befugnis, das erste Paket war bis 30.06.2026 vorgesehen. Nachher: Die Befugnis wird gestrichen; sektorbezogene Leitlinien sind möglich. Bei Akteuren mit höchstens 1.000 Beschäftigten dürfen die ESRS keine Angaben erzwingen, die über den freiwilligen Standard hinausgehen. Vorher galt eine solche Grenze für KMU, gemessen am Standard für börsennotierte KMU[1]."
+   },
+   {
+    "ref": "ErwG 14, 17, 19",
+    "title": "Auslassungen, Beteiligungsgesellschaften, M&A",
+    "text": "Unter Vorbehalt der Bestätigung dürfen Informationen ausgelassen werden: bei erheblichem Nachteil für die Marktstellung unter besonderen Bedingungen, bei Geschäftsgeheimnissen zu geistigem Eigentum, Know-how, Technik oder Innovation, bei Verschlusssachen, bei anderweitig geschützten Informationen sowie zum Schutz von Privatsphäre und Sicherheit. Bestimmte Beteiligungsgesellschaften mit voneinander unabhängigen Beteiligungen und ohne Einmischung in deren Verwaltung dürfen konsolidierte Angaben weglassen. Mutterunternehmen dürfen im Jahr erworbene oder verschmolzene Einheiten erst im Folgejahr einbeziehen und ausgeschiedene für das Jahr weglassen. Wichtige Ereignisse sind dann trotzdem im Konzernlagebericht anzugeben[1]."
+   },
+   {
+    "ref": "ErwG 24, 25; Art. 29d, 33",
+    "title": "Digitale Auszeichnung und Organverantwortung",
+    "text": "Vorher: Art. 29d sieht für Berichtspflichtige das einheitliche elektronische Berichtsformat und die Auszeichnung der Nachhaltigkeitsberichterstattung nach der Delegierten Verordnung (EU) 2019/815 vor. Nachher wird klargestellt: Solange diese Verordnung keine Auszeichnungsregeln für die Nachhaltigkeitsberichterstattung enthält, besteht keine Pflicht zur Auszeichnung. Zudem dürfen Mitgliedstaaten die gemeinsame Organverantwortung für die Digitalisierung des Lageberichts auf dessen Veröffentlichung im einheitlichen elektronischen Format einschließlich Auszeichnung beschränken. Das zweite ist eine Option, deren Nutzung von der nationalen Umsetzung abhängt[1]."
+   },
+   {
+    "ref": "ErwG 26; Art. 40a",
+    "title": "Neue Schwellen für Drittlandunternehmen",
+    "text": "Vorher: Erfasst waren Drittlandunternehmen mit über 150 Mio. EUR Nettoumsatz in der Union über bestimmte EU-Tochterunternehmen oder, ohne solche, über Zweigniederlassungen mit über 40 Mio. EUR. Nachher: Die Schwelle für das Drittlandunternehmen steigt auf 450 Mio. EUR. Für den Nettoumsatz der Tochter oder Zweigniederlassung werden 200 Mio. EUR festgesetzt. Diese Einheiten müssen nur den Nachhaltigkeitsbericht des Drittlandunternehmens veröffentlichen und zugänglich machen. Drittland-Beteiligungsgesellschaften mit voneinander unabhängigen Beteiligungen dürfen von der Veröffentlichung absehen[1]."
+   },
+   {
+    "ref": "ErwG 3–6; RL 2006/43/EG",
+    "title": "Bestätigung der Nachhaltigkeitsberichte",
+    "text": "Die Frist für die Standards zur Bestätigung nach Art. 26a Abs. 1 verschiebt sich vom 01.10.2026 auf den 01.07.2027. Die Vorgabe zu Standards für hinreichende Prüfungssicherheit, bisher bis 01.10.2028, wird gestrichen. Prüfungsgesellschaften, die Nachhaltigkeitsberichte bestätigen wollen, sollen nicht mehr gleichwertige Zulassungsanforderungen wie für die Abschlussprüfung erfüllen müssen. Es genügt mindestens ein verantwortlicher Nachhaltigkeitspartner, der die Anforderungen erfüllt und im Mitgliedstaat als Abschlussprüfer zugelassen ist. Für Drittlandprüfer gelten übergangsweise eine vereinfachte Registrierung und eine Befreiung von der Aufsicht[1]."
+   },
+   {
+    "ref": "ErwG 37, 46, 51; CSDDD",
+    "title": "CSDDD: höhere Schwellen und späterer Start",
+    "text": "Vorher: 1.000 Beschäftigte und 450 Mio. EUR Umsatz. Nachher: 5.000 Beschäftigte und 1,5 Mrd. EUR Umsatz. Für Franchise- und Lizenzfälle steigen die Schwellen auf 75 Mio. EUR Lizenzgebühren und 275 Mio. EUR Umsatz. Die Umsetzungsfrist verlängert sich um ein Jahr. Die Anwendungsfristen werden vereinheitlicht und die Anwendung für alle Unternehmen auf den 26.07.2029 verschoben. Weitere Fristen werden angepasst. Die Kommission soll bis zum 26.07.2027 allgemeine Leitlinien zu den Sorgfaltspflichten annehmen. Materielle Folge: Die Betroffenheit ist neu zu bestimmen[1]."
+   },
+   {
+    "ref": "ErwG 39–45; Art. 8 CSDDD",
+    "title": "CSDDD: risikobasierte Prüfung, weniger Abfragen",
+    "text": "Zuerst ist eine Scoping-Untersuchung nur mit vernünftigerweise verfügbaren Informationen durchzuführen, in der Regel ohne Abfragen bei Geschäftspartnern. Darauf folgt eine eingehende Bewertung dort, wo Auswirkungen am wahrscheinlichsten und schwerwiegendsten sind. Bei gleichrangigen Bereichen dürfen direkte Geschäftspartner vorgezogen werden. Abfragen müssen erforderlich sein und sollen gezielt, zumutbar und verhältnismäßig sein; bei Partnern unter 5.000 Beschäftigten nur, wenn die Information anders nicht vernünftigerweise zu erlangen ist. Digitale Lösungen und Brancheninitiativen sind nutzbar. Als letztes Mittel kommt insbesondere die Aussetzung der Geschäftsbeziehung in Betracht. Die Stakeholder-Einbindung wird auf unmittelbar Betroffene und bestimmte Phasen begrenzt[1]."
+   },
+   {
+    "ref": "ErwG 47–49; Art. 27 CSDDD",
+    "title": "CSDDD: Klimaplan, Sanktionen und Haftung",
+    "text": "Die Bestimmungen zum Plan zur Minderung der Folgen des Klimawandels werden aufgehoben. Vorher: Zwangsgelder mussten sich nach dem weltweiten Nettoumsatz richten. Nachher: Diese Vorgabe entfällt, die Mitgliedstaaten müssen aber eine einheitliche Obergrenze von 3 % des weltweiten Nettoumsatzes festlegen. Aufsichtsbehörden berücksichtigen den Umsatz, bei Gruppen den konsolidierten Umsatz der obersten Muttergesellschaft, zusammen mit den Kriterien des Art. 27 Abs. 2. Die unionsweite Haftungsregelung, die Vorgabe zu Verbandsklagen und die Pflicht zur zwingenden Anwendung bei fremdem Recht werden gestrichen. Haftet ein Unternehmen und ist durch den Verstoß ein Schaden entstanden, sollen Opfer vollständig entschädigt werden können[1]."
+   },
+   {
+    "ref": "ErwG 36, 38, 50; Art. 4, 36 CSDDD",
+    "title": "CSDDD: Harmonisierung und Überprüfung",
+    "text": "Die vollständige Harmonisierung wird auf weitere Kernaspekte ausgeweitet: Ermittlung, Priorisierung, Bekämpfung negativer Auswirkungen, Beschwerde- und Meldemechanismus, Überwachung und Berichterstattung. Strengere Regeln zu anderen Aspekten und spezifischere Vorschriften, etwa zu bestimmten Produkten, Dienstleistungen oder Situationen, bleiben möglich. Allgemeine oder ganze Branchen erfassende Sorgfaltsregeln zählen nicht dazu. Die Grenzen des Anwendungsbereichs werden präzisiert. Die Überprüfungsregel wird geändert: Bisher sollte die Kommission bis 26.07.2026 zu zusätzlichen Sorgfaltspflichten für regulierte Finanzunternehmen berichten. Diese Frist gilt laut ErwG 50 als zu kurz, um Erfahrungen mit dem neuen Rahmen einzubeziehen[1]."
+   }
+  ],
+  "todos": [
+   "CSRD-Betroffenheit je Rechtseinheit, Gruppe und Emittent anhand beider Schwellen feststellen und mit Datengrundlage dokumentieren.",
+   "Nationale Umsetzung verfolgen, besonders die Befreiungsoption für Geschäftsjahre mit Beginn zwischen dem 01.01.2025 und dem 31.12.2026.",
+   "ESG-Datenanfragen an Unternehmen mit höchstens 1.000 Beschäftigten nach Zweck trennen und für CSRD-Abfragen Obergrenze und Hinweis auf das Ablehnungsrecht einbauen.",
+   "CSDDD-Betroffenheit mit den neuen Schwellen prüfen und das Umsetzungsprojekt auf die Anwendung ab dem 26.07.2029 ausrichten."
+  ],
+  "timeline": [
+   {
+    "date": "26.02.2026",
+    "label": "Veröffentlichung im Amtsblatt",
+    "kind": "kern"
+   },
+   {
+    "date": "18.03.2026",
+    "label": "Inkrafttreten",
+    "kind": "schritt"
+   },
+   {
+    "date": "01.01.2027",
+    "label": "Neue CSRD-Kriterien ab GJ",
+    "kind": "schritt"
+   },
+   {
+    "date": "19.03.2027",
+    "label": "Umsetzung CSRD-Änderungen",
+    "kind": "frist"
+   },
+   {
+    "date": "01.07.2027",
+    "label": "Standards zur Bestätigung",
+    "kind": "frist"
+   },
+   {
+    "date": "26.07.2027",
+    "label": "CSDDD-Leitlinien der KOM",
+    "kind": "frist"
+   },
+   {
+    "date": "26.07.2028",
+    "label": "Umsetzung CSDDD-Änderungen",
+    "kind": "frist"
+   },
+   {
+    "date": "26.07.2029",
+    "label": "Anwendung CSDDD",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Hintergrund und Prüfungswesen (ErwG 1 bis 6)",
+    "items": [
+     "Die Änderungen setzen die Vereinfachungsagenda vom 11.02.2025 um. Sie sollen den Berichtsaufwand senken und die Wettbewerbsfähigkeit stärken, ohne die Ziele des Grünen Deals und des Aktionsplans aufzugeben[1].",
+     "Für die Zulassung von Prüfungsgesellschaften zur Bestätigung genügt mindestens ein verantwortlicher Nachhaltigkeitspartner, der als Abschlussprüfer zugelassen ist. Die bisher verlangte Gleichwertigkeit mit den Anforderungen der Abschlussprüfung gilt als unverhältnismäßig[1].",
+     "Die Standards zur Bestätigung sind nun bis 01.07.2027 statt bis 01.10.2026 anzunehmen. Die Kommission soll Bedenken zur nötigen Flexibilität bei spezifischen Risiken und kritischen Problemen berücksichtigen[1].",
+     "Die Pflicht, nach einer Machbarkeitsbewertung bis 01.10.2028 Standards für hinreichende Prüfungssicherheit anzunehmen, wird gestrichen. Das soll höhere Bestätigungskosten verhindern[1].",
+     "Prüfer und Prüfungsunternehmen aus Drittländern erhalten übergangsweise eine vereinfachte Registrierung gegen bestimmte Informationen und eine Befreiung von der Aufsicht. Fehlen die Informationen, soll die Behörde die Registrierung ablehnen[1]."
+    ]
+   },
+   {
+    "heading": "CSRD-Anwendungsbereich, Finanzsektor und Wertschöpfungskette (ErwG 7 bis 13)",
+    "items": [
+     "Die Berichtspflicht soll nur Unternehmen mit über 450 Mio. EUR Nettoumsatz und über 1.000 Beschäftigten treffen, auch bei Gruppen, Emittenten, Kreditinstituten und Versicherern. Unterhalb davon bleibt freiwilliges Berichten möglich[1].",
+     "Zu prüfen ist, ob ESG-Anforderungen für den Finanzsektor an die CSRD-Pflichten angepasst werden sollen, einschließlich Erwartungen der ESAs und nationaler Aufsicht. Das gilt auch mit Blick auf nicht erfasste Unternehmen. Eine konkrete Anpassung ordnet ErwG 9 nicht an[1].",
+     "Die Europäische Finanzstabilisierungsfazilität (EFSF) wird von der Berichtsregelung ausgenommen und so wie der ESM behandelt[1].",
+     "Die Angaben zu wichtigsten immateriellen Ressourcen und ihrer Rolle für Geschäftsmodell und Wertschöpfung gelten nur noch oberhalb der neuen Größen[1].",
+     "Geschützte Unternehmen mit höchstens 1.000 Beschäftigten dürfen Angaben über die Obergrenze hinaus verweigern. Wer die Grenzen einhält, gilt hinsichtlich der Wertschöpfungskette als pflichterfüllend. Es soll nur Nötiges angefragt werden, auch weniger als im Standard. Prüfer sollen den Schutz beachten[1].",
+     "Verträge oder Rechtspflichten zu Angaben im Umfang des freiwilligen Standards bleiben unberührt, ebenso freiwilliger Austausch. Fehlende Daten dürfen gegebenenfalls geschätzt werden[1].",
+     "Der dreijährige Übergangszeitraum wird vereinfacht: Er beginnt mit dem Zeitpunkt, ab dem das Unternehmen berichtspflichtig ist[1]."
+    ]
+   },
+   {
+    "heading": "Auslassungen, KMU, Beteiligungsgesellschaften (ErwG 14 bis 17)",
+    "items": [
+     "Auslassungen wegen erheblicher Nachteile für die Marktstellung sollen die Ausnahme bleiben und an Bedingungen zum Schutz der Berichtsnutzer geknüpft sein. Dass Drittlandunternehmen nicht gleich berichten müssen, ist kein solcher Nachteil[1].",
+     "Auslassbar sind ferner Geschäftsgeheimnisse im Sinne der Richtlinie (EU) 2016/943 zu geistigem Eigentum, Know-how, Technik und Innovation, Verschlusssachen und rechtlich geschützte Informationen. Angaben, die Privatsphäre oder Sicherheit beeinträchtigen, müssen nicht offengelegt werden[1].",
+     "Die Befugnis für Standards für börsennotierte KMU wird gestrichen, ebenso Bezugnahmen auf Art. 29c. Das bisherige zweijährige Wahlrecht dieser KMU zur Nichtteilnahme entfällt als gegenstandslos[1].",
+     "Das Wahlrecht für Beteiligungsgesellschaften setzt voneinander unabhängige Geschäftsmodelle und Tätigkeiten sowie keine direkte oder indirekte Einmischung in die Verwaltung voraus. Aktionärsrechte wie das Stimmrecht bleiben unschädlich[1].",
+     "Eng verbundene Tochterunternehmen, etwa wenn eine Tätigkeit die andere ermöglicht oder unmittelbar stützt, schließen das Wahlrecht aus. Eigene Berichtspflichten anderer Gruppenunternehmen bleiben bestehen[1]."
+    ]
+   },
+   {
+    "heading": "ESRS, Gruppenänderungen und freiwillige Standards (ErwG 18 bis 23)",
+    "items": [
+     "Die ESRS-Überarbeitung soll auch die Kohärenz mit Unionsrecht einschließlich Finanzdienstleistungsvorschriften und die Interoperabilität mit globalen Standards verbessern. Unklare Regeln, Struktur und Sprache werden überarbeitet[1].",
+     "Die Wesentlichkeitsregeln sollen unnötige Angaben und übermäßigen Aufwand vermeiden, auch infolge der Arbeit von Bestätigungsdienstleistern. Schwierigkeiten beim Datenzugang, etwa bei Lieferanten aus Schwellenländern, sind zu berücksichtigen[1].",
+     "Bei Erwerb, Verschmelzung oder Ausscheiden gelten Erleichterungen für das betreffende Geschäftsjahr. Wichtige Ereignisse mit Einfluss auf Auswirkungen, Risiken oder Chancen sind anzugeben[1].",
+     "Sektorstandards entfallen. Die Kommission könnte je nach Nachfrage Leitlinien liefern, auch zur doppelten Wesentlichkeit, gestützt auf Konsultationen und gegebenenfalls internationale Standards[1].",
+     "Ein delegierter Rechtsakt soll verhältnismäßige, modulare freiwillige Standards festlegen. Bis dahin kann nach der Empfehlung (EU) 2025/1710 auf Basis des VSME-Standards der EFRAG berichtet werden. Der künftige Standard soll auf dieser Empfehlung aufbauen[1].",
+     "Die Kommission soll den freiwilligen Standard mindestens alle vier Jahre überprüfen. Maßstab ist unter anderem der Datenbedarf von Abnehmern, Finanzinstituten und Anlegern; bei verfehlten Zielen soll sie ihn ändern[1]."
+    ]
+   },
+   {
+    "heading": "Format, Drittländer, Portal und Befugnisse (ErwG 24 bis 29)",
+    "items": [
+     "Ohne entsprechende Regeln in der Delegierten Verordnung (EU) 2019/815 besteht keine Pflicht zur Auszeichnung. Das betrifft die Nachhaltigkeitsberichterstattung einschließlich der Angaben nach Art. 8 der Verordnung (EU) 2020/852[1].",
+     "Mitgliedstaaten dürfen die Organverantwortung bei der Digitalisierung des Lageberichts auf die Veröffentlichung im elektronischen Format einschließlich Auszeichnung beschränken[1].",
+     "Für Art. 40a gelten 450 Mio. EUR für das Drittlandunternehmen und 200 Mio. EUR für Tochter oder Zweigniederlassung. Diese veröffentlichen nur den Bericht des Drittlandunternehmens. Für bestimmte Beteiligungsgesellschaften gibt es eine Ausnahme[1].",
+     "Die Kommission soll ein Online-Portal mit Informationen, Leitlinien, Vorlagen und Unterstützung bereitstellen und mit vorhandenen nationalen Angeboten vernetzen[1].",
+     "Sie soll über Initiativen zur sicheren, automatisierten Datenerhebung und zum Datenaustausch berichten, etwa standardisierte Formate, digitale VSME-Berichte, technische Mindestanforderungen und eine Datenaustauschinfrastruktur[1].",
+     "Die Kommission darf Umsatzschwellen per delegiertem Rechtsakt an die Inflation anpassen und soll dazu Sachverständige konsultieren; Parlament und Rat werden gleichberechtigt beteiligt[1]."
+    ]
+   },
+   {
+    "heading": "Geltungsbeginn und Überprüfung der CSRD (ErwG 30 bis 34)",
+    "items": [
+     "Die erste Gruppe von Unternehmen und Emittenten ist auf drei Geschäftsjahre ab 01.01.2024 begrenzt. Für Geschäftsjahre ab 01.01.2027 gilt die geänderte zweite Gruppe[1].",
+     "Wer nur die alten Kriterien der ersten Gruppe erfüllt, fällt ab dann heraus. Für Geschäftsjahre mit Beginn von 2025 bis Ende 2026 besteht eine nationale Befreiungsoption[1].",
+     "Die Kommission soll die Angemessenheit des neuen Anwendungsbereichs bewerten. Sie soll Datenbedarf für private Investitionen, Wettbewerbsfähigkeit, bewährte Verfahren und Berichtsbereitschaft einbeziehen[1].",
+     "Prüft sie eine Ausweitung, soll sie als Ausgleich eine vereinfachte Berichtsregelung in Betracht ziehen[1]."
+    ]
+   },
+   {
+    "heading": "CSDDD: Schutzniveau, Geltungsbereich und Harmonisierung (ErwG 35 bis 38)",
+    "items": [
+     "Die CSDDD darf nicht rechtfertigen, das bei ihrer Annahme geltende Schutzniveau aus nationalem Recht oder Tarifverträgen zu senken. Nationale Sorgfaltsgesetze dürfen aber angepasst werden, besonders beim Anwendungsbereich[1].",
+     "Die CSDDD ergänzt spezielle Pflichten, etwa im Arbeits-, Arbeitsschutz-, Bau- oder Produktsicherheitsrecht, und ersetzt sie nicht. Solche Pflichten liegen außerhalb ihres Bereichs, sofern sie keine allgemeinen Sorgfaltspflichten festlegen[1].",
+     "Die Schwellen steigen auf 5.000 Beschäftigte und 1,5 Mrd. EUR Umsatz, bei Franchise und Lizenzen auf 75 Mio. EUR Gebühren und 275 Mio. EUR Umsatz[1].",
+     "Die Vollharmonisierung umfasst zusätzlich Kernschritte des Sorgfaltsverfahrens. Spezifische nationale Regeln, auch zu neuen Risiken, bleiben möglich, umfassende Verfahrens- oder Branchenregeln dagegen nicht als solche Spezialregeln[1]."
+    ]
+   },
+   {
+    "heading": "CSDDD: Sorgfaltsprozess und Stakeholder (ErwG 39 bis 45)",
+    "items": [
+     "Die Scoping-Untersuchung erfasst allgemeine Risikobereiche bei eigener Tätigkeit, Töchtern und in den Aktivitätsketten bei Geschäftspartnern. Eine systematische Ermittlung auf Unternehmensebene ist dabei nicht verlangt[1].",
+     "Die eingehende Bewertung soll genaue Angaben zu Art, Ausmaß, Ursachen, Schweregrad und Wahrscheinlichkeit liefern. Von Partnern ohne wahrscheinliche und schwerwiegende Risiken müssen keine Informationen angefordert werden[1].",
+     "Geschuldet sind geeignete Maßnahmen, nicht die Ermittlung aller Auswirkungen. Für trotz vollständiger Pflichterfüllung unentdeckte Auswirkungen soll es keine Strafe nach der CSDDD geben[1].",
+     "Auch wenn nicht alle ermittelten Auswirkungen gleichzeitig und vollständig behoben werden können, soll bei der Priorisierung dafür keine Strafe drohen[1].",
+     "Ressourcen wie unabhängige Berichte, Meldungen, digitale Lösungen und Branchen- oder Multi-Stakeholder-Initiativen sind nutzbar. Individuelle Erhebungen bleiben möglich[1].",
+     "Die Aussetzung als letztes Mittel kommt bei hoher Abhängigkeit in Betracht, wenn alle anderen Sorgfaltsmöglichkeiten erfolglos waren. Sie soll mit der Lösungssuche verbunden werden und nach Behebung enden[1].",
+     "Stakeholder sind nur bei unmittelbarer möglicher Betroffenheit und Phasenbezug einzubinden: bei Ermittlung, Aktionsplänen, erweiterten Aktionsplänen und Gestaltung der Abhilfe[1]."
+    ]
+   },
+   {
+    "heading": "CSDDD: Fristen, Durchsetzung und Schlussgründe (ErwG 46 bis 53)",
+    "items": [
+     "Leitlinien sollen bis 26.07.2027 vorliegen. Die Anwendung beginnt für alle am 26.07.2029, die Umsetzungsfrist wird um ein Jahr verlängert und weitere Fristen werden angepasst[1].",
+     "Die Regeln zum Klimaplan werden wegen Aufwand und möglicher Rechtsunsicherheit aufgehoben[1].",
+     "Für Zwangsgelder gilt eine einheitliche Obergrenze von 3 % des weltweiten Nettoumsatzes, mit klargestellter Anwendung auf Gruppen. Die Kommission soll mit den Mitgliedstaaten Leitlinien zur Sanktionshöhe entwickeln[1].",
+     "Die unionsweite Haftungsregelung entfällt. Mitgliedstaaten sollen wirksamen Zugang zur Justiz sichern. Nationale Klagerechte von Organisationen und die Einordnung als Eingriffsnorm nach der Verordnung (EG) Nr. 864/2007 bleiben möglich[1].",
+     "Die Überprüfungsregel zu Finanzunternehmen wird geändert, weil bis 26.07.2026 zu wenig Erfahrung vorliegt[1].",
+     "Die Union begründet die Änderungen mit Subsidiarität und Verhältnismäßigkeit und ändert die vier genannten Richtlinien[1]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Muss unsere Bank noch nach CSRD berichten?",
+    "a": "Nach dem neuen Rahmen nur bei über 450 Mio. EUR Nettoumsatz und über 1.000 Beschäftigten, auf Gruppenebene entsprechend. Maßgeblich ist die nationale Umsetzung. Für frühere Erstanwender gelten Übergangsregeln[1]."
+   },
+   {
+    "q": "Begrenzt die Obergrenze unsere ESG-Daten für das Risikomanagement?",
+    "a": "Nach ErwG 12 nicht. Die Obergrenze gilt nur für Erhebungen zur CSRD-Berichterstattung. Erhebungen für andere Zwecke wie das Risikomanagement oder Sorgfaltsverfahren nach Unionsrecht soll sie nicht erfassen[1]."
+   },
+   {
+    "q": "Ab wann gilt die geänderte CSDDD?",
+    "a": "Die Anwendung ist für alle erfassten Unternehmen auf den 26.07.2029 verschoben. Allgemeine Leitlinien soll die Kommission bis zum 26.07.2027 annehmen[1]."
+   },
+   {
+    "q": "Müssen wir den Nachhaltigkeitsbericht schon digital auszeichnen?",
+    "a": "Nein, solange die Delegierte Verordnung (EU) 2019/815 keine Regeln zur Auszeichnung der Nachhaltigkeitsberichterstattung enthält[1]."
+   }
+  ],
+  "impact": "hoch",
+  "open_points": [
+   "Die Quelle ist gekürzt und endet zu Beginn von Art. 1. Die Darstellung beruht auf den ErwG. Artikelwortlaut, Seitenfundstellen, Definitionen, Berechnungsregeln und die neue Überprüfungsregel für Finanzunternehmen sind am Original zu verifizieren.",
+   "Inkrafttreten und Umsetzungstermine 19.03.2027 und 26.07.2028 stammen aus der bestehenden Seite. Zum Stand der nationalen Umsetzung, der ESRS-Überarbeitung und des freiwilligen Standards enthält der Auszug keine Angaben.",
+   "ErwG 12 stellt beim Schutz auf das vorangegangene Geschäftsjahr ab, ErwG 21 bei den ESRS auf das Geschäftsjahr. Die Folgen für kleine, nicht komplexe Institute nach Streichung der Bezüge auf Art. 29c erläutert der Auszug nicht näher."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Jährlicher CSRD-Betroffenheitstest je Einheit und Gruppe",
+     "change": "Der Test muss die neuen kumulativen Kriterien von über 450 Mio. EUR Nettoumsatz und durchschnittlich über 1.000 Beschäftigten abbilden, die auch für Kreditinstitute, Versicherer, Gruppen und Emittenten gelten sollen[1].",
+     "steps": [
+      "Das Rechnungswesen ermittelt je Rechtseinheit und auf Gruppenebene Nettoumsatz und durchschnittliche Beschäftigtenzahl und hält Datenquelle und Berechnungsweg fest.",
+      "Die Rechtsabteilung gleicht die Berechnung mit dem nationalen Umsetzungsrecht ab, insbesondere die Bestimmung der Umsatzgröße bei Instituten, die der Quellenauszug nicht erläutert.",
+      "Compliance dokumentiert je Einheit und Geschäftsjahr das Ergebnis „berichtspflichtig“, „nicht mehr erfasst“ oder „Befreiung abhängig von nationaler Umsetzung“.",
+      "Der Vorstand erhält die Ergebnismatrix als Entscheidungsgrundlage für Fortführung, Einstellung oder freiwillige Berichterstattung."
+     ]
+    },
+    {
+     "name": "Zweckprüfung und Obergrenze bei ESG-Datenanfragen",
+     "change": "Für CSRD-Zwecke dürfen von Unternehmen mit höchstens 1.000 Beschäftigten keine Angaben jenseits der Obergrenze angefordert werden. Erhebungen für Risikomanagement, Sorgfaltsverfahren oder auf freiwilliger Basis erfasst die Grenze nicht[1].",
+     "steps": [
+      "Der Fachbereich kennzeichnet jedes Datenfeld in Kunden- und Lieferantenfragebögen mit seinem Zweck, etwa CSRD-Bericht, Risikomanagement, Sorgfaltspflicht oder Vertrag.",
+      "Compliance gleicht die CSRD-Felder mit den gesetzlichen Beschränkungen und dem freiwilligen Standard ab, sobald deren maßgebliche Fassung feststeht, und markiert Mehrfelder.",
+      "Werden Mehrangaben erbeten, benennt die Anfrage diese ausdrücklich und weist auf das gesetzliche Ablehnungsrecht hin[1].",
+      "Die IT sorgt dafür, dass Zweckkennzeichen und Ablehnungen im Datenbestand nachvollziehbar gespeichert werden."
+     ]
+    },
+    {
+     "name": "Plausibilitätskontrolle der Größen-Selbsterklärung",
+     "change": "Berichtspflichtige dürfen sich ohne weitere Prüfung auf die Selbsterklärung zur Größe stützen. Das gilt nicht, wenn sie deren offensichtliche Unrichtigkeit kannten oder kennen mussten[1].",
+     "steps": [
+      "Der Fachbereich nimmt eine standardisierte Selbsterklärung zur durchschnittlichen Beschäftigtenzahl des vorangegangenen Geschäftsjahres in den Abfrageprozess auf.",
+      "Die zuständige Stelle eskaliert Erklärungen, die bereits bekannten Informationen offensichtlich widersprechen, und dokumentiert die Entscheidung über den Schutzstatus.",
+      "Eine zusätzliche generelle Nachprüfung wird nicht eingeführt, weil die Richtlinie sie nicht verlangt[1]."
+     ]
+    },
+    {
+     "name": "Dokumentation von Auslassungen und Gruppenwahlrechten",
+     "change": "Die Auslassungsgründe werden präzisiert, und neue Erleichterungen gelten für bestimmte Beteiligungsgesellschaften sowie für Zu- und Abgänge im Konzern. Auslassungen unterliegen der Bestätigung[1].",
+     "steps": [
+      "Das Rechnungswesen führt ein Auslassungsregister mit Information, Grund, erfüllten Bedingungen und Freigabe, das dem Prüfer vorgelegt werden kann.",
+      "Bei erheblichem Marktnachteil begründet der Fachbereich den Ausnahmefall und verwendet nicht das Argument, dass Drittlandwettbewerber weniger berichten müssen[1].",
+      "Wird eine erworbene oder ausgeschiedene Einheit ausgeklammert, erfasst der Konzernbereich die wichtigen Ereignisse für den Konzernlagebericht[1]."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Planung der CSRD-Berichterstattung ab Geschäftsjahr 2027",
+     "change": "Erstanwender unterhalb der neuen Kriterien fallen für Geschäftsjahre ab dem 01.01.2027 heraus. Für 2025 und 2026 beginnende Geschäftsjahre hängt eine Befreiung von der nationalen Nutzung der Option ab[1].",
+     "steps": [
+      "Die Projektleitung legt für jede Einheit ein Szenario mit und ohne nationale Befreiung fest und benennt den spätesten Entscheidungstermin.",
+      "Berichtsarbeiten werden erst eingestellt, wenn die Rechtsabteilung die nationale Rechtslage für das betreffende Geschäftsjahr bestätigt hat.",
+      "Einheiten, die nicht mehr erfasst sind, entscheiden über freiwilliges Berichten, wofür bis zum delegierten Rechtsakt die Empfehlung (EU) 2025/1710 genutzt werden kann[1].",
+      "Verpflichtete Einheiten planen die Anpassung ihres Datenmodells an die überarbeiteten ESRS mit weniger Datenpunkten und klarerer Wesentlichkeit ein[1]."
+     ]
+    },
+    {
+     "name": "ESG-Datenbeschaffung für Berichterstattung und Risikosteuerung",
+     "change": "Durch den kleineren Kreis berichtspflichtiger Unternehmen und die Obergrenze kann sich die für Institute verfügbare Datenbasis verändern. Fehlende Angaben zur Wertschöpfungskette dürfen für die CSRD gegebenenfalls geschätzt werden[1].",
+     "steps": [
+      "Das Risikocontrolling ermittelt als Umsetzungsempfehlung, welche Kunden und Gegenparteien voraussichtlich nicht mehr berichten und welche internen Kennzahlen davon abhängen.",
+      "Der Fachbereich legt je Datenlücke fest, ob eine direkte Abfrage mit passender Zweckgrundlage, freiwillige Angaben oder eine dokumentierte Schätzung genutzt wird.",
+      "Für Schätzungen im CSRD-Bericht werden Methode, Datenquelle und Annahmen dokumentiert, damit der Bestätigungsdienstleister sie nachvollziehen kann.",
+      "Aufsichtliche ESG-Anforderungen werden separat bewertet, denn ErwG 9 stellt nur einen Prüfbedarf zur Kohärenz fest und ändert sie nicht ausdrücklich[1]."
+     ]
+    },
+    {
+     "name": "CSDDD-Betroffenheit und Projektplan",
+     "change": "Die Schwellen steigen auf 5.000 Beschäftigte und 1,5 Mrd. EUR Umsatz, die Anwendung beginnt am 26.07.2029, und Kernschritte wie Scoping und eingehende Bewertung werden risikobasiert gefasst[1].",
+     "steps": [
+      "Die Rechtsabteilung prüft die Gruppe gegen die neuen Schwellen unter Verwendung des verfügenden Teils und hält das Ergebnis schriftlich fest.",
+      "Erfasste Institute richten ihren Prozess auf Scoping mit verfügbaren Informationen und anschließende Vertiefung in Hochrisikobereichen aus[1].",
+      "Die Projektleitung plant nach den bis 26.07.2027 erwarteten Leitlinien eine Anpassungsrunde ein[1].",
+      "Nicht mehr erfasste Institute prüfen, welche Projektteile wegen nationalem Recht oder Verträgen fortzuführen sind, und dokumentieren die Entscheidung."
+     ]
+    },
+    {
+     "name": "Auswahl und Mandatierung des Bestätigungsdienstleisters",
+     "change": "Die Zulassungsanforderungen für Prüfungsgesellschaften werden gelockert, die Standards zur Bestätigung kommen bis 01.07.2027, und Standards für hinreichende Prüfungssicherheit entfallen als Vorgabe[1].",
+     "steps": [
+      "Das Rechnungswesen passt Mehrjahresplanung und Budget an und entfernt den bisher erwarteten Schritt zu Standards für hinreichende Prüfungssicherheit.",
+      "Bei der Auswahl wird abgefragt, wer als verantwortlicher Nachhaltigkeitspartner benannt und als Abschlussprüfer zugelassen ist[1].",
+      "Der Prüfungsausschuss bespricht mit dem Dienstleister, wie dieser die Obergrenze der Wertschöpfungskette und Schätzungen in sein Urteil einbezieht[1]."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Richtlinie zur Nachhaltigkeitsberichterstattung",
+     "change": "Anwendungsbereich, Angaben zu immateriellen Ressourcen, Auslassungsgründe, Gruppenerleichterungen und Auszeichnungspflicht ändern sich[1].",
+     "steps": [
+      "Das Rechnungswesen ersetzt die alten Größen- und KMU-Kriterien durch die neuen Schwellen entsprechend der nationalen Umsetzung.",
+      "Die Richtlinie regelt Zuständigkeit, Freigabe und Dokumentation für Auslassungen und für das Verschieben oder Weglassen von Gruppeneinheiten.",
+      "Sie stellt klar, dass die Auszeichnung erst bei entsprechenden Regeln in der Delegierten Verordnung (EU) 2019/815 verpflichtend wird[1]."
+     ]
+    },
+    {
+     "name": "Vorgaben für ESG-Fragebögen und Vertragsklauseln",
+     "change": "Interne Vorgaben müssen den Schutz kleinerer Unternehmen, das Ablehnungsrecht und die Ausnahmen für andere Erhebungszwecke abbilden[1].",
+     "steps": [
+      "Die Rechtsabteilung formuliert einen Standardhinweis, der zusätzliche Angaben benennt und das Ablehnungsrecht erläutert.",
+      "Sie ordnet bestehende vertragliche Informationspflichten danach ein, ob sie über den freiwilligen Standard hinausgehen und welchem Zweck sie dienen.",
+      "Compliance legt fest, dass ein Hinweis auf Risikomanagement nur verwendet wird, wenn dieser Zweck tatsächlich besteht und dokumentiert ist."
+     ]
+    },
+    {
+     "name": "Grundsätze zu Sorgfaltspflichten und Klimaplan",
+     "change": "Die CSDDD-Regeln zum Klimaplan und zur unionsweiten Haftung entfallen, und Vorgaben zu Informationsabfragen, Aussetzung und Stakeholder-Einbindung ändern sich[1].",
+     "steps": [
+      "Die Rechtsabteilung identifiziert Passagen, die Klimaplan oder Haftung allein auf die CSDDD stützen, und prüft, ob eine andere Rechtsgrundlage besteht.",
+      "Die Grundsätze werden um die Abfragebeschränkung für Partner unter 5.000 Beschäftigten und den eingeschränkten Stakeholder-Kreis ergänzt[1].",
+      "Die Haftungsbewertung wird nach Vorliegen der nationalen Umsetzung aktualisiert, da nationales Recht Klagerechte und Eingriffsnormen vorsehen kann[1]."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Rechnungswesen / Einkauf",
+     "detail": "Berechnet die Schwellen, plant den Berichtsumfang ab Geschäftsjahr 2027, führt Auslassungen nach und passt Lieferantenabfragen an.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Rechtsabteilung",
+     "detail": "Verfolgt die Umsetzung und Befreiungsoption, prüft CSDDD-Betroffenheit, Haftung, Vertragsklauseln und Hinweise zum Ablehnungsrecht.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Dokumentiert die Betroffenheit und richtet Kontrollen zu Zweckbindung, Obergrenze und Selbsterklärungen ein, soweit Compliance dafür zuständig ist.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Produktmanagement / Fachbereiche",
+     "detail": "Passen ESG-Fragebögen an Kunden und Partner an und schließen Datenlücken, auch in Abstimmung mit dem Risikocontrolling.",
+     "workload": "mittel"
+    },
+    {
+     "name": "IT",
+     "detail": "Passt Datenmodelle an die überarbeiteten ESRS an und speichert Zweckkennzeichen, Schutzstatus und Ablehnungen.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Vorstand / Aufsichtsrat",
+     "detail": "Entscheidet über freiwillige Berichterstattung und Projektumfang. Die Organverantwortung zur Digitalisierung kann national begrenzt werden[1].",
+     "workload": "mittel"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, eur-lex.europa.eu",
+    "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32026L0470"
+   }
+  ],
+  "meta": {
+   "generated": "2026-11-29",
+   "model": "sonnet",
+   "source": "HTML, 1 Quelle(n), 151506 Zeichen, gekürzt auf 70111",
+   "dropped": 0,
+   "tokens": 61352
   }
  },
  "csrd-2026-10-13-esma-sets-out-2026-european-common-enforcement-priorities": {
