@@ -435,7 +435,7 @@ export async function sendConfirmationEmail(
 
   const rhythm =
     freq === "weekly"
-      ? "einmal pro Woche, montags gesammelt; dienstags Aufsichtspraxis und Fristen"
+      ? "einmal pro Woche, montags gesammelt, mit Aufsichtspraxis und Fristen"
       : "täglich, sofern es neue Updates gibt";
 
   const { error } = await resend.emails.send({

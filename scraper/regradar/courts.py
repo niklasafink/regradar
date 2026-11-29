@@ -36,6 +36,10 @@ Wertpapierhandel, Bankenabwicklung, Versicherungsvertragsrecht, Vergütung in In
 relevant = false bei: Steuerrecht, Strafverfahren ohne Institutsbezug, Marken, Patente, Asyl, Umwelt,
 Verkehr, allgemeinem Arbeits-, Sozial- oder Verwaltungsrecht, reinen Kosten- und Verfahrensfragen und
 bei Fällen, in denen nur zufällig eine Bank beteiligt ist.
+Sanktionsklagen: Klagt eine gelistete Person oder Firma gegen ihre Listung, ist das relevant = false.
+true nur, wenn die Entscheidung eine Auslegung trifft, die jedes Institut beim Sanktionsscreening oder
+beim Einfrieren beachten muss (z. B. Eigentum und Kontrolle, Bereitstellungsverbot, Meldepflichten,
+Umgang mit Zahlungen und Verträgen).
 
 framework: genau eine id aus der Liste RAHMENWERKE, sonst "sonstige".
 title: deutscher Titel, höchstens 90 Zeichen, sagt die Rechtsfrage, Aktenzeichen in Klammern am Ende.

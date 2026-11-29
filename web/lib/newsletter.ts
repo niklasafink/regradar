@@ -50,11 +50,21 @@ import {
 } from "./logic";
 import { listSubscribers, redis, setLastFwNotified, setLastNotified, type Subscriber } from "./subscribers";
 import { fwFreshFor, loadFwSeen, markFwSent, renderFwParts } from "./frameworkNewsletter";
+import { fristenFor, itemsForWeek, renderPraxisParts, weekKey } from "./praxisNewsletter";
+import EXCLUDED from "./newsletterExclude.json";
 import { APPROVAL_HOUR_BERLIN, isBerlinMonday, scheduleAt, scheduleLabel, SEND_HOUR_BERLIN } from "./schedule";
 import type { Source } from "./sources";
 import { createFreqToken, type Frequency } from "./email";
 import { markApprovalSent, readQa, type QaRecord } from "./newsletterQa";
 import { firstParagraph, isoDate, slugify, UPDATE_PAGES, type UpdatePage } from "./updates";
+
+/** Meldungen, die auf Entscheidung des Betreibers in keiner Mail stehen
+    (auf der Website bleiben sie): lib/newsletterExclude.json. */
+const NOT_IN_MAIL = new Set<string>(EXCLUDED.slugs);
+const mailPages = (): UpdatePage[] =>
+  UPDATE_PAGES.filter((p) => !NOT_IN_MAIL.has(p.slug)).sort((a, b) => dt(b.u.d).getTime() - dt(a.u.d).getTime());
+/** Je Woche bekommt jede Adresse den Praxisteil höchstens einmal. */
+const praxisSetKey = (week: string) => `newsletter:praxisSent:${week}`;
 
 const SEEN_KEY = "newsletter:seen";
 const LEGACY_SENT_KEY = "newsletter:sent";
@@ -323,7 +333,7 @@ export async function pendingUpdates(): Promise<{
 }> {
   const nowIso = new Date().toISOString();
   const { seen } = await loadSeen(false, nowIso);
-  const sorted = [...UPDATE_PAGES].sort((a, b) => dt(b.u.d).getTime() - dt(a.u.d).getTime());
+  const sorted = mailPages();
   const subs = await listSubscribers();
   const { pages, due } = collectPending(subs, sorted, seen, nowIso);
   return { slot: lastWeeklySlot(new Date(nowIso)).toISOString(), pages, due, subscribers: subs.length };
@@ -389,11 +399,17 @@ export function renderNewsletter(
   rel: MailRelevance | null = null,
   /** Abschnitt „Neu in der Datenbank“ (neue Rahmenwerke/Quellen). */
   db: DbSection | null = null,
+  /** Abschnitte „Aufsichtspraxis“ und „Fristen“ (montags). */
+  praxis: { html: string; text: string[] } | null = null,
 ): { html: string; text: string } {
-  const heading = pages.length === 0 && db
+  const heading = pages.length === 0 && !db && praxis
+    ? "Aufsichtspraxis und Fristen"
+    : pages.length === 0 && db
     ? `Neu in der Datenbank: ${db.heading}`
     : pages.length === 1 ? "1 neues regulatorisches Update" : `${pages.length} neue regulatorische Updates`;
-  const lead = pages.length === 0 && db
+  const lead = pages.length === 0 && !db && praxis
+    ? "Die Schritte der Aufsicht aus der Vorwoche und die anstehenden Fristen."
+    : pages.length === 0 && db
     ? `Wir haben die Datenbank von Regulatory Radar um ${db.heading} erweitert.`
     : "Neu veröffentlichte Meldungen aus den Primärquellen, kompakt zusammengefasst.";
   const dbHtml = db
@@ -468,6 +484,7 @@ export function renderNewsletter(
       }),
     ]),
     ...(more > 0 ? [`… und ${more} weitere Updates auf der Website.`, ""] : []),
+    ...(praxis ? praxis.text : []),
     ...(db ? [...(pages.length > 0 ? [`Neu in der Datenbank: ${db.heading}`, ""] : []), ...db.text] : []),
     banner.text, "",
     ...(rel ? [relevanceFooterText(rel, base), ""] : []),
@@ -502,6 +519,7 @@ export function renderNewsletter(
     ${banner.html}
     ${sections}
     ${more > 0 ? `<p style="margin:16px 0 0;font-size:13px;color:#64748b">und ${more} weitere Updates auf der Website.</p>` : ""}
+    ${praxis?.html ?? ""}
     ${dbHtml}
     ${relevanceFooterHtml(rel, base)}
     <p style="margin:28px 0 16px">
@@ -588,7 +606,13 @@ export async function runNewsletter(opts: {
     return fws.length + srcs.length > 0 ? renderFwParts(fws, srcs, base) : null;
   };
 
-  const sorted = [...UPDATE_PAGES].sort((a, b) => dt(b.u.d).getTime() - dt(a.u.d).getTime());
+  const sorted = mailPages();
+  // Praxis und Fristen: im Wochenversand, für Tages-Abonnenten in der Montagsmail.
+  const week = weekKey(new Date(nowIso));
+  const praxisDay = !daily || isBerlinMonday(new Date(nowIso));
+  const praxisItems = praxisDay ? itemsForWeek(week) : [];
+  const praxisFor = (sub: Subscriber | null) =>
+    praxisDay ? renderPraxisParts(week, praxisItems, fristenFor(sub), base) : null;
   let subs = await listSubscribers();
   if (opts.onlyTo) {
     const only = opts.onlyTo.toLowerCase();
@@ -618,7 +642,8 @@ export async function runNewsletter(opts: {
     const dbPreview = dbFws.size + dbSrcs.size > 0
       ? renderFwParts([...dbFws.values()], [...dbSrcs.values()], base)
       : null;
-    if (pages.length === 0 && !dbPreview) {
+    const praxisPreview = praxisFor(null);
+    if (pages.length === 0 && !dbPreview && !praxisPreview) {
       report.skipped = subs.length;
       await redis().set(LAST_RUN_KEY, nowIso);
       return report;
@@ -652,14 +677,14 @@ export async function runNewsletter(opts: {
       return report;
     }
     const { html } = renderNewsletter(
-      pages, `${base}/api/unsubscribe?token=preview`, base, undefined, null, dbPreview,
+      pages, `${base}/api/unsubscribe?token=preview`, base, undefined, null, dbPreview, praxisPreview,
     );
     // Zustellung der Freigabe-Mail montags 11:00 (QS läuft vorher); kommt die
     // QS später fertig oder erinnert der Cron, geht sie sofort raus.
     const approvalAt = scheduleAt(APPROVAL_HOUR_BERLIN, new Date(nowIso));
     await sendApprovalRequest(
       "updates",
-      `${pages.length} ${pages.length === 1 ? "neues Update" : "neue Updates"}${dbPreview ? ` und ${dbPreview.heading} neu in der Datenbank` : ""} für ${due} von ${subs.length} Abonnenten, Versand ${scheduleLabel(scheduleAt(SEND_HOUR_BERLIN, new Date(nowIso)))}`,
+      `${pages.length} ${pages.length === 1 ? "neues Update" : "neue Updates"}${dbPreview ? ` und ${dbPreview.heading} neu in der Datenbank` : ""}${praxisPreview ? `, Praxis und Fristen (${praxisPreview.summary})` : ""} für ${due} von ${subs.length} Abonnenten, Versand ${scheduleLabel(scheduleAt(SEND_HOUR_BERLIN, new Date(nowIso)))}`,
       html,
       qaNotice(qa, pages),
       approvalAt,
@@ -718,12 +743,15 @@ export async function runNewsletter(opts: {
       }
       const fresh = freshFor(sub, sorted, seen, nowIso);
       const db = dbFor(sub);
-      if (fresh.length === 0 && !db) {
+      const praxisDone = writable && praxisDay
+        && (await redis().sismember(praxisSetKey(week), sub.email)) === 1;
+      const px = praxisDone ? null : praxisFor(sub);
+      if (fresh.length === 0 && !db && !px) {
         report.skipped++;
         continue;
       }
       const rel = relevantFor(sub, fresh);
-      if (rel.length === 0 && !db) {
+      if (rel.length === 0 && !db && !px) {
         // Nichts Relevantes dabei: Wasserzeichen trotzdem vorrücken, damit
         // diese Updates z. B. nach einer späteren Quellen-Erweiterung nicht
         // nachträglich als "neu" verschickt werden.
@@ -736,7 +764,9 @@ export async function runNewsletter(opts: {
         continue;
       }
       const unsubUrl = `${base}/api/unsubscribe?token=${encodeURIComponent(createUnsubToken(sub.email))}`;
-      const subject = rel.length === 0 && db
+      const subject = rel.length === 0 && !db
+        ? `Aufsichtspraxis und Fristen: ${px?.summary ?? ""}`
+        : rel.length === 0 && db
         ? `Neu bei Regulatory Radar: ${db.heading}`
         : rel.length === 1
           ? `Neues regulatorisches Update: ${rel[0].u.ti.de.slice(0, 80)}`
@@ -750,7 +780,7 @@ export async function runNewsletter(opts: {
       } catch (e) {
         console.error("relevance for mail failed:", e);
       }
-      const { html, text } = renderNewsletter(rel, unsubUrl, base, freqLinksFor(sub, base), relevance, db);
+      const { html, text } = renderNewsletter(rel, unsubUrl, base, freqLinksFor(sub, base), relevance, db, px);
       await pace();
       const { error } = await resend.emails.send({
         from,
@@ -777,6 +807,10 @@ export async function runNewsletter(opts: {
       } else {
         report.sent++;
         if (writable) await setLastNotified(sub.email, nowIso);
+        if (writable && px) {
+          await redis().sadd(praxisSetKey(week), sub.email);
+          await redis().expire(praxisSetKey(week), 60 * 60 * 24 * 30);
+        }
         if (writable && db) {
           await setLastFwNotified(sub.email, nowIso);
           fwSent = true;

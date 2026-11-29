@@ -10,10 +10,6 @@
       "schedule": "0 9 * * 1-5"
     },
     {
-      "path": "/api/newsletter/praxis",
-      "schedule": "0 6 * * 2"
-    },
-    {
       "path": "/api/health/check",
       "schedule": "30 6 * * *"
     },

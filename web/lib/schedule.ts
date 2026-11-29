@@ -1,7 +1,7 @@
 // Feste Versandzeiten der Newsletter (Nutzerentscheidung 07.11.2026), alle in
 // deutscher Zeit (Europe/Berlin, Sommer- und Winterzeit):
-//   Montag   11:00 Freigabe-Mail Update-Newsletter, 12:00 Versand
-//   Dienstag 11:00 Freigabe-Mail Praxis + Fristen,  12:00 Versand
+//   Montag   11:00 Freigabe-Mail, 12:00 Versand (eine Mail mit Updates,
+//            Aufsichtspraxis, Fristen und „Neu in der Datenbank“)
 //   Mo–Fr    12:00 Tages-Abonnenten, automatisch ohne Freigabe
 //
 // Vercel-Crons laufen im Hobby-Tarif irgendwann innerhalb der angegebenen

@@ -21,7 +21,6 @@ import type { ApproveKind } from "./email";
 import { senderFields } from "./email";
 import { runFwNewsletter } from "./frameworkNewsletter";
 import { runNewsletter } from "./newsletter";
-import { runPraxisNewsletter } from "./praxisNewsletter";
 import { acquireQuotaRetry, readQuotaBlock } from "./sendProgress";
 import { redis } from "./subscribers";
 import {
@@ -153,7 +152,7 @@ export async function readAlerts(): Promise<Record<string, AlertRecord>> {
 const QUOTA_RUNNER: Record<ApproveKind, () => Promise<unknown>> = {
   updates: () => runNewsletter({}),
   frameworks: () => runFwNewsletter({}),
-  praxis: () => runPraxisNewsletter({}),
+  praxis: async () => {}, // Teil der Montagsmail
 };
 
 export async function checkQuotaBlocks(): Promise<void> {

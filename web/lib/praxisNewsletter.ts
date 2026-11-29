@@ -1,54 +1,26 @@
-// Wöchentlicher Newsletter „Aufsichtspraxis und Fristen“ (seit 07.11.2026,
-// vorher monatlich nur Praxis): dienstags 11:00 Freigabe-Mail an den
-// Betreiber, 12:00 Versand (lib/schedule.ts). Inhalt:
-//   1. Aufsichtspraxis der Vorwoche (Dienstag bis Montag): Bußgelder,
+// Aufsichtspraxis und Fristen: zwei Abschnitte der Montagsmail (lib/newsletter.ts).
+// Nutzerentscheidung 29.11.2026: alle Inhalte in einer Mail an einem Tag; der
+// eigene Dienstagsversand ist entfallen.
+//   1. Aufsichtspraxis der Vorwoche (Montag bis Sonntag): Bußgelder,
 //      Zwangsgelder, Verwarnungen, Maßnahmen, Reden — für alle gleich.
 //   2. Fristen der nächsten 30 Tage (Konsultationsfristen und
-//      Anwendungsbeginne) aus den Updates, gefiltert wie der Update-Newsletter
+//      Anwendungsbeginne) aus den Updates, gefiltert wie die Updates
 //      nach Rahmenwerk-Abo bzw. Institutsart des Abonnenten.
-// Wer in beiden Teilen nichts hat, bekommt keine Mail.
-//
-// Doppelversand-Schutz je Woche: Set newsletter:praxisSent:<Slot-Datum>
-// (atomarer Claim je Adresse) und Marker newsletter:lastPraxisWeek.
 
-import { Resend } from "resend";
-import { addIdentifyParam } from "./datafast";
-import {
-  createIdToken,
-  createSendPacer,
-  createUnsubToken,
-  profileBanner,
-  isQuotaExceededError,
-  sendApprovalRequest,
-  sendQuotaExceededAlert,
-  senderFields,
-} from "./email";
 import { PRAXIS, PRAXIS_CAT_LABELS, type PraxisItem } from "./live";
 import { dt } from "./core";
 import { authority } from "./logic";
 import { relevantFor } from "./newsletter";
-import { APPROVAL_HOUR_BERLIN, berlinParts, scheduleAt, scheduleLabel, SEND_HOUR_BERLIN } from "./schedule";
-import {
-  acquireQuotaAlert,
-  acquireSendLock,
-  clearQuotaBlock,
-  releaseSendLock,
-  setQuotaBlock,
-  writeProgress,
-} from "./sendProgress";
-import { listSubscribers, redis, type Subscriber } from "./subscribers";
+import { berlinParts } from "./schedule";
+import type { Subscriber } from "./subscribers";
 import { UPDATE_PAGES, type UpdatePage } from "./updates";
 
-const WEEK_KEY = "newsletter:lastPraxisWeek";
-const sentSetKey = (week: string) => `newsletter:praxisSent:${week}`;
-const SENT_SET_TTL_S = 60 * 60 * 24 * 30;
-
-const SLOT_DAY_UTC = 2; // Dienstag
-const SLOT_HOUR_UTC = 5; // vor dem Cron (06 UTC) und der Freigabe um 11:00
+const SLOT_DAY_UTC = 1; // Montag
+const SLOT_HOUR_UTC = 0;
 const FRIST_DAYS = 30;
 const MAX_FRISTEN = 25;
 
-/** Jüngster Dienstag 05:00 UTC, der nicht nach `now` liegt. */
+/** Jüngster Montag 00:00 UTC, der nicht nach `now` liegt. */
 export function lastPraxisSlot(now = new Date()): Date {
   const slot = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate(), SLOT_HOUR_UTC));
   slot.setUTCDate(slot.getUTCDate() - ((now.getUTCDay() - SLOT_DAY_UTC + 7) % 7));
@@ -56,7 +28,7 @@ export function lastPraxisSlot(now = new Date()): Date {
   return slot;
 }
 
-/** Wochenschlüssel "JJJJ-MM-TT" (Datum des Dienstags). */
+/** Wochenschlüssel "JJJJ-MM-TT" (Datum des Montags). */
 export function weekKey(now = new Date()): string {
   return lastPraxisSlot(now).toISOString().slice(0, 10);
 }
@@ -70,11 +42,11 @@ const fmt = (ms: number): string => {
   return `${String(d.getUTCDate()).padStart(2, "0")}.${String(d.getUTCMonth() + 1).padStart(2, "0")}.${d.getUTCFullYear()}`;
 };
 
-/** Zeitraum der Vorwoche: Dienstag vor dem Slot bis Montag davor. */
+/** Zeitraum der Vorwoche: Montag vor dem Slot bis Sonntag davor. */
 export function weekRange(week: string): { from: number; to: number; label: string } {
-  const tue = Date.parse(`${week}T00:00:00Z`);
-  const from = tue - 7 * 86_400_000;
-  const to = tue - 86_400_000;
+  const mon = Date.parse(`${week}T00:00:00Z`);
+  const from = mon - 7 * 86_400_000;
+  const to = mon - 86_400_000;
   return { from, to, label: `${fmt(from)} bis ${fmt(to)}` };
 }
 
@@ -126,33 +98,18 @@ export function fristenFor(
 const esc = (s: string): string =>
   s.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;");
 
-export interface PraxisRunReport {
-  week: string;
-  items: number;
-  recipients: number;
-  sent: number;
-  skipped: number;
-  dryRun: boolean;
-  errors: string[];
-  pendingApproval?: boolean;
-  alreadySent?: boolean;
-  /** Ein anderer Lauf hält die Versand-Sperre — nichts verschickt. */
-  locked?: boolean;
-  approvalScheduledAt?: string;
-  scheduledAt?: string;
-}
-
 const catPlural = (c: PraxisItem["cat"], n: number): string =>
   `${n} ${PRAXIS_CAT_LABELS[c].de}${n === 1 ? "" : c === "massnahme" || c === "rede" ? "n" : c === "verwarnung" ? "en" : "er"}`;
 
-/** E-Mail im Site-Design (schwarz-weiß, große Typo, Pill-Buttons). */
-export function renderPraxisNewsletter(
+/** Abschnitte „Aufsichtspraxis der Vorwoche“ und „Fristen“ für die Montagsmail;
+    null, wenn beide leer sind. */
+export function renderPraxisParts(
   week: string,
   items: PraxisItem[],
   fristen: FristEntry[],
-  unsubUrl: string,
   base: string,
-): { html: string; text: string; summary: string } {
+): { html: string; text: string[]; summary: string } | null {
+  if (items.length === 0 && fristen.length === 0) return null;
   const { label } = weekRange(week);
   const byCat = new Map<PraxisItem["cat"], PraxisItem[]>();
   for (const i of items) byCat.set(i.cat, [...(byCat.get(i.cat) ?? []), i]);
@@ -162,11 +119,6 @@ export function renderPraxisNewsletter(
     ...cats.map(([c, list]) => catPlural(c, list.length)),
     fristen.length > 0 ? `${fristen.length} ${fristen.length === 1 ? "Frist" : "Fristen"} in den nächsten ${FRIST_DAYS} Tagen` : "",
   ].filter(Boolean).join(", ");
-
-  const intro =
-    "Einmal pro Woche: die praxisrelevanten Schritte der Aufsicht aus der " +
-    "Vorwoche (Bußgelder, Zwangsgelder, Verwarnungen, Maßnahmen, Reden) und " +
-    `die Fristen der nächsten ${FRIST_DAYS} Tage zu Ihren Rahmenwerken.`;
 
   const pill = (t: string): string =>
     `<span style="display:inline-block;border:1px solid #e2e8f0;border-radius:9999px;padding:1px 10px;font-size:11px;color:#334155">${esc(t)}</span>`;
@@ -222,12 +174,6 @@ export function renderPraxisNewsletter(
     .join("");
 
   const text = [
-    "regulatoryradar",
-    "",
-    `Aufsichtspraxis und Fristen: ${summary}`,
-    "",
-    intro,
-    "",
     ...(items.length > 0
       ? [
           `Aufsichtspraxis vom ${label}`,
@@ -256,26 +202,11 @@ export function renderPraxisNewsletter(
           ]),
         ]
       : []),
-    `Alle Fristen: ${base}/fristen`,
     `Alle Praxis-Meldungen: ${base}/praxis`,
     "",
-    "Sie erhalten diese E-Mail, weil Sie Updates von Regulatory Radar abonniert haben.",
-    "Keine Rechtsberatung, alle Angaben ohne Gewähr.",
-    profileBanner(base).text,
-    `Abmelden: ${unsubUrl}`,
-    `Impressum: ${base}/impressum`,
-    `Datenschutz: ${base}/datenschutz`,
-  ].join("\n");
+  ];
 
   const html = `
-  <div style="background:#ffffff;padding:32px 16px">
-  <div style="font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;max-width:560px;margin:0 auto;color:#0f172a">
-    <p style="margin:0 0 28px;font-size:18px"><strong>regulatory</strong><em style="font-weight:300">radar</em></p>
-    <h1 style="margin:0 0 8px;font-size:26px;font-weight:500;letter-spacing:-0.02em;line-height:1.15">
-      Aufsichtspraxis und Fristen
-    </h1>
-    <p style="margin:0 0 8px;font-size:14px;line-height:1.6;color:#64748b">${esc(intro)}</p>
-    ${profileBanner(base).html}
     ${items.length > 0 ? `
     ${sectionTitle("Aufsichtspraxis der Vorwoche")}
     ${sub(label)}
@@ -292,203 +223,7 @@ export function renderPraxisNewsletter(
     <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border-top:1px solid #e2e8f0">
       ${fristRows}
     </table>` : ""}
-    <p style="margin:28px 0 16px">
-      <a href="${base}/fristen"
-         style="display:inline-block;white-space:nowrap;background:#0f172a;color:#ffffff;padding:12px 24px;border-radius:9999px;text-decoration:none;font-weight:600;font-size:14px;margin:0 8px 12px 0">
-        Alle Fristen →
-      </a>
-      <a href="${base}/praxis"
-         style="display:inline-block;white-space:nowrap;color:#0f172a;border:1px solid #e2e8f0;padding:11px 24px;border-radius:9999px;text-decoration:none;font-weight:600;font-size:14px;margin:0 0 12px 0">
-        Alle Praxis-Meldungen →
-      </a>
-    </p>
-    <p style="margin:32px 0 0;padding-top:16px;border-top:1px solid #f1f5f9;font-size:12px;color:#94a3b8;line-height:1.6">
-      Sie erhalten diese E-Mail, weil Sie Updates von Regulatory Radar abonniert haben.
-      Keine Rechtsberatung, alle Angaben ohne Gewähr.<br>
-      <a href="${unsubUrl}" style="color:#64748b">Abmelden</a> &nbsp;
-      <a href="${base}/impressum" style="color:#64748b">Impressum</a> &nbsp;
-      <a href="${base}/datenschutz" style="color:#64748b">Datenschutz</a>
-    </p>
-  </div>
-  </div>`;
+    <p style="margin:12px 0 0;font-size:13px"><a href="${base}/praxis" style="color:#0f172a;font-weight:600">Alle Praxis-Meldungen →</a></p>`;
 
   return { html, text, summary };
-}
-
-export async function runPraxisNewsletter(opts: {
-  dryRun?: boolean;
-  onlyTo?: string;
-  /** true = Versand wurde per Freigabe-Link autorisiert (Freigabe-Flow wie
-      bei allen Versänden; der Cron-Lauf verschickt sonst nur die Vorschau). */
-  approved?: boolean;
-} = {}): Promise<PraxisRunReport> {
-  const now = new Date();
-  const week = weekKey(now);
-  const month = week; // Schlüssel für Claim-Set und Marker (Name aus der Monatsfassung)
-  const items = itemsForWeek(week);
-  const report: PraxisRunReport = {
-    week, items: items.length, recipients: 0, sent: 0, skipped: 0,
-    dryRun: !!opts.dryRun, errors: [],
-  };
-
-  const writable = !opts.dryRun && !opts.onlyTo;
-
-  // Doppelversand-Schutz: pro Woche höchstens ein echter Versand.
-  if (writable && (await redis().get<string>(WEEK_KEY)) === week) {
-    report.alreadySent = true;
-    return report;
-  }
-
-  let subs = await listSubscribers();
-  if (opts.onlyTo) {
-    const only = opts.onlyTo.toLowerCase();
-    subs = subs.filter((s) => s.email === only);
-    if (subs.length === 0) {
-      subs = [{ email: only, providers: [], confirmedAt: now.toISOString() }];
-    }
-  }
-  report.recipients = subs.length;
-
-  const base = process.env.APP_URL ?? "http://localhost:3000";
-
-  // Freigabe-Gate analog zu runNewsletter: Vorschau mit allen Fristen
-  // (ungefiltert), Zustellung der Freigabe-Mail dienstags 11:00.
-  if (!opts.approved && writable) {
-    const allFristen = fristenFor(null);
-    if (items.length === 0 && allFristen.length === 0) return report;
-    const { html, summary } = renderPraxisNewsletter(
-      week, items, allFristen, `${base}/api/unsubscribe?token=preview`, base,
-    );
-    const approvalAt = scheduleAt(APPROVAL_HOUR_BERLIN, now);
-    await sendApprovalRequest(
-      "praxis",
-      `Aufsichtspraxis und Fristen (${summary || "keine Praxis-Meldungen"}) für ${subs.length} Empfänger, Versand ${scheduleLabel(scheduleAt(SEND_HOUR_BERLIN, now))}`,
-      html,
-      undefined,
-      approvalAt,
-    );
-    report.pendingApproval = true;
-    report.approvalScheduledAt = approvalAt;
-    return report;
-  }
-
-  // Zustellung 12:00 deutscher Zeit; nach 12:00 oder bei Testversand sofort.
-  const sendAt = opts.onlyTo ? undefined : scheduleAt(SEND_HOUR_BERLIN, now);
-  report.scheduledAt = sendAt;
-  const resend = new Resend(process.env.RESEND_API_KEY);
-  const { from, replyTo } = senderFields();
-  const pace = createSendPacer();
-
-  // Lauf-Sperre gegen parallele Freigabe-Klicks: nur ein echter Versand
-  // gleichzeitig, der zweite Klick sieht auf der Statusseite den laufenden.
-  if (writable && !(await acquireSendLock("praxis"))) {
-    report.locked = true;
-    return report;
-  }
-  const startedAt = new Date().toISOString();
-  const progress = async (done: boolean) => {
-    if (!writable) return;
-    await writeProgress({
-      kind: "praxis", total: report.recipients, sent: report.sent,
-      skipped: report.skipped, errors: report.errors.length, done, startedAt,
-    });
-  };
-
-  let quotaHit: string | null = null;
-
-  try {
-    await progress(false);
-    for (const sub of subs) {
-      if (opts.dryRun) {
-        report.sent++;
-        continue;
-      }
-      // Atomarer Claim vor dem Send: sadd liefert 0, wenn die Adresse schon
-      // im Set steht — dann hat dieser oder ein früherer Lauf sie bereits
-      // beliefert. Doppelzustellung ist damit auch bei Races ausgeschlossen;
-      // schlägt der Send danach fehl, gibt srem den Claim wieder frei.
-      if (writable) {
-        const claimed = await redis().sadd(sentSetKey(month), sub.email);
-        if (claimed === 0) {
-          report.skipped++;
-          continue;
-        }
-        await redis().expire(sentSetKey(month), SENT_SET_TTL_S);
-      }
-      const fristen = fristenFor(sub);
-      if (items.length === 0 && fristen.length === 0) {
-        if (writable) await redis().srem(sentSetKey(month), sub.email);
-        report.skipped++;
-        continue;
-      }
-      const unsubUrl = `${base}/api/unsubscribe?token=${encodeURIComponent(createUnsubToken(sub.email))}`;
-      const { html, text, summary } = renderPraxisNewsletter(week, items, fristen, unsubUrl, base);
-      const payload = {
-        from,
-        replyTo,
-        to: sub.email,
-        ...(sendAt ? { scheduledAt: sendAt } : {}),
-        subject: `Aufsichtspraxis und Fristen: ${summary}`,
-        html: addIdentifyParam(html, base, createIdToken(sub.email)),
-        text,
-        headers: {
-          "List-Unsubscribe": `<${unsubUrl}>`,
-          "List-Unsubscribe-Post": "List-Unsubscribe=One-Click",
-        },
-      };
-      await pace();
-      let { error } = await resend.emails.send(payload);
-      // Rate-Limit trotz Drossel (z. B. paralleler Einzel-Send anderswo):
-      // einmal kurz warten und wiederholen; bleibt der Fehler, fängt ihn der
-      // idempotente Wiederholungslauf über den Freigabe-Link.
-      if (error && /rate|429|too many/i.test(error.message)) {
-        await new Promise((r) => setTimeout(r, 1500));
-        ({ error } = await resend.emails.send(payload));
-      }
-      if (error) {
-        if (writable) await redis().srem(sentSetKey(month), sub.email);
-        report.errors.push(`${sub.email}: ${error.message}`);
-        if (isQuotaExceededError(error)) {
-          quotaHit = error.name;
-          break; // weitere Versuche scheitern garantiert ebenso; Rest bleibt unberührt
-        }
-      } else {
-        report.sent++;
-      }
-      await progress(false);
-    }
-
-    // Woche erst als erledigt markieren, wenn wirklich alle beliefert sind —
-    // bei Restfehlern bleibt der Marker frei, damit ein erneuter Klick auf den
-    // Freigabe-Link nur die fehlenden Adressen nachliefert.
-    if (writable && report.errors.length === 0) {
-      await redis().set(WEEK_KEY, week);
-    }
-
-    if (writable) {
-      if (quotaHit) {
-        const remaining = report.recipients - (report.sent + report.skipped + report.errors.length);
-        await setQuotaBlock({
-          kind: "praxis", errorName: quotaHit, blockedAt: new Date().toISOString(),
-          sent: report.sent, remaining,
-        });
-        if (await acquireQuotaAlert("praxis")) {
-          try {
-            await sendQuotaExceededAlert("praxis", quotaHit, report.sent, remaining);
-          } catch (e) {
-            console.error("quota alert failed:", e);
-          }
-        }
-      } else {
-        await clearQuotaBlock("praxis");
-      }
-    }
-  } finally {
-    if (writable) {
-      await progress(true);
-      await releaseSendLock("praxis");
-    }
-  }
-
-  return report;
 }

@@ -9,14 +9,12 @@
 //
 // Doppelklick-sicher: Eine Redis-Lauf-Sperre lässt nur einen Versand
 // gleichzeitig zu, und die Versandlogik selbst überspringt bereits
-// belieferte Empfänger (Praxis: atomarer Claim im Monats-Set, Update/
-// Rahmenwerk: Wasserzeichen pro Abonnent) — es geht nichts doppelt raus.
+// belieferte Empfänger (Wasserzeichen pro Abonnent) — es geht nichts doppelt raus.
 
 import { after } from "next/server";
 import { APPROVE_LABEL, verifyApproveToken } from "@/lib/email";
 import { runFwNewsletter } from "@/lib/frameworkNewsletter";
 import { runNewsletter } from "@/lib/newsletter";
-import { runPraxisNewsletter } from "@/lib/praxisNewsletter";
 import { readProgress } from "@/lib/sendProgress";
 import { confirmPage, formBody } from "@/lib/confirmPage";
 
@@ -89,7 +87,7 @@ export async function POST(request: Request) {
     try {
       if (kind === "updates") await runNewsletter({ approved: true });
       else if (kind === "frameworks") await runFwNewsletter({ approved: true });
-      else await runPraxisNewsletter({ approved: true });
+      // "praxis": seit 29.11.2026 Teil der Montagsmail, alte Links verschicken nichts.
     } catch (e) {
       console.error("newsletter approved send failed:", e);
     }

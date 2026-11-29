@@ -81,11 +81,11 @@ export function Praxis({ items: all }: { items: PraxisItem[] }) {
           ))}
         </nav>
 
-        {/* Dezenter Hinweis: Praxis-Meldungen gehen wöchentlich (dienstags) mit den Fristen raus */}
+        {/* Dezenter Hinweis: Praxis-Meldungen stehen in der Montagsmail */}
         <p className="mt-4 text-xs text-slate-400">
           {lang === "de"
-            ? "Praxis-Meldungen gehen einmal pro Woche, dienstags, zusammen mit den anstehenden Fristen per Newsletter raus."
-            : "Enforcement items are sent once a week, on Tuesdays, together with upcoming deadlines."}
+            ? "Praxis-Meldungen stehen zusammen mit den anstehenden Fristen im Newsletter am Montag."
+            : "Enforcement items are part of the Monday newsletter, together with upcoming deadlines."}
         </p>
 
         {/* Praxis-Tabelle */}
