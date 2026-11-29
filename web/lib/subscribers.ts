@@ -27,6 +27,8 @@ export type Subscriber = {
   // Institutsarten unter „Weitere Institute“ (lib/subtypes.ts). Gesetzt =
   // die Zielgruppe OTH gilt nur mit den Rahmenwerken dieser Arten.
   arts?: string[];
+  // Gewählte Rechtsräume (lib/juris.ts); fehlt = DEFAULT_JURIS.
+  juris?: string[];
 };
 
 type Stored = {
@@ -37,6 +39,7 @@ type Stored = {
   lastFwNotifiedAt?: string;
   frameworks?: string[];
   arts?: string[];
+  juris?: string[];
 };
 
 const KEY = "subs";
@@ -70,6 +73,8 @@ export async function addSubscriber(
   arts: string[] = [],
   /** Bei der Anmeldung gewählter Rhythmus; fehlt = bisherigen behalten. */
   freq?: Frequency,
+  /** Gewählte Rechtsräume; leer = bisherige behalten. */
+  juris: string[] = [],
 ): Promise<"new" | "expanded" | "unchanged"> {
   const key = email.trim().toLowerCase();
   const existing = await redis().hget<Stored>(KEY, key);
@@ -91,7 +96,9 @@ export async function addSubscriber(
     ? [...new Set(arts.filter(Boolean))].sort()
     : [...(existing?.arts ?? [])].sort();
   const artsChanged = existing ? nextArts.join(",") !== [...(existing.arts ?? [])].sort().join(",") : false;
-  if (existing && providers.size === before && !freqChanged && !fwChanged && !artsChanged) return "unchanged";
+  const nextJuris = [...(juris.length ? juris : existing?.juris ?? [])].sort();
+  const jurisChanged = existing ? nextJuris.join(",") !== [...(existing.juris ?? [])].sort().join(",") : false;
+  if (existing && providers.size === before && !freqChanged && !fwChanged && !artsChanged && !jurisChanged) return "unchanged";
   await redis().hset(KEY, {
     [key]: {
       providers: [...providers],
@@ -101,11 +108,12 @@ export async function addSubscriber(
       ...(existing?.lastFwNotifiedAt ? { lastFwNotifiedAt: existing.lastFwNotifiedAt } : {}),
       ...(nextFw.length ? { frameworks: nextFw } : {}),
       ...(nextArts.length ? { arts: nextArts } : {}),
+      ...(nextJuris.length ? { juris: nextJuris } : {}),
     } satisfies Stored,
   });
   // Reine Rhythmus-Änderung wird gespeichert, zählt aber nicht als "Abo
   // erweitert" (keine irreführende Betreiber-Mail über neue Quellen).
-  if (existing && providers.size === before && !fwChanged && !artsChanged) return "unchanged";
+  if (existing && providers.size === before && !fwChanged && !artsChanged && !jurisChanged) return "unchanged";
   return existing ? "expanded" : "new";
 }
 
@@ -126,6 +134,7 @@ export async function listSubscribers(): Promise<Subscriber[]> {
     lastFwNotifiedAt: s.lastFwNotifiedAt,
     frameworks: s.frameworks,
     arts: s.arts,
+    juris: s.juris,
   }));
 }
 

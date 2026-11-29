@@ -8,13 +8,17 @@ import {
   breadcrumbLd, frameworkDescription, frameworkPath, frameworkTitle, ldGraph, SITE_URL, webPageLd,
 } from "@/lib/seo";
 import { updateHref } from "@/lib/updates";
+import { richBySlug } from "@/lib/rich";
 import { COMPARISONS } from "@/lib/comparisons";
 
 /* Daten auf dem Server auflösen und nur dieses Rahmenwerk samt Unterrahmenwerken
    an die Client-Ansicht geben. */
 const withHrefs = (x: Framework): LinkedFramework => ({
   ...x,
-  u: x.u.map((u) => ({ ...u, href: updateHref(x.id, u) })),
+  u: x.u.map((u) => {
+    const href = updateHref(x.id, u);
+    return { ...u, href, deep: !!richBySlug(href.slice(3)) };
+  }),
 });
 
 /* Alle Rahmenwerke unter jeder ihrer Zielgruppen beim Build vorab rendern. */

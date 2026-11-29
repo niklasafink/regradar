@@ -164,7 +164,9 @@ export const FRAMEWORK_AUTH: Record<string, string> = {
   chgwg: "finma.ch", chsanktion: "seco.admin.ch", chcrypto: "finma.ch", chident: "finma.ch",
   chict: "finma.ch", chauslag: "finma.ch", chki: "finma.ch", chdsg: "edoeb.admin.ch",
   chtbtf: "admin.ch", chbankrs: "finma.ch", chdepo: "admin.ch", chfinmag: "finma.ch",
-  chvag: "finma.ch", chbvg: "bsv.admin.ch", chnachhalt: "finma.ch", chsix: "ser-ag.com",
+  chvag: "finma.ch", chbvg: "bsv.admin.ch", chsnb: "snb.ch", chzahlung: "snb.ch", chhypo: "finma.ch", chnarilo: "finma.ch",
+  chkkg: "admin.ch", chbeg: "admin.ch",
+  chnachhalt: "finma.ch", chsix: "ser-ag.com",
 };
 
 /* Big-4- bzw. Kanzlei-Name (adv.f aus live.json) -> Logodatei in public/firms.

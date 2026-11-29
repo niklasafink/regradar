@@ -3,6 +3,8 @@
 import { useEffect, useState } from "react";
 import { PROVIDERS } from "@/lib/base";
 import { SUBTYPES } from "@/lib/subtypes";
+import { DEFAULT_JURIS, JURIS } from "@/lib/juris";
+import { Globe } from "lucide-react";
 import { PROVIDER_SHORT, tx } from "@/lib/core";
 import { framePathLite, useFrameworkIndex } from "@/lib/fwIndex";
 import { FrameworkPicker } from "@/components/frameworkPicker";
@@ -59,6 +61,8 @@ export function SubscribeBox({ provider = "" }: { provider?: string }) {
   const [arts, setArts] = useState<string[]>([]);
   // Optionale Rahmenwerk-Auswahl: gesetzt = nur Updates zu diesen Rahmenwerken.
   const [frameworks, setFrameworks] = useState<string[]>([]);
+  const [juris, setJuris] = useState<string[]>(DEFAULT_JURIS);
+  const [jurisHint, setJurisHint] = useState(false);
   const [freq, setFreq] = useState<"weekly" | "daily">("weekly");
   const [status, setStatus] = useState<Status>("idle");
   const [errorCode, setErrorCode] = useState<ErrorCode>("unknown");
@@ -105,7 +109,7 @@ export function SubscribeBox({ provider = "" }: { provider?: string }) {
       const res = await fetch("/api/subscribe", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ email, providers, frameworks, frequency: freq, arts: providers.includes("OTH") ? arts : [] }),
+        body: JSON.stringify({ email, providers, frameworks, frequency: freq, arts: providers.includes("OTH") ? arts : [], juris }),
       });
       if (res.ok) {
         // Der Abonnieren-Klick gilt (per Hinweis unterm Formular) als Analyse-
@@ -146,6 +150,10 @@ export function SubscribeBox({ provider = "" }: { provider?: string }) {
   const confirmModal = () => {
     if (selected.length === 0 && frameworks.length === 0) {
       setHint(true);
+      return;
+    }
+    if (juris.length === 0 && frameworks.length === 0) {
+      setJurisHint(true);
       return;
     }
     void send(selected);
@@ -354,6 +362,49 @@ export function SubscribeBox({ provider = "" }: { provider?: string }) {
                 {lang === "de"
                   ? "Bitte wählen Sie eine Institutsart oder unten mindestens ein Rahmenwerk."
                   : "Please select an institution type or at least one framework below."}
+              </p>
+            )}
+
+            <p className="mt-6 text-sm font-medium text-slate-900">
+              {lang === "de" ? "Welche Rechtsräume?" : "Which jurisdictions?"}
+            </p>
+            <div className="mt-2.5 flex flex-wrap gap-1.5" role="group" aria-label={lang === "de" ? "Rechtsräume wählen" : "Choose jurisdictions"}>
+              {JURIS.map((j) => {
+                const on = juris.includes(j.id);
+                return (
+                  <button
+                    key={j.id}
+                    type="button"
+                    aria-pressed={on}
+                    onClick={() => {
+                      setJurisHint(false);
+                      setJuris((prev) => (on ? prev.filter((x) => x !== j.id) : [...prev, j.id]));
+                    }}
+                    className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-medium transition-colors ${
+                      on
+                        ? "border-slate-900 bg-slate-900 text-white"
+                        : "border-slate-200 bg-white text-slate-600 hover:border-slate-400 hover:text-slate-900"
+                    }`}
+                  >
+                    {j.flag ? (
+                      // eslint-disable-next-line @next/next/no-img-element
+                      <img src={j.flag} alt="" className="h-3 w-auto rounded-[2px] ring-1 ring-black/10" />
+                    ) : (
+                      <Globe aria-hidden className="size-3" strokeWidth={1.5} />
+                    )}
+                    {tx(lang, j.n)}
+                  </button>
+                );
+              })}
+            </div>
+            {jurisHint && (
+              <p className="mt-2 text-xs text-red-600">
+                {lang === "de" ? "Bitte wählen Sie mindestens einen Rechtsraum." : "Please select at least one jurisdiction."}
+              </p>
+            )}
+            {frameworks.length > 0 && (
+              <p className="mt-2 text-xs text-slate-500">
+                {lang === "de" ? "Ihre Rahmenwerk-Auswahl unten hat Vorrang." : "Your framework selection below takes precedence."}
               </p>
             )}
 

@@ -668,6 +668,37 @@ class DoraKwgExtension(unittest.TestCase):
         self.assertIn("01.01.2027", s["adressaten"][0]["hinweis"])
 
 
+
+class NoticeDatesAndValidity(unittest.TestCase):
+    def test_future_source_date_becomes_notice_date(self):
+        from regradar.webexport import notice_date
+        self.assertEqual(notice_date("2027-09-26", "2026-11-28T00:00:00Z"), "2026-11-28")
+        self.assertEqual(notice_date("2026-06-18", "2026-11-28T00:00:00Z"), "2026-06-18")
+        self.assertEqual(notice_date(None, "2026-11-28T00:00:00Z"), "2026-11-28")
+
+    def test_fedlex_names_are_official(self):
+        from regradar.adapters.ch import FEDLEX_ACTS, FEDLEX_NAMES, fedlex_display
+        self.assertFalse({n for _, n in FEDLEX_ACTS.values()} - set(FEDLEX_NAMES))
+        d = fedlex_display("FINMAG (SR 956.1): neue Fassung gilt ab 1.1.2027")
+        self.assertIn("Finanzmarktaufsichtsgesetz", d["ti"]["de"])
+        self.assertEqual(d["eff"], "01.01.2027")
+
+    def test_expired_swiss_items(self):
+        from regradar.webexport import ch_expired
+        today = "2026-11-29"
+        self.assertTrue(ch_expired("COVID-19: Erleichterungen", "2020-10-02", today))
+        self.assertTrue(ch_expired("Vernehmlassung zur Praxismitteilung", "2024-11-28", today))
+        self.assertFalse(ch_expired("Anhörung Rundschreiben", "2026-11-04", today))
+        self.assertFalse(ch_expired("Weisung W 02/2013", "2013-04-23", today))
+
+    def test_content_pairs_include_curated_across_urls(self):
+        from regradar.samepub import content_pairs
+        new = {"d": "10.11.2026", "url": "de.pdf", "ti": {"de": "Aufsichtsmitteilung 06/2026 zum Rundschreiben"}, "s": {"de": ""}}
+        cur = {"d": "10.11.2026", "url": "en.pdf", "ti": "FINMA erläutert Rundschreiben 2011/1", "s": ""}
+        self.assertEqual(len(content_pairs({"chgwg": [new]}, {"chgwg": [cur]}, {"de.pdf"})), 1)
+        self.assertEqual(content_pairs({"chgwg": [new]}, {"chgwg": [cur]}, set()), [])
+
+
 if __name__ == "__main__":
     unittest.main()
 

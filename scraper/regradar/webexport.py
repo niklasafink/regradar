@@ -13,6 +13,8 @@ from difflib import SequenceMatcher
 from typing import List, Optional, Tuple
 from urllib.parse import urlparse
 
+from .adapters.ch import fedlex_display
+
 WEB_LIVE_PATH = os.path.join(
     os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))),
     "web", "lib", "live.json")
@@ -40,7 +42,7 @@ MAX_PER_FRAMEWORK_BY_ID = {"bcbs": 12, **{f: 400 for f in (
     **{f: 100 for f in (
     "chfidleg", "chverhalten", "chkag", "chkonsol", "chgwg", "chsanktion", "chcrypto", "chident",
     "chict", "chauslag", "chki", "chdsg", "chtbtf", "chbankrs", "chdepo", "chfinmag", "chvag",
-    "chbvg", "chsix", "chnachhalt")}}
+    "chbvg", "chsix", "chnachhalt", "chsnb", "chzahlung", "chhypo", "chkkg", "chnarilo", "chbeg")}}
 
 # Reihenfolge wichtig: spezifische Regime vor generischen prüfen.
 FRAMEWORK_RULES = [
@@ -925,7 +927,7 @@ CH_RULES = [
     ("chcrypto", r"krypto|stablecoin|\bdlt\b|blockchain|zahlungsmittelinstitut|digital assets?|"
                  r"distributed ledger|registerwertrecht|tokenisier"),
     ("chki", r"künstliche[nr]? intelligenz|ki-konvention|\bki\b|ki-modell|ki-anwendung"),
-    ("chict", r"2023/1\b|operationelle resilienz|cyberrisik|cyber-risik|cyber-resilienz|cybersicherheitsverordnung|cyberangriff|cybervorfall|meldepflicht für cyber|\bikt\b|informationssicherheit|\bbacs\b|"
+    ("chict", r"2023/1\b|operationelle[rn]? risiken und (operationelle[rn]? )?(resilienz|widerstandsfähigkeit)|operationelle resilienz|cyberrisik|cyber-risik|cyber-resilienz|cybersicherheitsverordnung|cyberangriff|cybervorfall|meldepflicht für cyber|\bikt\b|informationssicherheit|\bbacs\b|"
               r"betrugsrisiken|digitale betrug|quantum|datenabfluss"),
     ("chauslag", r"2018/3\b|auslagerung|outsourcing|2017/1\b|corporate governance"),
     ("chfinmag", r"\bfinmag\b|finanzmarktaufsichtsgesetz|direktübermittlung|2017/6\b|amtshilfe|"
@@ -946,6 +948,12 @@ CH_RULES = [
               r"regulatory board|prospektprüfstelle"),
     ("chkag", r"kollektivanlage|\bkag\b|\bkkv\b|\bl-qif\b|fondsleitung|\bsicav\b|\bsicaf\b|"
               r"anlagefonds|limited qualified investor fund"),
+    ("chnarilo", r"nachrichtenlos|\bnarilo\b"),
+    ("chhypo", r"hypothek|antizyklische[rn]? (kapital)?puffer|pfandbrief"),
+    ("chkkg", r"konsumkredit|\bkkg\b|\bvkkg\b"),
+    ("chzahlung", r"instant[- ]?(zahlung|payment)|\bsic5?\b|swiss payment standards|qr-rechnung"),
+    ("chsnb", r"nationalbankgesetz|nationalbankverordnung|\bnbg\b|\bnbv\b|mindestreserven"),
+    ("chbeg", r"bucheffekten"),
     ("chbankrs", r"2019/2\b|zinsrisiken|eigenmittel|liquiditätsverordnung|\bliqv\b|\berv\b|"
                  r"risikoverteilung|basel iii|bankenverordnung|\bbankv\b|bankengesetz|\bbankg\b|"
                  r"banken und wertpapierhäuser|2008/21|2015/2\b"),
@@ -980,6 +988,10 @@ SOURCE_RULES["fedlex"] = [
     ("chfinmag", r"^finmag\b"),
     ("chdsg", r"^(dsg|dsv)\b"),
     ("chict", r"^(isg|cybersicherheitsverordnung)\b"),
+    ("chsnb", r"^(nbg|nbv)\b"),
+    ("chkkg", r"^(kkg|vkkg)\b"),
+    ("chbeg", r"^beg\b"),
+    ("chhypo", r"^pfg\b"),
 ]
 # Quellen, deren Dokumente nur über ihre SOURCE_RULES zugeordnet werden
 # (kein Fallback auf FRAMEWORK_RULES): CSSF-Schreiben gehören nicht in
@@ -1102,6 +1114,59 @@ SHADOW_SOURCES = {"esma_library": "esma"}
 # dieselbe Veröffentlichung unter verschiedenen Titeln.
 SAME_AUTHORITY_SOURCES = {"bis_cpmi": "bis", "bis_fsi": "bis", "bis_press": "bis", "finma_docs": "finma"}
 SHADOW_WINDOW_DAYS = 3
+# Nur Meldungen ab dem Schweiz-Start: ältere stehen in verschickten Mails.
+CONTENT_DEDUP_SINCE = "2026-11-27T00:00:00Z"
+
+
+def _curated_entries() -> dict:
+    """Kuratierte Einträge aus data.ts je Rahmenwerk: {id: [{d, ti, s, url}]}."""
+    path = os.path.join(os.path.dirname(WEB_LIVE_PATH), "data.ts")
+    try:
+        with open(path, encoding="utf-8") as f:
+            txt = f.read()
+    except OSError:
+        return {}
+    out = {}
+    parts = re.split(r'^\s*\{ ?id:"([a-z0-9_]+)", ?jur', txt, flags=re.M)
+    for fw_id, block in zip(parts[1::2], parts[2::2]):
+        for entry in re.split(r'(?=\bd:"\d\d\.\d\d\.\d{4}")', block)[1:]:
+            ti = re.search(r'\bti:\{ ?de:"((?:[^"\\]|\\.)*)"', entry)
+            if not ti:
+                continue
+            s = re.search(r'\bs:\{ ?de:"((?:[^"\\]|\\.)*)"', entry)
+            url = re.search(r'\burl:"([^"]+)"', entry)
+            out.setdefault(fw_id, []).append({
+                "d": entry[3:13], "ti": ti.group(1), "s": s.group(1) if s else "",
+                "url": url.group(1) if url else ""})
+    return out
+
+
+# Nur Gültiges in den Bestand (Nutzerentscheidung 29.11.2026). Die Listen der
+# Schweizer Quellen reichen Jahre zurück; Zeitgebundenes fällt weg, sobald es
+# erledigt ist. shortcut: Titelmuster statt Aufhebungsstatus; ersetzen, wenn
+# eine Quelle den Status liefert.
+CH_ALWAYS_EXPIRED = re.compile(r"covid|corona", re.IGNORECASE)
+CH_TIME_BOUND = re.compile(
+    r"konsultation|vernehmlassung|anhörung|\bentwurf|temporär|vorübergehend|übergangsfrist|"
+    r"erinnerung|prüfungsschwerpunkte|abschlussprüfungen|(halb)?jahresabschlüsse|^aufhebung",
+    re.IGNORECASE)
+CH_TIME_BOUND_DAYS = 365
+# SIX meldet Änderungen an Regularien. Nach drei Jahren stehen sie im geltenden
+# Reglement (kuratiert in chsix) oder sind überholt.
+CH_NOTICE_MAX_DAYS = {"six_regulation": 3 * 365}
+
+
+def ch_expired(title: str, published: str, today: str, deadline: Optional[str] = None,
+               source: str = "") -> bool:
+    age = _days_apart(published, today)
+    if CH_ALWAYS_EXPIRED.search(title or "") or (age or 0) > CH_NOTICE_MAX_DAYS.get(source, 10 ** 6):
+        return True
+    if deadline and deadline[:10] >= today:
+        return False
+    gap = _days_apart(published, today)
+    return bool(gap and gap > CH_TIME_BOUND_DAYS and CH_TIME_BOUND.search(title or ""))
+
+
 _STOP = {"the", "and", "for", "under", "with", "from", "into", "that", "this",
          "esma", "consultation", "paper", "press", "release", "report", "final"}
 
@@ -1126,6 +1191,15 @@ def _is_shadow(title: Optional[str], date_iso: str,
         if inter / len(toks | p_toks) >= 0.5 or inter >= min(len(toks), len(p_toks)):
             return True
     return False
+
+
+def notice_date(published: Optional[str], first_seen: Optional[str]) -> str:
+    """Datum der Meldung. Liegt das Quelldatum in der Zukunft (Tag des
+    Inkrafttretens), zählt der Tag, an dem die Meldung erschien."""
+    seen = (first_seen or "")[:10]
+    if not published or (seen and published[:10] > seen):
+        return seen
+    return published[:10]
 
 
 def _days_apart(a: str, b: str) -> Optional[int]:
@@ -1465,6 +1539,10 @@ def export_web(conn: sqlite3.Connection, path: Optional[str] = None) -> dict:
                    if r["source_id"] == "hys" and r["publication_date"] else None)
         if hys_age is not None and hys_age > HYS_MAX_AGE_DAYS:
             continue
+        if r["source_id"] in CH_SOURCES and ch_expired(
+                r["title"], notice_date(r["publication_date"], r["first_seen_at"]),
+                _hys_today, r["consultation_deadline"], r["source_id"]):
+            continue
         if (r["source_id"] in CURATED_DEDUP_SOURCES and r["canonical_url"]
                 and r["canonical_url"].rstrip("/").lower() in _curated_urls()):
             continue
@@ -1485,7 +1563,7 @@ def export_web(conn: sqlite3.Connection, path: Optional[str] = None) -> dict:
                                 (r["document_id"],)).fetchone():
                 continue
             fw_id = "sonstige"
-        date = _de_date(r["publication_date"]) or _de_date(r["first_seen_at"][:10])
+        date = _de_date(notice_date(r["publication_date"], r["first_seen_at"]))
         if not date:
             continue
         candidates.append((r, fw_id, date))
@@ -1699,6 +1777,13 @@ def export_web(conn: sqlite3.Connection, path: Optional[str] = None) -> dict:
         imp = impacts.get(r["document_id"])
         if imp:
             entry["imp"] = imp
+        published = (r["publication_date"] or "")[:10]
+        if published and _de_date(published) != date:
+            entry["eff"] = _de_date(published)
+        if r["source_id"] == "fedlex":
+            fixed = fedlex_display(r["title"])
+            if fixed:
+                entry.update(fixed)
         deadline = _de_date(r["consultation_deadline"])
         if deadline:
             entry["deadline"] = deadline
@@ -1712,6 +1797,13 @@ def export_web(conn: sqlite3.Connection, path: Optional[str] = None) -> dict:
             advisory += len(adv)
         bucket.append(entry)
         matched += 1
+
+    # Dubletten über Quellen und Sprachen hinweg, auch gegen data.ts: verglichen
+    # werden die deutschen Anzeigetitel (samepub.py).
+    from .samepub import content_duplicates
+    fresh_urls = {r["canonical_url"] for r, _, _ in selected
+                  if (r["first_seen_at"] or "") >= CONTENT_DEDUP_SINCE}
+    matched -= content_duplicates(conn, updates, _curated_entries(), fresh_urls)
 
     from .db import utcnow
     payload = {"generated_at": utcnow(), "updates": updates, "praxis": praxis}

@@ -24,7 +24,8 @@ import { VersionCompare } from "@/components/version-compare";
 
 // Trackpad-Wischgesten (horizontales Scrollen) bewegen den Rahmenwerk-Slider.
 const CHILD_SLIDER_PLUGINS = [WheelGesturesPlugin()];
-export type LinkedUpdate = Update & { href: string };
+/** deep: Für die Meldung liegt eine ausführliche Analyse vor (rich.json). */
+export type LinkedUpdate = Update & { href: string; deep?: boolean };
 export type LinkedFramework = Omit<Framework, "u"> & { u: LinkedUpdate[] };
 
 /** Vom Server vorbereitete Daten (siehe page.tsx), damit das Client-Bundle
@@ -381,6 +382,19 @@ export function FrameworkDetail({ p, f, t, parent, kids, siblings, aboutLong, cm
                       )}
                     </div>
                   )}
+                  <div className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-2">
+                  <Link
+                    href={u.href}
+                    className={`rounded-full px-3.5 py-1.5 text-xs font-medium transition-colors ${
+                      u.deep
+                        ? "bg-slate-900 text-white hover:bg-slate-700"
+                        : "border border-slate-200 text-slate-900 hover:border-slate-900"
+                    }`}
+                  >
+                    {u.deep
+                      ? lang === "de" ? "Impact-Analyse und Umsetzung →" : "Impact analysis and actions →"
+                      : lang === "de" ? "Details →" : "Details →"}
+                  </Link>
                   {u.url ? (
                     <a
                       href={u.url}
@@ -389,18 +403,19 @@ export function FrameworkDetail({ p, f, t, parent, kids, siblings, aboutLong, cm
                       data-fast-goal="original_link_click"
                       data-fast-goal-framework={owner.id}
                       data-fast-goal-authority={u.src}
-                      className="mt-2.5 inline-flex items-center gap-1.5 text-xs font-medium text-slate-900 underline-offset-2 hover:underline"
+                      className="inline-flex items-center gap-1.5 text-xs font-medium text-slate-900 underline-offset-2 hover:underline"
                     >
                       {lang === "de" ? "Original öffnen" : "Open original"}: {u.src} ↗
                     </a>
                   ) : (
                     <span
                       title={lang === "de" ? "Redaktioneller Eintrag ohne Direktlink zur Primärquelle" : "Editorial entry without a direct link to the primary source"}
-                      className="mt-2.5 inline-flex items-center gap-1.5 text-xs text-slate-400"
+                      className="inline-flex items-center gap-1.5 text-xs text-slate-400"
                     >
                       {lang === "de" ? "Quelle" : "Source"}: {u.src}
                     </span>
                   )}
+                  </div>
                   {u.adv?.length ? (
                     <div className="mt-3 border-t border-slate-100 pt-2.5">
                       <span className="text-[0.6875rem] font-medium text-slate-400">

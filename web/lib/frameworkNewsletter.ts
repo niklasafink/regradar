@@ -16,6 +16,7 @@
 // Erster Lauf (Hash leer): kompletter Bestand wird mit Epoch markiert und
 // nichts verschickt (sonst käme die gesamte Datenbank als "neu").
 
+import { jurMatches } from "./juris";
 import { Resend } from "resend";
 import { FRAMEWORKS, PROVIDERS, type Framework } from "./data";
 import { groupByTopic, parentOf, tx } from "./logic";
@@ -268,8 +269,8 @@ export function fwFreshFor(
   if (sub.frameworks?.length) return { fws: [], srcs: [] };
   const watermark = [sub.confirmedAt || EPOCH, sub.lastFwNotifiedAt || EPOCH].sort().pop()!;
   return {
-    fws: FRAMEWORKS.filter((f) => (seen[`fw:${f.id}`] ?? nowIso) > watermark),
-    srcs: SOURCES.filter((s) => (seen[`src:${s.id}`] ?? nowIso) > watermark),
+    fws: FRAMEWORKS.filter((f) => jurMatches(f.jur, sub.juris) && (seen[`fw:${f.id}`] ?? nowIso) > watermark),
+    srcs: SOURCES.filter((s) => jurMatches(s.jurisdiction, sub.juris) && (seen[`src:${s.id}`] ?? nowIso) > watermark),
   };
 }
 

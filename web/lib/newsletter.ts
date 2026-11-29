@@ -17,6 +17,7 @@
 // Erster Lauf (kein Hash, kein Alt-Set): Archiv wird mit Epoch markiert und
 // nichts verschickt (sonst käme das komplette Archiv).
 
+import { jurMatches } from "./juris";
 import { othIncludes, subtypeBySlug, subtypeIncludes, type Subtype } from "./subtypes";
 import { after } from "next/server";
 import { Resend } from "resend";
@@ -203,6 +204,8 @@ export function relevantFor(sub: Subscriber, pages: UpdatePage[]): UpdatePage[] 
       (p) => fws.has(p.fw.id) || (!!p.fw.parent && fws.has(p.fw.parent)),
     );
   }
+  // Ohne Rahmenwerk-Auswahl zählen nur die gewählten Rechtsräume.
+  pages = pages.filter((p) => jurMatches(p.fw.jur, sub.juris));
   const provs = sub.providers.filter(Boolean);
   if (provs.length === 0) return pages;
   // Unbekannte Anbietertypen (Alt-Daten) zählen nicht als Filter.

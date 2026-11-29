@@ -3,6 +3,7 @@ import { datafastVisitorId, identifyDatafastVisitor } from "@/lib/datafast";
 import { sendConfirmationEmail, sendSubscriberNotification } from "@/lib/email";
 import { framePath, frameworkById } from "@/lib/logic";
 import { SUBTYPES } from "@/lib/subtypes";
+import { cleanJuris } from "@/lib/juris";
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 // Obergrenze der Rahmenwerk-Auswahl (schützt Token-Länge und Redis-Eintrag).
@@ -16,6 +17,7 @@ export async function POST(request: Request) {
     frequency?: string;
     frameworks?: string[];
     arts?: string[];
+    juris?: string[];
   };
   try {
     body = await request.json();
@@ -65,6 +67,7 @@ export async function POST(request: Request) {
       fwIds,
       fwLabels,
       arts.map((s) => s.id),
+      cleanJuris(body.juris),
     );
   } catch (e) {
     console.error("subscribe failed:", e);

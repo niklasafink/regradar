@@ -514,7 +514,54 @@ FEDLEX_ACTS = {
     "2025/169": ("", "Cybersicherheitsverordnung"),
     "2026/323": ("", "TJPG"),
     "2026/364": ("", "TJPV"),
+    "2004/221": ("951.11", "NBG"),
+    "2004/233": ("951.131", "NBV"),
+    "2002/593": ("221.214.1", "KKG"),
+    "2002/594": ("221.214.11", "VKKG"),
+    "2009/450": ("957.1", "BEG"),
+    "47/109_113_57": ("211.423.4", "PfG"),
 }
+# Amtliche Titel (Fedlex-SPARQL, 29.11.2026). Das Sprachmodell hat Abkürzungen
+# falsch aufgelöst (FINMAG, TJPG), deshalb entstehen Titel und Kurztext fest.
+FEDLEX_NAMES = {
+    "FIDLEG": "Finanzdienstleistungsgesetz", "FIDLEV": "Finanzdienstleistungsverordnung",
+    "FINIG": "Finanzinstitutsgesetz", "FINIV": "Finanzinstitutsverordnung",
+    "KAG": "Kollektivanlagengesetz", "KKV": "Kollektivanlagenverordnung",
+    "GwG": "Geldwäschereigesetz", "GwV": "Geldwäschereiverordnung",
+    "GwV-FINMA": "Geldwäschereiverordnung-FINMA", "BankG": "Bankengesetz",
+    "BankV": "Bankenverordnung", "ERV": "Eigenmittelverordnung", "LiqV": "Liquiditätsverordnung",
+    "VAG": "Versicherungsaufsichtsgesetz", "AVO": "Aufsichtsverordnung",
+    "BVG": "Gesetz über die berufliche Vorsorge", "BVV 2": "Verordnung über die berufliche Vorsorge",
+    "FinfraG": "Finanzmarktinfrastrukturgesetz", "FinfraV": "Finanzmarktinfrastrukturverordnung",
+    "FINMAG": "Finanzmarktaufsichtsgesetz", "DSG": "Datenschutzgesetz", "DSV": "Datenschutzverordnung",
+    "EmbG": "Embargogesetz", "ISG": "Informationssicherheitsgesetz",
+    "Cybersicherheitsverordnung": "Cybersicherheitsverordnung",
+    "NBG": "Nationalbankgesetz", "NBV": "Nationalbankverordnung", "KKG": "Konsumkreditgesetz",
+    "VKKG": "Verordnung zum Konsumkreditgesetz", "BEG": "Bucheffektengesetz", "PfG": "Pfandbriefgesetz",
+    "TJPG": "Gesetz über die Transparenz juristischer Personen",
+    "TJPV": "Verordnung über die Transparenz juristischer Personen",
+}
+
+
+def fedlex_display(title: str):
+    """Anzeigetitel, Kurztext und Inkrafttreten aus dem Adapter-Titel, sonst None."""
+    m = re.match(r"(.+?)(?: \(SR ([\d.]+)\))?: neue Fassung gilt ab (\d+)\.(\d+)\.(\d{4})$", title or "")
+    if not m:
+        return None
+    short, sr, d, mo, y = m.groups()
+    name = FEDLEX_NAMES.get(short, short)
+    ident = ", ".join(x for x in (short if short != name else "", "SR " + sr if sr else "") if x)
+    label = "{} ({})".format(name, ident) if ident else name
+    eff = "{:02d}.{:02d}.{}".format(int(d), int(mo), y)
+    return {
+        "ti": {"de": "{}: neue Fassung gilt ab {}".format(label, eff),
+               "en": "{}: new version applies from {}".format(label, eff)},
+        "s": {"de": "Fedlex hat eine neue konsolidierte Fassung veröffentlicht: {}. Sie gilt ab {}. Welche Bestimmungen sich ändern, zeigt der Vergleich im Original; prüfen Sie ihn gegen Ihre internen Vorgaben.".format(label, eff),
+              "en": "Fedlex has published a new consolidated version: {}. It applies from {}. Check the original for the amended provisions and compare them with your internal rules.".format(label, eff)},
+        "eff": eff,
+    }
+
+
 FEDLEX_QUERY = """
 PREFIX jolux: <http://data.legilux.public.lu/resource/ontology/jolux#>
 PREFIX dct: <http://purl.org/dc/terms/>

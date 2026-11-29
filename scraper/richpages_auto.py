@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Stundenlauf: neue Meldungen automatisch als angereicherte Detailseite.
 
-Holt aus der Live-Sitemap alle /u/-Seiten ab CUTOFF, die noch nicht in
+Holt Seiten mit offener Frist (/fristen) und aus der Live-Sitemap alle /u/-Seiten
+ab CUTOFF, die noch nicht in
 web/lib/rich.json stehen, und erzeugt je Meldung die Felder mit genau einem
 Aufruf von claude -p (Sonnet, Claude-Abo-Kontingent: ANTHROPIC_*-Variablen
 werden entfernt, keine API-Kosten). Ziel höchstens 20.000 Tokens je Meldung
@@ -47,6 +48,14 @@ def sitemap_slugs():
     return [s for _, s in sorted(out, reverse=True)]
 
 
+def deadline_slugs():
+    """Meldungen mit offener Frist oder künftigem Inkrafttreten (Seite /fristen),
+    unabhängig vom CUTOFF: Hier muss das Institut noch umsetzen."""
+    req = urllib.request.Request(rp.BASE + "/fristen", headers={"User-Agent": rp.UA})
+    page = urllib.request.urlopen(req, timeout=40).read().decode("utf-8", "ignore")
+    return list(dict.fromkeys(re.findall(r'href="/u/([^"?#]+)"', page)))
+
+
 def load(path, default):
     try:
         return json.load(open(path))
@@ -63,7 +72,8 @@ def main():
         log(f"Tageslimit {MAX_PER_DAY} erreicht, nichts zu tun")
         return 0
     try:
-        todo = [s for s in sitemap_slugs() if s not in rich and state["attempts"].get(s, 0) < MAX_ATTEMPTS]
+        todo = [s for s in dict.fromkeys(deadline_slugs() + sitemap_slugs())
+                if s not in rich and state["attempts"].get(s, 0) < MAX_ATTEMPTS]
     except Exception as e:  # noqa: BLE001
         log(f"Sitemap nicht abrufbar: {e}")
         return 1
@@ -79,6 +89,10 @@ def main():
             wd = os.path.join(work, slug[:60])
             os.makedirs(wd, exist_ok=True)
             page = rp.extract_page(slug)
+            if "fedlex.admin.ch" in (page["orig"] or ""):
+                # Kein abrufbarer Text: Eine Analyse wäre geraten.
+                state["attempts"][slug] = MAX_ATTEMPTS
+                continue
             source, note = rp.fetch_source(page["orig"], wd)
             data, usage = rp.run_model(page, source, note)
             dropped = rp.check(data, page, source)

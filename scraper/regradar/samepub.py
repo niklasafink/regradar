@@ -15,10 +15,15 @@ höchstens WINDOW_DAYS Abstand, von denen mindestens eines eine Meldung
 das Urteil wird je Paar gecacht. Ohne API-Key oder bei Fehlern bleibt
 alles stehen (fail-open).
 """
+import hashlib
 import json
 import os
+import re
+import shutil
 import sqlite3
+import subprocess
 import urllib.error
+from datetime import date
 from itertools import combinations
 from typing import Dict, List, Set, Tuple
 
@@ -158,3 +163,100 @@ def duplicates(conn: sqlite3.Connection, selected: list, doc_type, days_apart,
         if (other["first_seen_at"] or "") >= STRICT_SINCE and keep["document_id"] not in drop:
             drop.add(other["document_id"])
     return drop
+
+
+# ------------------------------------------------ Inhaltsvergleich nach Export
+
+CONTENT_WINDOW_DAYS = 14
+CONTENT_PROMPT = (
+    "Du prüfst Paare regulatorischer Meldungen zum selben Rahmenwerk. Die "
+    "Quellen und Originalsprachen können verschieden sein. Antworte mit true "
+    "nur, wenn beide DASSELBE Ereignis oder Dokument melden (dieselbe "
+    "Verabschiedung, dasselbe Schreiben, dasselbe Sanktionspaket, dieselbe "
+    "Konsultation), sodass ein Leser nur eine der beiden braucht. Antworte "
+    "false bei verschiedenen Rechtsakten (z. B. Gesetz und Verordnung dazu), "
+    "verschiedenen Verfahrensschritten (Entwurf, Beschluss, Inkrafttreten) "
+    "oder verschiedenen Nummern. Im Zweifel false.\n\n"
+    "Du erhältst eine JSON-Liste von Objekten {id, a, b}. Antworte "
+    "ausschließlich mit einem JSON-Objekt, das jede id auf true oder false "
+    "abbildet. Keine Erklärungen."
+)
+
+
+def _iso(d: str) -> str:
+    return "{}-{}-{}".format(d[6:10], d[3:5], d[0:2])
+
+
+def _words(text: str) -> set:
+    return {w[:8] for w in re.findall(r"[a-zäöü0-9/]{4,}", text.lower())}
+
+
+def _line(d: str, ti: str, s: str) -> str:
+    return "{}: {} – {}".format(d, ti, (s or "")[:400])
+
+
+def _ask_claude(system: str, user: str) -> dict:
+    """Ein Aufruf über das Claude-Abo (ohne ANTHROPIC_*-Variablen, keine API-Kosten)."""
+    exe = shutil.which("claude") or "/usr/local/bin/claude"
+    env = {k: v for k, v in os.environ.items()
+           if k not in ("ANTHROPIC_BASE_URL", "ANTHROPIC_AUTH_TOKEN", "ANTHROPIC_API_KEY")}
+    r = subprocess.run(
+        [exe, "-p", "--output-format", "json", "--model", "sonnet", "--system-prompt", system,
+         "--tools", "", "--strict-mcp-config", "--setting-sources", "local",
+         "--no-session-persistence", "--disable-slash-commands"],
+        input=user.encode(), capture_output=True, timeout=600, env=env, check=True)
+    text = json.loads(r.stdout)["result"]
+    return json.loads(text[text.find("{"): text.rfind("}") + 1])
+
+
+def content_pairs(updates: dict, curated: dict, fresh_urls: set) -> list:
+    """Kandidaten (id, a, b, rahmenwerk, url der entfallenden Meldung)."""
+    pairs = []
+    for fw, items in updates.items():
+        others = [dict(c, curated=True) for c in curated.get(fw, [])]
+        others += [{"d": u["d"], "ti": u["ti"]["de"], "s": u["s"]["de"], "url": u["url"]}
+                   for u in items]
+        for u in items:
+            if u["url"] not in fresh_urls:
+                continue
+            for o in others:
+                if o["url"] == u["url"]:
+                    continue
+                # Unter Scraper-Treffern entfällt immer nur der später genannte.
+                if not o.get("curated") and (_iso(o["d"]), o["url"]) > (_iso(u["d"]), u["url"]):
+                    continue
+                gap = abs((date.fromisoformat(_iso(u["d"])) - date.fromisoformat(_iso(o["d"]))).days)
+                if gap > CONTENT_WINDOW_DAYS or not _words(u["ti"]["de"]) & _words(o["ti"]):
+                    continue
+                key = hashlib.sha1("|".join((u["url"], o["url"], u["ti"]["de"], o["ti"])).encode()).hexdigest()
+                pairs.append((key, _line(u["d"], u["ti"]["de"], u["s"]["de"]),
+                              _line(o["d"], o["ti"], o["s"]), fw, u["url"]))
+    return pairs
+
+
+def content_duplicates(conn: sqlite3.Connection, updates: dict, curated: dict,
+                       fresh_urls: set) -> int:
+    """Entfernt aus updates, was inhaltlich schon da ist. Bei Fehlern bleibt alles stehen. Rückgabe: Zahl der entfernten Meldungen."""
+    pairs = content_pairs(updates, curated, fresh_urls)
+    conn.execute("CREATE TABLE IF NOT EXISTS llm_samecontent (key TEXT PRIMARY KEY, same INTEGER NOT NULL)")
+    cached = dict(conn.execute("SELECT key, same FROM llm_samecontent"))
+    todo = [p for p in pairs if p[0] not in cached]
+    if todo:
+        for start in range(0, len(todo), BATCH_SIZE):
+            batch = todo[start:start + BATCH_SIZE]
+            try:
+                got = _ask_claude(CONTENT_PROMPT, json.dumps(
+                    [{"id": p[0], "a": p[1], "b": p[2]} for p in batch], ensure_ascii=False))
+            except (OSError, subprocess.SubprocessError, ValueError, KeyError) as e:
+                print("Inhaltsvergleich übersprungen: {}".format(e))
+                break
+            for p in batch:
+                if isinstance(got, dict) and isinstance(got.get(p[0]), bool):
+                    cached[p[0]] = int(got[p[0]])
+                    conn.execute("INSERT OR REPLACE INTO llm_samecontent VALUES (?,?)", (p[0], cached[p[0]]))
+        conn.commit()
+    drop = {(p[3], p[4]) for p in pairs if cached.get(p[0])}
+    for fw, url in drop:
+        updates[fw] = [u for u in updates[fw] if u["url"] != url]
+        print("Dublette entfernt [{}]: {}".format(fw, url))
+    return len(drop)

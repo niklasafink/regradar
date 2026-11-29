@@ -18,6 +18,8 @@ export type SubscribePayload = {
   frameworks: string[];
   // Institutsarten unter „Weitere Institute“ (lib/subtypes.ts); nur mit OTH.
   arts?: string[];
+  // Gewählte Rechtsräume (lib/juris.ts).
+  juris?: string[];
   exp: number;
 };
 
@@ -34,9 +36,10 @@ export function createToken(
   freq: Frequency = "weekly",
   frameworks: string[] = [],
   arts: string[] = [],
+  juris: string[] = [],
 ): string {
   const payload = Buffer.from(
-    JSON.stringify({ email, providers, freq, frameworks, ...(arts.length ? { arts } : {}), exp: Date.now() + TOKEN_TTL_MS }),
+    JSON.stringify({ email, providers, freq, frameworks, ...(arts.length ? { arts } : {}), ...(juris.length ? { juris } : {}), exp: Date.now() + TOKEN_TTL_MS }),
   ).toString("base64url");
   return `${payload}.${sign(payload)}`;
 }
@@ -61,6 +64,7 @@ export function verifyToken(token: string): SubscribePayload | null {
     // Alt-Tokens ohne frameworks-Feld: keine Rahmenwerk-Einschränkung.
     if (!Array.isArray(data.frameworks)) data.frameworks = [];
     if (!Array.isArray(data.arts)) data.arts = [];
+    if (!Array.isArray(data.juris)) data.juris = [];
     return data;
   } catch {
     return null;
@@ -407,6 +411,7 @@ export async function sendConfirmationEmail(
   frameworks: string[] = [],
   frameworkLabels: string[] = [],
   arts: string[] = [],
+  juris: string[] = [],
 ) {
   const apiKey = process.env.RESEND_API_KEY;
   if (!apiKey) {
@@ -415,7 +420,7 @@ export async function sendConfirmationEmail(
   const resend = new Resend(apiKey);
   const base = process.env.APP_URL ?? "http://localhost:3000";
   const confirmUrl = `${base}/api/confirm?token=${encodeURIComponent(
-    createToken(email, providers, freq, frameworks, arts),
+    createToken(email, providers, freq, frameworks, arts, juris),
   )}`;
   // Mit Rahmenwerk-Auswahl gilt nur diese; sonst die Institutsarten.
   const scopeLabels = frameworkLabels.length ? frameworkLabels : providerLabels;

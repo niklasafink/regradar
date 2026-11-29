@@ -9,7 +9,8 @@
 # gemeldet; ein Absturz im Crawl blockiert nicht mehr den Export (02.–05.09.
 # 2026: KeyError bei einer Quelle → drei Tage ohne Export/Deploy, unbemerkt).
 set -u
-export PATH="/usr/local/bin:/usr/bin:/bin"
+# Homebrew hinten anhängen (pdftotext für Detailseiten), /usr/bin/python3 bleibt vorn.
+export PATH="/usr/local/bin:/usr/bin:/bin:/opt/homebrew/bin"
 
 cd "$(dirname "$0")"
 SCRAPER="$PWD"
