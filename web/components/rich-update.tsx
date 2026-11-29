@@ -9,40 +9,69 @@ const hand = Patrick_Hand({ subsets: ["latin"], weight: "400", variable: "--font
 const SK = { fill: "none", stroke: "currentColor", strokeWidth: 1.6 } as const;
 const handText = { fontFamily: "var(--font-hand), 'Comic Sans MS', cursive" } as const;
 
-/** Zeitstrahl: Strichgrafik, die den zeitlichen Ablauf zeigt. */
+/** Bricht ein Label in Zeilen mit höchstens `max` Zeichen um; überlange Wörter werden getrennt. */
+function wrapLabel(s: string, max: number): string[] {
+  const lines: string[] = [];
+  let cur = "";
+  for (let word of s.split(/\s+/)) {
+    if (cur && cur.length + 1 + word.length <= max) {
+      cur += ` ${word}`;
+      continue;
+    }
+    if (cur) lines.push(cur);
+    while (word.length > max) {
+      const hyphen = word.lastIndexOf("-", max - 1);
+      const cut = hyphen > 2 ? hyphen + 1 : max - 1;
+      lines.push(word.slice(0, cut) + (hyphen > 2 ? "" : "-"));
+      word = word.slice(cut);
+    }
+    cur = word;
+  }
+  if (cur) lines.push(cur);
+  return lines;
+}
+
+/** Zeitstrahl: Strichgrafik, die den zeitlichen Ablauf zeigt.
+    Texte dürfen nie überlappen: Punkte wechseln oben/unten, jedes Label bekommt höchstens
+    den Abstand zum nächsten Label derselben Seite als Breite und wird darin umgebrochen. */
 function Timeline({ items, seed }: { items: RichUpdate["timeline"]; seed: number }) {
   const n = items.length;
-  const xs = items.map((_, i) => (n > 1 ? 70 + i * (660 / (n - 1)) : 400));
+  const margin = Math.min(802 / (n + 1) - 1, 124);
+  const step = n > 1 ? (800 - 2 * margin) / (n - 1) : 0;
+  const width = n > 1 ? Math.min(2 * step - 10, 240) : 240;
+  const labels = items.map((t) => wrapLabel(t.label, Math.floor(width / 7.2)));
+  const rows = (side: number) => Math.max(1, ...labels.filter((_, i) => i % 2 === side).map((l) => l.length));
+  const axis = 56 + rows(0) * 19;
+  const height = axis + 70 + rows(1) * 19 + 28;
   return (
     <Sketch seed={seed}>
-      <svg viewBox="0 0 800 200" role="img" aria-label="Zeitstrahl" className="block h-auto w-full min-w-[560px] text-slate-900" style={handText}>
-        <path className="sk arrow" data-w="2" d="M 30 100 L 785 100" {...SK} />
+      <svg viewBox={`0 0 800 ${height}`} role="img" aria-label="Zeitstrahl" className="block h-auto w-full min-w-[560px] text-slate-900" style={handText}>
+        <path className="sk arrow" data-w="2" d={`M 30 ${axis} L 785 ${axis}`} {...SK} />
         {items.map((t, i) => {
-          const x = xs[i];
+          const x = n > 1 ? margin + i * step : 400;
           const tone = t.kind === "kern" || t.kind === "frist";
           const stroke = t.kind === "kern" ? "text-blue-600" : t.kind === "frist" ? "text-red-600" : "";
           const fill = t.kind === "kern" ? "fill-blue-600" : t.kind === "frist" ? "fill-red-600" : "fill-slate-900";
           const above = i % 2 === 0;
-          let anchor: "start" | "middle" | "end" = "middle";
-          let ax = x;
-          if (n > 1 && i === 0) [anchor, ax] = ["start", x - 30];
-          if (n > 1 && i === n - 1) [anchor, ax] = ["end", Math.min(x + 40, 790)];
-          const [dy, ly] = above ? [58, 80] : [142, 164];
+          // Oben wächst der Block von der Achse weg nach oben, unten nach unten.
+          const ly = above ? axis - 20 - (labels[i].length - 1) * 19 : axis + 64;
+          const dy = above ? ly - 22 : axis + 42;
+          const label = (
+            <text textAnchor="middle" style={{ fontSize: 16, textDecoration: t.slug ? "underline" : undefined }} className="fill-slate-500">
+              {labels[i].map((line, j) => (
+                <tspan key={j} x={x} y={ly + j * 19}>{line}</tspan>
+              ))}
+            </text>
+          );
           return (
             <g key={t.date + i}>
-              <circle className={`sk ${stroke}`} data-fill="" data-w="2" cx={x} cy={100} r={tone ? 11 : 7} {...SK} />
-              <text x={ax} y={dy} textAnchor={anchor} style={{ fontSize: 20 }} className={fill}>{t.date}</text>
-              {t.slug ? (
-                <a href={`/u/${t.slug}`}>
-                  <text x={ax} y={ly} textAnchor={anchor} style={{ fontSize: 16, textDecoration: "underline" }} className="fill-slate-500">{t.label}</text>
-                </a>
-              ) : (
-                <text x={ax} y={ly} textAnchor={anchor} style={{ fontSize: 16 }} className="fill-slate-500">{t.label}</text>
-              )}
+              <circle className={`sk ${stroke}`} data-fill="" data-w="2" cx={x} cy={axis} r={tone ? 11 : 7} {...SK} />
+              <text x={x} y={dy} textAnchor="middle" style={{ fontSize: 20 }} className={fill}>{t.date}</text>
+              {t.slug ? <a href={`/u/${t.slug}`}>{label}</a> : label}
             </g>
           );
         })}
-        <text x={785} y={192} textAnchor="end" style={{ fontSize: 14 }} className="fill-slate-400">nicht maßstabsgetreu</text>
+        <text x={785} y={height - 8} textAnchor="end" style={{ fontSize: 14 }} className="fill-slate-400">nicht maßstabsgetreu</text>
       </svg>
     </Sketch>
   );
