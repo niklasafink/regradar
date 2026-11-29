@@ -1,6 +1,6 @@
 // Logos der veröffentlichenden Behörden und Organe. Die Dateien liegen in
-// public/authorities und stammen von Wikimedia Commons bzw. Wikipedia
-// (offizielle Logos, nur zur Kennzeichnung der Quelle verwendet).
+// public/authorities und stammen von Wikimedia Commons, Wikipedia oder den
+// Websites der Stellen (offizielle Logos, nur zur Kennzeichnung der Quelle verwendet).
 import { authority } from "@/lib/core";
 
 /* Quelle (Domain) -> Logodatei */
@@ -47,6 +47,18 @@ export const LOGOS: Record<string, string> = {
   "bsv.admin.ch": "ch.svg",
   "oak-bv.admin.ch": "ch.svg",
   "edoeb.admin.ch": "ch.svg",
+  "rechtsprechung-im-internet.de": "de.svg",
+  "publications.europa.eu": "eu.svg",
+  "bis.org": "bis.svg",
+  "fsb.org": "fsb.svg",
+  "iosco.org": "iosco.png",
+  "cssf.lu": "cssf.svg",
+  "legilux.public.lu": "lu-flag.svg",
+  "chd.lu": "chd.svg",
+  "crf.public.lu": "crf.png",
+  "news.admin.ch": "ch.svg",
+  "ser-ag.com": "six.svg",
+  "am-switzerland.ch": "amas.jpg",
 };
 
 /* Rahmenwerk -> herausgebende Stelle (Domain wie in LOGOS/AUTHORITIES). */
