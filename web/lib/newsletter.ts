@@ -17,6 +17,7 @@
 // Erster Lauf (kein Hash, kein Alt-Set): Archiv wird mit Epoch markiert und
 // nichts verschickt (sonst käme das komplette Archiv).
 
+import { launchBox } from "./launchBox";
 import { jurMatches } from "./juris";
 import { othIncludes, subtypeBySlug, subtypeIncludes, type Subtype } from "./subtypes";
 import { after } from "next/server";
@@ -418,6 +419,8 @@ export function renderNewsletter(
        ${db.html}`
     : "";
   const banner = profileBanner(base, rel && !rel.fromDomain ? rel.profiles[0]?.name : null);
+  const now = new Date();
+  const launch = launchBox(now, lastWeeklySlot(now), freq?.current === "daily", base);
   const shown = pages.slice(0, MAX_PER_MAIL);
   const more = pages.length - shown.length;
 
@@ -463,6 +466,7 @@ export function renderNewsletter(
     heading,
     lead,
     "",
+    ...(launch ? launch.text : []),
     ...groups.flatMap(({ topic, items }) => [
       `## ${tx("de", topic.n)}`,
       "",
@@ -516,6 +520,7 @@ export function renderNewsletter(
     <p style="margin:0 0 8px;font-size:14px;color:#64748b">
       ${esc(lead)}
     </p>
+    ${launch?.html ?? ""}
     ${banner.html}
     ${sections}
     ${more > 0 ? `<p style="margin:16px 0 0;font-size:13px;color:#64748b">und ${more} weitere Updates auf der Website.</p>` : ""}
