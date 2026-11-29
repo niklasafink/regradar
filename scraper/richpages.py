@@ -295,7 +295,7 @@ def _extra_blocks(url, workdir):
     return out
 
 
-FEDLEX_PAGE = re.compile(r"fedlex\.admin\.ch/eli/cc/(.+?)/(\d{8})/de")
+FEDLEX_PAGE = re.compile(r"fedlex\.admin\.ch/eli/cc/(.+?)/de\?version=(\d{8})")
 
 
 def fedlex_lines(raw):

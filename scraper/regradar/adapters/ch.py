@@ -622,7 +622,8 @@ def parse_fedlex(payload: dict, source_id: str, authority: str) -> List[Discover
             source_id=source_id,
             external_id=cons,
             title=title,
-            detail_url="https://www.fedlex.admin.ch/eli/cc/{}/de".format(cons),
+            # Pfad /JJJJMMTT/de ist bei Fedlex ein 404; die Fassung wählt ?version=
+            detail_url="https://www.fedlex.admin.ch/eli/cc/{}/de?version={}".format(*cons.rsplit("/", 1)),
             document_type="LAW",
             authority=authority,
             jurisdiction="CH",
