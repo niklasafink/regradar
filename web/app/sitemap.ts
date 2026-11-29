@@ -4,6 +4,7 @@ import { dt, FRAMEWORKS, providerSlug, subtypeFrameworks, visibleFrameworks } fr
 import { SUBTYPES } from "@/lib/subtypes";
 import { frameworkPath } from "@/lib/seo";
 import { UPDATE_PAGES } from "@/lib/updates";
+import { GUIDE_PAGES } from "@/lib/guide";
 
 const BASE = process.env.APP_URL ?? "http://localhost:3001";
 
@@ -48,6 +49,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.6,
       lastModified: latest ? dt(latest.d) : undefined,
     });
+  }
+
+  // Themen-Unterseiten der Gesamtübersicht.
+  for (const { slug } of GUIDE_PAGES) {
+    out.push({ url: `${BASE}/leitfaden/${slug}`, changeFrequency: "monthly", priority: 0.7 });
   }
 
   // Jedes Update als eigene, indexierbare Seite.

@@ -5,6 +5,7 @@
 
 import Link from "next/link";
 import { useMemo } from "react";
+import { FrameworkGuide } from "@/components/framework-guide";
 import { PrintButton } from "@/components/print-button";
 import { CELL, Grid, H2, hand, ImpactGroup, LOAD_PILL, PILL, SECTION, STATUS_PILL, Timeline } from "@/components/rich-update";
 import { Toc } from "@/components/toc";
@@ -24,7 +25,7 @@ function Bullets({ items }: { items: string[] }) {
   );
 }
 
-function Departments({ items }: { items: Department[] }) {
+export function Departments({ items }: { items: Department[] }) {
   return (
     <Grid n={Math.min(items.length, 6)} className="mt-3">
       {items.map((d) => (
@@ -40,7 +41,11 @@ function Departments({ items }: { items: Department[] }) {
   );
 }
 
-export function FrameworkOverview({ data, providerSlug }: { data: OverviewData; providerSlug: string }) {
+export function FrameworkOverview(props: { data: OverviewData; providerSlug: string }) {
+  return props.data.guide ? <FrameworkGuide data={props.data} guide={props.data.guide} /> : <FrameworkPlan {...props} />;
+}
+
+function FrameworkPlan({ data, providerSlug }: { data: OverviewData; providerSlug: string }) {
   const { lang } = useStore();
   const L = (de: string, en: string) => (lang === "de" ? de : en);
   const { base } = data;

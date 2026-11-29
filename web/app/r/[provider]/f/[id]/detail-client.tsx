@@ -16,7 +16,7 @@ import { RelevanceChip } from "@/components/relevance-chip";
 import { RelevanceStatus } from "@/components/relevance-status";
 import { activeName, hasProfile, relMatches, useMe, useRelevance, useRelFilter } from "@/lib/relevanceClient";
 import { RelevanceFilter } from "@/components/relevance-filter";
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import type { Comparison, Framework, Provider, Topic, Txt, Update } from "@/lib/base";
 import { VersionCompare } from "@/components/version-compare";
 import { FrameworkOverview } from "@/components/framework-overview";
@@ -48,6 +48,10 @@ export interface FrameworkDetailProps {
 export function FrameworkDetail({ p, f, t, parent, kids, siblings, aboutLong, cmp, overview }: FrameworkDetailProps) {
   const { lang } = useStore();
   const [view, setView] = useState<"chrono" | "cmp" | "all">("chrono");
+  // Rücksprung von den Themen-Unterseiten öffnet direkt die Gesamtübersicht.
+  useEffect(() => {
+    if (window.location.hash === "#gesamtuebersicht") setView("all");
+  }, []);
 
   // Slider als Filter: „Alle" (Hauptstandard + alle Unterrahmenwerke), der
   // Hauptstandard selbst oder ein einzelnes Unterrahmenwerk.

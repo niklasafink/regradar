@@ -72,7 +72,8 @@ Je Meldung entscheidest du: Fügt ihr Dokument Pflichten für Institute hinzu od
 - Nur Fakten aus der Meldung. Nur das Neue gegenüber dem Plan, nichts wiederholen.
 - status "Entwurf" bei Konsultationen, Entwürfen und noch nicht erlassenen oder nicht anwendbaren Vorschlägen, sonst "final".
 - package ist wörtlich ein Pakettitel aus dem Plan. Passt keiner, nimm einen kurzen neuen Titel.
-- obligations und steps: 1 bis 5 Stichpunkte, je 1 bis höchstens 3 kurze Sätze, höchstens 350 Zeichen. Deutsch, aktiv.
+- obligations (was gilt neu) und steps (wer in der Bank was ändern muss, mit Abteilung): je 1 bis 5 Einträge aus 1 bis höchstens 3 kurzen Sätzen, höchstens 350 Zeichen. Deutsch, aktiv.
+- Die Website setzt die Einträge zu einem Fließtext zusammen: ganze Sätze, die aufeinander folgen können. Keine Artikel- oder Paragrafenangaben, keine Checklisten-Sprache. Sage, was gegenüber dem Plan neu ist.
 
 Zusätzlich: Ändert eine Meldung den Stand eines Auftrags (RTS, ITS, Leitlinie, Rechtsakt) aus AUFTRÄGE, nennst du ihn in status mit der Nummer des Auftrags und status "Konsultation", "Entwurf vorgelegt" oder "erlassen".
 

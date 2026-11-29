@@ -9,6 +9,7 @@ import { dt } from "./logic";
 import { richBySlug, type RichAudience, type RichImpactItem } from "./rich";
 import { updateHref } from "./updates";
 import BASE from "./overview.json";
+import { GUIDES, mainPageGuide, type Guide } from "./guide";
 
 export type Department = { name: string; detail: string; workload: "hoch" | "mittel" | "gering" };
 export type BaseOverview = {
@@ -40,6 +41,8 @@ export type PlanAddition = NonNullable<BaseOverview["additions"]>[number] & { d:
 type Msg = { d: string; ti: Txt; href: string; owner?: Txt };
 export type OverviewData = {
   base?: BaseOverview;
+  /** Leitfaden-Fassung; ersetzt die Paketliste, wo vorhanden. */
+  guide?: Guide;
   additions: PlanAddition[];
   ref: string;
   sources: { label: string; url: string }[];
@@ -94,16 +97,29 @@ export function buildOverview(f: Framework, kids: Framework[], about: Txt[]): Ov
     return m ? [{ ...a, d: m.d, ti: m.ti, href: m.href }] : [];
   });
 
+  const guide = base && GUIDES[f.id];
+
   return {
-    base: base && { ...base, additions: undefined },
+    // Stand der RTS kommt aus overview.json: update_plans() pflegt ihn dort.
+    guide: guide && mainPageGuide({
+      ...guide,
+      mandates: guide.mandates.map((g) => {
+        const live = base.mandates.find((m) => m.act === g.act && m.ref === g.ref && m.title === (g as { title?: string }).title);
+        return live ? { ...g, status: live.status, note: live.note, due: live.due } : g;
+      }),
+    }),
+    // Mit Leitfaden braucht der Browser die Pflichtenlisten nicht.
+    base: base && { ...base, additions: undefined, ...(guide ? { packages: [], mandates: [] } : {}) },
     additions,
     ref: f.ref,
     sources: [
       ...new Map(
         [
           ...(base?.sources ?? []),
+          ...(guide?.laws ?? []),
           ...(f.refUrl ? [{ label: f.ref, url: f.refUrl }] : []),
-          ...entries.flatMap(({ u, msg }) => (u.url ? [{ label: `${msg.ti.de} (${u.src}, ${u.d})`, url: u.url }] : [])),
+          // Mit Leitfaden nur Rechtstexte; die Meldungen stehen in der Chronologie.
+          ...(guide ? [] : entries).flatMap(({ u, msg }) => (u.url ? [{ label: `${msg.ti.de} (${u.src}, ${u.d})`, url: u.url }] : [])),
         ].reverse().map((q) => [q.url, q]), // bei gleicher Adresse gewinnt der erste Eintrag
       ).values(),
     ].reverse(),

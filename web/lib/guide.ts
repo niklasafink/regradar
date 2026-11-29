@@ -1,0 +1,55 @@
+// Leitfaden-Fassung der Gesamtübersicht (guide.json, scraper/framework_guide.py).
+
+import GUIDE from "./guide.json";
+import type { Department } from "./overview";
+
+export type ImpactRow = { department: string; area: string; todo: string };
+export type GuideTopic = {
+  id: string; group: string; title: string; refs: string;
+  /** Pakettitel in overview.json; darüber landen spätere Ergänzungen im richtigen Thema. */
+  plan?: string;
+  /** Eigene Unterseite /leitfaden/[slug] mit Suchmaschinen-Überschrift. */
+  page?: { slug: string; title: string };
+  summary: string[];
+  intro: string[];
+  sections: { heading: string; refs: string; rule: { t: string }[]; new: string[] }[];
+  annex?: { kind: string; area: string; factors: string }[];
+  impact: { verdict: string; effort: Department["workload"]; text: string; rows: ImpactRow[] };
+  conclusion: string[];
+  short: { text: string[]; action: string };
+};
+export type GuideMandate = {
+  topic: string; subject: string; type: string; ref: string; act?: string; due: string; status?: string; note?: string;
+};
+export type Guide = {
+  summary: string[];
+  changes: string[];
+  departments: Department[];
+  groups: Record<string, string>;
+  topics: GuideTopic[];
+  mandates: GuideMandate[];
+  laws: { label: string; url: string }[];
+};
+
+export const GUIDES = GUIDE as unknown as Record<string, Guide>;
+
+/** Für den Browser ohne die Prüfzuordnung je Absatz ("o"). */
+export function publicTopic(t: GuideTopic): GuideTopic {
+  return {
+    ...t,
+    sections: t.sections.map((s) => ({ ...s, rule: s.rule.map(({ t }) => ({ t })) })),
+    ...(t.annex ? { annex: t.annex.map(({ kind, area, factors }) => ({ kind, area, factors })) } : {}),
+  };
+}
+
+/** Hauptseite: Themen mit Unterseite nur als Kurzfassung. */
+export function mainPageGuide(g: Guide): Guide {
+  return {
+    ...g,
+    topics: g.topics.map((t) =>
+      t.page ? { ...publicTopic(t), summary: [], intro: [], sections: [], annex: undefined, conclusion: [], impact: { ...t.impact, rows: [] } } : publicTopic(t)),
+  };
+}
+
+export const GUIDE_PAGES = Object.entries(GUIDES).flatMap(([fw, guide]) =>
+  guide.topics.flatMap((topic) => (topic.page ? [{ fw, guide, topic, ...topic.page }] : [])));
