@@ -11,8 +11,10 @@ import type { PlanAddition } from "@/lib/overview";
 import { fmtDate } from "@/lib/core";
 
 export const A = "text-blue-700 underline-offset-2 hover:underline";
-const H3 = "font-heading text-lg font-bold tracking-tight text-slate-900";
-const H4 = "font-heading mt-6 text-base font-semibold tracking-tight text-slate-900";
+/** Unterüberschriften sind unterstrichen, damit sie im Fließtext auffallen. */
+export const U = "underline decoration-1 underline-offset-4";
+const H3 = `font-heading text-lg font-bold tracking-tight text-slate-900 ${U}`;
+const H4 = `font-heading mt-6 text-base font-semibold tracking-tight text-slate-900 ${U}`;
 const TH = "border-b border-slate-300 px-3 py-2 text-left align-bottom text-sm font-semibold text-slate-900";
 const TD = "border-b border-slate-200 px-3 py-2 align-top text-sm";
 // Auf schmalen Bildschirmen stehen die Zellen untereinander, damit nichts überläuft.
@@ -65,7 +67,7 @@ export function Sections({ topic, level }: { topic: GuideTopic; level: 2 | 4 }) 
     <>
       {topic.sections.map((s, i) => (
         <section key={s.heading} id={level === 2 ? `abschnitt-${i + 1}` : undefined} className={level === 2 ? SECTION : undefined}>
-          <Tag className={level === 2 ? H2 : H4}>{s.heading}<Refs refs={s.refs} /></Tag>
+          <Tag className={level === 2 ? `${H2} ${U}` : H4}>{s.heading}<Refs refs={s.refs} /></Tag>
           <Paragraphs items={s.rule.map((p) => p.t)} />
           {s.new.map((p, n) => (
             <p key={p} className="mt-3">
@@ -100,33 +102,25 @@ function Annex({ rows }: { rows: NonNullable<GuideTopic["annex"]> }) {
 
 const AREAS = ["Prozess", "Kontrolle", "Policy", "IT und Daten"];
 
-/** Einordnung und Anpassungsbedarf, je Abteilung gruppiert. */
-export function Impact({ impact, level }: { impact: GuideTopic["impact"]; level: 2 | 4 }) {
-  const Tag = level === 2 ? "h2" : "h4";
-  const departments = [...new Set(impact.rows.map((r) => r.department))];
+/** Anpassungsbedarf je Abteilung gruppiert; Abteilung und Bereich schmal, damit der Text Platz hat. */
+function Rows({ rows: all }: { rows: GuideTopic["impact"]["rows"] }) {
+  const departments = [...new Set(all.map((r) => r.department))];
+  if (!departments.length) return null;
   return (
-    <section id={level === 2 ? "impact" : undefined} className={level === 2 ? SECTION : undefined}>
-      <Tag className={level === 2 ? H2 : H4}>Impact-Analyse</Tag>
-      <p className="mt-2 flex flex-wrap gap-2">
-        <span className={`${PILL} border border-slate-300 text-slate-700`}>Gegenüber heute: {impact.verdict}</span>
-        <span className={`${PILL} ${LOAD_PILL[impact.effort]}`}>Aufwand {impact.effort}</span>
-      </p>
-      <p className="mt-3">{impact.text}</p>
-      {departments.length > 0 && (
-        <table className={TABLE}>
+    <table className={TABLE}>
           <thead className="hidden sm:table-header-group">
-            <tr><th className={`${TH} w-[27%]`}>Abteilung</th><th className={`${TH} w-[14%]`}>Bereich</th><th className={TH}>Anpassung</th></tr>
+            <tr><th className={`${TH} w-[7rem] !px-2`}>Abteilung</th><th className={`${TH} w-[4.75rem] !px-2`}>Bereich</th><th className={TH}>Anpassung</th></tr>
           </thead>
           <tbody className={TBODY}>
             {departments.map((d) => {
-              const rows = impact.rows.filter((r) => r.department === d)
+              const rows = all.filter((r) => r.department === d)
                 .sort((a, b) => AREAS.indexOf(a.area) - AREAS.indexOf(b.area));
               return (
                 <Fragment key={d}>
                   {rows.map((r, i) => (
                     <tr key={r.todo} className={TR}>
-                      {i === 0 && <th scope="rowgroup" rowSpan={rows.length} className={`${CELL} text-left font-semibold text-slate-900 max-sm:pt-3`}>{d}</th>}
-                      <td className={`${CELL} text-slate-500`}>{r.area}</td>
+                      {i === 0 && <th scope="rowgroup" rowSpan={rows.length} className={`${CELL} text-left font-semibold text-slate-900 max-sm:pt-3 sm:!px-2 sm:!text-xs`}>{d}</th>}
+                      <td className={`${CELL} text-slate-500 sm:!px-2 sm:!text-xs`}>{r.area}</td>
                       <td className={`${CELL} max-sm:!border-b`}>{r.todo}</td>
                     </tr>
                   ))}
@@ -135,21 +129,70 @@ export function Impact({ impact, level }: { impact: GuideTopic["impact"]; level:
             })}
           </tbody>
         </table>
-      )}
+  );
+}
+
+/** Finale Entwürfe und Konsultationen zum Thema. */
+export function Drafts({ drafts, level }: { drafts: NonNullable<GuideTopic["drafts"]>; level: 2 | 4 }) {
+  const Tag = level === 2 ? "h2" : "h4";
+  const Sub = level === 2 ? "h3" : "h5";
+  return (
+    <section id={level === 2 ? "entwuerfe" : undefined} className={level === 2 ? SECTION : undefined}>
+      <Tag className={level === 2 ? `${H2} ${U}` : H4}>Was die Entwürfe für RTS, ITS und Leitlinien konkretisieren</Tag>
+      {drafts.map((d) => (
+        <div key={d.key} className="mt-6">
+          <div className="rounded-2xl bg-slate-50 px-5 py-3">
+            <p className="font-semibold leading-snug text-slate-900">{d.title}</p>
+            <p className="mt-1 text-sm text-slate-600">
+              {d.state}. <a href={d.url} rel="noopener nofollow" target="_blank" className={A}>Zum Dokument der AMLA</a>
+            </p>
+          </div>
+          <p className="mt-3">{d.intro}</p>
+          {d.sections.map((s) => (
+            <Fragment key={s.heading}>
+              <Sub className={`font-heading mt-5 text-base font-semibold tracking-tight text-slate-900 ${U}`}>{s.heading}</Sub>
+              <Paragraphs items={s.paragraphs} />
+            </Fragment>
+          ))}
+          {d.rows.length > 0 && (
+            <>
+              <p className="mt-5 font-semibold text-slate-900">Zusätzlicher Anpassungsbedarf laut Entwurf</p>
+              <Rows rows={d.rows} />
+            </>
+          )}
+        </div>
+      ))}
+    </section>
+  );
+}
+
+/** Einordnung und Anpassungsbedarf, je Abteilung gruppiert. */
+export function Impact({ impact, level }: { impact: GuideTopic["impact"]; level: 2 | 4 }) {
+  const Tag = level === 2 ? "h2" : "h4";
+  return (
+    <section id={level === 2 ? "impact" : undefined} className={level === 2 ? SECTION : undefined}>
+      <div className={`flex flex-wrap items-center gap-x-3 gap-y-2 ${level === 4 ? "mt-6" : ""}`}>
+        <Tag className={level === 2 ? `${H2} ${U}` : `${H4} !mt-0`}>Impact-Analyse</Tag>
+        <span className={`${PILL} border border-slate-300 text-slate-700`}>Gegenüber heute: {impact.verdict}</span>
+        <span className={`${PILL} ${LOAD_PILL[impact.effort]}`}>Aufwand {impact.effort}</span>
+      </div>
+      <p className="mt-3">{impact.text}</p>
+      <Rows rows={impact.rows} />
     </section>
   );
 }
 
 const STATE: Record<string, string> = {
-  erlassen: "erlassen", "Entwurf vorgelegt": "finaler Entwurf vorgelegt", Konsultation: "Konsultationsentwurf",
+  erlassen: "erlassen", "Entwurf vorgelegt": "finaler Entwurf liegt vor", Konsultation: "Konsultationsentwurf",
 };
 
 /** Übersicht der RTS, ITS und Leitlinien nach Thema. */
 export function Mandates({ rows, topics }: { rows: GuideMandate[]; topics: Pick<GuideTopic, "id" | "title">[] }) {
   return (
-    <table className={TABLE}>
-      <thead className="hidden sm:table-header-group">
-        <tr><th className={TH}>Gegenstand</th><th className={`${TH} w-1/4`}>Art und Grundlage</th><th className={`${TH} w-1/4`}>Stand und Termin</th></tr>
+    <div className="mt-3 overflow-hidden rounded-2xl border border-slate-300">
+    <table className="block w-full sm:table sm:table-fixed sm:[&_td+td]:border-l sm:[&_th+th]:border-l [&_td]:border-slate-300 [&_th]:border-slate-300 [&_tbody:last-child_tr:last-child>*]:border-b-0">
+      <thead className="hidden bg-slate-100 sm:table-header-group">
+        <tr><th className={TH}>Gegenstand</th><th className={`${TH} w-[19%]`}>Art und Grundlage</th><th className={`${TH} w-[38%]`}>Stand und Termin</th></tr>
       </thead>
       <tbody className={TBODY}>
         {topics.map((t) => {
@@ -165,7 +208,9 @@ export function Mandates({ rows, topics }: { rows: GuideMandate[]; topics: Pick<
                   <td className={CELL}>{m.subject}</td>
                   <td className={`${CELL} text-slate-500`}>{m.type}, {m.act} {m.ref}</td>
                   <td className={`${CELL} max-sm:!border-b`}>
-                    {[STATE[m.status ?? ""] ?? "offen", m.due && `Termin ${fmtDate("de", m.due)}`, m.note].filter(Boolean).join(", ")}
+                    {[STATE[m.status ?? ""] ?? "offen", m.due && `Termin ${fmtDate("de", m.due)}`].filter(Boolean).join(", ")}
+                    {m.note && <span className="mt-1 block text-slate-500">{m.note}</span>}
+                    {m.url && <> <a href={m.url} rel="noopener nofollow" target="_blank" title={m.docTitle} className={A}>Dokument</a></>}
                   </td>
                 </tr>
               ))}
@@ -174,6 +219,7 @@ export function Mandates({ rows, topics }: { rows: GuideMandate[]; topics: Pick<
         })}
       </tbody>
     </table>
+    </div>
   );
 }
 
@@ -195,11 +241,17 @@ export function GuideTopics({ guide, additions }: { guide: Guide; additions: Pla
                     <Paragraphs items={t.short.text} />
                     <p className="mt-3"><b className="font-semibold text-slate-900">Wichtigster Anpassungsbedarf: </b>{t.short.action}</p>
                     <Additions items={own} />
-                    <p className="mt-4">
-                      <Link href={`/leitfaden/${t.page.slug}`} className="font-heading font-semibold text-blue-700 underline-offset-2 hover:underline">
-                        {t.page.title} →
+                    <div className="mt-4 rounded-2xl border border-slate-300 px-5 py-4">
+                      <p className="font-heading font-semibold leading-snug text-slate-900">{t.page.title}</p>
+                      <p className="mt-1.5 text-sm">
+                        {t.page.teaser}
+                        {t.scope && ` Mit ${t.scope.todos} konkreten Anpassungen für ${t.scope.departments} Abteilungen.`}
+                        {t.drafts && ` Dazu ausgewertet: ${t.drafts.map((d) => d.title).join("; ")}.`}
+                      </p>
+                      <Link href={`/leitfaden/${t.page.slug}`} aria-label={`${t.page.button}: ${t.page.title}`} className="mt-3 inline-flex rounded-full bg-slate-900 px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-slate-700 print:hidden">
+                        {t.page.button} →
                       </Link>
-                    </p>
+                    </div>
                   </>
                 ) : (
                   <>
@@ -210,6 +262,7 @@ export function GuideTopics({ guide, additions }: { guide: Guide; additions: Pla
                     <Paragraphs items={t.intro} />
                     <Sections topic={t} level={4} />
                     <Additions items={own} />
+                    {t.drafts && <Drafts drafts={t.drafts} level={4} />}
                     <Impact impact={t.impact} level={4} />
                     <Paragraphs items={t.conclusion} />
                   </>

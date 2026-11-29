@@ -4,12 +4,21 @@ import GUIDE from "./guide.json";
 import type { Department } from "./overview";
 
 export type ImpactRow = { department: string; area: string; todo: string };
+/** Was ein finaler Entwurf oder eine Konsultation zum Thema konkretisiert (framework_drafts.py). */
+export type GuideDraft = {
+  key: string; title: string; state: string; url: string; intro: string;
+  sections: { heading: string; paragraphs: string[] }[];
+  rows: ImpactRow[];
+};
 export type GuideTopic = {
+  drafts?: GuideDraft[];
   id: string; group: string; title: string; refs: string;
   /** Pakettitel in overview.json; darüber landen spätere Ergänzungen im richtigen Thema. */
   plan?: string;
   /** Eigene Unterseite /leitfaden/[slug] mit Suchmaschinen-Überschrift. */
-  page?: { slug: string; title: string };
+  page?: { slug: string; title: string; /** Was die Unterseite bietet und warum sich der Klick lohnt. */ teaser: string; button: string };
+  /** Nur Hauptseite: Umfang des Anpassungsbedarfs auf der Unterseite. */
+  scope?: { todos: number; departments: number };
   summary: string[];
   intro: string[];
   sections: { heading: string; refs: string; rule: { t: string }[]; new: string[] }[];
@@ -20,6 +29,8 @@ export type GuideTopic = {
 };
 export type GuideMandate = {
   topic: string; subject: string; type: string; ref: string; act?: string; due: string; status?: string; note?: string;
+  /** Amtliches Dokument zum Stand. */
+  url?: string; docTitle?: string;
 };
 export type Guide = {
   summary: string[];
@@ -47,7 +58,7 @@ export function mainPageGuide(g: Guide): Guide {
   return {
     ...g,
     topics: g.topics.map((t) =>
-      t.page ? { ...publicTopic(t), summary: [], intro: [], sections: [], annex: undefined, conclusion: [], impact: { ...t.impact, rows: [] } } : publicTopic(t)),
+      t.page ? { ...publicTopic(t), scope: { todos: t.impact.rows.length, departments: new Set(t.impact.rows.map((r) => r.department)).size }, summary: [], intro: [], sections: [], annex: undefined, drafts: t.drafts?.map((d) => ({ ...d, sections: [], rows: [] })), conclusion: [], impact: { ...t.impact, rows: [] } } : publicTopic(t)),
   };
 }
 

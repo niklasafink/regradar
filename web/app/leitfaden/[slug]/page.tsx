@@ -82,7 +82,8 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
             topic={publicTopic(topic)}
             mandates={overview.guide!.mandates.filter((m) => m.topic === topic.id)}
             additions={overview.additions.filter((a) => a.package === topic.plan)}
-            sources={overview.sources.filter((s) => overview.base!.sources.some((b) => b.url === s.url) || guide.laws.some((b) => b.url === s.url))}
+            sources={overview.sources.filter((s) => overview.base!.sources.some((b) => b.url === s.url) || guide.laws.some((b) => b.url === s.url)
+              || topic.drafts?.some((d) => d.url === s.url) || guide.mandates.some((m) => m.topic === topic.id && m.url === s.url))}
           />
         </article>
       </main>

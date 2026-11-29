@@ -2,7 +2,7 @@
 
 /** Hauptseite der Gesamtübersicht in der Leitfaden-Fassung. */
 
-import { useMemo } from "react";
+import { Fragment, useMemo } from "react";
 import { Departments } from "@/components/framework-overview";
 import { A, Additions, GuideTopics, Mandates, Paragraphs, Summary } from "@/components/guide";
 import { PrintButton } from "@/components/print-button";
@@ -10,19 +10,25 @@ import { CELL, Grid, H2, hand, SECTION, Timeline } from "@/components/rich-updat
 import { Toc } from "@/components/toc";
 import { daysUntil, fmtDate } from "@/lib/core";
 import type { Guide } from "@/lib/guide";
-import type { OverviewData } from "@/lib/overview";
+import type { OverviewData, Source } from "@/lib/overview";
 
 export const DISCLAIMER = "Hinweis zur Erstellung und Haftung: Diese Übersicht wurde mit Unterstützung künstlicher Intelligenz aus den verlinkten Originaldokumenten erstellt. Trotz sorgfältiger Prüfung können Fehler, Auslassungen oder zwischenzeitliche Rechtsänderungen nicht ausgeschlossen werden. Bitte prüfen Sie alle Angaben eigenverantwortlich anhand der Primärquellen. Die Übersicht dient ausschließlich der Information und ersetzt keine Rechtsberatung. Maßgeblich ist allein der Wortlaut der Originaldokumente.";
 
-export function Sources({ items }: { items: { label: string; url: string }[] }) {
+export function Sources({ items }: { items: Source[] }) {
+  const groups = [...new Set(items.map((q) => q.group ?? ""))];
   return (
     <section id="quellen" className={SECTION}>
       <h2 className={H2}>Quellen</h2>
-      <ol className="mt-3 list-decimal space-y-1.5 pl-6 text-sm">
-        {items.map((q) => (
-          <li key={q.url}><a href={q.url} rel="noopener nofollow" target="_blank" className={`break-words ${A}`}>{q.label}</a></li>
-        ))}
-      </ol>
+      {groups.map((g) => (
+        <Fragment key={g}>
+          {g && <h3 className="mt-5 text-sm font-semibold text-slate-900">{g}</h3>}
+          <ul className="mt-2 list-disc space-y-1.5 pl-6 text-sm">
+            {items.filter((q) => (q.group ?? "") === g).map((q) => (
+              <li key={q.url}><a href={q.url} rel="noopener nofollow" target="_blank" className={`break-words ${A}`}>{q.label}</a></li>
+            ))}
+          </ul>
+        </Fragment>
+      ))}
     </section>
   );
 }

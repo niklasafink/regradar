@@ -39,13 +39,25 @@ export type BaseOverview = {
 export type PlanAddition = NonNullable<BaseOverview["additions"]>[number] & { d: string; ti: Txt; href: string };
 
 type Msg = { d: string; ti: Txt; href: string; owner?: Txt };
+export type Source = { label: string; url: string; group?: string };
+const SOURCE_GROUPS = ["Rechtstexte", "AMLA: Entwürfe, Konsultationen und Mitteilungen", "EU-Kommission und Amtsblatt", "EBA: Leitlinien und Standards zum bisherigen Rahmen", "BaFin", "Weitere Quellen"];
+/** Vorgängerrichtlinien sind Rechtsgeschichte, keine Quelle der Übersicht. */
+const HISTORIC = /\/eli\/dir\/(19|200|201)/;
+function groupOf(url: string, owner = ""): string {
+  if (owner.startsWith("eba") || url.includes("eba.europa.eu")) return SOURCE_GROUPS[3];
+  if (url.includes("amla.europa.eu")) return SOURCE_GROUPS[1];
+  if (url.includes("europa.eu")) return SOURCE_GROUPS[2];
+  if (url.includes("bafin.de")) return SOURCE_GROUPS[4];
+  return SOURCE_GROUPS[5];
+}
+
 export type OverviewData = {
   base?: BaseOverview;
   /** Leitfaden-Fassung; ersetzt die Paketliste, wo vorhanden. */
   guide?: Guide;
   additions: PlanAddition[];
   ref: string;
-  sources: { label: string; url: string }[];
+  sources: Source[];
   about: Txt[];
   dates: { date: string; label: Txt; href?: string; ref?: string }[];
   acts: { id: string; n: Txt; ref: string; count: number; latest?: Msg }[];
@@ -58,6 +70,30 @@ export type OverviewData = {
 /** Quellenverweise [1] gehören zur Quellenliste der Einzelseite. */
 const noCites = (s: string) => s.replace(/\s*\[\d+(?:\s*,\s*\d+)*\]/g, "");
 const byDateDesc = (a: { d: string }, b: { d: string }) => dt(b.d).getTime() - dt(a.d).getTime();
+
+function sourcesOf(
+  f: Framework, base: BaseOverview | undefined, guide: Guide | undefined,
+  entries: { u: Update; msg: Msg }[],
+): Source[] {
+  const law = (q: Source): Source => (guide ? { ...q, group: SOURCE_GROUPS[0] } : q);
+  const fromMessages = entries.flatMap(({ u, msg }) => (u.url && !(guide && HISTORIC.test(u.url))
+    ? [{ label: `${msg.ti.de} (${u.src}, ${u.d})`, url: u.url, ...(guide ? { group: groupOf(u.url, msg.href.slice(3)) } : {}) }] : []));
+  // Dokumente aus der Auswertung der Entwürfe und aus dem Stand der Rechtsakte.
+  const fromGuide: Source[] = guide ? [
+    ...guide.topics.flatMap((t) => t.drafts ?? []).map((d) => ({ label: `${d.title} (${d.state})`, url: d.url })),
+    ...guide.mandates.flatMap((m) => (m.url ? [{ label: m.docTitle ?? m.subject, url: m.url }] : [])),
+  ].map((q) => ({ ...q, group: groupOf(q.url) })) : [];
+  const all: Source[] = [
+    ...(base?.sources ?? []).map(law),
+    ...(guide?.laws ?? []).map(law),
+    ...(f.refUrl ? [law({ label: f.ref, url: f.refUrl })] : []),
+    ...fromMessages,
+    ...fromGuide,
+  ];
+  // Bei gleicher Adresse gewinnt der erste Eintrag.
+  const unique = [...new Map([...all].reverse().map((q) => [q.url, q])).values()].reverse();
+  return unique.sort((a, b) => SOURCE_GROUPS.indexOf(a.group ?? "") - SOURCE_GROUPS.indexOf(b.group ?? ""));
+}
 
 export function buildOverview(f: Framework, kids: Framework[], about: Txt[]): OverviewData {
   const plan = (BASE as unknown as Record<string, BaseOverview>)[f.id];
@@ -112,17 +148,7 @@ export function buildOverview(f: Framework, kids: Framework[], about: Txt[]): Ov
     base: base && { ...base, additions: undefined, ...(guide ? { packages: [], mandates: [] } : {}) },
     additions,
     ref: f.ref,
-    sources: [
-      ...new Map(
-        [
-          ...(base?.sources ?? []),
-          ...(guide?.laws ?? []),
-          ...(f.refUrl ? [{ label: f.ref, url: f.refUrl }] : []),
-          // Mit Leitfaden nur Rechtstexte; die Meldungen stehen in der Chronologie.
-          ...(guide ? [] : entries).flatMap(({ u, msg }) => (u.url ? [{ label: `${msg.ti.de} (${u.src}, ${u.d})`, url: u.url }] : [])),
-        ].reverse().map((q) => [q.url, q]), // bei gleicher Adresse gewinnt der erste Eintrag
-      ).values(),
-    ].reverse(),
+    sources: sourcesOf(f, base, guide, entries),
     about,
     dates: [...dates.values()].sort((a, b) => dt(a.date).getTime() - dt(b.date).getTime()),
     acts: kids.map((k) => {
