@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T19:10:24Z",
+  "generated_at": "2026-11-29T20:05:57Z",
   "updates": {
     "amla": [
       {
@@ -1883,181 +1883,25 @@
         "imp": "low"
       }
     ],
-    "solvency": [
+    "vubericht": [
       {
-        "d": "24.11.2026",
-        "t": {
-          "de": "Leitlinien",
-          "en": "Guidelines"
-        },
-        "src": "bafin.de",
-        "ti": {
-          "de": "Solvency-II-Review: BaFin wendet EIOPA-Leitlinien an",
-          "en": "Solvency II Review: BaFin applies EIOPA Guidelines"
-        },
-        "sl": "solvency-ii-review-bafin-wendet-eiopa-leitlinien-an",
-        "s": {
-          "de": "Die BaFin wendet seit dem 11. November 2026 fünf Leitlinien der EIOPA an, die im Rahmen des Solvency-II-Reviews zwischen Juli und Dezember 2025 veröffentlicht wurden. Diese Leitlinien sollen die europäische Aufsichts- und Meldepraxis vereinheitlichen und konkretisieren zentrale Vorgaben.\n\nDie Leitlinien regeln unter anderem Standards für unternehmensspezifische Kapitalanforderungen, die Berechnung von Marktanteilen zu Meldezwecken, den Umgang mit Beteiligungen und Ausnahmen bei der Gruppenaufsicht sowie Kriterien zur Förderung von Diversität in Verwaltungs-, Management- und Aufsichtsorganen. Sie zielen darauf ab, individuelle Risiken realistisch abzubilden, ein einheitliches Verständnis von Vielfalt zu schaffen und die Meldepflichten vergleichbar umzusetzen.\n\nDie Anwendung der Leitlinien durch die BaFin ist für Versicherungs- und Rückversicherungsunternehmen relevant, da sie die Berechnung der Solvenzkapitalanforderung, die Zusammensetzung der Führungsgremien und die Meldepflichten betreffen. Sie sollen eine einheitliche und verhältnismäßige Anwendung der Solvency-II-Vorgaben in Deutschland gewährleisten.",
-          "en": "The BaFin has been applying five EIOPA guidelines since November 11, 2026, which were published as part of the Solvency II Review between July and December 2025. These guidelines aim to standardize European supervisory and reporting practices and specify key requirements.\n\nThe guidelines regulate, among other things, standards for undertaking-specific capital requirements, the calculation of market shares for reporting purposes, the treatment of participations and exemptions in group supervision, and criteria for promoting diversity in administrative, management, and supervisory bodies. They aim to realistically reflect individual risks, create a uniform understanding of diversity, and ensure comparable implementation of reporting obligations.\n\nThe application of the guidelines by the BaFin is relevant for insurance and reinsurance undertakings, as they affect the calculation of the Solvency Capital Requirement, the composition of management bodies, and reporting obligations. They are intended to ensure a uniform and proportionate application of Solvency II requirements in Germany."
-        },
-        "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Meldung/2026/meldung_2026_11_24_solvency-II-review_bafin_wendet_eiopa-leitlinien_an.html",
-        "imp": "high"
-      },
-      {
-        "d": "17.11.2026",
+        "d": "27.11.2026",
         "t": {
           "de": "Meldung",
           "en": "News"
         },
         "src": "bafin.de",
         "ti": {
-          "de": "BaFin-Aufsichtsmitteilung zu weiteren Änderungen aus dem Solvency-II-Review (09/2026 (VA))",
-          "en": "BaFin Supervisory Notice on Further Changes from the Solvency II Review (09/2026 (VA))"
+          "de": "Entwurf XBRL-Taxonomie 1.2.0: Kapitalanlagemeldung kleiner Versicherer",
+          "en": "Draft XBRL taxonomy 1.2.0: investment reporting of small insurers"
         },
-        "sl": "aufsichtsmitteilung-09-2026-va-weitere-aenderungen-aus-dem-solvency-ii-review",
+        "sl": "bafin-va-nb-xbrl-taxonomie-1-2-0-zip",
         "s": {
-          "de": "Die BaFin ergänzt mit dieser Aufsichtsmitteilung die Hinweise zum Solvency-II-Review und zur Auslegung relevanter Rechtsnormen. Sie richtet sich an Erst- und Rückversicherungsunternehmen mit Sitz im In- oder Ausland, ausgenommen sind Sterbekassen, Pensionskassen und kleine Versicherungsunternehmen sowie bestimmte Rückversicherungs- und Erst-/Rückversicherungsunternehmen.\n\nDie Mitteilung präzisiert die Übergangsregelung für Proportionalitätsmaßnahmen nach § 361 Abs. 3 VAG n.F., die für vier Jahre ohne Anzeige weitergenutzt werden können, aber spätestens am 30. Januar 2031 enden. Ab dem 30. Januar 2027 ist die Kombination der internen Revisionsfunktion mit anderen Schlüsselfunktionen oder einer Geschäftsleitungsposition nicht mehr zulässig. Narrative Berichte wie RSR, SFCR und ORSA-Bericht müssen ab diesem Datum maschinenlesbar eingereicht werden, wobei die Einreichungsfristen für RSR und SFCR bereits für Berichte nach dem 29. Januar 2027 auf 18 Wochen verlängert werden.\n\nFür kleine und nicht komplexe Unternehmen (SNCU) beträgt die RSR-Frequenz grundsätzlich drei Jahre, kann aber von der BaFin abweichend festgelegt werden. Alle Unternehmen müssen im ORSA analysieren, ob der Solvency-II-Review zu wesentlichen Änderungen bei versicherungstechnischen Rückstellungen, Eigenmitteln und der Solvabilitätskapitalanforderung (SCR) führt und dies im ORSA-Bericht darlegen. Zudem ist für Nutzer der Volatilitätsanpassung die Abweichung des Risikoprofils von den zugrundeliegenden Annahmen zu beurteilen.",
-          "en": "This supervisory notice from BaFin supplements the guidance on the Solvency II Review and the interpretation of relevant legal norms. It is addressed to primary and reinsurance undertakings domiciled in Germany or a third country, with the exception of funeral expense funds, pension funds, small insurance undertakings, and certain reinsurance and primary/reinsurance undertakings.\n\nThe notice clarifies the transitional arrangement for proportionality measures under § 361 para. 3 VAG n.F., which can continue to be used for four years without notification, but will expire no later than January 30, 2031. As of January 30, 2027, the combination of the internal audit function with other key functions or a management position is no longer permitted. Narrative reports such as the RSR, SFCR, and ORSA report must be submitted in machine-readable electronic form from this date, with the submission deadlines for the RSR and SFCR already extended to 18 weeks for reports due after January 29, 2027.\n\nFor small and non-complex undertakings (SNCU), the RSR frequency is generally three years but can be set differently by BaFin. All undertakings must analyze in their ORSA whether the Solvency II Review leads to significant changes in technical provisions, own funds, and the Solvency Capital Requirement (SCR), and present this in the ORSA report. Furthermore, for users of the volatility adjustment, deviations of the risk profile from the underlying assumptions must be assessed."
+          "de": "Die BaFin hat einen unverbindlichen Entwurf der XBRL-Taxonomie 1.2.0 für das nationale Berichtswesen zur Information und zum Testen veröffentlicht. Er betrifft die Kapitalanlagemeldungen kleiner Versicherungsunternehmen und Pensionskassen, vor allem die Formulare F.660.01, F.670.01 und F.671.01 sowie die neuen Formulare F.690.01 (bisher Anlage „Streuung“) und F.691.01 (bisher Anlage „Fonds“).\n\nFür Stichtage 2026 gilt weiter die Produktivversion 1.1.0. Einen Anwendungsbeginn für 1.2.0 nennt die BaFin nicht. Betroffene Institute können die neuen Felder gegen ihre bisherigen Anlagen abgleichen und die Datenlieferung testen.",
+          "en": "BaFin has published a non-binding draft of XBRL taxonomy 1.2.0 for national insurance reporting, for information and testing. It concerns investment reporting by small insurers and Pensionskassen, mainly forms F.660.01, F.670.01 and F.671.01 plus the new forms F.690.01 (previously the diversification annex) and F.691.01 (previously the funds annex).\n\nVersion 1.1.0 remains the production version for 2026 reporting dates. BaFin has not stated when 1.2.0 will apply. Affected firms can map the new fields to their current annexes and test data delivery."
         },
-        "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Aufsichtsmitteilung/2026/aufsichtsmitteilung_09_2026_weitere_aenderungen_aus_dem_solvencyII_review_va.html",
-        "imp": "high"
-      },
-      {
-        "d": "29.10.2026",
-        "t": {
-          "de": "Meldung",
-          "en": "News"
-        },
-        "src": "bafin.de",
-        "ti": {
-          "de": "BaFin-Interview: Solvency-II-Review, Proportionalität und Vorverfahren",
-          "en": "BaFin interview: Solvency II review, proportionality and preliminary procedure"
-        },
-        "sl": "zeitvorsprung-fuer-die-unternehmen",
-        "s": {
-          "de": "Im BaFin-Interview erläutert Ludger Hanenberg von der Versicherungsaufsicht den Solvency-II-Review zu Proportionalität, makroprudenziellen Instrumenten und Gruppenvorgaben. In Säule 1 berücksichtigt die risikofreie Zinsstrukturkurve nun zusätzliche Marktdaten, und das Zinsrisiko der Standardformel erfasst auch sehr niedrige und negative Zinsen. Die Volatilitätsanpassung wird stärker am Risikoprofil ausgerichtet und wirkt stärker, kann aber im Einzelfall überkompensieren. Die BaFin erwartet daher, dass Unternehmen ihre Wirkung im Risikomanagement beurteilen. Aus ihrer Sicht hätten die Kapitalvorgaben teils risikoorientierter und das Säule-3-Berichtswesen schlanker ausfallen können.\n\nDie Schwellenwerte für den Anwendungsbereich von Solvency II wurden angehoben. Versicherer darunter fallen ab Januar 2027 unter die schlankeren Vorgaben von Solvency I. Kleine und nicht komplexe Versicherer (SNCU) können nach Anzeige bis zu zehn Proportionalitätsmaßnahmen nutzen, Non-SNCU mit BaFin-Genehmigung bis zu sieben davon. Große Versicherer oberhalb der maßgeblichen Größenschwellen können diese in der Regel nicht nutzen. Unternehmen sollen zudem ihren tatsächlichen Kapitalbedarf kennen, auch für Risiken, die regulatorisch nicht ausreichend abgebildet sind. National will die BaFin die Versicherungsberichterstattungs-Verordnung und die Pensionsfonds-Aufsichtsverordnung auf den Prüfstand stellen.\n\nIm Vorverfahren können Anzeigen und Anträge über das Melde-Portal der BaFin eingereicht werden. Vor dem 30.01.2027 erhalten die Unternehmen eine vorläufige Einschätzung, nach Inkrafttreten der neuen Proportionalitätsregelungen automatisch den förmlichen Bescheid. Nach dem 30.01.2027 eingereichte Anzeigen und Anträge prüft die BaFin innerhalb der gesetzlichen Fristen. Für Eingänge bis zum 30.07.2027 betragen diese übergangsweise vier statt zwei Monate.",
-          "en": "In a BaFin interview, Ludger Hanenberg of its insurance supervision discusses the Solvency II review, including proportionality, macroprudential tools and group rules. Under Pillar 1, the risk-free interest rate term structure now takes additional market data into account, and standard formula interest rate risk also reflects very low and negative rates. The volatility adjustment is more closely aligned with undertakings' risk profiles and will have a stronger effect, but may overcompensate in individual cases. BaFin therefore expects undertakings to assess its effect as part of risk management. In its view, some capital rules could have been more risk-based and Pillar 3 reporting could have been streamlined further.\n\nThe thresholds for the scope of Solvency II have been raised. Insurers below them will fall under the leaner Solvency I rules from January 2027. Small and non-complex undertakings (SNCUs) can use up to ten proportionality measures after notifying BaFin, while non-SNCUs can use up to seven of them with BaFin approval. Large insurers above the relevant size thresholds will generally be unable to use them. Undertakings should also know their actual capital needs, including for risks not adequately captured by regulatory requirements. At national level, BaFin will review the Insurance Reporting Regulation (Versicherungsberichterstattungs-Verordnung) and the Pension Fund Supervision Regulation (Pensionsfonds-Aufsichtsverordnung).\n\nUnder a preliminary procedure, notifications and applications can be submitted via BaFin's reporting portal. Undertakings will receive a preliminary assessment before 30 January 2027 and will automatically receive the formal decision once the new proportionality rules have entered into force. Notifications and applications filed after 30 January 2027 will be reviewed within the statutory time limits. For submissions received by 30 July 2027, these are temporarily four months instead of two."
-        },
-        "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Fachartikel/2026/fa_261029_solvency-ii-review_interview_hanenberg.html",
-        "imp": "high"
-      },
-      {
-        "d": "15.07.2026",
-        "t": {
-          "de": "Leitlinien",
-          "en": "Guidelines"
-        },
-        "src": "eiopa.europa.eu",
-        "ti": {
-          "de": "EIOPA schließt Solvency II-Überprüfung mit Leitlinien und Entwürfen technischer Standards ab",
-          "en": "EIOPA completes Solvency II Review mandate with final guidelines and draft technical standards before revised framework takes effect early next year"
-        },
-        "sl": "eiopa-completes-solvency-ii-review-mandate-with-final-guidelines-and-draft-techn",
-        "s": {
-          "de": "Die EIOPA hat acht Leitlinien und Entwürfe technischer Standards zur Überprüfung des Solvency II-Rahmens veröffentlicht. Diese umfassen neue Leitlinien zur Behebung von Mängeln im Liquiditätsrisikomanagement sowie Überarbeitungen bestehender Leitlinien und technischer Standards zur Berechnung der Risikomarge und zur Anwendung des Matching Adjustment.\n\nDiese Veröffentlichungen sind für Versicherungsunternehmen relevant, die unter Solvency II fallen. Die neuen Leitlinien zum Liquiditätsrisikomanagement legen fest, welche Befugnisse Aufsichtsbehörden zur Stärkung der Liquidität von Unternehmen ausüben können und unter welchen Umständen Rücknahmerechte von Versicherungsnehmern vorübergehend ausgesetzt werden dürfen. Die Änderungen an der Risikomarge durch den „Lambda-Faktor“ sollen die Zeitabhängigkeit von Risiken besser berücksichtigen und die Sensitivität gegenüber Zinsänderungen reduzieren. Für Unternehmen, die den Matching Adjustment nutzen, ermöglichen die überarbeiteten ITS eine vollständige Diversifikation zwischen MA-Portfolio und dem restlichen Unternehmen bei der Berechnung der Solvenzkapitalanforderung, sofern die besten Schätzwerte der Versicherungs- und Rückversicherungsverpflichtungen keinen Ring-fenced Fund bilden.\n\nDie Entwürfe der technischen Standards wurden der Europäischen Kommission zur Entscheidung übermittelt. Die neuen Regelungen treten zusammen mit dem geänderten Solvency II-Rahmenwerk am 30. Januar 2027 in Kraft.",
-          "en": "EIOPA has published eight sets of guidelines and draft technical standards related to the Solvency II framework review. These include new guidelines on addressing deficiencies in liquidity risk management, as well as revisions to existing guidelines and technical standards on the calculation of the risk margin and the application of the matching adjustment.\n\nThese publications are relevant for insurance undertakings falling under Solvency II. The new guidelines on liquidity risk management specify the powers supervisors may exercise to strengthen undertakings' liquidity positions and the exceptional circumstances under which policyholders' redemption rights may be temporarily suspended. Changes to the risk margin through the “lambda factor” aim to better account for the time dependency of risks and reduce sensitivity to interest rate changes. For undertakings using the matching adjustment, the revised ITS allow for full diversification between their MA portfolio and the rest of the undertaking when calculating their Solvency Capital Requirement, provided that the best estimate of insurance and reinsurance obligations does not form a ring-fenced fund.\n\n The draft technical standards have been submitted to the European Commission for a decision. The new regulations, along with the amended Solvency II framework, will apply from 30 January 2027."
-        },
-        "url": "https://www.eiopa.europa.eu/eiopa-completes-solvency-ii-review-mandate-final-guidelines-and-draft-technical-standards-revised-2026-07-15_en",
-        "imp": "high"
-      },
-      {
-        "d": "13.07.2026",
-        "t": {
-          "de": "Mitteilung",
-          "en": "Statement"
-        },
-        "src": "bafin.de",
-        "ti": {
-          "de": "BaFin-Aufsichtsmitteilung zu Änderungen aus dem Solvency-II-Review (04/2026)",
-          "en": "BaFin Supervisory Statement on Changes from the Solvency II Review (04/2026)"
-        },
-        "sl": "aufsichtsmitteilung-04-2026-va-aenderungen-aus-dem-solvency-ii-review",
-        "s": {
-          "de": "Die BaFin gibt mit dieser Aufsichtsmitteilung erste Hinweise zur Auslegung und Verwaltungspraxis bezüglich der Änderungen aus dem Solvency-II-Review. Im Fokus stehen dabei die angepassten oder neu eingeführten Anzeige- und Antragsverfahren für Proportionalitätsmaßnahmen. Die BaFin betont ihre Verpflichtung zum Proportionalitätsgrundsatz, um insbesondere kleinen und nicht komplexen Unternehmen die Anwendung dieser Maßnahmen bereits mit Inkrafttreten der neuen Regelungen zu ermöglichen.\n\nDie Mitteilung richtet sich an alle Erst- und Rückversicherungsunternehmen mit Sitz im Inland oder Drittstaat, ausgenommen Sterbekassen, Pensionskassen und kleine Versicherungsunternehmen sowie bestimmte Rückversicherer. Künftig können risikoarme Unternehmen als „small and non-complex undertakings“ (SNCU) oder Gruppen als „small and non-complex groups“ (SNCG) eingestuft werden. SNCU können nach einem Anzeigeverfahren bis zu zehn Proportionalitätsmaßnahmen ohne weitere BaFin-Handlung anwenden, während Non-SNCU bis zu sieben Maßnahmen nach vorheriger BaFin-Genehmigung nutzen können. Die BaFin bietet eine Voranzeige- bzw. Vorantragsphase an, um Unternehmen die Einreichung bereits vor dem Inkrafttreten der neuen gesetzlichen Regelungen am 30. Januar 2027 zu ermöglichen.\n\nDie Aufsichtsmitteilung gilt ab ihrer Veröffentlichung bis zum 31. Dezember 2027. Die neuen gesetzlichen Regelungen sind ab dem 30. Januar 2027 anwendbar. Anträge, die vor diesem Datum eingehen, werden ab dem 30. Januar 2027 als formale Anträge gewertet, sofern das Unternehmen nicht widerspricht. Eine erneute Einreichung ist dann nicht erforderlich. Die BaFin wird die Mitteilung bei wesentlichen Änderungen anpassen und plant, die Verwaltungspraxis bei Verstetigung in ein Rundschreiben zu überführen.",
-          "en": "This supervisory statement provides initial guidance from BaFin on the interpretation and administrative practice concerning the changes resulting from the Solvency II Review. The focus is on the adjusted or newly introduced notification and application procedures for proportionality measures. BaFin emphasizes its commitment to the principle of proportionality, particularly to enable small and non-complex undertakings to apply these measures upon the entry into force of the new regulations.\n\nThe statement applies to all primary and reinsurance undertakings domiciled in Germany or a third country, excluding funeral funds, pension funds, small insurance undertakings, and certain reinsurers. In the future, low-risk insurance undertakings can be classified as “small and non-complex undertakings” (SNCU) or groups as “small and non-complex groups” (SNCG). SNCUs can apply up to ten proportionality measures after a notification procedure without further BaFin action, while Non-SNCUs can use up to seven measures after prior BaFin approval. BaFin offers a pre-notification and pre-application phase to allow undertakings to submit applications before the new legal regulations come into force on January 30, 2027.\n\nThe supervisory statement is valid from its publication until December 31, 2027. The new legal regulations are applicable from January 30, 2027. Applications received before this date will be treated as formal applications from January 30, 2027, unless the undertaking objects. A re-submission will then not be necessary. BaFin will adapt the statement in case of significant changes and plans to convert the administrative practice into a circular letter once it becomes established."
-        },
-        "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Aufsichtsmitteilung/2026/aufsichtsmitteilung_04_2026_aenderungen_aus_dem_solvencyII_review_va.html",
-        "imp": "high",
-        "refnum": "Aufsichtsmitteilung 04/2026"
-      },
-      {
-        "d": "15.04.2026",
-        "t": {
-          "de": "Konsultation",
-          "en": "Consultation"
-        },
-        "src": "eiopa.europa.eu",
-        "ti": {
-          "de": "Konsultation zur Kürzung von Solvency II-Leitlinien",
-          "en": "Consultation on Shortening of Solvency II Guidelines"
-        },
-        "sl": "consultation-on-the-shortening-of-additional-guidelines-under-solvency-ii",
-        "s": {
-          "de": "Die EIOPA konsultiert Vorschläge zur Kürzung von 13 Leitlinien unter Solvency II. Ziel ist es, die Regulierung zu vereinfachen und den Verwaltungsaufwand in der EU zu reduzieren. Die betroffenen Leitlinien umfassen verschiedene Aspekte des Solvency-II-Rahmenwerks, darunter Themen der Säule I sowie wichtige Bereiche der Säule II wie das Governance-System und die unternehmenseigene Risiko- und Solvabilitätsbeurteilung (ORSA) von (Rück-)Versicherern.\n\nDiese Maßnahme ist für (Rück-)Versicherer in der EU relevant, da sie potenziell zu einer Vereinfachung und Entlastung bei der Einhaltung der Solvency-II-Vorschriften führen könnte. Die Kürzung der Leitlinien soll dazu beitragen, die Komplexität der Regulierung zu verringern.\n\nDie Konsultationsfrist endete am 8. Juli 2026.",
-          "en": "EIOPA is consulting on proposals to shorten 13 sets of Guidelines under Solvency II. The objective is to simplify regulation and reduce administrative burdens in the EU. The affected Guidelines cover various aspects of the Solvency II framework, including Pillar I topics and important Pillar II areas such as the system of governance and (re)insurers’ Own Risk and Solvency Assessment (ORSA).\n\nThis measure is relevant for (re)insurers in the EU, as it could potentially lead to simplification and relief in complying with Solvency II requirements. The shortening of the Guidelines aims to reduce regulatory complexity.\n\nThe consultation period ended on July 8, 2026."
-        },
-        "url": "https://www.eiopa.europa.eu/consultations/consultation-shortening-additional-guidelines-under-solvency-ii_en",
-        "imp": "medium",
-        "deadline": "08.07.2026"
-      },
-      {
-        "d": "12.03.2026",
-        "t": {
-          "de": "Mitteilung",
-          "en": "Statement"
-        },
-        "src": "bafin.de",
-        "ti": {
-          "de": "Aufsichtsmitteilung 01/2026 (VA): Bildung einer Schwankungsrückstellung für die Versicherungsart Cyber Stand alone",
-          "en": "Aufsichtsmitteilung 01/2026 (VA): Bildung einer Schwankungsrückstellung für die Versicherungsart Cyber Stand alone"
-        },
-        "sl": "aufsichtsmitteilung-01-2026-va-bildung-einer-schwankungsrueckstellung-fuer-die-v",
-        "s": {
-          "de": "Die BaFin gibt Hinweise zur Bildung einer Schwankungsrückstellung für die neue Versicherungsart „Cyberversicherung Stand alone“ (Va 26.1). Hintergrund ist die ab Ende 2025 erstmals gesondert aufzustellende Gewinn- und Verlustrechnung für diese Versicherungsart gemäß Versicherungsberichterstattungs-Verordnung.\n\nVersicherungsunternehmen, die Cyberversicherungen als eigenständige Policen anbieten, sind angesprochen. Da zum jetzigen Zeitpunkt keine Versicherungsunternehmen über die erforderlichen zehnjährigen Beobachtungszeiträume für die Schadenquoten verfügen, besteht für das Bilanzjahr 2025 keine Pflicht zur Bildung einer Schwankungsrückstellung. Eine vorzeitige freiwillige Bildung ist jedoch auf Antrag möglich, wobei ein verkürzter Beobachtungszeitraum von mindestens sieben Jahren akzeptiert werden kann, sofern die Daten aus den eigenen Geschäftsunterlagen stammen. Die BaFin kann keine branchenweite generelle Ausnahmebewilligung erteilen.\n\nDiese Aufsichtsmitteilung gilt ab sofort bis zum 31.12.2030. Danach sollen ausreichende BaFin-Daten für einen zehnjährigen Beobachtungszeitraum vorliegen, sodass die gesetzlichen Regelungen der RechVersV greifen.",
-          "en": "BaFin provides guidance on forming a fluctuation reserve for the new insurance class “Cyberversicherung Stand alone” (Va 26.1). This follows the requirement to prepare a separate profit and loss account for this insurance class for the first time by the end of 2025, in accordance with the Insurance Reporting Regulation.\n\nThis supervisory statement is addressed to insurance undertakings offering cyber insurance as standalone policies. As no insurance undertakings currently possess the required ten-year observation periods for loss ratios, there is no obligation to form a fluctuation reserve for the 2025 financial year. However, early voluntary formation is possible upon application, whereby a shortened observation period of at least seven years may be accepted, provided the data originates from the undertaking's own business records. BaFin cannot grant a general industry-wide exemption.\n\nThis supervisory statement is effective immediately and applies until 31.12.2030. By then, sufficient BaFin data for a ten-year observation period is expected to be available, allowing the statutory provisions of the RechVersV to apply."
-        },
-        "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Aufsichtsmitteilung/2026/aufsichtsmitteilung_01_2026_bildung_schwankungsrueckstellung_cyber_va.html",
-        "imp": "medium",
-        "refnum": "Aufsichtsmitteilung 01/2026"
-      },
-      {
-        "d": "03.02.2026",
-        "t": {
-          "de": "Konsultation",
-          "en": "Consultation"
-        },
-        "src": "eiopa.europa.eu",
-        "ti": {
-          "de": "Konsultation zur Aufsichtserklärung für (Rück-)Versicherer und Private Equity",
-          "en": "Consultation on Supervisory Statement for (Re-)Insurance Undertakings and Private Equity"
-        },
-        "sl": "consultation-on-supervisory-statement-on-the-authorisation-and-ongoing-supervisi",
-        "s": {
-          "de": "Die EIOPA konsultiert eine Aufsichtserklärung zur Genehmigung und laufenden Beaufsichtigung von (Rück-)Versicherungsunternehmen im Zusammenhang mit Private-Equity-Firmen. Ziel ist es, die spezifische Art und die Risiken dieser Unternehmen zu berücksichtigen, um Risiken zu adressieren und eine hochwertige sowie konvergente Aufsicht zu gewährleisten.\n\nDie Erklärung legt aufsichtsrechtliche Erwartungen für den Erwerb qualifizierter Beteiligungen, Portfolioübertragungen und Fusionen sowie für die laufende Aufsicht fest. Sie richtet sich an europäische Aufsichtsbehörden und soll im Einklang mit den Grundsätzen einer risikobasierten und verhältnismäßigen Aufsicht angewendet werden.\n\nDie Konsultationsfrist endete am 30.04.2026.",
-          "en": "EIOPA is consulting on a supervisory statement concerning the authorisation and ongoing supervision of (re-)insurance undertakings related to private equity firms. The aim is to address the specific nature and risks of these entities, ensuring high-quality and convergent supervision.\n\nThe statement sets out supervisory expectations for acquisitions of qualifying holdings, portfolio transfers, and mergers, as well as for ongoing supervision. It is intended to be applied by European supervisory authorities in line with the principles of risk-based and proportionate supervision.\n\nThe consultation period closed on 30 April 2026."
-        },
-        "url": "https://www.eiopa.europa.eu/consultations/consultation-supervisory-statement-authorisation-and-ongoing-supervision-re-insurance-undertakings_en",
-        "imp": "low",
-        "deadline": "30.04.2026"
-      },
-      {
-        "d": "13.11.2025",
-        "t": {
-          "de": "Auslegung",
-          "en": "Guidance"
-        },
-        "src": "bafin.de",
-        "ti": {
-          "de": "BaFin-Hinweise zum Solvency-II-Berichtswesen aktualisiert",
-          "en": "BaFin updates Solvency II reporting guidance"
-        },
-        "sl": "hinweise-zum-solvency-ii-berichtswesen-fuer-erst-und-rueckversicherungsunternehm",
-        "s": {
-          "de": "Die BaFin hat ein aktualisiertes Hinweisschreiben zum Solvency-II-Berichtswesen für Erst- und Rückversicherungsunternehmen sowie Versicherungsgruppen veröffentlicht. Es enthält Änderungen und präzisiert die Berichtspflichten unter Solvency II und gegenüber der EZB.\n\nDas Schreiben behandelt detailliert das quantitative und narrative Berichtswesen, einschließlich des Berichts über die Solvabilität und Finanzlage (SFCR), des Regelmäßigen Aufsichtlichen Berichts (RSR) und des ORSA-Berichts. Es gibt spezifische Hinweise zu zahlreichen Berichtsformularen (z.B. S.01.01, S.02.01, S.06.02) und deren Inhalten, zur Kategorisierung von Kapitalanlagen und Derivaten sowie zum Umgang mit Fristen und Datenqualität. Auch Besonderheiten für Anwender interner Modelle und das Berichtswesen zur Finanzstabilität werden erläutert.\n\nDas Hinweisschreiben richtet sich an alle Erst- und Rückversicherungsunternehmen sowie Versicherungsgruppen in Deutschland, die den Solvency-II-Vorschriften unterliegen. Es dient als umfassende Orientierungshilfe für die Erfüllung der umfangreichen Berichtspflichten gegenüber der BaFin und der Deutschen Bundesbank im Rahmen des ESZB-Versicherungsstatistiksystems. Die Aktualisierungen sind für die Compliance-Verantwortlichen relevant, um die korrekte und fristgerechte Einreichung der erforderlichen Unterlagen sicherzustellen.",
-          "en": "BaFin has published an updated guidance letter on Solvency II reporting for primary and reinsurance undertakings and insurance groups. It includes amendments and clarifies reporting obligations under Solvency II and to the ECB.\n\n The letter comprehensively addresses quantitative and narrative reporting, including the Solvency and Financial Condition Report (SFCR), the Regular Supervisory Report (RSR), and the ORSA report. It provides specific guidance on numerous reporting forms (e.g., S.01.01, S.02.01, S.06.02) and their contents, the categorization of investments and derivatives, and handling deadlines and data quality. Special considerations for users of internal models and financial stability reporting are also explained.\n\nThis guidance letter is aimed at all primary and reinsurance undertakings and insurance groups in Germany subject to Solvency II regulations. It serves as a comprehensive guide for fulfilling extensive reporting obligations to BaFin and the Deutsche Bundesbank within the ESZB insurance statistics system. The updates are relevant for compliance officers to ensure the correct and timely submission of required documents."
-        },
-        "url": "https://www.bafin.de/SharedDocs/Downloads/DE/Merkblatt/VA/dl_Hinweissschreiben_mit_Aenderungen_Berichtspflichten_SolvencyII.html",
-        "imp": "high"
+        "url": "https://www.bafin.de/SharedDocs/Downloads/DE/Anlage/dl_anlage_bafin_va_nb_xbrl_taxonomie_1.2.0.zip.html",
+        "imp": "low"
       }
     ],
     "csdr": [
@@ -5245,6 +5089,183 @@
         },
         "url": "https://www.bafin.de/SharedDocs/Downloads/DE/Konsultation/2025/dl_kon_15_2025_Rundschreiben_MaRisk.html",
         "imp": "medium"
+      }
+    ],
+    "solvency": [
+      {
+        "d": "24.11.2026",
+        "t": {
+          "de": "Leitlinien",
+          "en": "Guidelines"
+        },
+        "src": "bafin.de",
+        "ti": {
+          "de": "Solvency-II-Review: BaFin wendet EIOPA-Leitlinien an",
+          "en": "Solvency II Review: BaFin applies EIOPA Guidelines"
+        },
+        "sl": "solvency-ii-review-bafin-wendet-eiopa-leitlinien-an",
+        "s": {
+          "de": "Die BaFin wendet seit dem 11. November 2026 fünf Leitlinien der EIOPA an, die im Rahmen des Solvency-II-Reviews zwischen Juli und Dezember 2025 veröffentlicht wurden. Diese Leitlinien sollen die europäische Aufsichts- und Meldepraxis vereinheitlichen und konkretisieren zentrale Vorgaben.\n\nDie Leitlinien regeln unter anderem Standards für unternehmensspezifische Kapitalanforderungen, die Berechnung von Marktanteilen zu Meldezwecken, den Umgang mit Beteiligungen und Ausnahmen bei der Gruppenaufsicht sowie Kriterien zur Förderung von Diversität in Verwaltungs-, Management- und Aufsichtsorganen. Sie zielen darauf ab, individuelle Risiken realistisch abzubilden, ein einheitliches Verständnis von Vielfalt zu schaffen und die Meldepflichten vergleichbar umzusetzen.\n\nDie Anwendung der Leitlinien durch die BaFin ist für Versicherungs- und Rückversicherungsunternehmen relevant, da sie die Berechnung der Solvenzkapitalanforderung, die Zusammensetzung der Führungsgremien und die Meldepflichten betreffen. Sie sollen eine einheitliche und verhältnismäßige Anwendung der Solvency-II-Vorgaben in Deutschland gewährleisten.",
+          "en": "The BaFin has been applying five EIOPA guidelines since November 11, 2026, which were published as part of the Solvency II Review between July and December 2025. These guidelines aim to standardize European supervisory and reporting practices and specify key requirements.\n\nThe guidelines regulate, among other things, standards for undertaking-specific capital requirements, the calculation of market shares for reporting purposes, the treatment of participations and exemptions in group supervision, and criteria for promoting diversity in administrative, management, and supervisory bodies. They aim to realistically reflect individual risks, create a uniform understanding of diversity, and ensure comparable implementation of reporting obligations.\n\nThe application of the guidelines by the BaFin is relevant for insurance and reinsurance undertakings, as they affect the calculation of the Solvency Capital Requirement, the composition of management bodies, and reporting obligations. They are intended to ensure a uniform and proportionate application of Solvency II requirements in Germany."
+        },
+        "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Meldung/2026/meldung_2026_11_24_solvency-II-review_bafin_wendet_eiopa-leitlinien_an.html",
+        "imp": "high"
+      },
+      {
+        "d": "17.11.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "bafin.de",
+        "ti": {
+          "de": "BaFin-Aufsichtsmitteilung zu weiteren Änderungen aus dem Solvency-II-Review (09/2026 (VA))",
+          "en": "BaFin Supervisory Notice on Further Changes from the Solvency II Review (09/2026 (VA))"
+        },
+        "sl": "aufsichtsmitteilung-09-2026-va-weitere-aenderungen-aus-dem-solvency-ii-review",
+        "s": {
+          "de": "Die BaFin ergänzt mit dieser Aufsichtsmitteilung die Hinweise zum Solvency-II-Review und zur Auslegung relevanter Rechtsnormen. Sie richtet sich an Erst- und Rückversicherungsunternehmen mit Sitz im In- oder Ausland, ausgenommen sind Sterbekassen, Pensionskassen und kleine Versicherungsunternehmen sowie bestimmte Rückversicherungs- und Erst-/Rückversicherungsunternehmen.\n\nDie Mitteilung präzisiert die Übergangsregelung für Proportionalitätsmaßnahmen nach § 361 Abs. 3 VAG n.F., die für vier Jahre ohne Anzeige weitergenutzt werden können, aber spätestens am 30. Januar 2031 enden. Ab dem 30. Januar 2027 ist die Kombination der internen Revisionsfunktion mit anderen Schlüsselfunktionen oder einer Geschäftsleitungsposition nicht mehr zulässig. Narrative Berichte wie RSR, SFCR und ORSA-Bericht müssen ab diesem Datum maschinenlesbar eingereicht werden, wobei die Einreichungsfristen für RSR und SFCR bereits für Berichte nach dem 29. Januar 2027 auf 18 Wochen verlängert werden.\n\nFür kleine und nicht komplexe Unternehmen (SNCU) beträgt die RSR-Frequenz grundsätzlich drei Jahre, kann aber von der BaFin abweichend festgelegt werden. Alle Unternehmen müssen im ORSA analysieren, ob der Solvency-II-Review zu wesentlichen Änderungen bei versicherungstechnischen Rückstellungen, Eigenmitteln und der Solvabilitätskapitalanforderung (SCR) führt und dies im ORSA-Bericht darlegen. Zudem ist für Nutzer der Volatilitätsanpassung die Abweichung des Risikoprofils von den zugrundeliegenden Annahmen zu beurteilen.",
+          "en": "This supervisory notice from BaFin supplements the guidance on the Solvency II Review and the interpretation of relevant legal norms. It is addressed to primary and reinsurance undertakings domiciled in Germany or a third country, with the exception of funeral expense funds, pension funds, small insurance undertakings, and certain reinsurance and primary/reinsurance undertakings.\n\nThe notice clarifies the transitional arrangement for proportionality measures under § 361 para. 3 VAG n.F., which can continue to be used for four years without notification, but will expire no later than January 30, 2031. As of January 30, 2027, the combination of the internal audit function with other key functions or a management position is no longer permitted. Narrative reports such as the RSR, SFCR, and ORSA report must be submitted in machine-readable electronic form from this date, with the submission deadlines for the RSR and SFCR already extended to 18 weeks for reports due after January 29, 2027.\n\nFor small and non-complex undertakings (SNCU), the RSR frequency is generally three years but can be set differently by BaFin. All undertakings must analyze in their ORSA whether the Solvency II Review leads to significant changes in technical provisions, own funds, and the Solvency Capital Requirement (SCR), and present this in the ORSA report. Furthermore, for users of the volatility adjustment, deviations of the risk profile from the underlying assumptions must be assessed."
+        },
+        "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Aufsichtsmitteilung/2026/aufsichtsmitteilung_09_2026_weitere_aenderungen_aus_dem_solvencyII_review_va.html",
+        "imp": "high"
+      },
+      {
+        "d": "29.10.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "bafin.de",
+        "ti": {
+          "de": "BaFin-Interview: Solvency-II-Review, Proportionalität und Vorverfahren",
+          "en": "BaFin interview: Solvency II review, proportionality and preliminary procedure"
+        },
+        "sl": "zeitvorsprung-fuer-die-unternehmen",
+        "s": {
+          "de": "Im BaFin-Interview erläutert Ludger Hanenberg von der Versicherungsaufsicht den Solvency-II-Review zu Proportionalität, makroprudenziellen Instrumenten und Gruppenvorgaben. In Säule 1 berücksichtigt die risikofreie Zinsstrukturkurve nun zusätzliche Marktdaten, und das Zinsrisiko der Standardformel erfasst auch sehr niedrige und negative Zinsen. Die Volatilitätsanpassung wird stärker am Risikoprofil ausgerichtet und wirkt stärker, kann aber im Einzelfall überkompensieren. Die BaFin erwartet daher, dass Unternehmen ihre Wirkung im Risikomanagement beurteilen. Aus ihrer Sicht hätten die Kapitalvorgaben teils risikoorientierter und das Säule-3-Berichtswesen schlanker ausfallen können.\n\nDie Schwellenwerte für den Anwendungsbereich von Solvency II wurden angehoben. Versicherer darunter fallen ab Januar 2027 unter die schlankeren Vorgaben von Solvency I. Kleine und nicht komplexe Versicherer (SNCU) können nach Anzeige bis zu zehn Proportionalitätsmaßnahmen nutzen, Non-SNCU mit BaFin-Genehmigung bis zu sieben davon. Große Versicherer oberhalb der maßgeblichen Größenschwellen können diese in der Regel nicht nutzen. Unternehmen sollen zudem ihren tatsächlichen Kapitalbedarf kennen, auch für Risiken, die regulatorisch nicht ausreichend abgebildet sind. National will die BaFin die Versicherungsberichterstattungs-Verordnung und die Pensionsfonds-Aufsichtsverordnung auf den Prüfstand stellen.\n\nIm Vorverfahren können Anzeigen und Anträge über das Melde-Portal der BaFin eingereicht werden. Vor dem 30.01.2027 erhalten die Unternehmen eine vorläufige Einschätzung, nach Inkrafttreten der neuen Proportionalitätsregelungen automatisch den förmlichen Bescheid. Nach dem 30.01.2027 eingereichte Anzeigen und Anträge prüft die BaFin innerhalb der gesetzlichen Fristen. Für Eingänge bis zum 30.07.2027 betragen diese übergangsweise vier statt zwei Monate.",
+          "en": "In a BaFin interview, Ludger Hanenberg of its insurance supervision discusses the Solvency II review, including proportionality, macroprudential tools and group rules. Under Pillar 1, the risk-free interest rate term structure now takes additional market data into account, and standard formula interest rate risk also reflects very low and negative rates. The volatility adjustment is more closely aligned with undertakings' risk profiles and will have a stronger effect, but may overcompensate in individual cases. BaFin therefore expects undertakings to assess its effect as part of risk management. In its view, some capital rules could have been more risk-based and Pillar 3 reporting could have been streamlined further.\n\nThe thresholds for the scope of Solvency II have been raised. Insurers below them will fall under the leaner Solvency I rules from January 2027. Small and non-complex undertakings (SNCUs) can use up to ten proportionality measures after notifying BaFin, while non-SNCUs can use up to seven of them with BaFin approval. Large insurers above the relevant size thresholds will generally be unable to use them. Undertakings should also know their actual capital needs, including for risks not adequately captured by regulatory requirements. At national level, BaFin will review the Insurance Reporting Regulation (Versicherungsberichterstattungs-Verordnung) and the Pension Fund Supervision Regulation (Pensionsfonds-Aufsichtsverordnung).\n\nUnder a preliminary procedure, notifications and applications can be submitted via BaFin's reporting portal. Undertakings will receive a preliminary assessment before 30 January 2027 and will automatically receive the formal decision once the new proportionality rules have entered into force. Notifications and applications filed after 30 January 2027 will be reviewed within the statutory time limits. For submissions received by 30 July 2027, these are temporarily four months instead of two."
+        },
+        "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Fachartikel/2026/fa_261029_solvency-ii-review_interview_hanenberg.html",
+        "imp": "high"
+      },
+      {
+        "d": "15.07.2026",
+        "t": {
+          "de": "Leitlinien",
+          "en": "Guidelines"
+        },
+        "src": "eiopa.europa.eu",
+        "ti": {
+          "de": "EIOPA schließt Solvency II-Überprüfung mit Leitlinien und Entwürfen technischer Standards ab",
+          "en": "EIOPA completes Solvency II Review mandate with final guidelines and draft technical standards before revised framework takes effect early next year"
+        },
+        "sl": "eiopa-completes-solvency-ii-review-mandate-with-final-guidelines-and-draft-techn",
+        "s": {
+          "de": "Die EIOPA hat acht Leitlinien und Entwürfe technischer Standards zur Überprüfung des Solvency II-Rahmens veröffentlicht. Diese umfassen neue Leitlinien zur Behebung von Mängeln im Liquiditätsrisikomanagement sowie Überarbeitungen bestehender Leitlinien und technischer Standards zur Berechnung der Risikomarge und zur Anwendung des Matching Adjustment.\n\nDiese Veröffentlichungen sind für Versicherungsunternehmen relevant, die unter Solvency II fallen. Die neuen Leitlinien zum Liquiditätsrisikomanagement legen fest, welche Befugnisse Aufsichtsbehörden zur Stärkung der Liquidität von Unternehmen ausüben können und unter welchen Umständen Rücknahmerechte von Versicherungsnehmern vorübergehend ausgesetzt werden dürfen. Die Änderungen an der Risikomarge durch den „Lambda-Faktor“ sollen die Zeitabhängigkeit von Risiken besser berücksichtigen und die Sensitivität gegenüber Zinsänderungen reduzieren. Für Unternehmen, die den Matching Adjustment nutzen, ermöglichen die überarbeiteten ITS eine vollständige Diversifikation zwischen MA-Portfolio und dem restlichen Unternehmen bei der Berechnung der Solvenzkapitalanforderung, sofern die besten Schätzwerte der Versicherungs- und Rückversicherungsverpflichtungen keinen Ring-fenced Fund bilden.\n\nDie Entwürfe der technischen Standards wurden der Europäischen Kommission zur Entscheidung übermittelt. Die neuen Regelungen treten zusammen mit dem geänderten Solvency II-Rahmenwerk am 30. Januar 2027 in Kraft.",
+          "en": "EIOPA has published eight sets of guidelines and draft technical standards related to the Solvency II framework review. These include new guidelines on addressing deficiencies in liquidity risk management, as well as revisions to existing guidelines and technical standards on the calculation of the risk margin and the application of the matching adjustment.\n\nThese publications are relevant for insurance undertakings falling under Solvency II. The new guidelines on liquidity risk management specify the powers supervisors may exercise to strengthen undertakings' liquidity positions and the exceptional circumstances under which policyholders' redemption rights may be temporarily suspended. Changes to the risk margin through the “lambda factor” aim to better account for the time dependency of risks and reduce sensitivity to interest rate changes. For undertakings using the matching adjustment, the revised ITS allow for full diversification between their MA portfolio and the rest of the undertaking when calculating their Solvency Capital Requirement, provided that the best estimate of insurance and reinsurance obligations does not form a ring-fenced fund.\n\n The draft technical standards have been submitted to the European Commission for a decision. The new regulations, along with the amended Solvency II framework, will apply from 30 January 2027."
+        },
+        "url": "https://www.eiopa.europa.eu/eiopa-completes-solvency-ii-review-mandate-final-guidelines-and-draft-technical-standards-revised-2026-07-15_en",
+        "imp": "high"
+      },
+      {
+        "d": "13.07.2026",
+        "t": {
+          "de": "Mitteilung",
+          "en": "Statement"
+        },
+        "src": "bafin.de",
+        "ti": {
+          "de": "BaFin-Aufsichtsmitteilung zu Änderungen aus dem Solvency-II-Review (04/2026)",
+          "en": "BaFin Supervisory Statement on Changes from the Solvency II Review (04/2026)"
+        },
+        "sl": "aufsichtsmitteilung-04-2026-va-aenderungen-aus-dem-solvency-ii-review",
+        "s": {
+          "de": "Die BaFin gibt mit dieser Aufsichtsmitteilung erste Hinweise zur Auslegung und Verwaltungspraxis bezüglich der Änderungen aus dem Solvency-II-Review. Im Fokus stehen dabei die angepassten oder neu eingeführten Anzeige- und Antragsverfahren für Proportionalitätsmaßnahmen. Die BaFin betont ihre Verpflichtung zum Proportionalitätsgrundsatz, um insbesondere kleinen und nicht komplexen Unternehmen die Anwendung dieser Maßnahmen bereits mit Inkrafttreten der neuen Regelungen zu ermöglichen.\n\nDie Mitteilung richtet sich an alle Erst- und Rückversicherungsunternehmen mit Sitz im Inland oder Drittstaat, ausgenommen Sterbekassen, Pensionskassen und kleine Versicherungsunternehmen sowie bestimmte Rückversicherer. Künftig können risikoarme Unternehmen als „small and non-complex undertakings“ (SNCU) oder Gruppen als „small and non-complex groups“ (SNCG) eingestuft werden. SNCU können nach einem Anzeigeverfahren bis zu zehn Proportionalitätsmaßnahmen ohne weitere BaFin-Handlung anwenden, während Non-SNCU bis zu sieben Maßnahmen nach vorheriger BaFin-Genehmigung nutzen können. Die BaFin bietet eine Voranzeige- bzw. Vorantragsphase an, um Unternehmen die Einreichung bereits vor dem Inkrafttreten der neuen gesetzlichen Regelungen am 30. Januar 2027 zu ermöglichen.\n\nDie Aufsichtsmitteilung gilt ab ihrer Veröffentlichung bis zum 31. Dezember 2027. Die neuen gesetzlichen Regelungen sind ab dem 30. Januar 2027 anwendbar. Anträge, die vor diesem Datum eingehen, werden ab dem 30. Januar 2027 als formale Anträge gewertet, sofern das Unternehmen nicht widerspricht. Eine erneute Einreichung ist dann nicht erforderlich. Die BaFin wird die Mitteilung bei wesentlichen Änderungen anpassen und plant, die Verwaltungspraxis bei Verstetigung in ein Rundschreiben zu überführen.",
+          "en": "This supervisory statement provides initial guidance from BaFin on the interpretation and administrative practice concerning the changes resulting from the Solvency II Review. The focus is on the adjusted or newly introduced notification and application procedures for proportionality measures. BaFin emphasizes its commitment to the principle of proportionality, particularly to enable small and non-complex undertakings to apply these measures upon the entry into force of the new regulations.\n\nThe statement applies to all primary and reinsurance undertakings domiciled in Germany or a third country, excluding funeral funds, pension funds, small insurance undertakings, and certain reinsurers. In the future, low-risk insurance undertakings can be classified as “small and non-complex undertakings” (SNCU) or groups as “small and non-complex groups” (SNCG). SNCUs can apply up to ten proportionality measures after a notification procedure without further BaFin action, while Non-SNCUs can use up to seven measures after prior BaFin approval. BaFin offers a pre-notification and pre-application phase to allow undertakings to submit applications before the new legal regulations come into force on January 30, 2027.\n\nThe supervisory statement is valid from its publication until December 31, 2027. The new legal regulations are applicable from January 30, 2027. Applications received before this date will be treated as formal applications from January 30, 2027, unless the undertaking objects. A re-submission will then not be necessary. BaFin will adapt the statement in case of significant changes and plans to convert the administrative practice into a circular letter once it becomes established."
+        },
+        "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Aufsichtsmitteilung/2026/aufsichtsmitteilung_04_2026_aenderungen_aus_dem_solvencyII_review_va.html",
+        "imp": "high",
+        "refnum": "Aufsichtsmitteilung 04/2026"
+      },
+      {
+        "d": "15.04.2026",
+        "t": {
+          "de": "Konsultation",
+          "en": "Consultation"
+        },
+        "src": "eiopa.europa.eu",
+        "ti": {
+          "de": "Konsultation zur Kürzung von Solvency II-Leitlinien",
+          "en": "Consultation on Shortening of Solvency II Guidelines"
+        },
+        "sl": "consultation-on-the-shortening-of-additional-guidelines-under-solvency-ii",
+        "s": {
+          "de": "Die EIOPA konsultiert Vorschläge zur Kürzung von 13 Leitlinien unter Solvency II. Ziel ist es, die Regulierung zu vereinfachen und den Verwaltungsaufwand in der EU zu reduzieren. Die betroffenen Leitlinien umfassen verschiedene Aspekte des Solvency-II-Rahmenwerks, darunter Themen der Säule I sowie wichtige Bereiche der Säule II wie das Governance-System und die unternehmenseigene Risiko- und Solvabilitätsbeurteilung (ORSA) von (Rück-)Versicherern.\n\nDiese Maßnahme ist für (Rück-)Versicherer in der EU relevant, da sie potenziell zu einer Vereinfachung und Entlastung bei der Einhaltung der Solvency-II-Vorschriften führen könnte. Die Kürzung der Leitlinien soll dazu beitragen, die Komplexität der Regulierung zu verringern.\n\nDie Konsultationsfrist endete am 8. Juli 2026.",
+          "en": "EIOPA is consulting on proposals to shorten 13 sets of Guidelines under Solvency II. The objective is to simplify regulation and reduce administrative burdens in the EU. The affected Guidelines cover various aspects of the Solvency II framework, including Pillar I topics and important Pillar II areas such as the system of governance and (re)insurers’ Own Risk and Solvency Assessment (ORSA).\n\nThis measure is relevant for (re)insurers in the EU, as it could potentially lead to simplification and relief in complying with Solvency II requirements. The shortening of the Guidelines aims to reduce regulatory complexity.\n\nThe consultation period ended on July 8, 2026."
+        },
+        "url": "https://www.eiopa.europa.eu/consultations/consultation-shortening-additional-guidelines-under-solvency-ii_en",
+        "imp": "medium",
+        "deadline": "08.07.2026"
+      },
+      {
+        "d": "12.03.2026",
+        "t": {
+          "de": "Mitteilung",
+          "en": "Statement"
+        },
+        "src": "bafin.de",
+        "ti": {
+          "de": "Aufsichtsmitteilung 01/2026 (VA): Bildung einer Schwankungsrückstellung für die Versicherungsart Cyber Stand alone",
+          "en": "Aufsichtsmitteilung 01/2026 (VA): Bildung einer Schwankungsrückstellung für die Versicherungsart Cyber Stand alone"
+        },
+        "sl": "aufsichtsmitteilung-01-2026-va-bildung-einer-schwankungsrueckstellung-fuer-die-v",
+        "s": {
+          "de": "Die BaFin gibt Hinweise zur Bildung einer Schwankungsrückstellung für die neue Versicherungsart „Cyberversicherung Stand alone“ (Va 26.1). Hintergrund ist die ab Ende 2025 erstmals gesondert aufzustellende Gewinn- und Verlustrechnung für diese Versicherungsart gemäß Versicherungsberichterstattungs-Verordnung.\n\nVersicherungsunternehmen, die Cyberversicherungen als eigenständige Policen anbieten, sind angesprochen. Da zum jetzigen Zeitpunkt keine Versicherungsunternehmen über die erforderlichen zehnjährigen Beobachtungszeiträume für die Schadenquoten verfügen, besteht für das Bilanzjahr 2025 keine Pflicht zur Bildung einer Schwankungsrückstellung. Eine vorzeitige freiwillige Bildung ist jedoch auf Antrag möglich, wobei ein verkürzter Beobachtungszeitraum von mindestens sieben Jahren akzeptiert werden kann, sofern die Daten aus den eigenen Geschäftsunterlagen stammen. Die BaFin kann keine branchenweite generelle Ausnahmebewilligung erteilen.\n\nDiese Aufsichtsmitteilung gilt ab sofort bis zum 31.12.2030. Danach sollen ausreichende BaFin-Daten für einen zehnjährigen Beobachtungszeitraum vorliegen, sodass die gesetzlichen Regelungen der RechVersV greifen.",
+          "en": "BaFin provides guidance on forming a fluctuation reserve for the new insurance class “Cyberversicherung Stand alone” (Va 26.1). This follows the requirement to prepare a separate profit and loss account for this insurance class for the first time by the end of 2025, in accordance with the Insurance Reporting Regulation.\n\nThis supervisory statement is addressed to insurance undertakings offering cyber insurance as standalone policies. As no insurance undertakings currently possess the required ten-year observation periods for loss ratios, there is no obligation to form a fluctuation reserve for the 2025 financial year. However, early voluntary formation is possible upon application, whereby a shortened observation period of at least seven years may be accepted, provided the data originates from the undertaking's own business records. BaFin cannot grant a general industry-wide exemption.\n\nThis supervisory statement is effective immediately and applies until 31.12.2030. By then, sufficient BaFin data for a ten-year observation period is expected to be available, allowing the statutory provisions of the RechVersV to apply."
+        },
+        "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Aufsichtsmitteilung/2026/aufsichtsmitteilung_01_2026_bildung_schwankungsrueckstellung_cyber_va.html",
+        "imp": "medium",
+        "refnum": "Aufsichtsmitteilung 01/2026"
+      },
+      {
+        "d": "03.02.2026",
+        "t": {
+          "de": "Konsultation",
+          "en": "Consultation"
+        },
+        "src": "eiopa.europa.eu",
+        "ti": {
+          "de": "Konsultation zur Aufsichtserklärung für (Rück-)Versicherer und Private Equity",
+          "en": "Consultation on Supervisory Statement for (Re-)Insurance Undertakings and Private Equity"
+        },
+        "sl": "consultation-on-supervisory-statement-on-the-authorisation-and-ongoing-supervisi",
+        "s": {
+          "de": "Die EIOPA konsultiert eine Aufsichtserklärung zur Genehmigung und laufenden Beaufsichtigung von (Rück-)Versicherungsunternehmen im Zusammenhang mit Private-Equity-Firmen. Ziel ist es, die spezifische Art und die Risiken dieser Unternehmen zu berücksichtigen, um Risiken zu adressieren und eine hochwertige sowie konvergente Aufsicht zu gewährleisten.\n\nDie Erklärung legt aufsichtsrechtliche Erwartungen für den Erwerb qualifizierter Beteiligungen, Portfolioübertragungen und Fusionen sowie für die laufende Aufsicht fest. Sie richtet sich an europäische Aufsichtsbehörden und soll im Einklang mit den Grundsätzen einer risikobasierten und verhältnismäßigen Aufsicht angewendet werden.\n\nDie Konsultationsfrist endete am 30.04.2026.",
+          "en": "EIOPA is consulting on a supervisory statement concerning the authorisation and ongoing supervision of (re-)insurance undertakings related to private equity firms. The aim is to address the specific nature and risks of these entities, ensuring high-quality and convergent supervision.\n\nThe statement sets out supervisory expectations for acquisitions of qualifying holdings, portfolio transfers, and mergers, as well as for ongoing supervision. It is intended to be applied by European supervisory authorities in line with the principles of risk-based and proportionate supervision.\n\nThe consultation period closed on 30 April 2026."
+        },
+        "url": "https://www.eiopa.europa.eu/consultations/consultation-supervisory-statement-authorisation-and-ongoing-supervision-re-insurance-undertakings_en",
+        "imp": "low",
+        "deadline": "30.04.2026"
+      },
+      {
+        "d": "13.11.2025",
+        "t": {
+          "de": "Auslegung",
+          "en": "Guidance"
+        },
+        "src": "bafin.de",
+        "ti": {
+          "de": "BaFin-Hinweise zum Solvency-II-Berichtswesen aktualisiert",
+          "en": "BaFin updates Solvency II reporting guidance"
+        },
+        "sl": "hinweise-zum-solvency-ii-berichtswesen-fuer-erst-und-rueckversicherungsunternehm",
+        "s": {
+          "de": "Die BaFin hat ein aktualisiertes Hinweisschreiben zum Solvency-II-Berichtswesen für Erst- und Rückversicherungsunternehmen sowie Versicherungsgruppen veröffentlicht. Es enthält Änderungen und präzisiert die Berichtspflichten unter Solvency II und gegenüber der EZB.\n\nDas Schreiben behandelt detailliert das quantitative und narrative Berichtswesen, einschließlich des Berichts über die Solvabilität und Finanzlage (SFCR), des Regelmäßigen Aufsichtlichen Berichts (RSR) und des ORSA-Berichts. Es gibt spezifische Hinweise zu zahlreichen Berichtsformularen (z.B. S.01.01, S.02.01, S.06.02) und deren Inhalten, zur Kategorisierung von Kapitalanlagen und Derivaten sowie zum Umgang mit Fristen und Datenqualität. Auch Besonderheiten für Anwender interner Modelle und das Berichtswesen zur Finanzstabilität werden erläutert.\n\nDas Hinweisschreiben richtet sich an alle Erst- und Rückversicherungsunternehmen sowie Versicherungsgruppen in Deutschland, die den Solvency-II-Vorschriften unterliegen. Es dient als umfassende Orientierungshilfe für die Erfüllung der umfangreichen Berichtspflichten gegenüber der BaFin und der Deutschen Bundesbank im Rahmen des ESZB-Versicherungsstatistiksystems. Die Aktualisierungen sind für die Compliance-Verantwortlichen relevant, um die korrekte und fristgerechte Einreichung der erforderlichen Unterlagen sicherzustellen.",
+          "en": "BaFin has published an updated guidance letter on Solvency II reporting for primary and reinsurance undertakings and insurance groups. It includes amendments and clarifies reporting obligations under Solvency II and to the ECB.\n\n The letter comprehensively addresses quantitative and narrative reporting, including the Solvency and Financial Condition Report (SFCR), the Regular Supervisory Report (RSR), and the ORSA report. It provides specific guidance on numerous reporting forms (e.g., S.01.01, S.02.01, S.06.02) and their contents, the categorization of investments and derivatives, and handling deadlines and data quality. Special considerations for users of internal models and financial stability reporting are also explained.\n\nThis guidance letter is aimed at all primary and reinsurance undertakings and insurance groups in Germany subject to Solvency II regulations. It serves as a comprehensive guide for fulfilling extensive reporting obligations to BaFin and the Deutsche Bundesbank within the ESZB insurance statistics system. The updates are relevant for compliance officers to ensure the correct and timely submission of required documents."
+        },
+        "url": "https://www.bafin.de/SharedDocs/Downloads/DE/Merkblatt/VA/dl_Hinweissschreiben_mit_Aenderungen_Berichtspflichten_SolvencyII.html",
+        "imp": "high"
       }
     ],
     "mica": [
@@ -16296,27 +16317,6 @@
         },
         "url": "https://www.bafin.de/SharedDocs/Downloads/DE/Auslegungsentscheidung/dl_ae_interbankenentgelte_eckpunkte_bmf.html",
         "imp": "medium"
-      }
-    ],
-    "vubericht": [
-      {
-        "d": "27.11.2026",
-        "t": {
-          "de": "Meldung",
-          "en": "News"
-        },
-        "src": "bafin.de",
-        "ti": {
-          "de": "Entwurf XBRL-Taxonomie 1.2.0: Kapitalanlagemeldung kleiner Versicherer",
-          "en": "Draft XBRL taxonomy 1.2.0: investment reporting of small insurers"
-        },
-        "sl": "bafin-va-nb-xbrl-taxonomie-1-2-0-zip",
-        "s": {
-          "de": "Die BaFin hat einen unverbindlichen Entwurf der XBRL-Taxonomie 1.2.0 für das nationale Berichtswesen zur Information und zum Testen veröffentlicht. Er betrifft die Kapitalanlagemeldungen kleiner Versicherungsunternehmen und Pensionskassen, vor allem die Formulare F.660.01, F.670.01 und F.671.01 sowie die neuen Formulare F.690.01 (bisher Anlage „Streuung“) und F.691.01 (bisher Anlage „Fonds“).\n\nFür Stichtage 2026 gilt weiter die Produktivversion 1.1.0. Einen Anwendungsbeginn für 1.2.0 nennt die BaFin nicht. Betroffene Institute können die neuen Felder gegen ihre bisherigen Anlagen abgleichen und die Datenlieferung testen.",
-          "en": "BaFin has published a non-binding draft of XBRL taxonomy 1.2.0 for national insurance reporting, for information and testing. It concerns investment reporting by small insurers and Pensionskassen, mainly forms F.660.01, F.670.01 and F.671.01 plus the new forms F.690.01 (previously the diversification annex) and F.691.01 (previously the funds annex).\n\nVersion 1.1.0 remains the production version for 2026 reporting dates. BaFin has not stated when 1.2.0 will apply. Affected firms can map the new fields to their current annexes and test data delivery."
-        },
-        "url": "https://www.bafin.de/SharedDocs/Downloads/DE/Anlage/dl_anlage_bafin_va_nb_xbrl_taxonomie_1.2.0.zip.html",
-        "imp": "low"
       }
     ]
   },
