@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T20:05:49Z",
+  "generated_at": "2026-11-29T22:05:47Z",
   "sources": [
     {
       "id": "eurlex",
@@ -368,6 +368,30 @@
       "jurisdiction": "CH",
       "access": "API",
       "url": "https://www.fedlex.admin.ch/"
+    },
+    {
+      "id": "ris_at",
+      "name": "RIS Österreich (Bundesgesetzblatt, Begutachtungen, Regierungsvorlagen)",
+      "authority": "Republik Österreich",
+      "jurisdiction": "AT",
+      "access": "API",
+      "url": "https://www.ris.bka.gv.at/"
+    },
+    {
+      "id": "ris_at_courts",
+      "name": "RIS Österreich (OGH, VfGH, VwGH)",
+      "authority": "OGH, VfGH, VwGH",
+      "jurisdiction": "AT",
+      "access": "API",
+      "url": "https://www.ris.bka.gv.at/"
+    },
+    {
+      "id": "bmf_at",
+      "name": "BMF Österreich (Register der wirtschaftlichen Eigentümer)",
+      "authority": "BMF Österreich",
+      "jurisdiction": "AT",
+      "access": "HTML",
+      "url": "https://www.bmf.gv.at/"
     }
   ]
 }
