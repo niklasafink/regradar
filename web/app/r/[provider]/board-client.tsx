@@ -11,6 +11,7 @@ import { useStore } from "@/lib/store";
 import { RelevanceChip } from "@/components/relevance-chip";
 import { activeName, hasProfile, relMatches, useMe, useRelevance, useRelFilter } from "@/lib/relevanceClient";
 import { RelevanceFilter } from "@/components/relevance-filter";
+import { JurFilter, jurMatches } from "@/components/jur-filter";
 
 /** Rahmenwerk-Kachel mit den angezeigten Feldern (vom Server vorbereitet). */
 export interface BoardFramework {
@@ -39,7 +40,13 @@ export function Board({ p, frameworkCount, totalUpdates, listCount, topics, subn
   const { lang } = useStore();
   const [selected, setSelected] = useState<string[]>([]);
 
-  const byTopic = selected.length ? topics.filter((t) => selected.includes(t.id)) : topics;
+  const [jurSel, setJurSel] = useState<string[]>([]);
+
+  const inTopics = selected.length ? topics.filter((t) => selected.includes(t.id)) : topics;
+  const jurs = inTopics.flatMap((t) => t.fws.map((f) => f.jur));
+  const byTopic = inTopics
+    .map((t) => ({ ...t, fws: t.fws.filter((f) => jurMatches(jurSel, f.jur)) }))
+    .filter((t) => t.fws.length > 0);
   const me = useMe();
   const withProfile = hasProfile(me);
   const [relFilter, setRelFilter] = useRelFilter();
@@ -156,14 +163,16 @@ export function Board({ p, frameworkCount, totalUpdates, listCount, topics, subn
           ))}
         </nav>
 
-        <RelevanceFilter
-          className="mt-3"
-          keys={fwKeys}
-          rel={rel}
-          value={relFilter}
-          onChange={setRelFilter}
-          show={withProfile}
-        />
+        <div className="mt-3 flex flex-wrap items-center gap-1.5">
+          <JurFilter lang={lang} jurs={jurs} value={jurSel} onChange={setJurSel} />
+          <RelevanceFilter
+            keys={fwKeys}
+            rel={rel}
+            value={relFilter}
+            onChange={setRelFilter}
+            show={withProfile}
+          />
+        </div>
 
         {shown.length === 0 && withProfile && relFilter !== "alle" && byTopic.length > 0 && (
           <p className="py-20 text-center text-sm text-slate-500">

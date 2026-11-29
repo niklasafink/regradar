@@ -12,6 +12,7 @@ import {
 } from "@/lib/core";
 import { activeName, hasProfile, relMatches, useMe, useRelevance, useRelFilter } from "@/lib/relevanceClient";
 import { RelevanceFilter } from "@/components/relevance-filter";
+import { JurFilter, jurMatches } from "@/components/jur-filter";
 import { RelevanceChip } from "@/components/relevance-chip";
 import { ExportButton } from "@/components/export-dialog";
 import { useStore } from "@/lib/store";
@@ -23,7 +24,7 @@ import { Timeline, type TlItem } from "./timeline";
 /** Update-Zeile mit den angezeigten Feldern (vom Server vorbereitet, page.tsx). */
 export interface UpdateRow {
   slug: string;
-  fw: { id: string; parent?: string; ents: string[]; n: Txt };
+  fw: { id: string; parent?: string; ents: string[]; jur: string; n: Txt };
   u: { d: string; src: string; t: Txt; ti: Txt; deadline?: string; eff?: string; imp?: Impact };
 }
 
@@ -66,6 +67,7 @@ export function AllUpdates({ fws, rows, praxis }: UpdatesData) {
   const [sub, setSub] = useState<Subtype | null>(null);
   const [art, setArt] = useState<Art>("updates");
   const [future, setFuture] = useState(false);
+  const [jurSel, setJurSel] = useState<string[]>([]);
   const [view, setView] = useState<View>("liste");
 
   /* Vorauswahl der Zielgruppe über ?type=, z. B. vom Board aus verlinkt. */
@@ -80,13 +82,14 @@ export function AllUpdates({ fws, rows, praxis }: UpdatesData) {
     track("updates_screen_viewed");
   }, []);
 
-  const byInst = sel === "OTH" && sub
+  const byAudience = sel === "OTH" && sub
     ? UPDATE_PAGES.filter((p) => subtypeIncludes(sub, p.fw))
     : sel === "OTH"
       ? UPDATE_PAGES.filter((p) => othIncludes(p.fw))
       : sel
         ? UPDATE_PAGES.filter((p) => p.fw.ents.includes(sel))
         : UPDATE_PAGES;
+  const byInst = byAudience.filter((p) => jurMatches(jurSel, p.fw.jur));
   // „Zukünftige Normen“: Anwendungsbeginn oder Frist liegt noch vor uns
   const futureCount = byInst.filter((p) => upcoming(p.u)).length;
   const showUpdates = art !== "praxis";
@@ -109,7 +112,7 @@ export function AllUpdates({ fws, rows, praxis }: UpdatesData) {
   const shown = shownUpdates;
   const total = shownUpdates.length + shownPraxis.length;
   const praxisNote =
-    showPraxis && !future && (sel !== null || (withProfile && relFilter !== "alle"));
+    showPraxis && !future && (sel !== null || jurSel.length > 0 || (withProfile && relFilter !== "alle"));
 
   type ListItem =
     | { t: "u"; date: string; up: ReturnType<typeof upcoming>; row: UpdateRow }
@@ -255,8 +258,8 @@ export function AllUpdates({ fws, rows, praxis }: UpdatesData) {
             {lang === "de" ? "Zukünftige Normen" : "Upcoming rules"}
             <span className="num text-xs opacity-70">{futureCount}</span>
           </button>
+          <JurFilter lang={lang} jurs={byAudience.map((p) => p.fw.jur)} value={jurSel} onChange={setJurSel} />
           <RelevanceFilter
-            variant="dropdown"
             keys={typeKeys}
             rel={rel}
             value={relFilter}
