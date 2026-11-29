@@ -30,9 +30,9 @@ export function Departments({ items }: { items: Department[] }) {
     <Grid n={Math.min(items.length, 6)} className="mt-3">
       {items.map((d) => (
         <li key={d.name} className={CELL}>
-          <div className="flex flex-wrap-reverse items-start gap-x-3 gap-y-1">
+          <div className="flex flex-col-reverse items-start gap-y-2">
             <b className="min-w-0 break-words font-semibold leading-snug text-slate-900">{d.name.replace(/\s*\/\s*/g, " / ")}</b>
-            <span className={`${PILL} ml-auto whitespace-nowrap ${LOAD_PILL[d.workload]}`}>Aufwand {d.workload}</span>
+            <span className={`${PILL} whitespace-nowrap ${LOAD_PILL[d.workload]}`}>Aufwand {d.workload}</span>
           </div>
           <p className="mt-1 text-sm text-slate-600">{d.detail}</p>
         </li>
@@ -130,9 +130,9 @@ function FrameworkPlan({ data, providerSlug }: { data: OverviewData; providerSlu
             <Grid n={Math.min(audience.length, 6)} className="mt-4">
               {audience.map((a) => (
                 <li key={a.name} className={CELL}>
-                  <div className="flex flex-wrap-reverse items-start gap-x-3 gap-y-1">
+                  <div className="flex flex-col-reverse items-start gap-y-2">
                     <b className="min-w-0 break-words font-semibold leading-snug text-slate-900">{a.name}</b>
-                    {a.status && <span className={`${PILL} ml-auto whitespace-nowrap ${STATUS_PILL[a.status]}`}>{a.status}</span>}
+                    {a.status && <span className={`${PILL} whitespace-nowrap ${STATUS_PILL[a.status]}`}>{a.status}</span>}
                   </div>
                   <p className="mt-1 text-sm text-slate-600">
                     {a.detail}
