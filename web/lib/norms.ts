@@ -8,7 +8,7 @@ export interface Norm {
   kurz: string;
   typ: string;
   fassung?: string;
-  status: "gilt" | "teilweise" | "nur_altfaelle" | "nicht_anwendbar";
+  status: "gilt" | "teilweise" | "nur_altfaelle" | "nicht_anwendbar" | "ungeprueft";
   /** TT.MM.JJJJ */
   gueltig_ab?: string;
   anwendbar_bis?: string;

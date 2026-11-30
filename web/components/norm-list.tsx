@@ -14,6 +14,7 @@ function status(n: Norm): { label: string; active: boolean } {
   if (n.gueltig_ab && daysUntil(n.gueltig_ab) > 0) return { label: `Gilt ab ${n.gueltig_ab}`, active: true };
   if (n.status === "gilt") return { label: "Gilt", active: true };
   if (n.status === "teilweise") return { label: "Teilweise anwendbar", active: true };
+  if (n.status === "ungeprueft") return { label: "Fortgeltung ungeprüft", active: true };
   if (n.status === "nur_altfaelle") return { label: "Nur für Altfälle", active: false };
   return { label: "Nicht mehr anwendbar", active: false };
 }

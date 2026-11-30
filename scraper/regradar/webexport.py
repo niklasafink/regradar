@@ -903,6 +903,8 @@ SOURCE_RULES["ris_at"] = [
     ("atgwg", r"finanzmarkt-geldwäschegesetz|fm-gwg|online-identifikation|sorgfaltspflichtenverordnung|"
               r"geldwäscherei"),
     ("atwiereg", r"wirtschaftliche[nr]? eigentümer|wiereg"),
+    ("atrisiko", r"kreditinstitute-risikomanagementverordnung|\bki-rmv\b|immobilienfinanzierungsmaßnahmen-verordnung|\bkim-v\b"),
+    ("atbwg", r"bankwesengesetz|\bbwg\b|kapitalpuffer-verordnung|crr-begleitverordnung|eigentümerkontrollverordnung"),
     ("atsonstige", r"[\s\S]"),
 ]
 SOURCE_RULES["bmf_at"] = [("atwiereg", r"[\s\S]")]
@@ -1648,8 +1650,10 @@ def export_web(conn: sqlite3.Connection, path: Optional[str] = None) -> dict:
                               qna_meta.get(qna_id, "") if qna_id else ""),
             forced="amla" if r["source_id"] == "amla" else None,
             source_id=r["source_id"], title=r["title"], url=r["canonical_url"])
+        # Der Titel läuft durch NOISE (Warnungen, Termine, Personalien). Nur
+        # der Titel: Teaser nennen "Anmeldung" o. ä. auch bei echten Meldungen.
         if not fw_id and show_all(r, kept) and _classify(
-                "x", forced="sonstige", source_id=r["source_id"], title=r["title"], url=r["canonical_url"]):
+                r["title"] or "", forced="sonstige", source_id=r["source_id"], title=r["title"], url=r["canonical_url"]):
             fw_id = "sonstige"
         if not fw_id:
             if not FULL_EXPORT:

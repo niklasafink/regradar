@@ -751,7 +751,13 @@ class RepublicationAndXbrl(unittest.TestCase):
     def test_xbrl_reporting_taxonomy_is_not_eu_taxonomy(self):
         from regradar.webexport import _classify
         t = "Bafin_VA_NB_XBRL-Taxonomie_1.2.0.zip"
-        self.assertEqual(_classify(t, title=t, source_id="bafin"), "solvency")
+        # Seit 29.11.2026 eigenes Rahmenwerk: nationales Berichtswesen, nicht Solvency II.
+        self.assertEqual(_classify(t, title=t, source_id="bafin"), "vubericht")
+
+    def test_show_all_fallback_drops_warning_titles(self):
+        from regradar.webexport import _classify
+        t = "wertixmarkets(.)com: Bafin warnt vor Website"
+        self.assertIsNone(_classify(t, forced="sonstige", source_id="bafin", title=t))
 
 
 class Courts(unittest.TestCase):
