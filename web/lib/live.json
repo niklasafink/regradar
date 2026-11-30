@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T06:17:11Z",
+  "generated_at": "2026-11-30T12:10:36Z",
   "updates": {
     "amla": [
       {
@@ -288,6 +288,44 @@
         "url": "https://www.bis.org/publications/consolidated-guidelines-consequential-amendments",
         "imp": "medium",
         "deadline": "21.12.2026"
+      },
+      {
+        "d": "30.11.2026",
+        "t": {
+          "de": "Konsultation",
+          "en": "Consultation"
+        },
+        "src": "bis.org",
+        "ti": {
+          "de": "Basel Framework: Technische Änderungen zu Gegenparteiausfallrisiko (IMM) und LCR",
+          "en": "Basel Framework: Technical amendments on counterparty credit risk (IMM) and LCR"
+        },
+        "sl": "various-technical-amendments",
+        "s": {
+          "de": "Der Basler Ausschuss (BCBS) stellt zwei technische Änderungen am Basel Framework zur Konsultation. Die erste betrifft die Internal Models Method (IMM) für das Gegenparteiausfallrisiko (CRE53). Liegt die längste Laufzeit eines Netting-Sets unter einem Jahr, widerspricht die Formel für die Effective EPE bisher dem Text, weil sie den gewichteten Durchschnitt im Verhältnis der Laufzeit zu einem Jahr herunterskaliert. Ein zusätzlicher Multiplikator soll dies korrigieren: Er setzt den Einjahreshorizont ins Verhältnis zur Laufzeit des Netting-Sets, wobei diese auf ein Jahr begrenzt wird.\n\nDie zweite Änderung betrifft eine Fußnote zu LCR40.11 in der Liquidity Coverage Ratio. Dort ist als nationales Wahlrecht eine Abflussrate von 3 % für stabile Einlagen geregelt, die unter anderem Kriterien an die Einlagensicherung knüpft. Der Verweis zur Überprüfung dieser Kriterien soll so angepasst werden, dass er jeweils neue Fassungen der IADI Core Principles for Effective Deposit Insurance Systems berücksichtigt; diese wurden zuletzt 2025 aktualisiert.\n\nDie Korrektur zur IMM ist laut BCBS relevant für Netting-Sets, die überwiegend oder vollständig aus kurzfristigen Derivaten bestehen, sowie für Netting-Sets aus Wertpapierfinanzierungsgeschäften (SFTs), bei denen Laufzeiten unter einem Jahr häufig sind. Stellungnahmen zu den Vorschlägen sind bis zum 14.01.2027 möglich.",
+          "en": "The Basel Committee (BCBS) is consulting on two technical amendments to the Basel Framework. The first concerns the internal models method (IMM) for counterparty credit risk (CRE53). Where the longest maturity in a netting set is below one year, the Effective EPE formula currently contradicts the text because it scales down the weighted average by the ratio of that maturity to one year. An additional multiplier would correct this: it equals the ratio of the one-year horizon to the maturity of the netting set, with that maturity capped at one year.\n\nThe second amendment concerns a footnote to LCR40.11 in the Liquidity Coverage Ratio. That paragraph provides a national discretion to apply a 3% run-off rate to stable deposits, subject among other things to criteria for deposit insurance schemes. The reference for reviewing these criteria would be adjusted to take account of new versions of the IADI Core Principles for Effective Deposit Insurance Systems, which were last updated in 2025.\n\nAccording to the BCBS, the IMM correction is relevant for netting sets dominated by or consisting of short-term derivatives, and for netting sets of securities financing transactions (SFTs), where maturities below one year are frequent. Comments on the proposals can be submitted until 14 January 2027."
+        },
+        "url": "https://www.bis.org/publications/various-technical-amendments",
+        "imp": "medium"
+      },
+      {
+        "d": "30.11.2026",
+        "t": {
+          "de": "Standard",
+          "en": "Standard"
+        },
+        "src": "bis.org",
+        "ti": {
+          "de": "Basel Framework: 0 % Risikogewicht für IDB Invest möglich",
+          "en": "Risk weight for the Inter-American Investment Corporation"
+        },
+        "sl": "risk-weight-for-the-inter-american-investment-corporation",
+        "s": {
+          "de": "Der Basler Ausschuss für Bankenaufsicht (BCBS) hat beschlossen, dass Aufsichtsbehörden Banken gestatten dürfen, auf Forderungen gegenüber der Inter-American Investment Corporation (IDB Invest) gemäß CRE20.14 des Basel Framework ein Risikogewicht von 0 % anzuwenden. IDB Invest wurde dazu in die Liste der multilateralen Entwicklungsbanken in Fußnote 8 zu CRE20.14 aufgenommen. Der Standard ist in das konsolidierte Basel Framework integriert.\n\nRelevant ist dies für Banken mit Forderungen gegenüber IDB Invest. Der Beschluss eröffnet den Aufsichtsbehörden die Möglichkeit, das Risikogewicht von 0 % zuzulassen.",
+          "en": "The Basel Committee on Banking Supervision (BCBS) has agreed that supervisors may allow banks to apply a 0% risk weight to exposures to the Inter-American Investment Corporation (IDB Invest) in accordance with CRE20.14 of the Basel Framework. To this end, IDB Invest has been included in the list of multilateral development banks in footnote 8 to CRE20.14. The standard has been integrated into the consolidated Basel Framework.\n\nThis is relevant for banks with exposures to IDB Invest. The decision gives supervisors the option of permitting the 0% risk weight."
+        },
+        "url": "https://www.bis.org/publications/risk-weight-inter-american-investment-corporation",
+        "imp": "medium"
       },
       {
         "d": "25.11.2026",
@@ -1535,6 +1573,25 @@
       }
     ],
     "desonstige": [
+      {
+        "d": "30.11.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "bafin.de",
+        "ti": {
+          "de": "BaFin warnt vor wertixmarkets(.)com und ermittelt gegen unbekannte Betreiber",
+          "en": "BaFin warns about wertixmarkets(.)com and investigates unknown operators"
+        },
+        "sl": "wertixmarkets-com-bafin-warnt-vor-website-und-ermittelt-gegen-unbekannte-betreib",
+        "s": {
+          "de": "Die BaFin warnt vor Angeboten auf der Website wertixmarkets(.)com. Nach ihren Erkenntnissen bieten die Betreiber dort ohne Erlaubnis Finanzdienstleistungen an. Die Website hat kein rechtsgültiges Impressum, sodass Anlegerinnen und Anleger nicht erkennen können, mit wem sie eine Geschäftsbeziehung eingehen. Die unbekannten Betreiber werden nicht von der BaFin beaufsichtigt, laut Titel der Meldung ermittelt die Behörde gegen sie.\n\nDie BaFin stützt die Information auf § 37 Abs. 4 KWG. Sie weist darauf hin, dass Bankgeschäfte, Finanzdienstleistungen und Kryptowerte-Dienstleistungen in Deutschland nur mit ihrer Erlaubnis angeboten werden dürfen. Ob ein Unternehmen zugelassen ist, lässt sich in der Unternehmensdatenbank der BaFin prüfen.",
+          "en": "BaFin is warning about offers on the website wertixmarkets(.)com. According to its findings, the operators are offering financial services there without authorisation. The website lacks a legally valid legal notice (Impressum), so investors cannot tell whom they are entering into a business relationship with. The unknown operators are not supervised by BaFin, and according to the headline, the authority is investigating them.\n\nBaFin bases this information on section 37 (4) of the German Banking Act (KWG). It points out that banking business, financial services and crypto-asset services may only be offered in Germany with its authorisation. BaFin's company database shows whether a particular company is authorised."
+        },
+        "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Verbrauchermitteilung/unerlaubte/2026/meldung_2026_11_30_wertixmarkets_com.html",
+        "imp": "low"
+      },
       {
         "d": "27.11.2026",
         "t": {
@@ -6901,7 +6958,7 @@
           "de": "Ermäßigung der Gesamtkosten bei vorzeitiger Rückzahlung eines Verbraucherkredits (C-239/25)",
           "en": "CJEU: Cost reduction on early repayment of consumer credit (C-239/25, Fincontinuo)"
         },
-        "sl": "eugh-c-239-25-fincontinuo-spa-gegen-svethia-srls-en-tant-que-successeur-a-titre",
+        "sl": "eugh-c-239-25-fincontinuo-spa-gegen-svethia-srls-und-ibl-banca-spa-gegen-qj",
         "s": {
           "de": "Die Rechtssache C-239/25 vor dem EuGH geht auf ein Vorabentscheidungsersuchen des Giudice di pace di Palermo zurück. Sie betrifft das Recht des Verbrauchers, dass bei vorzeitiger Rückzahlung eines Kredits die Gesamtkosten ermäßigt werden (Art. 3 Buchst. g und Art. 16 der Richtlinie 2008/48/EG). Laut den Schlagworten geht es um die Beschränkung auf laufzeitabhängige Kosten, die vorvertragliche Informationspflicht des Kreditgebers sowie vertragliche Kosten im Zusammenhang mit Drittleistungen und staatlichen Abgaben. Genannt werden zudem Art. 14 und 25 der Richtlinie 2014/17/EU.\n\nDas Thema ist vor allem für Verbraucherkreditgeber relevant, insbesondere für die Berechnung der Kostenermäßigung bei vorzeitiger Rückzahlung. Wie der EuGH die Fragen beantwortet, lässt sich dem vorliegenden Text nicht entnehmen.",
           "en": "CJEU Case C-239/25 stems from a request for a preliminary ruling from the Giudice di pace di Palermo (Italy). It concerns the consumer's right to a reduction in the total cost of credit upon early repayment (Art. 3(g) and Art. 16 of Directive 2008/48/EC). According to the keywords, it covers the limitation to costs that depend on the duration of the credit, the creditor's pre-contractual information duty, and contractual costs linked to third-party services and government levies. Art. 14 and 25 of Directive 2014/17/EU are also cited.\n\nThe subject is mainly relevant to consumer credit providers, particularly for calculating the cost reduction upon early repayment. The available text does not show how the CJEU answers the questions."
