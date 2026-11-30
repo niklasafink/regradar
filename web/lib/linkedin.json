@@ -328,23 +328,26 @@
     "2026-11-30"
    ],
    "keys": [
+    "nbg-sr-951-11-neue-fassung-gilt-ab-1-1-2027",
     "risk-weight-for-the-inter-american-investment-corporation",
     "various-technical-amendments",
     "wertixmarkets-com-bafin-warnt-vor-website-und-ermittelt-gegen-unbekannte-betreib"
    ],
-   "hook": "Formel gegen Text: Basel will einen IMM-Widerspruch bei kurzen Netting-Sets beheben.",
-   "folge": "Liegt die längste Laufzeit eines Netting-Sets unter einem Jahr, soll ein Multiplikator die Effective EPE korrigieren. IMM-Banken sollten ihre Berechnung damit abgleichen; Stellungnahmen sind bis 14.01.2027 möglich.",
-   "cover": "Basler Ausschuss: IMM-Formel soll korrigiert werden",
+   "hook": "Schweizer Nationalbankgesetz in neuer Fassung: Was sich ändert, zeigt erst der Textvergleich.",
+   "folge": "Die neue konsolidierte Fassung des NBG (SR 951.11) gilt ab 01.01.2027. Betroffene Institute sollten ihre internen Vorgaben bis dahin mit dem Originaltext abgleichen.",
+   "cover": "Fedlex: Nationalbankgesetz in neuer Fassung",
    "zeilen": [
-    "Basler Ausschuss: 0 % Risikogewicht für Forderungen an IDB Invest kann erlaubt werden",
-    "BaFin: Warnung vor wertixmarkets(.)com wegen Finanzdienstleistungen ohne Erlaubnis"
+    "BCBS: Konsultation zu technischen Änderungen bei IMM und LCR läuft bis 14.01.2027",
+    "BCBS: Aufsicht darf für Forderungen an IDB Invest 0 % Risikogewicht zulassen",
+    "BaFin: Warnung vor Finanzdienstleistungen ohne Erlaubnis auf wertixmarkets(.)com"
    ],
-   "frage": "Wie berechnen Sie heute im IMM die Effective EPE für Netting-Sets mit Laufzeiten unter einem Jahr?",
-   "top": "various-technical-amendments",
+   "frage": "Wie gleichen Sie bei neuen Gesetzesfassungen Ihre internen Vorgaben mit den Änderungen ab?",
+   "top": "nbg-sr-951-11-neue-fassung-gilt-ab-1-1-2027",
    "kern": {
-    "various-technical-amendments": "Bis 14.01.2027 läuft die Konsultation zur IMM-Korrektur bei Netting-Sets unter einem Jahr und zum angepassten IADI-Verweis in der LCR.",
-    "risk-weight-for-the-inter-american-investment-corporation": "Aufsichtsbehörden dürfen Banken gestatten, auf Forderungen gegenüber IDB Invest ein Risikogewicht von 0 % anzuwenden.",
-    "wertixmarkets-com-bafin-warnt-vor-website-und-ermittelt-gegen-unbekannte-betreib": "Laut BaFin bieten unbekannte Betreiber auf der Website wertixmarkets(.)com ohne Erlaubnis Finanzdienstleistungen an."
+    "various-technical-amendments": "Der BCBS konsultiert bis 14.01.2027 Änderungen zur Effective EPE bei Netting-Sets unter einem Jahr und zu einem LCR-Verweis zur Einlagensicherung.",
+    "risk-weight-for-the-inter-american-investment-corporation": "Laut BCBS dürfen Aufsichtsbehörden Banken gestatten, auf Forderungen gegenüber IDB Invest ein Risikogewicht von 0 % anzuwenden.",
+    "nbg-sr-951-11-neue-fassung-gilt-ab-1-1-2027": "Ab 01.01.2027 gilt eine neue konsolidierte Fassung des Schweizer Nationalbankgesetzes; die geänderten Bestimmungen zeigt der Vergleich im Original.",
+    "wertixmarkets-com-bafin-warnt-vor-website-und-ermittelt-gegen-unbekannte-betreib": "Nach Erkenntnissen der BaFin bieten unbekannte Betreiber auf wertixmarkets(.)com ohne Erlaubnis Finanzdienstleistungen an."
    },
    "doppelt": [],
    "fmt": 5,
