@@ -19,7 +19,7 @@ export function boardData(p: Provider, all: FrameworkView[], activeSub?: string)
       href: f.ents.includes(p.id) ? `/r/${p.slug}/f/${f.id}` : frameworkPath(f),
       count: f.u.length,
       ...(f.u[0]?.src ? { src: f.u[0].src } : {}),
-      kids: childrenOf(f.id).filter((k) => ids.has(k.id)).map((k) => ({ id: k.id, n: k.n, ...(k.sn ? { sn: k.sn } : {}) })),
+      kids: childrenOf(f.id).filter((k) => ids.has(k.id)).map((k) => ({ id: k.id, jur: k.jur, n: k.n, ...(k.sn ? { sn: k.sn } : {}) })),
     })),
   }));
   return {

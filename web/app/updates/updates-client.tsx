@@ -61,13 +61,12 @@ export function AllUpdates({ fws, rows, praxis }: UpdatesData) {
     () => rows.map(({ f, ...r }) => ({ ...r, fw: fws[f] })),
     [fws, rows],
   );
-  const { lang } = useStore();
+  const { lang, jur: jurSel, setJur: setJurSel } = useStore();
   const [sel, setSel] = useState<string | null>(null);
   // Institutsart unter „Weitere Institute“ (?type=weitere-institute&art=leasing).
   const [sub, setSub] = useState<Subtype | null>(null);
   const [art, setArt] = useState<Art>("updates");
   const [future, setFuture] = useState(false);
-  const [jurSel, setJurSel] = useState<string[]>([]);
   const [view, setView] = useState<View>("liste");
 
   /* Vorauswahl der Zielgruppe über ?type=, z. B. vom Board aus verlinkt. */

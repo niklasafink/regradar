@@ -31,7 +31,7 @@ export interface Framework {
       (FINMA, Bundesrecht; nur sichtbar, wenn im Onboarding „Schweiz"
       gewählt ist); "INT" = internationale
       Standardsetzer (BIS/Basler Ausschuss), sichtbar für alle. */
-  id: string; topic: string; ents: string[]; jur: "EU" | "DE" | "EU+DE" | "LU" | "CH" | "AT" | "INT";
+  id: string; topic: string; ents: string[]; jur: "EU" | "DE" | "LU" | "CH" | "AT" | "INT";
   n: Txt; ref: string;
   /** Umgangssprachliche Bezeichnungen und Abkürzungen (nur für die Suche). */
   alias?: string;

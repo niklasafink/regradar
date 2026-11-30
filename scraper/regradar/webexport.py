@@ -14,6 +14,7 @@ from typing import List, Optional, Tuple
 from urllib.parse import urlparse
 
 from .adapters.ch import fedlex_display
+from .splitjur import BASE, route_updates
 
 WEB_LIVE_PATH = os.path.join(
     os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))),
@@ -1164,6 +1165,8 @@ def _curated_entries() -> dict:
     out = {}
     parts = re.split(r'^\s*\{ ?id:"([a-z0-9_]+)", ?jur', txt, flags=re.M)
     for fw_id, block in zip(parts[1::2], parts[2::2]):
+        # Zugeordnet wird aufs Dach (splitjur); der Dublettenabgleich braucht beide Teile.
+        fw_id = "zag" if fw_id == "psd2" else BASE.get(fw_id, fw_id)
         for entry in re.split(r'(?=\bd:"\d\d\.\d\d\.\d{4}")', block)[1:]:
             ti = re.search(r'\bti:\{ ?de:"((?:[^"\\]|\\.)*)"', entry)
             if not ti:
@@ -1909,7 +1912,7 @@ def export_web(conn: sqlite3.Connection, path: Optional[str] = None) -> dict:
     matched -= content_duplicates(conn, updates, _curated_entries(), fresh_urls)
 
     from .db import utcnow
-    payload = {"generated_at": utcnow(), "updates": updates, "praxis": praxis}
+    payload = {"generated_at": utcnow(), "updates": route_updates(updates), "praxis": praxis}
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=2)

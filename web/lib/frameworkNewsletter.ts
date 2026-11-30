@@ -43,6 +43,9 @@ import { listSubscribers, redis, setLastFwNotified, type Subscriber } from "./su
 import { JURISDICTION_LABEL, SOURCES, type Source } from "./sources";
 
 const SEEN_KEY = "newsletter:fwseen";
+/** Aus Bestehendem entstanden (EU-Dach/Deutschland, 30.11.2026): nicht neu. */
+const SPLIT_OFF = new Set(["psd2", "desonstige", ...("nis2 sanctions dgsd complaints hinschg ecspr zkg dltpilot crs dsgvo "
+  + "lksg consumer krzwmg fitproper mcd pfandbg").split(" ").map((id) => `${id}de`)].map((id) => `fw:${id}`));
 // Zeitpunkt des letzten echten Versands an Abonnenten. Der lokale Stundenlauf
 // (scraper/clear_newsletter_pending.py) fragt ihn ab und leert danach
 // NEWSLETTER_PENDING.md im Repo.
@@ -85,7 +88,7 @@ async function loadSeen(persist: boolean, nowIso: string): Promise<{
   ];
   for (const key of keys) {
     if (seen[key]) continue;
-    const ts = first ? EPOCH : nowIso;
+    const ts = first || SPLIT_OFF.has(key) ? EPOCH : nowIso;
     seen[key] = ts;
     toPersist[key] = ts;
   }
@@ -100,7 +103,7 @@ const esc = (s: string): string =>
   s.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;");
 
 const JUR_LABEL: Record<Framework["jur"], string> = {
-  EU: "EU", DE: "Deutschland", "EU+DE": "EU + Deutschland", LU: "Luxemburg", CH: "Schweiz", AT: "Österreich",
+  EU: "EU", DE: "Deutschland", LU: "Luxemburg", CH: "Schweiz", AT: "Österreich",
   INT: "International",
 };
 

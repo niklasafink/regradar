@@ -222,35 +222,45 @@ export const FRAMEWORKS: Framework[] = [
           en:"Specifies the quantitative and qualitative criteria the ESAs use to designate ICT third-party providers as critical: systemic importance, number and significance of financial entities served, substitutability. Basis for the first designation round in November 2025."}}
     ]},
 
-  { id:"nis2", jur:"EU+DE",
-    about:{de:"Cybersicherheitsanforderungen für wesentliche und wichtige Einrichtungen, in Deutschland umgesetzt über das BSI-Gesetz. Finanzunternehmen im Anwendungsbereich von DORA sind von den BSIG-Pflichten zu Risikomanagement und Meldungen ausgenommen (DORA als lex specialis); relevant bleibt NIS-2 für Leasing-, Factoring- und sonstige Finanzdienstleister, die die Größenschwellen erreichen und noch nicht unter DORA fallen. Für KWG-Institute außerhalb von Art. 2 DORA gilt DORA ab dem 01.01.2027 entsprechend (§ 1a Abs. 2a KWG); danach sind sie nach § 28 Abs. 6 BSIG von den Pflichten der §§ 30, 31, 32, 35, 36, 38 und 39 BSIG ausgenommen, die Registrierung beim BSI (§ 33 BSIG) bleibt.",en:"Cybersecurity requirements for essential and important entities, implemented in Germany through the BSI Act. Financial entities within the scope of DORA are exempt from the BSIG duties on risk management and reporting (DORA as lex specialis); NIS 2 remains relevant for leasing, factoring and other financial service providers that meet the size thresholds and are not yet covered by DORA. DORA applies mutatis mutandis to KWG institutions outside Art. 2 DORA from 1 Jan 2027 (section 1a(2a) KWG); they are then exempt under section 28(6) BSIG from the duties of sections 30, 31, 32, 35, 36, 38 and 39 BSIG, while registration with the BSI (section 33 BSIG) remains."}, topic:"ICT", ents:["OTH"],
-    n:{de:"NIS-2 / BSIG: Cybersicherheit",en:"NIS 2 / BSIG: cybersecurity"},
-    alias:"NIS2, NIS-2-Umsetzungsgesetz, BSI-Gesetz, Cybersecurity, Cybersicherheit, KRITIS",
-    ref:"RL (EU) 2022/2555, BSIG", cond:{k:"cross",any:["kritis"]},
+  { id:"nis2", jur:"EU",
+    about:{de:"EU-Rahmen für die Cybersicherheit wesentlicher und wichtiger Einrichtungen: Risikomanagement-, Melde- und Sanktionsvorgaben. Für den Finanzsektor geht DORA als lex specialis vor. Die nationale Umsetzung steht darunter je Rechtsraum.",en:"EU framework for the cybersecurity of essential and important entities: risk management, reporting and sanction requirements. For the financial sector DORA prevails as lex specialis. National transposition is listed below by jurisdiction."}, topic:"ICT", ents:["OTH"],
+    n:{de:"NIS-2-Richtlinie: Cybersicherheit",en:"NIS 2 Directive: cybersecurity"},
+    alias:"NIS2, NIS-2-Richtlinie, Cybersecurity, Cybersicherheit",
+    ref:"RL (EU) 2022/2555", cond:{k:"cross",any:["kritis"]},
     refUrl:"https://eur-lex.europa.eu/eli/dir/2022/2555/oj/eng",
     condL:{de:"nur bei Einstufung als kritische Infrastruktur",en:"only if classified as critical infrastructure"},
     /* Chronologie inkl. früherer Fassungen gegen EUR-Lex/Cellar, bafin.de, recht.bund.de bzw. eba.europa.eu geprüft (Stand 03.09.2026). */
+    u:[
+      {refnum:"RL (EU) 2022/2555", eff:"16.01.2023", d:"27.12.2022", t:{de:"Richtlinie",en:"Directive"}, src:"eur-lex.europa.eu",
+       url:"https://eur-lex.europa.eu/eli/dir/2022/2555/oj/deu",
+       ti:{de:"NIS-2-Richtlinie im Amtsblatt veröffentlicht",en:"NIS 2 Directive published in the Official Journal"},
+       s:{de:"Die Richtlinie (EU) 2022/2555 ersetzt die NIS-1-Richtlinie, erweitert den Kreis der regulierten Sektoren und Einrichtungen erheblich und harmonisiert Risikomanagement-, Melde- und Sanktionsvorgaben. Umsetzungsfrist 17.10.2024; für den Finanzsektor geht DORA als lex specialis vor.",
+          en:"Directive (EU) 2022/2555 replaces the NIS 1 Directive, considerably widens the range of regulated sectors and entities and harmonises risk management, reporting and sanction requirements. Transposition deadline 17 October 2024; for the financial sector DORA prevails as lex specialis."}},
+      {refnum:"RL (EU) 2016/1148", eff:"08.08.2016", d:"19.07.2016", t:{de:"Richtlinie",en:"Directive"}, src:"eur-lex.europa.eu",
+       url:"https://eur-lex.europa.eu/eli/dir/2016/1148/oj/deu",
+       ti:{de:"NIS-1-Richtlinie: erste EU-weite Cybersicherheitsvorgaben",en:"NIS 1 Directive: first EU-wide cybersecurity requirements"},
+       s:{de:"Die Richtlinie (EU) 2016/1148 verpflichtet Betreiber wesentlicher Dienste, darunter Banken und Finanzmarktinfrastrukturen, zu Sicherheitsmaßnahmen und Meldung erheblicher Sicherheitsvorfälle. Abgelöst durch NIS 2.",
+          en:"Directive (EU) 2016/1148 obliges operators of essential services, including banks and financial market infrastructures, to take security measures and report significant incidents. Replaced by NIS 2."}}
+    ]},
+
+  { id:"nis2de", jur:"DE", parent:"nis2", sn:{de:"Deutschland: BSIG",en:"Germany: BSI Act"},
+    about:{de:"Cybersicherheitsanforderungen für wesentliche und wichtige Einrichtungen, in Deutschland umgesetzt über das BSI-Gesetz. Finanzunternehmen im Anwendungsbereich von DORA sind von den BSIG-Pflichten zu Risikomanagement und Meldungen ausgenommen (DORA als lex specialis); relevant bleibt NIS-2 für Leasing-, Factoring- und sonstige Finanzdienstleister, die die Größenschwellen erreichen und noch nicht unter DORA fallen. Für KWG-Institute außerhalb von Art. 2 DORA gilt DORA ab dem 01.01.2027 entsprechend (§ 1a Abs. 2a KWG); danach sind sie nach § 28 Abs. 6 BSIG von den Pflichten der §§ 30, 31, 32, 35, 36, 38 und 39 BSIG ausgenommen, die Registrierung beim BSI (§ 33 BSIG) bleibt.",en:"Cybersecurity requirements for essential and important entities, implemented in Germany through the BSI Act. Financial entities within the scope of DORA are exempt from the BSIG duties on risk management and reporting (DORA as lex specialis); NIS 2 remains relevant for leasing, factoring and other financial service providers that meet the size thresholds and are not yet covered by DORA. DORA applies mutatis mutandis to KWG institutions outside Art. 2 DORA from 1 Jan 2027 (section 1a(2a) KWG); they are then exempt under section 28(6) BSIG from the duties of sections 30, 31, 32, 35, 36, 38 and 39 BSIG, while registration with the BSI (section 33 BSIG) remains."}, topic:"ICT", ents:["OTH"],
+    n:{de:"BSI-Gesetz (BSIG): Cybersicherheit",en:"BSI Act: cybersecurity"},
+    alias:"BSIG, BSI-Gesetz, NIS-2-Umsetzungsgesetz, KRITIS, Cybersicherheit",
+    ref:"BSIG", cond:{k:"cross",any:["kritis"]},
+    refUrl:"https://www.gesetze-im-internet.de/bsig_2025/",
+    condL:{de:"nur bei Einstufung als kritische Infrastruktur",en:"only if classified as critical infrastructure"},
     u:[
       {eff:"06.12.2025", d:"05.12.2025", t:{de:"Gesetz",en:"Act"}, src:"gesetze-im-internet.de",
        url:"https://www.gesetze-im-internet.de/bsig_2025/",
        ti:{de:"NIS-2-Umsetzungsgesetz verkündet: neues BSI-Gesetz gilt ab 06.12.2025",en:"NIS 2 implementation act promulgated: new BSI Act applies from 6 December 2025"},
        s:{de:"Das Gesetz zur Umsetzung der NIS-2-Richtlinie (Bundestag 13.11.2025, Bundesrat 21.11.2025) fasst das BSI-Gesetz neu und weitet den Anwendungsbereich auf besonders wichtige und wichtige Einrichtungen aus. Finanzunternehmen unter DORA sind von den BSIG-Pflichten zu Risikomanagement und Meldungen ausgenommen. Ohne Übergangsfrist in Kraft seit 06.12.2025.",
           en:"The act implementing the NIS 2 Directive (Bundestag 13 November 2025, Bundesrat 21 November 2025) recasts the BSI Act and extends its scope to essential and important entities. Financial entities under DORA are exempt from the BSIG duties on risk management and reporting. In force without transition period since 6 December 2025."}},
-      {refnum:"RL (EU) 2022/2555", eff:"16.01.2023", d:"27.12.2022", t:{de:"Richtlinie",en:"Directive"}, src:"eur-lex.europa.eu",
-       url:"https://eur-lex.europa.eu/eli/dir/2022/2555/oj/deu",
-       ti:{de:"NIS-2-Richtlinie im Amtsblatt veröffentlicht",en:"NIS 2 Directive published in the Official Journal"},
-       s:{de:"Die Richtlinie (EU) 2022/2555 ersetzt die NIS-1-Richtlinie, erweitert den Kreis der regulierten Sektoren und Einrichtungen erheblich und harmonisiert Risikomanagement-, Melde- und Sanktionsvorgaben. Umsetzungsfrist 17.10.2024; für den Finanzsektor geht DORA als lex specialis vor.",
-          en:"Directive (EU) 2022/2555 replaces the NIS 1 Directive, considerably widens the range of regulated sectors and entities and harmonises risk management, reporting and sanction requirements. Transposition deadline 17 October 2024; for the financial sector DORA prevails as lex specialis."}},
       {refnum:"BGBl. 2021 I S. 1122", eff:"28.05.2021", d:"27.05.2021", t:{de:"Gesetz",en:"Act"}, src:"gesetze-im-internet.de",
        url:"https://www.gesetze-im-internet.de/bsig_2025/",
        ti:{de:"IT-Sicherheitsgesetz 2.0 verkündet",en:"IT Security Act 2.0 promulgated"},
        s:{de:"Das Zweite Gesetz zur Erhöhung der Sicherheit informationstechnischer Systeme vom 18.05.2021 erweitert das BSIG um Unternehmen im besonderen öffentlichen Interesse, Pflichten zur Angriffserkennung und ein Untersagungsrecht für kritische Komponenten. In Kraft seit 28.05.2021.",
           en:"The Second Act to Increase the Security of Information Technology Systems of 18 May 2021 extends the BSIG to companies of particular public interest, adds attack detection duties and a right to prohibit critical components. In force since 28 May 2021."}},
-      {refnum:"RL (EU) 2016/1148", eff:"08.08.2016", d:"19.07.2016", t:{de:"Richtlinie",en:"Directive"}, src:"eur-lex.europa.eu",
-       url:"https://eur-lex.europa.eu/eli/dir/2016/1148/oj/deu",
-       ti:{de:"NIS-1-Richtlinie: erste EU-weite Cybersicherheitsvorgaben",en:"NIS 1 Directive: first EU-wide cybersecurity requirements"},
-       s:{de:"Die Richtlinie (EU) 2016/1148 verpflichtet Betreiber wesentlicher Dienste, darunter Banken und Finanzmarktinfrastrukturen, zu Sicherheitsmaßnahmen und Meldung erheblicher Sicherheitsvorfälle. Abgelöst durch NIS 2.",
-          en:"Directive (EU) 2016/1148 obliges operators of essential services, including banks and financial market infrastructures, to take security measures and report significant incidents. Replaced by NIS 2."}},
       {refnum:"BGBl. 2015 I S. 1324", eff:"25.07.2015", d:"24.07.2015", t:{de:"Gesetz",en:"Act"}, src:"gesetze-im-internet.de",
        url:"https://www.gesetze-im-internet.de/bsig_2025/",
        ti:{de:"IT-Sicherheitsgesetz: KRITIS-Pflichten im BSI-Gesetz",en:"IT Security Act: critical infrastructure duties in the BSI Act"},
@@ -487,7 +497,7 @@ export const FRAMEWORKS: Framework[] = [
           en:"Addressed to supervisors: sets out when weaknesses in an institution's AML/CFT framework are material, what information authorities report to the EBA on them and on measures taken, and how the EBA analyses and disseminates these data. Institutions face no direct reporting obligations, but identified material weaknesses become visible to authorities across the EU."}}
     ]},
 
-  { id:"gwg", jur:"DE",
+  { id:"gwg", jur:"DE", parent:"amla", sn:{de:"Deutschland: GwG",en:"Germany: GwG"},
     about:{de:"Das deutsche Geldwäschegesetz mit Sorgfalts-, Melde- und Aufzeichnungspflichten, das derzeit an das EU-Regelwerk angepasst wird.",en:"The German Money Laundering Act with due diligence, reporting and record-keeping duties, currently being aligned with the EU rulebook."}, topic:"AML", ents:["CI","AM","IF","PI","INS","OTH"],
     n:{de:"Geldwäschegesetz (GwG)",en:"German Money Laundering Act (GwG)"},
     alias:"AML, KYC, Know Your Customer, Geldwäscheprävention, Terrorismusfinanzierung, wirtschaftlich Berechtigter, Transparenzregister, FIU, Verdachtsmeldung",
@@ -573,12 +583,12 @@ export const FRAMEWORKS: Framework[] = [
           en:"The Act on the Detection of Proceeds from Serious Crimes implements the first EU AML Directive 91/308/EEC and introduces identification, record-keeping and suspicious-transaction reporting duties for credit and financial institutions. In force since 29 November 1993."}}
     ]},
 
-  { id:"sanctions", jur:"EU+DE",
-    about:{de:"Finanzsanktionen und Embargos: unmittelbar geltende EU-Sanktionsverordnungen, Bereitstellungs- und Verfügungsverbote, Meldepflichten gegenüber der Bundesbank, Außenwirtschaftsrecht und die Sanktionsdurchsetzung durch die Zentralstelle für Sanktionsdurchsetzung.",en:"Financial sanctions and embargoes: directly applicable EU sanctions regulations, asset-freeze and no-funds-available prohibitions, reporting duties towards the Bundesbank, foreign trade law and enforcement by the Central Office for Sanctions Enforcement."}, topic:"AML", ents:["CI","AM","IF","PI","INS","OTH"],
-    n:{de:"Finanzsanktionen & Embargos",en:"Financial sanctions & embargoes"},
-    alias:"Sanktionen, Embargo, Russland-Sanktionen, Sanktionslisten, Außenwirtschaftsgesetz, AWG, AWV, OFAC, Zentralstelle für Sanktionsdurchsetzung",
-    ref:"EU-Sanktions-VOen, AWG, AWV, SanktDG", cond:null,
-    refUrl:"https://www.bundesbank.de/de/service/finanzsanktionen",
+  { id:"sanctions", jur:"EU",
+    about:{de:"Unmittelbar geltende EU-Sanktionsverordnungen und Embargos: Bereitstellungs- und Verfügungsverbote, Transaktionsverbote und Listungen sowie die EU-Mindeststandards für Straftatbestände bei Verstößen.",en:"Directly applicable EU sanctions regulations and embargoes: asset freezes, transaction bans and listings, plus EU minimum standards for criminal offences."}, topic:"AML", ents:["CI","AM","IF","PI","INS","OTH"],
+    n:{de:"EU-Finanzsanktionen & Embargos",en:"EU financial sanctions & embargoes"},
+    alias:"Sanktionen, Embargo, Russland-Sanktionen, Sanktionslisten, OFAC",
+    ref:"EU-Sanktions-VOen, RL (EU) 2024/1226", cond:null,
+    refUrl:"https://eur-lex.europa.eu/eli/dir/2024/1226/oj/deu",
     /* Chronologie inkl. früherer Fassungen gegen EUR-Lex/Cellar, bafin.de, recht.bund.de bzw. eba.europa.eu geprüft (Stand 03.09.2026). */
     u:[
       {refnum:"VO (EU) 2026/1848", d:"23.07.2026", t:{de:"Verordnung",en:"Regulation"}, src:"eur-lex.europa.eu",
@@ -591,11 +601,6 @@ export const FRAMEWORKS: Framework[] = [
        ti:{de:"20. Russland-Sanktionspaket: 20 weitere Banken gesperrt, Krypto-Verbot für Russland",en:"20th Russia sanctions package: 20 more banks banned, crypto ban for Russia"},
        s:{de:"Ab 14.05.2026 gilt ein Transaktionsverbot für 20 weitere russische Banken und mehrere Drittland-Institute; ab 24.05.2026 sind Geschäfte mit in Russland ansässigen Kryptodienstleistern sowie mit RUBx und dem digitalen Rubel verboten. Erfasst sind auch Anbieter von Netting- und Verrechnungsdiensten zur Umgehung. Institute müssen Zahlungsfilter und Krypto-Gegenparteien prüfen.",
           en:"From 14 May 2026 a transaction ban applies to 20 further Russian banks and several third-country institutions; from 24 May 2026 dealings with Russia-based crypto-asset service providers and with RUBx and the digital rouble are banned. Providers of netting and clearing services used for circumvention are also covered. Institutions must review payment filters and crypto counterparties."}},
-      {refnum:"BGBl. 2026 I Nr. 27", d:"05.02.2026", t:{de:"Gesetz",en:"Act"}, src:"recht.bund.de",
-       url:"https://www.recht.bund.de/bgbl/1/2026/27/VO.html",
-       ti:{de:"Sanktionsverstöße werden Straftat: EU-Richtlinie im Außenwirtschaftsgesetz umgesetzt",en:"Sanctions violations become criminal offences: EU directive transposed into the Foreign Trade Act"},
-       s:{de:"Das Gesetz setzt die Richtlinie (EU) 2024/1226 um: Viele vorsätzliche Verstöße gegen Finanzsanktionen sind künftig strafbar, die Geldbußen für Unternehmen steigen. Institute sollten Sanktionskontrollen, Eskalationswege und Schulungen überprüfen.",
-          en:"The act transposes Directive (EU) 2024/1226: many intentional breaches of financial sanctions become criminal offences and corporate fines increase. Institutions should review sanctions controls, escalation paths and training."}},
       {refnum:"VO (EU) 2025/2033", d:"23.10.2025", t:{de:"Verordnung",en:"Regulation"}, src:"eur-lex.europa.eu",
        url:"https://eur-lex.europa.eu/eli/reg/2025/2033/oj/deu",
        ti:{de:"19. Russland-Sanktionspaket: Transaktionsverbote für weitere Banken und Krypto-Verbote",en:"19th Russia sanctions package: transaction bans on further banks and crypto bans"},
@@ -620,7 +625,21 @@ export const FRAMEWORKS: Framework[] = [
        url:"https://eur-lex.europa.eu/eli/dir/2024/1226/oj/deu",
        ti:{de:"EU-Mindeststandards für Straftatbestände bei Sanktionsverstößen",en:"EU minimum rules on criminal offences for sanctions violations"},
        s:{de:"Die Richtlinie verpflichtet die Mitgliedstaaten, Verstöße gegen EU-Sanktionen unter Strafe zu stellen und Unternehmen zu sanktionieren. Umsetzungsfrist war der 20.05.2025.",
-          en:"The directive requires Member States to criminalise violations of EU sanctions and to penalise companies. The transposition deadline was 20 May 2025."}},
+          en:"The directive requires Member States to criminalise violations of EU sanctions and to penalise companies. The transposition deadline was 20 May 2025."}}
+    ]},
+
+  { id:"sanctionsde", jur:"DE", parent:"sanctions", sn:{de:"Deutschland: Sanktionsrecht",en:"Germany: sanctions law"},
+    about:{de:"Deutsches Sanktionsrecht: Meldepflichten gegenüber der Bundesbank, Außenwirtschaftsrecht und die Sanktionsdurchsetzung durch die Zentralstelle für Sanktionsdurchsetzung.",en:"German sanctions law: reporting duties to the Bundesbank, foreign trade law and enforcement by the Central Office for Sanctions Enforcement."}, topic:"AML", ents:["CI","AM","IF","PI","INS","OTH"],
+    n:{de:"Sanktionsrecht Deutschland: Außenwirtschaftsrecht und Sanktionsdurchsetzung",en:"German sanctions law: foreign trade law and enforcement"},
+    alias:"Außenwirtschaftsgesetz, AWG, AWV, SanktDG, Zentralstelle für Sanktionsdurchsetzung",
+    ref:"AWG, AWV, SanktDG", cond:null,
+    refUrl:"https://www.bundesbank.de/de/service/finanzsanktionen",
+    u:[
+      {refnum:"BGBl. 2026 I Nr. 27", d:"05.02.2026", t:{de:"Gesetz",en:"Act"}, src:"recht.bund.de",
+       url:"https://www.recht.bund.de/bgbl/1/2026/27/VO.html",
+       ti:{de:"Sanktionsverstöße werden Straftat: EU-Richtlinie im Außenwirtschaftsgesetz umgesetzt",en:"Sanctions violations become criminal offences: EU directive transposed into the Foreign Trade Act"},
+       s:{de:"Das Gesetz setzt die Richtlinie (EU) 2024/1226 um: Viele vorsätzliche Verstöße gegen Finanzsanktionen sind künftig strafbar, die Geldbußen für Unternehmen steigen. Institute sollten Sanktionskontrollen, Eskalationswege und Schulungen überprüfen.",
+          en:"The act transposes Directive (EU) 2024/1226: many intentional breaches of financial sanctions become criminal offences and corporate fines increase. Institutions should review sanctions controls, escalation paths and training."}},
       {refnum:"BGBl. 2022 I S. 2606", eff:"28.12.2022", d:"27.12.2022", t:{de:"Gesetz",en:"Act"}, src:"gesetze-im-internet.de",
        url:"https://www.gesetze-im-internet.de/sanktdg/",
        ti:{de:"Sanktionsdurchsetzungsgesetz II: Zentralstelle für Sanktionsdurchsetzung und Meldepflichten",en:"Sanctions Enforcement Act II: Central Office for Sanctions Enforcement and reporting duties"},
@@ -2314,11 +2333,11 @@ export const FRAMEWORKS: Framework[] = [
           en:"Amends Implementing Regulation (EU) 2021/622 as regards the frequency of MREL reporting to the resolution authority and the information to be reported. Affected institutions and resolution entities must adjust their reporting calendar and content from entry into force on 31 March 2026 or from the reference dates set in the regulation."}}
     ]},
 
-  { id:"dgsd", jur:"EU+DE",
-    about:{de:"Einlagensicherung: gesetzliche Deckung von 100.000 Euro je Einleger, Beitragspflichten, Einlegerinformation, Auszahlungsfristen und die Reform des Krisenmanagement- und Einlagensicherungsrahmens (CMDI).",en:"Deposit guarantee: statutory coverage of 100,000 euros per depositor, contribution duties, depositor information, payout deadlines and the reform of the crisis management and deposit insurance framework (CMDI)."}, topic:"PRU", ents:["CI"],
-    n:{de:"Einlagensicherung (DGSD / EinSiG)",en:"Deposit guarantee (DGSD / EinSiG)"},
-    alias:"Einlagensicherung, Deposit Guarantee Scheme, EinSiG, CMDI, Entschädigungseinrichtung, EdB",
-    ref:"RL 2014/49/EU, EinSiG", cond:{k:"act",any:["deposits"]},
+  { id:"dgsd", jur:"EU",
+    about:{de:"EU-Rahmen der Einlagensicherung: Deckung von 100.000 Euro je Einleger, Beiträge, Einlegerinformation, Auszahlungsfristen und die Reform des Krisenmanagement- und Einlagensicherungsrahmens (CMDI).",en:"EU deposit guarantee framework: coverage of EUR 100,000 per depositor, contributions, depositor information, payout deadlines and the CMDI reform."}, topic:"PRU", ents:["CI"],
+    n:{de:"Einlagensicherungsrichtlinie (DGSD)",en:"Deposit Guarantee Schemes Directive (DGSD)"},
+    alias:"Einlagensicherung, Deposit Guarantee Scheme, DGSD, CMDI",
+    ref:"RL 2014/49/EU", cond:{k:"act",any:["deposits"]},
     refUrl:"https://eur-lex.europa.eu/eli/dir/2014/49/oj/deu",
     condL:{de:"nur bei Einlagengeschäft",en:"only where deposits are taken"},
     /* Chronologie inkl. früherer Fassungen gegen EUR-Lex/Cellar, bafin.de, recht.bund.de bzw. eba.europa.eu geprüft (Stand 03.09.2026). */
@@ -2328,11 +2347,6 @@ export const FRAMEWORKS: Framework[] = [
        ti:{de:"CMDI-Paket: Änderung der Einlagensicherungsrichtlinie im Amtsblatt veröffentlicht",en:"CMDI package: amendment to the Deposit Guarantee Schemes Directive published in the Official Journal"},
        s:{de:"Teil der Reform des Krisenmanagement- und Einlagensicherungsrahmens (CMDI) zusammen mit den Änderungen der BRRD (RL (EU) 2026/806) und der SRM-Verordnung (VO (EU) 2026/808). Erweitert den Schutzumfang unter anderem auf Einlagen bestimmter öffentlicher Stellen und verzahnt ihn mit der neuen Einlegerhierarchie; die Neuregelungen sind nach einer Übergangsfrist von 24 Monaten anzuwenden.",
           en:"Part of the crisis management and deposit insurance (CMDI) reform together with the amendments to the BRRD (Directive (EU) 2026/806) and the SRM Regulation (Regulation (EU) 2026/808). Extends coverage to, among others, deposits of certain public authorities and links it with the new depositor hierarchy; the new rules apply after a 24-month transition period."}},
-      {refnum:"BGBl. 2015 I S. 786", eff:"03.07.2015", d:"28.05.2015", t:{de:"Gesetz",en:"Act"}, src:"gesetze-im-internet.de",
-       url:"https://www.gesetze-im-internet.de/einsig/",
-       ti:{de:"Einlagensicherungsgesetz: DGSD in Deutschland umgesetzt",en:"Deposit Guarantee Act: DGSD transposed in Germany"},
-       s:{de:"Das EinSiG löst das Einlagensicherungs- und Anlegerentschädigungsgesetz ab: Deckung von 100.000 Euro je Einleger, risikobasierte Beiträge, Zielausstattung von 0,8 % der gedeckten Einlagen und schrittweise Verkürzung der Auszahlungsfrist auf sieben Arbeitstage. In Kraft seit 03.07.2015.",
-          en:"The EinSiG replaces the Deposit Guarantee and Investor Compensation Act: coverage of EUR 100,000 per depositor, risk-based contributions, a target level of 0.8 % of covered deposits and a gradual reduction of the payout period to seven working days. In force since 3 July 2015."}},
       {refnum:"RL 2014/49/EU", eff:"03.07.2015", d:"12.06.2014", t:{de:"Richtlinie",en:"Directive"}, src:"eur-lex.europa.eu",
        url:"https://eur-lex.europa.eu/eli/dir/2014/49/oj/deu",
        ti:{de:"Neufassung der Einlagensicherungsrichtlinie (DGSD)",en:"Recast Deposit Guarantee Schemes Directive (DGSD)"},
@@ -2343,6 +2357,21 @@ export const FRAMEWORKS: Framework[] = [
        ti:{de:"Erste Einlagensicherungsrichtlinie",en:"First Deposit Guarantee Schemes Directive"},
        s:{de:"Die Richtlinie 94/19/EG verpflichtet alle Mitgliedstaaten erstmals zu einem Einlagensicherungssystem mit einer Mindestdeckung von 20.000 ECU. Nach der Finanzkrise wurde die Deckung 2009 auf 100.000 Euro erhöht; abgelöst durch die Richtlinie 2014/49/EU.",
           en:"Directive 94/19/EC obliges all member states for the first time to operate a deposit guarantee scheme with a minimum coverage of ECU 20,000. After the financial crisis coverage was raised to EUR 100,000 in 2009; replaced by Directive 2014/49/EU."}}
+    ]},
+
+  { id:"dgsdde", jur:"DE", parent:"dgsd", sn:{de:"Deutschland: EinSiG",en:"Germany: EinSiG"},
+    about:{de:"Deutsche Umsetzung der Einlagensicherungsrichtlinie im Einlagensicherungsgesetz.",en:"German transposition of the Deposit Guarantee Schemes Directive in the Deposit Guarantee Act."}, topic:"PRU", ents:["CI"],
+    n:{de:"Einlagensicherungsgesetz (EinSiG)",en:"German Deposit Guarantee Act (EinSiG)"},
+    alias:"EinSiG, Einlagensicherungsgesetz, Entschädigungseinrichtung, EdB",
+    ref:"EinSiG", cond:{k:"act",any:["deposits"]},
+    refUrl:"https://www.gesetze-im-internet.de/einsig/",
+    condL:{de:"nur bei Einlagengeschäft",en:"only where deposits are taken"},
+    u:[
+      {refnum:"BGBl. 2015 I S. 786", eff:"03.07.2015", d:"28.05.2015", t:{de:"Gesetz",en:"Act"}, src:"gesetze-im-internet.de",
+       url:"https://www.gesetze-im-internet.de/einsig/",
+       ti:{de:"Einlagensicherungsgesetz: DGSD in Deutschland umgesetzt",en:"Deposit Guarantee Act: DGSD transposed in Germany"},
+       s:{de:"Das EinSiG löst das Einlagensicherungs- und Anlegerentschädigungsgesetz ab: Deckung von 100.000 Euro je Einleger, risikobasierte Beiträge, Zielausstattung von 0,8 % der gedeckten Einlagen und schrittweise Verkürzung der Auszahlungsfrist auf sieben Arbeitstage. In Kraft seit 03.07.2015.",
+          en:"The EinSiG replaces the Deposit Guarantee and Investor Compensation Act: coverage of EUR 100,000 per depositor, risk-based contributions, a target level of 0.8 % of covered deposits and a gradual reduction of the payout period to seven working days. In force since 3 July 2015."}}
     ]},
 
   /* Chronologie geprüft gegen eba.europa.eu (Stand 03.09.2026). */
@@ -2808,11 +2837,11 @@ export const FRAMEWORKS: Framework[] = [
     ]},
 
   /* Chronologie geprüft gegen eba.europa.eu (Stand 03.09.2026). */
-  { id:"outsourcing", jur:"EU+DE",
+  { id:"outsourcing", jur:"EU", verwandt:["marisk"],
     about:{de:"Anforderungen an Auswahl, Vertragsgestaltung, Steuerung und Registrierung von Auslagerungen einschließlich Weiterverlagerung. Der im September 2026 final veröffentlichte Nachfolger erfasst als Drittparteien-Leitlinie alle Nicht-IKT-Dienstleister und ergänzt DORA.",en:"Requirements for selecting, contracting, managing and registering outsourcing arrangements, including subcontracting. The successor finalised in September 2026 covers all non-ICT third-party providers as a third-party risk guideline and complements DORA."}, topic:"GOV", ents:["CI","AM","IF","PI","INS"],
     n:{de:"EBA-Leitlinien zu Auslagerung und Drittparteienrisiko",en:"EBA guidelines on outsourcing and third-party risk"},
     alias:"Auslagerung, Outsourcing, EBA Outsourcing Guidelines, Third-Party Risk, Third-Party Arrangements, Drittparteienrisiko, Drittdienstleister, Fremdbezug, Third-Party Risk Management Guidelines, Non-ICT Services, Nicht-IKT-Dienstleistungen, EBA/GL/2026/09, EBA/GL/2019/02, EBA/CP/2025/12, AT 9 MaRisk",
-    ref:"EBA/GL/2026/09, EBA/GL/2019/02, AT 9 MaRisk", cond:{k:"cross",any:["outsourcing"]},
+    ref:"EBA/GL/2026/09, EBA/GL/2019/02", cond:{k:"cross",any:["outsourcing"]},
     refUrl:"https://www.eba.europa.eu/activities/single-rulebook/regulatory-activities/internal-governance/guidelines-third-party-risk-management",
     condL:{de:"nur bei wesentlichen Auslagerungen",en:"only where material outsourcing exists"},
     u:[
@@ -2833,29 +2862,19 @@ export const FRAMEWORKS: Framework[] = [
           en:"Replace the CEBS guidelines of 2006 and integrate the 2017 cloud recommendations: criteria for critical or important functions, risk assessment and due diligence before contracting, minimum contract content, outsourcing register, exit strategies and subcontracting. Implemented in Germany through AT 9 MaRisk."}}
     ]},
 
-  { id:"complaints", jur:"EU+DE",
-    about:{de:"Mindestanforderungen an das Beschwerdemanagement: Beschwerdemanagementfunktion, internes Beschwerderegister, Fristen und Information der Beschwerdeführer, Auswertung für die Aufsicht; ESA-Leitlinien des Joint Committee und ihre Umsetzung im BaFin-Rundschreiben 06/2018 sowie in BT 12 MaComp.",en:"Minimum requirements for complaints handling: complaints management function, internal complaints register, deadlines and information to complainants, analysis for supervisors; Joint Committee guidelines and their implementation in BaFin Circular 06/2018 and BT 12 MaComp."}, topic:"GOV", ents:["CI","AM","IF","PI","INS"],
-    n:{de:"Beschwerdemanagement: ESA-Leitlinien & BaFin-Rundschreiben",en:"Complaints handling: ESA guidelines & BaFin circular"},
-    alias:"Beschwerde, Complaints Handling, Beschwerdemanagement-Rundschreiben, BaFin-Rundschreiben 06/2018, Kreditdienstleister, Credit Servicer, EBA/GL/2024/12",
-    ref:"JC 2014/43, JC 2018/35, BaFin-RS 06/2018", cond:null,
-    refUrl:"https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Rundschreiben/2018/rs_18_06_beschwerdemanagement_vbs.html",
+  { id:"complaints", jur:"EU",
+    about:{de:"Leitlinien des Joint Committee der ESAs zur Beschwerdeabwicklung: Beschwerdemanagementfunktion, internes Register, Information der Beschwerdeführer und Auswertung.",en:"Joint Committee guidelines on complaints handling: complaints function, internal register, information to complainants and analysis."}, topic:"GOV", ents:["CI","AM","IF","PI","INS"],
+    n:{de:"Beschwerdemanagement: ESA-Leitlinien",en:"Complaints handling: ESA guidelines"},
+    alias:"Beschwerde, Complaints Handling, JC 2014/43, JC 2018/35",
+    ref:"JC 2014/43, JC 2018/35", cond:null,
+    refUrl:"https://www.esma.europa.eu/document/joint-committee-final-report-guidelines-complaints-handling-securities-esma-and-banking-eba",
     /* Chronologie gegen bafin.de und eba.europa.eu geprüft (Stand 02.09.2026). */
     u:[
-      {refnum:"RS 06/2018 (BA, WA, VA), Fassung 23.01.2020", d:"23.01.2020", t:{de:"Rundschreiben",en:"Circular"}, src:"bafin.de",
-       url:"https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Rundschreiben/2018/rs_18_06_beschwerdemanagement_vbs.html",
-       ti:{de:"BaFin-Rundschreiben zum Beschwerdemanagement an erweiterte ESA-Leitlinien angepasst",en:"BaFin complaints-handling circular aligned with the extended ESA guidelines"},
-       s:{de:"Aktualisierung des gemeinsamen Rundschreibens BA, WA und VA 06/2018, nachdem das Joint Committee der ESAs den Anwendungsbereich der Leitlinien auf Zahlungsauslöse- und Kontoinformationsdienste sowie auf Kreditvermittler und Nichtkreditinstitute nach der Wohnimmobilienkreditrichtlinie ausgedehnt hatte.",
-          en:"Update of joint circular BA, WA and VA 06/2018 after the ESAs' Joint Committee extended the scope of the guidelines to payment initiation and account information service providers as well as credit intermediaries and non-credit institutions under the Mortgage Credit Directive."}},
       {refnum:"JC 2018/35", eff:"01.05.2019", d:"04.10.2018", t:{de:"Leitlinien",en:"Guidelines"}, src:"eba.europa.eu",
        url:"https://www.eba.europa.eu/documents/10180/2381463/cd6e3328-7442-4582-8b68-819346d200ec/Joint%20Committee%20Guidelines%20on%20complaints-handling%20(JC%202018%2035)_EN.pdf",
        ti:{de:"Joint Committee erweitert die Leitlinien zur Beschwerdeabwicklung auf PSD2- und Wohnimmobilienkredit-Anbieter",en:"Joint Committee extends the complaints-handling guidelines to PSD2 and mortgage credit providers"},
        s:{de:"Die Leitlinien JC 2014/43 gelten ab dem 01.05.2019 zusätzlich für Zahlungsauslösedienstleister, registrierte Kontoinformationsdienstleister (nur sicherheitsbezogene Beschwerden), Kreditvermittler und Nichtkreditinstitute nach der Wohnimmobilienkreditrichtlinie.",
           en:"From 1 May 2019 the guidelines JC 2014/43 additionally apply to payment initiation service providers, registered account information service providers (security-related complaints only), credit intermediaries and non-credit institutions under the Mortgage Credit Directive."}},
-      {refnum:"RS 06/2018 (BA, WA, VA)", d:"04.05.2018", t:{de:"Rundschreiben",en:"Circular"}, src:"bafin.de",
-       url:"https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Rundschreiben/2018/rs_18_06_beschwerdemanagement_vbs.html",
-       ti:{de:"BaFin veröffentlicht Mindestanforderungen an das Beschwerdemanagement",en:"BaFin publishes minimum requirements for complaints handling"},
-       s:{de:"Gemeinsames Rundschreiben der Banken-, Wertpapier- und Versicherungsaufsicht für CRR-Kreditinstitute, Zahlungs- und E-Geld-Institute, Kapitalverwaltungsgesellschaften und Nichtkreditinstitute nach der Wohnimmobilienkreditrichtlinie. Verlangt eine Beschwerdemanagementfunktion, ein internes Beschwerderegister und die systematische Auswertung von Beschwerden; Rechtsgrundlagen sind § 25a KWG, § 27 ZAG, § 28 KAGB und § 23 VAG.",
-          en:"Joint circular of banking, securities and insurance supervision for CRR credit institutions, payment and e-money institutions, fund managers and non-credit institutions under the Mortgage Credit Directive. Requires a complaints management function, an internal complaints register and systematic analysis of complaints; legal bases are § 25a KWG, § 27 ZAG, § 28 KAGB and § 23 VAG."}},
       {refnum:"JC 2014/43", d:"27.05.2014", t:{de:"Leitlinien",en:"Guidelines"}, src:"esma.europa.eu",
        url:"https://www.esma.europa.eu/document/joint-committee-final-report-guidelines-complaints-handling-securities-esma-and-banking-eba",
        ti:{de:"Leitlinien zur Beschwerdeabwicklung für den Wertpapierhandel und das Bankwesen",en:"Guidelines on complaints-handling for the securities and banking sectors"},
@@ -2863,25 +2882,54 @@ export const FRAMEWORKS: Framework[] = [
           en:"The Joint Committee of EBA and ESMA carries the EIOPA guidelines issued for insurers in 2012 over to investment firms and credit institutions: complaints management policy, complaints function, register, information to complainants and response deadlines."}}
     ]},
 
-  { id:"hinschg", jur:"EU+DE",
-    about:{de:"Pflicht zu internen Meldekanälen, Schutz hinweisgebender Personen vor Repressalien und Dokumentationspflichten. Gilt für alle Unternehmen ab 50 Beschäftigten; Kredit-, Finanzdienstleistungs-, Wertpapier-, Zahlungs- und E-Geld-Institute, KVGen und Versicherer sind nach § 12 Abs. 3 HinSchG unabhängig von der Mitarbeiterzahl verpflichtet.",en:"Duty to operate internal reporting channels, protection of reporting persons against retaliation, and documentation duties. Applies to all companies with 50 or more employees; credit, financial services, investment, payment and e-money institutions, fund managers and insurers are obliged regardless of headcount under § 12(3) HinSchG."}, topic:"GOV", ents:["CI","AM","IF","PI","INS","OTH"],
-    n:{de:"Hinweisgeberschutzgesetz (HinSchG)",en:"Whistleblower Protection Act (HinSchG)"},
-    alias:"HinSchG, Whistleblowing, Whistleblower, Hinweisgeber, Meldestelle, EU-Whistleblower-Richtlinie",
-    ref:"HinSchG, RL (EU) 2019/1937", cond:null,
-    refUrl:"https://www.gesetze-im-internet.de/hinschg/",
+  { id:"complaintsde", jur:"DE", parent:"complaints", sn:{de:"Deutschland: BaFin",en:"Germany: BaFin"},
+    about:{de:"BaFin-Vorgaben zum Beschwerdemanagement, vor allem Rundschreiben 06/2018 und BT 12 MaComp, samt Beschwerdebericht.",en:"BaFin requirements on complaints handling, in particular Circular 06/2018 and BT 12 MaComp, including the complaints report."}, topic:"GOV", ents:["CI","AM","IF","PI","INS"],
+    n:{de:"Beschwerdemanagement: BaFin-Vorgaben",en:"Complaints handling: BaFin requirements"},
+    alias:"Beschwerdemanagement-Rundschreiben, BaFin-Rundschreiben 06/2018, Beschwerdebericht",
+    ref:"BaFin-RS 06/2018", cond:null,
+    refUrl:"https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Rundschreiben/2018/rs_18_06_beschwerdemanagement_vbs.html",
+    u:[
+      {refnum:"RS 06/2018 (BA, WA, VA), Fassung 23.01.2020", d:"23.01.2020", t:{de:"Rundschreiben",en:"Circular"}, src:"bafin.de",
+       url:"https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Rundschreiben/2018/rs_18_06_beschwerdemanagement_vbs.html",
+       ti:{de:"BaFin-Rundschreiben zum Beschwerdemanagement an erweiterte ESA-Leitlinien angepasst",en:"BaFin complaints-handling circular aligned with the extended ESA guidelines"},
+       s:{de:"Aktualisierung des gemeinsamen Rundschreibens BA, WA und VA 06/2018, nachdem das Joint Committee der ESAs den Anwendungsbereich der Leitlinien auf Zahlungsauslöse- und Kontoinformationsdienste sowie auf Kreditvermittler und Nichtkreditinstitute nach der Wohnimmobilienkreditrichtlinie ausgedehnt hatte.",
+          en:"Update of joint circular BA, WA and VA 06/2018 after the ESAs' Joint Committee extended the scope of the guidelines to payment initiation and account information service providers as well as credit intermediaries and non-credit institutions under the Mortgage Credit Directive."}},
+      {refnum:"RS 06/2018 (BA, WA, VA)", d:"04.05.2018", t:{de:"Rundschreiben",en:"Circular"}, src:"bafin.de",
+       url:"https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Rundschreiben/2018/rs_18_06_beschwerdemanagement_vbs.html",
+       ti:{de:"BaFin veröffentlicht Mindestanforderungen an das Beschwerdemanagement",en:"BaFin publishes minimum requirements for complaints handling"},
+       s:{de:"Gemeinsames Rundschreiben der Banken-, Wertpapier- und Versicherungsaufsicht für CRR-Kreditinstitute, Zahlungs- und E-Geld-Institute, Kapitalverwaltungsgesellschaften und Nichtkreditinstitute nach der Wohnimmobilienkreditrichtlinie. Verlangt eine Beschwerdemanagementfunktion, ein internes Beschwerderegister und die systematische Auswertung von Beschwerden; Rechtsgrundlagen sind § 25a KWG, § 27 ZAG, § 28 KAGB und § 23 VAG.",
+          en:"Joint circular of banking, securities and insurance supervision for CRR credit institutions, payment and e-money institutions, fund managers and non-credit institutions under the Mortgage Credit Directive. Requires a complaints management function, an internal complaints register and systematic analysis of complaints; legal bases are § 25a KWG, § 27 ZAG, § 28 KAGB and § 23 VAG."}}
+    ]},
+
+  { id:"hinschg", jur:"EU",
+    about:{de:"EU-Richtlinie zum Schutz hinweisgebender Personen: interne Meldekanäle und Schutz vor Repressalien. Die nationale Umsetzung steht darunter je Rechtsraum.",en:"EU directive protecting whistleblowers: internal reporting channels and protection against retaliation. National transposition is listed below."}, topic:"GOV", ents:["CI","AM","IF","PI","INS","OTH"],
+    n:{de:"Hinweisgeberrichtlinie",en:"EU Whistleblower Directive"},
+    alias:"Whistleblowing, Whistleblower, Hinweisgeber, EU-Whistleblower-Richtlinie",
+    ref:"RL (EU) 2019/1937", cond:null,
+    refUrl:"https://eur-lex.europa.eu/eli/dir/2019/1937/oj/deu",
     condL:{de:"alle Unternehmen ab 50 Beschäftigten, Finanzinstitute unabhängig von der Größe",en:"all companies with 50+ employees, financial institutions regardless of size"},
     /* Chronologie geprüft gegen BGBl. und gesetze-im-internet.de (Stand 02.09.2026). */
     u:[
-      {refnum:"BGBl. 2023 I Nr. 140", eff:"02.07.2023", d:"02.06.2023", t:{de:"Gesetz",en:"Act"}, src:"recht.bund.de",
-       url:"https://www.recht.bund.de/bgbl/1/2023/140/VO.html",
-       ti:{de:"Hinweisgeberschutzgesetz im Bundesgesetzblatt verkündet",en:"Whistleblower Protection Act promulgated in the Federal Law Gazette"},
-       s:{de:"Setzt die EU-Hinweisgeberrichtlinie (EU) 2019/1937 um. In Kraft seit 02.07.2023 für Beschäftigungsgeber ab 250 Mitarbeitenden sowie für Finanzinstitute unabhängig von der Größe (§ 12 Abs. 3 HinSchG). Unternehmen mit 50 bis 249 Beschäftigten mussten die interne Meldestelle bis zum 17.12.2023 einrichten; die Bußgeldvorschriften gelten seit 01.12.2023.",
-          en:"Transposes the EU Whistleblower Directive (EU) 2019/1937. In force since 2 Jul 2023 for employers with 250 or more staff and for financial institutions regardless of size (§ 12(3) HinSchG). Companies with 50 to 249 employees had to set up their internal reporting channel by 17 Dec 2023; the fining provisions apply since 1 Dec 2023."}},
       {refnum:"RL (EU) 2019/1937", eff:"17.12.2021", d:"26.11.2019", t:{de:"Richtlinie",en:"Directive"}, src:"eur-lex.europa.eu",
        url:"https://eur-lex.europa.eu/eli/dir/2019/1937/oj/deu",
        ti:{de:"EU-Hinweisgeberrichtlinie im Amtsblatt veröffentlicht",en:"EU Whistleblower Directive published in the Official Journal"},
        s:{de:"Richtlinie zum Schutz von Personen, die Verstöße gegen das Unionsrecht melden. Verpflichtet juristische Personen des privaten Sektors ab 50 Beschäftigten zu internen Meldekanälen; für Finanzdienstleister gilt die Pflicht ohne Schwellenwert.",
           en:"Directive on the protection of persons who report breaches of Union law. Requires private-sector legal entities with 50 or more workers to run internal reporting channels; for financial services firms the duty applies without any threshold."}}
+    ]},
+
+  { id:"hinschgde", jur:"DE", parent:"hinschg", sn:{de:"Deutschland: HinSchG",en:"Germany: HinSchG"},
+    about:{de:"Pflicht zu internen Meldekanälen, Schutz hinweisgebender Personen vor Repressalien und Dokumentationspflichten. Gilt für alle Unternehmen ab 50 Beschäftigten; Kredit-, Finanzdienstleistungs-, Wertpapier-, Zahlungs- und E-Geld-Institute, KVGen und Versicherer sind nach § 12 Abs. 3 HinSchG unabhängig von der Mitarbeiterzahl verpflichtet.",en:"Duty to operate internal reporting channels, protection of reporting persons against retaliation, and documentation duties. Applies to all companies with 50 or more employees; credit, financial services, investment, payment and e-money institutions, fund managers and insurers are obliged regardless of headcount under § 12(3) HinSchG."}, topic:"GOV", ents:["CI","AM","IF","PI","INS","OTH"],
+    n:{de:"Hinweisgeberschutzgesetz (HinSchG)",en:"German Whistleblower Protection Act (HinSchG)"},
+    alias:"HinSchG, Hinweisgeberschutzgesetz, Whistleblowing, Meldestelle",
+    ref:"HinSchG", cond:null,
+    refUrl:"https://www.gesetze-im-internet.de/hinschg/",
+    condL:{de:"alle Unternehmen ab 50 Beschäftigten, Finanzinstitute unabhängig von der Größe",en:"all companies with 50+ employees, financial institutions regardless of size"},
+    u:[
+      {refnum:"BGBl. 2023 I Nr. 140", eff:"02.07.2023", d:"02.06.2023", t:{de:"Gesetz",en:"Act"}, src:"recht.bund.de",
+       url:"https://www.recht.bund.de/bgbl/1/2023/140/VO.html",
+       ti:{de:"Hinweisgeberschutzgesetz im Bundesgesetzblatt verkündet",en:"Whistleblower Protection Act promulgated in the Federal Law Gazette"},
+       s:{de:"Setzt die EU-Hinweisgeberrichtlinie (EU) 2019/1937 um. In Kraft seit 02.07.2023 für Beschäftigungsgeber ab 250 Mitarbeitenden sowie für Finanzinstitute unabhängig von der Größe (§ 12 Abs. 3 HinSchG). Unternehmen mit 50 bis 249 Beschäftigten mussten die interne Meldestelle bis zum 17.12.2023 einrichten; die Bußgeldvorschriften gelten seit 01.12.2023.",
+          en:"Transposes the EU Whistleblower Directive (EU) 2019/1937. In force since 2 Jul 2023 for employers with 250 or more staff and for financial institutions regardless of size (§ 12(3) HinSchG). Companies with 50 to 249 employees had to set up their internal reporting channel by 17 Dec 2023; the fining provisions apply since 1 Dec 2023."}}
     ]},
 
   { id:"mifid", jur:"EU",
@@ -3096,19 +3144,14 @@ export const FRAMEWORKS: Framework[] = [
           en:"The EBA proposes amendments to the RTS on prudential requirements for CSDs and designated credit institutions, mainly because after CSDR Refit banking CSDs may also provide banking-type ancillary services to other CSDs; further adjustments follow from changes to the CRR. The draft has been submitted to the Commission and is not yet adopted. Only banking CSDs and designated credit institutions are concerned and should prepare their risk management and notifications to supervisors accordingly."}}
     ]},
 
-  { id:"ecspr", jur:"EU+DE",
-    about:{de:"Einheitliches EU-Zulassungs- und Aufsichtsregime für Schwarmfinanzierungsdienstleister (Crowdinvesting und Crowdlending bis 5 Mio. €): Anlagebasisinformationsblatt, Anlegerschutz- und Interessenkonfliktregeln, ESMA-Register. Flankiert von den delegierten Verordnungen (EU) 2022/2111–2122 und in Deutschland vom Schwarmfinanzierung-Begleitgesetz.",en:"Uniform EU authorisation and supervision regime for crowdfunding service providers (investment- and lending-based up to €5m): key investment information sheet, investor protection and conflict-of-interest rules, ESMA register. Flanked by Delegated Regulations (EU) 2022/2111–2122 and, in Germany, by the crowdfunding accompanying act."}, topic:"MKT", ents:["CI","IF","PI","OTH"],
-    n:{de:"ECSPR: Schwarmfinanzierung / Crowdfunding",en:"ECSPR: crowdfunding service providers"},
-    alias:"ECSPR, Crowdfunding, Crowdinvesting, Crowdlending, Schwarmfinanzierung, European Crowdfunding Service Providers Regulation",
-    ref:"VO (EU) 2020/1503, RL (EU) 2020/1504, Del. VO (EU) 2022/2111–2122, VermAnlG",
+  { id:"ecspr", jur:"EU",
+    about:{de:"Einheitliches EU-Zulassungs- und Aufsichtsregime für Schwarmfinanzierungsdienstleister (Crowdinvesting und Crowdlending bis 5 Mio. €): Anlagebasisinformationsblatt, Anlegerschutz- und Interessenkonfliktregeln, ESMA-Register und die delegierten Verordnungen (EU) 2022/2111–2122.",en:"Single EU authorisation and supervisory regime for crowdfunding service providers (up to EUR 5m): key investment information sheet, investor protection, conflicts of interest, ESMA register and Delegated Regulations (EU) 2022/2111–2122."}, topic:"MKT", ents:["CI","IF","PI","OTH"],
+    n:{de:"ECSPR: Schwarmfinanzierung / Crowdfunding",en:"ECSPR: crowdfunding"},
+    alias:"ECSPR, Crowdfunding, Crowdinvesting, Crowdlending, Schwarmfinanzierung",
+    ref:"VO (EU) 2020/1503, RL (EU) 2020/1504, Del. VO (EU) 2022/2111–2122",
     refUrl:"https://eur-lex.europa.eu/eli/reg/2020/1503/oj/eng", cond:null,
     /* Chronologie inkl. früherer Fassungen gegen EUR-Lex/Cellar, bafin.de, recht.bund.de bzw. eba.europa.eu geprüft (Stand 03.09.2026). */
     u:[
-      {refnum:"BGBl. 2021 I S. 1568", eff:"10.11.2021", d:"03.06.2021", t:{de:"Gesetz",en:"Act"}, src:"gesetze-im-internet.de",
-       url:"https://www.gesetze-im-internet.de/vermanlg/",
-       ti:{de:"Schwarmfinanzierung-Begleitgesetz: nationale Anpassungen an die ECSPR",en:"Crowdfunding companion act: national adjustments to the ECSPR"},
-       s:{de:"Das Gesetz zur begleitenden Ausführung der ECSPR bestimmt die BaFin als zuständige Behörde, passt VermAnlG, WpPG und KWG an und regelt die Haftung für das Anlagebasisinformationsblatt. Es flankiert die Anwendung der ECSPR ab 10.11.2021.",
-          en:"The act accompanying the ECSPR designates BaFin as competent authority, adapts the VermAnlG, WpPG and KWG and governs liability for the key investment information sheet. It accompanies the application of the ECSPR from 10 November 2021."}},
       {refnum:"VO (EU) 2020/1503", eff:"10.11.2021", d:"20.10.2020", t:{de:"Verordnung",en:"Regulation"}, src:"eur-lex.europa.eu",
        url:"https://eur-lex.europa.eu/eli/reg/2020/1503/oj/deu",
        ti:{de:"ECSPR im Amtsblatt: EU-Zulassung für Schwarmfinanzierungsdienstleister",en:"ECSPR in the Official Journal: EU authorisation for crowdfunding service providers"},
@@ -3126,7 +3169,37 @@ export const FRAMEWORKS: Framework[] = [
           en:"Governs the requirements for credit scoring of crowdfunding projects, fair pricing of offers and the related risk management policies and procedures of platforms that assess credit risk or set prices. Service providers concerned must set up procedures, data and documentation accordingly; in force since 11 February 2024."}}
     ]},
 
-  { id:"zag", jur:"DE",
+  { id:"ecsprde", jur:"DE", parent:"ecspr", sn:{de:"Deutschland: Begleitrecht",en:"Germany: accompanying law"},
+    about:{de:"Deutsches Begleitrecht zur ECSPR: Schwarmfinanzierung-Begleitgesetz, Verordnungen und Veröffentlichungen der BaFin.",en:"German law accompanying the ECSPR: the accompanying act, ordinances and BaFin publications."}, topic:"MKT", ents:["CI","IF","PI","OTH"],
+    n:{de:"Schwarmfinanzierung: deutsches Begleitrecht",en:"Crowdfunding: German accompanying law"},
+    alias:"Schwarmfinanzierung-Begleitgesetz, VermAnlG, § 32f WpHG",
+    ref:"Schwarmfinanzierung-Begleitgesetz, VermAnlG", cond:null,
+    refUrl:"https://www.gesetze-im-internet.de/vermanlg/",
+    u:[
+      {refnum:"BGBl. 2021 I S. 1568", eff:"10.11.2021", d:"03.06.2021", t:{de:"Gesetz",en:"Act"}, src:"gesetze-im-internet.de",
+       url:"https://www.gesetze-im-internet.de/vermanlg/",
+       ti:{de:"Schwarmfinanzierung-Begleitgesetz: nationale Anpassungen an die ECSPR",en:"Crowdfunding companion act: national adjustments to the ECSPR"},
+       s:{de:"Das Gesetz zur begleitenden Ausführung der ECSPR bestimmt die BaFin als zuständige Behörde, passt VermAnlG, WpPG und KWG an und regelt die Haftung für das Anlagebasisinformationsblatt. Es flankiert die Anwendung der ECSPR ab 10.11.2021.",
+          en:"The act accompanying the ECSPR designates BaFin as competent authority, adapts the VermAnlG, WpPG and KWG and governs liability for the key investment information sheet. It accompanies the application of the ECSPR from 10 November 2021."}}
+    ]},
+
+  /* Dach für das deutsche ZAG und die EBA-Vorgaben zur PSD2. Daten gegen EUR-Lex/Cellar (CELEX 32015L2366) geprüft, Stand 30.11.2026. */
+  { id:"psd2", jur:"EU",
+    about:{de:"Die zweite Zahlungsdiensterichtlinie: Zulassung und Aufsicht von Zahlungsinstituten, Pflichten gegenüber Zahlungsdienstnutzern, starke Kundenauthentifizierung und Kontozugang für Drittdienste. Darunter stehen die EBA-Vorgaben und das nationale Recht.",en:"The second Payment Services Directive: authorisation and supervision of payment institutions, duties towards payment service users, strong customer authentication and account access for third parties. EBA rules and national law are listed below."}, topic:"PAY", ents:["PI","CI"],
+    n:{de:"PSD2: Zahlungsdiensterichtlinie",en:"PSD2: Payment Services Directive"},
+    alias:"PSD2, Zahlungsdiensterichtlinie, Payment Services Directive, RL (EU) 2015/2366",
+    ref:"RL (EU) 2015/2366", cond:{k:"act",any:["payments"]},
+    refUrl:"https://eur-lex.europa.eu/eli/dir/2015/2366/oj/deu",
+    condL:{de:"nur bei Erbringung von Zahlungsdiensten oder E-Geld-Geschäft",en:"only where payment services or e-money business are provided"},
+    u:[
+      {refnum:"RL (EU) 2015/2366", d:"23.12.2015", eff:"13.01.2018", t:{de:"Richtlinie",en:"Directive"}, src:"eur-lex.europa.eu",
+       url:"https://eur-lex.europa.eu/eli/dir/2015/2366/oj/deu",
+       ti:{de:"PSD2 im Amtsblatt veröffentlicht",en:"PSD2 published in the Official Journal"},
+       s:{de:"Die Richtlinie (EU) 2015/2366 vom 25.11.2015 fasst das Zahlungsdiensterecht der EU neu. In Kraft seit 12.01.2016, Umsetzungsfrist 13.01.2018.",
+          en:"Directive (EU) 2015/2366 of 25 November 2015 recasts EU payment services law. In force since 12 January 2016, transposition deadline 13 January 2018."}}
+    ]},
+
+  { id:"zag", jur:"DE", parent:"psd2", sn:{de:"Deutschland: ZAG",en:"Germany: ZAG"},
     about:{de:"Das deutsche Aufsichtsgesetz für Zahlungsdienste und E-Geld: Erlaubnis- und Registrierungspflichten, zulässige Tätigkeiten, Eigenmittel, Sicherung von Kundengeldern, Agenten, Auslagerung, Anzeige- und Meldepflichten sowie die BaFin-Auslegung im ZAG-Merkblatt.",en:"Germany's supervisory act for payment services and e-money: authorisation and registration duties, permitted activities, own funds, safeguarding of client funds, agents, outsourcing, notification and reporting duties, and BaFin's interpretation in the ZAG guidance note."}, topic:"PAY", ents:["PI","CI"],
     n:{de:"ZAG: Zahlungsdiensteaufsichtsgesetz",en:"ZAG: Payment Services Supervision Act"},
     alias:"ZAG, Zahlungsdiensteaufsichtsgesetz, Zahlungsinstitute, E-Geld-Institute, ZAG-Erlaubnis, Finanztransfergeschäft, Kontoinformationsdienst, BRUBEG",
@@ -3158,7 +3231,7 @@ export const FRAMEWORKS: Framework[] = [
     ]},
 
   /* Chronologie geprüft gegen eba.europa.eu (Stand 30.10.2026). */
-  { id:"ebapsdfraud", jur:"EU", parent:"zag",
+  { id:"ebapsdfraud", jur:"EU", parent:"psd2",
     about:{de:"Technische Regulierungsstandards zur starken Kundenauthentifizierung, ihren Ausnahmen, zur Betrugsüberwachung und zur sicheren Kommunikation mit Drittdiensten über Schnittstellen sowie die halbjährliche statistische Meldung von Zahlungsvorgängen und betrügerischen Zahlungsvorgängen an die Aufsicht nach Art. 96 Abs. 6 PSD2.",en:"Regulatory technical standards on strong customer authentication, its exemptions, fraud monitoring and secure communication with third-party providers via interfaces, and the semi-annual statistical reporting of payment transactions and fraudulent payment transactions to supervisors under Art. 96(6) PSD2."},
     topic:"PAY", ents:["PI","CI"],
     n:{de:"Starke Kundenauthentifizierung und Betrugsmeldungen nach PSD2 (RTS SCA & CSC, EBA-Leitlinien)",en:"Strong customer authentication and fraud reporting under PSD2 (RTS on SCA & CSC, EBA guidelines)"},
@@ -3191,7 +3264,7 @@ export const FRAMEWORKS: Framework[] = [
     ]},
 
   /* Chronologie geprüft gegen eba.europa.eu (Stand 30.10.2026). */
-  { id:"ebapsdauth", jur:"EU", parent:"zag",
+  { id:"ebapsdauth", jur:"EU", parent:"psd2",
     about:{de:"Welche Unterlagen Antragsteller für die Erlaubnis als Zahlungs- oder E-Geld-Institut und für die Registrierung als Kontoinformationsdienst einreichen müssen und wie hoch die Berufshaftpflicht von Zahlungsauslöse- und Kontoinformationsdiensten mindestens sein muss; dazu die technischen Standards zum Europäischen Pass, zu zentralen Kontaktpersonen im Aufnahmestaat, zur Aufsichtszusammenarbeit von Herkunfts- und Aufnahmestaat und zum zentralen EBA-Register.",en:"Which documents applicants must submit for authorisation as a payment or e-money institution and for registration as an account information service provider, and the minimum professional indemnity insurance for payment initiation and account information services; in addition the technical standards on the European passport, central contact points in host Member States, home-host supervisory cooperation and the EBA central register."},
     topic:"PAY", ents:["PI"],
     n:{de:"Zulassung, Passporting und Register nach PSD2 (EBA-Leitlinien und RTS/ITS)",en:"Authorisation, passporting and register under PSD2 (EBA guidelines and RTS/ITS)"},
@@ -3244,7 +3317,7 @@ export const FRAMEWORKS: Framework[] = [
     ]},
 
   /* Chronologie geprüft gegen eba.europa.eu (Stand 30.10.2026). */
-  { id:"ebapsdexempt", jur:"EU", parent:"zag",
+  { id:"ebapsdexempt", jur:"EU", parent:"psd2",
     about:{de:"Wann Zahlungsinstrumente für begrenzte Netze (Kunden-, Tank-, Essens- oder Nahverkehrskarten) von der PSD2 ausgenommen sind und wann sie der Aufsicht angezeigt werden müssen, sowie Bedingungen, unter denen kontoführende Zahlungsdienstleister von der Pflicht zum Notfallmechanismus für die dedizierte Schnittstelle befreit werden.",
            en:"When payment instruments for limited networks (store, fuel, meal or public transport cards) are excluded from PSD2 and when they must be notified to supervisors, and the conditions under which account servicing payment service providers are exempted from the fallback mechanism for the dedicated interface."},
     topic:"PAY", ents:["CI","PI"],
@@ -3267,20 +3340,15 @@ export const FRAMEWORKS: Framework[] = [
           en:"Account servicing payment service providers with a dedicated interface for third-party providers are exempted from the fallback mechanism only if they evidence availability and performance, pass stress tests, create no obstacles for third-party providers and resolve problems promptly. The exemption must be requested from the supervisor; the guidelines apply since 1 January 2019."}}
     ]},
 
-  { id:"zkg", jur:"EU+DE",
-    about:{de:"Zahlungskonten für Verbraucher: Recht auf ein Basiskonto, Kontowechselhilfe, Entgeltinformation und Entgeltaufstellung mit standardisierten Begriffen sowie Vergleichswebsites; setzt die EU-Zahlungskontenrichtlinie um.",en:"Payment accounts for consumers: right to a basic account, account switching service, fee information document and statement of fees with standardised terms, and comparison websites; transposes the EU Payment Accounts Directive."}, topic:"PAY", ents:["CI","PI"],
-    n:{de:"Zahlungskontengesetz (ZKG)",en:"Payment Accounts Act (ZKG)"},
-    alias:"ZKG, Zahlungskontengesetz, Basiskonto, Kontowechsel, Payment Accounts Directive, PAD, Entgeltinformation",
-    ref:"ZKG, RL 2014/92/EU", cond:{k:"cli",any:["retail"]},
-    refUrl:"https://www.gesetze-im-internet.de/zkg/",
+  { id:"zkg", jur:"EU",
+    about:{de:"EU-Rahmen für Zahlungskonten von Verbrauchern: Basiskonto, Kontowechsel, Entgeltinformation und Entgeltaufstellung mit standardisierten Begriffen sowie Vergleichswebsites.",en:"EU framework for consumer payment accounts: basic account, switching, fee information and statements with standardised terms, and comparison websites."}, topic:"PAY", ents:["CI","PI"],
+    n:{de:"Zahlungskontenrichtlinie (PAD)",en:"Payment Accounts Directive (PAD)"},
+    alias:"Zahlungskontenrichtlinie, Payment Accounts Directive, PAD, Basiskonto",
+    ref:"RL 2014/92/EU", cond:{k:"cli",any:["retail"]},
+    refUrl:"https://eur-lex.europa.eu/eli/dir/2014/92/oj/deu",
     condL:{de:"nur im Privatkundengeschäft",en:"only in retail business"},
     /* Chronologie gegen BGBl., gesetze-im-internet.de und Cellar geprüft (Stand 02.09.2026). */
     u:[
-      {refnum:"BGBl. 2016 I S. 720", eff:"18.06.2016", d:"11.04.2016", t:{de:"Gesetz",en:"Act"}, src:"recht.bund.de",
-       url:"https://www.gesetze-im-internet.de/zkg/",
-       ti:{de:"Zahlungskontengesetz verkündet: Basiskonto, Kontowechselhilfe und Entgelttransparenz",en:"Payment Accounts Act promulgated: basic account, account switching and fee transparency"},
-       s:{de:"Setzt die Zahlungskontenrichtlinie 2014/92/EU um. Der Anspruch auf ein Basiskonto gilt seit dem 19.06.2016, die Kontowechselhilfe seit dem 18.09.2016; die standardisierte Entgeltinformation und Entgeltaufstellung folgten mit den Durchführungsstandards der EU-Kommission ab dem 31.10.2018.",
-          en:"Transposes Payment Accounts Directive 2014/92/EU. The right to a basic account applies since 19 Jun 2016, the account switching service since 18 Sep 2016; the standardised fee information document and statement of fees followed with the Commission's implementing standards from 31 Oct 2018."}},
       {refnum:"RL 2014/92/EU", eff:"17.09.2014", d:"28.08.2014", t:{de:"Richtlinie",en:"Directive"}, src:"eur-lex.europa.eu",
        url:"https://eur-lex.europa.eu/eli/dir/2014/92/oj/deu",
        ti:{de:"EU-Zahlungskontenrichtlinie im Amtsblatt veröffentlicht",en:"EU Payment Accounts Directive published in the Official Journal"},
@@ -3301,6 +3369,21 @@ export const FRAMEWORKS: Framework[] = [
        ti:{de:"ITS zum Standardformat der Entgeltinformation und ihrem Symbol (Art. 4 PAD)",en:"ITS on the standardised presentation format of the fee information document and its common symbol (Art. 4 PAD)"},
        s:{de:"Gibt Aufbau und Symbol der vorvertraglichen Entgeltinformation vor, mit der Zahlungsdienstleister Verbrauchern die Entgelte der wichtigsten Kontodienste vergleichbar darstellen. Banken müssen das Dokument nach diesem Muster erstellen, vor Vertragsschluss aushändigen und jederzeit zugänglich halten; in Kraft seit 31.01.2018.",
           en:"Prescribes the structure and symbol of the pre-contractual fee information document in which payment service providers present the fees for the main account services to consumers in a comparable way. Banks must prepare the document according to this template, provide it before conclusion of the contract and keep it accessible at all times; in force since 31 January 2018."}}
+    ]},
+
+  { id:"zkgde", jur:"DE", parent:"zkg", sn:{de:"Deutschland: ZKG",en:"Germany: ZKG"},
+    about:{de:"Zahlungskonten für Verbraucher: Recht auf ein Basiskonto, Kontowechselhilfe, Entgeltinformation und Entgeltaufstellung mit standardisierten Begriffen sowie Vergleichswebsites; setzt die EU-Zahlungskontenrichtlinie um.",en:"Payment accounts for consumers: right to a basic account, account switching service, fee information document and statement of fees with standardised terms, and comparison websites; transposes the EU Payment Accounts Directive."}, topic:"PAY", ents:["CI","PI"],
+    n:{de:"Zahlungskontengesetz (ZKG)",en:"German Payment Accounts Act (ZKG)"},
+    alias:"ZKG, Zahlungskontengesetz, Basiskonto, Kontowechsel, Entgeltinformation",
+    ref:"ZKG", cond:{k:"cli",any:["retail"]},
+    refUrl:"https://www.gesetze-im-internet.de/zkg/",
+    condL:{de:"nur im Privatkundengeschäft",en:"only in retail business"},
+    u:[
+      {refnum:"BGBl. 2016 I S. 720", eff:"18.06.2016", d:"11.04.2016", t:{de:"Gesetz",en:"Act"}, src:"recht.bund.de",
+       url:"https://www.gesetze-im-internet.de/zkg/",
+       ti:{de:"Zahlungskontengesetz verkündet: Basiskonto, Kontowechselhilfe und Entgelttransparenz",en:"Payment Accounts Act promulgated: basic account, account switching and fee transparency"},
+       s:{de:"Setzt die Zahlungskontenrichtlinie 2014/92/EU um. Der Anspruch auf ein Basiskonto gilt seit dem 19.06.2016, die Kontowechselhilfe seit dem 18.09.2016; die standardisierte Entgeltinformation und Entgeltaufstellung folgten mit den Durchführungsstandards der EU-Kommission ab dem 31.10.2018.",
+          en:"Transposes Payment Accounts Directive 2014/92/EU. The right to a basic account applies since 19 Jun 2016, the account switching service since 18 Sep 2016; the standardised fee information document and statement of fees followed with the Commission's implementing standards from 31 Oct 2018."}}
     ]},
 
   { id:"interchange", jur:"EU",
@@ -3592,11 +3675,11 @@ export const FRAMEWORKS: Framework[] = [
           en:"The three European Supervisory Authorities consult on templates for explanations and legal opinions on the classification of crypto-assets and on a standardised test for a consistent classification. Comments were due by 12 October 2024."}}
     ]},
 
-  { id:"dltpilot", jur:"EU+DE",
-    about:{de:"Pilotregelung für Marktinfrastrukturen auf Basis der Distributed-Ledger-Technologie: Handel und Abwicklung tokenisierter Finanzinstrumente mit befristeten Ausnahmen von MiFIR und CSDR; in Deutschland flankiert durch elektronische Wertpapiere und Kryptowertpapierregister nach dem eWpG.",en:"Pilot regime for market infrastructures based on distributed ledger technology: trading and settlement of tokenised financial instruments under temporary exemptions from MiFIR and CSDR; flanked in Germany by electronic securities and crypto securities registers under the eWpG."}, topic:"MKT", ents:["CI","AM","IF"],
-    n:{de:"DLT-Pilotregelung & elektronische Wertpapiere (eWpG)",en:"DLT Pilot Regime & electronic securities (eWpG)"},
-    alias:"DLT Pilot Regime, DLT-Pilotregelung, eWpG, elektronische Wertpapiere, Kryptowertpapiere, Tokenisierung, Tokenisation, Blockchain, Distributed Ledger",
-    ref:"VO (EU) 2022/858, eWpG", cond:{k:"prod",any:["crypto"]},
+  { id:"dltpilot", jur:"EU",
+    about:{de:"Pilotregelung für Marktinfrastrukturen auf Basis der Distributed-Ledger-Technologie: Handel und Abwicklung tokenisierter Finanzinstrumente mit befristeten Ausnahmen von MiFIR und CSDR.",en:"Pilot regime for DLT market infrastructures: trading and settlement of tokenised financial instruments with temporary exemptions from MiFIR and CSDR."}, topic:"MKT", ents:["CI","AM","IF"],
+    n:{de:"DLT-Pilotregelung",en:"DLT Pilot Regime"},
+    alias:"DLT Pilot Regime, DLT-Pilotregelung, Tokenisierung, Tokenisation, Blockchain, Distributed Ledger",
+    ref:"VO (EU) 2022/858", cond:{k:"prod",any:["crypto"]},
     refUrl:"https://eur-lex.europa.eu/eli/reg/2022/858/oj/eng",
     condL:{de:"nur bei Kryptowerten oder tokenisierten Finanzinstrumenten",en:"only where crypto-assets or tokenised financial instruments are involved"},
     /* Chronologie inkl. früherer Fassungen gegen EUR-Lex/Cellar, bafin.de, recht.bund.de bzw. eba.europa.eu geprüft (Stand 03.09.2026). */
@@ -3605,7 +3688,17 @@ export const FRAMEWORKS: Framework[] = [
        url:"https://eur-lex.europa.eu/eli/reg/2022/858/oj/deu",
        ti:{de:"DLT-Pilotregelung im Amtsblatt veröffentlicht",en:"DLT pilot regime published in the Official Journal"},
        s:{de:"Die Verordnung (EU) 2022/858 erlaubt zugelassenen DLT-Handelsplätzen, DLT-Abwicklungssystemen und kombinierten Handels- und Abwicklungssystemen befristete Ausnahmen von MiFIR und CSDR für tokenisierte Aktien, Anleihen und Fondsanteile innerhalb von Größenschwellen. Anwendung ab 23.03.2023.",
-          en:"Regulation (EU) 2022/858 allows authorised DLT trading venues, DLT settlement systems and combined trading and settlement systems temporary exemptions from MiFIR and CSDR for tokenised shares, bonds and fund units within size thresholds. Applicable from 23 March 2023."}},
+          en:"Regulation (EU) 2022/858 allows authorised DLT trading venues, DLT settlement systems and combined trading and settlement systems temporary exemptions from MiFIR and CSDR for tokenised shares, bonds and fund units within size thresholds. Applicable from 23 March 2023."}}
+    ]},
+
+  { id:"dltpilotde", jur:"DE", parent:"dltpilot", sn:{de:"Deutschland: eWpG",en:"Germany: eWpG"},
+    about:{de:"Deutsches Recht der elektronischen Wertpapiere und Kryptowertpapierregister nach dem eWpG. Das eWpG beruht nicht auf der DLT-Pilotregelung, sondern ergänzt sie thematisch.",en:"German law on electronic securities and crypto securities registers under the eWpG. The eWpG is not based on the DLT Pilot Regulation; it complements it thematically."}, topic:"MKT", ents:["CI","AM","IF"],
+    n:{de:"Elektronische Wertpapiere (eWpG)",en:"German Electronic Securities Act (eWpG)"},
+    alias:"eWpG, elektronische Wertpapiere, Kryptowertpapiere, Kryptowertpapierregister",
+    ref:"eWpG", cond:{k:"prod",any:["crypto"]},
+    refUrl:"https://www.gesetze-im-internet.de/ewpg/",
+    condL:{de:"nur bei Kryptowerten oder tokenisierten Finanzinstrumenten",en:"only where crypto-assets or tokenised financial instruments are involved"},
+    u:[
       {refnum:"BGBl. 2021 I S. 1423", eff:"10.06.2021", d:"03.06.2021", t:{de:"Gesetz",en:"Act"}, src:"gesetze-im-internet.de",
        url:"https://www.gesetze-im-internet.de/ewpg/",
        ti:{de:"Gesetz über elektronische Wertpapiere (eWpG) verkündet",en:"Electronic Securities Act (eWpG) promulgated"},
@@ -3894,7 +3987,7 @@ export const FRAMEWORKS: Framework[] = [
           en:"Adds prudent valuation templates to Implementing Regulation (EU) No 680/2014, in which institutions report additional valuation adjustments (AVAs) and the underlying fair-valued positions. The level of detail depends on whether the institution applies the simplified approach or the core approach. Repealed by Implementing Regulation (EU) 2021/451 with effect from 28 June 2021."}}
     ]},
 
-  { id:"anacredit", jur:"EU+DE",
+  { id:"anacredit", jur:"EU",
     about:{de:"Granulare Kreditdatenmeldung an Bundesbank und ESZB auf Ebene einzelner Kredite und Kreditnehmer.",en:"Granular credit data reporting to the Bundesbank and the ESCB at individual loan and borrower level."}, topic:"REP", ents:["CI"],
     n:{de:"AnaCredit und statistische Meldungen",en:"AnaCredit and statistical reporting"},
     alias:"AnaCredit, Kreditdatenstatistik, Bundesbank-Meldungen, statistische Meldungen, BISTA",
@@ -3910,24 +4003,33 @@ export const FRAMEWORKS: Framework[] = [
           en:"Regulation (EU) 2016/867 (ECB/2016/13) obliges euro-area credit institutions to report granular data on loans to legal entities above EUR 25,000 with around 90 attributes per loan. First reference date 30 September 2018; implemented in Germany via the Bundesbank order and section 14 KWG."}}
     ]},
 
-  { id:"crs", jur:"EU+DE",
-    about:{de:"Steuerlicher Informationsaustausch: Identifizierung und Meldung meldepflichtiger Finanzkonten (CRS, FATCA) sowie seit 2026 die Melde- und Sorgfaltspflichten für Anbieter von Kryptowerte-Dienstleistungen nach DAC8.",en:"Tax information exchange: identification and reporting of reportable financial accounts (CRS, FATCA) and, since 2026, the reporting and due diligence duties for crypto-asset service providers under DAC8."}, topic:"REP", ents:["CI","AM","IF","INS"],
-    n:{de:"Steuerlicher Informationsaustausch: CRS, FATCA, DAC8",en:"Tax information exchange: CRS, FATCA, DAC8"},
-    alias:"CRS, Common Reporting Standard, FATCA, DAC8, DAC 8, FKAustG, KStTG, CARF, Steuertransparenz, Finanzkonten-Informationsaustausch",
-    ref:"FKAustG, FATCA-USA-UmsV, KStTG, RL (EU) 2023/2226", cond:null,
-    refUrl:"https://www.gesetze-im-internet.de/ksttg/",
+  { id:"crs", jur:"EU",
+    about:{de:"EU-Amtshilfe beim steuerlichen Informationsaustausch, seit DAC8 auch zu Kryptowerten und E-Geld. CRS und FATCA beruhen nicht auf DAC8; ihre deutschen Regeln stehen darunter.",en:"EU administrative cooperation on tax information exchange, extended by DAC8 to crypto-assets and e-money. CRS and FATCA are not based on DAC8; the German rules are listed below."}, topic:"REP", ents:["CI","AM","IF","INS"],
+    n:{de:"Steuerlicher Informationsaustausch (EU)",en:"Tax information exchange (EU)"},
+    alias:"DAC8, DAC 8, CARF, Steuertransparenz, Amtshilferichtlinie",
+    ref:"RL (EU) 2023/2226", cond:null,
+    refUrl:"https://eur-lex.europa.eu/eli/dir/2023/2226/oj/deu",
     /* Chronologie gegen BGBl. und EUR-Lex geprüft (Stand 02.09.2026). */
     u:[
-      {refnum:"BGBl. 2025 I Nr. 352", eff:"01.01.2026", d:"22.12.2025", t:{de:"Gesetz",en:"Act"}, src:"recht.bund.de",
-       url:"https://www.recht.bund.de/bgbl/1/2025/352/VO.html",
-       ti:{de:"Kryptowerte-Steuertransparenzgesetz: DAC8 in deutsches Recht umgesetzt",en:"Crypto-Asset Tax Transparency Act: DAC8 transposed into German law"},
-       s:{de:"Neues Stammgesetz mit Sorgfalts- und Meldepflichten für Anbieter von Kryptowerte-Dienstleistungen; flankierend werden EU-Amtshilfegesetz, Finanzkonten-Informationsaustauschgesetz, Abgabenordnung und Plattformen-Steuertransparenzgesetz angepasst. Anzuwenden ab dem 01.01.2026.",
-          en:"New standalone act with due diligence and reporting duties for crypto-asset service providers; the EU Mutual Assistance Act, the Financial Account Information Exchange Act, the Fiscal Code and the Platform Tax Transparency Act are amended alongside. Applies from 1 Jan 2026."}},
       {refnum:"RL (EU) 2023/2226", eff:"01.01.2026", d:"24.10.2023", t:{de:"Richtlinie",en:"Directive"}, src:"eur-lex.europa.eu",
        url:"https://eur-lex.europa.eu/eli/dir/2023/2226/oj/deu",
        ti:{de:"DAC8: Amtshilferichtlinie auf Kryptowerte und E-Geld ausgeweitet",en:"DAC8: Administrative Cooperation Directive extended to crypto-assets and e-money"},
        s:{de:"Achte Änderung der Amtshilferichtlinie: verpflichtet Anbieter von Kryptowerte-Dienstleistungen zur Meldung von Transaktionen ihrer Nutzer und erweitert den CRS-Meldeumfang um E-Geld und digitales Zentralbankgeld. Umsetzung bis 31.12.2025, Anwendung ab 01.01.2026.",
           en:"Eighth amendment of the Directive on Administrative Cooperation: obliges crypto-asset service providers to report their users' transactions and extends CRS reporting to e-money and central bank digital currencies. Transposition by 31 Dec 2025, application from 1 Jan 2026."}}
+    ]},
+
+  { id:"crsde", jur:"DE", parent:"crs", sn:{de:"Deutschland: CRS, FATCA, KStTG",en:"Germany: CRS, FATCA, KStTG"},
+    about:{de:"Identifizierung und Meldung meldepflichtiger Finanzkonten (CRS, FATCA) sowie die Melde- und Sorgfaltspflichten für Anbieter von Kryptowerte-Dienstleistungen nach dem KStTG.",en:"Identification and reporting of reportable financial accounts (CRS, FATCA) and reporting and due diligence duties of crypto-asset service providers under the KStTG."}, topic:"REP", ents:["CI","AM","IF","INS"],
+    n:{de:"Steuerlicher Informationsaustausch Deutschland: CRS, FATCA, KStTG",en:"Tax information exchange Germany: CRS, FATCA, KStTG"},
+    alias:"CRS, Common Reporting Standard, FATCA, FKAustG, KStTG, Finanzkonten-Informationsaustausch",
+    ref:"FKAustG, FATCA-USA-UmsV, KStTG", cond:null,
+    refUrl:"https://www.gesetze-im-internet.de/ksttg/",
+    u:[
+      {refnum:"BGBl. 2025 I Nr. 352", eff:"01.01.2026", d:"22.12.2025", t:{de:"Gesetz",en:"Act"}, src:"recht.bund.de",
+       url:"https://www.recht.bund.de/bgbl/1/2025/352/VO.html",
+       ti:{de:"Kryptowerte-Steuertransparenzgesetz: DAC8 in deutsches Recht umgesetzt",en:"Crypto-Asset Tax Transparency Act: DAC8 transposed into German law"},
+       s:{de:"Neues Stammgesetz mit Sorgfalts- und Meldepflichten für Anbieter von Kryptowerte-Dienstleistungen; flankierend werden EU-Amtshilfegesetz, Finanzkonten-Informationsaustauschgesetz, Abgabenordnung und Plattformen-Steuertransparenzgesetz angepasst. Anzuwenden ab dem 01.01.2026.",
+          en:"New standalone act with due diligence and reporting duties for crypto-asset service providers; the EU Mutual Assistance Act, the Financial Account Information Exchange Act, the Fiscal Code and the Platform Tax Transparency Act are amended alongside. Applies from 1 Jan 2026."}}
     ]},
 
   { id:"solvency", jur:"EU",
@@ -4141,32 +4243,22 @@ export const FRAMEWORKS: Framework[] = [
           en:"In response to the LIBOR and EURIBOR manipulation cases, Regulation (EU) 2016/1011 governs authorisation and governance of administrators, contributions to benchmarks, use by supervised entities and contingency plans. Applicable from 1 January 2018."}}
     ]},
 
-  { id:"dsgvo", jur:"EU+DE",
-    about:{de:"Das allgemeine Datenschutzrecht für die Verarbeitung personenbezogener Daten: Rechtsgrundlagen, Betroffenenrechte, Auftragsverarbeitung, Drittlandtransfers und Meldepflichten bei Datenpannen.",en:"General data protection law for processing personal data: legal bases, data subject rights, processors, third-country transfers and breach notification duties."}, topic:"DATA", ents:["CI","AM","IF","PI","INS","OTH"],
-    n:{de:"DSGVO / BDSG: Datenschutz",en:"GDPR / BDSG: data protection"},
-    alias:"DSGVO, GDPR, General Data Protection Regulation, Datenschutz-Grundverordnung, BDSG, Datenschutz, Privacy, Auftragsverarbeitung, Datenpanne, Data Breach, Cookies, Einwilligung, DSFA, DPIA, Scoring, § 37a BDSG, § 31 BDSG, Credit Scoring, automatisierte Entscheidung, Art. 22 DSGVO, SCHUFA-Urteil, Pseudonymisierung, Datenomnibus",
-    ref:"VO (EU) 2016/679, BDSG", cond:null,
+  { id:"dsgvo", jur:"EU",
+    about:{de:"Das EU-weit geltende Datenschutzrecht für die Verarbeitung personenbezogener Daten: Rechtsgrundlagen, Betroffenenrechte, Auftragsverarbeitung, Drittlandtransfers und Meldepflichten bei Datenpannen.",en:"EU data protection law for personal data: legal bases, data subject rights, processing on behalf, third-country transfers and breach notification."}, topic:"DATA", ents:["CI","AM","IF","PI","INS","OTH"],
+    n:{de:"DSGVO: Datenschutz",en:"GDPR: data protection"},
+    alias:"DSGVO, GDPR, Datenschutz-Grundverordnung, Datenschutz, Privacy, Auftragsverarbeitung, Datenpanne, Data Breach, Cookies, Einwilligung, DSFA, DPIA, Art. 22 DSGVO, SCHUFA-Urteil, Pseudonymisierung, Datenomnibus",
+    ref:"VO (EU) 2016/679", cond:null,
     refUrl:"https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng",
     /* Chronologie inkl. früherer Fassungen gegen EUR-Lex/Cellar, bafin.de, recht.bund.de bzw. eba.europa.eu geprüft (Stand 03.09.2026). */
     /* 20.09.2026: § 37a BDSG ergänzt (Regelungstext BGBl. 2026 I Nr. 139 geprüft).
        Urteile und Aufsichtsstellungnahmen bekommen bewusst keinen eigenen Chronologie-Eintrag;
        ihre Folgen stehen dort, wo für das Institut eine Pflicht entsteht. */
     u:[
-      {refnum:"BGBl. 2026 I Nr. 139", eff:"20.11.2026", d:"18.05.2026", t:{de:"Gesetz",en:"Act"}, src:"recht.bund.de",
-       url:"https://www.recht.bund.de/eli/bund/bgbl-1/2026/139",
-       ti:{de:"Neue gesetzliche Regeln für Scoring und automatisierte Entscheidungen ab 20.11.2026",en:"New statutory rules on scoring and automated decisions from 20 November 2026"},
-       s:{de:"Das Gesetz zur Umsetzung der Verbraucherkreditrichtlinie (CCD II) stellt Scoring erstmals auf eine eigene gesetzliche Grundlage und löst die bisherige Auskunfteien-Regelung ab. Erfasst sind nicht nur Auskunfteien, sondern auch das interne Scoring der Institute für Vertragsentscheidungen.\n\nBestimmte Datenarten dürfen für Scores nicht mehr genutzt werden, darunter Kontobewegungen und Anschriftendaten; für die Kreditwürdigkeitsprüfung im Verbraucherkreditrecht bleiben Kontodaten nutzbar. Hinzu kommen Nachweis- und Transparenzanforderungen sowie das Recht der Kunden, eine automatisierte Entscheidung durch einen Menschen überprüfen zu lassen. Die Regeln gelten ab 20.11.2026 gemeinsam mit den verschärften Vorgaben zur Kreditwürdigkeitsprüfung.",
-          en:"The act transposing the Consumer Credit Directive (CCD II) puts scoring on its own statutory footing for the first time and replaces the previous credit bureau rule. It covers not only credit bureaus but also institutions' internal scoring for contract decisions.\n\nCertain types of data may no longer be used for scores, including account movements and address data; account data remain usable for the creditworthiness assessment under consumer credit law. Evidence and transparency requirements are added, as is customers' right to have an automated decision reviewed by a human. The rules apply from 20 November 2026 together with the stricter creditworthiness assessment requirements."}},
       {refnum:"COM(2025) 837", d:"19.11.2025", t:{de:"Kommissionsvorschlag",en:"Commission proposal"}, src:"eur-lex.europa.eu",
        url:"https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:52025PC0837",
        ti:{de:"Digitaler Omnibus: Kommission schlägt Vereinfachungen der DSGVO und der Cookie-Regeln vor",en:"Digital omnibus: Commission proposes simplifications to the GDPR and cookie rules"},
        s:{de:"Der Vorschlag COM(2025) 837 ändert DSGVO, Data Act und NIS 2: präzisierte Definition personenbezogener Daten, Rechtsgrundlage für KI-Training als berechtigtes Interesse, zentrale Meldestelle für Datenpannen, Cookie-Einwilligung über Browser-Einstellungen und Entlastungen für kleine und mittlere Unternehmen. Der Vorschlag ist noch nicht beschlossen: Europäischer Datenschutzausschuss und Europäischer Datenschutzbeauftragter haben die Neufassung des Personenbezugs in ihrer gemeinsamen Stellungnahme 2/2026 vom 11.02.2026 abgelehnt, der Trilog hat noch nicht begonnen. Für laufende Projekte bleibt damit die geltende Rechtslage maßgeblich.",
           en:"Proposal COM(2025) 837 amends the GDPR, Data Act and NIS 2: a clarified definition of personal data, legitimate interest as a legal basis for AI training, a single entry point for breach notifications, cookie consent via browser settings and relief for small and mid-sized companies. The proposal has not been adopted: the European Data Protection Board and the European Data Protection Supervisor rejected the redefinition of personal data in their joint opinion 2/2026 of 11 February 2026, and the trilogue has not started. Current law therefore remains decisive for ongoing projects."}},
-      {refnum:"BGBl. 2017 I S. 2097", eff:"25.05.2018", d:"30.06.2017", t:{de:"Gesetz",en:"Act"}, src:"gesetze-im-internet.de",
-       url:"https://www.gesetze-im-internet.de/bdsg_2018/",
-       ti:{de:"Neues Bundesdatenschutzgesetz zur Ergänzung der DSGVO",en:"New Federal Data Protection Act supplementing the GDPR"},
-       s:{de:"Das BDSG 2018 nutzt die Öffnungsklauseln der DSGVO, u. a. zu Datenschutzbeauftragten, Beschäftigtendatenschutz, Scoring und Bonitätsauskünften (2026 neu geregelt) und Videoüberwachung, und setzt die JI-Richtlinie um. Anwendung ab 25.05.2018.",
-          en:"The BDSG 2018 uses the GDPR opening clauses, including on data protection officers, employee data, scoring and credit reports (section 31, replaced by section 37a from 20 November 2026) and video surveillance, and implements the Law Enforcement Directive. Applicable from 25 May 2018."}},
       {refnum:"VO (EU) 2016/679", eff:"25.05.2018", d:"04.05.2016", t:{de:"Verordnung",en:"Regulation"}, src:"eur-lex.europa.eu",
        url:"https://eur-lex.europa.eu/eli/reg/2016/679/oj/deu",
        ti:{de:"Datenschutz-Grundverordnung im Amtsblatt veröffentlicht",en:"General Data Protection Regulation published in the Official Journal"},
@@ -4177,6 +4269,25 @@ export const FRAMEWORKS: Framework[] = [
        ti:{de:"Datenschutzrichtlinie 95/46/EG",en:"Data Protection Directive 95/46/EC"},
        s:{de:"Die Richtlinie harmonisiert erstmals den Schutz personenbezogener Daten in der EU (Grundsätze der Verarbeitung, Betroffenenrechte, Aufsichtsbehörden, Drittlandtransfers). Umsetzung bis 24.10.1998; abgelöst durch die DSGVO.",
           en:"The directive harmonises the protection of personal data in the EU for the first time (processing principles, data subject rights, supervisory authorities, third-country transfers). Transposition by 24 October 1998; replaced by the GDPR."}}
+    ]},
+
+  { id:"dsgvode", jur:"DE", parent:"dsgvo", sn:{de:"Deutschland: BDSG",en:"Germany: BDSG"},
+    about:{de:"Ergänzendes deutsches Datenschutzrecht, vor allem das Bundesdatenschutzgesetz samt Regeln zu Scoring und automatisierten Entscheidungen.",en:"Supplementary German data protection law, in particular the Federal Data Protection Act including rules on scoring and automated decisions."}, topic:"DATA", ents:["CI","AM","IF","PI","INS","OTH"],
+    n:{de:"BDSG und deutsches Datenschutzrecht",en:"BDSG and German data protection law"},
+    alias:"BDSG, Bundesdatenschutzgesetz, Scoring, § 37a BDSG, § 31 BDSG, Credit Scoring",
+    ref:"BDSG", cond:null,
+    refUrl:"https://www.gesetze-im-internet.de/bdsg_2018/",
+    u:[
+      {refnum:"BGBl. 2026 I Nr. 139", eff:"20.11.2026", d:"18.05.2026", t:{de:"Gesetz",en:"Act"}, src:"recht.bund.de",
+       url:"https://www.recht.bund.de/eli/bund/bgbl-1/2026/139",
+       ti:{de:"Neue gesetzliche Regeln für Scoring und automatisierte Entscheidungen ab 20.11.2026",en:"New statutory rules on scoring and automated decisions from 20 November 2026"},
+       s:{de:"Das Gesetz zur Umsetzung der Verbraucherkreditrichtlinie (CCD II) stellt Scoring erstmals auf eine eigene gesetzliche Grundlage und löst die bisherige Auskunfteien-Regelung ab. Erfasst sind nicht nur Auskunfteien, sondern auch das interne Scoring der Institute für Vertragsentscheidungen.\n\nBestimmte Datenarten dürfen für Scores nicht mehr genutzt werden, darunter Kontobewegungen und Anschriftendaten; für die Kreditwürdigkeitsprüfung im Verbraucherkreditrecht bleiben Kontodaten nutzbar. Hinzu kommen Nachweis- und Transparenzanforderungen sowie das Recht der Kunden, eine automatisierte Entscheidung durch einen Menschen überprüfen zu lassen. Die Regeln gelten ab 20.11.2026 gemeinsam mit den verschärften Vorgaben zur Kreditwürdigkeitsprüfung.",
+          en:"The act transposing the Consumer Credit Directive (CCD II) puts scoring on its own statutory footing for the first time and replaces the previous credit bureau rule. It covers not only credit bureaus but also institutions' internal scoring for contract decisions.\n\nCertain types of data may no longer be used for scores, including account movements and address data; account data remain usable for the creditworthiness assessment under consumer credit law. Evidence and transparency requirements are added, as is customers' right to have an automated decision reviewed by a human. The rules apply from 20 November 2026 together with the stricter creditworthiness assessment requirements."}},
+      {refnum:"BGBl. 2017 I S. 2097", eff:"25.05.2018", d:"30.06.2017", t:{de:"Gesetz",en:"Act"}, src:"gesetze-im-internet.de",
+       url:"https://www.gesetze-im-internet.de/bdsg_2018/",
+       ti:{de:"Neues Bundesdatenschutzgesetz zur Ergänzung der DSGVO",en:"New Federal Data Protection Act supplementing the GDPR"},
+       s:{de:"Das BDSG 2018 nutzt die Öffnungsklauseln der DSGVO, u. a. zu Datenschutzbeauftragten, Beschäftigtendatenschutz, Scoring und Bonitätsauskünften (2026 neu geregelt) und Videoüberwachung, und setzt die JI-Richtlinie um. Anwendung ab 25.05.2018.",
+          en:"The BDSG 2018 uses the GDPR opening clauses, including on data protection officers, employee data, scoring and credit reports (section 31, replaced by section 37a from 20 November 2026) and video surveillance, and implements the Law Enforcement Directive. Applicable from 25 May 2018."}}
     ]},
 
   { id:"aiact", jur:"EU",
@@ -4288,7 +4399,7 @@ export const FRAMEWORKS: Framework[] = [
           en:"Proposal COM(2023) 360 obliges data holders to share customer data on mortgages, loans, savings, investments, insurance and pensions with authorised data users at the customer's request, provides for financial data sharing schemes with compensation and creates authorisation as a financial information service provider. Council (4 December 2024) and Parliament have adopted their positions; trilogue is ongoing."}}
     ]},
 
-  { id:"csrd", jur:"EU+DE",
+  { id:"csrd", jur:"EU",
     about:{de:"Pflicht zur Nachhaltigkeitsberichterstattung im Lagebericht nach den ESRS-Standards samt Prüfungspflicht; Umfang und Zeitplan werden derzeit durch das Omnibus-Paket der EU-Kommission überarbeitet.",en:"Mandatory sustainability reporting in the management report under the ESRS standards, subject to assurance; scope and timeline are currently being revised through the Commission's omnibus package."}, topic:"ESG", ents:["CI","AM","IF","PI","INS","OTH"],
     n:{de:"CSRD: Nachhaltigkeitsberichterstattung",en:"CSRD: sustainability reporting"},
     alias:"CSRD, ESRS, Nachhaltigkeitsberichterstattung, Sustainability Reporting, ESG-Bericht, Omnibus, VSME, Lieferkette",
@@ -4339,12 +4450,12 @@ export const FRAMEWORKS: Framework[] = [
           en:"Directive 2014/95/EU obliges large public-interest companies, banks and insurers with more than 500 employees to report on environmental, social and employee matters, human rights and anti-corruption. Applicable from financial year 2017; transposed in Germany by the CSR Directive Implementation Act 2017."}}
     ]},
 
-  { id:"lksg", jur:"EU+DE",
-    about:{de:"Menschenrechtliche und umweltbezogene Sorgfaltspflichten in der Lieferkette für Unternehmen ab 1.000 Beschäftigten in Deutschland: Risikoanalyse, Grundsatzerklärung, Präventions- und Abhilfemaßnahmen, Beschwerdeverfahren; auf EU-Ebene die CSDDD, deren Anwendung durch die Omnibus-Richtlinie auf Juli 2028 verschoben wurde. Eine Änderung des LkSG zur Streichung der Berichtspflicht ist im Bundestag in Beratung.",en:"Human rights and environmental due diligence in the supply chain for companies with 1,000 or more employees in Germany: risk analysis, policy statement, preventive and remedial measures, complaints procedure; at EU level the CSDDD, whose application was postponed to July 2028 by the omnibus directive. An LkSG amendment removing the reporting duty is under deliberation in the Bundestag."}, topic:"ESG", ents:["CI","AM","IF","PI","INS","OTH"],
-    n:{de:"Lieferkettensorgfaltspflichtengesetz (LkSG) & CSDDD",en:"Supply Chain Due Diligence Act (LkSG) & CSDDD"},
-    alias:"LkSG, Lieferkettengesetz, Lieferkettensorgfaltspflichtengesetz, CSDDD, CS3D, Supply Chain Due Diligence, Sorgfaltspflichten",
-    ref:"LkSG, RL (EU) 2024/1760, RL (EU) 2025/794", cond:null,
-    refUrl:"https://www.gesetze-im-internet.de/lksg/",
+  { id:"lksg", jur:"EU",
+    about:{de:"EU-Richtlinie über Sorgfaltspflichten von Unternehmen im Hinblick auf Nachhaltigkeit; ihre Anwendung wurde durch die Omnibus-Richtlinie auf Juli 2028 verschoben.",en:"EU directive on corporate sustainability due diligence; the Omnibus Directive postponed its application to July 2028."}, topic:"ESG", ents:["CI","AM","IF","PI","INS","OTH"],
+    n:{de:"Lieferkettenrichtlinie (CSDDD)",en:"Corporate Sustainability Due Diligence Directive (CSDDD)"},
+    alias:"CSDDD, CS3D, Supply Chain Due Diligence, Lieferkettenrichtlinie",
+    ref:"RL (EU) 2024/1760, RL (EU) 2025/794", cond:null,
+    refUrl:"https://eur-lex.europa.eu/eli/dir/2024/1760/oj/deu",
     condL:{de:"nur ab 1.000 Beschäftigten im Inland",en:"only with 1,000+ employees in Germany"},
     /* Chronologie gegen BGBl., gesetze-im-internet.de und Cellar geprüft (Stand 02.09.2026). */
     u:[
@@ -4357,7 +4468,17 @@ export const FRAMEWORKS: Framework[] = [
        url:"https://eur-lex.europa.eu/eli/dir/2024/1760/oj/deu",
        ti:{de:"CSDDD: EU-Richtlinie über Sorgfaltspflichten von Unternehmen im Hinblick auf Nachhaltigkeit veröffentlicht",en:"CSDDD: EU Corporate Sustainability Due Diligence Directive published"},
        s:{de:"Verpflichtet große Unternehmen zu risikobasierten Sorgfaltspflichten für Menschenrechte und Umwelt entlang der Aktivitätskette und zu einem Klimaübergangsplan. Für den Finanzsektor bleiben nachgelagerte Geschäftsbeziehungen zunächst ausgenommen; eine Überprüfungsklausel ist vorgesehen.",
-          en:"Obliges large companies to risk-based human rights and environmental due diligence along the chain of activities and to a climate transition plan. Downstream business relationships of the financial sector are initially exempt; a review clause is included."}},
+          en:"Obliges large companies to risk-based human rights and environmental due diligence along the chain of activities and to a climate transition plan. Downstream business relationships of the financial sector are initially exempt; a review clause is included."}}
+    ]},
+
+  { id:"lksgde", jur:"DE", parent:"lksg", sn:{de:"Deutschland: LkSG",en:"Germany: LkSG"},
+    about:{de:"Menschenrechtliche und umweltbezogene Sorgfaltspflichten in der Lieferkette für Unternehmen ab 1.000 Beschäftigten in Deutschland: Risikoanalyse, Grundsatzerklärung, Präventions- und Abhilfemaßnahmen, Beschwerdeverfahren. Eine Änderung zur Streichung der Berichtspflicht ist im Bundestag in Beratung.",en:"Human rights and environmental due diligence in supply chains for companies with at least 1,000 employees in Germany. An amendment removing the reporting duty is before the Bundestag."}, topic:"ESG", ents:["CI","AM","IF","PI","INS","OTH"],
+    n:{de:"Lieferkettensorgfaltspflichtengesetz (LkSG)",en:"German Supply Chain Due Diligence Act (LkSG)"},
+    alias:"LkSG, Lieferkettengesetz, Lieferkettensorgfaltspflichtengesetz",
+    ref:"LkSG", cond:null,
+    refUrl:"https://www.gesetze-im-internet.de/lksg/",
+    condL:{de:"nur ab 1.000 Beschäftigten im Inland",en:"only with 1,000+ employees in Germany"},
+    u:[
       {refnum:"BGBl. 2021 I S. 2959", eff:"01.01.2023", d:"22.07.2021", t:{de:"Gesetz",en:"Act"}, src:"recht.bund.de",
        url:"https://www.gesetze-im-internet.de/lksg/",
        ti:{de:"Lieferkettensorgfaltspflichtengesetz verkündet",en:"Supply Chain Due Diligence Act promulgated"},
@@ -4365,20 +4486,15 @@ export const FRAMEWORKS: Framework[] = [
           en:"Applies since 1 Jan 2023 to companies with 3,000 or more and since 1 Jan 2024 to companies with 1,000 or more employees in Germany. The Federal Office for Economic Affairs and Export Control supervises compliance; it discontinued the review of reports under §§ 12, 13 LkSG as of 1 Oct 2025."}}
     ]},
 
-  { id:"consumer", jur:"EU+DE",
-    about:{de:"Aufsichtlicher Verbraucherschutz im Kreditgeschäft: die Verbraucherkreditrichtlinie CCD II und ihre Umsetzung, Kreditwürdigkeitsprüfung, vorvertragliche Informations- und Erläuterungspflichten, Vorgaben für Werbung und Kostendarstellung, Erlaubnisfragen für Kreditgeber und Kreditvermittler sowie die BaFin-Aufsichtspraxis zum kollektiven Verbraucherschutz.",en:"Supervisory consumer protection in lending: the Consumer Credit Directive CCD II and its transposition, creditworthiness assessment, pre-contractual information and explanation duties, rules on advertising and cost disclosure, authorisation of lenders and credit intermediaries, and BaFin's supervisory practice on collective consumer protection."}, topic:"CONS", ents:["CI","PI","OTH"],
-    n:{de:"Verbraucherschutz im Finanzgeschäft (CCD II)",en:"Consumer protection in finance (CCD II)"},
-    alias:"Verbraucherschutz, Consumer Protection, Verbraucherkredit, Verbraucherdarlehen, CCD II, CCD2, Verbraucherkreditrichtlinie, Kreditwürdigkeitsprüfung, Restschuldversicherung, Kreditvermittler, kollektiver Verbraucherschutz",
-    ref:"RL (EU) 2023/2225 (CCD II), KWG, § 18a KWG, § 4 Abs. 1a FinDAG", cond:{k:"cli",any:["retail"]},
+  { id:"consumer", jur:"EU",
+    about:{de:"EU-Verbraucherschutz im Kreditgeschäft: Verbraucherkreditrichtlinie CCD II, Kreditwürdigkeitsprüfung, vorvertragliche Informationspflichten sowie EU-Rechtsprechung zu Verbraucherverträgen.",en:"EU consumer protection in lending: CCD II, creditworthiness assessment, pre-contractual information and EU case law on consumer contracts."}, topic:"CONS", ents:["CI","PI","OTH"],
+    n:{de:"Verbraucherkreditrichtlinie (CCD II)",en:"Consumer Credit Directive (CCD II)"},
+    alias:"Verbraucherschutz, Consumer Protection, Verbraucherkredit, CCD II, CCD2, Verbraucherkreditrichtlinie, Kreditwürdigkeitsprüfung",
+    ref:"RL (EU) 2023/2225 (CCD II)", cond:{k:"cli",any:["retail"]},
     refUrl:"https://eur-lex.europa.eu/eli/dir/2023/2225/oj/eng",
     condL:{de:"nur im Privatkundengeschäft",en:"only in retail business"},
     /* Chronologie inkl. früherer Fassungen gegen EUR-Lex/Cellar, bafin.de, recht.bund.de bzw. eba.europa.eu geprüft (Stand 03.09.2026). */
     u:[
-      {eff:"20.11.2026", d:"17.04.2026", t:{de:"Gesetz",en:"Act"}, src:"bundestag.de",
-       url:"https://www.bundestag.de/dokumente/textarchiv/2026/kw16-de-verbraucherkreditvertraege-1158224",
-       ti:{de:"Bundestag beschließt Gesetz zur Umsetzung der Verbraucherkreditrichtlinie 2023",en:"Bundestag adopts the act implementing the 2023 Consumer Credit Directive"},
-       s:{de:"Das Gesetz überführt die CCD II in BGB, EGBGB und KWG: erweiterter Anwendungsbereich auf Kleinkredite und Buy-now-pay-later, verschärfte Kreditwürdigkeitsprüfung, neue Werbe- und Informationsvorgaben, das neue Aufsichtsregime für Absatzfinanzierer (AbsFinAG) sowie erstmals gesetzliche Regeln für Scoring und automatisierte Entscheidungen im Datenschutzrecht. Anwendung ab 20.11.2026.",
-          en:"The act transposes CCD II into the BGB, EGBGB and KWG: extended scope covering small loans and buy-now-pay-later, stricter creditworthiness assessment, new advertising and information rules, the new supervisory regime for sales financiers (AbsFinAG) and, for the first time, statutory data protection rules on scoring and automated decisions. Applicable from 20 November 2026."}},
       {refnum:"RL (EU) 2023/2225", eff:"20.11.2026", d:"30.10.2023", t:{de:"Richtlinie",en:"Directive"}, src:"eur-lex.europa.eu",
        url:"https://eur-lex.europa.eu/eli/dir/2023/2225/oj/deu",
        ti:{de:"Verbraucherkreditrichtlinie II (CCD II) im Amtsblatt",en:"Consumer Credit Directive II (CCD II) in the Official Journal"},
@@ -4391,7 +4507,22 @@ export const FRAMEWORKS: Framework[] = [
           en:"Directive 2008/48/EC harmonises pre-contractual information (standard form), the annual percentage rate, a 14-day right of withdrawal and early repayment for consumer credit between EUR 200 and 75,000. Transposition by 11 June 2010; replaced by CCD II."}}
     ]},
 
-  { id:"absfinag", jur:"DE",
+  { id:"consumerde", jur:"DE", parent:"consumer", sn:{de:"Deutschland: Verbraucherschutz",en:"Germany: consumer protection"},
+    about:{de:"Deutsche Umsetzung der CCD II, Erlaubnisfragen für Kreditgeber und Kreditvermittler sowie die BaFin-Aufsichtspraxis zum kollektiven Verbraucherschutz.",en:"German transposition of CCD II, licensing of creditors and intermediaries and BaFin's collective consumer protection practice."}, topic:"CONS", ents:["CI","PI","OTH"],
+    n:{de:"Verbraucherschutz im Finanzgeschäft: Deutschland",en:"Consumer protection in financial services: Germany"},
+    alias:"Verbraucherdarlehen, Restschuldversicherung, Kreditvermittler, kollektiver Verbraucherschutz",
+    ref:"KWG, § 18a KWG, § 4 Abs. 1a FinDAG", cond:{k:"cli",any:["retail"]},
+    refUrl:"https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Meldung/2026/meldung_2026_10_13_konsultation_09_2026_aenderungsverordnung_sachkunde.html",
+    condL:{de:"nur im Privatkundengeschäft",en:"only in retail business"},
+    u:[
+      {eff:"20.11.2026", d:"17.04.2026", t:{de:"Gesetz",en:"Act"}, src:"bundestag.de",
+       url:"https://www.bundestag.de/dokumente/textarchiv/2026/kw16-de-verbraucherkreditvertraege-1158224",
+       ti:{de:"Bundestag beschließt Gesetz zur Umsetzung der Verbraucherkreditrichtlinie 2023",en:"Bundestag adopts the act implementing the 2023 Consumer Credit Directive"},
+       s:{de:"Das Gesetz überführt die CCD II in BGB, EGBGB und KWG: erweiterter Anwendungsbereich auf Kleinkredite und Buy-now-pay-later, verschärfte Kreditwürdigkeitsprüfung, neue Werbe- und Informationsvorgaben, das neue Aufsichtsregime für Absatzfinanzierer (AbsFinAG) sowie erstmals gesetzliche Regeln für Scoring und automatisierte Entscheidungen im Datenschutzrecht. Anwendung ab 20.11.2026.",
+          en:"The act transposes CCD II into the BGB, EGBGB and KWG: extended scope covering small loans and buy-now-pay-later, stricter creditworthiness assessment, new advertising and information rules, the new supervisory regime for sales financiers (AbsFinAG) and, for the first time, statutory data protection rules on scoring and automated decisions. Applicable from 20 November 2026."}}
+    ]},
+
+  { id:"absfinag", jur:"DE", parent:"consumer", sn:{de:"Deutschland: AbsFinAG",en:"Germany: AbsFinAG"},
     about:{de:"Neues Aufsichtsregime für Absatzfinanzierer: Händler, Dienstleister und Plattformen, die Verbrauchern Zahlungsaufschübe, Ratenzahlungen oder Rechnungskauf (Buy now, pay later) anbieten, müssen sich bei der BaFin registrieren; Kreditinstitute melden Abtretungsvereinbarungen mit Absatzfinanzierern.",en:"New supervisory regime for sales-financing providers: merchants, service providers and platforms offering consumers deferred payment, instalments or buy-now-pay-later must register with BaFin; credit institutions report assignment arrangements with such providers."}, topic:"CONS", ents:["CI","PI","OTH"],
     n:{de:"AbsFinAG: Aufsicht über Absatzfinanzierung (BNPL)",en:"AbsFinAG: supervision of sales financing (BNPL)"},
     alias:"AbsFinAG, Absatzfinanzierung, BNPL, Buy Now Pay Later, Rechnungskauf, Ratenzahlung, Zahlungsaufschub, Händlerkredit, Klarna, PayPal Ratenkauf",
@@ -4773,27 +4904,36 @@ export const FRAMEWORKS: Framework[] = [
           en:"Regulation (EU) 2024/2847 obliges manufacturers of products with digital elements to security by design, vulnerability management and CE marking. Reporting duties for actively exploited vulnerabilities apply from 11 September 2026, the remaining obligations from 11 December 2027."}}
     ]},
 
-  { id:"krzwmg", jur:"EU+DE",
-    about:{de:"Aufsichtsregime für den Verkauf notleidender Kredite und für Kreditdienstleister: Erlaubnispflicht, Informationspflichten beim NPL-Verkauf, Datentemplates und Verhaltensregeln gegenüber Kreditnehmern. Setzt die EU-Kreditzweitmarktrichtlinie um.",
-           en:"Supervisory regime for selling non-performing loans and for credit servicers: licensing, information duties on NPL sales, data templates and conduct rules towards borrowers. Transposes the EU directive on credit servicers and credit purchasers."},
+  { id:"krzwmg", jur:"EU",
+    about:{de:"EU-Regime für den Verkauf notleidender Kredite und für Kreditdienstleister: Erlaubnis, Informationspflichten beim Verkauf, Datentemplates und Verhalten gegenüber Kreditnehmern.",en:"EU regime for the sale of non-performing loans and for credit servicers: authorisation, information duties, data templates and conduct towards borrowers."},
     topic:"PRU", ents:["CI","OTH"],
-    n:{de:"Verkauf notleidender Kredite und Kreditdienstleister (Kreditzweitmarktgesetz, KrZwMG)",en:"Sale of non-performing loans and credit servicers (Secondary Credit Market Act, KrZwMG)"},
-    alias:"KrZwMG, Kreditzweitmarktgesetz, NPL, notleidende Kredite, Non-performing Loans, Kreditdienstleister, Credit Servicer, Kreditkäufer, NPL-Richtlinie",
-    ref:"KrZwMG, RL (EU) 2021/2167", cond:{k:"act",any:["lending"]},
-    refUrl:"https://www.gesetze-im-internet.de/krzwmg/",
+    n:{de:"Kreditzweitmarktrichtlinie (NPL)",en:"Credit Servicers Directive (NPL)"},
+    alias:"NPL, notleidende Kredite, Non-performing Loans, Kreditdienstleister, Credit Servicer, Kreditkäufer, NPL-Richtlinie",
+    ref:"RL (EU) 2021/2167", cond:{k:"act",any:["lending"]},
+    refUrl:"https://eur-lex.europa.eu/eli/dir/2021/2167/oj/deu",
     condL:{de:"nur im Kreditgeschäft",en:"only where lending is conducted"},
     /* Chronologie inkl. früherer Fassungen gegen EUR-Lex/Cellar, bafin.de, recht.bund.de bzw. eba.europa.eu geprüft (Stand 03.09.2026). */
     u:[
-      {d:"30.12.2023", eff:"30.12.2023", t:{de:"Gesetz",en:"Act"}, src:"recht.bund.de",
-       url:"https://www.gesetze-im-internet.de/krzwmg/",
-       ti:{de:"Kreditzweitmarktgesetz in Kraft: Erlaubnispflicht für Kreditdienstleistungsinstitute",en:"Secondary Credit Market Act in force: licensing for credit servicing institutions"},
-       s:{de:"Kreditdienstleister brauchen eine BaFin-Erlaubnis und unterliegen laufender Aufsicht; Banken müssen Kreditkäufern beim Verkauf notleidender Kredite standardisierte Datentemplates bereitstellen und halbjährlich über NPL-Verkäufe berichten. Bestehende Anbieter hatten bis zum 29.06.2024 Zeit für den Erlaubnisantrag.",
-          en:"Credit servicers need a BaFin licence and are subject to ongoing supervision; banks must provide standardised data templates to credit purchasers when selling non-performing loans and report NPL sales semi-annually. Existing providers had until 29 June 2024 to apply for a licence."}},
       {refnum:"RL (EU) 2021/2167", eff:"30.12.2023", d:"08.12.2021", t:{de:"Richtlinie",en:"Directive"}, src:"eur-lex.europa.eu",
        url:"https://eur-lex.europa.eu/eli/dir/2021/2167/oj/deu",
        ti:{de:"Kreditzweitmarktrichtlinie im Amtsblatt veröffentlicht",en:"Credit Servicers Directive published in the Official Journal"},
        s:{de:"Die Richtlinie (EU) 2021/2167 schafft ein EU-Zulassungsregime für Kreditdienstleister, Informationspflichten beim Verkauf notleidender Kredite und Schutzregeln für Kreditnehmer, um den Sekundärmarkt für NPL zu entwickeln. Umsetzung bis 29.12.2023.",
           en:"Directive (EU) 2021/2167 creates an EU authorisation regime for credit servicers, information duties when selling non-performing loans and borrower protection rules to develop the secondary NPL market. Transposition by 29 December 2023."}}
+    ]},
+
+  { id:"krzwmgde", jur:"DE", parent:"krzwmg", sn:{de:"Deutschland: KrZwMG",en:"Germany: KrZwMG"},
+    about:{de:"Aufsichtsregime für den Verkauf notleidender Kredite und für Kreditdienstleister: Erlaubnispflicht, Informationspflichten beim NPL-Verkauf, Datentemplates und Verhaltensregeln gegenüber Kreditnehmern. Setzt die EU-Kreditzweitmarktrichtlinie um.",en:"Supervisory regime for selling non-performing loans and for credit servicers: licensing, information duties on NPL sales, data templates and conduct rules towards borrowers. Transposes the EU directive on credit servicers and credit purchasers."}, topic:"PRU", ents:["CI","OTH"],
+    n:{de:"Kreditzweitmarktgesetz (KrZwMG)",en:"German Secondary Credit Market Act (KrZwMG)"},
+    alias:"KrZwMG, Kreditzweitmarktgesetz, Kreditdienstleistungsinstitut",
+    ref:"KrZwMG", cond:{k:"act",any:["lending"]},
+    refUrl:"https://www.gesetze-im-internet.de/krzwmg/",
+    condL:{de:"nur im Kreditgeschäft",en:"only where lending is conducted"},
+    u:[
+      {d:"30.12.2023", eff:"30.12.2023", t:{de:"Gesetz",en:"Act"}, src:"recht.bund.de",
+       url:"https://www.gesetze-im-internet.de/krzwmg/",
+       ti:{de:"Kreditzweitmarktgesetz in Kraft: Erlaubnispflicht für Kreditdienstleistungsinstitute",en:"Secondary Credit Market Act in force: licensing for credit servicing institutions"},
+       s:{de:"Kreditdienstleister brauchen eine BaFin-Erlaubnis und unterliegen laufender Aufsicht; Banken müssen Kreditkäufern beim Verkauf notleidender Kredite standardisierte Datentemplates bereitstellen und halbjährlich über NPL-Verkäufe berichten. Bestehende Anbieter hatten bis zum 29.06.2024 Zeit für den Erlaubnisantrag.",
+          en:"Credit servicers need a BaFin licence and are subject to ongoing supervision; banks must provide standardised data templates to credit purchasers when selling non-performing loans and report NPL sales semi-annually. Existing providers had until 29 June 2024 to apply for a licence."}}
     ]},
 
   /* Chronologie geprüft gegen eba.europa.eu (Stand 30.10.2026). */
@@ -4834,7 +4974,7 @@ export const FRAMEWORKS: Framework[] = [
           en:"Credit institutions selling non-performing credit agreements must provide prospective purchasers with information on the credit exposures in the banking book using the prescribed data templates. The templates distinguish mandatory from optional data fields; selling institutions must prepare their data for portfolio sales accordingly."}}
     ]},
 
-  { id:"iref", jur:"EU+DE",
+  { id:"iref", jur:"EU",
     about:{de:"Integriertes Meldewesen des Eurosystems: Die statistischen Meldungen (BSI, MIR, SHS, AnaCredit) werden in einer EZB-Verordnung mit einem gemeinsamen Datenmodell zusammengeführt. Ersetzt perspektivisch nationale Statistikmeldungen an die Bundesbank.",
            en:"The Eurosystem's integrated reporting framework: statistical reporting (BSI, MIR, SHS, AnaCredit) is consolidated in one ECB regulation with a common data model. Set to replace national statistical reporting to the Bundesbank."},
     topic:"REP", ents:["CI"],
@@ -4919,15 +5059,38 @@ export const FRAMEWORKS: Framework[] = [
           en:"New loans have been in scope since 30 June 2021, renegotiated existing loans since 30 June 2022; full application to monitoring and data requirements applied from 30 June 2024. The guidelines require ESG factors in creditworthiness assessments and technology-enabled credit processes with clear model governance."}}
     ]},
 
-  { id:"fitproper", jur:"EU+DE",
-    about:{de:"Eignungsanforderungen an Geschäftsleiter, Aufsichtsorgane und Inhaber von Schlüsselfunktionen: fachliche Qualifikation, Zuverlässigkeit, Zeitverfügbarkeit, kollektive Eignung und Diversität. Dazu Anzeige- und Prüfverfahren bei BaFin, Bundesbank und EZB. Seit dem BRUBEG (31.03.2026) gilt im KWG ein eigenes Eignungsregime für Inhaber von Schlüsselfunktionen (§ 25e KWG).",
-           en:"Suitability requirements for management bodies, supervisory boards and key function holders: expertise, reputation, time commitment, collective suitability and diversity. Plus the notification and assessment procedures at BaFin, the Bundesbank and the ECB. Since the BRUBEG (31 March 2026) the KWG contains a separate suitability regime for key function holders (section 25e KWG)."},
+  { id:"fitproper", jur:"EU",
+    about:{de:"Gemeinsame EBA/ESMA-Leitlinien zur Eignung von Mitgliedern des Leitungsorgans und Inhabern von Schlüsselfunktionen: Qualifikation, Zuverlässigkeit, Zeitverfügbarkeit, kollektive Eignung und Diversität.",en:"Joint EBA/ESMA guidelines on the suitability of management body members and key function holders."},
     topic:"GOV", ents:["CI","IF","AM","INS","PI"],
-    n:{de:"Fit & Proper: Eignung von Geschäftsleitern und Aufsichtsorganen",en:"Fit & proper: suitability of management and supervisory bodies"},
-    alias:"Fit and Proper, Fit & Proper, Eignungsprüfung, Geschäftsleiter, Aufsichtsrat, Verwaltungsrat, Schlüsselfunktionen, Schlüsselfunktionsinhaber, Key Function Holder, § 25e KWG, BRUBEG, EBA/GL/2021/06, Rundschreiben 11/2025, FAP-Anzeigen, Merkblatt Geschäftsleiter, Merkblatt Aufsichtsorgane",
-    ref:"EBA/GL/2021/06, §§ 25c–25e KWG, BaFin-Rundschreiben 11/2025", cond:null,
+    n:{de:"Fit & Proper: EBA/ESMA-Leitlinien",en:"Fit & proper: EBA/ESMA guidelines"},
+    alias:"Fit and Proper, Fit & Proper, Eignungsprüfung, Schlüsselfunktionen, Key Function Holder, EBA/GL/2021/06",
+    ref:"EBA/GL/2021/06", cond:null,
     refUrl:"https://www.eba.europa.eu/publications-and-media/press-releases/eba-and-esma-launch-consultation-revised-suitability-assessment-framework-banks-and-investment-firms",
     /* Chronologie inkl. früherer Fassungen gegen EUR-Lex/Cellar, bafin.de, recht.bund.de bzw. eba.europa.eu geprüft (Stand 06.09.2026; BRUBEG-Verlauf gegen DIP, bundestag.de, recht.bund.de, bafin.de, bundesbank.de und gesetze-im-internet.de geprüft). */
+    u:[
+      {refnum:"EBA/CP/2026/03", d:"25.02.2026", deadline:"25.05.2026", t:{de:"Konsultation",en:"Consultation"}, src:"eba.europa.eu",
+       url:"https://www.eba.europa.eu/publications-and-media/press-releases/eba-and-esma-launch-consultation-revised-suitability-assessment-framework-banks-and-investment-firms",
+       ti:{de:"EBA und ESMA konsultieren überarbeitete Fit-&-Proper-Leitlinien",en:"EBA and ESMA consult on revised fit-and-proper guidelines"},
+       s:{de:"Die Neufassung übernimmt die CRD-VI-Anforderungen für große Institute, vereinheitlicht Eignungsfragebogen, Lebenslauf und interne Eignungsbewertung und konkretisiert die Anforderungen an Inhaber von Schlüsselfunktionen. Die Konsultation lief bis zum 25.05.2026.",
+          en:"The revision incorporates the CRD VI requirements for large institutions, harmonises the suitability questionnaire, CV and internal suitability assessment, and specifies the requirements for key function holders. The consultation ran until 25 May 2026."}},
+      {refnum:"EBA/GL/2021/06", eff:"31.12.2021", d:"02.07.2021", t:{de:"Leitlinien",en:"Guidelines"}, src:"eba.europa.eu",
+       url:"https://www.eba.europa.eu/publications-and-media/press-releases/eba-and-esma-publish-final-guidance-fit-and-proper",
+       ti:{de:"Überarbeitete gemeinsame EBA/ESMA-Leitlinien zur Eignungsprüfung (EBA/GL/2021/06)",en:"Revised joint EBA/ESMA guidelines on suitability assessment (EBA/GL/2021/06)"},
+       s:{de:"Die Neufassung berücksichtigt CRD V und IFD: Geldwäsche- und Terrorismusfinanzierungsrisiken als Teil der Eignungsprüfung, Geschlechterdiversität im Leitungsorgan, Kreditgeschäfte mit Mitgliedern des Leitungsorgans und Anwendung auf Wertpapierfirmen. Anwendung ab 31.12.2021; ersetzt EBA/GL/2017/12.",
+          en:"The recast reflects CRD V and IFD: money laundering and terrorist financing risk as part of the suitability assessment, gender diversity in the management body, loans to members of the management body and application to investment firms. Applicable from 31 December 2021; replaces EBA/GL/2017/12."}},
+      {refnum:"EBA/GL/2017/12", eff:"30.06.2018", d:"26.09.2017", t:{de:"Leitlinien",en:"Guidelines"}, src:"eba.europa.eu",
+       url:"https://www.eba.europa.eu/publications-and-media/press-releases/eba-and-esma-publish-final-guidance-fit-and-proper",
+       ti:{de:"Gemeinsame EBA/ESMA-Leitlinien zur Eignung von Mitgliedern des Leitungsorgans und Inhabern von Schlüsselfunktionen (EBA/GL/2017/12)",en:"Joint EBA/ESMA guidelines on the suitability of members of the management body and key function holders (EBA/GL/2017/12)"},
+       s:{de:"Die Leitlinien konkretisieren CRD IV und MiFID II: Kriterien für Kenntnisse, Erfahrung, Zuverlässigkeit, Unabhängigkeit, Zeitaufwand und kollektive Eignung sowie Verfahren der Eignungsprüfung durch Institute und Aufsicht. Anwendung ab 30.06.2018; abgelöst durch EBA/GL/2021/06.",
+          en:"The guidelines specify CRD IV and MiFID II: criteria for knowledge, experience, reputation, independence, time commitment and collective suitability as well as assessment procedures by institutions and supervisors. Applicable from 30 June 2018; replaced by EBA/GL/2021/06."}}
+    ]},
+
+  { id:"fitproperde", jur:"DE", parent:"fitproper", sn:{de:"Deutschland: KWG, VAG, BaFin",en:"Germany: KWG, VAG, BaFin"},
+    about:{de:"Deutsche Eignungsanforderungen an Geschäftsleiter, Aufsichtsorgane und Inhaber von Schlüsselfunktionen samt Anzeige- und Prüfverfahren. Seit dem BRUBEG (31.03.2026) gilt im KWG ein eigenes Eignungsregime für Inhaber von Schlüsselfunktionen (§ 25e KWG).",en:"German suitability requirements for managers, supervisory bodies and key function holders, including notification procedures. Since the BRUBEG (31 March 2026) the KWG has its own regime for key function holders (section 25e)."}, topic:"GOV", ents:["CI","IF","AM","INS","PI"],
+    n:{de:"Fit & Proper: KWG, VAG und BaFin",en:"Fit & proper: KWG, VAG and BaFin"},
+    alias:"Geschäftsleiter, Aufsichtsrat, Verwaltungsrat, § 25e KWG, BRUBEG, Rundschreiben 11/2025, FAP-Anzeigen, Merkblatt Geschäftsleiter, Merkblatt Aufsichtsorgane",
+    ref:"§§ 25c–25e KWG, BaFin-Rundschreiben 11/2025", cond:null,
+    refUrl:"https://www.recht.bund.de/bgbl/1/2026/81/VO.html",
     u:[
       {d:"04.09.2026", t:{de:"Mitteilung",en:"Statement"}, src:"bafin.de",
        url:"https://www.bafin.de/DE/unternehmen-maerkte/aufsicht/banken-institute/kreditinstitute/anzeige-meldepflichten/fap-anzeigen/fap-anzeigen_node.html",
@@ -4939,11 +5102,6 @@ export const FRAMEWORKS: Framework[] = [
        ti:{de:"BRUBEG in Kraft: Fit & Proper für Inhaber von Schlüsselfunktionen im KWG (§ 25e KWG)",en:"BRUBEG in force: fit and proper for key function holders in the KWG (section 25e KWG)"},
        s:{de:"Seit 31.03.2026 müssen Inhaber von Schlüsselfunktionen fachlich geeignet und zuverlässig sein (§ 25e KWG); die Leiter der internen Kontrollfunktionen und der Leiter Finanzen gelten als Inhaber besonderer Schlüsselfunktionen (§ 1 Abs. 2d KWG). Institute brauchen Verfahren zur Identifizierung und zur laufenden Eignungsprüfung, die Geschäftsleiter verantworten sie persönlich (§ 25c Abs. 4a Nr. 7 KWG). Große Unternehmen zeigen Ernennung und Abberufung der BaFin an (§ 24 Abs. 1 Nr. 15b, 16 KWG); die BaFin kann die Abberufung verlangen und Zwangsgelder unmittelbar gegen die Personen verhängen (§ 25e Abs. 3, § 50 KWG). Geschäftsleiter und Vorsitzende des Aufsichtsorgans großer Unternehmen sind spätestens 30 Arbeitstage vor Amtsübernahme anzuzeigen (§ 24 Abs. 1 Nr. 1 und 15 KWG); die Frist gilt für Anzeigepflichten, die ab 01.04.2026 entstehen (§ 64c Abs. 2 KWG).",
           en:"Since 31 March 2026 key function holders must be professionally qualified and reliable (section 25e KWG); the heads of the internal control functions and the head of finance count as holders of special key functions (section 1(2d) KWG). Institutions need procedures for identifying them and for ongoing suitability assessment, for which the managing directors are personally responsible (section 25c(4a) no. 7 KWG). Large undertakings notify BaFin of appointments and removals (section 24(1) nos. 15b, 16 KWG); BaFin may demand removal and impose periodic penalty payments directly on the persons concerned (sections 25e(3), 50 KWG). Managing directors and chairs of the supervisory body of large undertakings must be notified at least 30 working days before taking office (section 24(1) nos. 1 and 15 KWG); the deadline applies to notification duties arising from 1 April 2026 (section 64c(2) KWG)."}},
-      {refnum:"EBA/CP/2026/03", d:"25.02.2026", deadline:"25.05.2026", t:{de:"Konsultation",en:"Consultation"}, src:"eba.europa.eu",
-       url:"https://www.eba.europa.eu/publications-and-media/press-releases/eba-and-esma-launch-consultation-revised-suitability-assessment-framework-banks-and-investment-firms",
-       ti:{de:"EBA und ESMA konsultieren überarbeitete Fit-&-Proper-Leitlinien",en:"EBA and ESMA consult on revised fit-and-proper guidelines"},
-       s:{de:"Die Neufassung übernimmt die CRD-VI-Anforderungen für große Institute, vereinheitlicht Eignungsfragebogen, Lebenslauf und interne Eignungsbewertung und konkretisiert die Anforderungen an Inhaber von Schlüsselfunktionen. Die Konsultation lief bis zum 25.05.2026.",
-          en:"The revision incorporates the CRD VI requirements for large institutions, harmonises the suitability questionnaire, CV and internal suitability assessment, and specifies the requirements for key function holders. The consultation ran until 25 May 2026."}},
       {refnum:"Rundschreiben 11/2025 (BA)", d:"22.10.2025", eff:"01.01.2026", t:{de:"Rundschreiben",en:"Circular"}, src:"bafin.de",
        url:"https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Rundschreiben/2025/rs_geschaeftsleiter_KWG_ZAG_KAGB.html",
        ti:{de:"BaFin-Rundschreiben 11/2025: neue Fit-&-Proper-Anforderungen an Geschäftsleiter und Aufsichtsorgane nach KWG",en:"BaFin circular 11/2025: new fit-and-proper requirements for managing directors and supervisory bodies under the KWG"},
@@ -4954,39 +5112,23 @@ export const FRAMEWORKS: Framework[] = [
        ti:{de:"BaFin-Merkblatt: Mindestanzahl der Geschäftsleiter bei Wertpapierinstituten",en:"BaFin guidance: minimum number of managing directors at investment firms"},
        s:{de:"Auch kleine Wertpapierinstitute brauchen in bestimmten Konstellationen zwei Geschäftsleiter. Für bestehende Institute galt eine Übergangsfrist von einem Jahr bis zum 11.09.2025.",
           en:"Even small investment firms need two managing directors in certain constellations. Existing firms had a one-year transition period until 11 September 2025."}},
-      {refnum:"EBA/GL/2021/06", eff:"31.12.2021", d:"02.07.2021", t:{de:"Leitlinien",en:"Guidelines"}, src:"eba.europa.eu",
-       url:"https://www.eba.europa.eu/publications-and-media/press-releases/eba-and-esma-publish-final-guidance-fit-and-proper",
-       ti:{de:"Überarbeitete gemeinsame EBA/ESMA-Leitlinien zur Eignungsprüfung (EBA/GL/2021/06)",en:"Revised joint EBA/ESMA guidelines on suitability assessment (EBA/GL/2021/06)"},
-       s:{de:"Die Neufassung berücksichtigt CRD V und IFD: Geldwäsche- und Terrorismusfinanzierungsrisiken als Teil der Eignungsprüfung, Geschlechterdiversität im Leitungsorgan, Kreditgeschäfte mit Mitgliedern des Leitungsorgans und Anwendung auf Wertpapierfirmen. Anwendung ab 31.12.2021; ersetzt EBA/GL/2017/12.",
-          en:"The recast reflects CRD V and IFD: money laundering and terrorist financing risk as part of the suitability assessment, gender diversity in the management body, loans to members of the management body and application to investment firms. Applicable from 31 December 2021; replaces EBA/GL/2017/12."}},
       {d:"29.12.2020", eff:"01.01.2021", t:{de:"Merkblatt",en:"Guidance"}, src:"bafin.de",
        url:"https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Merkblatt/mb_geschaeftsleiter_KWG_ZAG_KAGB.html",
        ti:{de:"BaFin überarbeitet Merkblätter zu Geschäftsleitern und Aufsichtsorganen",en:"BaFin revises guidance notes on managing directors and supervisory bodies"},
        s:{de:"Die Neufassungen der Merkblätter zu Geschäftsleitern (KWG, ZAG, KAGB) und zu Mitgliedern von Verwaltungs- und Aufsichtsorganen (KWG, KAGB) beschreiben Sachkunde, Zuverlässigkeit, zeitliche Verfügbarkeit und die Anzeigepflichten samt einzureichender Unterlagen. Für Prüfungszwecke galten sie ab 01.01.2021; im KWG-Bereich seit 01.01.2026 durch das Rundschreiben 11/2025 abgelöst.",
-          en:"The recast guidance notes on managing directors (KWG, ZAG, KAGB) and on members of administrative and supervisory bodies (KWG, KAGB) describe expertise, reliability, time commitment and the notification duties including the documents to be submitted. They applied for audit purposes from 1 January 2021; in the KWG area they were replaced by circular 11/2025 from 1 January 2026."}},
-      {refnum:"EBA/GL/2017/12", eff:"30.06.2018", d:"26.09.2017", t:{de:"Leitlinien",en:"Guidelines"}, src:"eba.europa.eu",
-       url:"https://www.eba.europa.eu/publications-and-media/press-releases/eba-and-esma-publish-final-guidance-fit-and-proper",
-       ti:{de:"Gemeinsame EBA/ESMA-Leitlinien zur Eignung von Mitgliedern des Leitungsorgans und Inhabern von Schlüsselfunktionen (EBA/GL/2017/12)",en:"Joint EBA/ESMA guidelines on the suitability of members of the management body and key function holders (EBA/GL/2017/12)"},
-       s:{de:"Die Leitlinien konkretisieren CRD IV und MiFID II: Kriterien für Kenntnisse, Erfahrung, Zuverlässigkeit, Unabhängigkeit, Zeitaufwand und kollektive Eignung sowie Verfahren der Eignungsprüfung durch Institute und Aufsicht. Anwendung ab 30.06.2018; abgelöst durch EBA/GL/2021/06.",
-          en:"The guidelines specify CRD IV and MiFID II: criteria for knowledge, experience, reputation, independence, time commitment and collective suitability as well as assessment procedures by institutions and supervisors. Applicable from 30 June 2018; replaced by EBA/GL/2021/06."}}
+          en:"The recast guidance notes on managing directors (KWG, ZAG, KAGB) and on members of administrative and supervisory bodies (KWG, KAGB) describe expertise, reliability, time commitment and the notification duties including the documents to be submitted. They applied for audit purposes from 1 January 2021; in the KWG area they were replaced by circular 11/2025 from 1 January 2026."}}
     ]},
 
-  { id:"mcd", jur:"EU+DE",
-    about:{de:"Verbraucherschutz bei Immobiliar-Verbraucherdarlehen: Kreditwürdigkeitsprüfung nach ImmoKWPLV, ESIS-Merkblatt, Beratungsstandards, Kopplungsverbote und Vorgaben für Vermittler. Die Kommission prüft seit 2021 eine Überarbeitung (Digitalisierung, grüne Hypotheken).",
-           en:"Consumer protection for residential mortgage credit: creditworthiness assessment under ImmoKWPLV, the ESIS sheet, advice standards, tying bans and rules for intermediaries. The Commission has been reviewing the directive since 2021 (digitalisation, green mortgages)."},
+  { id:"mcd", jur:"EU",
+    about:{de:"EU-Verbraucherschutz bei Wohnimmobilienkrediten: Kreditwürdigkeitsprüfung, ESIS-Merkblatt, Beratungsstandards, Kopplungsverbote und Vorgaben für Vermittler. Die Kommission prüft seit 2021 eine Überarbeitung.",en:"EU consumer protection for residential mortgage credit: creditworthiness, ESIS, advice standards, tying bans and intermediaries."},
     topic:"CONS", ents:["CI","OTH"],
-    n:{de:"Verbraucherschutz bei Immobilienkrediten (Wohnimmobilienkreditrichtlinie, MCD)",en:"Consumer protection in mortgage lending (Mortgage Credit Directive, MCD)"},
-    alias:"MCD, Mortgage Credit Directive, Wohnimmobilienkreditrichtlinie, WIKR, Immobiliar-Verbraucherdarlehen, ImmoKWPLV, ESIS, Baufinanzierung",
-    ref:"RL 2014/17/EU, §§ 491 ff. BGB, ImmoKWPLV", cond:{k:"cli",any:["retail"]},
+    n:{de:"Wohnimmobilienkreditrichtlinie (MCD)",en:"Mortgage Credit Directive (MCD)"},
+    alias:"MCD, Mortgage Credit Directive, Wohnimmobilienkreditrichtlinie, WIKR, ESIS",
+    ref:"RL 2014/17/EU", cond:{k:"cli",any:["retail"]},
     refUrl:"https://eur-lex.europa.eu/eli/dir/2014/17/oj/deu",
     condL:{de:"nur im Privatkundengeschäft",en:"only in retail business"},
     /* Chronologie inkl. früherer Fassungen gegen EUR-Lex/Cellar, bafin.de, recht.bund.de bzw. eba.europa.eu geprüft (Stand 03.09.2026). */
     u:[
-      {refnum:"BGBl. 2016 I S. 396", d:"11.03.2016", eff:"21.03.2016", t:{de:"Gesetz",en:"Act"}, src:"recht.bund.de",
-       url:"https://www.gesetze-im-internet.de/immokwplv/",
-       ti:{de:"Wohnimmobilienkreditrichtlinie in deutsches Recht umgesetzt",en:"Mortgage Credit Directive transposed into German law"},
-       s:{de:"Seit 21.03.2016 gelten verschärfte Kreditwürdigkeitsprüfungen, das ESIS-Merkblatt und Sachkundeanforderungen für Immobiliardarlehensvermittler. Die Leitlinien zur Kreditwürdigkeitsprüfung wurden 2018 in der ImmoKWPLV konkretisiert.",
-          en:"Since 21 March 2016 stricter creditworthiness assessments, the ESIS sheet and competence requirements for mortgage intermediaries apply. The creditworthiness guidelines were specified in the ImmoKWPLV ordinance in 2018."}},
       {refnum:"RL 2014/17/EU", eff:"21.03.2016", d:"28.02.2014", t:{de:"Richtlinie",en:"Directive"}, src:"eur-lex.europa.eu",
        url:"https://eur-lex.europa.eu/eli/dir/2014/17/oj/deu",
        ti:{de:"Wohnimmobilienkreditrichtlinie im Amtsblatt veröffentlicht",en:"Mortgage Credit Directive published in the Official Journal"},
@@ -4997,6 +5139,21 @@ export const FRAMEWORKS: Framework[] = [
        ti:{de:"RTS zur Mindestdeckung der Berufshaftpflicht von Immobiliarkreditvermittlern (Art. 29 MCD)",en:"RTS on the minimum professional indemnity insurance of mortgage credit intermediaries (Art. 29 MCD)"},
        s:{de:"Legt den Mindestbetrag der Berufshaftpflichtversicherung oder gleichwertigen Garantie fest, den Kreditvermittler für Immobiliar-Verbraucherdarlehen vorhalten müssen: 460.000 Euro je Schadensfall und 750.000 Euro für alle Schadensfälle eines Kalenderjahres. Betroffen sind Vermittler und Kreditgeber, die mit ihnen zusammenarbeiten und deren Zulassung prüfen; in Kraft seit 13.11.2014.",
           en:"Sets the minimum amount of professional indemnity insurance or comparable guarantee that credit intermediaries for residential mortgage credit must hold: EUR 460,000 per claim and EUR 750,000 for all claims in a calendar year. It concerns intermediaries and the creditors that work with them and check their authorisation; in force since 13 November 2014."}}
+    ]},
+
+  { id:"mcdde", jur:"DE", parent:"mcd", sn:{de:"Deutschland: Immobiliarkredit",en:"Germany: mortgage lending"},
+    about:{de:"Deutsche Regeln für Immobiliar-Verbraucherdarlehen, insbesondere §§ 491 ff. BGB und die Kreditwürdigkeitsprüfung nach ImmoKWPLV.",en:"German rules on consumer mortgage loans, in particular sections 491 et seq. BGB and the creditworthiness assessment under the ImmoKWPLV."}, topic:"CONS", ents:["CI","OTH"],
+    n:{de:"Immobiliar-Verbraucherdarlehen: Deutschland",en:"Consumer mortgage loans: Germany"},
+    alias:"Immobiliar-Verbraucherdarlehen, ImmoKWPLV, Baufinanzierung",
+    ref:"§§ 491 ff. BGB, ImmoKWPLV", cond:{k:"cli",any:["retail"]},
+    refUrl:"https://www.gesetze-im-internet.de/immokwplv/",
+    condL:{de:"nur im Privatkundengeschäft",en:"only in retail business"},
+    u:[
+      {refnum:"BGBl. 2016 I S. 396", d:"11.03.2016", eff:"21.03.2016", t:{de:"Gesetz",en:"Act"}, src:"recht.bund.de",
+       url:"https://www.gesetze-im-internet.de/immokwplv/",
+       ti:{de:"Wohnimmobilienkreditrichtlinie in deutsches Recht umgesetzt",en:"Mortgage Credit Directive transposed into German law"},
+       s:{de:"Seit 21.03.2016 gelten verschärfte Kreditwürdigkeitsprüfungen, das ESIS-Merkblatt und Sachkundeanforderungen für Immobiliardarlehensvermittler. Die Leitlinien zur Kreditwürdigkeitsprüfung wurden 2018 in der ImmoKWPLV konkretisiert.",
+          en:"Since 21 March 2016 stricter creditworthiness assessments, the ESIS sheet and competence requirements for mortgage intermediaries apply. The creditworthiness guidelines were specified in the ImmoKWPLV ordinance in 2018."}}
     ]},
 
   /* Chronologie geprüft gegen eba.europa.eu (Stand 30.10.2026). */
@@ -5023,22 +5180,16 @@ export const FRAMEWORKS: Framework[] = [
           en:"Creditors need policies and procedures for dealing with borrowers in payment difficulties: early engagement, information and assistance, reasonable forbearance before foreclosure proceedings and documentation of contacts. Apply from 21 March 2016, together with the Mortgage Credit Directive."}}
     ]},
 
-  { id:"pfandbg", jur:"EU+DE",
-    about:{de:"Emission gedeckter Schuldverschreibungen: Deckungsregister, Treuhänder, Liquiditätspuffer, Beleihungswerte und das EU-Label „European Covered Bond (Premium)“. Das Pfandbriefgesetz setzt die Covered-Bond-Richtlinie um.",
-           en:"Issuing covered bonds: cover register, cover pool monitor, liquidity buffer, mortgage lending values and the 'European Covered Bond (Premium)' label. The Pfandbrief Act transposes the Covered Bond Directive."},
+  { id:"pfandbg", jur:"EU",
+    about:{de:"EU-Rahmen für gedeckte Schuldverschreibungen: Deckungswerte, Übersicherung, Liquiditätspuffer, Treuhänder und die EU-Labels samt Eigenmittelbehandlung in der CRR.",en:"EU framework for covered bonds: cover assets, overcollateralisation, liquidity buffer, monitor, EU labels and CRR capital treatment."},
     topic:"PRU", ents:["CI"],
-    n:{de:"Gedeckte Schuldverschreibungen (Pfandbriefgesetz, Covered-Bond-Richtlinie)",en:"Covered bonds (Pfandbrief Act, Covered Bond Directive)"},
-    alias:"PfandBG, Pfandbrief, Pfandbriefgesetz, Covered Bond, Covered-Bond-Richtlinie, gedeckte Schuldverschreibungen, Deckungsregister, Deckungsregisterverordnung, DeckRegV, Beleihungswert, BRUBEG",
-    ref:"PfandBG, RL (EU) 2019/2162, VO (EU) 2019/2160", cond:{k:"prod",any:["covered"]},
-    refUrl:"https://www.gesetze-im-internet.de/pfandbg/",
+    n:{de:"Gedeckte Schuldverschreibungen: Covered-Bond-Richtlinie und CRR-Änderung",en:"Covered bonds: Covered Bond Directive and CRR amendment"},
+    alias:"Covered Bond, Covered-Bond-Richtlinie, gedeckte Schuldverschreibungen",
+    ref:"RL (EU) 2019/2162, VO (EU) 2019/2160", cond:{k:"prod",any:["covered"]},
+    refUrl:"https://eur-lex.europa.eu/eli/dir/2019/2162/oj/deu",
     condL:{de:"nur bei Pfandbriefemission",en:"only where covered bonds are issued"},
     /* Chronologie inkl. früherer Fassungen gegen EUR-Lex/Cellar, bafin.de, recht.bund.de bzw. eba.europa.eu geprüft (Stand 06.09.2026; BRUBEG-Artikel 23/24 gegen buzer.de und recht.bund.de geprüft). */
     u:[
-      {refnum:"BGBl. 2026 I Nr. 81", d:"30.03.2026", eff:"31.03.2026", t:{de:"Gesetz",en:"Act"}, src:"recht.bund.de",
-       url:"https://www.recht.bund.de/bgbl/1/2026/81/VO.html",
-       ti:{de:"BRUBEG entlastet Pfandbriefbanken: keine halbjährliche Einreichung des Deckungsregisters mehr",en:"BRUBEG relieves Pfandbrief banks: no more half-yearly submission of the cover register"},
-       s:{de:"Artikel 23 und 24 des Bankenrichtlinienumsetzungs- und Bürokratieentlastungsgesetzes streichen die Pflicht, Aufzeichnungen aller Eintragungen des Deckungsregisters halbjährlich in elektronischer Form bei der BaFin einzureichen und vom Treuhänder bestätigen zu lassen (§ 5 Abs. 2 PfandBG a. F.); die Bank muss nur noch sicherstellen, dass die Informationen zur Wiederherstellung des Registers sicher verwahrt sind. Teil 4 der Deckungsregisterverordnung (§§ 15 bis 17) entfällt, für bereits eingereichte Aufzeichnungen gelten die alten Regeln bis 31.03.2027. Die BaFin hatte die Einreichung mit Aufsichtsmitteilung vom 29.12.2025 bereits im Vorgriff ausgesetzt.",
-          en:"Articles 23 and 24 of the Banking Directive Implementation and Bureaucracy Relief Act abolish the duty to submit records of all cover register entries to BaFin electronically every six months with the cover pool monitor's confirmation (former section 5(2) PfandBG); the bank now only has to ensure that the information needed to restore the register is kept safely. Part 4 of the Cover Register Ordinance (sections 15 to 17) is repealed, and the old rules continue to apply to records already submitted until 31 March 2027. By supervisory statement of 29 December 2025 BaFin had already suspended the submission in anticipation."}},
       {d:"08.07.2022", eff:"08.07.2022", t:{de:"Richtlinie",en:"Directive"}, src:"eur-lex.europa.eu",
        url:"https://eur-lex.europa.eu/eli/dir/2019/2162/oj/deu",
        ti:{de:"EU-Covered-Bond-Regime gilt: harmonisierte Mindeststandards und Premium-Label",en:"EU covered bond regime applies: harmonised minimum standards and premium label"},
@@ -5048,7 +5199,22 @@ export const FRAMEWORKS: Framework[] = [
        url:"https://eur-lex.europa.eu/eli/dir/2019/2162/oj/deu",
        ti:{de:"EU-Covered-Bond-Paket im Amtsblatt: Richtlinie und CRR-Änderung",en:"EU covered bond package in the Official Journal: directive and CRR amendment"},
        s:{de:"Die Richtlinie (EU) 2019/2162 harmonisiert Mindeststandards für gedeckte Schuldverschreibungen (Deckungswerte, Übersicherung, Liquiditätspuffer, Treuhänder, Labels), die Verordnung (EU) 2019/2160 passt die Eigenmittelprivilegierung in der CRR an. Umsetzung bis 08.07.2021, Anwendung ab 08.07.2022.",
-          en:"Directive (EU) 2019/2162 harmonises minimum standards for covered bonds (cover assets, overcollateralisation, liquidity buffer, monitor, labels), while Regulation (EU) 2019/2160 adjusts the preferential capital treatment in the CRR. Transposition by 8 July 2021, applicable from 8 July 2022."}},
+          en:"Directive (EU) 2019/2162 harmonises minimum standards for covered bonds (cover assets, overcollateralisation, liquidity buffer, monitor, labels), while Regulation (EU) 2019/2160 adjusts the preferential capital treatment in the CRR. Transposition by 8 July 2021, applicable from 8 July 2022."}}
+    ]},
+
+  { id:"pfandbgde", jur:"DE", parent:"pfandbg", sn:{de:"Deutschland: PfandBG",en:"Germany: PfandBG"},
+    about:{de:"Emission von Pfandbriefen nach deutschem Recht: Deckungsregister, Treuhänder, Liquiditätspuffer und Beleihungswerte. Das Pfandbriefgesetz setzt die Covered-Bond-Richtlinie um.",en:"Pfandbrief issuance under German law: cover register, cover pool monitor, liquidity buffer and mortgage lending values. The Act transposes the Covered Bond Directive."}, topic:"PRU", ents:["CI"],
+    n:{de:"Pfandbriefgesetz (PfandBG)",en:"German Pfandbrief Act (PfandBG)"},
+    alias:"PfandBG, Pfandbrief, Pfandbriefgesetz, Deckungsregister, DeckRegV, Beleihungswert, BRUBEG",
+    ref:"PfandBG", cond:{k:"prod",any:["covered"]},
+    refUrl:"https://www.gesetze-im-internet.de/pfandbg/",
+    condL:{de:"nur bei Pfandbriefemission",en:"only where covered bonds are issued"},
+    u:[
+      {refnum:"BGBl. 2026 I Nr. 81", d:"30.03.2026", eff:"31.03.2026", t:{de:"Gesetz",en:"Act"}, src:"recht.bund.de",
+       url:"https://www.recht.bund.de/bgbl/1/2026/81/VO.html",
+       ti:{de:"BRUBEG entlastet Pfandbriefbanken: keine halbjährliche Einreichung des Deckungsregisters mehr",en:"BRUBEG relieves Pfandbrief banks: no more half-yearly submission of the cover register"},
+       s:{de:"Artikel 23 und 24 des Bankenrichtlinienumsetzungs- und Bürokratieentlastungsgesetzes streichen die Pflicht, Aufzeichnungen aller Eintragungen des Deckungsregisters halbjährlich in elektronischer Form bei der BaFin einzureichen und vom Treuhänder bestätigen zu lassen (§ 5 Abs. 2 PfandBG a. F.); die Bank muss nur noch sicherstellen, dass die Informationen zur Wiederherstellung des Registers sicher verwahrt sind. Teil 4 der Deckungsregisterverordnung (§§ 15 bis 17) entfällt, für bereits eingereichte Aufzeichnungen gelten die alten Regeln bis 31.03.2027. Die BaFin hatte die Einreichung mit Aufsichtsmitteilung vom 29.12.2025 bereits im Vorgriff ausgesetzt.",
+          en:"Articles 23 and 24 of the Banking Directive Implementation and Bureaucracy Relief Act abolish the duty to submit records of all cover register entries to BaFin electronically every six months with the cover pool monitor's confirmation (former section 5(2) PfandBG); the bank now only has to ensure that the information needed to restore the register is kept safely. Part 4 of the Cover Register Ordinance (sections 15 to 17) is repealed, and the old rules continue to apply to records already submitted until 31 March 2027. By supervisory statement of 29 December 2025 BaFin had already suspended the submission in anticipation."}},
       {refnum:"BGBl. 2005 I S. 1373", eff:"19.07.2005", d:"22.05.2005", t:{de:"Gesetz",en:"Act"}, src:"gesetze-im-internet.de",
        url:"https://www.gesetze-im-internet.de/pfandbg/",
        ti:{de:"Pfandbriefgesetz: einheitliches Pfandbriefrecht für alle Kreditinstitute",en:"Pfandbrief Act: uniform covered bond law for all credit institutions"},
@@ -5183,7 +5349,7 @@ export const FRAMEWORKS: Framework[] = [
            en:"German companion act to MiCA: the Crypto Markets Supervision Act (KMAG) designates BaFin as competent authority and governs supervisory powers, notification and audit duties, inside information notices, sanctions and the national transitional rule for existing crypto licences. Added to this are the ordinances on inside information notices (KMMV) and on notifications and documents (KMAnzV), as well as BaFin guidance notices on authorisation."},
     topic:"PAY", ents:["CI","AM","IF","PI"],
     n:{de:"Kryptomärkteaufsichtsgesetz (KMAG) und Verordnungen",en:"Crypto Markets Supervision Act (KMAG) and ordinances"},
-    sn:{de:"KMAG",en:"KMAG"},
+    sn:{de:"Deutschland: KMAG",en:"Germany: KMAG"},
     alias:"KMAG, Kryptomärkteaufsichtsgesetz, Gesetz zur Aufsicht über Märkte für Kryptowerte, FinmadiG, Finanzmarktdigitalisierungsgesetz, KMMV, Kryptomärktemitteilungs-Verordnung, KMAnzV, Kryptomärkteanzeigenverordnung, § 50 KMAG, § 36 KMAG, Übergangsfrist, Kryptowerte-Dienstleister, CASP, Notifizierung Art. 60 MiCA, Insiderinformationen, Aufschubmitteilung, Anzeigen, Auslagerung, Prüfungsbericht",
     ref:"KMAG, KMMV, KMAnzV", cond:{k:"prod",any:["crypto"]},
     refUrl:"https://www.gesetze-im-internet.de/kmag/",
@@ -5259,7 +5425,7 @@ export const FRAMEWORKS: Framework[] = [
 
   /* ---------- Luxemburg (CSSF): nur sichtbar, wenn im Onboarding „Luxemburg“ gewählt ist ---------- */
 
-  { id:"luaifm", jur:"LU",
+  { id:"luaifm", jur:"LU", parent:"aifmd2", sn:{de:"Luxemburg: Fondsrecht",en:"Luxembourg: fund law"},
     about:{de:"Luxemburgisches Fondsrecht nach Umsetzung von AIFMD II und UCITS VI: OGA-Gesetz von 2010 und AIFM-Gesetz von 2013 in der Fassung des Gesetzes vom 3. März 2026 (Kreditfonds, Liquiditätsmanagement-Tools, Delegation, Reporting). Dazu die CSSF-Konsolidierung für SIF, SICAR und Teil-II-OGA.",
            en:"Luxembourg fund law after transposing AIFMD II and UCITS VI: the 2010 UCI Law and the 2013 AIFM Law as amended by the Law of 3 March 2026 (loan-originating funds, liquidity management tools, delegation, reporting). Plus the CSSF consolidation for SIFs, SICARs and Part II UCIs."},
     topic:"FND", ents:["AM"],
@@ -5354,7 +5520,7 @@ export const FRAMEWORKS: Framework[] = [
           en:"Extends the scope to alternative funds, defines materiality thresholds per fund type, governs compensation for errors in swing pricing, fee calculation and investment limits, and requires prompt notification to the CSSF. The CSSF published an FAQ on the circular in December 2024."}}
     ]},
 
-  { id:"cssfaml", jur:"LU",
+  { id:"cssfaml", jur:"LU", parent:"amla", sn:{de:"Luxemburg: Geldwäsche",en:"Luxembourg: AML"},
     about:{de:"Luxemburgisches Geldwäscherecht für den Fondssektor: Gesetz vom 12. November 2004, CSSF-Verordnung 12-02 mit den Sorgfaltspflichten für Fonds und Fondsmanager, Asset-Due-Diligence, RC/RR-Funktionen, jährlicher AML-Fragebogen und FATF-Hochrisikolisten.",
            en:"Luxembourg AML law for the fund sector: the Law of 12 November 2004, CSSF Regulation 12-02 with the due-diligence duties for funds and fund managers, asset due diligence, RC/RR functions, the annual AML questionnaire and FATF high-risk lists."},
     topic:"AML", ents:["AM"],
@@ -5492,7 +5658,7 @@ export const FRAMEWORKS: Framework[] = [
           en:"Transposes Directive 2010/43/EU into Luxembourg law: organisation, conflicts of interest, conduct of business and risk management of UCITS management companies. The consolidated version dates from 31 July 2022."}}
     ]},
 
-  { id:"cssfdistr", jur:"LU", parent:"cbdf", sn:{de:"CSSF",en:"CSSF"},
+  { id:"cssfdistr", jur:"LU", parent:"cbdf", sn:{de:"Luxemburg: Fondsvertrieb",en:"Luxembourg: fund distribution"},
     about:{de:"Luxemburger Verfahren für Pre-Marketing und grenzüberschreitenden Vertrieb von OGAW und AIF: Notifizierung und De-Notifizierung per eDesk, Anwendung der ESMA-Leitlinien zu Werbemitteilungen und die Änderungen am Europäischen Pass durch AIFMD II.",
            en:"Luxembourg procedures for pre-marketing and cross-border marketing of UCITS and AIFs: notification and de-notification via eDesk, application of the ESMA guidelines on marketing communications and the changes to the European passport under AIFMD II."},
     topic:"MKT", ents:["AM"],
@@ -6778,7 +6944,7 @@ export const FRAMEWORKS: Framework[] = [
        imp:"medium"}
     ]},
   // ---------------- Österreich (AT), Pilot Geldwäsche, 29.11.2026 ----------------
-{ id:"atgwg", jur:"AT",
+{ id:"atgwg", jur:"AT", parent:"amla", sn:{de:"Österreich: FM-GwG",en:"Austria: FM-GwG"},
     about:{de:"Das österreichische Geldwäschegesetz für den Finanzmarkt: Risikoanalyse, Sorgfaltspflichten, Verdachtsmeldungen an die Geldwäschemeldestelle, interne Organisation, Vorgaben zu gezielten Finanzsanktionen und Aufsicht durch die FMA, ergänzt um Verordnungen der FMA und die Nationale Risikoanalyse. Ab 10. Juli 2027 gilt zusätzlich unmittelbar die EU-Geldwäscheverordnung.", en:"Austria's anti-money laundering law for the financial market: risk assessment, customer due diligence, reports to the financial intelligence unit, internal organisation, targeted financial sanctions requirements and FMA supervision, supplemented by FMA ordinances and the National Risk Assessment. From 10 July 2027 the EU AML Regulation also applies directly."},
     topic:"AML",
     ents:["CI", "AM", "IF", "PI", "INS", "OTH"],
@@ -6808,7 +6974,7 @@ export const FRAMEWORKS: Framework[] = [
       {refnum:"BGBl. I Nr. 118/2016", d:"30.12.2016", eff:"01.01.2017", t:{de:"Gesetz", en:"Act"}, src:"ris.bka.gv.at", url:"https://www.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2016_I_118/BGBLA_2016_I_118.html", ti:{de:"Finanzmarkt-Geldwäschegesetz: eigenes Geldwäschegesetz für den Finanzmarkt", en:"Financial Markets AML Act: standalone AML law for the financial sector"}, s:{de:"Das Gesetz bündelt seit 1. Januar 2017 die Pflichten der Kredit- und Finanzinstitute zur Verhinderung von Geldwäsche und Terrorismusfinanzierung, die zuvor unter anderem im Bankwesengesetz standen. Es regelt Risikoanalyse, Sorgfaltspflichten, Verdachtsmeldungen, Aufbewahrung, interne Organisation, Gruppenvorgaben, Aufsicht durch die FMA und Strafen. Einzelne Bestimmungen galten erst ab 26. Juni 2017. Für Sachverhalte davor ist das frühere Recht heranzuziehen.", en:"Since 1 January 2017 the Act bundles the AML/CFT duties of credit and financial institutions that were previously set out in the Banking Act and other laws. It covers risk assessment, due diligence, suspicious transaction reports, record keeping, internal organisation, group requirements, FMA supervision and penalties. Some provisions applied only from 26 June 2017. Earlier facts are assessed under the previous law."}, imp:"high"},
       {refnum:"BGBl. II Nr. 369/2016", d:"07.12.2016", eff:"08.12.2016", t:{de:"Verordnung", en:"Ordinance"}, src:"ris.bka.gv.at", url:"https://www.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2016_II_369/BGBLA_2016_II_369.html", ti:{de:"FMA hebt die Risiko-Verordnung 2016 zu Geldwäsche und Terrorismusfinanzierung auf", en:"FMA repeals the 2016 money laundering and terrorist financing risk ordinance"}, s:{de:"Die Verordnung mit weiteren Fällen erhöhten Risikos nach altem Bankwesen- und Versicherungsaufsichtsrecht trat mit Ablauf des 7. Dezember 2016 außer Kraft. Für Altfälle aus ihrer Geltungszeit bleibt sie als Prüfmaßstab relevant.", en:"The ordinance listing further high-risk cases under the former banking and insurance supervision rules ceased to apply at the end of 7 December 2016. It remains relevant for assessing legacy cases from its period of validity."}, imp:"low"},
     ] },
-{ id:"atwiereg", jur:"AT",
+{ id:"atwiereg", jur:"AT", parent:"amla", sn:{de:"Österreich: WiEReG",en:"Austria: WiEReG"},
     about:{de:"Das österreichische Register der wirtschaftlichen Eigentümer: Meldepflichten der Rechtsträger, Einsicht und Vermerk- bzw. Unstimmigkeitsmeldungen durch Verpflichtete sowie Erlass und Hinweise der Registerbehörde im Finanzministerium. Am 10. Juli 2027 löst das WiEReG 2027, abgestimmt auf die EU-Geldwäscheverordnung, das bisherige Gesetz ab.", en:"Austria's beneficial ownership register: reporting duties of legal entities, access and discrepancy flags by obliged entities, and the decree and notices of the registry authority at the Ministry of Finance. On 10 July 2027, WiEReG 2027, aligned with the EU AML Regulation, replaces the current act."},
     topic:"AML",
     ents:["CI", "AM", "IF", "PI", "INS", "OTH"],
@@ -6847,8 +7013,11 @@ export const ABOUT_LONG: Record<string, Txt[]> = {
   nis2: [
     {de:"NIS2 weitet die europäischen Cybersicherheitspflichten auf deutlich mehr Sektoren und Unternehmen aus und unterscheidet zwischen wesentlichen und wichtigen Einrichtungen. Verlangt werden Risikomanagementmaßnahmen nach dem Stand der Technik, Lieferkettensicherheit und eine gestufte Meldung erheblicher Sicherheitsvorfälle.",
      en:"NIS2 extends European cybersecurity duties to far more sectors and companies, distinguishing between essential and important entities. It requires state-of-the-art risk management measures, supply chain security and staged reporting of significant incidents."},
+  ],
+  nis2de: [
     {de:"In Deutschland erfolgt die Umsetzung über das NIS2-Umsetzungsgesetz im BSI-Gesetz; die Geschäftsleitung haftet persönlich für die Billigung und Überwachung der Maßnahmen. Für Finanzunternehmen gilt der Grundsatz, dass DORA als spezielleres Regime vorgeht.",
-     en:"In Germany, implementation happens through the NIS2 Implementation Act within the BSI Act; management is personally liable for approving and overseeing the measures. For financial entities, DORA takes precedence as the more specific regime."}],
+     en:"In Germany, implementation happens through the NIS2 Implementation Act within the BSI Act; management is personally liable for approving and overseeing the measures. For financial entities, DORA takes precedence as the more specific regime."},
+  ],
   ebaict: [
     {de:"Die EBA-Leitlinien konkretisieren, wie Institute IKT- und Sicherheitsrisiken identifizieren, bewerten und mindern sollen: Informationssicherheits-Leitlinie, Rollentrennung, Zugriffsmanagement, Schwachstellen- und Patch-Prozesse sowie Sensibilisierung der Mitarbeitenden.",
      en:"The EBA guidelines specify how institutions should identify, assess and mitigate ICT and security risks: an information security policy, segregation of duties, access management, vulnerability and patch processes, and staff awareness."},
@@ -6897,11 +7066,12 @@ export const ABOUT_LONG: Record<string, Txt[]> = {
      en:"Outsourcing does not transfer responsibility: institutions must assess risks before contracting, secure instruction, information and audit rights, and continuously monitor outsourced processes — with heightened requirements for critical arrangements."},
     {de:"Sämtliche Auslagerungen sind in einem Register zu dokumentieren; wesentliche Auslagerungen und deren Weiterverlagerungen sind der Aufsicht anzuzeigen. Mit DORA treten für IKT-Dienstleistungen zusätzliche vertragliche Mindestinhalte und das Informationsregister hinzu.",
      en:"All arrangements must be documented in a register; critical outsourcing and its subcontracting must be notified to the supervisor. With DORA, ICT services additionally require minimum contractual content and the register of information."}],
-  hinschg: [
+  hinschgde: [
     {de:"Das Hinweisgeberschutzgesetz verpflichtet Beschäftigungsgeber ab 50 Mitarbeitenden — Finanzdienstleister unabhängig von der Größe — zu internen Meldestellen, über die Verstöße vertraulich, auf Wunsch auch anonym, gemeldet werden können.",
      en:"The Whistleblower Protection Act obliges employers with 50 or more staff — financial firms regardless of size — to operate internal reporting channels through which breaches can be reported confidentially, and on request anonymously."},
     {de:"Hinweisgebende Personen sind vor Repressalien wie Kündigung oder Benachteiligung geschützt; bei Verstößen greift eine Beweislastumkehr zugunsten der meldenden Person. Eingänge sind fristgebunden zu bestätigen und zu bearbeiten sowie datenschutzkonform zu dokumentieren.",
-     en:"Reporting persons are protected against retaliation such as dismissal or disadvantage; in disputes, the burden of proof shifts in their favour. Reports must be acknowledged and processed within set deadlines and documented in line with data protection law."}],
+     en:"Reporting persons are protected against retaliation such as dismissal or disadvantage; in disputes, the burden of proof shifts in their favour. Reports must be acknowledged and processed within set deadlines and documented in line with data protection law."},
+  ],
   zagmarisk: [
     {de:"Mit dem Rundschreiben 07/2024 (BA) hat die BaFin erstmals eigene Mindestanforderungen an das Risikomanagement von Zahlungs- und E-Geld-Instituten aufgestellt. Sie folgen dem Aufbau der Banken-MaRisk mit einem Allgemeinen Teil (Organisation, Risikosteuerung, Auslagerung, IT) und Besonderen Teilen, sind aber auf die Geschäftsmodelle von ZAG-Instituten zugeschnitten: Sicherung von Kundengeldern, Betrugsprävention, Sicherheitsvorfälle, Haftungsrisiken, Kundenbeschwerden und Agentensteuerung.",
      en:"With Circular 07/2024 (BA), BaFin for the first time set out standalone minimum risk management requirements for payment and e-money institutions. They follow the structure of the banking MaRisk with a general part (organisation, risk control, outsourcing, IT) and special parts, but are tailored to ZAG business models: safeguarding of client funds, fraud prevention, security incidents, liability risks, customer complaints and agent management."},
@@ -6923,20 +7093,28 @@ export const ABOUT_LONG: Record<string, Txt[]> = {
     {de:"Die Verordnung setzt die Vergütungsvorgaben der CRD und die EBA-Leitlinien zu soliden Vergütungspolitiken um; für Wertpapierinstitute gilt die parallele WpI-Vergütungsverordnung. Anpassungen aus CRD VI und der Bürokratieentlastung wurden 2026 nachgezogen. Vergütungsberichte sind jährlich offenzulegen.",
      en:"The ordinance implements the CRD remuneration provisions and the EBA guidelines on sound remuneration policies; investment firms fall under the parallel WpI remuneration ordinance. Adjustments from CRD VI and the bureaucracy relief package followed in 2026. Remuneration reports must be disclosed annually."}],
   sanctions: [
-    {de:"EU-Sanktionsverordnungen gelten unmittelbar und verpflichten alle Unternehmen, Gelder und wirtschaftliche Ressourcen gelisteter Personen einzufrieren und ihnen nichts bereitzustellen. Für Finanzinstitute bedeutet das laufendes Screening von Kunden, Zahlungen und Geschäftspartnern gegen die konsolidierte EU-Sanktionsliste sowie die unverzügliche Meldung eingefrorener Gelder an das Servicezentrum Finanzsanktionen der Bundesbank.",
-     en:"EU sanctions regulations apply directly and oblige all companies to freeze funds and economic resources of listed persons and to make nothing available to them. For financial institutions this means ongoing screening of customers, payments and counterparties against the consolidated EU sanctions list and prompt reporting of frozen funds to the Bundesbank's Financial Sanctions Service Centre."},
+    {de:"EU-Sanktionsverordnungen gelten unmittelbar und verpflichten alle Unternehmen, Gelder und wirtschaftliche Ressourcen gelisteter Personen einzufrieren und ihnen nichts bereitzustellen. Für Finanzinstitute bedeutet das laufendes Screening von Kunden, Zahlungen und Geschäftspartnern gegen die konsolidierte EU-Sanktionsliste sowie die unverzügliche Meldung eingefrorener Gelder an die zuständige nationale Stelle.",
+     en:"EU sanctions regulations apply directly and oblige all companies to freeze funds and economic resources of listed persons and to make nothing available to them. For financial institutions this means ongoing screening of customers, payments and counterparties against the consolidated EU sanctions list and prompt reporting of frozen funds to the competent national authority."},
+  ],
+  sanctionsde: [
     {de:"Verstöße sind nach dem Außenwirtschaftsgesetz strafbar oder bußgeldbewehrt. Mit den Sanktionsdurchsetzungsgesetzen wurde die Zentralstelle für Sanktionsdurchsetzung geschaffen und die Ermittlungs- und Meldeinfrastruktur ausgebaut; die Sanktionspakete gegen Russland haben Umfang und Änderungsfrequenz der Vorgaben deutlich erhöht.",
-     en:"Breaches are criminal or administrative offences under the Foreign Trade and Payments Act. The Sanctions Enforcement Acts created the Central Office for Sanctions Enforcement and expanded the investigation and reporting infrastructure; the sanctions packages against Russia have markedly increased the scope and frequency of change."}],
+     en:"Breaches are criminal or administrative offences under the Foreign Trade and Payments Act. The Sanctions Enforcement Acts created the Central Office for Sanctions Enforcement and expanded the investigation and reporting infrastructure; the sanctions packages against Russia have markedly increased the scope and frequency of change."},
+  ],
   tfr: [
     {de:"Die Geldtransfer-Verordnung verpflichtet Zahlungsdienstleister, jeden Geldtransfer mit vollständigen Angaben zu Auftraggeber und Begünstigtem zu versehen, diese Angaben zu prüfen und bei fehlenden Daten den Transfer zurückzuweisen oder auszusetzen. Sie ist das Werkzeug, mit dem Zahlungsketten für die Geldwäscheprävention rückverfolgbar bleiben.",
      en:"The Transfer of Funds Regulation obliges payment service providers to accompany every transfer with complete information on payer and payee, to verify that information and to reject or suspend transfers with missing data. It is the tool that keeps payment chains traceable for anti-money-laundering purposes."},
     {de:"Mit der Neufassung 2023 gilt die sogenannte Travel Rule auch für Kryptowertetransfers: Anbieter von Kryptowerte-Dienstleistungen müssen Angaben zu Absender und Empfänger erheben, weitergeben und bei Transfers mit nicht gehosteten Wallets zusätzliche Prüfungen vornehmen. Die EBA hat dazu Leitlinien zur Umsetzung veröffentlicht.",
      en:"With the 2023 recast, the so-called travel rule also applies to transfers of crypto-assets: crypto-asset service providers must collect and transmit originator and beneficiary information and carry out additional checks for transfers involving self-hosted wallets. The EBA has issued guidelines on implementation."}],
   dgsd: [
-    {de:"Die Einlagensicherungsrichtlinie garantiert jedem Einleger 100.000 Euro je Institut und legt Beitragspflichten, Zielausstattung und Auszahlungsfristen der Sicherungssysteme fest. In Deutschland setzt das Einlagensicherungsgesetz die Vorgaben um; CRR-Kreditinstitute müssen ihre Einleger über Umfang und Grenzen des Schutzes informieren.",
-     en:"The Deposit Guarantee Schemes Directive guarantees every depositor 100,000 euros per institution and sets contribution duties, target funding levels and payout deadlines for the schemes. In Germany the Deposit Guarantee Act transposes the rules; CRR credit institutions must inform their depositors about the scope and limits of protection."},
+    {de:"Die Einlagensicherungsrichtlinie garantiert jedem Einleger 100.000 Euro je Institut und legt Beitragspflichten, Zielausstattung und Auszahlungsfristen der Sicherungssysteme fest.",
+     en:"The Deposit Guarantee Schemes Directive guarantees every depositor 100,000 euros per institution and sets contribution duties, target funding levels and payout deadlines for the schemes."},
     {de:"Das 2026 im Amtsblatt veröffentlichte CMDI-Paket reformiert Einlagensicherung und Abwicklung gemeinsam: Der Schutzumfang wird erweitert, die Einlegerhierarchie in der Insolvenz angepasst und der Einsatz von Sicherungsmitteln in der Abwicklung erleichtert. Die Änderungen sind nach 24 Monaten Übergangsfrist anzuwenden.",
-     en:"The CMDI package published in the Official Journal in 2026 reforms deposit insurance and resolution together: coverage is extended, the depositor hierarchy in insolvency is adjusted and the use of guarantee scheme funds in resolution is facilitated. The changes apply after a 24-month transition period."}],
+     en:"The CMDI package published in the Official Journal in 2026 reforms deposit insurance and resolution together: coverage is extended, the depositor hierarchy in insolvency is adjusted and the use of guarantee scheme funds in resolution is facilitated. The changes apply after a 24-month transition period."},
+  ],
+  dgsdde: [
+    {de:"In Deutschland setzt das Einlagensicherungsgesetz die Vorgaben um; CRR-Kreditinstitute müssen ihre Einleger über Umfang und Grenzen des Schutzes informieren.",
+     en:"In Germany the Deposit Guarantee Act transposes the rules; CRR credit institutions must inform their depositors about the scope and limits of protection."},
+  ],
   prospectus: [
     {de:"Wer Wertpapiere öffentlich anbietet oder zum Handel an einem geregelten Markt zulassen lässt, braucht grundsätzlich einen von der BaFin gebilligten Prospekt. Die Prospektverordnung regelt Inhalt, Format, Zusammenfassung, Nachträge und Haftung; unterhalb bestimmter Schwellen genügen Wertpapier-Informationsblätter nach dem WpPG.",
      en:"Anyone offering securities to the public or seeking admission to trading on a regulated market generally needs a prospectus approved by BaFin. The Prospectus Regulation governs content, format, summary, supplements and liability; below certain thresholds, securities information sheets under the WpPG suffice."},
@@ -6947,21 +7125,23 @@ export const ABOUT_LONG: Record<string, Txt[]> = {
      en:"Beyond authorising central securities depositories, the CSDR governs settlement discipline: cash penalties for settlement fails, reporting of fails and reporting on internalised settlement. Custodians and trading participants must align their processes accordingly."},
     {de:"Ab dem 11.10.2027 verkürzt sich der verbindliche Abwicklungszyklus in der EU von T+2 auf T+1. Das erfordert beschleunigte Abgleich-, Bestätigungs- und Finanzierungsprozesse am Handelstag, angepasste Cut-off-Zeiten und die Koordination mit Großbritannien und der Schweiz, die zeitgleich umstellen.",
      en:"From 11 Oct 2027 the mandatory settlement cycle in the EU shortens from T+2 to T+1. This requires accelerated matching, confirmation and funding processes on trade date, adjusted cut-off times and coordination with the UK and Switzerland, which switch at the same time."}],
-  crs: [
+  crsde: [
     {de:"Finanzinstitute müssen die steuerliche Ansässigkeit ihrer Kontoinhaber feststellen und meldepflichtige Konten jährlich an das Bundeszentralamt für Steuern melden: nach dem Common Reporting Standard über das Finanzkonten-Informationsaustauschgesetz und für US-Personen nach dem FATCA-Abkommen. Sorgfaltspflichten bei Kontoeröffnung und Selbstauskünfte sind dafür fest im Onboarding zu verankern.",
      en:"Financial institutions must determine the tax residency of their account holders and report reportable accounts annually to the Federal Central Tax Office: under the Common Reporting Standard via the Financial Account Information Exchange Act and, for US persons, under the FATCA agreement. Due diligence at account opening and self-certifications must be embedded in onboarding."},
     {de:"Mit DAC8 und dem Kryptowerte-Steuertransparenzgesetz gelten seit 2026 vergleichbare Sorgfalts- und Meldepflichten für Anbieter von Kryptowerte-Dienstleistungen; zugleich wurde der CRS auf E-Geld und digitales Zentralbankgeld ausgeweitet. Erste Meldungen für das Jahr 2026 sind 2027 fällig.",
-     en:"With DAC8 and the Crypto-Asset Tax Transparency Act, comparable due diligence and reporting duties apply to crypto-asset service providers since 2026; at the same time the CRS was extended to e-money and central bank digital currencies. First reports for 2026 are due in 2027."}],
+     en:"With DAC8 and the Crypto-Asset Tax Transparency Act, comparable due diligence and reporting duties apply to crypto-asset service providers since 2026; at the same time the CRS was extended to e-money and central bank digital currencies. First reports for 2026 are due in 2027."},
+  ],
   fida: [
     {de:"FiDA soll den Kontozugang der PSD2 auf weitere Finanzdaten ausdehnen: Hypotheken, Kredite, Spar- und Anlageprodukte, Versicherungen und Altersvorsorge. Dateninhaber müssten Kundendaten auf Wunsch der Kunden über Schnittstellen mit zugelassenen Datennutzern teilen, organisiert in Datenaustauschsystemen mit Vergütungs- und Haftungsregeln.",
      en:"FiDA is meant to extend PSD2 account access to further financial data: mortgages, loans, savings and investment products, insurance and pensions. Data holders would have to share customer data at the customer's request with authorised data users via interfaces, organised in data-sharing schemes with compensation and liability rules."},
     {de:"Der Kommissionsvorschlag stammt aus dem Juni 2023. Parlament und Rat haben ihre Positionen 2024 festgelegt, der Trilog ruht jedoch seit Sommer 2025; mehrere Mitgliedstaaten drängen nicht auf einen Abschluss. Bei einer Verabschiedung wären Übergangsfristen von 18 bis 24 Monaten zu erwarten.",
      en:"The Commission proposal dates from June 2023. Parliament and Council adopted their positions in 2024, but the trilogue has been on hold since summer 2025; several member states are not pushing for a conclusion. If adopted, transition periods of 18 to 24 months are to be expected."}],
-  zkg: [
+  zkgde: [
     {de:"Das Zahlungskontengesetz gibt jedem Verbraucher mit rechtmäßigem Aufenthalt in der EU einen Anspruch auf ein Basiskonto bei jedem Institut, das Zahlungskonten für Verbraucher anbietet; Ablehnungen sind nur aus gesetzlich benannten Gründen zulässig und können bei der BaFin überprüft werden. Die Kontowechselhilfe verpflichtet altes und neues Institut zu einem standardisierten Wechselprozess mit festen Fristen.",
      en:"The Payment Accounts Act gives every consumer legally resident in the EU a right to a basic account at any institution offering consumer payment accounts; refusals are permitted only on statutory grounds and can be reviewed by BaFin. The account switching service obliges old and new institution to a standardised switching process with fixed deadlines."},
     {de:"Entgeltinformation vor Vertragsschluss und jährliche Entgeltaufstellung müssen die standardisierten EU-Begriffe verwenden; die BaFin überwacht die Einhaltung und kann Basiskontoentgelte auf Angemessenheit prüfen. Für Compliance sind vor allem Ablehnungsprozesse, Fristenkontrolle beim Kontowechsel und die Vollständigkeit der Entgeltdokumente relevant.",
-     en:"The pre-contractual fee information document and the annual statement of fees must use the standardised EU terminology; BaFin monitors compliance and can review basic account fees for reasonableness. For compliance, the key points are refusal processes, deadline control in account switching and completeness of fee documents."}],
+     en:"The pre-contractual fee information document and the annual statement of fees must use the standardised EU terminology; BaFin monitors compliance and can review basic account fees for reasonableness. For compliance, the key points are refusal processes, deadline control in account switching and completeness of fee documents."},
+  ],
   interchange: [
     {de:"Die Interbankenentgelte-Verordnung deckelt seit Dezember 2015 die Entgelte, die der Acquirer an den kartenausgebenden Zahlungsdienstleister zahlt: 0,2 Prozent bei Verbraucher-Debitkarten und 0,3 Prozent bei Verbraucher-Kreditkarten. Firmenkarten und Drei-Parteien-Systeme sind teilweise ausgenommen.",
      en:"Since December 2015 the Interchange Fee Regulation caps the fees the acquirer pays to the card-issuing payment service provider: 0.2 percent for consumer debit cards and 0.3 percent for consumer credit cards. Commercial cards and three-party schemes are partly exempt."},
@@ -6970,13 +7150,23 @@ export const ABOUT_LONG: Record<string, Txt[]> = {
   complaints: [
     {de:"Beschwerden sind ein aufsichtlich vorgeschriebener Frühwarnindikator: Institute müssen eine Beschwerdemanagementfunktion einrichten, jede Beschwerde in einem internen Register erfassen, sie objektiv und fristgerecht bearbeiten und die Beschwerdeführer über Verfahren, Ergebnis und außergerichtliche Streitbeilegung informieren. Die Auswertung der Beschwerden fließt in die Produktüberwachung und die Berichterstattung an die Geschäftsleitung ein.",
      en:"Complaints are a supervisory early-warning indicator: institutions must set up a complaints management function, record every complaint in an internal register, handle it objectively and within deadlines, and inform complainants about the procedure, outcome and out-of-court dispute resolution. Complaints analysis feeds into product governance and reporting to management."},
-    {de:"Rechtlicher Rahmen sind die Leitlinien des Joint Committee der ESAs (JC 2014/43, erweitert durch JC 2018/35) und die EIOPA-Leitlinien für Versicherer und Vermittler. In Deutschland setzt sie das gemeinsame BaFin-Rundschreiben 06/2018 für Kreditinstitute, Zahlungs- und E-Geld-Institute, KVGen und Wohnimmobilienkreditgeber um; für Wertpapierdienstleistungsunternehmen gilt BT 12 MaComp, für Versicherer die Sammelverfügung der BaFin.",
-     en:"The legal framework consists of the ESAs' Joint Committee guidelines (JC 2014/43, extended by JC 2018/35) and the EIOPA guidelines for insurers and intermediaries. In Germany, BaFin's joint circular 06/2018 implements them for credit institutions, payment and e-money institutions, fund managers and mortgage lenders; investment services firms follow BT 12 MaComp and insurers BaFin's general ruling."}],
+    {de:"Rechtlicher Rahmen sind die Leitlinien des Joint Committee der ESAs (JC 2014/43, erweitert durch JC 2018/35) und die EIOPA-Leitlinien für Versicherer und Vermittler.",
+     en:"The legal framework consists of the ESAs' Joint Committee guidelines (JC 2014/43, extended by JC 2018/35) and the EIOPA guidelines for insurers and intermediaries."},
+  ],
+  complaintsde: [
+    {de:"In Deutschland setzt sie das gemeinsame BaFin-Rundschreiben 06/2018 für Kreditinstitute, Zahlungs- und E-Geld-Institute, KVGen und Wohnimmobilienkreditgeber um; für Wertpapierdienstleistungsunternehmen gilt BT 12 MaComp, für Versicherer die Sammelverfügung der BaFin.",
+     en:"In Germany, BaFin's joint circular 06/2018 implements them for credit institutions, payment and e-money institutions, fund managers and mortgage lenders; investment services firms follow BT 12 MaComp and insurers BaFin's general ruling."},
+  ],
   lksg: [
+    {de:"Auf EU-Ebene setzt die CSDDD ähnliche Pflichten für sehr große Unternehmen; ihre Anwendung wurde 2025 auf Juli 2028 verschoben und inhaltliche Erleichterungen werden im Omnibus-Verfahren verhandelt.",
+     en:"At EU level the CSDDD sets similar duties for very large companies; its application was postponed in 2025 to July 2028 and substantive simplifications are being negotiated in the omnibus procedure."},
+  ],
+  lksgde: [
     {de:"Das Lieferkettensorgfaltspflichtengesetz verlangt von Unternehmen ab 1.000 Beschäftigten ein Risikomanagement für Menschenrechts- und Umweltrisiken im eigenen Geschäftsbereich und bei unmittelbaren Zulieferern: Risikoanalyse, Grundsatzerklärung, Präventions- und Abhilfemaßnahmen, ein Beschwerdeverfahren und Dokumentation. Für Finanzinstitute zählen auch Kunden und Portfoliounternehmen unter bestimmten Voraussetzungen zur Lieferkette.",
      en:"The Supply Chain Due Diligence Act requires companies with 1,000 or more employees to run a risk management system for human rights and environmental risks in their own operations and at direct suppliers: risk analysis, policy statement, preventive and remedial measures, a complaints procedure and documentation. For financial institutions, clients and portfolio companies can under certain conditions form part of the supply chain."},
-    {de:"Auf EU-Ebene setzt die CSDDD ähnliche Pflichten für sehr große Unternehmen; ihre Anwendung wurde 2025 auf Juli 2028 verschoben und inhaltliche Erleichterungen werden im Omnibus-Verfahren verhandelt. Die Bundesregierung will das LkSG durch ein CSDDD-Umsetzungsgesetz ersetzen; bis dahin soll eine Änderung die Berichtspflicht streichen und Bußgelder auf schwere Verstöße beschränken.",
-     en:"At EU level the CSDDD sets similar duties for very large companies; its application was postponed in 2025 to July 2028 and substantive simplifications are being negotiated in the omnibus procedure. The federal government intends to replace the LkSG with a CSDDD implementation act; until then an amendment is to remove the reporting duty and limit fines to serious breaches."}],
+    {de:"Die Bundesregierung will das LkSG durch ein CSDDD-Umsetzungsgesetz ersetzen; bis dahin soll eine Änderung die Berichtspflicht streichen und Bußgelder auf schwere Verstöße beschränken.",
+     en:"The federal government intends to replace the LkSG with a CSDDD implementation act; until then an amendment is to remove the reporting duty and limit fines to serious breaches."},
+  ],
   bfsg: [
     {de:"Das Barrierefreiheitsstärkungsgesetz setzt den European Accessibility Act um und erfasst ausdrücklich Bankdienstleistungen für Verbraucher: Kontoführung, Kredite, Zahlungsdienste sowie die zugehörigen Websites, Apps, Geldautomaten und Zahlungsterminals. Informationen müssen wahrnehmbar, bedienbar, verständlich und robust sein, Vertragsunterlagen in verständlicher Sprache vorliegen.",
      en:"The Accessibility Strengthening Act transposes the European Accessibility Act and explicitly covers consumer banking services: account management, credit, payment services and the associated websites, apps, ATMs and payment terminals. Information must be perceivable, operable, understandable and robust, and contract documents must be provided in plain language."},
@@ -6998,10 +7188,15 @@ export const ABOUT_LONG: Record<string, Txt[]> = {
     {de:"Das KID muss Privatkunden rechtzeitig vor Vertragsschluss zur Verfügung stehen und laufend aktualisiert werden. Die Methodik der Szenarien und Kostendarstellung ist in technischen Standards detailliert geregelt und Gegenstand fortlaufender Überarbeitung.",
      en:"The KID must be provided to retail investors in good time before conclusion and kept up to date. The methodology for scenarios and cost disclosure is set out in detailed technical standards and subject to ongoing revision."}],
   ecspr: [
-    {de:"Die European Crowdfunding Service Providers Regulation (VO (EU) 2020/1503 vom 07.10.2020, anwendbar seit 10.11.2021) schafft ein einheitliches EU-Regime für Schwarmfinanzierungsplattformen: Zulassung durch die nationale Aufsicht (in Deutschland die BaFin), EU-Pass, Pflichten zu Interessenkonflikten, Auslagerung und Verwahrung sowie ein standardisiertes Anlagebasisinformationsblatt (KIIS) je Angebot bis 5 Mio. €. Die begleitende RL (EU) 2020/1504 nimmt zugelassene Dienstleister aus dem MiFID-II-Anwendungsbereich aus.",
-     en:"The European Crowdfunding Service Providers Regulation (Regulation (EU) 2020/1503 of 7 Oct 2020, applicable since 10 Nov 2021) creates a uniform EU regime for crowdfunding platforms: authorisation by the national supervisor (BaFin in Germany), an EU passport, duties on conflicts of interest, outsourcing and safekeeping, and a standardised key investment information sheet (KIIS) per offer up to €5m. The accompanying Directive (EU) 2020/1504 exempts authorised providers from MiFID II."},
-    {de:"Konkretisiert wird das Regime durch die zwölf delegierten Verordnungen (EU) 2022/2111 bis 2022/2122 vom 13.07.2022 (u. a. Beschwerdeverfahren, Interessenkonflikte, Ausfallquoten, Eingangswissenstest und KIIS) sowie ESMA-Q&As und das ESMA-Register der zugelassenen Dienstleister. In Deutschland hat das Schwarmfinanzierung-Begleitgesetz vom 03.06.2021 die Durchführung geregelt und KAGB, WpHG und VermAnlG angepasst; rein nationale Schwarmfinanzierung nach § 2a VermAnlG besteht daneben fort.",
-     en:"The regime is fleshed out by the twelve Delegated Regulations (EU) 2022/2111 to 2022/2122 of 13 Jul 2022 (complaint handling, conflicts of interest, default rates, the entry knowledge test and the KIIS, among others), plus ESMA Q&As and the ESMA register of authorised providers. In Germany, the crowdfunding accompanying act of 3 Jun 2021 governed implementation and amended the KAGB, WpHG and VermAnlG; purely national crowdfunding under § 2a VermAnlG continues alongside."}],
+    {de:"Die European Crowdfunding Service Providers Regulation (VO (EU) 2020/1503 vom 07.10.2020, anwendbar seit 10.11.2021) schafft ein einheitliches EU-Regime für Schwarmfinanzierungsplattformen: Zulassung durch die nationale Aufsicht, EU-Pass, Pflichten zu Interessenkonflikten, Auslagerung und Verwahrung sowie ein standardisiertes Anlagebasisinformationsblatt (KIIS) je Angebot bis 5 Mio. €. Die begleitende RL (EU) 2020/1504 nimmt zugelassene Dienstleister aus dem MiFID-II-Anwendungsbereich aus.",
+     en:"The European Crowdfunding Service Providers Regulation (Regulation (EU) 2020/1503 of 7 Oct 2020, applicable since 10 Nov 2021) creates a uniform EU regime for crowdfunding platforms: authorisation by the national supervisor, an EU passport, duties on conflicts of interest, outsourcing and safekeeping, and a standardised key investment information sheet (KIIS) per offer up to €5m. The accompanying Directive (EU) 2020/1504 exempts authorised providers from MiFID II."},
+    {de:"Konkretisiert wird das Regime durch die zwölf delegierten Verordnungen (EU) 2022/2111 bis 2022/2122 vom 13.07.2022 (u. a. Beschwerdeverfahren, Interessenkonflikte, Ausfallquoten, Eingangswissenstest und KIIS) sowie ESMA-Q&As und das ESMA-Register der zugelassenen Dienstleister.",
+     en:"The regime is fleshed out by the twelve Delegated Regulations (EU) 2022/2111 to 2022/2122 of 13 Jul 2022 (complaint handling, conflicts of interest, default rates, the entry knowledge test and the KIIS, among others), plus ESMA Q&As and the ESMA register of authorised providers."},
+  ],
+  ecsprde: [
+    {de:"In Deutschland hat das Schwarmfinanzierung-Begleitgesetz vom 03.06.2021 die Durchführung geregelt und KAGB, WpHG und VermAnlG angepasst; rein nationale Schwarmfinanzierung nach § 2a VermAnlG besteht daneben fort.",
+     en:"In Germany, the crowdfunding accompanying act of 3 Jun 2021 governed implementation and amended the KAGB, WpHG and VermAnlG; purely national crowdfunding under § 2a VermAnlG continues alongside."},
+  ],
   psd3: [
     {de:"Das PSD3-Paket führt Zahlungsdienste- und E-Geld-Aufsicht in einem Regime zusammen: Die Richtlinie regelt Zulassung und laufende Aufsicht der Institute, während die neue Zahlungsdiensteverordnung (PSR) die Pflichten im Kundenverhältnis unmittelbar und EU-weit einheitlich festlegt.",
      en:"The PSD3 package merges payment services and e-money supervision into one regime: the directive covers authorisation and ongoing supervision, while the new Payment Services Regulation (PSR) sets the customer-facing rules directly and uniformly across the EU."},
@@ -7018,10 +7213,13 @@ export const ABOUT_LONG: Record<string, Txt[]> = {
     {de:"Kryptowertedienstleister (CASPs) — vom Verwahrer bis zur Handelsplattform — unterliegen Zulassung, Organisations- und Wohlverhaltenspflichten sowie Regeln gegen Marktmissbrauch in Kryptowerten. Bestehende nationale Regime wie das deutsche Kryptoverwahrgeschäft gehen im EU-Regime auf.",
      en:"Crypto-asset service providers (CASPs) — from custodians to trading platforms — are subject to authorisation, organisational and conduct duties, plus market abuse rules for crypto-assets. Existing national regimes such as Germany's crypto custody licence are absorbed into the EU framework."}],
   dltpilot: [
-    {de:"Die DLT-Pilotregelung (VO (EU) 2022/858, anwendbar seit dem 23.03.2023) erlaubt es Wertpapierfirmen, Marktbetreibern und Zentralverwahrern, Handelssysteme (DLT-MTF), Abwicklungssysteme (DLT-SS) oder kombinierte Handels- und Abwicklungssysteme (DLT-TSS) für tokenisierte Finanzinstrumente zu betreiben — mit befristeten, an Auflagen geknüpften Ausnahmen von MiFIR und CSDR, etwa vom Intermediärszwang und von einzelnen Meldepflichten. Zulässig sind nur kleinere Emissionen (u. a. Aktien, Anleihen, Fondsanteile) unterhalb fester Schwellenwerte; die besondere Erlaubnis erteilt die nationale Aufsicht — in Deutschland die BaFin —, ESMA gibt Leitlinien und Stellungnahmen dazu ab und führt das Register der zugelassenen DLT-Marktinfrastrukturen.",
-     en:"The DLT Pilot Regime (Regulation (EU) 2022/858, applicable since 23 March 2023) allows investment firms, market operators and CSDs to operate trading venues (DLT MTF), settlement systems (DLT SS) or combined trading and settlement systems (DLT TSS) for tokenised financial instruments — under temporary, condition-bound exemptions from MiFIR and CSDR, for instance from mandatory intermediation and certain reporting duties. Only smaller issuances (shares, bonds, fund units, among others) below fixed thresholds qualify; the specific permission is granted by the national supervisor — BaFin in Germany — while ESMA issues guidelines and opinions and maintains the register of authorised DLT market infrastructures."},
+    {de:"Die DLT-Pilotregelung (VO (EU) 2022/858, anwendbar seit dem 23.03.2023) erlaubt es Wertpapierfirmen, Marktbetreibern und Zentralverwahrern, Handelssysteme (DLT-MTF), Abwicklungssysteme (DLT-SS) oder kombinierte Handels- und Abwicklungssysteme (DLT-TSS) für tokenisierte Finanzinstrumente zu betreiben — mit befristeten, an Auflagen geknüpften Ausnahmen von MiFIR und CSDR, etwa vom Intermediärszwang und von einzelnen Meldepflichten. Zulässig sind nur kleinere Emissionen (u. a. Aktien, Anleihen, Fondsanteile) unterhalb fester Schwellenwerte; die besondere Erlaubnis erteilt die nationale Aufsicht, ESMA gibt Leitlinien und Stellungnahmen dazu ab und führt das Register der zugelassenen DLT-Marktinfrastrukturen.",
+     en:"The DLT Pilot Regime (Regulation (EU) 2022/858, applicable since 23 March 2023) allows investment firms, market operators and CSDs to operate trading venues (DLT MTF), settlement systems (DLT SS) or combined trading and settlement systems (DLT TSS) for tokenised financial instruments — under temporary, condition-bound exemptions from MiFIR and CSDR, for instance from mandatory intermediation and certain reporting duties. Only smaller issuances (shares, bonds, fund units, among others) below fixed thresholds qualify; the specific permission is granted by the national supervisor, while ESMA issues guidelines and opinions and maintains the register of authorised DLT market infrastructures."},
+  ],
+  dltpilotde: [
     {de:"In Deutschland schafft das eWpG seit 2021 die zivilrechtliche Grundlage für elektronische Wertpapiere ohne Urkunde: Zentralregisterwertpapiere bei einer Wertpapiersammelbank sowie Kryptowertpapiere in einem dezentral geführten Kryptowertpapierregister, dessen Führung eine BaFin-Erlaubnis nach dem KWG voraussetzt; das Zukunftsfinanzierungsgesetz hat das Regime auf elektronische Aktien erweitert. Parallel erproben EZB und Bundesbank — u. a. mit der Trigger-Lösung — die Abwicklung von DLT-Transaktionen in Zentralbankgeld; aus der Auswertung der Pilotregelung durch ESMA und EU-Kommission kann eine Verlängerung oder Überführung in ein dauerhaftes Regime folgen.",
-     en:"In Germany, the eWpG has since 2021 provided the civil-law basis for electronic securities without a physical certificate: central register securities held with a central securities depository, and crypto securities recorded in a decentralised crypto securities register whose operation requires a BaFin licence under the KWG; the Future Financing Act extended the regime to electronic shares. In parallel, the ECB and the Bundesbank — including via the trigger solution — are testing settlement of DLT transactions in central bank money; the evaluation of the pilot regime by ESMA and the European Commission may lead to an extension or a permanent framework."}],
+     en:"In Germany, the eWpG has since 2021 provided the civil-law basis for electronic securities without a physical certificate: central register securities held with a central securities depository, and crypto securities recorded in a decentralised crypto securities register whose operation requires a BaFin licence under the KWG; the Future Financing Act extended the regime to electronic shares. In parallel, the ECB and the Bundesbank — including via the trigger solution — are testing settlement of DLT transactions in central bank money; the evaluation of the pilot regime by ESMA and the European Commission may lead to an extension or a permanent framework."},
+  ],
   aifmd2: [
     {de:"Die AIFMD-Novelle verschärft die Regeln für Fondsverwalter: Delegationsstrukturen müssen substanzhaltig bleiben und werden aufsichtlich gemeldet, kreditvergebende Fonds erhalten erstmals einen harmonisierten Rahmen mit Risikodiversifizierungs- und Rückbehaltspflichten.",
      en:"The AIFMD review tightens the rules for fund managers: delegation structures must retain substance and are reported to supervisors, and loan-originating funds get a harmonised framework with risk diversification and retention requirements for the first time."},
@@ -7085,8 +7283,9 @@ export const ABOUT_LONG: Record<string, Txt[]> = {
   dsgvo: [
     {de:"Die DSGVO regelt jede Verarbeitung personenbezogener Daten: Sie verlangt eine Rechtsgrundlage, Zweckbindung und Datenminimierung, sichert Betroffenenrechte wie Auskunft und Löschung und verpflichtet zu technischen und organisatorischen Schutzmaßnahmen. Datenpannen sind binnen 72 Stunden der Aufsichtsbehörde zu melden.",
      en:"The GDPR governs any processing of personal data: it requires a legal basis, purpose limitation and data minimisation, secures data subject rights such as access and erasure, and mandates technical and organisational safeguards. Data breaches must be reported to the supervisory authority within 72 hours."},
-    {de:"Für Finanzunternehmen sind vor allem Auftragsverarbeitung bei IT-Dienstleistern, Drittlandtransfers, Scoring und automatisierte Einzelentscheidungen sowie das Zusammenspiel mit aufsichtsrechtlichen Aufbewahrungspflichten relevant. Leitlinien des EDSA und Positionen von BfDI und Landesbehörden konkretisieren die Anforderungen laufend.",
-     en:"For financial firms, the key issues are processing by IT service providers, third-country transfers, scoring and automated individual decisions, and the interplay with regulatory retention duties. EDPB guidelines and positions of the BfDI and state authorities continuously flesh out the requirements."}],
+    {de:"Für Finanzunternehmen sind vor allem Auftragsverarbeitung bei IT-Dienstleistern, Drittlandtransfers, Scoring und automatisierte Einzelentscheidungen sowie das Zusammenspiel mit aufsichtsrechtlichen Aufbewahrungspflichten relevant. Leitlinien des EDSA und der nationalen Aufsichtsbehörden konkretisieren die Anforderungen laufend.",
+     en:"For financial firms, the key issues are processing by IT service providers, third-country transfers, scoring and automated individual decisions, and the interplay with regulatory retention duties. EDPB guidelines and national supervisory authorities continuously flesh out the requirements."},
+  ],
   aiact: [
     {de:"Die KI-Verordnung folgt einem risikobasierten Ansatz: Bestimmte Praktiken sind verboten, Hochrisiko-Systeme unterliegen Anforderungen an Datenqualität, Dokumentation, menschliche Aufsicht und Robustheit, und für generative KI-Modelle gelten eigene Transparenz- und Urheberrechtspflichten. Die Pflichten greifen gestaffelt bis 2027.",
      en:"The AI Act follows a risk-based approach: certain practices are banned, high-risk systems face requirements on data quality, documentation, human oversight and robustness, and general-purpose AI models carry their own transparency and copyright duties. Obligations phase in until 2027."},
@@ -7103,10 +7302,15 @@ export const ABOUT_LONG: Record<string, Txt[]> = {
     {de:"Mit dem Omnibus-Paket werden Anwenderkreis, Zeitplan und Datenpunkte derzeit deutlich verschlankt; die deutsche Umsetzung läuft parallel. Für Finanzunternehmen bleibt die CSRD Datenlieferant für SFDR- und Säule-3-Angaben, weshalb Änderungen unmittelbar auf die eigenen Offenlegungen durchschlagen.",
      en:"The omnibus package is currently slimming down scope, timeline and data points, with German transposition running in parallel. For financial firms the CSRD remains the data source for SFDR and Pillar 3 disclosures, so changes feed straight through to their own reporting."}],
   consumer: [
+    {de:"Die CCD II ist bis November 2025 umzusetzen und ab November 2026 anzuwenden.",
+     en:"The CCD II must be transposed by November 2025 and applies from November 2026."},
+  ],
+  consumerde: [
     {de:"Der Verbraucherschutz im Finanzgeschäft bündelt die zivilrechtlichen Pflichten gegenüber Privatkunden: vorvertragliche Information, Kreditwürdigkeitsprüfung, Widerrufsrechte und die AGB-Kontrolle durch die Rechtsprechung. Die neue Verbraucherkreditrichtlinie CCD II erweitert den Anwendungsbereich auf Buy-now-pay-later und Kleinkredite.",
      en:"Consumer protection in finance bundles the civil-law duties towards retail clients: pre-contractual information, creditworthiness assessment, withdrawal rights and judicial review of standard terms. The new Consumer Credit Directive CCD II extends the scope to buy-now-pay-later and small loans."},
-    {de:"Die CCD II ist bis November 2025 umzusetzen und ab November 2026 anzuwenden; parallel treiben BGH- und EuGH-Rechtsprechung etwa zu Prämiensparverträgen, Kontoentgelten und Widerrufsinformationen die Anforderungen fort. Auch die BaFin greift Verbraucherschutzthemen zunehmend aufsichtlich auf.",
-     en:"The CCD II must be transposed by November 2025 and applies from November 2026; in parallel, Federal Court of Justice and CJEU case law — on premium savings contracts, account fees and withdrawal information — keeps advancing the requirements. BaFin, too, increasingly addresses consumer protection through supervision."}],
+    {de:"Parallel treiben BGH- und EuGH-Rechtsprechung etwa zu Prämiensparverträgen, Kontoentgelten und Widerrufsinformationen die Anforderungen fort. Auch die BaFin greift Verbraucherschutzthemen zunehmend aufsichtlich auf.",
+     en:"In parallel, Federal Court of Justice and CJEU case law — on premium savings contracts, account fees and withdrawal information — keeps advancing the requirements. BaFin, too, increasingly addresses consumer protection through supervision."},
+  ],
 };
 
 export const QUESTIONS: Question[] = [

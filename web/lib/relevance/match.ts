@@ -25,6 +25,7 @@ import { BudgetError, chatJson, MODELS } from "./llm";
 import { changedFeatures, featureValue, profileSignature, profileValues, type Profile, type Tri } from "./profile";
 import { scopeForTarget, SCOPE_FORMAT, type Group, type Scope } from "./scopes";
 import { redis } from "../subscribers";
+import { FORMER_SLUGS, LEGACY_SLUGS } from "../updates";
 import type { Framework, Update } from "../data";
 
 export type Status = "ja" | "teilweise" | "nein" | "unsicher";
@@ -531,8 +532,26 @@ export async function invalidateChanged(
 
 export interface Override { status: Status; at: string; notiz?: string }
 
+/** Schlüssel, unter dem ein verschobenes Update früher gespeichert war. */
+const formerKey = (key: string): string | undefined => {
+  const old = key.startsWith("u:") ? FORMER_SLUGS.get(key.slice(2)) : undefined;
+  return old ? `u:${old}` : undefined;
+};
+const currentKey = (key: string): string => {
+  const now = key.startsWith("u:") ? LEGACY_SLUGS.get(key.slice(2)) : undefined;
+  return now ? `u:${now}` : key;
+};
+/** Einträge unter alten Schlüsseln auf die neuen legen; der neue gewinnt. */
+const rekey = <T,>(all: Record<string, T>): Record<string, T> => {
+  const out: Record<string, T> = {};
+  for (const [k, v] of Object.entries(all)) if (currentKey(k) !== k) out[currentKey(k)] = v;
+  for (const [k, v] of Object.entries(all)) if (currentKey(k) === k) out[k] = v;
+  return out;
+};
+
 export async function setOverride(p: Profile, key: string, status: Status | null, notiz?: string): Promise<void> {
-  if (status === null) await redis().hdel(overrideKey(p), key);
+  const old = formerKey(key);
+  if (status === null) await redis().hdel(overrideKey(p), key, ...(old ? [old] : []));
   else {
     const o: Override = { status, at: new Date().toISOString(), ...(notiz ? { notiz } : {}) };
     await redis().hset(overrideKey(p), { [key]: o });
@@ -688,7 +707,7 @@ export async function matchMany(
   if (!targets.length) return out;
   const persist = opts.persist !== false;
   const store = storeKey(p);
-  const fields = targets.map((t) => t.key);
+  const fields = targets.flatMap((t) => [t.key, ...(formerKey(t.key) ? [formerKey(t.key)!] : [])]);
   let stored: Record<string, MatchResult | null> = {};
   let overrides: Record<string, Override | null> = {};
   if (persist) {
@@ -704,8 +723,10 @@ export async function matchMany(
   // gespeichert, damit Listen und Export sie in einem Abruf bekommen.
   const fresh: Record<string, MatchResult> = {};
   const todo = targets.filter((t) => {
-    const o = overrides[t.key];
-    const r = stored[t.key];
+    const old = formerKey(t.key);
+    const o = overrides[t.key] ?? (old ? overrides[old] : undefined);
+    let r = stored[t.key];
+    if (!r && old && stored[old]) r = fresh[t.key] = stored[old]!;
     const rule = ruleFor(p, t);
     if (rule) {
       if (!r || r.status !== rule.status || r.grund !== rule.grund || r.teile !== rule.teile) fresh[t.key] = rule;
@@ -743,10 +764,11 @@ export async function matchMany(
     selbst gesetzte Status), in einem Abruf. Ergebnisse, deren Rückfrage das
     Profil inzwischen beantwortet, fehlen (sie werden neu geprüft). */
 export async function storedAll(p: Profile, resolve?: (key: string) => MatchTarget | null): Promise<Record<string, MatchResult>> {
-  const [stored, overrides] = await Promise.all([
+  const [rawStored, rawOverrides] = await Promise.all([
     redis().hgetall<Record<string, MatchResult>>(storeKey(p)).then((x) => x ?? {}),
     redis().hgetall<Record<string, Override>>(overrideKey(p)).then((x) => x ?? {}),
   ]);
+  const stored = rekey(rawStored), overrides = rekey(rawOverrides);
   const out: Record<string, MatchResult> = {};
   for (const [k, r] of Object.entries(stored)) {
     // Gespeicherte Stände folgen der aktuellen Analyse (Regeln sind gratis).
@@ -761,8 +783,9 @@ export async function storedAll(p: Profile, resolve?: (key: string) => MatchTarg
 /** Wie viele der Ziele sind für das Profil schon gespeichert? */
 export async function storedCount(p: Profile, keys: string[]): Promise<number> {
   if (!keys.length) return 0;
-  const got = (await redis().hmget<Record<string, MatchResult | null>>(storeKey(p), ...keys)) ?? {};
-  return Object.values(got).filter(Boolean).length;
+  const old = keys.map(formerKey).filter((k): k is string => !!k);
+  const got = (await redis().hmget<Record<string, MatchResult | null>>(storeKey(p), ...keys, ...old)) ?? {};
+  return keys.filter((k) => got[k] || got[formerKey(k) ?? ""]).length;
 }
 
 export const STATUS_LABEL: Record<Status, string> = {

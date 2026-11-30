@@ -12,6 +12,7 @@ import { richBySlug } from "@/lib/rich";
 import { COMPARISONS } from "@/lib/comparisons";
 import { buildOverview } from "@/lib/overview";
 import { NORMS } from "@/lib/norms";
+import { isNational } from "@/lib/juris";
 
 /* Daten auf dem Server auflösen und nur dieses Rahmenwerk samt Unterrahmenwerken
    an die Client-Ansicht geben. */
@@ -90,11 +91,11 @@ export default async function Page({ params }: { params: Promise<{ provider: str
       p={p}
       f={linked}
       t={t}
-      parent={parent ? { id: parent.id, n: parent.n } : undefined}
+      parent={parent ? { id: parent.id, n: parent.n, national: isNational(f, parent) } : undefined}
       kids={kids}
       siblings={siblings}
       aboutLong={aboutAll.length ? aboutAll : undefined}
-      overview={buildOverview(f, rawKids, aboutAll.length ? aboutAll : [f.about])}
+      overview={buildOverview(f, rawKids.filter((k) => !isNational(k, f)), aboutAll.length ? aboutAll : [f.about])}
       cmp={COMPARISONS[f.id]}
       norms={NORMS[f.id]}
       related={relatedOf(f).map(({ kind, fw }) => ({

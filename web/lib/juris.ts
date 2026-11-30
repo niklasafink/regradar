@@ -18,8 +18,18 @@ export const DEFAULT_JURIS = ["DE", "EU", "INT"];
 export const cleanJuris = (raw: unknown): string[] =>
   Array.isArray(raw) ? JURIS.map((j) => j.id).filter((id) => raw.includes(id)) : [];
 
-/** "EU+DE" passt, sobald einer der beiden Rechtsräume gewählt ist. */
+/** Länder, deren Auswahl das EU-Recht immer einschließt. */
+const EU_STATES = ["DE", "AT", "LU"];
+
+/** Ist ein Rahmenwerk des Rechtsraums `jur` für die Auswahl einschlägig?
+    EU-Recht gilt auch für jedes gewählte EU-Land. */
 export const jurMatches = (jur: string, chosen?: string[]): boolean => {
   const sel = chosen?.length ? chosen : DEFAULT_JURIS;
-  return jur.split("+").some((j) => sel.includes(j));
+  return sel.includes(jur) || (jur === "EU" && sel.some((j) => EU_STATES.includes(j)));
 };
+
+type Node = { id: string; jur: string; parent?: string };
+
+/** Nationales Recht unter einem EU-Dach; es erscheint nur im gewählten Rechtsraum. */
+export const isNational = (kid: Node, parent: Node | undefined): boolean =>
+  parent?.jur === "EU" && kid.jur !== "EU";

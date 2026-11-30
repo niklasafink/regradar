@@ -18,7 +18,8 @@
 // nichts verschickt (sonst käme das komplette Archiv).
 
 import { launchBox } from "./launchBox";
-import { jurMatches } from "./juris";
+import { isNational, jurMatches } from "./juris";
+import { parentOf } from "./logic";
 import { othIncludes, subtypeBySlug, subtypeIncludes, type Subtype } from "./subtypes";
 import { after } from "next/server";
 import { Resend } from "resend";
@@ -211,8 +212,12 @@ export function relevantFor(sub: Subscriber, pages: UpdatePage[]): UpdatePage[] 
     (sub.frameworks ?? []).filter((id) => FRAMEWORKS.some((f) => f.id === id)),
   );
   if (fws.size > 0) {
+    // Die EU-Vorgaben zur PSD2 hingen bis 30.11.2026 am ZAG.
+    const inherit = new Set(fws.has("zag") ? [...fws, "psd2"] : fws);
     return pages.filter(
-      (p) => fws.has(p.fw.id) || (!!p.fw.parent && fws.has(p.fw.parent)),
+      (p) => fws.has(p.fw.id) || (!!p.fw.parent && inherit.has(p.fw.parent)
+        // Geerbtes nationales Recht nur im gewählten Rechtsraum.
+        && (!isNational(p.fw, parentOf(p.fw)) || jurMatches(p.fw.jur, sub.juris))),
     );
   }
   // Ohne Rahmenwerk-Auswahl zählen nur die gewählten Rechtsräume.

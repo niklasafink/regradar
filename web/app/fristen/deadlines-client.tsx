@@ -12,6 +12,7 @@ import { authority, daysUntil, fmtDate, PROVIDER_SHORT, tx } from "@/lib/core";
 import { useStore } from "@/lib/store";
 import { track } from "@/lib/track";
 import { SubtypeFilter } from "@/components/subtype-filter";
+import { JurFilter, jurMatches } from "@/components/jur-filter";
 import { othIncludes, subtypeIncludes, type Subtype } from "@/lib/subtypes";
 
 /** Offene Frist mit den angezeigten Feldern (vom Server vorbereitet, page.tsx). */
@@ -19,12 +20,12 @@ export interface DeadlineEntry {
   slug: string;
   date: string;
   kind: "deadline" | "eff";
-  fw: { id: string; parent?: string; ents: string[]; n: Txt };
+  fw: { id: string; parent?: string; ents: string[]; jur: string; n: Txt };
   u: { d: string; src: string; t: Txt; ti: Txt };
 }
 
 export function Deadlines({ items: all }: { items: DeadlineEntry[] }) {
-  const { lang } = useStore();
+  const { lang, jur, setJur } = useStore();
   const [sel, setSel] = useState<string | null>(null);
   const [sub, setSub] = useState<Subtype | null>(null);
 
@@ -32,10 +33,11 @@ export function Deadlines({ items: all }: { items: DeadlineEntry[] }) {
     track("deadlines_screen_viewed");
   }, []);
 
-  const shown = sel === "OTH" && sub
+  const byInst = sel === "OTH" && sub
     ? all.filter((i) => subtypeIncludes(sub, i.fw))
     : sel === "OTH" ? all.filter((i) => othIncludes(i.fw))
     : sel ? all.filter((i) => i.fw.ents.includes(sel)) : all;
+  const shown = byInst.filter((i) => jurMatches(jur, i.fw.jur));
 
   const pill = (active: boolean) =>
     `inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-xs font-medium transition-colors ${
@@ -94,6 +96,10 @@ export function Deadlines({ items: all }: { items: DeadlineEntry[] }) {
             count={(s) => all.filter((i) => subtypeIncludes(s, i.fw)).length}
           />
         )}
+
+        <div className="mt-3 flex flex-wrap items-center gap-1.5">
+          <JurFilter lang={lang} jurs={byInst.map((i) => i.fw.jur)} value={jur} onChange={setJur} />
+        </div>
 
         {/* Fristen-Tabelle */}
         <div className="mt-6 overflow-x-auto">

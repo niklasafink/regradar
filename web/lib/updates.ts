@@ -59,12 +59,17 @@ export const UPDATE_PAGES: UpdatePage[] = idx.list;
 export const LEGACY_SLUGS: Map<string, string> = (() => {
   const out = new Map<string, string>();
   for (const p of idx.list) {
-    if (!p.fw.parent) continue;
-    const legacy = p.slug.replace(new RegExp(`^${p.fw.id}-`), `${p.fw.parent}-`);
+    // Die EU-Meldungen unter dem Dach PSD2 standen bis 30.11.2026 beim ZAG.
+    const from = p.fw.id === "psd2" ? "zag" : p.fw.parent;
+    if (!from) continue;
+    const legacy = p.slug.replace(new RegExp(`^${p.fw.id}-`), `${from}-`);
     if (legacy !== p.slug && !idx.bySlug.has(legacy)) out.set(legacy, p.slug);
   }
   return out;
 })();
+
+/** Neuer Slug → früherer: Gespeichertes (Einschlägigkeit) hängt am alten. */
+export const FORMER_SLUGS: Map<string, string> = new Map([...LEGACY_SLUGS].map(([old, now]) => [now, old]));
 
 export const updateBySlug = (slug: string): UpdatePage | undefined =>
   idx.bySlug.get(slug);

@@ -1,6 +1,7 @@
 "use client";
 
 import type { Lang } from "@/lib/base";
+import { jurMatches as matches } from "@/lib/juris";
 import { MultiDropdown } from "@/components/multi-dropdown";
 
 const JURS: { id: string; de: string; en: string }[] = [
@@ -12,13 +13,13 @@ const JURS: { id: string; de: string; en: string }[] = [
   { id: "INT", de: "International", en: "International" },
 ];
 
-/** „EU+DE“ zählt zu beiden Rechtsräumen. Leere Auswahl heißt alle. */
+/** Leere Auswahl heißt alle. */
 export const jurMatches = (selected: string[], jur: string) =>
-  selected.length === 0 || jur.split("+").some((j) => selected.includes(j));
+  selected.length === 0 || matches(jur, selected);
 
 /** Rechtsraum-Filter; zeigt nur Rechtsräume, die in der Liste vorkommen. */
 export function JurFilter({
-  lang, jurs, value, onChange, className,
+  lang, jurs, value, onChange, className, allLabel,
 }: {
   lang: Lang;
   /** Rechtsraum je Eintrag der ungefilterten Liste. */
@@ -26,6 +27,8 @@ export function JurFilter({
   value: string[];
   onChange: (v: string[]) => void;
   className?: string;
+  /** Beschriftung ohne Auswahl, wenn dann nicht „alle“ gilt. */
+  allLabel?: string;
 }) {
   const count = (sel: string[]) => jurs.filter((j) => jurMatches(sel, j)).length;
   const options = JURS
@@ -36,7 +39,7 @@ export function JurFilter({
     <MultiDropdown
       className={className}
       label={lang === "de" ? "Rechtsraum" : "Jurisdiction"}
-      allLabel={lang === "de" ? "Alle" : "All"}
+      allLabel={allLabel ?? (lang === "de" ? "Alle" : "All")}
       summary={(n) => (lang === "de" ? `${n} ausgewählt` : `${n} selected`)}
       allCount={jurs.length}
       count={count(value)}

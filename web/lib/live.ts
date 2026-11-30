@@ -22,7 +22,7 @@ export const PRAXIS: PraxisItem[] = live.praxis ?? [];
 
 /** Sammelbereich für einschlägige Meldungen ohne Rahmenwerk; erscheint nur, wenn der Vollexport Einträge liefert. */
 const SONSTIGE: Framework = {
-  id: "sonstige", topic: "GOV", ents: ["CI", "AM", "IF", "PI", "INS", "OTH"], jur: "EU+DE",
+  id: "sonstige", topic: "GOV", ents: ["CI", "AM", "IF", "PI", "INS", "OTH"], jur: "EU",
   n: { de: "Sonstige einschlägige Meldungen", en: "Other relevant publications" },
   ref: "Ohne Rahmenwerk-Zuordnung",
   about: {
@@ -32,9 +32,19 @@ const SONSTIGE: Framework = {
   cond: null, u: [],
 };
 
+/** Deutscher Teil des Sammelbereichs. */
+const DE_SONSTIGE: Framework = {
+  ...SONSTIGE, id: "desonstige", jur: "DE", parent: "sonstige", sn: { de: "Deutschland: Sonstige", en: "Germany: other" },
+  n: { de: "Deutschland: Sonstige einschlägige Meldungen", en: "Germany: other relevant publications" },
+  about: {
+    de: "Deutsche Meldungen der Aufsicht und Gesetzgebung mit Bezug zu Finanzinstituten, die keinem Rahmenwerk zugeordnet werden.",
+    en: "German supervisory and legislative publications relevant to financial institutions that are not assigned to a framework.",
+  },
+};
+
 /** Sammelbereich Österreich: einschlägige Meldungen, für die es noch kein österreichisches Rahmenwerk gibt. */
 const AT_SONSTIGE: Framework = {
-  id: "atsonstige", topic: "GOV", ents: ["CI", "AM", "IF", "PI", "INS", "OTH"], jur: "AT",
+  id: "atsonstige", parent: "sonstige", sn: { de: "Österreich: Sonstige", en: "Austria: other" }, topic: "GOV", ents: ["CI", "AM", "IF", "PI", "INS", "OTH"], jur: "AT",
   n: { de: "Österreich: Sonstige einschlägige Meldungen", en: "Austria: other relevant publications" },
   ref: "Ohne Rahmenwerk-Zuordnung",
   about: {
@@ -47,7 +57,9 @@ const AT_SONSTIGE: Framework = {
 /** Rahmenwerke mit vorangestellten Live-Updates aus den Primärquellen. */
 export const FRAMEWORKS_LIVE: Framework[] = [
   ...FRAMEWORKS,
-  ...[SONSTIGE, AT_SONSTIGE].filter((f) => live.updates[f.id]?.length),
+  // Das Dach bleibt, solange ein Kind Einträge hat.
+  ...[SONSTIGE, DE_SONSTIGE, AT_SONSTIGE].filter((f) => live.updates[f.id]?.length
+    || (f === SONSTIGE && [DE_SONSTIGE, AT_SONSTIGE].some((c) => live.updates[c.id]?.length))),
 ].map((f) => {
   const extra = live.updates[f.id];
   return extra?.length ? { ...f, u: [...extra, ...f.u] } : f;

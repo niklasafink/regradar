@@ -1,5 +1,7 @@
 "use client";
 
+import { JurFilter } from "@/components/jur-filter";
+import { isNational, jurMatches as matchesJur } from "@/lib/juris";
 import Link from "next/link";
 import { ChevronDown } from "lucide-react";
 import { AuthorityLogo, FirmLogo, FRAMEWORK_AUTH } from "@/components/authority-logo";
@@ -50,7 +52,7 @@ export interface FrameworkDetailProps {
   p: Provider;
   f: LinkedFramework;
   t: Topic;
-  parent?: { id: string; n: Txt };
+  parent?: { id: string; n: Txt; national: boolean };
   kids: LinkedFramework[];
   siblings: { id: string; n: Txt; latest: string }[];
   aboutLong?: Txt[];
@@ -61,8 +63,8 @@ export interface FrameworkDetailProps {
   related: RelatedLink[];
 }
 
-export function FrameworkDetail({ p, f, t, parent, kids, siblings, aboutLong, cmp, overview, norms, related }: FrameworkDetailProps) {
-  const { lang } = useStore();
+export function FrameworkDetail({ p, f, t, parent, kids: allKids, siblings, aboutLong, cmp, overview, norms, related }: FrameworkDetailProps) {
+  const { lang, jur, setJur } = useStore();
   const [view, setView] = useState<"chrono" | "cmp" | "norms" | "all">("chrono");
   // Rücksprung von den Themen-Unterseiten öffnet direkt die Gesamtübersicht.
   useEffect(() => {
@@ -71,7 +73,16 @@ export function FrameworkDetail({ p, f, t, parent, kids, siblings, aboutLong, cm
 
   // Slider als Filter: „Alle" (Hauptstandard + alle Unterrahmenwerke), der
   // Hauptstandard selbst oder ein einzelnes Unterrahmenwerk.
-  const [sel, setSel] = useState<string>(kids.length > 0 ? "all" : f.id);
+  // Nationales Recht nur im gewählten Rechtsraum (ohne Auswahl: Standard),
+  // hinter den EU-Vorgaben.
+  const national = allKids.filter((k) => isNational(k, f));
+  const kids = [
+    ...allKids.filter((k) => !isNational(k, f)),
+    ...national.filter((k) => matchesJur(k.jur, jur)),
+  ];
+  const [picked, setSel] = useState<string>(allKids.length > 0 ? "all" : f.id);
+  // Blendet der Rechtsraum das gewählte Kind aus, gilt wieder „Alle“.
+  const sel = picked === "all" || picked === f.id || kids.some((k) => k.id === picked) ? picked : "all";
   const me = useMe();
   const relKey = (href: string) => {
     const m = href.match(/^\/u\/([^/?#]+)/);
@@ -132,7 +143,9 @@ export function FrameworkDetail({ p, f, t, parent, kids, siblings, aboutLong, cm
               href={`/r/${p.slug}/f/${parent.id}`}
               className="rounded-full border border-slate-900 px-3 py-0.5 font-medium text-slate-900 transition-colors hover:bg-slate-900 hover:text-white"
             >
-              {lang === "de" ? "Konkretisiert" : "Specifies"}: {tx(lang, parent.n)}
+              {parent.national
+                ? lang === "de" ? "Nationales Recht zu" : "National law under"
+                : lang === "de" ? "Konkretisiert" : "Specifies"}: {tx(lang, parent.n)}
             </Link>
           )}
         </div>
@@ -273,6 +286,16 @@ export function FrameworkDetail({ p, f, t, parent, kids, siblings, aboutLong, cm
         {view === "cmp" && cmp && (
           <div className="mt-6">
             <VersionCompare cmp={cmp} />
+          </div>
+        )}
+
+        {national.length > 0 && view === "chrono" && (
+          <div className="mt-5 flex flex-wrap items-center gap-2 text-xs text-slate-500">
+            <span>{lang === "de" ? "Nationales Recht:" : "National law:"}</span>
+            <JurFilter
+              lang={lang} jurs={national.map((k) => k.jur)} value={jur} onChange={setJur}
+              allLabel={lang === "de" ? "Standard (Deutschland)" : "Default (Germany)"}
+            />
           </div>
         )}
 

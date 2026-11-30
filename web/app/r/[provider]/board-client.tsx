@@ -12,6 +12,7 @@ import { RelevanceChip } from "@/components/relevance-chip";
 import { activeName, hasProfile, relMatches, useMe, useRelevance, useRelFilter } from "@/lib/relevanceClient";
 import { RelevanceFilter } from "@/components/relevance-filter";
 import { JurFilter, jurMatches } from "@/components/jur-filter";
+import { isNational, jurMatches as matchesJur } from "@/lib/juris";
 
 /** Rahmenwerk-Kachel mit den angezeigten Feldern (vom Server vorbereitet). */
 export interface BoardFramework {
@@ -20,7 +21,7 @@ export interface BoardFramework {
   href: string;
   /** Anzahl Updates und Quelle des neuesten Updates (für das Logo). */
   count: number; src?: string;
-  kids: { id: string; n: Txt; sn?: Txt }[];
+  kids: { id: string; jur: string; n: Txt; sn?: Txt }[];
 }
 
 /** Vom Server vorbereitete Daten (siehe page.tsx), damit das Client-Bundle
@@ -37,10 +38,9 @@ export interface BoardProps {
 }
 
 export function Board({ p, frameworkCount, totalUpdates, listCount, topics, subnav, activeSub }: BoardProps) {
-  const { lang } = useStore();
+  const { lang, jur: jurSel, setJur: setJurSel } = useStore();
   const [selected, setSelected] = useState<string[]>([]);
 
-  const [jurSel, setJurSel] = useState<string[]>([]);
 
   const inTopics = selected.length ? topics.filter((t) => selected.includes(t.id)) : topics;
   const jurs = inTopics.flatMap((t) => t.fws.map((f) => f.jur));
@@ -195,7 +195,9 @@ export function Board({ p, frameworkCount, totalUpdates, listCount, topics, subn
             <div className="mt-3 grid gap-3 lg:grid-cols-2">
               {t.fws.map((f) => {
                 const fresh = daysAgo(f.latest) <= 14;
-                const kids = f.kids;
+                // Nationales Recht nur im gewählten Rechtsraum (ohne Auswahl: Standard).
+                const national = f.kids.filter((k) => isNational(k, f) && matchesJur(k.jur, jurSel));
+                const kids = f.kids.filter((k) => !isNational(k, f));
                 return (
                   <Link
                     key={f.id}
@@ -228,6 +230,21 @@ export function Board({ p, frameworkCount, totalUpdates, listCount, topics, subn
                           {lang === "de" ? "Konkretisiert durch:" : "Specified by:"}
                         </span>
                         {kids.map((k) => (
+                          <span
+                            key={k.id}
+                            className="rounded-full border border-slate-200 px-2 py-0.5 text-[0.6875rem] font-medium text-slate-600"
+                          >
+                            {tx(lang, k.sn ?? k.n)}
+                          </span>
+                        ))}
+                      </p>
+                    )}
+                    {national.length > 0 && (
+                      <p className="mt-2.5 flex flex-wrap items-center gap-1.5 text-xs text-slate-500">
+                        <span className="shrink-0">
+                          {lang === "de" ? "Nationales Recht:" : "National law:"}
+                        </span>
+                        {national.map((k) => (
                           <span
                             key={k.id}
                             className="rounded-full border border-slate-200 px-2 py-0.5 text-[0.6875rem] font-medium text-slate-600"

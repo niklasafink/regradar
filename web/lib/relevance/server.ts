@@ -8,14 +8,14 @@ import {
 import { senderFields } from "../email";
 import { FRAMEWORKS, frameworkById } from "../logic";
 import { redis } from "../subscribers";
-import { UPDATE_PAGES, updateBySlug } from "../updates";
+import { LEGACY_SLUGS, UPDATE_PAGES, updateBySlug } from "../updates";
 import { invalidateChanged, matchMany, storedCount, type MatchTarget } from "./match";
 import { profileFromDomain, profileValues, sanitizeProfile, type DomainProfile, type Profile } from "./profile";
 
 /** "u:<slug>" = Update, "f:<id>" = Rahmenwerk als Ganzes. */
 export function resolveTarget(key: string): MatchTarget | null {
   if (key.startsWith("u:")) {
-    const page = updateBySlug(key.slice(2));
+    const page = updateBySlug(LEGACY_SLUGS.get(key.slice(2)) ?? key.slice(2));
     return page ? { key, fw: page.fw, u: page.u } : null;
   }
   if (key.startsWith("f:")) {
