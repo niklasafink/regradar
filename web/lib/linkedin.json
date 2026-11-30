@@ -55,27 +55,23 @@
    "keys": [
     "aufsichtsmitteilung-10-2026-ba-relizenzierung-von-crd-drittstaatenzweigstellen-u",
     "basel-committee-discusses-risks-and-vulnerabilities-faced-by-global-banking-syst",
-    "konsultation-12-2026-entwurf-der-neufassung-des-rundschreibens-macomp-mindestanf",
     "macomp-bafin-konsultiert-neufassung-des-rundschreibens"
    ],
-   "hook": "Die BaFin strafft die MaComp: Weniger Bürokratie, aber die Verwaltungspraxis bleibt unverändert.",
-   "folge": "Die Neufassung des MaComp-Rundschreibens streicht redundante Module, die bereits in ESMA-Leitlinien enthalten sind. Wertpapierdienstleistungsunternehmen müssen sich auf eine direktere Anwendung von ESMA-Vorgaben einstellen, während die inhaltlichen Anforderungen bestehen bleiben.",
-   "cover": "BaFin: MaComp-Rundschreiben wird entschlackt",
+   "hook": "Ohne Abwicklungskonto keine neue Lizenz: Die BaFin relizenziert Drittstaatenzweigstellen.",
+   "folge": "Das neue Regime gilt ab dem 11.01.2027. Wer als CRD-Drittstaatenzweigstelle weitermachen will, muss ein geeignetes Konto nachweisen und vertraglich sichern, dass die Instrumente bei Liquidation oder Abwicklung verfügbar sind.",
+   "cover": "BaFin: Neue Lizenz nur mit Abwicklungskonto",
    "zeilen": [
-    "BaFin: Relizenzierung von Drittstaatenzweigstellen bis 11.01.2027 mit neuem Abwicklungskonto",
-    "Basler Ausschuss: Konsultationen zu Liquiditätsrisiko und Kontrahentenkreditrisiko geplant"
+    "BaFin: MaComp-Entwurf streicht Module BT 2–15, Stellungnahmen bis 11.01.2027",
+    "Basler Ausschuss: Konsultation zu Prinzipien für das Liquiditätsrisiko angekündigt"
    ],
-   "frage": "Welche konkreten Erleichterungen erwarten Sie sich durch die Neufassung der MaComp?",
-   "top": "macomp-bafin-konsultiert-neufassung-des-rundschreibens",
+   "frage": "Wie weit sind Sie bei der vertraglichen Absicherung Ihres Abwicklungskontos?",
+   "top": "aufsichtsmitteilung-10-2026-ba-relizenzierung-von-crd-drittstaatenzweigstellen-u",
    "kern": {
-    "basel-committee-discusses-risks-and-vulnerabilities-faced-by-global-banking-syst": "Der Basler Ausschuss plant Konsultationen zu aktualisierten Prinzipien für Liquiditätsrisikomanagement und technischen Änderungen an Standards für Kontrahentenkreditrisiko und LCR.",
-    "konsultation-12-2026-entwurf-der-neufassung-des-rundschreibens-macomp-mindestanf": "Die BaFin konsultiert bis zum 18.11.2026 einen Entwurf zur Neufassung des MaComp-Rundschreibens, das Mindestanforderungen an die Compliance-Funktion für Wertpapierdienstleistungsunternehmen konkretisiert.",
-    "macomp-bafin-konsultiert-neufassung-des-rundschreibens": "Die BaFin konsultiert bis zum 11.01.2027 eine Neufassung des MaComp-Rundschreibens, um Bürokratie abzubauen und die Komplexität für Wertpapierdienstleistungsunternehmen zu reduzieren.",
-    "aufsichtsmitteilung-10-2026-ba-relizenzierung-von-crd-drittstaatenzweigstellen-u": "Die BaFin gibt Hinweise zur Relizenzierung von CRD-Drittstaatenzweigstellen und den Anforderungen an Abwicklungskonten, die ab dem 11.01.2027 gelten."
+    "aufsichtsmitteilung-10-2026-ba-relizenzierung-von-crd-drittstaatenzweigstellen-u": "CRD-Drittstaatenzweigstellen brauchen für die Relizenzierung ein geeignetes Abwicklungskonto; das neue Aufsichtsregime gilt ab dem 11.01.2027.",
+    "macomp-bafin-konsultiert-neufassung-des-rundschreibens": "Die BaFin will die MaComp straffen, ohne ihre Verwaltungspraxis inhaltlich zu ändern; Stellungnahmen sind bis zum 11.01.2027 möglich.",
+    "basel-committee-discusses-risks-and-vulnerabilities-faced-by-global-banking-syst": "Der Basler Ausschuss kündigt Konsultationen zu Prinzipien für das Liquiditätsrisiko sowie zu technischen Änderungen beim Kontrahentenrisiko und zur LCR an."
    },
-   "doppelt": [
-    "konsultation-12-2026-entwurf-der-neufassung-des-rundschreibens-macomp-mindestanf"
-   ],
+   "doppelt": [],
    "fmt": 5,
    "model": "google/gemini-2.5-flash"
   },
@@ -89,29 +85,27 @@
     "eugh-c-239-25-fincontinuo-spa-gegen-svethia-srls-und-ibl-banca-spa-gegen-qj",
     "eugh-c-274-25-alternative-payments-uab-gegen-lietuvos-bankas",
     "eugh-c-29-25-kooperativa-poistovna-a-s-vienna-insurance-group-gegen-o-a",
-    "finma-aufsichtsmitteilung-07-2026-informationen-zur-zweistufigen-aufsicht-ueber",
     "rundschreiben-15-2026-wa",
     "rundschreiben-16-2026-wa"
    ],
-   "hook": "Neue KAMaRisk: Nur Abschnitt 5 bekommt sechs Monate Übergangsfrist, der Rest gilt ab sofort.",
-   "folge": "Das Rundschreiben 16/2026 ersetzt 07/2017. KVGen mit Erlaubnis nach § 17 KAGB müssen ihr Risikomanagement anhand der neuen Vorgaben prüfen: für Abschnitt 5 bleiben sechs Monate ab Veröffentlichung, sonst gilt keine Übergangszeit.",
-   "cover": "BaFin: Neue KAMaRisk gelten bis auf Abschnitt 5 sofort",
+   "hook": "Neue KAMaRisk: Nur für Abschnitt 5 gibt es sechs Monate Zeit, die übrigen gelten ab sofort.",
+   "folge": "KVGen mit Erlaubnis nach § 17 KAGB und ihre Auslandszweigniederlassungen müssen ihr Risikomanagement jetzt am Rundschreiben 16/2026 ausrichten. Für Abschnitt 5 läuft die Übergangsfrist sechs Monate ab Veröffentlichung.",
+   "cover": "BaFin: Neue KAMaRisk, sechs Monate nur für Abschnitt 5",
    "zeilen": [
-    "BaFin: Verwahrstellen müssen Kryptorisiken schon vor der Mandatsübernahme bewerten",
+    "BaFin: Verwahrstellen müssen Krypto-Risiken vor Mandatsübernahme bewerten",
     "EZB: CET1-Anforderungen und -Empfehlungen 2027 im Schnitt bei 11,3 % (2026: 11,2 %)",
-    "BaFin: Bilanzkontrolle 2027 setzt national auf die Erlösrealisierung nach IFRS 15"
+    "BaFin: Bilanzkontrolle 2027 mit nationalem Schwerpunkt auf Erlösen nach IFRS 15"
    ],
-   "frage": "Wie weit ist bei Ihnen der Abgleich Ihres Risikomanagements mit den neuen KAMaRisk?",
+   "frage": "Wie weit ist bei Ihnen der Abgleich des Risikomanagements mit den neuen KAMaRisk?",
    "top": "rundschreiben-16-2026-wa",
    "kern": {
-    "bilanzkontrolle-2027-erloese-aus-vertraegen-mit-kunden-im-fokus": "Bei Abschlüssen 2026 ist für kapitalmarktorientierte Unternehmen die Erlösrealisierung nach IFRS 15 nationaler Prüfungsschwerpunkt der BaFin.",
-    "eugh-c-29-25-kooperativa-poistovna-a-s-vienna-insurance-group-gegen-o-a": "Zur Kürzung eines Kfz-Versicherer-Regresses nach einer Fahrt unter Drogeneinfluss weist die Meldung als Ergebnis die Unzuständigkeit des EuGH aus.",
-    "rundschreiben-16-2026-wa": "Für Kapitalverwaltungsgesellschaften gelten die neuen KAMaRisk ab sofort, nur Abschnitt 5 ist erst sechs Monate nach Veröffentlichung umzusetzen.",
-    "rundschreiben-15-2026-wa": "Ab Veröffentlichung gelten für Verwahrstellen und KVGen Hinweise zu Direktanlagen in Kryptowerte und DLT-Finanzinstrumente.",
-    "ecb-keeps-capital-requirements-broadly-stable-for-2027-focuses-its-priorities-on": "Die CET1-Anforderungen und -Empfehlungen liegen 2027 im Schnitt bei 11,3 %; Prioritäten bis 2029 sind Resilienz gegen Schocks und Technologierisiken.",
-    "finma-aufsichtsmitteilung-07-2026-informationen-zur-zweistufigen-aufsicht-ueber": "Ab 2027 beurteilt die FINMA Bewilligungsänderungen von Vermögensverwaltern und Trustees direkt; ab 01.03.2027 sind nur noch neue Vorlagen zulässig.",
-    "eugh-c-239-25-fincontinuo-spa-gegen-svethia-srls-und-ibl-banca-spa-gegen-qj": "Das Verfahren betrifft die Kostenermäßigung bei vorzeitiger Rückzahlung von Verbraucherkrediten; die Antwort des EuGH geht aus der Meldung nicht hervor.",
-    "eugh-c-274-25-alternative-payments-uab-gegen-lietuvos-bankas": "Das Verfahren betrifft Lastschriftdienste auf Empfängerseite; wie der EuGH die Fragen beantwortet, geht aus der Meldung nicht hervor."
+    "rundschreiben-16-2026-wa": "Die neuen KAMaRisk für Kapitalverwaltungsgesellschaften gelten sofort, nur Abschnitt 5 ist erst sechs Monate nach Veröffentlichung umzusetzen.",
+    "rundschreiben-15-2026-wa": "Verwahrstellen müssen bei Kryptowerten und DLT-Finanzinstrumenten vor Mandatsübernahme die Risiken bewerten; die Vorgaben gelten ab Veröffentlichung.",
+    "ecb-keeps-capital-requirements-broadly-stable-for-2027-focuses-its-priorities-on": "Für Banken bleiben die CET1-Anforderungen und -Empfehlungen 2027 mit durchschnittlich 11,3 % weitgehend stabil (2026: 11,2 %).",
+    "bilanzkontrolle-2027-erloese-aus-vertraegen-mit-kunden-im-fokus": "Bei Abschlüssen 2026 kapitalmarktorientierter Unternehmen setzt die BaFin ihren nationalen Prüfungsschwerpunkt auf die Erlösrealisierung nach IFRS 15.",
+    "eugh-c-29-25-kooperativa-poistovna-a-s-vienna-insurance-group-gegen-o-a": "Im Fall zum gekürzten Regress eines Kfz-Versicherers nach einer Drogenfahrt ist als Ergebnis die Unzuständigkeit des EuGH ausgewiesen.",
+    "eugh-c-239-25-fincontinuo-spa-gegen-svethia-srls-und-ibl-banca-spa-gegen-qj": "Das EuGH-Verfahren betrifft die Kostenermäßigung für Verbraucher bei vorzeitiger Kreditrückzahlung; die Antwort des Gerichts geht aus der Meldung nicht hervor.",
+    "eugh-c-274-25-alternative-payments-uab-gegen-lietuvos-bankas": "Beim EuGH geht es um Empfänger-Zahlungsdienstleister, die selbst keine Lastschriften ausführen; eine Antwort des Gerichts nennt die Meldung nicht."
    },
    "doppelt": [],
    "fmt": 5,
@@ -226,34 +220,31 @@
     "gesetz-zur-durchfuehrung-der-verordnung-eu-2024-2847-ueber-horizontale-cybersich",
     "projet-de-loi-portant-creation-de-l-autorite-luxembourgeoise-de-lutte-contre-le",
     "projet-de-loi-relative-a-l-octroi-d-une-dotation-annuelle-a-l-autorite-luxembour",
-    "rundschreiben-17-2026-wa",
     "verordnung-eu-2026-2632-des-rates-vom-25-november-2026-zur-aenderung-der-verordn"
    ],
-   "hook": "Zwei LMT je offenem Fonds sind Pflicht, und welches aktiviert wird, entscheidet allein die KVG.",
-   "folge": "Je offenem Investmentvermögen braucht es mindestens zwei geeignete LMT. Ob ein aktiviertes LMT auch erklärte, offene Rückgaben erfasst, kann die KVG festlegen, muss es aber im Prospekt bzw. in den §-307-Angaben darlegen.",
-   "cover": "BaFin: Mindestens zwei LMT für jeden offenen Fonds",
+   "hook": "Bei Liquiditätstools entscheidet allein die KVG: Anleger haben laut BaFin kein Wahlrecht.",
+   "folge": "Das Rundschreiben 17/2026 gilt seit dem 25.11.2026. KVGen müssen Auswahl und Aktivierung der LMTs selbst verantworten und dabei Informationspflichten gegenüber Anlegern sowie Meldepflichten gegenüber der BaFin beachten.",
+   "cover": "BaFin: Nur die KVG entscheidet über LMTs",
    "zeilen": [
-    "EU-Amtsblatt: Russland-Sanktionen, 15 neue Einträge mit strengeren Exportbeschränkungen",
-    "AMLA: Basisbetrag für AML/CFT-Geldstrafen, Konsultation bis 25.02.2027",
-    "Bundesgesetzblatt: Gesetz zur Cyberresilienz-Verordnung am 25.11.2026 veröffentlicht"
+    "EU-Amtsblatt: Russland-Sanktionen, 15 Organisationen neu in Anhang IV, eine gestrichen",
+    "AMLA: Konsultation zum Basisbetrag von AML/CFT-Geldstrafen mit Frist 25.02.2027",
+    "Bundesgesetzblatt: Gesetz zur Umsetzung der Cyberresilienz-Verordnung veröffentlicht"
    ],
-   "frage": "Wie begründen Sie bei Ihren offenen Fonds, welche Liquiditätsmanagementinstrumente geeignet sind?",
-   "top": "rundschreiben-17-2026-wa",
+   "frage": "Wie ist bei Ihnen geregelt, wer Anleger und BaFin informiert, wenn ein LMT aktiviert wird?",
+   "top": "fondsrisikobegrenzungsgesetz-bafin-veroeffentlicht-rundschreiben",
    "kern": {
-    "consultation-on-the-draft-guidelines-on-determining-the-minimum-base-amount-for": "Bis 25.02.2027 läuft die AMLA-Konsultation dazu, wie Aufseher den Mindestbasisbetrag von Geldsanktionen bei AML/CFT-Verstößen bestimmen sollen.",
-    "consultation-on-the-draft-guidelines-on-determining-the-base-amount-for-imposing": "Bis 25.02.2027 läuft die Konsultation: Schwere des Verstoßes, Art des Unternehmens und eine Finanzkennzahl sollen in den Basisbetrag von AML-Geldstrafen einfließen.",
-    "basel-committee-publishes-more-details-on-the-2026-assessment-of-global-systemic": "Der Basler Ausschuss legt für die G-SIB-Bewertung 2026 Indikatorwerte der Banken, globale Nenner, den Cut-off-Score und die Schwellen der Kategorien offen.",
-    "rundschreiben-17-2026-wa": "KVGen müssen je offenem Investmentvermögen mindestens zwei geeignete Liquiditätsmanagementinstrumente wählen; über die Aktivierung entscheiden allein sie.",
-    "projet-de-loi-relative-a-l-octroi-d-une-dotation-annuelle-a-l-autorite-luxembour": "Ein am 25.11.2026 eingebrachter Gesetzentwurf soll Luxemburgs Geldwäschebekämpfungsbehörde ALBA jährlich finanziell ausstatten.",
-    "projet-de-loi-portant-creation-de-l-autorite-luxembourgeoise-de-lutte-contre-le": "Luxemburg will laut Entwurf vom 25.11.2026 die Behörde ALBA schaffen, die EU-Richtlinie 2024/1640 teilweise umsetzen und dafür zahlreiche Gesetze ändern.",
-    "fondsrisikobegrenzungsgesetz-bafin-veroeffentlicht-rundschreiben": "Seit dem 25.11.2026 gelten die BaFin-Hinweise für erlaubnispflichtige KVGen zu Liquiditätstools, Erlaubnisverfahren und Kreditvergabe.",
-    "gesetz-zur-durchfuehrung-der-verordnung-eu-2024-2847-ueber-horizontale-cybersich": "Das am 25.11.2026 veröffentlichte Gesetz schafft den deutschen Rahmen, um die EU-Cybersicherheitsvorgaben für Produkte mit digitalen Elementen durchzusetzen.",
-    "verordnung-eu-2026-2632-des-rates-vom-25-november-2026-zur-aenderung-der-verordn": "Bei den Russland-Sanktionen gelten für 15 neu gelistete Organisationen ab 27.11.2026 strengere Exportbeschränkungen; die Yusha Group wird gestrichen.",
-    "eug-t-532-24-rangecourt-sa-anciennement-banque-havilland-sa-v-european-central-b": "Im EuG-Verfahren geht es um den Lizenzentzug durch die EZB wegen Geldwäsche- und Governance-Verstößen; Ausgang und Begründung nennt der vorliegende Text nicht."
+    "consultation-on-the-draft-guidelines-on-determining-the-minimum-base-amount-for": "Die AMLA konsultiert mit Frist 25.02.2027, wie Aufsichtsbehörden den Mindestbasisbetrag von Geldsanktionen bei AML/CFT-Verstößen bestimmen sollen.",
+    "consultation-on-the-draft-guidelines-on-determining-the-base-amount-for-imposing": "Zum AMLA-Entwurf für einen gemeinsamen Basisbetrag von Geldstrafen bei AML/CFT-Verstößen gilt für die Konsultation die Frist 25.02.2027.",
+    "basel-committee-publishes-more-details-on-the-2026-assessment-of-global-systemic": "Der Basler Ausschuss legt zur G-SIB-Bewertung 2026 unter anderem Indikatoren je Bank der Stichprobe, Cut-off-Score und Kategorie-Schwellenwerte offen.",
+    "projet-de-loi-relative-a-l-octroi-d-une-dotation-annuelle-a-l-autorite-luxembour": "Ein am 25.11.2026 in Luxemburg eingebrachter Gesetzentwurf soll der Anti-Geldwäsche-Behörde ALBA eine jährliche Dotation geben.",
+    "projet-de-loi-portant-creation-de-l-autorite-luxembourgeoise-de-lutte-contre-le": "Luxemburg will mit einem am 25.11.2026 eingebrachten Entwurf die Behörde ALBA schaffen und die Richtlinie (EU) 2024/1640 teilweise umsetzen.",
+    "fondsrisikobegrenzungsgesetz-bafin-veroeffentlicht-rundschreiben": "Seit dem 25.11.2026 gilt das BaFin-Rundschreiben zum geänderten KAGB: Über Liquiditätsmanagement-Tools entscheidet allein die KVG, Anleger haben kein Wahlrecht.",
+    "gesetz-zur-durchfuehrung-der-verordnung-eu-2024-2847-ueber-horizontale-cybersich": "Das am 25.11.2026 verkündete Gesetz schafft den deutschen Rahmen, um die Cyberresilienz-Verordnung für Produkte mit digitalen Elementen durchzusetzen.",
+    "verordnung-eu-2026-2632-des-rates-vom-25-november-2026-zur-aenderung-der-verordn": "Für 15 neu gelistete Organisationen gelten strengere Ausfuhrbeschränkungen, die Yusha Group wird gestrichen; Screenings sollten beides abbilden.",
+    "eug-t-532-24-rangecourt-sa-anciennement-banque-havilland-sa-v-european-central-b": "Das EuG-Verfahren betrifft den Lizenzentzug durch die EZB bei der früheren Banque Havilland; Ausgang und Begründung gehen aus dem vorliegenden Text nicht hervor."
    },
    "doppelt": [
     "consultation-on-the-draft-guidelines-on-determining-the-minimum-base-amount-for",
-    "fondsrisikobegrenzungsgesetz-bafin-veroeffentlicht-rundschreiben",
     "projet-de-loi-relative-a-l-octroi-d-une-dotation-annuelle-a-l-autorite-luxembour"
    ],
    "fmt": 5,
@@ -299,25 +290,23 @@
     "abwicklung-von-wertpapiergeschaeften-aenderungen-in-der-settlement-discipline",
     "bafin-va-nb-xbrl-taxonomie-1-2-0-zip",
     "bvg-sr-831-40-neue-fassung-gilt-ab-26-9-2027",
-    "public-consultation-by-amla-on-the-methodology-for-setting-aml-cft-fines",
-    "wettbewerbsfaehigkeit-braucht-stabilitaet"
+    "public-consultation-by-amla-on-the-methodology-for-setting-aml-cft-fines"
    ],
-   "hook": "Version 1.2.0: Die BaFin erneuert die XBRL-Basis für Meldungen der Erstversicherer.",
-   "folge": "Die Taxonomie betrifft Berichte nach der VersBerV. Erstversicherer müssen klären, ab wann Version 1.2.0 anzuwenden ist, und die elektronische Übermittlung darauf abstimmen.",
-   "cover": "BaFin: Neue XBRL-Taxonomie für Erstversicherer",
+   "hook": "Wie Geldwäsche-Bußgelder bemessen werden, hängt an einer Methodik, die jetzt zur Debatte steht.",
+   "folge": "Die AMLA-Konsultation läuft bis zum 25.02.2027, die öffentliche Anhörung ist am 12.01.2027. Institute sollten die Prüfung der Kriterien und eine mögliche Stellungnahme jetzt einplanen.",
+   "cover": "AMLA: Methodik für Geldwäsche-Bußgelder zur Debatte",
    "zeilen": [
-    "AMLA: Konsultation zur Methodik für AML/CFT-Bußgelder läuft bis 25.02.2027",
-    "BaFin: Settlement Discipline betrifft Meldung von Zuteilungs- und Bestätigungsdaten",
-    "Fedlex: Neue konsolidierte Fassung des BVG gilt ab 26.09.2027"
+    "BaFin: Settlement Discipline betrifft Meldung von Zuteilungen und Bestätigungen",
+    "Fedlex: Neue Fassung des Schweizer Vorsorgegesetzes BVG gilt ab 26.09.2027",
+    "BaFin: XBRL-Entwurf 1.2.0 zum Testen, für Stichtage 2026 gilt weiter Version 1.1.0"
    ],
-   "frage": "Wie viel Vorlauf braucht Ihr Haus, um eine neue XBRL-Taxonomie in den Meldeprozess zu übernehmen?",
-   "top": "bafin-va-nb-xbrl-taxonomie-1-2-0-zip",
+   "frage": "Wer prüft in Ihrem Institut die AMLA-Kriterien und entscheidet über eine Stellungnahme?",
+   "top": "public-consultation-by-amla-on-the-methodology-for-setting-aml-cft-fines",
    "kern": {
-    "wettbewerbsfaehigkeit-braucht-stabilitaet": "BaFin-Präsident Branson sieht Stabilität als Grundlage der Wettbewerbsfähigkeit und fordert einfachere, stärker risikoorientierte Regulierung und Aufsicht.",
-    "bafin-va-nb-xbrl-taxonomie-1-2-0-zip": "Die BaFin hat die XBRL-Taxonomie 1.2.0 veröffentlicht, relevant für die Berichte von Erstversicherern nach der VersBerV.",
-    "abwicklung-von-wertpapiergeschaeften-aenderungen-in-der-settlement-discipline": "Neue EU-Vorgaben ändern für Wertpapierfirmen die Prozesse rund um Zuteilungs- und Bestätigungsinformationen, die sie von Profi- und Kleinanlegern erhalten.",
-    "public-consultation-by-amla-on-the-methodology-for-setting-aml-cft-fines": "Zur AMLA-Methodik für AML/CFT-Bußgelder läuft die Konsultation bis 25.02.2027, die öffentliche Anhörung findet am 12.01.2027 statt.",
-    "bvg-sr-831-40-neue-fassung-gilt-ab-26-9-2027": "Ab 26.09.2027 gilt eine neue konsolidierte Fassung des BVG zur beruflichen Vorsorge; die Änderungen zeigt der Vergleich im Original."
+    "bafin-va-nb-xbrl-taxonomie-1-2-0-zip": "Kleine Versicherer und Pensionskassen können den XBRL-Entwurf 1.2.0 testen; für Stichtage 2026 gilt weiterhin Version 1.1.0.",
+    "abwicklung-von-wertpapiergeschaeften-aenderungen-in-der-settlement-discipline": "Neue EU-Vorgaben betreffen die Meldung von Zuteilungs- und Bestätigungsdaten, die Wertpapierfirmen von Profi- und Privatkunden erhalten.",
+    "public-consultation-by-amla-on-the-methodology-for-setting-aml-cft-fines": "Bis zum 25.02.2027 läuft die AMLA-Konsultation zur Methodik für Bußgelder bei Geldwäsche und Terrorismusfinanzierung; Anhörung am 12.01.2027.",
+    "bvg-sr-831-40-neue-fassung-gilt-ab-26-9-2027": "Das Schweizer Gesetz über die berufliche Vorsorge (BVG) liegt in neuer konsolidierter Fassung vor, die ab dem 26.09.2027 gilt."
    },
    "doppelt": [],
    "fmt": 5,
@@ -330,24 +319,21 @@
    "keys": [
     "nbg-sr-951-11-neue-fassung-gilt-ab-1-1-2027",
     "risk-weight-for-the-inter-american-investment-corporation",
-    "various-technical-amendments",
-    "wertixmarkets-com-bafin-warnt-vor-website-und-ermittelt-gegen-unbekannte-betreib"
+    "various-technical-amendments"
    ],
-   "hook": "Schweizer Nationalbankgesetz in neuer Fassung: Was sich ändert, zeigt erst der Textvergleich.",
-   "folge": "Die neue konsolidierte Fassung des NBG (SR 951.11) gilt ab 01.01.2027. Betroffene Institute sollten ihre internen Vorgaben bis dahin mit dem Originaltext abgleichen.",
+   "hook": "Am 01.01.2027 gilt eine neue Fassung des NBG. Was sich ändert, zeigt der Vergleich im Original.",
+   "folge": "Die neue konsolidierte Fassung des Nationalbankgesetzes (SR 951.11) gilt ab 01.01.2027. Prüfen Sie die geänderten Bestimmungen anhand des Originalvergleichs gegen Ihre internen Vorgaben.",
    "cover": "Fedlex: Nationalbankgesetz in neuer Fassung",
    "zeilen": [
-    "BCBS: Konsultation zu technischen Änderungen bei IMM und LCR läuft bis 14.01.2027",
-    "BCBS: Aufsicht darf für Forderungen an IDB Invest 0 % Risikogewicht zulassen",
-    "BaFin: Warnung vor Finanzdienstleistungen ohne Erlaubnis auf wertixmarkets(.)com"
+    "BCBS: Änderungen zu IMM und LCR, Stellungnahmen bis 14.01.2027",
+    "BCBS: Aufsicht darf für Forderungen an IDB Invest 0 % Risikogewicht zulassen"
    ],
-   "frage": "Wie gleichen Sie bei neuen Gesetzesfassungen Ihre internen Vorgaben mit den Änderungen ab?",
+   "frage": "Wie gleichen Sie neue Gesetzesfassungen wie beim NBG mit Ihren internen Vorgaben ab?",
    "top": "nbg-sr-951-11-neue-fassung-gilt-ab-1-1-2027",
    "kern": {
-    "various-technical-amendments": "Der BCBS konsultiert bis 14.01.2027 Änderungen zur Effective EPE bei Netting-Sets unter einem Jahr und zu einem LCR-Verweis zur Einlagensicherung.",
-    "risk-weight-for-the-inter-american-investment-corporation": "Laut BCBS dürfen Aufsichtsbehörden Banken gestatten, auf Forderungen gegenüber IDB Invest ein Risikogewicht von 0 % anzuwenden.",
-    "nbg-sr-951-11-neue-fassung-gilt-ab-1-1-2027": "Ab 01.01.2027 gilt eine neue konsolidierte Fassung des Schweizer Nationalbankgesetzes; die geänderten Bestimmungen zeigt der Vergleich im Original.",
-    "wertixmarkets-com-bafin-warnt-vor-website-und-ermittelt-gegen-unbekannte-betreib": "Nach Erkenntnissen der BaFin bieten unbekannte Betreiber auf wertixmarkets(.)com ohne Erlaubnis Finanzdienstleistungen an."
+    "various-technical-amendments": "Bis 14.01.2027 läuft die Konsultation zur IMM-Korrektur für Netting-Sets unter einem Jahr und zum angepassten IADI-Verweis in der LCR.",
+    "risk-weight-for-the-inter-american-investment-corporation": "Aufsichtsbehörden dürfen Banken gestatten, auf Forderungen gegenüber IDB Invest ein Risikogewicht von 0 % anzuwenden.",
+    "nbg-sr-951-11-neue-fassung-gilt-ab-1-1-2027": "Ab 01.01.2027 gilt das Nationalbankgesetz in neuer konsolidierter Fassung; die geänderten Bestimmungen zeigt der Vergleich im Original."
    },
    "doppelt": [],
    "fmt": 5,
