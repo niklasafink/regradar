@@ -5469,6 +5469,111 @@
      "Verträge gegen Rn. 32, 45 und 46 prüfen, etwa zu Datenstandorten, Eskalation und Zugang. Bei kritischen Funktionen u. a. KPIs, Meldepflichten, unbeschränkte Prüfrechte, Störungsmeldung und Exit-Fristen ergänzen. Zusatzschutz bei Drittland-Dienstleistern belegbar machen.",
      "Konsultation bis 26.02.2027 verfolgen (Anhörung 10.02.2027). Das Anwendungsdatum ist offen, für Art. 3 Abs. 3 Buchst. n und o gilt der 10.07.2029. Erfasst sind danach geschlossene, überprüfte oder geänderte Vereinbarungen. Die Ablösung einschlägiger EBA-Leitlinien einplanen."
     ]
+   },
+   {
+    "slug": "cssfaml-2026-10-07-amla-adopts-key-regulatory-technical-standards",
+    "status": "Entwurf",
+    "package": "Auslöser, Kernmaßnahmen und Abbruchregeln der Sorgfaltsprüfung umsetzen",
+    "obligations": [
+     "Für die Entwürfe zur Abgrenzung von Geschäftsbeziehungen und gelegentlichen Transaktionen sowie zur Kundensorgfalt schlägt die AMLA grundsätzlich eine Übergangsfrist vor. Sie soll sechs Monate ab Inkrafttreten der finalen Standards dauern. Die Kommission kann die Entwürfe noch ändern."
+    ],
+    "steps": [
+     "Compliance gleicht Richtlinien, Verfahren und Kontrollen mit beiden Entwürfen ab und schließt die Gap-Analyse ab. Die luxemburgische Aufsicht CSSF empfiehlt dringend, damit nicht bis zur Annahme zu warten.",
+     "Die IT und die Fachbereiche bereiten Anpassungen vor und halten sie änderbar. Compliance prüft sie später gegen die finale Fassung."
+    ]
+   },
+   {
+    "slug": "cssfaml-2026-10-07-amla-adopts-key-regulatory-technical-standards",
+    "status": "Entwurf",
+    "package": "Gruppenvorgaben, Drittlandsstandorte und Auslandstätigkeit regeln",
+    "obligations": [
+     "Auch für den Entwurf zur Anwendung gruppenweiter Regelungen schlägt die AMLA grundsätzlich eine Übergangsfrist von sechs Monaten vor. Sie soll mit dem Inkrafttreten des finalen Standards beginnen. Die Kommission kann den Entwurf noch ändern."
+    ],
+    "steps": [
+     "Die Gruppen-Compliance bezieht die gruppenweiten Vorgaben in die Gap-Analyse zum Entwurf ein. Sie prüft Anpassungen später erneut gegen die finale Fassung."
+    ]
+   },
+   {
+    "slug": "cssfaml-2026-10-18-update-of-the-goaml-indicators-version-1-2",
+    "status": "final",
+    "package": "Verdachtsmeldungen, Schwellenmeldungen und Bargeldgrenze umsetzen",
+    "obligations": [
+     "In Luxemburg hat die zentrale Meldestelle ihr Indikatorensystem in goAML mit Version 1.2 um acht Indikatoren aus verschiedenen Kategorien erweitert. Bezeichnungen und Anwendungskriterien stehen im aktualisierten Hinweisdokument. Einen ausdrücklichen Geltungsbeginn nennt die Meldung nicht."
+    ],
+    "steps": [
+     "Die Geldwäscheprävention bewertet die neuen Indikatoren anhand des Hinweisdokuments. Sie passt Arbeitsanweisungen, Schulungen und die Qualitätssicherung der Verdachtsmeldungen an.",
+     "Die IT gleicht eigene Wertelisten und Zuordnungen für goAML mit Version 1.2 ab und testet Änderungen vor der Nutzung."
+    ]
+   },
+   {
+    "slug": "gwg-2026-10-28-referentenentwurf-geldwaeschebekaempfungsgesetz-gwbg-e-loest-das-gwg-zum-10-07-2",
+    "status": "Entwurf",
+    "package": "Governance und Compliance-Funktionen aufstellen",
+    "obligations": [
+     "In Deutschland soll ein neues Geldwäschebekämpfungsgesetz das GwG zum 10.07.2027 ablösen. Nach dem Referentenentwurf zeigt die Bank die Bestellung des Geldwäschebeauftragten der Aufsicht vorab an. Fehlen Qualifikation oder Zuverlässigkeit, muss sie auf Verlangen die Bestellung auch eines Stellvertreters widerrufen.",
+     "Verpflichtete sollen sich bei Aufnahme der verpflichtenden Tätigkeit elektronisch bei der zentralen Meldestelle registrieren. Zusätzlich ist eine Registrierung bei der Aufsicht vorgesehen. Diese entfällt, wenn das Unternehmen eine anderweitig nötige Erlaubnis oder Zulassung besitzt.",
+     "Der Entwurf unterwirft zusätzliche nationale Verpflichtete vollständig der EU-Geldwäscheverordnung. Dazu zählen etwa reine Einlageninstitute ohne CRR-Status sowie Institute mit qualifiziertem Kryptoverwahrgeschäft oder Kryptowertpapierregisterführung."
+    ],
+    "steps": [
+     "Personal und Compliance planen die Vorabanzeige im Bestellprozess ein. Sie halten Eignungsnachweise sowie eine Vertretungslösung für den Fall eines Widerrufs bereit.",
+     "Die Rechtsabteilung klärt je Gruppengesellschaft Verpflichtetenstatus, Registrierungen und Übergangsregeln. Sie ordnet zudem alle GwG-Verweise im Regelwerk der EU-Verordnung und dem Gesetzentwurf zu."
+    ]
+   },
+   {
+    "slug": "gwg-2026-10-28-referentenentwurf-geldwaeschebekaempfungsgesetz-gwbg-e-loest-das-gwg-zum-10-07-2",
+    "status": "Entwurf",
+    "package": "Aufsicht, Register, Meldestelle und Sanktionen nach der 6. Geldwäscherichtlinie (nationale Umsetzung)",
+    "obligations": [
+     "Der deutsche Entwurf erweitert den Kontenabruf um Daten zu Kryptowertekonten und Konten mit virtuellen IBANs. Abrufen dürfen künftig alle Geldwäscheaufsichtsbehörden und die AMLA.",
+     "Für Anbieter von Schließfachdiensten, die dafür keine BaFin-Erlaubnis benötigen, sollen die Regeln zum Kontenabruf nach Kreditwesengesetz und Abgabenordnung entsprechend gelten.",
+     "Nach dem Entwurf gewährleistet eine Beglaubigung durch das Transparenzregister nicht, dass die Angaben zu wirtschaftlichen Eigentümern richtig oder vollständig sind."
+    ],
+    "steps": [
+     "Die IT gleicht Kryptowertekonten und virtuelle IBANs mit dem Datenbestand für den Kontenabruf ab. Gruppen prüfen auch, ob erlaubnisfreie Schließfacheinheiten neue Prozesse und Technik brauchen.",
+     "Die Geldwäscheprävention legt fest, dass eine Registerbeglaubigung im KYC nicht als alleiniger Richtigkeitsnachweis dient."
+    ]
+   },
+   {
+    "slug": "gwg-2026-10-28-referentenentwurf-geldwaeschebekaempfungsgesetz-gwbg-e-loest-das-gwg-zum-10-07-2",
+    "status": "Entwurf",
+    "package": "Verdachtsmeldungen, Schwellenmeldungen und Bargeldgrenze umsetzen",
+    "obligations": [
+     "In Deutschland sollen weitergehende nationale Verdachtsmeldepflichten auslaufen, auch die Pflicht für bestimmte minderschwere Straftaten. Eine Absenkung der Bargeldobergrenze von 10.000 EUR ist nicht vorgesehen.",
+     "Beim Erwerb inländischer Immobilien und bestimmter Anteile mit Immobilienvermögen bleiben Zahlungen mit Bargeld, Kryptowerten, Gold, Platin oder Edelsteinen verboten. Beteiligte weisen dem Notar die zulässige Zahlung nach, wofür sich Bankbestätigungen besonders eignen. Der Entwurf sieht Ausnahmen vom Nachweis vor."
+    ],
+    "steps": [
+     "Die Geldwäscheprävention kennzeichnet Meldefallgruppen, die nur auf weitergehendem nationalem Recht beruhen. Sie ändert Entscheidungsbäume erst anhand der finalen Fassung zum Stichtag.",
+     "Marktservice und Zahlungsverkehr bereiten Muster für Zahlungsbestätigungen vor, mit denen Notare Immobilienzahlungen nachvollziehen können."
+    ]
+   },
+   {
+    "slug": "atwiereg-2026-10-29-wiereg-novelle-und-wiereg-2027-neue-vermerkpflichten-jetzt-neues-registergesetz",
+    "status": "final",
+    "package": "Wirtschaftliche Eigentümer ermitteln und mit Registern abgleichen",
+    "obligations": [
+     "In Österreich erfasst der Vermerk bei unrichtigen Registerdaten seit dem 05.11.2026 auch Nominees, Nominee-Direktoren und Nominatoren aus relevanten Nominee-Vereinbarungen. Er erfasst außerdem Rechtsträger in bestimmten Funktionen.",
+     "Österreichische Registerauszüge bei berechtigtem Interesse zeigen nur Geburtsmonat und -jahr sowie das Wohnsitzland. Weitere bestimmte Angaben fehlen.",
+     "Am 10.07.2027 löst das WiEReG 2027 das bisherige österreichische Registergesetz ab. Es definiert unter anderem Rechtsträger, Nominee-Vereinbarungen und Werktage eigenständig."
+    ],
+    "steps": [
+     "Die Geldwäscheprävention erweitert Registerabgleich, Vermerkregel und Arbeitsanweisungen um die neuen Rollen. Die IT macht diese Rollen im Kundendatenbestand erkennbar.",
+     "Einheiten, die solche eingeschränkten Auszüge nutzen, beschaffen fehlende Identifizierungsdaten im KYC aus anderen Quellen.",
+     "Compliance und IT erstellen eine Gap-Analyse zum WiEReG 2027 und passen KYC-Abläufe und Registerschnittstellen bis zum 10.07.2027 an."
+    ]
+   },
+   {
+    "slug": "atwiereg-2026-10-29-wiereg-novelle-und-wiereg-2027-neue-vermerkpflichten-jetzt-neues-registergesetz",
+    "status": "final",
+    "package": "Eigene Transparenzpflichten und Inhaberaktien erfüllen",
+    "obligations": [
+     "Österreichische Meldungen weisen nun aus, ob eine Nominee-Vereinbarung besteht und welche Nominee- oder Nominator-Rolle der wirtschaftliche Eigentümer hat.",
+     "Hat ein Rechtsträger etwa eine Stifter- oder Settlor-Funktion, ist sein Anteil an den zugewendeten Vermögenswerten einschließlich Zu- und Nachstiftungen anzugeben. Das gilt für Meldungen, die nach dem 04.11.2026 übermittelt werden.",
+     "Die österreichische Offenlegung gegenüber dem Rechtsträger umfasst jetzt ausdrücklich auch sämtliche Änderungen und muss unverzüglich erfolgen."
+    ],
+    "steps": [
+     "Die Rechtsabteilung erfasst bei meldepflichtigen österreichischen Konzerneinheiten Nominee-Rollen und passt die Meldedaten an. Bei Stifter- oder vergleichbaren Funktionen dokumentiert die zuständige Stelle die Vermögensanteile aus allen Zuwendungen.",
+     "Die Rechtsabteilung informiert die Offenlegungspflichtigen über die Änderungsmeldung. Der Rechtsträger erfasst eingehende Mitteilungen mit Datum und leitet sie an die Meldestelle weiter."
+    ]
    }
   ],
   "processed": [
@@ -5478,7 +5583,16 @@
    "amla-2026-11-25-consultation-on-the-draft-guidelines-on-determining-the-base-amount-for-imposing",
    "amla-2026-11-25-consultation-on-the-draft-guidelines-on-determining-the-minimum-base-amount-for",
    "amla-2026-11-26-consultation-on-the-draft-guidelines-on-outsourcing-reliance-on-customer-due-dil",
-   "amla-2024-06-19-eu-geldwaeschepaket-im-amtsblatt-geldwaescheverordnung-6-geldwaescherichtlinie-u"
+   "amla-2024-06-19-eu-geldwaeschepaket-im-amtsblatt-geldwaescheverordnung-6-geldwaescherichtlinie-u",
+   "cssfaml-2026-09-24-luxembourg-finalises-its-first-vertical-risk-assessment-on-international-financi",
+   "cssfaml-2026-10-07-amla-adopts-key-regulatory-technical-standards",
+   "cssfaml-2026-10-18-update-of-the-goaml-indicators-version-1-2",
+   "gwg-2026-10-28-referentenentwurf-geldwaeschebekaempfungsgesetz-gwbg-e-loest-das-gwg-zum-10-07-2",
+   "atwiereg-2026-10-29-wiereg-novelle-und-wiereg-2027-neue-vermerkpflichten-jetzt-neues-registergesetz",
+   "cssfaml-2026-11-24-public-consultation-by-amla-on-the-draft-regulatory-technical-standards-rtss-for",
+   "cssfaml-2026-11-25-projet-de-loi-portant-creation-de-l-autorite-luxembourgeoise-de-lutte-contre-le",
+   "cssfaml-2026-11-25-projet-de-loi-relative-a-l-octroi-d-une-dotation-annuelle-a-l-autorite-luxembour",
+   "cssfaml-2026-11-27-public-consultation-by-amla-on-the-methodology-for-setting-aml-cft-fines"
   ],
   "summary": [
    "Die Verordnung gilt allgemein ab dem 10.07.2027. Die Bank braucht Compliance-Manager, Geldwäschebeauftragten, ausreichende Ressourcen, eine unternehmensweite Risikobewertung und ein schriftliches, geprüftes Regelwerk. Schulungen, Mitarbeiterprüfungen, Konfliktverfahren, Hinweisgeberkanäle und gegebenenfalls Gruppenvorgaben einschließlich Drittlandseinheiten gehören dazu.",
