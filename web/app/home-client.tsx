@@ -80,8 +80,8 @@ export function HomeClient({ frameworkCount, totalUpdates, providerCounts, subty
           </h1>
           <p className="mx-auto mt-4 max-w-2xl text-pretty text-base leading-relaxed text-slate-600 sm:text-lg">
             {lang === "de"
-              ? "Regulatorische Änderungen aus Deutschland und der EU. Sehen Sie auf einen Blick, welche neuen Vorgaben Ihr Institut betreffen."
-              : "Regulatory change from Germany and the EU. See at a glance which new requirements affect your institution."}
+              ? "Regulatorische Änderungen aus EU, DACH, Lux und UK. Sehen Sie auf einen Blick, welche neuen Vorgaben Ihr Institut betreffen."
+              : "Regulatory change from the EU, DACH, Lux and the UK. See at a glance which new requirements affect your institution."}
           </p>
 
           <SubscribeBox />
