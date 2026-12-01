@@ -73624,6 +73624,1939 @@
    "dropped": 1
   }
  },
+ "ukcobs-2026-11-20-ps26-23-neue-regeln-zur-einstufung-als-professioneller-kunde-cobs-3a": {
+  "h1": "Professionelle Kunden und Interessenkonflikte: neue FCA-Regeln (PS26/23)",
+  "seo_title": "PS26/23: FCA-Regeln für professionelle Kunden (COBS 3A)",
+  "meta_description": "PS26/23: COBS 3A gilt ab 01.12.2026. Quantitativer Test entfällt außer für Kommunen, neuer Weg ab £10 Mio. Bestandsprüfung bis 31.05.2028.",
+  "lead": "Die FCA regelt in PS26/23 neu, wann Firmen Kunden als gewillkürte professionelle Kunden (elective professional clients) einstufen dürfen; COBS 3A gilt ab 01.12.2026. Die vereinfachten Regeln zu Interessenkonflikten gelten bereits seit dem 20.11.2026.",
+  "aka": [
+   "PS26/23",
+   "COBS 3A",
+   "CP25/36",
+   "FCA client categorisation",
+   "FCA elective professional client"
+  ],
+  "summary": "Ab 01.12.2026 entfällt der verpflichtende quantitative Test für gewillkürte professionelle Kunden, außer für Kommunen. An seine Stelle tritt für diesen Weg eine Sachkundeprüfung, bei der die Firma auf Basis von Nachweisen selbst urteilt und die Entscheidung dokumentiert. Eine Selbstzertifizierung des Kunden reicht nicht[1, 3].\n\nEin neuer, getrennter Vermögensweg erlaubt die Einstufung ohne Sachkundeprüfung bei mindestens £10 Mio. investierbarem Nettovermögen. Die FCA hat die anrechenbaren Anlagen gegenüber dem Entwurf erweitert, Kredite sind abzuziehen und der Hauptwohnsitz zählt nicht[3].\n\nFirmen brauchen eine informierte Zustimmung per Unterschrift, auch elektronisch; ein bloßes Häkchen genügt nicht. Sie dürfen Kunden weder locken noch unter Druck setzen und die Einstufung nicht als Upgrade darstellen. Eine neue, am Consumer Duty ausgerichtete Regel setzt zusätzliche Verhaltensstandards[3].\n\nDie meisten bestehenden gewillkürten professionellen Kunden sind bis 31.05.2028 neu zu prüfen, soweit erforderlich; die FCA verlangt dies bei fortlaufenden wesentlichen Dienstleistungen und sieht Ausnahmen vor, etwa für Kommunen. In der Übergangszeit dürfen Firmen nach alten oder neuen Regeln einstufen[1, 3].\n\nEine regelmäßige Neubewertung ist nicht vorgeschrieben, und das Vermögen muss nicht laufend überwacht werden. Bekannt gewordene relevante Änderungen können aber eine Überprüfung und Rückstufung auslösen[3].\n\nDie seit 20.11.2026 geltende Straffung von SYSC 10 ändert laut FCA weder den Anwendungsbereich noch die praktischen Erwartungen. Zudem passt die FCA COBS 11.7 an dessen ursprüngliche Regelungsabsicht an[1].",
+  "overview": [
+   "Die Einstufung eines Kunden bestimmt, welche Regeln und Schutzrechte gelten, etwa bei Informationen, Warnhinweisen und der Beurteilung von Produkten und Dienstleistungen[1, 3]. Die FCA sieht zwei Probleme im bisherigen Rahmen. Die starren quantitativen Kriterien schließen teils sachkundige Kunden aus. Zugleich haben Firmen sie schematisch abgehakt, sich auf Selbstzertifizierungen verlassen oder die Einstufung als Statussymbol oder Upgrade dargestellt[3]. Die FCA setzt deshalb auf klare Ergebnisvorgaben und benannte Prüffaktoren statt detaillierter Zahlenkriterien[3].",
+   "PS26/23 folgt auf die Konsultation CP25/36, die vom 08.12.2025 bis 02.02.2026 lief[1]. Die Regeln zur Kundeneinstufung ziehen in das neue Kapitel COBS 3A um[1, 3]. Die Antworten stützten die Streichung des Tests, die Prüffaktoren, die informierte Zustimmung und die Möglichkeit, Gespräche zur Einstufung anzustoßen. Viele hielten die Schwelle von £10 Mio. für zu hoch, und die meisten lehnten eine Neubewertung aller Bestandskunden ab[3]."
+  ],
+  "facts": [
+   {
+    "label": "Dokument",
+    "value": "FCA Policy Statement PS26/23, veröffentlicht am 20.11.2026"
+   },
+   {
+    "label": "Geltung Kundeneinstufung",
+    "value": "01.12.2026 (neues Kapitel COBS 3A)"
+   },
+   {
+    "label": "Geltung Interessenkonflikte",
+    "value": "20.11.2026 (SYSC 10, dazu Anpassung COBS 11.7)"
+   },
+   {
+    "label": "Frist Bestandsprüfung",
+    "value": "31.05.2028, 18 Monate Übergangszeit"
+   },
+   {
+    "label": "Schwelle Vermögensweg",
+    "value": "Mindestens £10 Mio. investierbares Nettovermögen"
+   },
+   {
+    "label": "Ausnahme quantitativer Test",
+    "value": "Kommunen: bisheriger Ansatz bleibt"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Zugelassene Firmen",
+    "note": "Einstufung und Interessenkonflikte",
+    "detail": "Authorised firms, auch Common platform firms und Drittlandfirmen, sind Adressaten. Pflichten hängen von Tätigkeit und Kundeneinstufung ab.",
+    "status": "betroffen"
+   },
+   {
+    "name": "MiFID-Firmen",
+    "note": "Pflichttest entfällt, außer bei Kommunen",
+    "detail": "Im MiFID-Geschäft galt bisher zusätzlich der Test mit 2 von 3 Kriterien. Auch Firmen unter der optionalen Ausnahme (Art. 3) sind Adressaten.",
+    "status": "betroffen"
+   },
+   {
+    "name": "AIFM und UCITS-KVG",
+    "note": "Im Adressatenkreis genannt",
+    "detail": "Die FCA nennt AIFM und UCITS-Verwaltungsgesellschaften ausdrücklich als Adressaten des Policy Statements.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Kryptofirmen",
+    "note": "Im Adressatenkreis genannt",
+    "detail": "Cryptoasset firms sind Adressaten. Kryptoanlagen eines Kunden belegen für sich allein keine professionelle Fähigkeit.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Versicherer",
+    "note": "Laut FCA-Webseite nur Interessenkonflikte",
+    "detail": "Versicherer und Versicherungsvermittler mit Versicherungsvertrieb sind laut FCA-Webseite nur bei den Regeln zu Interessenkonflikten angesprochen.",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "COBS 3.5.3R(2) alt, COBS 3A",
+    "title": "Verpflichtender quantitativer Test entfällt",
+    "text": "Bisher mussten Firmen im MiFID-Geschäft neben der Sachkundeprüfung feststellen, dass der Kunde 2 von 3 Kriterien nach COBS 3.5.3R(2) erfüllt; lokale Gebietskörperschaften waren davon ausgenommen[3]. Der Test entfällt nun, außer für Kommunen[1, 3]. Kritisiert waren laut Konsultation etwa die Handelsfrequenz von 10 Geschäften je Quartal in den letzten vier Quartalen und das enge Kriterium einer mindestens einjährigen einschlägigen Tätigkeit im Finanzsektor[2]. Institute müssen Entscheidungslogik, Formulare und Systemregeln umstellen. Das Erfüllen früherer Zahlenkriterien ersetzt kein eigenes Urteil der Firma[3]."
+   },
+   {
+    "ref": "COBS 3A, Wealth route",
+    "title": "Neuer Vermögensweg ab £10 Mio.",
+    "text": "Kunden mit mindestens £10 Mio. investierbarem Nettovermögen können ohne Sachkundeprüfung gewillkürt professionell werden[3]. Der Kunde muss dies verlangen und zustimmen; andere Schutzregeln wie die Pflicht zum Handeln im besten Kundeninteresse gelten weiter[3]. Die Schwelle begründet keine automatische oder standardmäßige Einstufung[3]. Die FCA hat die anrechenbaren Anlagen erweitert. Das Vermögen ist nach Abzug von Krediten zu bewerten, ohne Hauptwohnsitz[3]. Die Firma muss angemessene Schritte unternehmen, um die Schwelle festzustellen (to establish); der Entwurfswortlaut „verify“ wurde ersetzt[3]. Unterhalb der Schwelle bleibt der Sachkundeweg offen[3]."
+   },
+   {
+    "ref": "COBS 3A, Expertise route",
+    "title": "Sachkundeprüfung mit eigenem Urteil der Firma",
+    "text": "Die Firma braucht hinreichende Gewissheit (reasonable assurance), dass der Kunde Expertise, Erfahrung und Kenntnisse hat, um die relevanten Entscheidungen zu treffen und Risiken richtig zu beurteilen[3]. Sie muss alle Faktoren würdigen, die erhobenen Informationen einbeziehen und Nachweise zum Entscheidungsweg aufbewahren[3]. Die Faktoren sind keine Einzeltests. Schwache Nachweise in einem Bereich können durch starke in einem anderen ausgeglichen werden[3]. Zeigen andere Informationen, dass der Kunde die Schwelle verfehlt, darf die Firma nicht auf eine Stärke abstellen[3]. Eigene Schwellen für den Profistatus darf die Firma nicht setzen[3]."
+   },
+   {
+    "ref": "Expertise route, Selbstauskunft",
+    "title": "Keine Selbstzertifizierung, digitale Prüfung erlaubt",
+    "text": "Die Aussage des Kunden, er sei fähig, genügt nicht[3]. Firmen dürfen und werden meist Fakten beim Kunden erheben[3]. Digitale Prozesse sind zulässig. Die FCA will aber verhindern, dass Kunden per Online-Strecke bestätigen, die Faktoren zu erfüllen, ohne dass die Firma die Nachweise bewertet und selbst urteilt[3]. Der Konsultationsentwurf wollte Selbsteinschätzungen zu den Faktoren, etwa per Klickformular, verbieten[2]. Institute sollten Fragebögen so umbauen, dass sie überprüfbare Angaben erheben und eine dokumentierte Bewertung durch die Firma erzwingen."
+   },
+   {
+    "ref": "Expertise route, Faktoren",
+    "title": "Risikoverständnis, Verlusttragfähigkeit, Handelshistorie",
+    "text": "Die finanzielle Widerstandsfähigkeit ist kein separater Test, sondern Teil des Risikoverständnisses des Kunden[3]. Eine Mindestschwelle gibt es nicht. Die Verlusttragfähigkeit hängt von den Gesamtumständen ab, darunter Vermögen, Verbindlichkeiten und Liquidität[3]. Firmen sollen die Fähigkeit zur Risikobeurteilung, die Strategie und die Fähigkeit betrachten, Verluste beim Eintritt des Risikos zu tragen[3]. Erfahrung mit hochriskanten, gehebelten, illiquiden oder Krypto-Anlagen kann relevant sein. Solche Anlagen allein belegen aber keine professionelle Fähigkeit; bei Schwerpunkt darauf ist Überschätzung zu vermeiden[3]."
+   },
+   {
+    "ref": "COBS 3A, Umfang",
+    "title": "Gesamt- oder produktbezogene Einstufung bleibt",
+    "text": "Die Einstufung bleibt generell für alle Produkte und Dienstleistungen oder beschränkt auf bestimmte möglich[3]. Der Prüfungsumfang muss den Umfang der Einstufung tragen[3]. Erfahrung nur mit einem Produkt oder Markt kann eine begrenzte Einstufung stützen, aber nicht notwendig eine umfassende[3]. Institute müssen je Kunde festhalten, für welche Produkte und Dienstleistungen die Einstufung gilt, und sicherstellen, dass die Nachweise diesen Bereich abdecken."
+   },
+   {
+    "ref": "COBS 3A, Informed consent",
+    "title": "Informierte Zustimmung mit Unterschrift",
+    "text": "Die FCA setzt die Vorschläge zur informierten Zustimmung weitgehend um[3]. Der Entwurf verlangte die Zustimmung per Unterschrift vor der Einstufung[2, 3]. Eine eigenhändige Unterschrift ist nicht nötig, eine elektronische reicht; ein Häkchen hält die FCA nicht für ausreichend[3]. Die Firma muss erklären, dass der Kunde die Schutzrechte eines Privatkunden verliert. Die entfallenden Schutzrechte muss sie so erläutern, dass mögliche Risiken oder Nachteile verständlich werden[3]. Den Zweck jedes einzelnen Schutzrechts aufzulisten, hält die FCA womöglich für nicht praktikabel; sie hat die Entwurfsregel deshalb geändert[3]."
+   },
+   {
+    "ref": "COBS 3A, Duty-aligned standards",
+    "title": "Neue Regel mit Consumer-Duty-Standards",
+    "text": "Innerhalb der Einstufungsregeln gilt eine neue, eigene Regel mit Standards, die am Consumer Duty ausgerichtet sind. Sie klärt die Erwartungen an Firmen, die eine Einstufung als gewillkürt professionell erwägen[3]. Sie erweitert den Anwendungsbereich des Duty nicht und verlangt etwa keine zusätzlichen Governance-Strukturen[3]. Firmen im Duty-Anwendungsbereich sollten sie mit bestehenden Vorkehrungen erfüllen können[3]. Das private Klagerecht (private right of action) bei Verstößen gegen diese Regel ist ausgeschlossen[3]. Laut Zusammenfassung muss die Firma zudem vernünftigerweise annehmen, dass die Einstufung die finanziellen Ziele des Kunden unterstützt[3]."
+   },
+   {
+    "ref": "COBS 3A, Kommunikation",
+    "title": "Ansprache erlaubt, Anreize und Druck verboten",
+    "text": "Firmen dürfen eine mögliche Einstufung mit bestehenden und potenziellen Kunden besprechen. Die im Entwurf vorgesehene Voraussetzung einer begründeten Annahme der Eignung vor der Ansprache entfällt[3]. Verboten sind Locken, Anreize, Vorteile und jeder Druck sowie die Darstellung als gehobener Status, etwa „opting up“, Upgrade, Beförderung, Exklusivität oder Erfolg[3]. Das gilt auch gegenüber gewillkürt professionellen Kunden, die ihre Rückstufung zum Privatkunden verlangt haben[3]. Laut Leitlinie kann Produktwerbung für reine Profiangebote verstoßen. Der Rat, die Einstufung gerade für den Zugang zu solchen Angeboten zu beantragen, verstößt nach Ansicht der FCA[3]."
+   },
+   {
+    "ref": "Übergang bis 31.05.2028",
+    "title": "Neubewertung der meisten Bestandskunden",
+    "text": "Die meisten bestehenden gewillkürten professionellen Kunden sind neu zu bewerten; die Übergangszeit beträgt 18 Monate[1, 3]. Frist ist der 31.05.2028, soweit eine Neubewertung erforderlich ist[1]. Die FCA verlangt sie, wo Firmen weiterhin wesentliche (substantive) Dienstleistungen erbringen. Sie hat Ausnahmen aufgenommen, darunter für kommunale Kunden[3]. Während der Übergangszeit dürfen Firmen nach bisherigen oder neuen Regeln einstufen[3]. Institute müssen den Bestand erfassen, Ausnahmen anhand des Regeltexts bestimmen und die Prüfungen mit Puffer vor Fristende planen."
+   },
+   {
+    "ref": "COBS 3A, laufende Überprüfung",
+    "title": "Anlassbezogene statt regelmäßige Neubewertung",
+    "text": "Eine periodische Neubewertung wird nicht eingeführt[3]. Im Vermögensweg ist keine laufende Überwachung nötig. Erfährt die Firma von wesentlichen nachteiligen Änderungen, die das Vermögen vernünftigerweise unter £10 Mio. gedrückt haben könnten, muss sie prüfen. Weiß sie, dass das Kriterium nicht mehr erfüllt ist, muss sie umstufen[3]. Beispiele sind eine Scheidung oder ein deutlicher Wertverlust einer dominierenden Position wie einer Beteiligung an einem Privatunternehmen[3]. Im Sachkundeweg ist angemessene Sorgfalt auf fortbestehende Eignung nötig[3]. Der Entwurfshinweis zur Neubewertung nach 2 Jahren ohne Kontakt entfällt[3]."
+   },
+   {
+    "ref": "SYSC 10, COBS 11.7",
+    "title": "Interessenkonfliktregeln gestrafft",
+    "text": "SYSC 10 wird vereinfacht; unnötige Unterschiede zwischen Regeln für verschiedene Tätigkeiten entfallen[1, 3]. Anwendungsbereich und praktische Erwartungen ändern sich laut FCA nicht[1]. COBS 11.7 wird so geändert, dass die Regel die ursprüngliche Regelungsabsicht wiedergibt[1]. Die Konsultation bezog auch SYSC 3 ein und nannte ein technisches Problem bei den Regeln zu persönlichen Geschäften außerhalb von MiFID[2]. Die Regeln gelten seit 20.11.2026[1]. Institute sollten Verweise in Richtlinien aktualisieren und die Änderung an COBS 11.7 am finalen Regeltext prüfen."
+   }
+  ],
+  "todos": [
+   "Einstufungsprozess, Formulare und Systemregeln auf Sachkundeweg, Vermögensweg und den gesonderten Kommunalweg nach COBS 3A umstellen; bei Nutzung der Übergangsoption je Kunde das angewandte Regelwerk dokumentieren.",
+   "Bestand der gewillkürten professionellen Kunden erfassen, Pflicht zur Neubewertung und Ausnahmen am finalen Regeltext bestimmen und die Prüfungen bis 31.05.2028 planen.",
+   "Zustimmungsdokument, Erläuterung der entfallenden Schutzrechte und Unterschriftsprozess anpassen; reine Häkchenlösungen ersetzen.",
+   "Vertriebsunterlagen, Skripte, Anreizsysteme und Onlinestrecken auf Anreize, Druck, Upgrade-Sprache und Werbung für reine Profiprodukte bereinigen.",
+   "Verweise auf COBS 3 und SYSC 10 mit der Zuordnungstabelle und dem finalen Regeltext aktualisieren und die Änderung an COBS 11.7 bewerten."
+  ],
+  "timeline": [
+   {
+    "date": "02.02.2026",
+    "label": "Konsultationsende",
+    "kind": "schritt"
+   },
+   {
+    "date": "20.11.2026",
+    "label": "PS26/23, SYSC 10 in Kraft",
+    "kind": "kern"
+   },
+   {
+    "date": "01.12.2026",
+    "label": "COBS 3A gilt",
+    "kind": "schritt"
+   },
+   {
+    "date": "31.05.2028",
+    "label": "Ende Bestandsprüfung",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Chapter 1: Summary",
+    "items": [
+     "Die FCA will robuste, gut belegte Einstufungen und gibt dafür Ergebnisziele und Prüffaktoren statt detaillierter Zahlenkriterien vor. Kunden sollen die entfallenden Schutzrechte verstehen[3].",
+     "Klarere Standards sollen Wholesale-Firmen mehr Sicherheit geben, wann Privatkundenanforderungen nicht gelten, und die Entwicklung passender Produkte erleichtern[3].",
+     "Gegenüber der Konsultation bleibt die Schwelle von £10 Mio., die anrechenbaren Anlagen werden breiter, und bei der Neubewertung gibt es Ausnahmen[3].",
+     "Keiner der beiden Wege erlaubt eine bloße Selbstzertifizierung. Firmen bewerten selbst anhand von Nachweisen und bewahren Aufzeichnungen auf[3].",
+     "Die Regeln zur Einstufung gelten ab 01.12.2026, die Bestandsprüfung ist bis 31.05.2028 abzuschließen, soweit erforderlich. In der Übergangszeit sind alte oder neue Regeln anwendbar[1, 3]."
+    ]
+   },
+   {
+    "heading": "Chapter 2: Client categorisation, Quantitative test",
+    "items": [
+     "Nach bisherigem COBS 3 ist die Expertise, Erfahrung und Kenntnis angemessen zu bewerten; im MiFID-Geschäft kam der Test mit 2 von 3 Kriterien hinzu, außer bei lokalen Gebietskörperschaften[3].",
+     "Fast alle Antwortenden unterstützten die Streichung, weil Schwellen oft zu starr seien und die Handelsfrequenz langfristige Strategien nicht abbilde[3].",
+     "Vier Antwortende sahen Risiken für Einheitlichkeit und Missbrauch sowie mehr Subjektivität[3].",
+     "Die FCA streicht die Kriterien außer für Kommunen. Die neuen Vorgaben zur Sachkundeprüfung sollen Firmen und Aufsicht einen wirksamen Rahmen geben und Häkchenansätze verhindern[3]."
+    ]
+   },
+   {
+    "heading": "Chapter 2: Wealth route to elective professional categorisation",
+    "items": [
+     "Die Mehrheit befürwortete den Vermögensweg, die Mehrheit hielt £10 Mio. aber für zu hoch. Vorschläge reichten von £1 Mio. bis £7,5 Mio., meist £5 Mio.; teils wurde ein Einkommensweg angeregt[3].",
+     "Die FCA hält die bewusst hohe Schwelle bei. Sie spiegelt das akzeptierte Restrisiko ohne Sachkundeprüfung und ist kein Maß für Expertise. Belege, die eine niedrigere Schwelle rechtfertigen, sah die FCA nicht[3].",
+     "Regime anderer Länder hält die FCA nicht für direkt vergleichbar. Kunden dieses Weges sollten sich fachliche Unterstützung für ihre Entscheidung leisten können[3].",
+     "Sehr Vermögende halten etwa Immobilien, Kunst oder Oldtimer, die der Entwurf nicht erfasste. Die FCA hat die Definition um weitere Anlagen erweitert, netto nach Krediten und ohne Hauptwohnsitz[3].",
+     "Auch Anlagen der Entwurfsdefinition wie Anteile an Privatunternehmen können illiquide und schwer zu bewerten sein[3].",
+     "Firmen müssen angemessene Schritte zur Feststellung der Schwelle unternehmen. Eine laufende Überwachung erwartet die FCA nicht[3].",
+     "Vermögens- und Sachkundeweg sind in den Regeln getrennt, um Verwechslungen zu vermeiden[3]."
+    ]
+   },
+   {
+    "heading": "Chapter 2: Expertise route to elective professional categorisation",
+    "items": [
+     "Die meisten Antwortenden begrüßten die Faktoren. Kritik betraf übervorsichtige oder uneinheitliche Anwendung, Missbrauch bei schwachen Kontrollen, fehlende Klarheit, die Behandlung spekulativer Handelshistorie und das Selbstzertifizierungsverbot[3].",
+     "Die Regeln sind neu gegliedert: Allgemeine Anforderungen sind abgetrennt, die Faktoren stehen beim Sachkundeweg und sind klar Teil der Gesamtbewertung[3].",
+     "Es gibt keinen festen Prüfprozess. Der Informationsbedarf hängt vom Kunden und vom Umfang der Einstufung ab; gewisse Unterschiede zwischen Firmen sind angemessen[3].",
+     "Alle Faktoren sind zu würdigen. Ausgleich ist möglich, entlastet aber nicht bei Gegenindizien. Der Entscheidungsweg ist zu belegen[3].",
+     "Finanzielle Widerstandsfähigkeit gehört zum Risikoverständnis; eine feste Schwelle lehnt die FCA wegen möglicher willkürlicher Ergebnisse ab[3].",
+     "Weitere vorschreibende oder sektorspezifische Leitlinien erlässt die FCA nicht. Verbände können Branchenleitlinien entwickeln[3].",
+     "Der Entwurf nannte als Faktoren Berufserfahrung, eigene Anlagehistorie, Finanzkraft, Risikoverständnis, Ziele und Folgenverständnis sowie nachteilige Informationen wie Vulnerabilitätsmerkmale oder verspätet bediente Margin Calls[2]."
+    ]
+   },
+   {
+    "heading": "Chapter 2: Struktur und technische Anpassungen in COBS 3A",
+    "items": [
+     "Die Glossardefinition von „client“ verweist im relevanten Teil auf die Regel in COBS 3A; auch „retail client“ und „customer“ werden angepasst[3].",
+     "Die Regel zum Anwendungsbereich stellt klarer dar, dass die Einstufung dort greift, wo sich Pflichten je nach Kundenkategorie unterscheiden[3].",
+     "Eine ausdrückliche Pflicht, jeden Kunden einzustufen, stellt laut FCA die bestehende Wirkung klar[3].",
+     "Eine Leitlinie bestätigt: Firmen dürfen jeden Kunden ohne Kriterien oder Bedingungen als Privatkunden einstufen[3].",
+     "Folgeänderungen passen Querverweise im Handbook an. Eine Zuordnungstabelle zeigt, wohin die Regeln aus COBS 3 gewandert sind[3]."
+    ]
+   },
+   {
+    "heading": "Chapter 2: Local authorities/Local Government Pension Schemes (LGPS)",
+    "items": [
+     "Die bisherigen Regeln in COBS 3.5.3BR bis 3.5.3ER für Kommunen und LGPS standen zur Beibehaltung an[3].",
+     "Die Antworten waren gemischt; einige forderten, LGPS als geborene professionelle Kunden (per se) zu behandeln[3].",
+     "Die FCA verschiebt die Regeln in einen eigenen Abschnitt, behält den Konsultationsansatz bei und prüft sie weiter. Belege für erhebliches Marktversagen lagen nicht vor, und LGPS-Reformen könnten die Relevanz verändern[3].",
+     "Der Konsultationsansatz erhält die bisherige qualitative und quantitative Prüfung für Kommunen[2]."
+    ]
+   },
+   {
+    "heading": "Chapter 2: Informed consent",
+    "items": [
+     "Fast alle befürworteten die informierte Zustimmung, die meisten auch die Unterschrift. Offene Fragen betrafen Standardwarnungen, den Consumer Duty und das Risiko, jedes Schutzrecht auflisten zu müssen[3].",
+     "Elektronische Unterschriften sind zulässig, ein Häkchen reicht nicht[3].",
+     "Die Offenlegung muss den Verlust der Privatkundenschutzrechte nennen und das Verständnis möglicher Risiken oder Nachteile fördern[3].",
+     "Eine eigene Regel mit Duty-nahen Standards gilt ohne Ausweitung des Duty und ohne privates Klagerecht[3].",
+     "Der Entwurf verlangte ausreichende Information und Bedenkzeit sowie eine klare, hervorgehobene Warnung, gegebenenfalls auch zum Verlust des Zugangs zu regulatorischem Rechtsschutz (redress)[2]."
+    ]
+   },
+   {
+    "heading": "Chapter 2: Communications with clients prior to categorisation",
+    "items": [
+     "Die meisten unterstützten, dass Firmen Gespräche anstoßen dürfen. Kritiker hielten den Entwurf für zu eng, vor allem für Ausführungs- und Transaktionsdienste[3].",
+     "Die gesonderte Anforderung einer begründeten Eignungsannahme vor Gesprächsbeginn entfällt[3].",
+     "Anreize, Verlockungen, Druck und Statusdarstellung sind gegenüber potenziellen und bestehenden Kunden verboten[3].",
+     "Die Schutzregeln gelten auch gegenüber gewillkürten Profis, die zurück in den Privatkundenstatus wollen[3].",
+     "Mitteilungen sind an diesen Schutzregeln und weiteren Anforderungen zu messen, auch an den Regeln zur Finanzwerbung[3]."
+    ]
+   },
+   {
+    "heading": "Chapter 2: Other safeguards",
+    "items": [
+     "Die meisten lehnten eine Pflicht zur periodischen Neubewertung aller gewillkürten Profis ab; einige wollten eine Kopplung an Prozesse wie KYC mit flexibler Frequenz[3].",
+     "Die FCA führt keine periodische Neubewertung ein. Eine laufende Vermögensüberwachung ist nicht nötig[3].",
+     "Bei wesentlichen Änderungen wie Scheidung oder starkem Wertverlust einer Konzentrationsposition erwartet die FCA, dass eine Firma beim Verkauf eines neuen Produkts oder Dienstes die Schwelle neu beurteilt[3].",
+     "Die starre Leitlinie zu 2 Jahren ohne Kundenkontakt entfällt[3].",
+     "Die meisten hielten die Balance aus Verbraucherschutz und Zugang für angemessen und stützten den Rückgriff auf bestehende Schutz- und Governance-Regeln[3]."
+    ]
+   },
+   {
+    "heading": "Chapter 3: Conflicts of interest",
+    "items": [
+     "Die FCA setzt die Änderungen weitgehend wie konsultiert um und nutzt klarere, einheitlichere Sprache[3].",
+     "SYSC 10 wird ohne Änderung von Anwendungsbereich oder praktischen Erwartungen gestrafft[1].",
+     "COBS 11.7 wird an die ursprüngliche Regelungsabsicht angepasst[1].",
+     "Die Konfliktregeln gelten seit dem 20.11.2026[1].",
+     "Laut Konsultation sollte die Straffung keine Änderungen an Systemen und Prozessen erfordern[2]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Darf eine Firma ab 01.12.2026 noch nach den alten Regeln einstufen?",
+    "a": "Ja. Laut PS26/23 dürfen Firmen in der Übergangszeit nach bisherigen oder neuen Regeln einstufen. Bestehende gewillkürte Profis sind, soweit erforderlich, bis 31.05.2028 neu zu bewerten[1, 3]."
+   },
+   {
+    "q": "Macht ein Vermögen ab £10 Mio. einen Kunden automatisch professionell?",
+    "a": "Nein. Der Kunde muss die Einstufung verlangen und zustimmen, und andere Schutzregeln gelten weiter. Die FCA sieht die Einstufung auch nicht als Standardfolge der Schwelle. Es entfällt nur die Sachkundeprüfung[3]."
+   },
+   {
+    "q": "Reicht ein Online-Häkchen als Zustimmung?",
+    "a": "Nein. Ein Häkchen hält die FCA nicht für ausreichend. Eine eigenhändige Unterschrift ist nicht nötig, eine elektronische Signatur ist zulässig[3]."
+   },
+   {
+    "q": "Müssen Firmen das Vermögen laufend überwachen?",
+    "a": "Nein. Prüfen müssen sie, wenn sie von wesentlichen nachteiligen Änderungen erfahren, die das Vermögen unter £10 Mio. gedrückt haben könnten. Wissen sie, dass das Kriterium fehlt, müssen sie umstufen[3]."
+   }
+  ],
+  "impact": "hoch",
+  "open_points": [
+   "Der Quellenauszug ist gekürzt. PS26/23 bricht in Kap. 2 bei den weiteren Schutzvorkehrungen ab. Details und Ausnahmen der Neubewertung, finale Regeln zu per se Kunden und Widerruf, Kap. 3 und 4, Anhänge und Regeltext fehlen. Auch CP25/36 endet bei den per se Kunden.",
+   "Der finale Wortlaut der Prüffaktoren, der Vermögensdefinition und der Duty-nahen Regel liegt nicht vor. In PS Ziff. 1.19 bricht die Bedingung zur Unterstützung der Kundenziele nach „will not“ ab. Angaben aus CP25/36 sind Entwurfsstand.",
+   "CP25/36 nennt Bezüge zu POATRs, AIFMD, PISCES, MiFIR und Financial Promotion Order. Der Auszug zeigt nicht, wie sich COBS 3A darauf auswirkt. Zur Schwelle nennt CP25/36 teils „at least“, teils „in excess of“ £10 Mio.; PS26/23 spricht in der Zusammenfassung von „at least“."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Eigene Eignungsentscheidung im Sachkundeweg",
+     "change": "Die Freigabekontrolle darf sich nicht mehr auf den quantitativen Test (außer bei Kommunen) oder auf Selbstzertifizierungen stützen, sondern muss ein belegtes Urteil der Firma mit Würdigung aller Faktoren nachweisen[3].",
+     "steps": [
+      "Compliance definiert Pflichtfelder, in denen die prüfende Person jeden Faktor aus dem finalen Regeltext bewertet, Nachweise zuordnet und das Gesamturteil begründet.",
+      "Die prüfende Einheit dokumentiert, wie sie Gegenindizien behandelt hat, denn eine Stärke in einem Faktor heilt keine Information, die gegen die Eignung spricht[3].",
+      "Der Vertrieb liefert Fakten, und die Kontrolle blockiert Freigaben, die nur auf der Aussage des Kunden zu seiner Fähigkeit beruhen[3].",
+      "Bei Erfahrung überwiegend mit gehebelten, illiquiden, hochriskanten oder Krypto-Anlagen verlangt die Kontrolle zusätzliche Belege und eine ausdrückliche Begründung[3].",
+      "Die Kontrolle gleicht ab, ob die Nachweise den gewählten Produktumfang der Einstufung abdecken[3]."
+     ]
+    },
+    {
+     "name": "Nachweis der Schwelle von £10 Mio. im Vermögensweg",
+     "change": "Für den neuen Weg muss die Firma angemessene Schritte unternehmen, um mindestens £10 Mio. investierbares Nettovermögen festzustellen, nach Abzug von Krediten und ohne Hauptwohnsitz[3].",
+     "steps": [
+      "Die Rechtsabteilung leitet aus der finalen Definition eine Liste anrechenbarer und ausgeschlossener Vermögenswerte ab.",
+      "Das Onboarding erhebt Vermögenswerte, Kredite und Hauptwohnsitz getrennt und dokumentiert die Nettoberechnung mit Belegen.",
+      "Compliance legt fest, wie schwer bewertbare Positionen wie Anteile an Privatunternehmen plausibilisiert werden, weil die FCA deren mögliche Illiquidität und Bewertungsprobleme anspricht[3].",
+      "Die Freigabe stellt zusätzlich sicher, dass Antrag und informierte Zustimmung vorliegen und die übrigen Schutzregeln eingehalten sind[3]."
+     ]
+    },
+    {
+     "name": "Anlassbezogene Überprüfung und Rückstufung",
+     "change": "Eine periodische Neubewertung und eine laufende Vermögensüberwachung sind nicht vorgeschrieben, bekannt gewordene relevante Änderungen müssen aber zu einer Prüfung führen[3].",
+     "steps": [
+      "Compliance definiert Auslöser, etwa eine bekannt gewordene Scheidung oder den Wertverlust einer dominierenden Beteiligung[3].",
+      "Kundenbetreuer melden solche Informationen in einem festgelegten Kanal, besonders vor dem Verkauf neuer Produkte oder Dienste.",
+      "Die zuständige Einheit stuft im Vermögensweg um, sobald sie weiß, dass das Kriterium nicht mehr erfüllt ist, und dokumentiert das Ergebnis[3].",
+      "Eine starre Wiedervorlage allein wegen 2 Jahren ohne Kontakt ist aus PS26/23 nicht abzuleiten, da die FCA diese Leitlinie nicht übernommen hat[3]."
+     ]
+    },
+    {
+     "name": "Kontrolle der informierten Zustimmung",
+     "change": "Vor der Einstufung muss eine informierte Zustimmung mit echter Signaturfunktion vorliegen; ein Häkchen genügt nicht[3].",
+     "steps": [
+      "Die IT richtet eine elektronische Signatur ein oder bindet eine vorhandene ein und speichert Dokumentversion und Zeitpunkt.",
+      "Die Rechtsabteilung formuliert die Erklärung, dass der Privatkundenschutz entfällt, und erläutert die verlorenen Schutzrechte verständlich mit Risiken oder Nachteilen[3].",
+      "Das System sperrt den Statuswechsel, solange Nachweis, Erläuterung oder Signatur fehlen.",
+      "Compliance prüft anhand von Stichproben, ob Kunden die Folgen nachvollziehbar erläutert wurden."
+     ]
+    },
+    {
+     "name": "Überwachung von Ansprache, Anreizen und Werbung",
+     "change": "Die Kontrolle muss jede Form von Anreiz, Verlockung, Druck und Statusdarstellung erkennen, auch gegenüber Profis, die ihre Rückstufung verlangt haben[3].",
+     "steps": [
+      "Marketing und Compliance prüfen Texte auf Begriffe wie „opting up“, Upgrade, Beförderung oder Exklusivität und entfernen sie[3].",
+      "Compliance sperrt Hinweise, die Einstufung für den Zugang zu reinen Profiprodukten zu beantragen[3].",
+      "Produktwerbung für reine Profiangebote an noch nicht eingestufte Personen wird vor Versand an den Schutzregeln und den Regeln zur Finanzwerbung geprüft[3].",
+      "Die Vertriebssteuerung untersucht Ziele und Vergütungen darauf, ob sie Druck auf Kunden zum Verzicht auf Schutzrechte erzeugen, und dokumentiert Korrekturen."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Neubewertung des Bestands bis 31.05.2028",
+     "change": "Die meisten bestehenden gewillkürten professionellen Kunden müssen innerhalb von 18 Monaten neu bewertet werden, soweit erforderlich, insbesondere bei fortlaufenden wesentlichen Dienstleistungen[1, 3].",
+     "steps": [
+      "Das Datenmanagement erstellt eine Liste aller gewillkürten Profis mit Einstufungsdatum, Grundlage, Produktumfang und laufenden Leistungen.",
+      "Die Rechtsabteilung bestimmt am finalen Regeltext, was als wesentliche Dienstleistung gilt und welche Ausnahmen neben kommunalen Kunden bestehen.",
+      "Die Fachbereiche priorisieren Kunden mit laufendem Geschäft in risikoreichen Produkten oder schwacher Dokumentation und planen Etappen mit Puffer vor dem 31.05.2028.",
+      "Für jeden Fall entsteht ein dokumentiertes Ergebnis: bestätigt, im Umfang begrenzt, Privatkunde oder von der Prüfung ausgenommen mit Begründung.",
+      "Compliance berichtet den Fortschritt regelmäßig an die Leitung und eskaliert offene Fälle."
+     ]
+    },
+    {
+     "name": "Onboarding und Einstufungsentscheidung",
+     "change": "Der Prozess braucht getrennte Strecken für Sachkunde, Vermögen und Kommunen sowie eine Einstufung jedes Kunden[1, 3].",
+     "steps": [
+      "Das Prozessmanagement bildet die drei Strecken mit eigenen Prüfschritten und Nachweisen ab.",
+      "In der Übergangszeit legt die Firma fest, ob und wann sie altes oder neues Recht nutzt, und speichert dies je Entscheidung[3].",
+      "Digitale Strecken werden so gestaltet, dass nach der Datenerhebung eine Bewertung durch die Firma folgt und keine Bestätigung des Kunden die Einstufung auslöst[3].",
+      "Die Firma kann Kunden jederzeit als Privatkunden einstufen und sollte diese Option als Ergebnis bei unzureichenden Nachweisen vorsehen[3].",
+      "Vor jeder Einstufung wird die neue Regel mit Duty-nahen Standards anhand ihres finalen Wortlauts geprüft und das Ergebnis dokumentiert[3]."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Richtlinie zur Kundeneinstufung",
+     "change": "Die Richtlinie muss von COBS 3 auf COBS 3A umgestellt werden und die zwei Wege, den Kommunalweg, Zustimmung, Kommunikation, Aufzeichnungen und Übergang abbilden[1, 3].",
+     "steps": [
+      "Compliance ordnet alte Fundstellen mit der Zuordnungstabelle der FCA neu zu[3].",
+      "Die Richtlinie beschreibt Faktorenwürdigung, Umfang der Einstufung, Nachweisführung und Verbot der Selbstzertifizierung[3].",
+      "Sie regelt Auslöser für Überprüfungen sowie die Übergangsoption und die Frist 31.05.2028[1, 3].",
+      "Interne Definitionen von Kunde und Privatkunde werden mit dem geänderten Glossar abgeglichen[3]."
+     ]
+    },
+    {
+     "name": "Interessenkonflikt-Richtlinie und persönliche Geschäfte",
+     "change": "SYSC 10 ist neu gefasst, ohne Anwendungsbereich oder praktische Erwartungen zu ändern, und COBS 11.7 wird angepasst[1].",
+     "steps": [
+      "Compliance gleicht alle Verweise auf SYSC 10 und gegebenenfalls SYSC 3 mit dem finalen Regeltext ab[1, 2].",
+      "Die Rechtsabteilung bewertet die Änderung an COBS 11.7 für das Regelwerk zu persönlichen Geschäften und hält fest, ob Anpassungsbedarf besteht[1].",
+      "Bestehende materielle Konfliktkontrollen werden nicht allein wegen der Straffung abgebaut, da sich die praktischen Erwartungen nicht ändern[1]."
+     ]
+    },
+    {
+     "name": "Vertriebs- und Kommunikationsleitlinien",
+     "change": "Gespräche über die Einstufung sind ohne vorherige gesonderte Eignungsannahme möglich, unterliegen aber strikten Verboten[3].",
+     "steps": [
+      "Der Vertrieb ersetzt etwaige pauschale Gesprächsverbote nur durch Vorgaben, die Anreize, Druck und Statussprache ausdrücklich untersagen[3].",
+      "Die Leitlinie enthält zulässige und unzulässige Formulierungsbeispiele sowie den Umgang mit Rückstufungswünschen.",
+      "Schulungen vermitteln, dass die Einstufung ein Verzicht auf Schutzrechte ist und kein Upgrade[3]."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Richtlinien, Eignungskontrollen, Überprüfungsauslöser, Kommunikationsprüfung und Überwachung der Bestandsprüfung bis 31.05.2028.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Vertrieb / Markt",
+     "detail": "Neubewertung des Bestands, Erhebung von Nachweisen, Anpassung von Ansprache und Anreizen, Meldung relevanter Kundenänderungen.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Rechtsabteilung",
+     "detail": "Auslegung von COBS 3A, Ausnahmen und Vermögensdefinition, Zustimmungstexte, Verweise zu COBS 3, SYSC 10 und COBS 11.7 sowie Bezüge zu anderen Regimen.",
+     "workload": "hoch"
+    },
+    {
+     "name": "IT",
+     "detail": "Datenfelder, Entscheidungsstrecken, elektronische Signatur, Statussperren, Aufbewahrung der Nachweise und Kennzeichnung des angewandten Regelwerks.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Produktmanagement / Fachbereiche",
+     "detail": "Zuordnung von Produkten zum Einstufungsumfang und Prüfung der Unterlagen und Werbung für reine Profiangebote.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Vorstand / Aufsichtsrat",
+     "detail": "Entscheidung zur Nutzung der Übergangsoption und Steuerung von Ressourcen und Fortschritt der Bestandsprüfung.",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, fca.org.uk",
+    "url": "https://www.fca.org.uk/publications/policy-statements/ps26-23-client-categorisation-conflicts-interest"
+   },
+   {
+    "label": "cp25-36",
+    "url": "https://www.fca.org.uk/publication/consultation/cp25-36.pdf"
+   },
+   {
+    "label": "ps26-23",
+    "url": "https://www.fca.org.uk/publication/policy/ps26-23.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-01",
+   "model": "sonnet",
+   "source": "HTML, 3 Quelle(n), 324988 Zeichen, gekürzt auf 113602",
+   "dropped": 1,
+   "tokens": 61303
+  }
+ },
+ "ukcoll-2026-10-08-cp26-35-ruecknahmefristen-fuer-fonds-mit-illiquiden-anlagen": {
+  "h1": "Rücknahmefristen für illiquide NURS-Fonds: FCA-Konsultation (CP26/35)",
+  "seo_title": "CP26/35: Rücknahmefristen für illiquide NURS-Fonds",
+  "meta_description": "FCA-Entwurf CP26/35: NURS ab 50 % illiquider Anlagen sollen höchstens monatlich zurücknehmen, mit mindestens 90 Tagen Frist. Antworten bis 11.12.2026.",
+  "lead": "Die FCA schlägt für britische NURS-Fonds mit mindestens 50 % inhärent illiquiden Anlagen höchstens einen Rücknahmetermin pro Monat und mindestens 90 Tage Rückgabefrist vor. Die Konsultation läuft bis zum 11.12.2026. Für bestehende betroffene Fonds ist eine Umsetzungszeit von 2 Jahren ab Erlass der Regeln vorgesehen.",
+  "aka": [
+   "CP26/35",
+   "FCA Fair redemption terms illiquid assets",
+   "FIIA notice period 90 Tage",
+   "NURS Rückgabefrist Immobilienfonds",
+   "COLL 6.2.19AR"
+  ],
+  "summary": "NURS mit mindestens 50 % inhärent illiquiden Anlagen (FIIA) sollen höchstens einen Rücknahmetermin pro Monat anbieten und mindestens 90 Tage Rückgabefrist vorsehen[2]. Die Höchstdauer für die Rücknahme soll 185 Tage betragen[2].\n\nDie FIIA-Einstufung soll nur noch von der Portfoliozusammensetzung abhängen, weil die Ausnahme für Fonds mit passenden Rücknahmebeschränkungen entfällt[2]. Zudem ändert die FCA die Definition inhärent illiquider Anlagen, etwa für Wertpapiere sowie Anteile an QIS, LTAF, unregulierten und anerkannten Fonds, sodass manche NURS erstmals erfasst werden[2].\n\nBestehende FIIA sollen 2 Jahre Zeit erhalten, neu erfasste Fonds müssen aber schon nach 1 Jahr die bisherigen FIIA-Pflichten für Verwalter und Verwahrstelle erfüllen[2]. Für neu aufgelegte Fonds sind 6 Monate vorgesehen, für bestimmte andere Bestandsfonds 6 Monate bis zum Wirksamwerden und weitere 6 Monate zur Einhaltung[2].\n\nJeder NURS-Verwalter soll freiwillig Rücknahmebeschränkungen einführen dürfen[2]. Auch unter 50 % kann dies nötig sein, damit Anlagestrategie, Liquiditätsprofil und Rücknahmepolitik zusammenpassen[2].\n\nDie bisherige FIIA-Risikowarnung soll ersetzt werden: Werbung muss in einfacher Sprache erklären, dass Geld erst nach der Rückgabefrist fließt und Anleger bis dahin das Marktrisiko tragen[2].\n\nAntworten sind bis zum 11.12.2026 möglich, finale Regeln erwartet die FCA im ersten Halbjahr 2027[1]. Die künftige ISA-Fähigkeit will sie bei der Entscheidung berücksichtigen, ob und wann sie die Regeln erlässt[2].",
+  "overview": [
+   "Offene Fonds mit Immobilien oder anderen schwer verkäuflichen Anlagen müssen Anleger oft auszahlen, bevor sie diese Anlagen veräußern können[1]. Die FCA sieht darin bei täglich handelbaren NURS ohne Rückgabefrist ein Liquiditätsmissverhältnis mit mehreren Risiken: Renditeverlust durch hohe Barbestände, weniger wirksame Anti-Dilution-Instrumente, uninformierte Anlageentscheidungen und Handelsaussetzungen[2]. Sie will ihre Regeln außerdem an neue Standards von IOSCO und FSB angleichen und die Mindestbedingungen an das LTAF-Regime anpassen[2].",
+   "CP26/35 greift die 2020 mit CP20/15 begonnene und später pausierte Konsultation neu auf[2]. Der Anwendungsbereich ist breiter: Er erfasst alle inhärent illiquiden Anlagen und nicht nur Immobilien[2]. Nach Einschätzung der FCA sind relativ wenige Fonds betroffen, vor allem direkte Immobilienfonds und einige Dachfonds, insbesondere NURS FAIFs[2]. Weitere Vorschläge betreffen den Widerruf von Rücknahmeaufträgen bei LTAFs und Anpassungen an das Direct-to-Fund-Handelsmodell[2]."
+  ],
+  "facts": [
+   {
+    "label": "Status",
+    "value": "Konsultation CP26/35 der FCA, veröffentlicht am 08.10.2026"
+   },
+   {
+    "label": "Antwortfrist",
+    "value": "11.12.2026"
+   },
+   {
+    "label": "FIIA-Schwelle",
+    "value": "Mindestens 50 % des Fondsvermögens in inhärent illiquiden Anlagen"
+   },
+   {
+    "label": "Mindestbedingungen",
+    "value": "Rücknahme höchstens monatlich, mindestens 90 Tage Rückgabefrist, maximal 185 Tage"
+   },
+   {
+    "label": "Übergang Bestands-FIIA",
+    "value": "2 Jahre; neu erfasste Fonds: bestehende FIIA-Pflichten nach 1 Jahr"
+   },
+   {
+    "label": "Finale Regeln",
+    "value": "Von der FCA für das erste Halbjahr 2027 erwartet"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Fondsverwalter AFM",
+    "note": "NURS-FIIA, weitere NURS und LTAF",
+    "status": "betroffen",
+    "detail": "Kernadressaten: FIIA-Verwalter, Verwalter von NURS FAIFs und NURS mit Rücknahmebeschränkungen sowie LTAF-Verwalter zu Widerruf und Direct-to-Fund."
+   },
+   {
+    "name": "Verwahrstellen",
+    "note": "Aufsicht über Liquidität bei FIIA",
+    "status": "betroffen",
+    "detail": "Bei neu erfassten FIIA sollen die bestehenden Aufsichts- und Meldepflichten 1 Jahr nach Erlass der Regeln gelten."
+   },
+   {
+    "name": "Fondsplattformen",
+    "note": "Vertrieb muss Rückgabefristen abbilden",
+    "status": "teilweise",
+    "detail": "Die FCA sieht die Anpassung der Infrastruktur bei Vertriebsstellen, vor allem Plattformen, als Voraussetzung für eine erfolgreiche Umsetzung."
+   },
+   {
+    "name": "Berater und SIPP",
+    "note": "Beratung und Pensionshüllen",
+    "status": "teilweise",
+    "detail": "Die Vorschläge sind laut FCA für Finanzberater, Anlageberater und SIPP-Betreiber von Interesse."
+   },
+   {
+    "name": "Lebensversicherer",
+    "note": "Fondsgebundene Policen auf NURS",
+    "status": "teilweise",
+    "detail": "Relevant für Anbieter von Unit-linked-Lebensprodukten, die sich auf betroffene NURS beziehen."
+   }
+  ],
+  "changes": [
+   {
+    "ref": "COLL 6.2.19AR(1), (2) (Entwurf)",
+    "title": "Monatlicher Rücknahmetermin und 90 Tage Rückgabefrist",
+    "text": "FIIA-Verwalter dürfen höchstens einen Rücknahmetermin pro Monat anbieten. Die Rückgabefrist muss mindestens 90 Tage vor dem jeweiligen Termin beginnen. Die neue Regel soll über die bestehende Regel zur beschränkten Rücknahme in COLL 6.2.19R greifen. Strengere Bedingungen sind zulässig, die Höchstdauer der Rücknahme soll 185 Tage betragen. Neue und bestehende Fonds werden gleich behandelt, Bestandsfonds erhalten 2 Jahre. Für das Institut folgt: Handelsbedingungen je FIIA festlegen und begründen. Bei Anlagen mit mehr als 90 Tagen Verkaufsdauer in wesentlichem Umfang erwartet die FCA keine Genehmigung mit nur 90 Tagen."
+   },
+   {
+    "ref": "FIIA-Definition",
+    "title": "Ausnahme für Fonds mit Rücknahmebeschränkungen entfällt",
+    "text": "Bisher ist ein NURS FIIA, wenn Anlageziel und -politik in Gründungsdokument und Prospekt mindestens 50 % inhärent illiquide Anlagen anstreben oder wenn diese Quote unabhängig davon in den letzten 12 Monaten mindestens 3 Monate durchgehend erreicht war. Ausgenommen sind Fonds mit passenden Rücknahmebeschränkungen, also Rücknahmen weniger als zweimal im Monat. Diese Ausnahme soll entfallen. Künftig zählt nur die Portfoliozusammensetzung. Auch bisher ausgenommene Fonds mit selteneren Terminen müssen daher neu eingestuft werden. Die in CP20/15 geplante Kategorie FPIP kommt nicht."
+   },
+   {
+    "ref": "Definition Limb (3)",
+    "title": "Neuer Test für übertragbare Wertpapiere",
+    "text": "Bei direkt oder über einen zweiten NURS gehaltenen Wertpapieren gilt: Sie sind inhärent illiquide, wenn sie weder Staats- oder öffentliche Wertpapiere in der Währung des Emittentenlandes noch Approved Securities nach COLL 5.6.5R(1) sind. Bei NURS FAIFs gilt COLL 5.6.5R(1) in Verbindung mit COLL 5.7.3R(2). Damit ersetzt dieser Test das bisherige Kriterium der Notierung oder des Handels an einem Eligible Market. Der eigene Limb für Neuemissionen wird gestrichen. Praktisch zählt als illiquide, was in den 20-%-Topf für nicht zugelassene Wertpapiere gehört. Bei zweiten Fonds, die keine NURS sind, bleibt eine angepasste Fassung des bisherigen Tests."
+   },
+   {
+    "ref": "Definition Limb (6)",
+    "title": "QIS-Anteile: Rücknahmebedingungen spielen keine Rolle mehr",
+    "text": "Geprüft wird, ob der QIS mindestens 50 % in andere Anlagearten der Definition investieren will. Für seine Wertpapiere gilt ein eigener Test. Illiquide sind sie, wenn sie weder Staatspapiere in Emittentenwährung noch regelmäßig an einem Markt gehandelt sind, der bei einem NURS ein Eligible Market wäre, noch Neuemissionen, bei denen dieser Handel binnen 20 Geschäftstagen zu erwarten ist (bisher 1 Jahr). Die Definition des Wertpapiers soll auf COLL 5.2.7R verweisen. Erfasst werden auch QIS, die in QIS mit mindestens 50 % illiquiden Anlagen investieren, etwa Feeder-Strukturen. Das Kriterium unpassender Rücknahmefristen entfällt."
+   },
+   {
+    "ref": "Definition Limbs (6A), (7), (8)",
+    "title": "LTAF, unregulierte CIS und anerkannte Fonds",
+    "text": "LTAF-Anteile sollen wegen der verpflichtenden Mindestrücknahmebedingungen immer als inhärent illiquide gelten, unabhängig vom LTAF-Portfolio. Anteile an offenen unregulierten CIS zählen, wenn der CIS mindestens 50 % in die übrigen Anlagearten der Definition investieren will; für Wertpapiere gilt ein angepasster bisheriger Test. Auch Feeder auf unregulierte Master-CIS mit mindestens 50 % illiquiden Anlagen werden erfasst. Das Kriterium unpassender Rücknahmefristen entfällt. Neu hinzu kommen Anteile an Recognised Schemes, die mindestens 50 % illiquide anlegen wollen und nicht in Abwicklung oder Beendigung sind. Dachfonds müssen ihre Zielfonds neu klassifizieren."
+   },
+   {
+    "ref": "COLL 6.2.16R(7)(b) (Entwurf)",
+    "title": "Preis zum ersten Bewertungszeitpunkt nach der Rückgabefrist",
+    "text": "Der Verwalter soll den Rücknahmepreis zum ersten Bewertungszeitpunkt nach Ende der Rückgabefrist ermitteln. Heute sind NURS mit beschränkter Rücknahme von der Grundregel in COLL 6.2.16R(6) ausgenommen. Nach COLL 6.2.16R(7) muss der Preis spätestens 185 Tage nach Eingang und Annahme des Auftrags bestimmt sein. Die FCA erwartet für bestehende Fonds mit beschränkter Rücknahme keinen Änderungsbedarf. Institute sollten diese Annahme für ihre Preis- und Abwicklungslogik nachweisen."
+   },
+   {
+    "ref": "COLL 6.2.20G, 6.2.20AG (Entwurf)",
+    "title": "Rücknahmebeschränkungen für jeden NURS möglich",
+    "text": "Bisher stehen sie NURS FAIFs, NURS mit wesentlichen Immobilienanlagen und NURS mit Ertragsziel offen. Künftig darf jeder NURS-Verwalter sie nutzen, wenn sie Strategie, Liquiditätsprofil und Rücknahmepolitik besser abstimmen. Auch unter 50 % kann eine Beschränkung angemessen sein; bei wesentlichem Exposure erwartet die FCA sie in vielen Fällen, lässt aber die Form offen. Sie will solche Fonds bei der Genehmigung genau prüfen. Terminhäufigkeit und Fristlänge sollen von den Erwartungen der Zielanleger sowie Anlageziel, -politik und -strategie abhängen. Zu beachten ist zudem die Konsistenzpflicht für Full-scope UK AIFMs nach FUND 3.6.2R."
+   },
+   {
+    "ref": "COBS 4.5.16R; Kap. 4",
+    "title": "Neue Risikoaussagen in der Werbung",
+    "text": "Die Pflichtwarnung für FIIA spricht von möglichen Verzögerungen beim Verkauf. Das passt laut FCA bei einer festen Rückgabefrist nicht mehr. Für NURS mit Rücknahmebeschränkungen, also nicht nur FIIA, soll jede Finanzwerbung in einfacher Sprache die wesentlichen Merkmale erklären: Anleger erhalten ihr Geld erst nach Ablauf der Rückgabefrist. Sie tragen währenddessen das Marktrisiko und erhalten womöglich weniger als bei Auftragserteilung. Institute müssen Werbematerial und Freigabevorlagen anpassen. Der ausgewertete Quelltext bricht innerhalb dieses Vorschlags ab, weitere Vorgaben sind daher möglich."
+   },
+   {
+    "ref": "Kap. 2, Implementation period",
+    "title": "Gestaffelte Übergangsfristen",
+    "text": "Nach Erlass neu aufgelegte Fonds: Anwendung 6 Monate später. Bestehende FIIA: 2 Jahre, eine frühere Umstellung ist möglich, dann gelten alle Betriebsregeln für die vorgeschriebenen Beschränkungen. Erstmals erfasste Fonds: nach 1 Jahr gelten für den Verwalter COLL 6.6.3CR bis 6.6.3FR und COLL 7.2.2G(1B), für die Verwahrstelle COLL 6.6.4BR bis 6.6.4DG und COLL 6.6.11G. Die alten Warnregeln COBS 4.5A.17R und 4.5.16R sollen für sie nicht gelten. Neue Rücknahmebedingungen brauchen sie erst nach 2 Jahren. Nicht-FIIA mit Beschränkungen und NURS FAIFs: Wirksamkeit nach 6 Monaten, dann weitere 6 Monate zur Einhaltung."
+   },
+   {
+    "ref": "Kap. 6; Rz. 3.48 bis 3.49",
+    "title": "Aufschub auf den nächsten monatlichen Termin",
+    "text": "NURS mit beschränkter Rücknahme, einschließlich FIIA, sollen Rücknahmen auf den nächsten monatlichen Handelstermin verschieben dürfen. Als Beispiel nennt die FCA Anträge über 10 % des Fondswerts oder über einen anderen angemessenen, im Prospekt offengelegten Anteil. Ein Redemption Gate begrenzt den je Termin rücknehmbaren Anteil am NAV, wird anteilig angewandt und verschiebt den Überhang. Der Aufschub soll die Mindestbedingungen nur ergänzen. Er darf kein Instrument der täglichen Liquiditätssteuerung sein. Verwalter sollten Schwelle, Zuteilung und Prospekttext vorbereiten."
+   },
+   {
+    "ref": "Kap. 1; LTAF",
+    "title": "Widerruf von LTAF-Rücknahmen und Direct-to-Fund",
+    "text": "LTAF-Anleger sollen einen Rücknahmeauftrag während der Rückgabefrist widerrufen dürfen, wenn der Verwalter überzeugt ist, dass dies gegenüber anderen Anlegern nicht unfair ist. Die Einleitung beschreibt dies als Änderung für bereits angenommene Aufträge. Außerdem passt die FCA Regeln in geringem Umfang an die COLL-Änderungen für das im April 2026 mit PS26/7 eingeführte Direct-to-Fund-Handelsmodell an. LTAF-Verwalter sollten Kriterien für die Fairnessentscheidung und deren Dokumentation entwerfen. Die Detailregeln liegen im ausgewerteten Textauszug nicht vor."
+   }
+  ],
+  "todos": [
+   "Alle NURS einschließlich Zielfonds gegen die vorgeschlagene Definition inhärent illiquider Anlagen testen und je Fonds die Übergangsgruppe festlegen.",
+   "Bis zum 11.12.2026 über eine Stellungnahme entscheiden, besonders zu Übergangszeit, Definition, 3-Monats-Puffer, Monatstermin und 90-Tage-Frist.",
+   "Mit Administratoren, Plattformen und Verwahrstellen klären, ob Rückgabefristen, Monatstermine und Aufschübe operativ abbildbar sind.",
+   "Einen Umsetzungsplan für Gründungsdokument, Prospekt, Werbung und rechtzeitige Anlegerinformation entwerfen, mit gesondertem 1-Jahres-Meilenstein für neu erfasste FIIA.",
+   "Die ISA-Frage und die für das erste Halbjahr 2027 erwarteten finalen Regeln beobachten."
+  ],
+  "timeline": [
+   {
+    "date": "08.10.2026",
+    "label": "CP26/35 veröffentlicht",
+    "kind": "kern"
+   },
+   {
+    "date": "22.10.2026",
+    "label": "Ende Konsultation CP26/28",
+    "kind": "schritt"
+   },
+   {
+    "date": "11.12.2026",
+    "label": "Antwortfrist CP26/35",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Chapter 1: Summary",
+    "items": [
+     "Die Mindestbedingungen sollen für NURS gelten, die überwiegend in inhärent illiquide Anlagen investieren und regelmäßige Liquidität anbieten; konkret nennt der Anwendungsbereich die Schwelle von mindestens 50 %[2].",
+     "Die Leitlinien zu angemessenen Rücknahmebedingungen sind auch bei wesentlichem Exposure unter 50 % relevant[2].",
+     "Erfasst sind zudem NURS FAIFs und andere NURS mit Rücknahmebeschränkungen, auch unter 50 %, sowie LTAF-Verwalter für Widerruf und Direct-to-Fund[2].",
+     "Für nicht autorisierte AIFs will sich die FCA grundsätzlich auf das Konsistenzprinzip stützen. Für autorisierte, für Privatanleger geeignete Fonds hält sie detailliertere Vorgaben für angemessen[2].",
+     "Interessant ist das Papier für alle AFMs, betroffene Anleger, Vertriebsstellen, Berater, SIPP-Betreiber, Verwahrstellen und Anbieter fondsgebundener Policen[1, 2]."
+    ]
+   },
+   {
+    "heading": "Chapter 2: The wider context",
+    "items": [
+     "CP20/15 wurde pausiert, weil Zweifel an der Vertriebsinfrastruktur bestanden und IOSCO und FSB neue Standards entwickelten. Einige Plattformen haben nachgerüstet, andere haben weiter erhebliche Probleme. Betroffene Fonds fallen in IOSCO-Kategorie 3, für die IOSCO lange Rückgabe- oder Abwicklungsfristen empfiehlt[2].",
+     "QIS bleiben ausgenommen und werden in der zweiten Konsultation zur AIFM-Reform betrachtet. Die FCA neigt zu mehr Flexibilität, weil sie sich vor allem an Profis richten; Full-scope UK AIFMs müssen aber schon heute Handelsbedingungen und Liquidität abstimmen[2].",
+     "NURS dürfen in Immobilien und illiquide Zielfonds investieren, 20 % in nicht notierten Wertpapieren halten (doppelt so viel wie UCITS) und flexibler Kredite aufnehmen[2].",
+     "In täglich handelbaren illiquiden NURS liegen die Barbestände deutlich über dem Schnitt von rund 6 % vergleichbarer Fonds mit 90-Tage-Frist, teils mehr als doppelt so hoch. Als weiteres Risiko nennt die FCA den First-Mover-Vorteil mit Notverkäufen[2].",
+     "PS26/17 vom August 2026 ändert Liquiditätsregeln für UCITS und NURS, streicht die Vermutung für notierte Anlagen und gibt Leitlinien zur Liquiditätsbewertung von Wertpapieren. CP26/28 betrifft nicht autorisierte AIFs[2].",
+     "NURS mit Rückgabefrist wären für das Innovative Finance ISA zulässig. Die Branche fordert die Zulässigkeit im Stocks & Shares ISA wie beim LTAF. Die FCA hält den Eingriff in Eigentumsrechte der Anleger für verhältnismäßig[2].",
+     "Die Übergangsfristen sind gestaffelt (6 Monate, 1 Jahr, 2 Jahre, 6 plus 6 Monate). Frage 1 fragt, ob 2 Jahre für Branche und Anleger mit FIIA im Stocks & Shares ISA reichen[2]."
+    ]
+   },
+   {
+    "heading": "Chapter 3: Anwendungsbereich und Definition inhärent illiquider Anlagen",
+    "items": [
+     "Statt einer FPIP-Kategorie ändert die FCA das FIIA-Regime. Erweiterte Liquiditätssteuerung und Verwahrstellenaufsicht gelten weiter. Betroffen sein dürften vor allem Immobilienfonds und NURS FAIFs; andere Dachfonds erreichen die Schwelle laut FCA eher nicht[2].",
+     "Die Definition wird für Wertpapiere und Anteile an QIS, LTAF, offenen unregulierten CIS und Recognised Schemes geändert. Der vollständige Wortlaut steht im Anhang mit dem Handbuchentwurf[2].",
+     "Börsengehandelte Derivate bergen nach Erwartung der FCA kein wesentliches Liquiditätsrisiko. Bei OTC-Derivaten verlangt COLL 5.2.23R(2)(b) über COLL 5.6.15R die jederzeitige Schließbarkeit zum Fair Value. Limb (4), etwa bei einzeln verhandelten Geschäften, könnte sie theoretisch erfassen[2].",
+     "Nach COLL 5.6.13R(3) darf ein Derivat den Fonds nicht von seinen Anlagezielen abbringen. Die FCA glaubt daher nicht, dass OTC-Derivate auf illiquide Basiswerte zur Umgehung des FIIA-Status taugen[2].",
+     "Zum Handel an einer Börse zugelassene Wertpapiere, die die Approved-Security-Tests in COLL 5 erfüllen, sind nicht inhärent illiquide. Weniger liquide Titel müssen Verwalter dennoch in der Liquiditätssteuerung berücksichtigen[2].",
+     "Frage 2 betrifft die Mindestbedingungen für alle NURS ab 50 %, Frage 3 die Definition, auch bei Master-Feeder-Strukturen[2]."
+    ]
+   },
+   {
+    "heading": "Chapter 3: 3-Monats-Puffer, Handelstermine und Rückgabefrist",
+    "items": [
+     "Der Puffer bleibt: Ein NURS wird aufgrund seines Ist-Portfolios erst FIIA, wenn er die Schwelle in den letzten 12 Monaten mindestens 3 Monate durchgehend überschritten hat; Hybridfonds haben so 3 Monate zur Rückführung. Bei häufigen langen Überschreitungen sollen Verwalter eine andere Struktur erwägen[2].",
+     "Anti-Dilution-Instrumente sollen die Kosten eines Vertical Slice abbilden, also eines Querschnitts des Portfolios, einschließlich der geschätzten Kosten für die am wenigsten liquiden Anlagen[2].",
+     "Zeichnungen werden nicht beschränkt. Sind sie häufiger als Rücknahmen möglich, muss der Fonds zu jedem Zeichnungstermin bewertet werden[2].",
+     "90 Tage sind nur das Minimum und reichen laut FCA nicht zum Verkauf mancher illiquider Anlagen. CP20/15 hatte 90 bis 180 Tage vorgeschlagen. Eine kürzere Frist hält die FCA ab 50 % illiquider Anlagen für nicht konsistent[2].",
+     "Die Fragen 4 und 5 betreffen Puffer und Hybrid-Immobilienfonds, Frage 6 den Monatstermin und Frage 7 die 90 Tage. Zu häufigeren Zeichnungen bittet die FCA ebenfalls um Rückmeldung[2]."
+    ]
+   },
+   {
+    "heading": "Chapter 3: Freiwillige Rücknahmebeschränkungen",
+    "items": [
+     "Unter 50 % gilt die prinzipienbasierte Konsistenzregel. Der Verwalter hat mehr Ermessen bei der Ausgestaltung, muss Liquidität aber gegebenenfalls begrenzen[2].",
+     "Liegt das Exposure nahe 50 %, braucht der Verwalter gute Gründe für die Annahme, dass der Fonds die Schwelle nicht länger als 3 Monate durchgehend im Jahr überschreitet. Er soll die Angemessenheit der Handelsbedingungen laufend belegen können[2].",
+     "Die FCA erwartet, dass breitere Beschränkungen auch mehr Anlagen in weniger liquide Titel wie Small Caps ermöglichen können. Frage 8 betrifft das Wahlrecht für Nicht-FIIA[2]."
+    ]
+   },
+   {
+    "heading": "Chapter 3: Alternative options",
+    "items": [
+     "Längere Aufschübe ohne Pflichtfrist (Beispiel der FCA: mehr als 100 Tage statt 1 Tag bei den meisten NURS) lehnt sie ab. Sie bieten weniger Gewissheit, lösen den First-Mover-Vorteil nicht und sind für Plattformen nicht sicher einfacher[2].",
+     "Eine höhere Schwelle wie 75 % lehnt die FCA ab, weil Fonds mit rund 50 % illiquiden Anlagen sonst als liquide erscheinen könnten[2].",
+     "Eine Pflicht zur Umwandlung in LTAFs verfolgt sie nicht. LTAFs erfordern einen Full-scope AIFM, haben weitere Anlagebefugnisse, etwa Private Credit, andere Streuungsregeln und sind anders als NURS ein Restricted Mass Market Investment. FIIA würden durch die Vorschläge kein RMMI. Zur Vereinfachung des Regimes bleibt die FCA für Rückmeldungen offen[2].",
+     "Ein Bestandsschutz für Altanleger, etwa über Anteilklassen, würde zu ungleicher Behandlung führen. Neue Anleger trügen Nachteile wie Cash Drag ohne schnelle Liquidität[2].",
+     "Ein Recht zum Verzicht auf die Rückgabefrist in Härtefällen ist nicht vorgesehen. Gründe sind Nachweis- und Konsistenzprobleme sowie Fairness gegenüber anderen Anlegern. Frage 9 betrifft die verworfenen Alternativen[2]."
+    ]
+   },
+   {
+    "heading": "Chapter 4: Investor disclosures and communication",
+    "items": [
+     "Die FCA hält Fonds durch eine Rückgabefrist nicht für riskanter. Anleger tragen aber während der Frist ein eigenes Wertschwankungsrisiko. Offenlegungen sollen klar und knapp sein[2].",
+     "CP20/15 sah vier Hinweise vor: kein sofortiger Zugriff, Preisermittlung erst nach Zeit, kein Widerruf angenommener Aufträge und mögliche erhebliche Preisschwankungen[2].",
+     "Im CCI-Regime erhöht der Hersteller bei illiquiden Fonds einschließlich FIIA den Risikowert um 1 (DISC 5.6.5R(1)). Bei geringer Liquidität oder fehlender regelmäßiger Bepreisung ist eine Warnung samt Folgen für Rückgabe oder Ausstieg nötig (DISC 5.8.1R(10))[2].",
+     "Die Produktzusammenfassung muss anwendbare FCA-Warnungen enthalten (DISC 5.8.1R(15)). DISC 5.8.2G nennt COBS 4.5.16R als Beispiel. Diese gilt für jede FIIA-Finanzwerbung außer dem Prospekt[2].",
+     "Neu soll Werbung für NURS mit Rücknahmebeschränkungen Auszahlung erst nach der Rückgabefrist und das Marktrisiko bis dahin in einfacher Sprache erklären[2]."
+    ]
+   },
+   {
+    "heading": "Chapters 5 bis 10: Suspensions, Deferrals, Intermediaries, Other changes, Tokenisation, Response",
+    "items": [
+     "Zu Chapter 5 (Suspensions) und Chapter 6 (Deferrals) nennt das Inhaltsverzeichnis die Themen. Zum Aufschub ist die Verschiebung auf den nächsten monatlichen Termin angekündigt[2].",
+     "Chapter 7 behandelt operative Probleme der Intermediäre. Laut Verweis in Chapter 2 macht eine strengere Rücknahmebedingung ein Produkt für Privatanleger nicht automatisch komplexer[2].",
+     "Chapter 8 (Other changes) betrifft laut Verweis unter anderem die Höchstdauer von 185 Tagen im Einklang mit den Regeln für beschränkte Rücknahmen und FAIFs[2].",
+     "Chapter 9 ist eine Diskussion zu Tokenisierung und Fonds mit inhärent illiquiden Anlagen. Chapter 10 regelt die Antwort; es folgen Fragenliste, Kosten-Nutzen-Analyse, Vereinbarkeitserklärung, Erfolgsmessung, Abkürzungen und Handbuchentwurf[2].",
+     "Stellungnahmen sind über das Online-Formular, per E-Mail oder per Post an Joshua Carlton bei der FCA möglich[1]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Welche Fonds müssen die 90-Tage-Frist einführen?",
+    "a": "Nach dem Entwurf NURS, die als FIIA gelten, also mit mindestens 50 % inhärent illiquiden Anlagen nach den FIIA-Kriterien. Das betrifft voraussichtlich vor allem Immobilienfonds und NURS FAIFs[2]."
+   },
+   {
+    "q": "Gilt für Altanleger Bestandsschutz?",
+    "a": "Nein. Die FCA will keine abweichenden Bedingungen für Altanleger, auch nicht über Anteilklassen. Anleger sollen rechtzeitig über die Änderung informiert werden[2]."
+   },
+   {
+    "q": "Darf der Verwalter in Härtefällen auf die Rückgabefrist verzichten?",
+    "a": "Nein, ein solches Recht schlägt die FCA nicht vor. Sie nennt Probleme bei Nachweis und einheitlicher Anwendung sowie Fairnessbedenken gegenüber anderen Anlegern[2]."
+   },
+   {
+    "q": "Sind QIS direkt von den Mindestbedingungen betroffen?",
+    "a": "Nein. Die Vorschläge zu Rücknahmebedingungen gelten nur für NURS. QIS will die FCA in einer weiteren AIFM-Konsultation betrachten. QIS-Anteile können aber bei NURS als illiquide Anlage zählen[2]."
+   }
+  ],
+  "impact": "mittel",
+  "open_points": [
+   "Der Quelltext ist gekürzt und endet in Rz. 4.8. Es fehlen der Rest von Chapter 4, die Details der Chapters 5 bis 10 (u. a. Aussetzungen, Aufschub, Intermediäre, LTAF-Widerruf, Tokenisierung), Kosten-Nutzen-Analyse, weitere Fragen und Handbuchentwurf.",
+   "Die ISA-Fähigkeit im Stocks & Shares ISA ist offen. Für die finalen Regeln nennt die FCA nur das erste Halbjahr 2027, daher lassen sich die Übergangsfristen noch nicht datieren.",
+   "Bei Recognised Schemes spricht Rz. 3.23 von einem Bestand von mindestens 50 %, Rz. 3.24 und 3.25 stellen auf das Anlageziel ab. Maßgeblich ist der noch zu prüfende Wortlaut im Handbuchentwurf."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "FIIA-Schwellenüberwachung mit 3-Monats-Puffer",
+     "change": "Die FIIA-Einstufung soll unabhängig von den bestehenden Rücknahmebedingungen erfolgen. Sie greift bei einem entsprechenden Anlageziel ab 50 % oder wenn die Quote in den letzten 12 Monaten mindestens 3 Monate durchgehend erreicht war.",
+     "steps": [
+      "Das Risikomanagement des AFM stellt die Überwachung auch für Fonds an, die bisher wegen seltener Rücknahmetermine ausgenommen waren, und erhält je Fonds eine aktuelle Quote.",
+      "Das Risikomanagement erfasst Beginn und Dauer jeder Schwellenüberschreitung im rollierenden 12-Monats-Fenster und eskaliert so früh, dass das Portfolio innerhalb von 3 Monaten zurückgeführt werden kann.",
+      "Für Fonds nahe 50 % dokumentiert der AFM anhand von Rückgabeszenarien, warum kein dauerhaftes Abdriften über die Schwelle zu erwarten ist.",
+      "Bei regelmäßig längeren Überschreitungen legt das Produktmanagement eine Entscheidung über eine konsistentere Fondsstruktur vor."
+     ]
+    },
+    {
+     "name": "Klassifizierung inhärent illiquider Anlagen einschließlich Zielfonds",
+     "change": "Neue Tests gelten für Wertpapiere und für Anteile an QIS, LTAF, unregulierten CIS und Recognised Schemes. Bei Wertpapieren, die nicht regelmäßig an einem geeigneten Markt gehandelt werden, verkürzt sich beim QIS-Test das Fenster für Neuemissionen von 1 Jahr auf 20 Geschäftstage.",
+     "steps": [
+      "Das Risikomanagement ordnet jede Position nach Haltestruktur zu (direkt, zweiter NURS, QIS, sonstiger Zielfonds) und wendet den jeweils vorgesehenen Wertpapiertest an.",
+      "Das Datenmanagement ergänzt Merkmale für Approved Security nach COLL 5.6.5R(1), regelmäßigen Handel und das 20-Geschäftstage-Fenster, sodass jede Einstufung nachvollziehbar ist.",
+      "Das Portfoliomanagement stuft jeden LTAF-Anteil als illiquide ein und prüft Anlageziele sowie Feeder-Strukturen der Zielfonds gegen die 50-%-Schwelle.",
+      "Das Ergebnis ist eine Liste aller NURS mit alter und neuer Quote und der Zuordnung zu einer Übergangsgruppe."
+     ]
+    },
+    {
+     "name": "Verwahrstellenaufsicht und FIIA-Zusatzfunktionen",
+     "change": "Bei erstmals erfassten FIIA sollen 1 Jahr nach Erlass die bestehenden Pflichten gelten. Das liegt 1 Jahr vor der Pflicht zur Änderung der Rücknahmebedingungen.",
+     "steps": [
+      "Die Verwahrstelle richtet für diese Fonds die Aufsicht über die Liquiditätssteuerung nach COLL 6.6.4BR bis 6.6.4DG ein und legt Prüfplan und Datenbedarf fest.",
+      "Die Verwahrstelle bildet die Informationspflicht gegenüber der FCA nach COLL 6.6.11G in ihrem Eskalationsverfahren ab.",
+      "Der AFM setzt die Zusatzfunktionen nach COLL 6.6.3CR bis 6.6.3FR um und berücksichtigt in den Aussetzungsverfahren die Leitlinie COLL 7.2.2G(1B).",
+      "Compliance beider Häuser führt den 1-Jahres-Termin als eigenen Meilenstein mit Nachweis der Einsatzbereitschaft."
+     ]
+    },
+    {
+     "name": "Werbefreigabe für NURS mit Rücknahmebeschränkungen",
+     "change": "Die Warnung zu möglichen Verzögerungen soll durch eine Erklärung der festen Rückgabefrist und des Marktrisikos ersetzt werden. Erfasst werden sollen NURS mit Rücknahmebeschränkungen insgesamt.",
+     "steps": [
+      "Compliance inventarisiert alle Werbemittel für NURS mit bestehenden oder geplanten Rücknahmebeschränkungen und erhält eine Anpassungsliste.",
+      "Marketing entwirft verständliche Texte, die Auszahlung erst nach der Frist und einen möglichen geringeren Betrag erklären; Compliance prüft beide Aussagen bei jeder Freigabe.",
+      "Der Produkthersteller prüft nach DISC, ob der Risikowert bei illiquiden Fonds um 1 erhöht ist und die Liquiditätswarnung in der Produktzusammenfassung steht.",
+      "Für erstmals erfasste FIIA plant Compliance die Umstellung anhand der finalen Regeln, da die alten COBS-Warnregeln für sie nach dem Entwurf nicht eingeführt werden sollen."
+     ]
+    },
+    {
+     "name": "Kalibrierung der Anti-Dilution-Instrumente",
+     "change": "Die FCA erwartet eine Kalibrierung auf die Kosten eines Vertical Slice. Auch geschätzte Verkaufskosten der am wenigsten liquiden Anlagen gehören hinein.",
+     "steps": [
+      "Das Risikomanagement vergleicht die Kostenannahmen mit den Kosten eines anteiligen Verkaufs aller Anlageklassen und dokumentiert Lücken.",
+      "Die Fondsbewertung ergänzt Schätzkosten für die am wenigsten liquiden Anlagen und hält die Annahmen nachvollziehbar fest.",
+      "Das Bewertungsgremium vergleicht Schätzungen später mit realisierten Kosten und passt die Kalibrierung bei Abweichungen an, um Verwässerung verbleibender Anleger zu begrenzen."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Annahme, Bepreisung und Abwicklung von Rücknahmen",
+     "change": "FIIA wechseln auf höchstens monatliche Rücknahmen mit mindestens 90 Tagen Rückgabefrist. Der Preis soll zum ersten Bewertungszeitpunkt nach Fristende bestimmt werden, und die Höchstdauer soll 185 Tage betragen.",
+     "steps": [
+      "Operations definiert je Fonds Auftragsschluss, Fristbeginn, Handelstermin und Bewertungszeitpunkt, sodass mindestens 90 Tage und höchstens 185 Tage nachweisbar eingehalten werden.",
+      "IT und Fondsadministrator erweitern die Orderführung um über Monate offene Aufträge mit Status und späterer Preisermittlung.",
+      "Bei häufigeren Zeichnungen als Rücknahmen stellt die Fondsbuchhaltung eine Bewertung zu jedem Zeichnungstermin sicher.",
+      "Operations testet den Ablauf mit Administrator und Vertriebsstellen von der Order bis zur Auszahlung und dokumentiert offene Brüche."
+     ]
+    },
+    {
+     "name": "Anbindung von Plattformen, SIPP und fondsgebundenen Policen",
+     "change": "Der Vertrieb ist weitgehend auf Tageshandel ausgelegt. Die FCA sieht die Anpassung der Infrastruktur als Voraussetzung dafür, dass Anleger weiterhin in ähnlicher Weise Zugang haben.",
+     "steps": [
+      "Vertriebssteuerung und Plattformbetreiber erfassen, welche Kanäle Monatstermine und Rückgabefristen verarbeiten können, und benennen Lücken je Fonds.",
+      "Anbieter fondsgebundener Policen und SIPP-Betreiber ermitteln, welche Produkte auf betroffene NURS verweisen und wo Verträge oder Abläufe tägliche Liquidität voraussetzen.",
+      "Der AFM vereinbart mit Administratoren und Vertriebspartnern einen Umsetzungsplan innerhalb der 2 Jahre mit Testmeilensteinen.",
+      "Anbieter von ISA-Hüllen ermitteln FIIA-Bestände im Stocks & Shares ISA und bereiten Handlungsoptionen für den Fall geänderter Zulässigkeit vor."
+     ]
+    },
+    {
+     "name": "Produktumstellung und Anlegerinformation",
+     "change": "Bestandsanleger sollen länger auf ihr Geld warten und erhalten keinen Bestandsschutz. Sie müssen rechtzeitig informiert werden, um ihre Finanzplanung anzupassen.",
+     "steps": [
+      "Das Produktmanagement entscheidet je FIIA über Terminfrequenz und Fristlänge anhand von Zielanlegern, Anlageziel, Politik, Strategie und Verkaufsdauer; längere als die Mindestfristen werden begründet.",
+      "Der Kundenservice plant eine Information zum Umstellungstermin, zum Marktrisiko während der Frist und zum fehlenden Verzichtsrecht in Härtefällen.",
+      "Die Rechtsabteilung stimmt Änderungen von Gründungsdokument und Prospekt auf die Übergangsgruppe ab und beachtet bei früher Umstellung alle Betriebsregeln."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Liquiditäts- und Rücknahmerichtlinie",
+     "change": "Die Richtlinie muss FIIA-Mindestbedingungen, freiwillige Beschränkungen unter 50 % und den ergänzenden Charakter von Aufschüben abbilden. Die Konsistenz von Strategie, Liquiditätsprofil und Rücknahmepolitik soll laufend belegbar sein.",
+     "steps": [
+      "Das Risikomanagement ergänzt Kriterien, wann auch Nicht-FIIA Beschränkungen brauchen und wie die Entscheidung dokumentiert wird.",
+      "Der AFM regelt Aufschubschwellen, etwa 10 % oder einen anderen angemessenen Anteil, deren Offenlegung im Prospekt und die anteilige Zuteilung.",
+      "Die Richtlinie hält fest, dass Aufschübe nicht zur täglichen Liquiditätssteuerung dienen und die Rückgabefrist nicht ersetzen.",
+      "Für Full-scope UK AIFMs verweist die Richtlinie auf die Konsistenzpflicht nach FUND 3.6.2R."
+     ]
+    },
+    {
+     "name": "Gründungsdokumente und Prospekte",
+     "change": "FIIA müssen ihre Handelsbedingungen innerhalb der Übergangszeit ändern. Nicht-FIIA mit Beschränkungen und NURS FAIFs sollen nach Wirksamwerden weitere 6 Monate für Anpassungen erhalten, wobei die FCA keinen wesentlichen Änderungsbedarf erwartet.",
+     "steps": [
+      "Die Rechtsabteilung führt je Fonds eine Abweichungsanalyse gegen den Handbuchentwurf im Anhang des CP durch.",
+      "Die Rechtsabteilung formuliert Handelstermine, Rückgabefrist, Bepreisung und Aufschubschwellen als Prospektentwurf.",
+      "LTAF-Verantwortliche bereiten Klauseln zum Widerruf vor, die eine dokumentierte Fairnessprüfung durch den AFM voraussetzen, und gleichen sie mit dem finalen Text ab."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Produktmanagement / Fachbereiche",
+     "detail": "Fonds und Zielfonds neu einstufen, Handelsbedingungen festlegen, Strukturentscheidungen für Hybridfonds vorbereiten und die Umstellung mit Administratoren und Vertrieb planen.",
+     "workload": "hoch"
+    },
+    {
+     "name": "IT",
+     "detail": "Orderstrecken für Monatstermine, mindestens 90 Tage offene Aufträge, spätere Preisermittlung und Aufschübe anpassen; Datenmerkmale für die Illiquiditätstests ergänzen.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Stellungnahme koordinieren, Übergangsmeilensteine überwachen, neue Risikoaussagen in der Werbefreigabe verankern und finale Regeln nachverfolgen.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Vertrieb / Markt",
+     "detail": "Plattform- und Beratungskanäle auf Umsetzbarkeit prüfen, Werbematerial umstellen und Anleger rechtzeitig über längere Wartezeiten und Marktrisiko informieren.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Rechtsabteilung",
+     "detail": "Gründungsdokumente, Prospekte, Vertriebs- und Policenbedingungen anpassen und die ISA-Folgen sowie den Handbuchentwurf bewerten.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Vorstand / Aufsichtsrat",
+     "detail": "Über die Zukunft betroffener Fonds, Investitionen in die Infrastruktur und Positionen zur Konsultation, auch zur ISA-Frage, entscheiden.",
+     "workload": "mittel"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, fca.org.uk",
+    "url": "https://www.fca.org.uk/publications/consultation-papers/cp26-35-fair-redemption-terms-authorised-funds-investing-illiquid-assets"
+   },
+   {
+    "label": "cp26-35",
+    "url": "https://www.fca.org.uk/publication/consultation/cp26-35.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-01",
+   "model": "sonnet",
+   "source": "HTML, 2 Quelle(n), 269977 Zeichen, gekürzt auf 73675",
+   "dropped": 0,
+   "tokens": 51458
+  }
+ },
+ "ukemir-2026-11-02-ps26-21-neues-ausnahmeverfahren-fuer-gruppeninterne-derivate-ab-2027": {
+  "h1": "UK EMIR: neues Verfahren für gruppeninterne Derivate ab 2027 (PS26/21)",
+  "seo_title": "PS26/21: UK EMIR Intragroup-Ausnahmen ab 2027",
+  "meta_description": "PS26/21: Ab 01.01.2027 gilt das neue UK-EMIR-Verfahren für gruppeninterne Derivate. Alte Ausnahmen gelten fort. Neu anzeigen möglichst vor 05.12.2026.",
+  "lead": "Die FCA hat mit PS26/21 die finalen technischen Standards für Ausnahmen gruppeninterner Derivate von Clearing- und Margin-Pflicht nach UK EMIR vorgelegt. Das neue Regime gilt ab 01.01.2027 für Gegenparteien unter UK EMIR. Wer vorher eine neue Ausnahme braucht, soll sie nach Empfehlung der FCA vor dem 05.12.2026 anzeigen.",
+  "aka": [
+   "PS26/21",
+   "UK EMIR Intragroup Regime",
+   "UK EMIR Intragroup Exemption",
+   "FCA 2026/66",
+   "TIGER Nachfolgeregelung"
+  ],
+  "summary": "Das dauerhafte Intragroup-Regime gilt ab 01.01.2027. Alle unmittelbar davor anwendbaren Clearing- und Margin-Ausnahmen, auch befristete aus TIGER, gelten ohne weiteres Zutun fort, solange die maßgeblichen Bedingungen erfüllt sind[1, 3].\n\nFür neue Ausnahmen noch im Jahr 2026 empfiehlt die FCA dringend, vor dem 05.12.2026 im bisherigen Verfahren anzuzeigen. Wer zwischen dem 05.12.2026 und dem 31.12.2026 anzeigen will, soll sich möglichst bald an EMIR@fca.org.uk wenden[1, 3].\n\nAb 01.01.2027 müssen Paare aus zwei UK-Gegenparteien nicht mehr anzeigen, sondern die Bedingungen vor der Nutzung selbst bewerten. Paare aus UK- und ausländischer Gegenpartei sowie Nicht-UK-Paare zeigen im neuen Verfahren über Connect an[1, 3].\n\nDie 30-Tage-Frist beginnt am Tag nach Eingang einer vollständigen Anzeige. Fordert die FCA fristgerecht Informationen nach, pausiert die Frist laut PS bis zu deren Eingang. Ohne Widerspruch darf die Gegenpartei die Ausnahme nach Fristablauf nutzen[3].\n\nBei Margin-Ausnahmen entfallen Transaktionsdetails, Risikomanagement-Dokumente, historische Transaktionsdaten und Vertragskopien als Standardunterlagen. Die FCA kann sie aber anfordern. Für neue Transaktionsarten mit einer bereits freigestellten Gruppengegenpartei ist keine erneute Anzeige mehr nötig[2, 3].\n\nDie FCA bündelt die Margin-Vorgaben in BTS 2016/2251, regelt die Clearing-Anzeige im neuen Art. 20A BTS 149/2013 und widerruft mehrere EMIR Q&As. Das Instrument FCA 2026/66 tritt am 01.01.2027 in Kraft[3].",
+  "overview": [
+   "PS26/21 setzt die Reform des britischen Finanzministeriums (Treasury) technisch um. Grundlage sind die am 21.10.2026 veröffentlichten Over-the-Counter Derivatives (Intragroup Transactions) Regulations 2026. Sie schaffen ein dauerhaftes, vereinfachtes Regime anstelle der Übergangslösung TIGER, die am 31.12.2026 ausläuft[1, 3]. Das PS enthält die finalen Binding Technical Standards (BTS), bestätigt den Widerruf einzelner EMIR Q&As und beschreibt das neue Anzeigeverfahren. Die FCA empfiehlt, es zusammen mit der finalen Verordnung zu lesen[1, 3].",
+   "Vorausgegangen war die Konsultation CP25/30 vom 05.11.2025 bis 16.01.2026[1]. Die Rückmeldungen waren überwiegend positiv. Die FCA setzt ihre Vorschläge wie konsultiert um und ergänzt Folgeänderungen zur finalen Verordnung, vor allem Art. 20A BTS 149/2013 und Regeln für Nicht-UK-Paare. Diese Ergänzungen hält sie nicht für wesentlich im Sinne von Section 138I(5) FSMA[3]."
+  ],
+  "facts": [
+   {
+    "label": "Dokument",
+    "value": "PS26/21 mit Instrument FCA 2026/66"
+   },
+   {
+    "label": "Geltungsbeginn",
+    "value": "01.01.2027"
+   },
+   {
+    "label": "Empfohlener Anzeigetermin (altes Verfahren)",
+    "value": "vor dem 05.12.2026"
+   },
+   {
+    "label": "Anzeigefrist neu",
+    "value": "30 Kalendertage ab dem Tag nach vollständiger Anzeige"
+   },
+   {
+    "label": "Geänderte BTS",
+    "value": "BTS 2016/2251 und BTS 149/2013"
+   },
+   {
+    "label": "Ende TIGER",
+    "value": "31.12.2026; bestehende Ausnahmen gelten bedingt fort"
+   }
+  ],
+  "audience": [
+   {
+    "name": "UK-UK-Paare",
+    "note": "Selbstbewertung statt Anzeige",
+    "status": "betroffen",
+    "detail": "Für Clearing- und Margin-Ausnahmen ist ab 01.01.2027 keine Anzeige nötig. Die Bedingungen müssen vor der Nutzung selbst bewertet werden."
+   },
+   {
+    "name": "UK-Ausland-Paare",
+    "note": "Neue Anzeige über Connect",
+    "status": "betroffen",
+    "detail": "Neue Ausnahmen laufen ab 01.01.2027 über das vereinfachte Anzeigeverfahren. Eine Äquivalenz des Drittstaats ist für dauerhafte Ausnahmen nicht mehr nötig."
+   },
+   {
+    "name": "Nicht-UK-Paare",
+    "note": "Neu: Zugang zu Intragroup-Ausnahmen",
+    "status": "betroffen",
+    "detail": "Paare, die den UK-EMIR-Clearing- und Margin-Pflichten unterliegen, können ab 01.01.2027 Ausnahmen im selben Verfahren wie UK-Ausland-Paare erhalten."
+   },
+   {
+    "name": "TIGER-Nutzer",
+    "note": "Befristete Ausnahmen gelten bedingt fort",
+    "status": "betroffen",
+    "detail": "Am Stichtag anwendbare TIGER-Ausnahmen wirken weiter, solange die Bedingungen erfüllt sind. Eine neue Anzeige ist dafür nicht nötig."
+   }
+  ],
+  "changes": [
+   {
+    "ref": "PS26/21 Ziff. 1.11, 5.2",
+    "title": "Bestandsausnahmen gelten fort",
+    "text": "Alle Margin- und Clearing-Ausnahmen, die unmittelbar vor dem 01.01.2027 anwendbar waren, wirken weiter, sofern die maßgeblichen Bedingungen erfüllt sind. Das gilt auch für befristete TIGER-Ausnahmen. Gegenparteien müssen dafür nichts tun[1, 3]. Institute sollten dennoch je Ausnahme dokumentieren, dass sie am Stichtag anwendbar ist, und die Bedingungen weiter überwachen[3]."
+   },
+   {
+    "ref": "PS26/21 Ziff. 1.12, 1.13, 5.9, 5.10",
+    "title": "Übergang für neue Anzeigen im Dezember 2026",
+    "text": "Die FCA empfiehlt dringend, neue Ausnahmen, die noch vor dem 01.01.2027 gelten sollen, vor dem 05.12.2026 im bisherigen Verfahren anzuzeigen. So kann sie diese vor Ablauf des alten Regimes bearbeiten[1, 3]. Sie plant, alle vor dem 05.12.2026 eingegangenen Anzeigen bis zum 31.12.2026 zu beantworten. Genehmigte Ausnahmen bleiben ab 01.01.2027 bei erfüllten Bedingungen gültig[3]. Bei geplanten Anzeigen vom 05.12.2026 bis 31.12.2026 soll die Gegenpartei möglichst bald EMIR@fca.org.uk kontaktieren. Alle ab dem 01.01.2027 eingehenden Anzeigen müssen das neue Verfahren nutzen[1, 3]."
+   },
+   {
+    "ref": "PS26/21 Ziff. 5.5, 5.8, 5.12, 5.13",
+    "title": "Anzeigepflicht hängt vom Gegenparteien-Paar ab",
+    "text": "Ab 01.01.2027 zeigen zwei im UK ansässige Gegenparteien weder Clearing- noch Margin-Ausnahmen an. Sie müssen vor der Nutzung selbst bewerten, dass die Bedingungen erfüllt sind[3]. Neu ist das vor allem für die Clearing-Ausnahme, denn für UK-UK-Margin-Ausnahmen galt die Selbstbewertung schon bisher[2, 3]. UK-Ausland-Paare und Nicht-UK-Paare nutzen das neue Anzeigeverfahren[3]. Befristete Ausnahmen wegen eines nicht äquivalenten Drittstaats vergibt die FCA nicht mehr[3]. Institute müssen jedes Paar einem dieser Wege zuordnen[3]."
+   },
+   {
+    "ref": "PS26/21 Ch. 3, Ziff. 5.5",
+    "title": "30-Tage-Frist, Nachforderungen und Widerspruch",
+    "text": "Die Frist beginnt am Tag nach Eingang einer vollständigen Anzeige. Ist die Anzeige unvollständig oder braucht die FCA mehr Informationen, fordert sie diese binnen 30 Kalendertagen ab dem Tag nach Eingang an. Die Frist pausiert vom Datum der Anforderung bis zum Eingang[3]. Die Ausnahme ist nach Fristablauf ohne Widerspruch nutzbar, früher bei bestätigtem Nicht-Widerspruch. Die FCA will weiterhin Bestätigungs-E-Mails senden[3]. Abweichung: CP25/30 sah vor, dass die 30 Tage erst mit Eingang der Nachlieferung beginnen[2]. Für die Friststeuerung sollte der Wortlaut der finalen Verordnung und der BTS abgeglichen werden[3]."
+   },
+   {
+    "ref": "Art. 32 Abs. 1 und 2 BTS 2016/2251",
+    "title": "Schlankere Margin-Anzeige",
+    "text": "Die Anzeige nach Art. 11 Abs. 5A oder 5B UK EMIR muss schriftlich erfolgen. Vollständig ist sie mit Namen und Kennungen der Gegenparteien (nach Art. 4 der Reporting-Standards 2023), Angaben zur gesellschaftsrechtlichen Beziehung, zu den unterstützenden Vertragsbeziehungen und den angeforderten Zusatzinformationen[3]. Die FCA muss Zusatzinformationen schriftlich binnen 30 Kalendertagen ab dem Tag nach Erhalt der Basisangaben anfordern. Möglich sind u. a. Risikomanagement-Verfahren, historische Transaktionsdaten, Vertragskopien, Rechtsgutachten und Transaktionsdetails[3]. Laut PS ist weiterhin zu bestätigen, dass nichts die unverzügliche Übertragung von Eigenmitteln oder die Rückzahlung von Verbindlichkeiten verhindert[3]."
+   },
+   {
+    "ref": "PS26/21 Ziff. 3.2, 3.3; CP25/30 3.13",
+    "title": "Keine Neuanzeige für neue Transaktionsarten",
+    "text": "Bisher galt eine Margin-Ausnahme nur für die im Antrag genannten Produkte. Neue Transaktionsarten erforderten einen neuen Antrag[2]. Weil Transaktionsdetails keine Pflichtangabe mehr sind, muss eine Gegenpartei nicht erneut anzeigen, wenn sie mit einer bereits freigestellten Gruppengegenpartei neue Transaktionsarten abschließt[2, 3]. Die FCA kann Transaktionsdetails weiterhin anfordern[3]. Institute sollten Produktfreigaben, die an die alte Produktliste gekoppelt sind, anpassen und bei Altausnahmen mit Beschränkungen die Reichweite vorab klären[2, 3]."
+   },
+   {
+    "ref": "Art. 32 Abs. 5, 10, 11 BTS 2016/2251",
+    "title": "Widerspruch und Änderungsmeldung",
+    "text": "Widerspricht die FCA, teilt sie schriftlich mindestens die nicht erfüllten Bedingungen und eine Zusammenfassung der Gründe mit[3]. Wer nach Art. 11 Abs. 5A oder 5B angezeigt hat oder eine Ausnahme nutzt, muss jede Änderung, die die Erfüllung der Bedingungen berühren kann, unverzüglich melden. Nach solchen Änderungen kann die FCA eingreifen[3]. Nach negativer Entscheidung oder Widerspruch ist die Nutzung ausgeschlossen. Erneut anzeigen darf man nur bei wesentlicher Änderung der zugrunde liegenden Umstände[3]. Die FCA definiert „wesentlich“ nicht. Jede Gegenpartei bewertet dies im Kontext ihres Geschäfts[3]."
+   },
+   {
+    "ref": "Art. 20A BTS 149/2013",
+    "title": "Eigene Vorschrift für die Clearing-Anzeige",
+    "text": "Ein neues Kapitel IX enthält Art. 20A für Anzeigen nach Art. 4 Abs. 2 UK EMIR. Die Anzeige muss schriftlich sein. Vollständig ist sie mit Namen und Kennungen der Gegenparteien, Angaben zur gesellschaftsrechtlichen Beziehung und den von der FCA angeforderten Zusatzinformationen. Für deren schriftliche Anforderung gilt ein Fenster von 30 Kalendertagen[3]. Laut FCA entsteht keine neue Last, weil sie diese Informationen schon erhält[3]. Anders als Art. 32 nennt der wiedergegebene Katalog keine unterstützenden Vertragsbeziehungen. Institute sollten daher getrennte Checklisten für Clearing und Margin führen[3]."
+   },
+   {
+    "ref": "Art. 18, 20, 32 bis 34 BTS",
+    "title": "Konsolidierung, Streichungen und Verweise",
+    "text": "Art. 18 BTS 149/2013 (Inhalt der Margin-Anzeige) entfällt. Teile davon stehen nun in Art. 32 BTS 2016/2251[3]. Art. 20 BTS 149/2013 zur Veröffentlichung von Margin-Ausnahmen wird gestrichen, passend zum Wegfall der Offenlegungspflicht in UK EMIR[3]. Der Entwurf strich in Art. 32 die Abs. 4, 7 und 8, darunter die Mitteilungsfristen von 3 Monaten. Die FCA setzt den Vorschlag um[2, 3]. Art. 33 und 34 verweisen nun auf Art. 11 Abs. 5, 5A und 5B UK EMIR[3]. Interne Normverweise sind anzupassen[3]."
+   },
+   {
+    "ref": "Instrument FCA 2026/66, Abschnitt F",
+    "title": "Widerruf von EMIR Q&As",
+    "text": "Widerrufen werden OTC Question 6 Buchst. a, b, c, f und g sowie OTC Answer 5 Buchst. a, b, c, f und g[3]. Nach CP25/30 gelten die Buchst. d, e und h beider Fundstellen weiter[2]. Die FCA gibt keine konsolidierte Neufassung heraus. Sie vermerkt die Widerrufe auf der Handbook-Website. Die Q&As sind zusammen mit dem PS zu lesen[3]. Interne Auslegungen, die auf widerrufene Teile gestützt sind, brauchen eine neue Grundlage[3]."
+   },
+   {
+    "ref": "PS26/21 Ziff. 3.6, 5.11 bis 5.16",
+    "title": "Neues Connect-Formular",
+    "text": "Das bisher für Clearing-Anzeigen genutzte Formular wird angepasst und deckt Clearing und Margin ab. Es ist ab 05.12.2026 einsehbar, aber erst ab 01.01.2027 nutzbar[3]. Eine Anzeige kann mehrere Gegenparteien-Paare umfassen. Bisher war je Paar eine eigene Anzeige nötig[3]. Abgefragt werden Angaben zu Antragsteller, anzeigender Gegenpartei und Gruppengegenpartei, darunter Kennungen (LEI, BIC oder Client Code) und Land, sowie u. a. die Einbindung in ein zentrales Risikomanagement[3]. Eine ausreichend ranghohe Person, etwa Executive Director, Company Secretary oder Head of Compliance, muss unterzeichnen und einreichen[3]."
+   }
+  ],
+  "todos": [
+   "Bis vor dem 05.12.2026 alle noch 2026 benötigten neuen Clearing- und Margin-Ausnahmen ermitteln und im bisherigen Verfahren anzeigen; bei späterem Bedarf EMIR@fca.org.uk kontaktieren.",
+   "Ein Inventar aller am 31.12.2026 anwendbaren Ausnahmen einschließlich TIGER mit Bedingungen, Reichweite und Nachweisen erstellen.",
+   "Bis 01.01.2027 die Entscheidungslogik je Gegenparteien-Paar umstellen: Selbstbewertung bei UK-UK, Connect-Anzeige bei UK-Ausland und Nicht-UK.",
+   "Anzeigevorlagen, Fristenkontrolle, Änderungsmeldung und Zeichnungsberechtigung an Art. 32 BTS 2016/2251 und Art. 20A BTS 149/2013 anpassen.",
+   "Interne Verweise auf Art. 18 und 20 BTS 149/2013 sowie auf die widerrufenen EMIR Q&As entfernen oder ersetzen."
+  ],
+  "timeline": [
+   {
+    "date": "16.01.2026",
+    "label": "Ende der Konsultation",
+    "kind": "schritt"
+   },
+   {
+    "date": "21.10.2026",
+    "label": "Finale Treasury-Verordnung",
+    "kind": "schritt"
+   },
+   {
+    "date": "02.11.2026",
+    "label": "PS26/21 veröffentlicht",
+    "kind": "kern"
+   },
+   {
+    "date": "05.12.2026",
+    "label": "Vorher anzeigen (Empfehlung)",
+    "kind": "frist"
+   },
+   {
+    "date": "31.12.2026",
+    "label": "TIGER läuft aus",
+    "kind": "frist"
+   },
+   {
+    "date": "01.01.2027",
+    "label": "Neues Regime gilt",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Chapter 1: Summary",
+    "items": [
+     "UK EMIR verlangt für bestimmte OTC-Derivate das Clearing über eine CCP und für nicht clearingpflichtige OTC-Derivate bilaterale Margins; gruppeninterne Geschäfte können unter Bedingungen ausgenommen sein[3].",
+     "Die FCA will Aufwand senken, schneller nutzbare Ausnahmen ermöglichen und risikobasiert beaufsichtigen. Sie verweist auf die Integrität des Finanzsystems und die Wettbewerbsfähigkeit des UK[3].",
+     "Das PS richtet sich an Gegenparteien unter UK EMIR, Branchenverbände, Kanzleien und Berater[1, 3].",
+     "Eigene Erfolgskennzahlen erhebt die FCA nicht. Über die Marktbeobachtung will sie Feedback zu Zeitaufwand, Nutzungsgeschwindigkeit, Anzeigenqualität, eigener Prüfdauer und Verständlichkeit sammeln[3].",
+     "Die FCA sieht keine wesentlichen Auswirkungen auf geschützte Gruppen nach dem Equality Act 2010 und keine Relevanz für die Klima- und Umweltziele[3]."
+    ]
+   },
+   {
+    "heading": "Chapter 2: The wider context of this policy statement",
+    "items": [
+     "Die Bedingungen und Verfahren stehen in Art. 3, 4 und 11 UK EMIR, in BTS 2016/2251 und BTS 149/2013 sowie in den EMIR Q&As[3]. Die Ausnahme von der Meldepflicht nach Art. 9 UK EMIR war nicht Teil der Konsultation[2].",
+     "TIGER erfasst befristet Ausnahmen mit Gruppeneinheiten in Staaten ohne Äquivalenzentscheidung. Die Branche hatte die Unsicherheit über die Zeit nach TIGER und das aufwendige Verfahren kritisiert[3].",
+     "Die finale Verordnung macht TIGER-Ausnahmen dauerhaft, streicht das Äquivalenzerfordernis, ersetzt bei ausländischen Gegenparteien das Antrags- durch ein Anzeigeverfahren und verkürzt die Margin-Frist von 3 Monaten auf 30 Kalendertage[3].",
+     "Sie streicht die Anzeige für UK-UK-Clearing-Ausnahmen, vereinfacht die Unterscheidung zwischen finanziellen und nichtfinanziellen Gegenparteien und präzisiert die Einbeziehung in dieselbe Konsolidierung[3].",
+     "Gegenüber dem Entwurf öffnet sie die Ausnahmen für Nicht-UK-Paare und streicht bei Margin-Ausnahmen die gesonderte Bedingung zu soliden, der Komplexität angemessenen Risikomanagement-Verfahren, um Doppelungen mit Art. 3 UK EMIR zu vermeiden[3].",
+     "Rechtliche oder praktische Übertragungshindernisse zählen bei der Margin-Bedingung nur noch, wenn sie wesentlich sind. Die vollständige Anzeige wird in UK EMIR durch Verweis auf die BTS definiert[3]."
+    ]
+   },
+   {
+    "heading": "Chapter 3: Streamlining the Intragroup Regime",
+    "items": [
+     "Vorschlag 1 gleicht die Unterlagen für Margin-Ausnahmen an die Clearing-Ausnahmen an. Zwei Antworten waren weitgehend positiv, die FCA setzt ihn um[3].",
+     "Hintergrund waren Branchenkritik und viele unvollständige Margin-Anträge mit zeitraubenden Rückfragen. Die FCA nimmt geringere Einsicht in einzelne Transaktionen in Kauf, weil Gruppenbeziehung und Risikomanagement-Beschreibung den Kern ihrer Prüfung bilden[2].",
+     "Ein Respondent erbat Klarheit zu Verfahren, 30-Tage-Frist, Nachforderungen, wesentlicher Änderung, aufzubewahrenden Informationen und Sammelanzeigen[3].",
+     "Die FCA erläutert Fristbeginn, Pausierung, Nutzung nach Fristablauf und erneute Anzeige nach Widerspruch. Angeforderte Unterlagen sollen in angemessener Zeit eingereicht werden[3].",
+     "Ab 01.01.2027 kann eine Anzeige in Connect mehrere Paare abdecken[3]."
+    ]
+   },
+   {
+    "heading": "Chapter 4: Simplifying our Binding Technical Standards and consequential amendments",
+    "items": [
+     "Zwei Antworten unterstützten die Konsolidierung. Ein Respondent sah in der Zersplitterung eine Ursache uneinheitlicher Anwendung und bat um Angaben zu verschobenen Vorschriften und um zeitgleiche Veröffentlichung mit der Verordnung[3].",
+     "Margin-Vorgaben stehen künftig in BTS 2016/2251, Clearing-Vorgaben in BTS 149/2013 mit dem neuen Art. 20A. Art. 18 wird teils nach Art. 32 verlagert, Art. 20 gestrichen[3].",
+     "Auch zu den Folgeänderungen gingen zwei zustimmende Antworten ein. Zusätzlich zur Konsultation nimmt die FCA Regeln für Nicht-UK-Paare auf[3].",
+     "Die FCA lehnt eine Leitlinie ab, nach der für Clearing dieselben Angaben wie für Margin nötig wären. Die Anforderungen sind ähnlich, bei Margin bleibt wegen des breiteren Risikos die Bestätigung zu Übertragungshindernissen[3].",
+     "Die benannten Q&As werden widerrufen. Im Zuge der Ablösung von UK EMIR Title II will die FCA die verbleibenden Leitlinien überprüfen[3]."
+    ]
+   },
+   {
+    "heading": "Chapter 5: Operational changes to the intragroup exemption process",
+    "items": [
+     "Bestandsausnahmen bleiben unter den maßgeblichen Bedingungen ohne Zutun gültig[3].",
+     "UK-UK-Paare bewerten sich selbst; UK-Ausland- und Nicht-UK-Paare zeigen über das angepasste Connect-Formular an[3].",
+     "Ab 05.12.2026 aktualisiert die FCA Connect und ihre Webseiten, veröffentlicht Formular und Anleitung und schaltet die Nutzung zum 01.01.2027 frei[1, 3].",
+     "Das Formular erfasst Antragsteller, beide Gegenparteien und Angaben zur Ausnahme. Die Erklärung muss eine ausreichend ranghohe Person unterzeichnen und einreichen[3].",
+     "Fragen und Fälle im Übergangszeitraum gehen an EMIR@fca.org.uk[3]."
+    ]
+   },
+   {
+    "heading": "Annex 1 bis 3: Kosten-Nutzen-Analyse, Respondenten, Abkürzungen",
+    "items": [
+     "Die FCA erwartet höchstens minimale Mehrkosten und erstellt wie in der Konsultation keine Kosten-Nutzen-Analyse[3].",
+     "Als Respondenten mit Zustimmung zur Namensnennung führt sie Energy Traders Europe sowie ISDA und UK Finance auf[3].",
+     "Annex 3 erläutert Abkürzungen wie BTS, SI und TIGER[3]."
+    ]
+   },
+   {
+    "heading": "Appendix 1: Made rules (Instrument FCA 2026/66)",
+    "items": [
+     "Das Instrument stützt sich u. a. auf Art. 4 Abs. 7 und Art. 11 Abs. 14, 16 und 17 UK EMIR sowie auf FSMA. Bank of England und PRA wurden, soweit angemessen, konsultiert; die Treasury-Zustimmung liegt vor[3].",
+     "Annex A ändert Art. 32 bis 34 BTS 2016/2251 zu Verfahren, Widerspruch, Änderungsmeldung und Übertragungshindernissen[3].",
+     "Annex B streicht Artikel in BTS 149/2013 und fügt vor Art. 21 das Kapitel IX mit Art. 20A ein[3].",
+     "Das Board hat das Instrument am 30.10.2026 beschlossen. Es tritt am 01.01.2027 in Kraft[3]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Müssen wir bestehende TIGER-Ausnahmen neu anzeigen?",
+    "a": "Nein. Unmittelbar vor dem 01.01.2027 anwendbare Ausnahmen gelten fort, auch solche aus TIGER, solange die maßgeblichen Bedingungen erfüllt sind[1, 3]."
+   },
+   {
+    "q": "Ist der 05.12.2026 eine harte Ausschlussfrist?",
+    "a": "Die FCA formuliert eine dringende Empfehlung, vor diesem Tag anzuzeigen. Wer zwischen dem 05.12. und 31.12.2026 anzeigen will, soll sie möglichst bald kontaktieren[1, 3]."
+   },
+   {
+    "q": "Wann dürfen wir eine neu angezeigte Ausnahme ab 2027 nutzen?",
+    "a": "Bei anzeigepflichtigen Paaren nach Ablauf der 30-Tage-Frist ohne Widerspruch oder früher bei bestätigtem Nicht-Widerspruch. Nachforderungen pausieren die Frist. UK-UK-Paare bewerten sich vor Nutzung selbst[3]."
+   },
+   {
+    "q": "Müssen wir Verträge und Risikomanagement-Verfahren noch mitschicken?",
+    "a": "Bei Margin-Anzeigen nicht mehr standardmäßig als Kopie. Angaben zu den Vertragsbeziehungen bleiben Pflicht. Die FCA kann Kopien, Verfahren, Historie, Transaktionsdetails oder ein Rechtsgutachten anfordern[3]."
+   }
+  ],
+  "impact": "mittel",
+  "open_points": [
+   "Der Textauszug verliert Streichungen, „[deleted]“-Vermerke und Teile von Ch. 5 (u. a. Ziff. 5.3, 5.5 bis 5.7, 5.16). Die QUELLE bricht zudem in Art. 20A BTS 149/2013 ab. Art. 32 Abs. 4, 7, 8 und 10, der Ort der Bestätigung zu Übertragungshindernissen und der Rest von Art. 20A sind am Original zu prüfen.",
+   "CP25/30 sah einen Fristbeginn erst mit Eingang nachgeforderter Informationen vor, PS26/21 beschreibt eine Pausierung. Offen ist auch, ob Altausnahmen mit Produkt- oder sonstigen Beschränkungen auf neue Transaktionsarten wirken. Der Verordnungstext liegt nicht vor.",
+   "Die Webseite nennt als PS-Datum den 02.11.2026, zugleich „First published“ 03.11.2026; auch der PS-Zeitplan nennt den 03.11.2026. Die SEITE schreibt „bis 05.12.2026“, die Quellen sagen „vor dem 05.12.2026“."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Bestandsinventar der Intragroup-Ausnahmen zum Jahreswechsel",
+     "change": "Nur Ausnahmen, die unmittelbar vor dem 01.01.2027 anwendbar sind, wirken sicher über die Übergangsregel fort, und zwar unter dem Vorbehalt erfüllter Bedingungen[1, 3].",
+     "steps": [
+      "Compliance erfasst je Gegenparteien-Paar Art der Ausnahme (Clearing oder Margin), Grundlage einschließlich TIGER und den Nachweis der Anwendbarkeit; Ergebnis ist ein abgestimmtes Inventar zum 31.12.2026[1, 3].",
+      "Die Rechtsabteilung hält je Eintrag Reichweite, Beschränkungen und fortlaufend zu erfüllende Bedingungen fest und markiert Fälle, deren Erstreckung auf neue Transaktionsarten unklar ist[2, 3].",
+      "Compliance gleicht laufende Anzeigen gegen die FCA-Rückmeldungen ab; für vor dem 05.12.2026 eingegangene Anzeigen plant die FCA eine Antwort bis 31.12.2026[3]."
+     ]
+    },
+    {
+     "name": "Fristen- und Nutzungssperre für neue Anzeigen",
+     "change": "Eine anzeigepflichtige Ausnahme ist erst nach Ablauf der 30-Tage-Frist ohne Widerspruch oder nach früherer Bestätigung nutzbar. Die Frist startet nur bei Vollständigkeit und pausiert bei Nachforderungen[3].",
+     "steps": [
+      "Der Fachbereich sperrt die Anwendung der Ausnahme im Freigabeprozess, bis Compliance Fristablauf ohne Widerspruch oder die FCA-Bestätigung dokumentiert hat[3].",
+      "Compliance führt je Anzeige Eingang, Vollständigkeit, Datum der Nachforderung, Datum der Lieferung und die daraus berechnete Restfrist[3].",
+      "Die Rechtsabteilung gleicht die Fristberechnung mit dem Wortlaut der finalen Verordnung ab, weil CP25/30 und PS26/21 die Wirkung von Nachforderungen unterschiedlich beschreiben, und legt das Ergebnis schriftlich fest[2, 3]."
+     ]
+    },
+    {
+     "name": "Laufende Überwachung und unverzügliche Änderungsmeldung",
+     "change": "Nach Art. 32 Abs. 10 BTS 2016/2251 sind Änderungen, die die Bedingungen berühren können, unverzüglich zu melden. Das erfasst auch Gegenparteien, die eine Ausnahme nutzen[3].",
+     "steps": [
+      "Compliance definiert Auslöser wie Änderungen der Gruppenbeziehung, der stützenden Verträge oder Hindernisse für Mittelübertragung und Rückzahlung und weist jedem eine meldende Stelle zu[3].",
+      "Die Rechtsabteilung bewertet rechtliche und praktische Hindernisse anhand der Kriterien in Art. 33 und 34 BTS 2016/2251 und dokumentiert das Ergebnis je Paar[3].",
+      "Nach einem Widerspruch sperrt Compliance die Nutzung und lässt eine neue Anzeige erst zu, wenn eine wesentliche Änderung der maßgeblichen Umstände begründet dokumentiert ist[3]."
+     ]
+    },
+    {
+     "name": "Abrufbereite Unterlagen für Margin-Ausnahmen",
+     "change": "Mehrere Dokumente sind nicht mehr Pflichtanlage, bleiben aber auf Anforderung vorzulegen[3].",
+     "steps": [
+      "Das Risikomanagement hält die dokumentierten Verfahren und historischen Transaktionsdaten je Paar aktuell, sodass sie in angemessener Zeit geliefert werden können[3].",
+      "Die Rechtsabteilung führt Vertragskopien in einer Ablage und legt fest, wer bei Anforderung ein Rechtsgutachten beschafft[3].",
+      "Der Handelsbereich stellt sicher, dass Details zu betroffenen Transaktionen und neuen Transaktionsarten auswertbar sind[3]."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Übergang neuer Anzeigen im Dezember 2026",
+     "change": "Das alte Verfahren endet mit dem Jahreswechsel; die FCA empfiehlt Anzeigen vor dem 05.12.2026 und will bei späteren Vorhaben individuell abstimmen[1, 3].",
+     "steps": [
+      "Treasury und Fachbereiche melden Compliance sofort alle noch 2026 benötigten neuen Ausnahmen mit Gegenparteien und gewünschtem Nutzungsbeginn[1, 3].",
+      "Compliance reicht dringende Fälle vor dem 05.12.2026 im bisherigen Verfahren laut FCA-Website ein und sichert den Eingangsnachweis[3].",
+      "Für Vorhaben zwischen dem 05.12.2026 und 31.12.2026 schreibt Compliance möglichst früh an EMIR@fca.org.uk und dokumentiert den abgestimmten Weg[1, 3].",
+      "Fälle ohne Zeitdruck plant Compliance für das neue Verfahren ab 01.01.2027 ein und berücksichtigt die 30-Tage-Frist beim Handelsstart[3]."
+     ]
+    },
+    {
+     "name": "Neuer Anzeigeprozess je Gegenparteien-Paar",
+     "change": "Ab 01.01.2027 entscheidet die Ansässigkeit des Paares, ob Selbstbewertung oder Anzeige gilt. Connect erlaubt Sammelanzeigen für mehrere Paare[3].",
+     "steps": [
+      "Compliance baut eine Entscheidungsregel für UK-UK, UK-Ausland und Nicht-UK-Paare in den Onboarding-Prozess ein[3].",
+      "Für UK-UK-Paare erstellt der Fachbereich vor Nutzung eine dokumentierte Selbstbewertung, die Compliance freigibt[3].",
+      "Für anzeigepflichtige Paare werden ab 05.12.2026 die Felder des einsehbaren Connect-Formulars in eine interne Datenvorlage übernommen, einschließlich LEI, BIC oder Client Code und Land[3].",
+      "Die Organisation benennt eine ausreichend ranghohe Person, etwa den Head of Compliance, die Anzeigen unterzeichnet und einreicht, und prüft vorab deren Connect-Zugang[3].",
+      "Compliance entscheidet, welche Paare in einer Sammelanzeige gebündelt werden, und prüft die Vollständigkeit der Angaben für jedes Paar[3]."
+     ]
+    },
+    {
+     "name": "Einführung neuer Derivatearten in freigestellten Beziehungen",
+     "change": "Für neue Transaktionsarten mit einer bereits freigestellten Gruppengegenpartei ist keine erneute Margin-Anzeige mehr nötig[2, 3].",
+     "steps": [
+      "Das Produktmanagement ersetzt im Neuproduktprozess den Schritt zur erneuten FCA-Anzeige durch eine Prüfung, ob für das Paar eine passende Ausnahme besteht[2, 3].",
+      "Compliance bewertet dabei, ob das neue Geschäft die Erfüllung der Bedingungen berühren kann und deshalb eine Änderungsmeldung auslöst[3]."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "EMIR-Richtlinie für gruppeninterne Ausnahmen",
+     "change": "Anzeigeweg, Pflichtangaben, Fristen, Offenlegung und Normverweise ändern sich zum 01.01.2027[3].",
+     "steps": [
+      "Compliance verweist für Margin-Anzeigen auf Art. 32 BTS 2016/2251 und für Clearing-Anzeigen auf Art. 20A BTS 149/2013 und führt getrennte Checklisten[3].",
+      "Compliance streicht die auf Art. 18 BTS 149/2013 gestützte Dokumentenliste und die an Art. 20 anknüpfende Offenlegung von Margin-Ausnahmen mit Wirkung zum 01.01.2027[3].",
+      "Die Rechtsabteilung aktualisiert in Art.-33- und Art.-34-Prüfschemata die Verweise auf Art. 11 Abs. 5, 5A und 5B UK EMIR[3]."
+     ]
+    },
+    {
+     "name": "Auslegungsverzeichnis zu den EMIR Q&As",
+     "change": "Teile von OTC Question 6 und OTC Answer 5 werden widerrufen, eine konsolidierte Neufassung erscheint nicht[3].",
+     "steps": [
+      "Die Rechtsabteilung markiert die Buchst. a, b, c, f und g beider Fundstellen als widerrufen und ersetzt darauf gestützte interne Auslegungen[3].",
+      "Sie führt die Buchst. d, e und h entsprechend CP25/30 weiter und gleicht den Stand mit dem Hinweis auf der Handbook-Website ab[2, 3]."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Steuert Dezember-Anzeigen, Bestandsinventar, Fristen, Änderungsmeldungen und Connect-Einreichung; ein Head of Compliance kann zeichnen[3].",
+     "workload": "hoch"
+    },
+    {
+     "name": "Rechtsabteilung",
+     "detail": "Prüft Fortgeltung, Übertragungshindernisse, stützende Verträge, Q&A-Widerrufe und die Fristwirkung von Nachforderungen[2, 3].",
+     "workload": "mittel"
+    },
+    {
+     "name": "Treasury / Derivatehandel",
+     "detail": "Meldet dringenden Ausnahmebedarf, ordnet Gegenparteien-Paare zu und darf anzeigepflichtige Ausnahmen erst nach Freigabe nutzen[3].",
+     "workload": "mittel"
+    },
+    {
+     "name": "Produktmanagement / Fachbereiche",
+     "detail": "Passt den Neuproduktprozess an, da neue Transaktionsarten in freigestellten Beziehungen keine erneute Margin-Anzeige auslösen[2, 3].",
+     "workload": "gering"
+    },
+    {
+     "name": "Vorstand / Aufsichtsrat",
+     "detail": "Legt die Zuständigkeit einer ausreichend ranghohen Person für Unterzeichnung und Einreichung fest, etwa eines Executive Director[3].",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, fca.org.uk",
+    "url": "https://www.fca.org.uk/publications/policy-statements/ps26-21-streamlining-uk-emir-intragroup-regime"
+   },
+   {
+    "label": "cp25-30",
+    "url": "https://www.fca.org.uk/publication/consultation/cp25-30.pdf"
+   },
+   {
+    "label": "ps26-21",
+    "url": "https://www.fca.org.uk/publication/policy/ps26-21.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-01",
+   "model": "sonnet",
+   "source": "HTML, 3 Quelle(n), 101691 Zeichen, gekürzt auf 101975",
+   "dropped": 2,
+   "tokens": 60635
+  }
+ },
+ "ukltaf-2026-10-08-cp26-35-widerruf-von-ltaf-ruecknahmeauftraegen-waehrend-der-frist": {
+  "h1": "FCA: Rücknahmefristen für illiquide NURS und LTAF-Widerruf (CP26/35)",
+  "seo_title": "CP26/35: FCA-Rücknahmefristen für NURS und LTAF",
+  "meta_description": "CP26/35: FCA plant für FIIA-NURS höchstens monatliche Rücknahmen mit 90 Tagen Frist und einen LTAF-Widerruf. Stellungnahmen sind bis 11.12.2026 möglich.",
+  "lead": "Die FCA konsultiert Mindestrücknahmebedingungen für NURS mit mindestens 50 % inhärent illiquiden Vermögenswerten und den Widerruf von Rücknahmeaufträgen bei LTAFs. Für bestehende Fonds, die nach neuer Definition FIIAs wären, schlägt sie 2 Jahre Umsetzungszeit ab Erlass der Regeln vor; Stellungnahmen sind bis 11.12.2026 möglich.",
+  "aka": [
+   "CP26/35",
+   "Fair redemption terms for authorised funds investing in illiquid assets",
+   "FIIA Kündigungsfrist 90 Tage",
+   "LTAF Widerruf Rücknahmeauftrag",
+   "NURS limited redemption arrangements"
+  ],
+  "summary": "FIIAs, also NURS mit mindestens 50 % inhärent illiquiden Vermögenswerten, sollen höchstens einen Rücknahmetag pro Monat anbieten. Anleger müssen ihren Auftrag mindestens 90 Tage vor diesem Tag einreichen, und die maximale Rücknahmeperiode soll 185 Tage betragen[1].\n\nDie FIIA-Einstufung soll nur noch von der Portfoliozusammensetzung abhängen, sodass seltene Rücknahmetage nicht mehr aus dem Regime herausführen. Die FCA ändert zudem die Definition illiquider Vermögenswerte, etwa für Wertpapiere, QIS, LTAF-Anteile und anerkannte Fonds[1].\n\nLTAF-Anleger sollen Rücknahmeaufträge während der Kündigungsfrist widerrufen dürfen, wenn der Authorised Fund Manager (AFM) überzeugt ist, dass dies für andere Anleger nicht unfair wäre. Hinzu kommen kleine LTAF-Anpassungen an das Direct-to-Fund-Modell[1].\n\nAlle NURS sollen Rücknahmebeschränkungen (limited redemption arrangements) freiwillig einführen dürfen. Auch unter der 50-%-Schwelle kann das nötig sein, damit Anlagestrategie, Liquiditätsprofil und Rücknahmepolitik zusammenpassen[1].\n\nDie Übergangsfristen sind je nach Fondsgruppe gestaffelt: 6 Monate für neu aufgelegte Fonds und 2 Jahre für bestehende FIIAs. Erstmals erfasste Fonds sollen die bisherigen FIIA-Pflichten schon nach 1 Jahr erfüllen. Für bestimmte Nicht-FIIAs gelten 6 Monate bis zum Wirksamwerden und weitere 6 Monate zur Anpassung[1].\n\nFinanzwerbung für NURS mit Rücknahmebeschränkungen soll in einfacher Sprache erklären, dass Geld erst nach Ablauf der Frist fließt. Sie soll auch erklären, dass Anleger bis dahin das Marktrisiko tragen[1].",
+  "overview": [
+   "Die britische FCA will, dass die Rücknahmebedingungen von Publikumsfonds zur typischen Verkaufsdauer illiquider Vermögenswerte wie Immobilien passen. Sie will damit Liquiditätsfehlanpassungen verringern, das Risiko von Handelsaussetzungen senken und Fehlkäufe durch Privatanleger vermeiden. Die Vorschläge sollen die Regeln an neue Standards von IOSCO und FSB angleichen. Im Kern stehen NURS (Non-UCITS Retail Schemes), die überwiegend in inhärent illiquide Vermögenswerte investieren und dennoch regelmäßige Liquidität anbieten. Nach Einschätzung der FCA sind vor allem direkte Immobilienfonds und einige Dachfonds betroffen, besonders NURS-Fonds alternativer Investmentfonds (FAIFs)[1].",
+   "Bereits 2020 hatte die FCA mit CP20/15 Kündigungsfristen für Immobilien-NURS vorgeschlagen. Sie pausierte das Vorhaben wegen Bedenken zur Vertriebsinfrastruktur und wegen der laufenden Arbeit an internationalen Standards. Der neue Entwurf erfasst alle inhärent illiquiden Vermögenswerte und ändert das bestehende Regime für Funds Investing in Inherently Illiquid Assets (FIIA). Daneben enthält er Änderungen für LTAFs (Long-Term Asset Funds). Es handelt sich um Vorschläge, noch nicht um geltendes Recht[1]."
+  ],
+  "facts": [
+   {
+    "label": "Dokument",
+    "value": "FCA Consultation Paper CP26/35, Oktober 2026"
+   },
+   {
+    "label": "Stellungnahmefrist",
+    "value": "11.12.2026"
+   },
+   {
+    "label": "FIIA-Schwelle",
+    "value": "Mindestens 50 % des Fondsvermögens in inhärent illiquiden Werten"
+   },
+   {
+    "label": "Mindestbedingungen",
+    "value": "Höchstens 1 Rücknahmetag je Monat, mindestens 90 Tage Frist"
+   },
+   {
+    "label": "Obergrenze",
+    "value": "Maximale Rücknahmeperiode von 185 Tagen"
+   },
+   {
+    "label": "Übergang Bestands-FIIAs",
+    "value": "2 Jahre ab Erlass der Regeln, teils frühere Pflichten"
+   }
+  ],
+  "audience": [
+   {
+    "name": "NURS-Verwalter",
+    "note": "FIIAs und Fonds mit Rücknahmebeschränkung",
+    "detail": "Neue Mindestbedingungen für FIIAs. Teilweise neue Regeln auch für NURS FAIFs und andere NURS mit Rücknahmebeschränkungen unter 50 %.",
+    "status": "betroffen"
+   },
+   {
+    "name": "LTAF-Verwalter",
+    "note": "Widerruf und Direct-to-Fund",
+    "detail": "Betroffen sind die vorgeschlagenen Regeln zum Widerruf von Rücknahmeaufträgen und Anpassungen an das Direct-to-Fund-Modell.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Verwahrstellen",
+    "note": "Aufsicht über FIIA-Liquidität",
+    "detail": "Relevant für erfasste NURS und das FIIA-Regime. Bei erstmals erfassten Fonds sollen die Aufsichtspflichten nach 1 Jahr gelten.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Fondsvertriebe",
+    "note": "Plattformen, Berater, SIPP-Anbieter",
+    "detail": "Die FCA sieht Interesse bei Plattformen, Beratern und SIPP-Betreibern. Die Umsetzung hängt auch von angepasster Vertriebsinfrastruktur ab.",
+    "status": "teilweise"
+   },
+   {
+    "name": "Lebensversicherer",
+    "note": "Fondsgebundene Produkte",
+    "detail": "Relevant für Anbieter fondsgebundener Lebensversicherungsprodukte, die auf betroffene NURS Bezug nehmen.",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Ziff. 1.5, 1.13, 1.14",
+    "title": "LTAF: Widerruf während der Kündigungsfrist",
+    "text": "LTAF-Anleger sollen einen Rücknahmeauftrag während der Kündigungsfrist widerrufen dürfen, auch nachdem der AFM ihn angenommen hat. Bedingung ist, dass der AFM überzeugt ist, dass der Widerruf gegenüber anderen Anlegern nicht unfair wäre[1]. LTAF-Verwalter sollten daraus eine Einzelfallentscheidung mit dokumentierten Fairnesskriterien ableiten. Der vorliegende Textauszug nennt keine Kriterien, Verfahrensschritte oder Regelwortlaute."
+   },
+   {
+    "ref": "Ziff. 1.13, 1.14; PS26/7",
+    "title": "LTAF: Anpassung an Direct-to-Fund",
+    "text": "Die FCA plant kleine Änderungen am LTAF-Regime. Sie sollen es an jüngste COLL-Änderungen angleichen, die das im April 2026 eingeführte Direct-to-Fund-Handelsmodell ermöglichen (PS26/7 zur Fondstokenisierung)[1]. LTAF-Verwalter, die dieses Modell nutzen oder planen, sollten den Entwurfstext auf Folgen für die Auftragsabwicklung auswerten. Einzelheiten enthält der Auszug nicht."
+   },
+   {
+    "ref": "FIIA-Definition, Ziff. 3.10 bis 3.13",
+    "title": "FIIA-Status hängt nur noch am Portfolio",
+    "text": "Bisher sind NURS ausgenommen, deren Rücknahmebeschränkungen die typische Verkaufsdauer ihrer illiquiden Werte abbilden. Beschränkt heißt: Rücknahmen seltener als zweimal monatlich[1]. Diese Ausnahme soll entfallen. FIIA ist dann ein NURS, der laut Gründungsdokument und Prospekt mindestens 50 % in inhärent illiquide Werte anlegen will. Unabhängig davon genügt es, wenn er in den letzten 12 Monaten mindestens 3 aufeinanderfolgende Monate so investiert war[1]. Auch NURS mit seltenen Rücknahmetagen können dadurch erstmals unter das Regime fallen. Der 3-Monats-Puffer bleibt[1]."
+   },
+   {
+    "ref": "Definition, Limb (3)",
+    "title": "Übertragbare Wertpapiere: neuer Liquiditätstest",
+    "text": "Bei Direktanlagen oder Anlagen über einen NURS-Zielfonds ersetzt der Status als approved security das Kriterium der Notierung oder des Handels an einem eligible market. Maßgeblich ist COLL 5.6.5R(1), bei FAIFs in Verbindung mit COLL 5.7.3R(2)[1]. Illiquide ist ein Wertpapier, wenn es weder diesen Test erfüllt noch ein Staats- oder öffentliches Wertpapier in der Währung des Emittentenstaats ist. Was in den 20-%-Topf für nicht zugelassene Wertpapiere gehört, zählt damit als illiquide. Die gesonderte Regel für Neuemissionen (Limb (c)) entfällt, weil COLL 5.6.5R(1) sie erfasst[1]. Für Zielfonds, die keine NURS sind, bleibt eine geänderte Fassung des bisherigen Tests[1]."
+   },
+   {
+    "ref": "Definition, Limb (6)",
+    "title": "QIS-Anteile: Rücknahmetakt wird unerheblich",
+    "text": "Ein QIS-Anteil soll illiquide sein, wenn der QIS mindestens 50 % in illiquide Anlageklassen der Definition investieren will[1]. Wertpapiere im QIS sind illiquide, wenn sie weder Staatspapiere in Emittentenwährung sind noch regelmäßig an einem Markt gehandelt werden, der für einen NURS eligible wäre. Ausgenommen sind auch Neuemissionen, bei denen dieser Handel binnen 20 Geschäftstagen zu erwarten ist (bisher 1 Jahr)[1]. Der Verweis für übertragbare Wertpapiere führt künftig auf COLL 5.2.7R. Erfasst werden auch Feeder in Master-QIS mit mindestens 50 % illiquiden Werten. Die Prüfung, ob die Rücknahmefristen zur Liquidität passen, entfällt. Das Kriterium, dass der QIS nicht in Abwicklung oder Beendigung ist, wird im Auszug nicht als Änderung genannt[1]."
+   },
+   {
+    "ref": "Definition, Limbs (6A), (7), (8)",
+    "title": "LTAF-Anteile, unregulierte CIS, anerkannte Fonds",
+    "text": "LTAF-Anteile sollen wegen der Mindestrücknahmebedingungen immer illiquide sein, sofern der LTAF nicht in Abwicklung oder Beendigung ist. Der Portfoliotest entfällt[1]. Bei offenen unregulierten CIS zählt die Absicht, mindestens 50 % in illiquide Werte anzulegen; für Wertpapiere gilt eine geänderte Fassung des bisherigen Tests. Feeder in unregulierte Master-CIS mit mindestens 50 % illiquiden Werten werden erfasst, und das Kriterium unpassender Rücknahmefristen entfällt[1]. Neu aufgenommen werden Anteile anerkannter Fonds (recognised schemes), die mindestens 50 % illiquide anlegen wollen und nicht in Abwicklung oder Beendigung sind[1]."
+   },
+   {
+    "ref": "COLL 6.2.19AR neu, COLL 6.2.19R",
+    "title": "Pflicht: monatlicher Takt und 90 Tage Frist",
+    "text": "AFMs von FIIAs dürfen höchstens einen Rücknahmetag pro Monat anbieten (COLL 6.2.19AR(1)). Die Kündigungsfrist muss mindestens 90 Tage vor dem Rücknahmetag beginnen (COLL 6.2.19AR(2))[1]. Das sind Mindestbedingungen. Strengere Bedingungen sind möglich, bei einer maximalen Rücknahmeperiode von 185 Tagen. Neue und bestehende Fonds werden gleich behandelt, abgesehen von den Übergangsfristen[1]. Zeichnungen darf der AFM häufiger annehmen, muss dann aber zu jedem Zeichnungstermin bewerten. Wer überwiegend Werte mit mehr als 90 Tagen Verkaufsdauer plant, soll nach Erwartung der FCA keine Zulassung mit nur 90 Tagen erhalten; im Original heißt es „invest substantially“[1]."
+   },
+   {
+    "ref": "COLL 6.2.16R(7)(b)",
+    "title": "Preis am ersten Bewertungspunkt nach Fristende",
+    "text": "Nach der Grundregel in COLL 6.2.16R(6) gilt für UCITS und NURS ein Preis, der bis zum Ende des Geschäftstags nach Eingang und Annahme oder, falls später, am nächsten Bewertungspunkt bestimmt wird. NURS mit Rücknahmebeschränkungen sind davon ausgenommen; für sie muss der Preis spätestens 185 Tage nach Eingang und Annahme feststehen[1]. Neu klargestellt wird, dass der AFM den Preis am ersten Bewertungspunkt nach Ende der Kündigungsfrist bestimmen muss. Die FCA erwartet für bestehende Fonds mit Rücknahmebeschränkungen keinen Änderungsbedarf[1]. Verwalter sollten dies dennoch in ihrer Preislogik nachweisen."
+   },
+   {
+    "ref": "Ziff. 3.53 bis 3.58; COLL 6.2.20AG",
+    "title": "Rücknahmebeschränkungen für alle NURS",
+    "text": "Bisher stehen Rücknahmebeschränkungen NURS offen, die als FAIF arbeiten, wesentlich in Immobilien investieren oder ein bestimmtes Renditeniveau als Anlageziel haben. Künftig darf jeder NURS-AFM sie einführen, wenn Strategie, Liquiditätsprofil und Rücknahmepolitik dadurch besser zusammenpassen[1]. Neue Guidance stellt klar, dass dies auch bei Nicht-FIIAs angemessen sein kann. Bei wesentlichem illiquidem Anteil unter 50 % erwartet die FCA dies in vielen Fällen, lässt dem AFM aber mehr Spielraum bei der Ausgestaltung. Sie will solche Bedingungen im Zulassungsverfahren genau prüfen[1]."
+   },
+   {
+    "ref": "COBS 4.5.16R",
+    "title": "Neue Risikohinweise in der Finanzwerbung",
+    "text": "Der bisherige FIIA-Warnhinweis spricht davon, dass beim Verkauf Verzögerungen auftreten können. Die FCA hält das nicht mehr für passend[1]. Bei NURS mit Rücknahmebeschränkungen soll jede Finanzwerbung in einfacher Sprache die wesentlichen Merkmale erklären. Anleger erhalten ihr Geld erst am Ende der Kündigungsfrist. Sie tragen während der Frist das Marktrisiko und können deshalb weniger erhalten als bei Auftragserteilung erwartet[1]. Der Textauszug bricht an dieser Stelle ab. Weitere Elemente, Ausnahmen und der Regelwortlaut sind daher offen."
+   },
+   {
+    "ref": "Ziff. 2.37 bis 2.46",
+    "title": "Gestaffelte Übergangsfristen",
+    "text": "Neu nach Erlass aufgelegte Fonds: Anwendung 6 Monate nach Erlass. Bestehende Fonds, die nach neuer Definition FIIAs wären: 2 Jahre. Bestehende FIIAs dürfen die vorgeschriebenen Rücknahmebeschränkungen früher einführen, müssen dann aber alle Betriebsregeln dafür einhalten[1]. Erstmals erfasste Fonds: AFM und Verwahrstelle erfüllen bestehende FIIA-Regeln ab 1 Jahr; die Rücknahmebedingungen müssen erst nach 2 Jahren geändert sein[1]. Bestehende NURS mit Rücknahmebeschränkungen oder NURS FAIFs ohne FIIA-Status: einschlägige Regeln wirken nach 6 Monaten, mit weiteren 6 Monaten zur Einhaltung samt Gründungsdokument und Prospekt[1]."
+   },
+   {
+    "ref": "Ziff. 3.48, 3.49; Kapitel 6",
+    "title": "Aufschub auf den nächsten Monatstermin",
+    "text": "NURS mit Rücknahmebeschränkungen, einschließlich FIIAs, sollen Rücknahmen auf den nächsten monatlichen Rücknahmetag verschieben dürfen[1]. Als Beispiel nennt die FCA Anträge über 10 % des Fondswerts oder einen anderen angemessenen, im Prospekt offengelegten Anteil. Bei LTAFs beschreibt sie Gates als Höchstquote des NAV je Rücknahmetag, die anteilig angewandt wird; der Überhang wird verschoben[1]. Der Aufschub ergänzt die Mindestbedingungen. AFMs sollen sich im täglichen Liquiditätsmanagement nicht darauf stützen[1]."
+   }
+  ],
+  "todos": [
+   "Bis 11.12.2026 entscheiden, ob das Institut zu CP26/35 Stellung nimmt, besonders zu Übergangsfrist, Illiquiditätsdefinition, 3-Monats-Puffer, Rücknahmetakt und 90-Tage-Frist.",
+   "Alle NURS einschließlich Zielfondspositionen nach der vorgeschlagenen Definition neu klassifizieren und je Fonds Übergangsgruppe und Handlungsbedarf festhalten.",
+   "Für LTAFs Kriterien und Ablauf für Widerrufe entwerfen und mit dem Entwurfstext in Appendix 1 des Originals abgleichen.",
+   "Mit Verwahrstelle, Administrator und Vertriebsplattformen klären, ob monatliche Rücknahmetage, 90 Tage Frist und LTAF-Widerrufe technisch abbildbar sind.",
+   "Prospekte, Gründungsdokumente und Werbematerial betroffener Fonds inventarisieren und die Anpassung entlang der Übergangsfristen planen."
+  ],
+  "timeline": [
+   {
+    "date": "08.10.2026",
+    "label": "CP26/35 Konsultation",
+    "kind": "kern"
+   },
+   {
+    "date": "22.10.2026",
+    "label": "Fristende CP26/28 (AIFM)",
+    "kind": "schritt"
+   },
+   {
+    "date": "11.12.2026",
+    "label": "Stellungnahmefrist CP26/35",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Chapter 1: Summary",
+    "items": [
+     "Betroffen sind AFMs von NURS mit mindestens 50 % inhärent illiquiden Werten; die Guidance zu angemessenen Rücknahmebedingungen ist auch bei wesentlichem Anteil unter 50 % relevant[1].",
+     "Erfasst sind auch AFMs von NURS FAIFs und anderen NURS mit Rücknahmebeschränkungen unter 50 % sowie LTAF-AFMs beim Widerruf und bei Direct-to-Fund[1].",
+     "Für nicht zugelassene AIFs will sich die FCA im Wesentlichen auf das Konsistenzprinzip stützen; für zugelassene Fonds hält sie wegen deren Eignung für Privatanleger detailliertere Regeln für angemessen[1].",
+     "Interessant ist das Papier laut FCA für alle AFMs, betroffene Anleger, Vertriebe, Berater, SIPP-Betreiber, Verwahrstellen und Anbieter fondsgebundener Lebensversicherungsprodukte[1]."
+    ]
+   },
+   {
+    "heading": "Chapter 2: The wider context (Anlass, Risiken, Ziele)",
+    "items": [
+     "Die FCA nennt als Risiken Renditeverlust durch hohe Barbestände (cash drag), volatilere Ersatzanlagen wie REIT-Aktien, schwächere Verwässerungsschutzinstrumente, uninformierte Anlageentscheidungen und Handelsaussetzungen. Verkaufskosten stehen teils erst nach Monaten fest, was verbleibende Anleger benachteiligen kann[1].",
+     "Einige täglich handelbare illiquide NURS halten laut FCA deutlich mehr Liquidität, teils mehr als das Doppelte des Durchschnitts von rund 6 % vergleichbarer Fonds mit 90 Tagen Frist[1].",
+     "Die erfassten Fonds fallen in die IOSCO-Kategorie 3; IOSCO empfiehlt dafür Beschränkungen durch lange Kündigungs- oder Abwicklungsfristen. IOSCO warnt zudem vor einem First-Mover-Vorteil, der übermäßige Rücknahmen auslösen kann[1].",
+     "QIS bleiben außen vor. Die FCA will sie in der zweiten Konsultation zur AIFM-Reform behandeln und tendiert zu mehr Flexibilität; Full-scope UK AIFMs müssen die Handelsbedingungen eines QIS schon heute an die Liquidität anpassen[1].",
+     "PS26/17 vom August 2026 verschärfte für UCITS und NURS die Kriterien für approved securities, etwa durch Streichung der Vermutung für notierte Werte. CP26/28 schlägt neue Liquiditätsregeln für AIFMs nicht zugelassener AIFs vor, auch für kleine AIFMs; die Frist dort endet am 22.10.2026[1]."
+    ]
+   },
+   {
+    "heading": "Chapter 2: Bestandsanleger, ISA und Implementation period",
+    "items": [
+     "Bestandsanleger müssten länger auf ihren Ausstieg warten. Sie sollen rechtzeitig informiert werden, und die FCA hält den Eingriff in Eigentumsrechte für verhältnismäßig. Das Wertänderungsrisiko während der Frist sieht sie als Merkmal illiquider Anlagen[1].",
+     "NURS mit Kündigungsfrist wären für das Innovative Finance ISA geeignet. Die Branche fordert den Verbleib im Stocks & Shares ISA wie beim LTAF; die FCA will die ISA-Fähigkeit bei der Entscheidung berücksichtigen, ob und wann sie finale Regeln erlässt[1].",
+     "Die 2 Jahre sollen für neue Handelsbedingungen, aktualisierte Fondsunterlagen und die Abstimmung mit Administratoren und Vertrieben reichen. Die FCA erwartet regelmäßigen Austausch mit der Branche[1].",
+     "Erstmals erfasste AFMs müssen ab 1 Jahr COLL 6.6.3CR bis 6.6.3FR und COLL 7.2.2G(1B) anwenden, nicht aber die bisherigen Warnhinweise nach COBS 4.5A.17R und COBS 4.5.16R[1].",
+     "Für deren Verwahrstellen gelten dann COLL 6.6.4BR bis 6.6.4DG zur Aufsicht über das Liquiditätsmanagement und die FCA-Informationspflicht nach COLL 6.6.11G[1].",
+     "Frage 1 behandelt, ob 2 Jahre für AFMs, Fondsbranche und Anleger mit FIIA-Anteilen im Stocks & Shares ISA ausreichen[1]."
+    ]
+   },
+   {
+    "heading": "Chapter 3: Anwendungsbereich und Definition inherently illiquid asset",
+    "items": [
+     "Die FCA verzichtet auf die 2020 vorgeschlagene Kategorie funds predominantly investing in property und ändert das FIIA-Regime. Regeln wie erweitertes Liquiditätsmanagement und Verwahrstellenaufsicht gelten fort[1].",
+     "Neben Immobilienfonds dürften vor allem NURS FAIFs betroffen sein. Dass andere NURS die Schwelle allein über Zielfonds erreichen, hält die FCA für unwahrscheinlich[1].",
+     "Börsengehandelte Derivate bergen laut FCA typischerweise keine wesentlichen Liquiditätsrisiken. Bei OTC-Derivaten verlangt COLL 5.2.23R(2)(b), anwendbar über COLL 5.6.15R, dass sie jederzeit zum Fair Value glattgestellt werden können[1].",
+     "Limb (4) könnte theoretisch einzelne OTC-Derivate erfassen, etwa bei einzeln ausgehandelten Geschäften. COLL 5.6.13R(3) verbietet Abweichungen von den Anlagezielen durch Derivate; die FCA sieht darin keinen Weg, den FIIA-Status zu umgehen[1].",
+     "Zum Börsenhandel zugelassene Wertpapiere, die die COLL-5-Tests für approved securities erfüllen, gelten nicht als inhärent illiquide. Der AFM muss Liquiditätsrisiken weniger liquider Titel trotzdem im Risikomanagement erfassen[1].",
+     "Fragen 2 und 3 betreffen die Mindestbedingungen ab 50 % und die Definition, auch bei Master-Feeder-Strukturen[1]."
+    ]
+   },
+   {
+    "heading": "Chapter 3: Hybridfonds, Rücknahmetage und Kündigungsfrist",
+    "items": [
+     "Verwässerungsschutz soll die Kosten eines Verkaufs im Portfolioquerschnitt (vertical slice) abbilden, einschließlich geschätzter Kosten der illiquidesten Werte[1].",
+     "Hybridfonds haben durch den Puffer 3 Monate, um nach hohen Abflüssen zur geplanten Liquiditätsallokation zurückzukehren. Droht regelmäßig und längere Zeit eine Überschreitung, soll der AFM eine andere Struktur erwägen[1].",
+     "Der monatliche Takt soll die Planung erleichtern, weil sich bei täglichem Handel trotz Kündigungsfrist aufeinanderfolgende Abrufe aneinanderreihen[1].",
+     "Neue Guidance in COLL 6.2.20G(2)(b) und (c) knüpft Takt und Fristlänge an Anlageziel, Politik, Strategie und Erwartungen der Zielgruppe. Zu beachten ist die Konsistenzpflicht für Full-scope UK AIFMs nach FUND 3.6.2R[1].",
+     "Eine Frist unter 90 Tagen sichert aus FCA-Sicht ab 50 % illiquiden Werten keine Konsistenz. Bei einem monatlich handelnden Fonds mit 3 Monaten Frist entspricht der Preis dem dritten Bewertungspunkt nach Annahme[1].",
+     "Fragen 4 bis 7 betreffen Puffer, Hybrid-Immobilienfonds, monatlichen Takt und 90-Tage-Frist[1]."
+    ]
+   },
+   {
+    "heading": "Chapter 3: Freiwillige Beschränkungen und verworfene Alternativen",
+    "items": [
+     "Liegt ein Fonds nahe 50 %, soll der AFM gut begründen können, dass er die Schwelle nicht länger als 3 aufeinanderfolgende Monate im Jahr überschreitet. Die FCA sieht breitere Beschränkungen auch als Weg zu mehr Anlagen in weniger liquide Titel wie Small Caps[1].",
+     "Verworfen werden lange Aufschubrechte ohne Pflichtfrist, etwa über 100 Tage statt 1 Tag bei den meisten NURS (FAIFs dürfen deutlich länger). Gründe sind geringere Planbarkeit, der fortbestehende First-Mover-Vorteil und unklare Vorteile für Plattformen[1].",
+     "Eine Schwelle von 75 % wird verworfen, weil Fonds mit etwa 50 % illiquiden Werten liquide erscheinen könnten[1].",
+     "Eine Pflichtumwandlung in LTAFs ist nicht vorgesehen. Nur Full-scope AIFMs dürfen LTAFs verwalten; deren Anlagebefugnisse sind weiter, etwa bei Private Credit, und die Streuungsregeln unterscheiden sich. Anders als NURS ist der LTAF ein Restricted Mass Market Investment; FIIAs werden durch die Änderungen keines[1].",
+     "Ein Bestandsschutz für Altanleger, etwa über eigene Anteilklassen, wird wegen Ungleichbehandlung und Problemen beim Liquiditätsmanagement abgelehnt[1].",
+     "Ein Verzicht auf die Frist in Ausnahmefällen, etwa bei einschneidenden Lebensereignissen, ist wegen Nachweis-, Umsetzungs- und Fairnessproblemen nicht vorgesehen. Frage 8 betrifft freiwillige Beschränkungen, Frage 9 die Alternativen[1]."
+    ]
+   },
+   {
+    "heading": "Chapter 4: Investor disclosures and communication (bis Ziff. 4.8)",
+    "items": [
+     "Die FCA hält eine Kündigungsfrist nicht für risikoerhöhend. Sie schafft aber das Risiko, dass der Wert während der Frist schwankt, weshalb klare und knappe Offenlegungen nötig sind[1].",
+     "CP20/15 hatte für Immobilienfonds Hinweise zu fehlendem Sofortzugriff, späterer Preisbestimmung, Unwiderruflichkeit angenommener Aufträge und möglicherweise erheblichen Preisschwankungen vorgeschlagen. Dies ist der Stand von 2020, nicht der neue Vorschlag[1].",
+     "Das CCI-Regime verlangt für illiquide Fonds einschließlich FIIAs einen Zuschlag von 1 auf den Risikowert (DISC 5.6.5R(1)). Bei geringer Liquidität oder unregelmäßiger Bepreisung ist ein Warnhinweis zu Rückgabe oder Ausstieg nötig (DISC 5.8.1R(10))[1].",
+     "Die Produktzusammenfassung muss anwendbare FCA-Warnhinweise enthalten (DISC 5.8.1R(15)); DISC 5.8.2G nennt COBS 4.5.16R als Beispiel[1].",
+     "Der geltende Hinweis gehört in jede FIIA-Finanzwerbung außer dem Prospekt. Er nennt schwer verkäufliche Werte, mögliche Verzögerungen oder geringere Erlöse und verweist auf Prospekt und Key Investor Information Document[1]."
+    ]
+   },
+   {
+    "heading": "Chapter 5 bis 10, Annexe 1 bis 5 und Appendix 1: nicht im Textauszug",
+    "items": [
+     "Das Inhaltsverzeichnis nennt 5 Suspensions, 6 Deferrals, 7 Operational challenges for intermediaries, 8 Other changes, 9 Discussion on tokenisation and funds invested in inherently illiquid assets und 10 How to respond[1].",
+     "Außerdem nennt es Fragenliste, Kosten-Nutzen-Analyse, Vereinbarkeitserklärung, Erfolgsmessung, Abkürzungen und den Entwurf des Handbook-Texts[1].",
+     "Der Inhalt dieser Teile ist hier nur so weit dargestellt, wie frühere Kapitel ihn ankündigen, etwa den Aufschub auf den nächsten Monatstermin[1]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Dürfen LTAF-Anleger einen Rücknahmeauftrag künftig widerrufen?",
+    "a": "Nach dem Vorschlag ja, während der Kündigungsfrist und wenn der AFM überzeugt ist, dass dies anderen Anlegern gegenüber nicht unfair ist. Kriterien dazu enthält der ausgewertete Auszug nicht[1]."
+   },
+   {
+    "q": "Welche NURS müssen eine Kündigungsfrist einführen?",
+    "a": "Vorgeschlagen ist dies für FIIAs: NURS, die mindestens 50 % illiquide anlegen wollen oder in den letzten 12 Monaten mindestens 3 Monate am Stück so investiert waren. Es gelten höchstens monatliche Rücknahmen und mindestens 90 Tage Frist[1]."
+   },
+   {
+    "q": "Kann der Verwalter eines FIIA in Härtefällen auf die Frist verzichten?",
+    "a": "Nein, ein solches Recht schlägt die FCA nicht vor. Sie sieht Probleme bei Abgrenzung, Nachweis, einheitlicher Anwendung und Gleichbehandlung der Anleger[1]."
+   },
+   {
+    "q": "Bis wann ist eine Stellungnahme möglich?",
+    "a": "Die Frist läuft bis zum 11.12.2026."
+   }
+  ],
+  "impact": "mittel",
+  "open_points": [
+   "Der Quelltext ist gekürzt und bricht in Ziff. 4.8 ab. Kapitel 5 bis 10, Annexe und Handbook-Entwurf fehlen, darunter voraussichtlich Details zu LTAF-Widerruf, Direct-to-Fund und Aussetzungen.",
+   "Die Frist 11.12.2026 und die Prüfaufgabe für Verwahrstellen bei LTAFs stammen aus der Seite; der Auszug belegt beides nicht. Der bisherige Seitentitel nennt nur den LTAF-Widerruf, das Dokument behandelt vor allem NURS.",
+   "Zu anerkannten Fonds stellt Ziff. 3.23 auf einen tatsächlichen Anteil von mindestens 50 % ab, Ziff. 3.24 und 3.25 auf die Anlageabsicht. Maßgeblich wäre der Abgleich mit Appendix 1."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "FIIA-Schwellenüberwachung mit 3-Monats-Puffer",
+     "change": "Der FIIA-Status soll unabhängig vom Rücknahmetakt allein von der Portfoliozusammensetzung abhängen, wozu die Anlageabsicht in den Fondsdokumenten und die tatsächliche Quote zählen[1].",
+     "steps": [
+      "Das Risikomanagement sollte je NURS die in Gründungsdokument und Prospekt angestrebte illiquide Quote erfassen und mit der Schwelle von 50 % abgleichen[1].",
+      "Die Überwachung sollte die tatsächliche Quote fortlaufend messen und anzeigen, ob sie in den letzten 12 Monaten mindestens 3 aufeinanderfolgende Monate bei 50 % oder höher lag[1].",
+      "Für Hybridfonds sollte das Portfoliomanagement einen Eskalationsplan festlegen, der die Rückkehr zur geplanten Allokation innerhalb des Puffers sicherstellt[1].",
+      "Bei Fonds nahe der Schwelle sollte der AFM schriftlich begründen, warum keine längere Überschreitung zu erwarten ist, damit die Begründung für die FCA-Zulassungsprüfung vorliegt[1]."
+     ]
+    },
+    {
+     "name": "Klassifizierung illiquider Vermögenswerte einschließlich Zielfonds",
+     "change": "Die Tests für Wertpapiere, QIS, LTAFs, unregulierte CIS und anerkannte Fonds ändern sich, sodass Positionen ihren Liquiditätsstatus wechseln können[1].",
+     "steps": [
+      "Das Risikomanagement sollte direkt oder über NURS gehaltene Wertpapiere gegen COLL 5.6.5R(1) testen, bei FAIFs in Verbindung mit COLL 5.7.3R(2), und das Ergebnis je Titel dokumentieren[1].",
+      "Für Wertpapiere in QIS sollte es den regelmäßigen Handel und damit die Tiefe des Sekundärmarkts bewerten und bei Neuemissionen 20 Geschäftstage statt 1 Jahr ansetzen[1].",
+      "Das Stammdatenteam sollte LTAF-Anteile außerhalb von Abwicklung oder Beendigung als illiquide kennzeichnen[1].",
+      "Bei QIS, unregulierten CIS und anerkannten Fonds sollte die Anlageabsicht zur 50-%-Quote belegt werden, bei QIS und unregulierten CIS auch über Master-Feeder-Ketten[1]."
+     ]
+    },
+    {
+     "name": "Fairnessprüfung für LTAF-Widerrufe",
+     "change": "Ein Widerruf während der Frist soll nur zulässig sein, wenn der AFM überzeugt ist, dass er andere Anleger nicht unfair behandelt[1].",
+     "steps": [
+      "Der LTAF-AFM sollte Entscheidungskriterien entwerfen, etwa zu bereits eingeleiteten Verkäufen und entstandenen Kosten; diese Beispiele sind eine Empfehlung und keine Vorgabe der FCA.",
+      "Er sollte Zuständigkeit, Bearbeitungszeitpunkt und Dokumentation so festlegen, dass jede Annahme oder Ablehnung eines Widerrufs nachvollziehbar ist.",
+      "Compliance sollte die Entscheidungen auf gleichmäßige Anwendung testen und die Kriterien nach Veröffentlichung finaler Regeln mit dem Wortlaut abgleichen."
+     ]
+    },
+    {
+     "name": "Freigabe von Finanzwerbung für NURS mit Rücknahmebeschränkung",
+     "change": "Werbung soll verständlich erklären, dass Geld erst am Ende der Frist fließt und Anleger bis dahin das Marktrisiko tragen[1].",
+     "steps": [
+      "Compliance sollte alle Werbemittel mit dem bisherigen FIIA-Hinweis nach COBS 4.5.16R erfassen[1].",
+      "Marketing und Compliance sollten Textentwürfe zu beiden Merkmalen vorbereiten und sie erst nach Abgleich mit dem vollständigen Entwurfswortlaut freigeben[1].",
+      "Die Produktverantwortlichen sollten daneben prüfen, ob die Produktzusammenfassung den Risikozuschlag von 1 und die nötigen Liquiditätswarnungen nach DISC enthält, und Lücken als Befund erfassen[1]."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Rücknahmeabwicklung und Preisfestsetzung bei FIIAs",
+     "change": "FIIAs sollen höchstens monatlich zurücknehmen, Aufträge mit mindestens 90 Tagen Vorlauf verlangen und den Preis am ersten Bewertungspunkt nach Fristende bestimmen[1].",
+     "steps": [
+      "Operations sollte mit Administrator oder Registerstelle Annahmeschluss, Fristbeginn, Rücknahmetag und Bewertungspunkt je Fonds als Kalender festlegen[1].",
+      "Die IT sollte sicherstellen, dass offene Aufträge über mehrere Bewertungspunkte geführt werden und die maximale Rücknahmeperiode von 185 Tagen eingehalten wird[1].",
+      "Bei häufigeren Zeichnungsterminen muss die Fondsbuchhaltung nach dem Vorschlag zu jedem dieser Termine bewerten können[1].",
+      "Das Liquiditätsmanagement sollte Schwellen für Gates oder Aufschub festlegen, im Prospekt offenlegen lassen und sie nicht als Instrument des Tagesgeschäfts einplanen[1]."
+     ]
+    },
+    {
+     "name": "Produktgestaltung und Fondszulassung",
+     "change": "Takt und Fristlänge müssen zu Anlageziel, Strategie und Zielgruppe passen; 90 Tage sind nur die Untergrenze[1].",
+     "steps": [
+      "Das Produktmanagement sollte je FIIA die typische Dauer eines geordneten Verkaufs belegen und daraus Frist und Takt ableiten[1].",
+      "Liegt die Verkaufsdauer eines wesentlichen Portfolioteils über 90 Tagen, sollte eine längere Frist vorgesehen werden[1].",
+      "Auch für NURS mit wesentlichem illiquidem Anteil unter 50 % sollte eine begründete Entscheidung über Rücknahmebeschränkungen vorliegen[1].",
+      "Die Kalibrierung des Verwässerungsschutzes sollte die geschätzten Verkaufskosten eines Portfolioquerschnitts einschließlich der illiquidesten Werte abbilden[1]."
+     ]
+    },
+    {
+     "name": "Vertrieb, Plattformanbindung und Bestandskundeninformation",
+     "change": "Die Vertriebskette ist weitgehend auf täglichen Handel ausgelegt, und einige Plattformen haben erhebliche Schwierigkeiten mit Kündigungsfristen[1].",
+     "steps": [
+      "Der Vertrieb sollte je Plattform und Wrapper abfragen, ob Aufträge mit Kündigungsfrist verarbeitet werden können, und daraus eine Liste offener Lücken erstellen[1].",
+      "Der AFM sollte Bestandsanleger rechtzeitig über geänderte Rücknahmebedingungen informieren, damit sie ihre Finanzplanung anpassen können[1].",
+      "Das Produktmanagement sollte die ISA-Frage beobachten und Szenarien für Anleger mit FIIA-Anteilen im Stocks & Shares ISA vorbereiten[1]."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Prospekt und Gründungsdokument",
+     "change": "Neue Rücknahmebedingungen und geänderte Betriebsregeln erfordern angepasste Fondsunterlagen innerhalb gestaffelter Fristen[1].",
+     "steps": [
+      "Die Rechtsabteilung sollte jeden Fonds einer Übergangsgruppe zuordnen und die Frist ab dem noch offenen Erlassdatum als Platzhalter planen[1].",
+      "Für bestehende FIIAs sollten Rücknahmetag, Kündigungsfrist und etwaige Aufschubschwellen im Änderungsentwurf stehen[1].",
+      "Für NURS FAIFs und andere beschränkte Nicht-FIIAs sollte eine Abweichungsanalyse zeigen, was innerhalb von 6 plus 6 Monaten zu ändern ist[1]."
+     ]
+    },
+    {
+     "name": "Liquiditätsmanagement-Richtlinie und Verwahrstellenaufsicht",
+     "change": "Erstmals erfasste Fonds sollen 1 Jahr nach Erlass die bestehenden FIIA-Zusatzpflichten erfüllen, also vor der Umstellung der Rücknahmebedingungen[1].",
+     "steps": [
+      "Der AFM sollte die Pflichten aus COLL 6.6.3CR bis 6.6.3FR und die Guidance in COLL 7.2.2G(1B) in seine Richtlinie übernehmen, soweit Fonds erstmals erfasst werden[1].",
+      "Die Verwahrstelle sollte ihr Aufsichtsprogramm an COLL 6.6.4BR bis 6.6.4DG ausrichten und den Meldeweg zur FCA nach COLL 6.6.11G festlegen[1].",
+      "Beide Seiten sollten den Starttermin getrennt von der 2-Jahres-Frist überwachen[1]."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Produktmanagement / Fachbereiche",
+     "detail": "Fonds klassifizieren, Rücknahmebedingungen und Übergang planen, LTAF-Widerrufskriterien entwickeln und ISA-Folgen bewerten.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Zahlungsverkehr / Marktservice",
+     "detail": "Auftragsannahme, Fristenkalender, Preisfestsetzung, Aufschub und LTAF-Widerrufe mit Administrator und Registerstelle abbilden.",
+     "workload": "hoch"
+    },
+    {
+     "name": "IT",
+     "detail": "Systeme für monatliche Termine, lang laufende Aufträge, Widerrufe und Plattformschnittstellen anpassen.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Stellungnahme koordinieren, Übergangsfristen überwachen, Werbung und Fairnessentscheidungen kontrollieren.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Rechtsabteilung",
+     "detail": "Prospekte und Gründungsdokumente anpassen und den Handbook-Entwurf mit dem Konsultationstext abgleichen.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Vertrieb / Markt",
+     "detail": "Plattformfähigkeit klären, Berater und Vertriebe einbinden und Bestandsanleger rechtzeitig informieren.",
+     "workload": "mittel"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originaldokument (PDF)",
+    "url": "https://www.fca.org.uk/publication/consultation/cp26-35.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-01",
+   "model": "sonnet",
+   "source": "PDF, 1 Quelle(n), 266543 Zeichen, gekürzt auf 70090",
+   "dropped": 0,
+   "tokens": 50721
+  }
+ },
+ "ukofr-2026-11-10-si-2026-1183-uebergangsregelung-tmpr-bis-ende-2027-verlaengert": {
+  "h1": "Befristete Anerkennung von EWR-Fonds im UK verlängert (SI 2026/1183)",
+  "seo_title": "TMPR-Verlängerung: SI 2026/1183 für EWR-Fonds im UK",
+  "meta_description": "SI 2026/1183 verlängert die befristete UK-Anerkennung für EWR-Fonds von sechs auf sieben Jahre. Die Änderung tritt am 16.12.2026 in Kraft.",
+  "lead": "Das britische Finanzministerium (HM Treasury) verlängert mit SI 2026/1183 die befristete Anerkennung für EWR-OGAW und deren Teilfonds von sechs auf sieben Jahre. Die Änderung gilt ab dem 16.12.2026.",
+  "aka": [
+   "SI 2026/1183",
+   "UKSI 2026/1183",
+   "TMPR Verlängerung 2027",
+   "Temporary Marketing Permissions Regime",
+   "Collective Investment Schemes (Amendment) Regulations 2026"
+  ],
+  "summary": "Die befristete Anerkennung nach Reg. 62 der CIS Regulations 2019 dauert künftig sieben statt sechs Jahre[1, 2]. Der Normtext ersetzt dafür in Abs. 3 Buchst. d, der EWR-OGAW und deren Teilfonds betrifft, die „6“ durch die „7“[1, 2].\n\nDie Änderung tritt am 16.12.2026 in Kraft und erstreckt sich auf England und Wales, Schottland und Nordirland[1, 2].\n\nDie als TMPR bezeichnete Regelung läuft damit ein Jahr über Ende 2026 hinaus, also bis Ende 2027. Laut Erläuterung, auf die sich die bisherige Darstellung stützt, nutzen sie nur noch EWR-Geldmarktfonds. Betroffene Anbieter und Vertriebe sollten ihre Fristenplanung aktualisieren.\n\nEine dauerhafte Zugangslösung und die Reform der Geldmarktfonds-Regeln stehen noch aus. Die Verlängerung sollte deshalb nicht als dauerhafter Marktzugang eingeplant werden.",
+  "overview": [
+   "Die Collective Investment Schemes (Amendment etc.) (EU Exit) (Amendment) Regulations 2026 (SI 2026/1183) ändern die Collective Investment Schemes (Amendment etc.) (EU Exit) Regulations 2019 (S.I. 2019/325, im Folgenden CIS Regulations)[1, 2]. Gegenstand ist die befristete Anerkennung für Zwecke von Part 17 des Financial Services and Markets Act 2000 (FSMA 2000)[1, 2]. HM Treasury stützt sich auf die Ermächtigung in Reg. 67 Abs. 1 der CIS Regulations[1, 2].",
+   "Inhaltlich enthält die Verordnung eine einzige materielle Änderung: Die Dauer der befristeten Anerkennung steigt von sechs auf sieben Jahre[1, 2]. Daneben regelt sie nur Zitiertitel, Inkrafttreten und räumlichen Geltungsbereich[1, 2]. Eine vollständige Folgenabschätzung gibt es nicht, weil keine oder keine erheblichen Auswirkungen auf den privaten, gemeinnützigen oder öffentlichen Sektor erwartet werden[1, 2]."
+  ],
+  "facts": [
+   {
+    "label": "Kennung",
+    "value": "SI 2026/1183"
+   },
+   {
+    "label": "Geänderter Rechtsakt",
+    "value": "CIS (Amendment etc.) (EU Exit) Regulations 2019, S.I. 2019/325"
+   },
+   {
+    "label": "Kernänderung",
+    "value": "Befristete Anerkennung: sieben statt sechs Jahre"
+   },
+   {
+    "label": "Inkrafttreten",
+    "value": "16.12.2026"
+   },
+   {
+    "label": "Ermächtigung",
+    "value": "Reg. 67 Abs. 1 S.I. 2019/325"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Fondsgesellschaften",
+    "note": "EWR-Fonds in befristeter UK-Anerkennung",
+    "status": "betroffen",
+    "detail": "Relevant für Anbieter von EWR-OGAW oder Teilfonds in der befristeten Anerkennung. Laut bisheriger Darstellung betrifft das nur noch EWR-Geldmarktfonds."
+   },
+   {
+    "name": "Banken",
+    "note": "Bei UK-Vertrieb betroffener Fonds",
+    "status": "teilweise",
+    "detail": "Relevant, soweit sie betroffene EWR-Fonds im Vereinigten Königreich vertreiben. Dann sind Fristenplanung und Vertriebsfreigaben zu aktualisieren."
+   },
+   {
+    "name": "Wertpapierinstitute",
+    "note": "Bei UK-Vertrieb betroffener Fonds",
+    "status": "teilweise",
+    "detail": "Relevant, soweit sie betroffene EWR-Fonds im Vereinigten Königreich vertreiben. Die Verordnung selbst nennt keine neuen Vertriebspflichten."
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Reg. 2 Abs. 2; Reg. 62(3)(d)",
+    "title": "Befristete Anerkennung: sieben statt sechs Jahre",
+    "text": "Geändert wird Reg. 62 Abs. 3 Buchst. d der Collective Investment Schemes (Amendment etc.) (EU Exit) Regulations 2019 (S.I. 2019/325). Die Vorschrift steht im Zusammenhang mit der befristeten Anerkennung von EWR-OGAW und deren Teilfonds. Vorher: „6“. Nachher: „7“[1, 2]. Laut Explanatory Note verlängert sich damit die befristete Anerkennung von sechs auf sieben Jahre[1, 2]. Die Änderung ist materiell, weil sie die Dauer der Regelung betrifft. Institute sollten alle Fristen, Wiedervorlagen und Planungen anpassen, die noch auf der sechsjährigen Dauer beruhen."
+   },
+   {
+    "ref": "Reg. 1 Abs. 2",
+    "title": "Inkrafttreten am 16.12.2026",
+    "text": "Die Änderungsverordnung tritt am 16.12.2026 in Kraft[1, 2]. Sie wurde am 10.11.2026 erlassen und am 12.11.2026 dem Parlament vorgelegt[1, 2]. Für die Praxis ist der 16.12.2026 das Datum, ab dem der geänderte Wortlaut gilt. Interne Rechtsregister sollten bis dahin die alte Fassung und ab diesem Tag die neue Fassung ausweisen."
+   },
+   {
+    "ref": "Reg. 1 Abs. 3",
+    "title": "Geltung in allen genannten Landesteilen",
+    "text": "Die Verordnung erstreckt sich auf England und Wales, Schottland und Nordirland[1, 2]. Eine abweichende Dauer für einzelne dieser Landesteile sieht der Text nicht vor[1, 2]. Institute können die neue Dauer daher in ihrer Planung für diese Gebiete einheitlich ansetzen."
+   },
+   {
+    "ref": "Reg. 1 Abs. 1",
+    "title": "Zitiertitel der Änderungsverordnung",
+    "text": "Die Verordnung ist als Collective Investment Schemes (Amendment etc.) (EU Exit) (Amendment) Regulations 2026 zu zitieren[1, 2]. Ihr Titel unterscheidet sich vom geänderten Rechtsakt aus 2019 durch den zusätzlichen Bestandteil „(Amendment)“ und die Jahreszahl[1, 2]. Das ist keine eigene Pflicht. In Rechtsregistern sollten beide Akte aber getrennt erfasst und miteinander verknüpft werden."
+   }
+  ],
+  "todos": [
+   "Fristenkalender für betroffene EWR-Fonds von der sechsjährigen auf die siebenjährige Dauer umstellen und Wiedervorlagen mit Bezug auf Ende 2026 anpassen.",
+   "Bestand der EWR-Fonds und Teilfonds in der befristeten Anerkennung erheben und je Fonds Verantwortliche festlegen.",
+   "Rechtsregister um SI 2026/1183 mit Inkrafttreten am 16.12.2026 ergänzen und mit S.I. 2019/325 verknüpfen.",
+   "Dauerhafte Zugangslösung und Reform der Geldmarktfonds-Regeln im Regulatory Monitoring weiterverfolgen."
+  ],
+  "timeline": [
+   {
+    "date": "10.11.2026",
+    "label": "SI 2026/1183 erlassen",
+    "kind": "kern"
+   },
+   {
+    "date": "16.12.2026",
+    "label": "Inkrafttreten",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Eingangsformel und Eckdaten",
+    "items": [
+     "Das Instrument gehört zum Bereich Financial Services und trägt die Nummer 2026 No. 1183[1, 2].",
+     "Es wurde am 10.11.2026 erlassen, am 12.11.2026 dem Parlament vorgelegt und tritt am 16.12.2026 in Kraft[1, 2].",
+     "HM Treasury nutzt die Befugnis aus Reg. 67 Abs. 1 der CIS Regulations 2019[1, 2]. Laut Fußnote wurde S.I. 2019/325 durch den Financial Services Act 2021 (c. 22) geändert[1, 2].",
+     "Für HM Treasury zeichnen Christian Wakeford und Shaun Davies als zwei Lords Commissioners[1, 2]."
+    ]
+   },
+   {
+    "heading": "1. Citation, commencement and extent",
+    "items": [
+     "Abs. 1 legt den Zitiertitel Collective Investment Schemes (Amendment etc.) (EU Exit) (Amendment) Regulations 2026 fest[1, 2].",
+     "Abs. 2 bestimmt den 16.12.2026 als Tag des Inkrafttretens[1, 2].",
+     "Abs. 3 erstreckt die Verordnung auf England und Wales, Schottland und Nordirland[1, 2]."
+    ]
+   },
+   {
+    "heading": "2. Amendment of the CIS (Amendment etc.) (EU Exit) Regulations 2019",
+    "items": [
+     "Abs. 1 ordnet die Änderung der CIS Regulations 2019 an. Diese wurden laut Fußnote bereits durch den Financial Services Act 2021 und S.I. 2024/1215 geändert[1, 2].",
+     "Abs. 2 ersetzt in Reg. 62 Abs. 3 Buchst. d die „6“ durch die „7“. Der Klammerzusatz zur Fundstelle nennt die befristete Anerkennung von EWR-OGAW oder deren Teilfonds[1, 2]."
+    ]
+   },
+   {
+    "heading": "Explanatory Note (nicht Teil der Verordnung)",
+    "items": [
+     "Die Änderung betrifft die befristete Anerkennung für Zwecke von Part 17 FSMA 2000[1, 2].",
+     "Die Regelung zur befristeten Anerkennung von Fonds wird von sechs auf sieben Jahre verlängert[1, 2].",
+     "Eine vollständige Folgenabschätzung wurde nicht erstellt, weil keine oder keine erheblichen Auswirkungen auf den privaten, gemeinnützigen oder öffentlichen Sektor vorhergesehen werden[1, 2].",
+     "Die Explanatory Note gehört ausdrücklich nicht zum Verordnungstext[1, 2]. Maßgeblich für die Änderung ist der Wortlaut von Reg. 2[1, 2]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Was ändert SI 2026/1183 konkret?",
+    "a": "In Reg. 62(3)(d) der CIS Regulations 2019 wird die „6“ durch die „7“ ersetzt. Die befristete Anerkennung dauert damit sieben statt sechs Jahre[1, 2]."
+   },
+   {
+    "q": "Ab wann gilt die Verlängerung?",
+    "a": "Die Änderungsverordnung tritt am 16.12.2026 in Kraft. Erlassen wurde sie am 10.11.2026[1, 2]."
+   },
+   {
+    "q": "Welche Fonds sind betroffen?",
+    "a": "Die geänderte Fundstelle ist mit der befristeten Anerkennung von EWR-OGAW und deren Teilfonds bezeichnet[1, 2]. Laut Erläuterung, auf die sich die bisherige Darstellung stützt, nutzen nur noch EWR-Geldmarktfonds die Regelung."
+   },
+   {
+    "q": "Ist damit der dauerhafte Zugang zum UK-Markt geklärt?",
+    "a": "Nein. Die Verordnung ändert nur die Dauer der befristeten Anerkennung[1, 2]. Eine dauerhafte Zugangslösung und die Reform der Geldmarktfonds-Regeln stehen laut bisheriger Darstellung noch aus."
+   }
+  ],
+  "impact": "gering",
+  "open_points": [
+   "Die Quellenblöcke nennen weder die Bezeichnung TMPR noch das Enddatum Ende 2027 oder die Beschränkung der Nutzung auf EWR-Geldmarktfonds. Diese Angaben stammen aus der bestehenden Seite. Das Explanatory Memorandum liegt nicht im Wortlaut vor.",
+   "Zur dauerhaften Zugangslösung und zur Reform der Geldmarktfonds-Regeln enthalten die Quellenblöcke keine Angaben zu Inhalt oder Zeitplan.",
+   "Der Verordnungstext nennt weder den Beginn der Siebenjahresfrist noch ein taggenaues Enddatum. Auch der übrige Wortlaut von Reg. 62 liegt nicht vor."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Fristenüberwachung für die befristete Anerkennung",
+     "change": "Die Dauer in Reg. 62 Abs. 3 Buchst. d der CIS Regulations steigt ab dem 16.12.2026 von sechs auf sieben Jahre, sodass auf der alten Dauer beruhende Fristeinträge überholt sind[1, 2].",
+     "steps": [
+      "Compliance ermittelt alle Fristeinträge, Warnschwellen und Wiedervorlagen, die an die sechsjährige Dauer oder an Ende 2026 anknüpfen, und dokumentiert sie in einer Liste.",
+      "Der Fachbereich stellt die Einträge auf die Verlängerung bis Ende 2027 um und vermerkt SI 2026/1183 als Grundlage. Das taggenaue Enddatum wird vor der Erfassung rechtlich bestätigt.",
+      "Eine zweite Person gleicht die geänderten Einträge mit der Liste ab, sodass kein Eintrag mit altem Stand aktiv bleibt.",
+      "Compliance richtet eine Wiedervorlage mit ausreichendem Vorlauf vor Ende 2027 ein, zu der der Stand der Anschlusslösung je Fonds vorliegen soll."
+     ]
+    },
+    {
+     "name": "Bestandsabgleich der EWR-Fonds in der befristeten Anerkennung",
+     "change": "Die Verlängerung ist an der Fundstelle für EWR-OGAW und deren Teilfonds verankert, weshalb Institute wissen müssen, welche ihrer Fonds oder Vertriebsprodukte die befristete Anerkennung nutzen[1, 2].",
+     "steps": [
+      "Das Produktmanagement erstellt eine Liste aller EWR-Fonds und Teilfonds, die das Institut im Vereinigten Königreich auf Grundlage der befristeten Anerkennung anbietet oder vertreibt.",
+      "Die Rechtsabteilung gleicht für jeden Eintrag den Anerkennungsstatus ab und klärt Fälle, die keine Geldmarktfonds sind, weil laut bisheriger Darstellung nur noch EWR-Geldmarktfonds die Regelung nutzen.",
+      "Compliance hält das Ergebnis je Fonds mit Status, verantwortlicher Stelle und nächstem Prüftermin fest."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "UK-Vertriebs- und Produktplanung für EWR-Geldmarktfonds",
+     "change": "Die befristete Regelung läuft nach der bisherigen Darstellung ein Jahr länger bis Ende 2027, eine dauerhafte Zugangslösung steht aber noch aus.",
+     "steps": [
+      "Das Produktmanagement überarbeitet Planungen, die von einem Auslaufen Ende 2026 ausgehen, und legt eine aktualisierte Zeitplanung je Fonds vor.",
+      "Der Vertrieb stimmt Zusagen an Vertriebspartner und Kunden auf den neuen Zeitrahmen ab und stellt den Zugang nach Ende 2027 nicht als gesichert dar.",
+      "Das Produktmanagement beschreibt Szenarien für den Fall, dass bis Ende 2027 keine dauerhafte Lösung nutzbar ist, und legt dafür Entscheidungspunkte fest.",
+      "Vertriebe fragen bei den Fondsanbietern den Planungsstand je Produkt ab und dokumentieren die Antworten."
+     ]
+    },
+    {
+     "name": "Regulatory Monitoring zum UK-Fondszugang",
+     "change": "SI 2026/1183 ändert nur die Dauer der befristeten Anerkennung, sodass weitere Entwicklungen gesondert verfolgt werden müssen[1, 2].",
+     "steps": [
+      "Compliance nimmt die dauerhafte Zugangslösung und die Reform der Geldmarktfonds-Regeln als offene Themen in das Monitoring auf und benennt dafür eine verantwortliche Person.",
+      "Die verantwortliche Person berichtet neue Rechtsakte oder Verlautbarungen mit einer Einschätzung zu den Folgen je betroffenem Fonds.",
+      "Die Rechtsabteilung bestätigt am 16.12.2026 oder danach, dass das interne Rechtsregister die geänderte Fassung von Reg. 62 Abs. 3 Buchst. d ausweist[1, 2]."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Rechtsregister und interne Vorgaben zum UK-Fondsvertrieb",
+     "change": "Interne Unterlagen, die eine sechsjährige Dauer der befristeten Anerkennung nennen, sind ab dem 16.12.2026 nicht mehr aktuell[1, 2].",
+     "steps": [
+      "Die Rechtsabteilung erfasst SI 2026/1183 im Rechtsregister und verknüpft den Eintrag mit S.I. 2019/325.",
+      "Die Fachbereiche durchsuchen Vertriebsrichtlinien, Länderübersichten und Produktunterlagen nach der alten Dauer und nach einem Auslaufen Ende 2026 und erstellen eine Änderungsliste.",
+      "Die jeweiligen Dokumentverantwortlichen aktualisieren die Fundstellen, sodass die Unterlagen die siebenjährige Dauer und die offene Anschlusslösung korrekt wiedergeben."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Stellt Fristenüberwachung und Monitoring um und dokumentiert den Status der betroffenen Fonds.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Produktmanagement / Fachbereiche",
+     "detail": "Erhebt die betroffenen Fonds, aktualisiert die Zeitplanung und bereitet Szenarien für die Zeit nach der befristeten Regelung vor.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Vertrieb / Markt",
+     "detail": "Passt Aussagen gegenüber Vertriebspartnern und Kunden an den neuen Zeitrahmen an, ohne einen dauerhaften Zugang zuzusagen.",
+     "workload": "gering"
+    },
+    {
+     "name": "Rechtsabteilung",
+     "detail": "Pflegt das Rechtsregister, bestätigt den Anerkennungsstatus und klärt die Berechnung des Fristendes anhand von Reg. 62.",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, legislation.gov.uk",
+    "url": "https://www.legislation.gov.uk/uksi/2026/1183/made"
+   },
+   {
+    "label": "uksi 20261183 en",
+    "url": "https://www.legislation.gov.uk/uksi/2026/1183/pdfs/uksi_20261183_en.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-01",
+   "model": "sonnet",
+   "source": "HTML, 2 Quelle(n), 10036 Zeichen, gekürzt auf 8466",
+   "dropped": 2,
+   "tokens": 17442
+  }
+ },
  "vubericht-2026-11-27-bafin-va-nb-xbrl-taxonomie-1-2-0-zip": {
   "h1": "Entwurf XBRL-Taxonomie 1.2.0: Kapitalanlagemeldungen kleiner Versicherer und Pensionskassen",
   "seo_title": "BaFin XBRL-Taxonomie 1.2.0: Entwurf für Versicherer",
