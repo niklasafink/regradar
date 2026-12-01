@@ -664,14 +664,46 @@ export function thirdCountryResult(p: Profile, t: MatchTarget, rules: RuleResult
     : { ...base, status: "nein", grund: "Nicht einschlägig, weil EU-Recht ohne Tochter, Zweigniederlassung oder Zulassung in der EU hier keine eigene Pflicht auslöst. Das Vereinigte Königreich und die Schweiz gehören nicht zur EU." };
 }
 
+/* ---------- Rechtsraum-Sperre ---------- */
+
+const JUR_NAME: Record<string, string> = { LU: "Luxemburg", CH: "der Schweiz", AT: "Österreich", UK: "im Vereinigten Königreich" };
+
+/** Nationales Recht eines anderen Landes trifft ein Haus nicht, dessen Sitz
+    sicher woanders liegt, auch wenn die Analyse der Meldung keinen Ortsbezug
+    trägt (Befund 01.12.2026: KVG mit Sitz in Deutschland bekam FM-GwG,
+    CSSF- und SIX-Meldungen). Österreich und Luxemburg gehören zum EWR; „Sitz
+    in einem anderen EWR-Staat“ schließt sie nicht aus, deshalb zählen hier nur
+    ausdrückliche Angaben zu einem anderen Sitzland. Schweiz und UK sind
+    dagegen mit jedem EWR-Sitz ausgeschlossen (ruleValue leitet das ab). */
+export function jurisdictionGate(p: Profile, t: MatchTarget): MatchResult | undefined {
+  const jur = t.fw.jur;
+  if (!JUR_NAME[jur]) return undefined;
+  const elsewhere = (own: string) => ["sitz_de", "sitz_lu", "sitz_ch", "sitz_uk"].filter((s) => s !== own).some((s) => featureValue(p, s) === true);
+  const outside =
+    jur === "LU" ? featureValue(p, "sitz_lu") === false || elsewhere("sitz_lu")
+    : jur === "AT" ? featureValue(p, "sitz_at") === false || elsewhere("sitz_at")
+    : jur === "CH" ? ruleValue(p, "sitz_ch") === false
+    : ruleValue(p, "taetig_uk") === false;
+  if (!outside) return undefined;
+  return {
+    status: "nein", art: scopeForTarget(t)?.art, stufe: "regel", kostenUsd: 0, at: new Date().toISOString(),
+    merkmale: jur === "UK" ? ["taetig_uk"] : [`sitz_${jur.toLowerCase()}`, "sitz_de"],
+    grund: `Nicht einschlägig, weil das Recht ${jur === "UK" ? "" : "in "}${JUR_NAME[jur]} gilt und Ihr Haus dort nicht seinen Sitz hat.`,
+  };
+}
+
 /** Regel-Entscheidung für ein Ziel, falls die Analyse sie hergibt. */
 export function ruleFor(p: Profile, t: MatchTarget): MatchResult | undefined {
+  const gate = jurisdictionGate(p, t);
+  if (gate) return gate;
   const rules = ruleCheck(p, scopeForTarget(t));
   return thirdCountryResult(p, t, rules) ?? rules.decided;
 }
 
 async function computeOne(p: Profile, t: MatchTarget, opts: { noLlm?: boolean; persist: boolean }): Promise<MatchResult> {
   const scope = scopeForTarget(t);
+  const gate = jurisdictionGate(p, t);
+  if (gate) return gate;
   const rules = ruleCheck(p, scope);
   const abroad = thirdCountryResult(p, t, rules);
   if (abroad) return abroad;
@@ -804,11 +836,23 @@ export async function storedAll(p: Profile, resolve?: (key: string) => MatchTarg
   ]);
   const stored = rekey(rawStored), overrides = rekey(rawOverrides);
   const out: Record<string, MatchResult> = {};
+  const changed: Record<string, MatchResult> = {};
   for (const [k, r] of Object.entries(stored)) {
     // Gespeicherte Stände folgen der aktuellen Analyse (Regeln sind gratis).
     const t = resolve?.(k);
     const rule = t ? ruleFor(p, t) : undefined;
-    if (rule) { out[k] = rule; stored[k] = rule; } else if (r && !answered(p, r)) out[k] = r;
+    if (rule) {
+      out[k] = rule; stored[k] = rule;
+      // Geänderte Analysen und Regeln auch im Speicher nachziehen, damit Export
+      // und Newsletter keine veralteten Urteile lesen (Befund 01.12.2026).
+      if (!r || r.status !== rule.status || r.grund !== rule.grund || r.teile !== rule.teile) changed[k] = rule;
+    } else if (t && r?.stufe === "regel") {
+      // Früheres Regel-Urteil, das die aktuelle Analyse nicht mehr hergibt: neu prüfen.
+      continue;
+    } else if (r && !answered(p, r)) out[k] = r;
+  }
+  if (Object.keys(changed).length) {
+    await redis().hset(storeKey(p), changed).catch(() => 0);
   }
   for (const [k, o] of Object.entries(overrides)) if (o) out[k] = fromOverride(o, stored[k]);
   return out;

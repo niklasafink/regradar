@@ -588,7 +588,25 @@ def apply_guards(scope: dict, fw_id: str, fws: Dict[str, dict], arts: set, src: 
     # EBA-Leitlinien zu restriktiven Maßnahmen richten sich an Institute im
     # Zuständigkeitsbereich der EBA, nicht an Versicherer.
     if "ebasanctions" in fam:
-        groups = [g for g in groups if not INSURERS & set(g["alle"])]
+        groups = [g for g in groups if not INSURERS & set(g["alle"]) and not {"kvg_ogaw", "kvg_aif"} & set(g["alle"])]
+    # Pflichten, die nicht Institute treffen (Befund 01.12.2026, Nachprüfung
+    # an drei Institutsprofilen): DORA-Oversight richtet sich an ESAs und kritische
+    # IKT-Drittdienstleister, ESG-Ratings sind Anbieterrecht.
+    if fw_id in ("doraoversight", "esgrating"):
+        scope["art"] = "keine_institute"
+        scope["adressaten"] = []
+        return scope
+    # AI Act: Anbieter- und Definitionspflichten treffen Institute nur als
+    # Betreiber eines KI-Systems; CRA nur mit kritischer Infrastruktur.
+    for fam_id, must in (("aiact", "ki_systeme"), ("cra", "kritis")):
+        if fam_id in fam:
+            for g in groups:
+                if must not in g["alle"]:
+                    g["alle"].append(must)
+    # PRIIPs-VO Art. 2 Abs. 2: Einlagen sind ausgenommen, Bausparverträge sind
+    # Einlagengeschäft.
+    if "priips" in fam:
+        scope["ausschluesse"] = (scope.get("ausschluesse") or []) + [{"alle": ["bausparkasse"]}]
     # LkSG: nur ab 1.000 Beschäftigten in Deutschland.
     if "lksg" in fam:
         for g in groups:

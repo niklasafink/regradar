@@ -68,6 +68,8 @@ Die Regeln 11 bis 15 stammen aus der Nachprüfung vom 11.11.2026 an zehn Institu
 
 Der Abgleich auf der Website (`web/lib/relevance/match.ts`, `ruleValue` und `ruleCheck`) ergänzt, was sich aus dem Profil sicher ergibt: EWR-Institute, die in Deutschland nur im grenzüberschreitenden Dienstleistungsverkehr tätig sind (§ 53b KWG, ohne Zweigniederlassung), bekommen deutsche Vorgaben nur, soweit sie Verbraucher schützen; nachgeordnete Unternehmen tragen keine konsolidierten Pflichten; G-SRI scheidet bei weniger bedeutenden Instituten aus.
 
+Nachprüfung vom 01.12.2026 (drei Institutsprofile, KVG, Bausparkasse und Versicherer, Opus-Gegenprüfung, je rund 46 von 50 Stichproben richtig): `apply_guards` setzt zusätzlich durch, dass DORA-Oversight und ESG-Ratings "keine_institute" sind, AI-Act-Gruppen immer "ki_systeme" und CRA-Gruppen immer "kritis" tragen, PRIIPs Bausparkassen ausschließt (Einlagen, Art. 2 Abs. 2) und EBA-Sanktionsleitlinien nicht KVGen treffen. Auf der Website (`match.ts`) sperrt `jurisdictionGate` nationales Recht anderer Länder (LU, CH, AT, UK) bei sicher anderem Sitz, `scopeForTarget` (`scopes.ts`) ergänzt den Ortsbezug, wenn ein nationales Kind-Rahmenwerk die Analyse des EU-Elternteils erbt, und `storedAll` schreibt geänderte Regel-Urteile in den Speicher zurück. Offen: österreichisches Aufsichtsrecht (BWG, VAG 2016, FMA-Mindeststandards) fehlt als Rahmenwerk, und der Katalog hat kein `sitz_at`.
+
 ## Kosten
 
 Modell: `OPENROUTER_SCOPE_MODEL` (Standard `google/gemini-2.5-flash`), etwa 0,3 Cent je Update. Wochenbremse `SCOPE_WEEKLY_BUDGET_USD` (Standard 0,8 USD). Ein erstmaliger Nachlauf über alle Updates (`python3 -m regradar scope --backfill`) ignoriert die Bremse einmalig.

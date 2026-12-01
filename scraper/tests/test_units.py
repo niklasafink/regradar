@@ -603,6 +603,21 @@ class ScopeGuards(unittest.TestCase):
         _, ids = self._run("ukmar", [["ki_crr", "sitz_de"], ["wpi"], ["wpi", "sitz_uk"]])
         self.assertEqual(ids, {("ki_crr", "taetig_uk"), ("wpi", "taetig_uk")})
 
+    def test_anbieterrecht_keine_institute(self):
+        self.FWS["doraoversight"] = {"jur": "EU", "parent": "dora"}
+        out, ids = self._run("doraoversight", [["ki_crr"], ["wpi"]])
+        self.assertEqual((out["art"], ids), ("keine_institute", set()))
+
+    def test_aiact_nur_mit_ki_systeme(self):
+        self.FWS["aiact"] = {"jur": "EU"}
+        _, ids = self._run("aiact", [["ki_crr"], ["wpi", "ki_systeme"]])
+        self.assertEqual(ids, {("ki_crr", "ki_systeme"), ("wpi", "ki_systeme")})
+
+    def test_priips_ohne_bausparkassen(self):
+        self.FWS["priips"] = {"jur": "EU"}
+        out, _ = self._run("priips", [["ki_crr", "privatkunden"]])
+        self.assertIn({"alle": ["bausparkasse"]}, out["ausschluesse"])
+
     def test_marisk_ohne_wertpapierinstitute(self):
         _, ids = self._run("marisk", [["ki_crr", "sitz_de"], ["wpi", "sitz_de"]])
         self.assertEqual(ids, {("ki_crr", "sitz_de")})
