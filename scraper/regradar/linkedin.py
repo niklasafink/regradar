@@ -130,6 +130,10 @@ def _items_by_day(live: dict) -> Dict[dt.date, List[dict]]:
     hinweg (dieselbe Meldung kann in mehreren Rahmenwerken hängen)."""
     out: Dict[dt.date, Dict[str, dict]] = {}
     for fw, ups in live.get("updates", {}).items():
+        # Der Tagespost richtet sich an Institute unter deutscher und EU-Aufsicht;
+        # britisches Recht bleibt draußen (Entscheidung 01.12.2026).
+        if fw.startswith("uk"):
+            continue
         for u in ups:
             key = u.get("sl") or u.get("url") or u["ti"]["de"]
             day = dt.datetime.strptime(u["d"], "%d.%m.%Y").date()

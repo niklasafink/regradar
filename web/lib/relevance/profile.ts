@@ -130,14 +130,16 @@ export async function profileFromRegistry(registryId: string, origin: Profile["o
     const lu = /Luxemburg|Luxembourg/i.test(reg.address);
     setFact(p, "sitz_de", false, "register");
     setFact(p, "taetig_de", true, "register");
-    // Ob ein Sitz außerhalb Luxemburgs im EWR liegt, sagt die Anschrift
-    // nicht sicher (Drittstaaten-Zweigstellen): nur der Luxemburg-Fall steht fest.
-    if (lu) {
-      setFact(p, "sitz_lu", true, "register");
-      setFact(p, "sitz_eu", false, "abgeleitet");
-    } else {
-      setFact(p, "sitz_eu", true, "register");
-      setFact(p, "sitz_lu", false, "abgeleitet");
+    // Der Staat am Ende der Anschrift entscheidet. Das Vereinigte Königreich
+    // und die Schweiz gehören nicht zur EU; andere Drittstaaten und unklare
+    // Anschriften bleiben ohne Sitz-Merkmal, statt als EU zu gelten.
+    const seat = lu ? "sitz_lu"
+      : /(Vereinigtes Königreich|Großbritannien|United Kingdom)\s*$/i.test(reg.address) ? "sitz_uk"
+      : /(Schweiz|Switzerland)\s*$/i.test(reg.address) ? "sitz_ch"
+      : [...EEA].some((c) => reg.address.trim().endsWith(countryName(c))) ? "sitz_eu" : null;
+    if (seat) {
+      setFact(p, seat, true, "register");
+      for (const other of ["sitz_lu", "sitz_ch", "sitz_uk", "sitz_eu"]) if (other !== seat) setFact(p, other, false, "abgeleitet");
     }
   }
 
@@ -309,6 +311,8 @@ export function questionIds(p: Profile): string[] {
   if (p.facts.sitz_de !== true) ids = ["taetig_de", ...ids];
   // Britisches Recht: Häuser mit UK-Sitz bekommen die UK-Merkmale, alle anderen
   // können eine UK-Tätigkeit angeben (ohne Angabe gilt sie als nicht gegeben).
+  // Sitz außerhalb der EU: Ohne EU-Präsenz wirkt EU-Recht nur ausnahmsweise.
+  if (p.facts.sitz_uk === true || p.facts.sitz_ch === true) ids = ["taetig_eu", ...ids];
   if (p.facts.sitz_uk === true) {
     ids = [...ids, ...(f("ki_crr") || f("ki") ? ["uk_sddt", "uk_ringfenced"] : []), "uk_enhanced_smcr", "uk_client_assets", "uk_appointed_reps", "uk_motor_finance"];
   } else ids = [...ids, "taetig_uk"];

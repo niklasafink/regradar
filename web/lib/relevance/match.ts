@@ -20,6 +20,8 @@
 // sich KI-Ergebnisse (relm:<Signatur>). Vom Nutzer gesetzte Status
 // (relo:1:<Profil>) gehen allem vor und lösen keine Prüfung aus. Server-only.
 
+import type { Txt } from "../base";
+import thirdCountryJson from "./thirdcountry.json";
 import { featureById, featureLabel, FEATURE_IDS, FEATURES } from "./catalog";
 import { BudgetError, chatJson, MODELS } from "./llm";
 import { changedFeatures, featureValue, profileSignature, profileValues, type Profile, type Tri } from "./profile";
@@ -637,14 +639,42 @@ export function offlineEstimate(p: Profile, t: MatchTarget, scope: Scope | undef
    RELEVANCE_LLM=1 prüft für solche Ziele wieder die KI. */
 const LLM_ENABLED = process.env.RELEVANCE_LLM === "1";
 
+/* ---------- Sitz in einem Drittstaat ---------- */
+
+/* Das Vereinigte Königreich und die Schweiz gehören nicht zur EU. Die Regeln
+   zu EU-Recht tragen kein Ortsmerkmal (SCOPE.md Regel 11), deshalb gilt hier
+   für Häuser ohne EU-Präsenz: EU-Recht nur, wo es über die EU hinaus wirkt
+   (thirdcountry.json, Recherche an den Rechtstexten, 01.12.2026). */
+const THIRD_COUNTRY = thirdCountryJson as unknown as Record<string, { bedingung: Txt; beleg: string } | undefined>;
+const THIRD_COUNTRY_FACTS = ["sitz_uk", "sitz_ch", "taetig_eu", "taetig_de"];
+
+export const outsideEU = (p: Profile): boolean =>
+  (featureValue(p, "sitz_uk") === true || featureValue(p, "sitz_ch") === true)
+  && featureValue(p, "taetig_eu") !== true && featureValue(p, "taetig_de") !== true;
+
+export function thirdCountryResult(p: Profile, t: MatchTarget, rules: RuleResult): MatchResult | undefined {
+  if ((t.fw.jur !== "EU" && t.fw.jur !== "DE") || !outsideEU(p) || rules.decided?.status === "nein") return undefined;
+  const base = { art: rules.decided?.art, stufe: "regel" as const, kostenUsd: 0, at: new Date().toISOString(), merkmale: THIRD_COUNTRY_FACTS };
+  // Deutsches Recht setzt eine Tätigkeit in Deutschland voraus; bejaht das
+  // Profil sie, greift diese Regel nicht mehr.
+  if (t.fw.jur === "DE") return { ...base, status: "nein", grund: "Nicht einschlägig ohne Tätigkeit in Deutschland. Sind Sie dort tätig, geben Sie das im Institutsprofil an." };
+  const reach = THIRD_COUNTRY[t.fw.id];
+  return reach
+    ? { ...base, status: "unsicher", grund: `Für Institute ohne Tochter, Zweigniederlassung oder Zulassung in der EU nur unter einer Bedingung: ${reach.bedingung.de} (${reach.beleg})` }
+    : { ...base, status: "nein", grund: "Nicht einschlägig, weil EU-Recht ohne Tochter, Zweigniederlassung oder Zulassung in der EU hier keine eigene Pflicht auslöst. Das Vereinigte Königreich und die Schweiz gehören nicht zur EU." };
+}
+
 /** Regel-Entscheidung für ein Ziel, falls die Analyse sie hergibt. */
 export function ruleFor(p: Profile, t: MatchTarget): MatchResult | undefined {
-  return ruleCheck(p, scopeForTarget(t)).decided;
+  const rules = ruleCheck(p, scopeForTarget(t));
+  return thirdCountryResult(p, t, rules) ?? rules.decided;
 }
 
 async function computeOne(p: Profile, t: MatchTarget, opts: { noLlm?: boolean; persist: boolean }): Promise<MatchResult> {
   const scope = scopeForTarget(t);
   const rules = ruleCheck(p, scope);
+  const abroad = thirdCountryResult(p, t, rules);
+  if (abroad) return abroad;
   if (rules.decided) return rules.decided;
   if (!LLM_ENABLED) return offlineEstimate(p, t, scope, rules);
   const key = cacheKey(t, profileSignature(p));

@@ -1,0 +1,326 @@
+{
+ "dora": {
+  "wirkung": "unsicher",
+  "bedingung": {
+   "de": "Gilt nur, wenn das Unternehmen IKT-Dienstleistungen für EU-Finanzunternehmen erbringt: dann vertragliche Vorgaben nach Art. 28 bis 30 und bei Einstufung als kritischer IKT-Drittdienstleister die EU-Aufsicht samt Pflicht zur EU-Tochter.",
+   "en": "Applies only if the firm provides ICT services to EU financial entities: contractual requirements under Art. 28 to 30 and, if designated as a critical ICT third-party provider, EU oversight including the duty to set up an EU subsidiary."
+  },
+  "beleg": "Art. 28–31 DORA",
+  "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+ },
+ "dorathirdparty": {
+  "wirkung": "unsicher",
+  "bedingung": {
+   "de": "Gilt nur mittelbar, wenn das Unternehmen IKT-Dienstleistungen für EU-Finanzunternehmen erbringt: deren Verträge müssen die Mindestinhalte nach Art. 30 DORA enthalten und das Unternehmen erscheint in deren Informationsregister.",
+   "en": "Applies only indirectly if the firm provides ICT services to EU financial entities: their contracts must contain the minimum terms of Art. 30 DORA and the firm appears in their register of information."
+  },
+  "beleg": "Art. 28 Abs. 3, Art. 30 DORA",
+  "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+ },
+ "doraoversight": {
+  "wirkung": "unsicher",
+  "bedingung": {
+   "de": "Gilt, wenn die ESAs das Unternehmen als kritischen IKT-Drittdienstleister einstufen; dann muss es binnen 12 Monaten eine Tochter in der EU gründen und unterliegt dem federführenden Überwacher.",
+   "en": "Applies if the ESAs designate the firm as a critical ICT third-party provider; it must then establish an EU subsidiary within 12 months and is subject to the Lead Overseer."
+  },
+  "beleg": "Art. 31 Abs. 12, Art. 33–35 DORA",
+  "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+ },
+ "nis2": {
+  "wirkung": "unsicher",
+  "bedingung": {
+   "de": "Gilt nur, wenn das Unternehmen in der EU Dienste wie Cloud, Rechenzentrum, verwaltete (Sicherheits-)Dienste oder Vertrauensdienste anbietet; dann muss es einen Vertreter in der EU benennen.",
+   "en": "Applies only if the firm offers services in the EU such as cloud, data centre, managed (security) services or trust services; it must then designate a representative in the EU."
+  },
+  "beleg": "Art. 26 Abs. 1 Buchst. b, Abs. 3 NIS-2-RL",
+  "url": "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+ },
+ "sanctions": {
+  "wirkung": "unsicher",
+  "bedingung": {
+   "de": "Gilt für jedes Geschäft, das ganz oder teilweise in der EU abgewickelt wird (etwa über EU-Banken, EU-Zahlungswege oder EU-Gegenparteien), sowie für Mitarbeiter mit Staatsangehörigkeit eines EU-Mitgliedstaats.",
+   "en": "Applies to any business done in whole or in part within the EU (e.g. via EU banks, EU payment channels or EU counterparties) and to staff who are nationals of an EU Member State."
+  },
+  "beleg": "Art. 13 VO (EU) Nr. 833/2014 und gleichlautende Klauseln der übrigen Sanktionsverordnungen",
+  "url": "https://eur-lex.europa.eu/eli/reg/2014/833/oj"
+ },
+ "crr3": {
+  "wirkung": "unsicher",
+  "bedingung": {
+   "de": "Gilt ab 11.01.2027, wenn das Unternehmen Kunden in der EU grenzüberschreitend Kredite gewährt, Einlagen annimmt oder Garantien stellt: dann braucht es grundsätzlich eine zugelassene Zweigstelle, außer bei Anfrage allein auf Initiative des Kunden oder Geschäften mit EU-Instituten.",
+   "en": "Applies from 11 January 2027 if the firm lends, takes deposits or issues guarantees cross-border to EU clients: it then generally needs an authorised branch, except where the client approaches it on its own exclusive initiative or for business with EU institutions."
+  },
+  "beleg": "Art. 21c CRD (i. d. F. RL (EU) 2024/1619)",
+  "url": "https://eur-lex.europa.eu/eli/dir/2024/1619/oj"
+ },
+ "ebatcb": {
+  "wirkung": "unsicher",
+  "bedingung": {
+   "de": "Gilt nur, wenn das Unternehmen wegen Art. 21c CRD eine Drittlandzweigstelle in der EU zulassen muss oder will.",
+   "en": "Applies only if the firm must or wants to have a third-country branch authorised in the EU because of Art. 21c CRD."
+  },
+  "beleg": "Art. 21c, Art. 48a ff. CRD",
+  "url": "https://eur-lex.europa.eu/eli/dir/2024/1619/oj"
+ },
+ "ebaqualholdings": {
+  "wirkung": "unsicher",
+  "bedingung": {
+   "de": "Gilt, wenn das Unternehmen eine qualifizierte Beteiligung (ab 10 %) an einem EU-Kredit- oder Wertpapierinstitut oder Versicherer erwerben oder aufstocken will; die Anzeige trifft auch Erwerber aus Drittstaaten.",
+   "en": "Applies if the firm intends to acquire or increase a qualifying holding (10 % or more) in an EU credit institution, investment firm or insurer; the notification duty also covers acquirers from third countries."
+  },
+  "beleg": "Art. 22 CRD, Art. 11 MiFID II, Art. 57 Solvency II",
+  "url": "https://eur-lex.europa.eu/eli/dir/2013/36/oj"
+ },
+ "mifid": {
+  "wirkung": "unsicher",
+  "bedingung": {
+   "de": "Gilt, wenn das Unternehmen Wertpapierdienstleistungen an Kunden in der EU erbringt: Drittstaatenregime mit ESMA-Registrierung oder nationaler Zulassung, Grenzen der Anfrage auf Kundeninitiative und Handelspflicht für Derivate mit EU-Gegenparteien.",
+   "en": "Applies if the firm provides investment services to clients in the EU: third-country regime with ESMA registration or national authorisation, limits of reverse solicitation and the derivatives trading obligation with EU counterparties."
+  },
+  "beleg": "Art. 39–42 MiFID II, Art. 28, 46–49 MiFIR",
+  "url": "https://eur-lex.europa.eu/eli/reg/2014/600/oj"
+ },
+ "mar": {
+  "wirkung": "unsicher",
+  "bedingung": {
+   "de": "Gilt weltweit für Handlungen zu Finanzinstrumenten, die an einem EU-Handelsplatz gehandelt werden oder deren Kurs davon abhängt: Insiderverbot, Marktmanipulation, Meldung verdächtiger Aufträge, Insiderlisten und Eigengeschäfte für Emittenten.",
+   "en": "Applies worldwide to conduct concerning financial instruments traded on an EU trading venue or whose price depends on them: insider dealing, market manipulation, suspicious order reporting, insider lists and managers' transactions for issuers."
+  },
+  "beleg": "Art. 2 Abs. 4 MAR",
+  "url": "https://eur-lex.europa.eu/eli/reg/2014/596/oj"
+ },
+ "priips": {
+  "wirkung": "unsicher",
+  "bedingung": {
+   "de": "Gilt, wenn das Unternehmen verpackte Anlageprodukte herstellt oder an Kleinanleger in der EU vertreibt oder dazu berät; dann ist vorher ein Basisinformationsblatt nötig.",
+   "en": "Applies if the firm manufactures packaged investment products for, or sells or advises on them to, retail investors in the EU; a key information document is then required beforehand."
+  },
+  "beleg": "Art. 5, 13 PRIIPs-VO",
+  "url": "https://eur-lex.europa.eu/eli/reg/2014/1286/oj"
+ },
+ "prospectus": {
+  "wirkung": "unsicher",
+  "bedingung": {
+   "de": "Gilt, wenn das Unternehmen Wertpapiere in der EU öffentlich anbietet oder an einem geregelten Markt der EU zulassen lässt.",
+   "en": "Applies if the firm offers securities to the public in the EU or seeks their admission to an EU regulated market."
+  },
+  "beleg": "Art. 1, 3, 28–29 ProspektVO",
+  "url": "https://eur-lex.europa.eu/eli/reg/2017/1129/oj"
+ },
+ "csdr": {
+  "wirkung": "unsicher",
+  "bedingung": {
+   "de": "Gilt, wenn das Unternehmen an EU-Handelsplätzen handelt oder über einen EU-Zentralverwahrer abwickelt: Abwicklung T+1 ab 11.10.2027 und Strafzahlungen bei gescheiterter Abwicklung, meist über den Verwahrer weitergegeben.",
+   "en": "Applies if the firm trades on EU trading venues or settles via an EU CSD: T+1 settlement from 11 October 2027 and cash penalties for settlement fails, usually passed on by the custodian."
+  },
+  "beleg": "Art. 5 Abs. 2, Art. 7 CSDR",
+  "url": "https://eur-lex.europa.eu/eli/reg/2014/909/oj"
+ },
+ "mica": {
+  "wirkung": "unsicher",
+  "bedingung": {
+   "de": "Gilt, wenn das Unternehmen Kryptowerte-Dienstleistungen für Kunden in der EU erbringt (ohne Zulassung nur auf deren ausschließliche Initiative), Kryptowerte in der EU öffentlich anbietet oder mit Kryptowerten handelt, die zum Handel in der EU zugelassen sind (Marktmissbrauchsregeln).",
+   "en": "Applies if the firm provides crypto-asset services to EU clients (without authorisation only at their exclusive initiative), offers crypto-assets to the public in the EU or deals in crypto-assets admitted to trading in the EU (market abuse rules)."
+  },
+  "beleg": "Art. 59, 61, 86–92 MiCA",
+  "url": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj"
+ },
+ "ebamicaholdings": {
+  "wirkung": "unsicher",
+  "bedingung": {
+   "de": "Gilt, wenn das Unternehmen eine qualifizierte Beteiligung an einem EU-Emittenten vermögenswertereferenzierter Token oder an einem EU-Kryptowerte-Dienstleister erwerben oder aufstocken will.",
+   "en": "Applies if the firm intends to acquire or increase a qualifying holding in an EU issuer of asset-referenced tokens or an EU crypto-asset service provider."
+  },
+  "beleg": "Art. 41, 83 MiCA",
+  "url": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj"
+ },
+ "aifmd2": {
+  "wirkung": "unsicher",
+  "bedingung": {
+   "de": "Gilt, wenn das Unternehmen als Nicht-EU-Verwalter AIF in der EU vertreibt (nationale Vertriebsregeln, Transparenz- und Meldepflichten) oder als Unterauslagerungsnehmer Portfolios für EU-Verwalter steuert.",
+   "en": "Applies if the firm, as a non-EU manager, markets AIFs in the EU (national private placement, transparency and reporting duties) or manages portfolios as a delegate of EU managers."
+  },
+  "beleg": "Art. 20, 42 AIFMD (i. d. F. RL (EU) 2024/927)",
+  "url": "https://eur-lex.europa.eu/eli/dir/2024/927/oj"
+ },
+ "sfdr": {
+  "wirkung": "unsicher",
+  "bedingung": {
+   "de": "Gilt, wenn das Unternehmen als Nicht-EU-AIF-Verwalter Fonds nach Art. 42 AIFMD in der EU vertreibt oder Finanzprodukte in der EU als nachhaltig bewirbt.",
+   "en": "Applies if the firm, as a non-EU AIFM, markets funds in the EU under Art. 42 AIFMD or promotes financial products in the EU as sustainable."
+  },
+  "beleg": "Art. 2 Nr. 1 Buchst. b, Nr. 4 SFDR (AIFM i. S. v. Art. 4 Abs. 1 Buchst. b AIFMD)",
+  "url": "https://eur-lex.europa.eu/eli/reg/2019/2088/oj"
+ },
+ "taxonomy": {
+  "wirkung": "unsicher",
+  "bedingung": {
+   "de": "Gilt, wenn das Unternehmen der SFDR unterliegt (etwa beim Vertrieb von AIF nach Art. 42 AIFMD) oder als Emittent am geregelten Markt der EU nachhaltigkeitsberichtspflichtig ist.",
+   "en": "Applies if the firm is subject to the SFDR (e.g. when marketing AIFs under Art. 42 AIFMD) or must report on sustainability as an issuer on an EU regulated market."
+  },
+  "beleg": "Art. 5–8 Taxonomie-VO",
+  "url": "https://eur-lex.europa.eu/eli/reg/2020/852/oj"
+ },
+ "ucits": {
+  "wirkung": "unsicher",
+  "bedingung": {
+   "de": "Gilt nur mittelbar, wenn das Unternehmen als Auslagerungsnehmer das Portfolio eines EU-OGAW verwaltet; die Vorgaben zur Auslagerung und zur Zusammenarbeit der Aufseher treffen die EU-Verwaltungsgesellschaft und werden vertraglich weitergegeben.",
+   "en": "Applies only indirectly if the firm manages the portfolio of an EU UCITS as a delegate; the delegation and supervisory cooperation requirements bind the EU management company and are passed on by contract."
+  },
+  "beleg": "Art. 13 OGAW-RL",
+  "url": "https://eur-lex.europa.eu/eli/dir/2009/65/oj"
+ },
+ "crs": {
+  "wirkung": "unsicher",
+  "bedingung": {
+   "de": "Gilt, wenn das Unternehmen Kryptowerte-Dienstleistungen für Nutzer mit Wohnsitz in der EU erbringt; dann Registrierung und Meldung in einem Mitgliedstaat, außer es meldet bereits in einem anerkannten Drittstaat nach CARF.",
+   "en": "Applies if the firm provides crypto-asset services to users resident in the EU; it must then register and report in one Member State unless it already reports in a qualified non-Union jurisdiction under CARF."
+  },
+  "beleg": "Art. 8ad Abs. 7 RL 2011/16/EU (i. d. F. DAC8)",
+  "url": "https://eur-lex.europa.eu/eli/dir/2023/2226/oj"
+ },
+ "solvency": {
+  "wirkung": "unsicher",
+  "bedingung": {
+   "de": "Gilt, wenn das Unternehmen in der EU belegene Risiken direkt versichern will (nur über zugelassene Zweigniederlassung) oder EU-Erstversicherer rückversichert, deren Anrechnung von der Gleichwertigkeit des Drittstaats abhängt.",
+   "en": "Applies if the firm wants to write direct insurance of EU risks (only via an authorised branch) or reinsures EU cedants, whose capital relief depends on equivalence of the third country."
+  },
+  "beleg": "Art. 162, 172 Solvency II",
+  "url": "https://eur-lex.europa.eu/eli/dir/2009/138/oj"
+ },
+ "emir": {
+  "wirkung": "unsicher",
+  "bedingung": {
+   "de": "Gilt, wenn das Unternehmen OTC-Derivate mit EU-Gegenparteien abschließt: Clearingpflicht und Besicherung, sofern es bei Sitz in der EU selbst pflichtig wäre; zwischen zwei Drittstaatparteien nur bei unmittelbarer, wesentlicher und vorhersehbarer Wirkung in der EU.",
+   "en": "Applies if the firm enters into OTC derivatives with EU counterparties: clearing and margin duties where it would be subject if established in the EU; between two third-country parties only with a direct, substantial and foreseeable effect in the EU."
+  },
+  "beleg": "Art. 4 Abs. 1 Buchst. a Ziff. iv und v, Art. 11 Abs. 12 EMIR",
+  "url": "https://eur-lex.europa.eu/eli/reg/2012/648/oj"
+ },
+ "sftr": {
+  "wirkung": "unsicher",
+  "bedingung": {
+   "de": "Gilt, wenn das Unternehmen Finanzinstrumente weiterverwendet, die ihm eine EU-Gegenpartei als Sicherheit gestellt hat; dann gelten die Bedingungen für die Weiterverwendung.",
+   "en": "Applies if the firm reuses financial instruments provided as collateral by an EU counterparty; the conditions for reuse then apply."
+  },
+  "beleg": "Art. 2 Abs. 1 Buchst. d Ziff. ii, Art. 15 SFTR",
+  "url": "https://eur-lex.europa.eu/eli/reg/2015/2365/oj"
+ },
+ "bmr": {
+  "wirkung": "unsicher",
+  "bedingung": {
+   "de": "Gilt, wenn das Unternehmen Referenzwerte bereitstellt, die in der EU als kritisch oder signifikant verwendet werden oder als EU-Klimabenchmark gelten; dann braucht es Gleichwertigkeit, Anerkennung oder Übernahme, sonst ist die Verwendung in der EU beschränkt.",
+   "en": "Applies if the firm administers benchmarks used in the EU that are critical or significant or are EU climate benchmarks; it then needs equivalence, recognition or endorsement, otherwise their use in the EU is restricted."
+  },
+  "beleg": "Art. 29–33 BMR (i. d. F. VO (EU) 2025/914)",
+  "url": "https://eur-lex.europa.eu/eli/reg/2025/914/oj"
+ },
+ "dsgvo": {
+  "wirkung": "unsicher",
+  "bedingung": {
+   "de": "Gilt, wenn das Unternehmen Personen in der EU Waren oder Dienstleistungen anbietet oder ihr Verhalten in der EU beobachtet; dann ist in der Regel auch ein Vertreter in der EU zu benennen.",
+   "en": "Applies if the firm offers goods or services to individuals in the EU or monitors their behaviour in the EU; a representative in the EU must then usually be designated."
+  },
+  "beleg": "Art. 3 Abs. 2, Art. 27 DSGVO",
+  "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+ },
+ "aiact": {
+  "wirkung": "unsicher",
+  "bedingung": {
+   "de": "Gilt, wenn das Unternehmen KI-Systeme in der EU in Verkehr bringt oder wenn die Ausgabe seiner KI-Systeme in der EU verwendet wird, etwa bei Kreditwürdigkeitsprüfungen für EU-Kunden.",
+   "en": "Applies if the firm places AI systems on the EU market or if the output of its AI systems is used in the EU, for example credit scoring for EU customers."
+  },
+  "beleg": "Art. 2 Abs. 1 Buchst. a und c KI-VO",
+  "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+ },
+ "fida": {
+  "wirkung": "unsicher",
+  "bedingung": {
+   "de": "Gilt nach dem Vorschlag, wenn das Unternehmen als Finanzinformationsdienstleister auf Kundendaten von EU-Finanzinstituten zugreifen will; dann Zulassung und rechtlicher Vertreter in der EU (Vorschlag, noch nicht verabschiedet).",
+   "en": "Under the proposal, applies if the firm wants to access customer data held by EU financial institutions as a financial information service provider; it then needs authorisation and a legal representative in the EU (proposal, not yet adopted)."
+  },
+  "beleg": "Art. 12–13 FiDA-Vorschlag COM(2023) 360",
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52023PC0360"
+ },
+ "csrd": {
+  "wirkung": "unsicher",
+  "bedingung": {
+   "de": "Gilt, wenn Wertpapiere des Unternehmens an einem geregelten Markt der EU zugelassen sind und es mehr als 1.000 Beschäftigte und 450 Mio. EUR Umsatz hat; ohne EU-Tochter oder -Zweigniederlassung greift Art. 40a nicht.",
+   "en": "Applies if the firm's securities are admitted to an EU regulated market and it has more than 1,000 employees and EUR 450 million turnover; without an EU subsidiary or branch Art. 40a does not apply."
+  },
+  "beleg": "Art. 4 Abs. 5 Transparenz-RL i. V. m. Art. 19a RL 2013/34/EU (Schwellen i. d. F. RL (EU) 2026/470)",
+  "url": "https://eur-lex.europa.eu/eli/dir/2026/470/oj"
+ },
+ "lksg": {
+  "wirkung": "unsicher",
+  "bedingung": {
+   "de": "Gilt ab Juli 2028, wenn das Unternehmen im vorletzten Geschäftsjahr mehr als 1,5 Mrd. EUR Nettoumsatz in der EU erzielt hat, auch ohne EU-Tochter.",
+   "en": "Applies from July 2028 if the firm generated more than EUR 1.5 billion net turnover in the EU in the financial year before last, even without an EU subsidiary."
+  },
+  "beleg": "Art. 2 Abs. 2 Buchst. a CSDDD (i. d. F. RL (EU) 2026/470)",
+  "url": "https://eur-lex.europa.eu/eli/dir/2026/470/oj"
+ },
+ "ris": {
+  "wirkung": "unsicher",
+  "bedingung": {
+   "de": "Gilt nach Verabschiedung, soweit das Unternehmen über MiFIR-Drittstaatenregime, PRIIPs oder AIF-Vertrieb nach Art. 42 AIFMD Kleinanleger oder Kunden in der EU bedient (Paket noch nicht im Amtsblatt).",
+   "en": "Once adopted, applies to the extent the firm serves EU retail investors or clients via the MiFIR third-country regime, PRIIPs or AIF marketing under Art. 42 AIFMD (package not yet published in the Official Journal)."
+  },
+  "beleg": "Änderungen an MiFID II, PRIIPs-VO und AIFMD (COM(2023) 279 und 278)",
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52023PC0279"
+ },
+ "securitisation": {
+  "wirkung": "unsicher",
+  "bedingung": {
+   "de": "Gilt mittelbar, wenn das Unternehmen als Originator oder Sponsor Verbriefungen an EU-Investoren verkauft: diese dürfen nur investieren, wenn Selbstbehalt und Offenlegung nach EU-Vorgaben nachgewiesen sind.",
+   "en": "Applies indirectly if the firm sells securitisations as originator or sponsor to EU investors: they may only invest if risk retention and disclosure to EU standards are evidenced."
+  },
+  "beleg": "Art. 5 Abs. 1 Buchst. b, d und e Verbriefungs-VO",
+  "url": "https://eur-lex.europa.eu/eli/reg/2017/2402/oj"
+ },
+ "cra": {
+  "wirkung": "unsicher",
+  "bedingung": {
+   "de": "Gilt ab 11.12.2027, wenn das Unternehmen Software oder Geräte mit digitalen Elementen, etwa eine Banking-App, auf dem EU-Markt bereitstellt.",
+   "en": "Applies from 11 December 2027 if the firm makes software or hardware with digital elements, such as a banking app, available on the EU market."
+  },
+  "beleg": "Art. 2 Abs. 1, Art. 18–19 CRA",
+  "url": "https://eur-lex.europa.eu/eli/reg/2024/2847/oj"
+ },
+ "krzwmg": {
+  "wirkung": "unsicher",
+  "bedingung": {
+   "de": "Gilt, wenn das Unternehmen notleidende Kredite von EU-Banken kauft; dann muss es schriftlich einen Vertreter in der EU benennen.",
+   "en": "Applies if the firm purchases non-performing loans from EU banks; it must then designate a representative in the EU in writing."
+  },
+  "beleg": "Art. 19 RL (EU) 2021/2167",
+  "url": "https://eur-lex.europa.eu/eli/dir/2021/2167/oj"
+ },
+ "esgrating": {
+  "wirkung": "unsicher",
+  "bedingung": {
+   "de": "Gilt, wenn das Unternehmen ESG-Ratings an Finanzunternehmen oder kapitalmarktorientierte Unternehmen in der EU vertreibt oder dort veröffentlicht; dann Gleichwertigkeit, Übernahme oder Anerkennung durch ESMA nötig.",
+   "en": "Applies if the firm distributes ESG ratings to financial undertakings or listed companies in the EU or publishes them there; it then needs equivalence, endorsement or recognition by ESMA."
+  },
+  "beleg": "Art. 2 Abs. 1, Art. 10–12 VO (EU) 2024/3005",
+  "url": "https://eur-lex.europa.eu/eli/reg/2024/3005/oj"
+ },
+ "dataact": {
+  "wirkung": "unsicher",
+  "bedingung": {
+   "de": "Gilt, wenn das Unternehmen Cloud- oder andere Datenverarbeitungsdienste für Kunden in der EU erbringt (Pflichten zum Anbieterwechsel) oder Daten vernetzter Produkte an Empfänger in der EU bereitstellt.",
+   "en": "Applies if the firm provides cloud or other data processing services to customers in the EU (switching obligations) or makes data from connected products available to recipients in the EU."
+  },
+  "beleg": "Art. 1 Abs. 3 Buchst. a, c und f Data Act",
+  "url": "https://eur-lex.europa.eu/eli/reg/2023/2854/oj"
+ },
+ "greenbond": {
+  "wirkung": "unsicher",
+  "bedingung": {
+   "de": "Gilt, wenn das Unternehmen Anleihen mit der Bezeichnung „European Green Bond“ ausgibt, die Anlegern in der EU angeboten werden, oder in der EU Anleihen als ökologisch nachhaltig vermarktet (freiwillige Vorlagen).",
+   "en": "Applies if the firm issues bonds using the 'European Green Bond' designation made available to investors in the EU, or markets bonds in the EU as environmentally sustainable (optional templates)."
+  },
+  "beleg": "Art. 1 VO (EU) 2023/2631",
+  "url": "https://eur-lex.europa.eu/eli/reg/2023/2631/oj"
+ }
+}

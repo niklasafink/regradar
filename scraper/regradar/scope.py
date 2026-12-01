@@ -532,7 +532,7 @@ def extend_dora_kwg(scope: dict) -> dict:
 # neu laufen zu lassen (Befunde 11.11.2026, Nachprüfung an zehn
 # Institutsprofilen). Die Regeln stehen auch in SCOPE.md, damit neue Analysen
 # sie von vornherein einhalten.
-LOC = {"sitz_de", "sitz_lu", "sitz_eu", "taetig_de", "sitz_ch", "taetig_ch", "sitz_uk", "taetig_uk"}
+LOC = {"sitz_de", "sitz_lu", "sitz_eu", "taetig_de", "sitz_ch", "taetig_ch", "sitz_uk", "taetig_uk", "taetig_eu"}
 # Ortsmerkmale fremder Rechtsräume: Schweizer Recht (jur "CH") knüpft nie an sie an.
 FOREIGN_FOR_CH = {"sitz_de", "taetig_de", "sitz_lu", "sitz_eu"}
 INSURERS = {"versicherer_leben", "versicherer_kranken", "versicherer_schaden", "rueckversicherer",

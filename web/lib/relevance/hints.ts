@@ -300,6 +300,11 @@ export const HINTS: Record<string, Hint> = {
     pruefen: ["Ist das Institut von der FCA oder PRA zugelassen oder dort mit einer Zweigstelle tätig?"],
     quelle: "Companies House, FCA Financial Services Register",
   },
+  taetig_eu: {
+    hinweis: "Ein Institut mit Sitz außerhalb der EU hat dort eine eigene Präsenz oder Zulassung.",
+    pruefen: ["Gibt es eine Tochtergesellschaft, Zweigniederlassung oder Zulassung in einem EU-Staat?"],
+    quelle: "Konzernstruktur, Register der EU-Aufsichtsbehörden",
+  },
   taetig_uk: {
     hinweis: "Das Institut ist im Vereinigten Königreich tätig, über Sitz, Zweigstelle, Tochter oder grenzüberschreitendes Geschäft.",
     pruefen: ["Gibt es eine Zweigstelle, eine FCA- oder PRA-Erlaubnis oder gezieltes Geschäft mit Kunden im Vereinigten Königreich?"],
