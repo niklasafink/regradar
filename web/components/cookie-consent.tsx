@@ -8,8 +8,9 @@ import { useStore } from "@/lib/store";
  * Cookie-/Consent-Banner nach Vorbild vergabehero.eu (Karte unten rechts).
  *
  * Ohne Einwilligung läuft nur notwendige Technik (Hosting, Sprachwahl).
- * DataFast und Google Analytics (nur wenn NEXT_PUBLIC_GA_ID gesetzt) laden
- * erst nach der Analyse-Einwilligung; sie deckt auch die Verknüpfung mit der
+ * DataFast läuft ohne Einwilligung cookielos (reine Reichweitenmessung), die
+ * volle Variante und Google Analytics (nur wenn NEXT_PUBLIC_GA_ID gesetzt)
+ * laden erst nach der Analyse-Einwilligung; sie deckt auch die Verknüpfung mit der
  * Newsletter-E-Mail ab (identify-Guard in lib/track.ts). So steht es in der
  * Datenschutzerklärung.
  */
@@ -42,12 +43,18 @@ function writeConsent(analytics: boolean): Consent {
 
 let dataFastLoaded = false;
 
-function loadDataFast() {
+/** Ohne Einwilligung die cookielose Variante (kein Cookie, tägliche Hash-ID
+    auf dem Server), mit Einwilligung die volle Variante. Pro Seitenaufruf
+    wird nur eine geladen; nach Einwilligung greift die volle ab dem
+    nächsten Seitenaufruf. */
+function loadDataFast(consented: boolean) {
   if (dataFastLoaded || typeof document === "undefined") return;
   dataFastLoaded = true;
   const s = document.createElement("script");
   s.defer = true;
-  s.src = "https://datafa.st/js/script.js";
+  s.src = consented
+    ? "https://datafa.st/js/script.js"
+    : "https://datafa.st/js/script.cookieless.js";
   s.dataset.websiteId = "dfid_7B0yBIFRvLP0qQU8RjMFI";
   s.dataset.domain = "regradar.de";
   document.head.appendChild(s);
@@ -65,7 +72,7 @@ function dropDataFastCookies() {
 }
 
 function loadAnalytics() {
-  loadDataFast();
+  loadDataFast(true);
   loadGoogleAnalytics();
 }
 
@@ -140,7 +147,10 @@ export function CookieConsent() {
     const stored = readConsent();
     if (!stored) setVisible(true);
     if (stored?.analytics) loadAnalytics();
-    else dropDataFastCookies();
+    else {
+      dropDataFastCookies();
+      loadDataFast(false);
+    }
     const open = () => {
       setAnalytics(readConsent()?.analytics ?? false);
       setSettings(true);

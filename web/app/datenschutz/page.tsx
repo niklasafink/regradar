@@ -104,10 +104,15 @@ export default function Datenschutz() {
 
             <h3>DataFast (Webanalyse)</h3>
             <p>
-              Sofern Sie darin eingewilligt haben, nutzen wir den Analysedienst DataFast
-              (datafa.st) des Anbieters JustShipIt Pte. Ltd., Singapur, um die Nutzung unserer
-              Website auszuwerten (z.&nbsp;B. aufgerufene Seiten, Herkunftsquelle, Browser,
-              Land). DataFast setzt hierzu einen Cookie mit einer zufälligen Besucherkennung
+              Wir nutzen den Analysedienst DataFast (datafa.st) des Anbieters JustShipIt Pte.
+              Ltd., Singapur, um die Nutzung unserer Website auszuwerten (z.&nbsp;B.
+              aufgerufene Seiten, Herkunftsquelle, Browser, Land). Ohne Ihre Einwilligung
+              läuft DataFast cookielos: Es wird kein Cookie gesetzt und nichts auf Ihrem Gerät
+              gespeichert; Besucher werden nur über eine serverseitig gebildete, täglich
+              wechselnde Kennung gezählt, die nicht über mehrere Tage verknüpft wird.
+              Rechtsgrundlage ist unser berechtigtes Interesse an einer
+              Reichweitenmessung nach Art. 6 Abs. 1 lit. f DSGVO. Sofern Sie eingewilligt
+              haben, setzt DataFast einen Cookie mit einer zufälligen Besucherkennung
               (Speicherdauer 12 Monate), um wiederkehrende Besucher zu erkennen und
               Nutzungsverläufe zuzuordnen.
             </p>
@@ -115,9 +120,9 @@ export default function Datenschutz() {
               Wenn Sie sich für unseren Newsletter anmelden, verknüpfen wir Ihre E-Mail-Adresse
               mit diesem Besuchsprofil, um zu verstehen, über welche Wege Nutzer zu unserem
               Newsletter finden und wie unser Angebot genutzt wird. Rechtsgrundlage für den
-              Einsatz von DataFast einschließlich dieser Verknüpfung ist Ihre Einwilligung nach
-              Art. 6 Abs. 1 lit. a DSGVO und § 25 Abs. 1 TDDDG; ohne Einwilligung wird DataFast
-              nicht geladen und es findet keine Verknüpfung statt. Sie können Ihre Einwilligung
+              Einsatz des Cookies von DataFast und dieser Verknüpfung ist Ihre Einwilligung nach
+              Art. 6 Abs. 1 lit. a DSGVO und § 25 Abs. 1 TDDDG; ohne Einwilligung findet
+              keine Verknüpfung und keine Cookie-Speicherung statt. Sie können Ihre Einwilligung
               jederzeit über die <ConsentSettingsLink className="underline underline-offset-2" />{" "}
               mit Wirkung für die Zukunft widerrufen.
             </p>
