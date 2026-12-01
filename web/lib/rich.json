@@ -74455,6 +74455,318 @@
    "tokens": 61303
   }
  },
+ "ukcoll-2026-08-13-ps26-17-strengere-liquiditaetssteuerung-fuer-uk-ucits-und-nurs": {
+  "h1": "Liquiditätsrisikomanagement für UK UCITS und NURS (FCA PS26/17)",
+  "seo_title": "FCA PS26/17: Liquiditätsmanagement UCITS und NURS",
+  "meta_description": "FCA PS26/17: Neue Regeln zu Anti-Dilution-Tools, Liquiditätsbeurteilung und Stresstests für UK UCITS und NURS, gültig ab 01.02.2027.",
+  "lead": "Die FCA hat mit PS26/17 die Regeln zum Liquiditätsrisikomanagement für AFMs von UK UCITS und NURS finalisiert. Sie gelten ab 01.02.2027, für einzelne Punkte gilt eine Übergangsfrist bis 01.08.2027[1, 2].",
+  "aka": [
+   "PS26/17",
+   "CP25/38 Policy Statement",
+   "Anti-dilution tools UK",
+   "Enhancing fund liquidity risk management",
+   "COLL Liquiditätsmanagement"
+  ],
+  "summary": "Alle AFMs von UK UCITS und NURS müssen Anti-Dilution-Tools (ADTs) verfügbar halten und Richtlinien und Verfahren zu deren Einsatz haben. Ob und wann ein ADT aktiviert wird, bleibt im Ermessen des AFM[2].\n\nFür die Kalibrierung gilt neue Guidance: Der AFM soll explizite und implizite Liquiditätskosten jeder Transaktion berücksichtigen, um das Liquiditätsprofil des Fonds zu erhalten. Die Pflicht, die tatsächlichen Kosten für den Fonds abzubilden (COLL 6.3.7CG Abs. 2), entfällt[2].\n\nDie Listed-asset-Presumption entfällt. Die Ausnahme für kürzlich emittierte Wertpapiere im Eligible-market-Test bleibt, wird aber von einem Jahr auf 20 Geschäftstage nach Emission verkürzt[2].\n\nNeue Guidance zu Liquiditäts-Stresstests und guter Praxis im Liquiditätsmanagement kommt ins Handbook[1, 2].\n\nDie Regeln gelten ab 01.02.2027. Für Prospektanpassung und die verkürzte Ausnahme gilt eine Übergangsfrist bis 01.08.2027[1, 2].",
+  "overview": [
+   "Hintergrund ist die Veröffentlichung neuer IOSCO-Empfehlungen zum Liquiditätsrisikomanagement von Fonds im Mai 2025, die auf den überarbeiteten FSB-Empfehlungen von 2023 zu Liquiditätsinkongruenz in offenen Fonds beruhen. Die FCA hat ihre Regeln daraufhin überprüft und in CP25/38 gezielte Verbesserungen vorgeschlagen. Die Konsultation endete am 23.02.2026, es gingen 9 Antworten ein[1, 2].",
+   "PS26/17 gilt für AFMs von UK UCITS und NURS, für MiFID-Investmentmanager mit delegierter Portfolioverwaltung und für Verwahrstellen. Die AFM bleibt letztverantwortlich für das Liquiditätsrisikomanagement. Eine separate Konsultation zu inhärent illiquiden Anlagen wie Immobilienfonds folgt bald[1, 2]."
+  ],
+  "facts": [
+   {
+    "label": "Kennung",
+    "value": "PS26/17, bezieht sich auf CP25/38"
+   },
+   {
+    "label": "Veröffentlichung",
+    "value": "13.08.2026"
+   },
+   {
+    "label": "Inkrafttreten",
+    "value": "01.02.2027"
+   },
+   {
+    "label": "Übergangsfrist",
+    "value": "bis 01.08.2027 für einzelne Regeln"
+   },
+   {
+    "label": "Eligible-market-Ausnahme",
+    "value": "20 Geschäftstage statt 1 Jahr"
+   },
+   {
+    "label": "Konsultationsantworten",
+    "value": "9"
+   }
+  ],
+  "audience": [
+   {
+    "name": "AFMs",
+    "note": "Verwalter von UK UCITS und NURS",
+    "detail": "Müssen ADTs verfügbar halten, Richtlinien und Verfahren einführen, Prospekte anpassen und die Liquiditätsbeurteilung verschärfen.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Portfoliomanager",
+    "note": "MiFID-Manager mit Delegation",
+    "detail": "Betroffen, wenn der AFM die Portfolioverwaltung eines UCITS oder NURS an sie delegiert hat.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Verwahrstellen",
+    "note": "Verwahrstellen autorisierter Fonds",
+    "detail": "Nennt das Dokument als Adressaten. Konkrete Pflichten nennen die verfügbaren Auszüge nicht.",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Kap. 2",
+    "title": "ADTs verpflichtend verfügbar",
+    "text": "AFMs von UCITS und NURS müssen ADTs verfügbar haben sowie Richtlinien und Verfahren, die Verwässerung erkennen, die Auswirkung je Bewertungszeitpunkt beurteilen und das einzusetzende ADT festlegen. Die Aktivierung bleibt im Ermessen des AFM, feste Auslöser wie Rücknahmeschwellen gibt es nicht. Institute müssen ihre Verfahren dokumentieren[2]."
+   },
+   {
+    "ref": "Kap. 3, COLL 6.3.7CG",
+    "title": "Kalibrierung: Kosten statt true cost",
+    "text": "Die Guidance empfiehlt, die expliziten und impliziten Liquiditätskosten jeder Transaktion zu berücksichtigen, um das Liquiditätsprofil zu erhalten. Der Verweis auf die tatsächlichen Kosten für den Fonds (true cost) ist gestrichen. Klargestellt ist, dass Vertical slicing nicht für jede Transaktion erwartet wird[2]."
+   },
+   {
+    "ref": "COLL 6.3.8BR",
+    "title": "Rückblickende Überprüfung",
+    "text": "Die Regel ist umformuliert. AFMs müssen beurteilen, inwieweit ADTs in der Vergangenheit zur fairen Behandlung der Anteilinhaber geführt haben. Die Regel wurde insgesamt neu strukturiert[2]."
+   },
+   {
+    "ref": "COLL 6.3.7AR (2)(b)",
+    "title": "Dual-priced Fonds",
+    "text": "Der Entwurf beschrieb den Mechanismus als Ermessen des AFM bei Ausgabe- und Rücknahmepreisen. Nach Kritik ist er neu gefasst. Der AFM hat Verfahren zur Kostenallokation bei der Preisfestsetzung und kann Sonderregeln für große Geschäfte vorsehen[2]."
+   },
+   {
+    "ref": "Kap. 3",
+    "title": "Feeder-Fonds nicht ausgenommen",
+    "text": "Eine Ausnahme von der ADT-Pflicht für Feeder-Fonds lehnt die FCA ab[2]."
+   },
+   {
+    "ref": "Kap. 4",
+    "title": "Listed-asset-Presumption entfällt",
+    "text": "Ein AFM darf nicht mehr annehmen, dass ein an einem Eligible market gehandeltes Wertpapier die Rücknahmefähigkeit nicht gefährdet. Die ähnliche Vermutung für Geldmarktinstrumente (COLL 5.2.7HR (3)) bleibt[2]."
+   },
+   {
+    "ref": "Kap. 4",
+    "title": "Verkürzte Ausnahme für Neuemissionen",
+    "text": "Die Ausnahme vom Eligible-market-Test für kürzlich emittierte Wertpapiere bleibt, wird aber auf 20 Geschäftstage nach Emission zur Zulassung verkürzt, statt 1 Jahr. Die Verkürzung gilt erst nach der Übergangsfrist bis 01.08.2027[1, 2]."
+   },
+   {
+    "ref": "Kap. 4",
+    "title": "Weitere Liquiditätsvorgaben",
+    "text": "Vorgeschlagen waren das Verbot von Derivaten auf noch nicht zugelassene Neuemissionen, die Berücksichtigung von Interessenkonflikten zwischen Anlegern und strengere Stresstest-Vorgaben. Zur Endfassung liegen nur Auszüge der Konsultationsvorschläge vor[2]."
+   },
+   {
+    "ref": "Kap. 4",
+    "title": "Neue Guidance Stresstests",
+    "text": "Neue Handbook-Guidance zu Liquiditäts-Stresstests auf Basis einer UK-Fassung der ESMA-Leitlinien sowie zu guter Praxis im Liquiditätsmanagement[2]."
+   },
+   {
+    "ref": "Übergang",
+    "title": "Fristen und Prospekte",
+    "text": "Inkrafttreten am 01.02.2027. Die Prospektanpassung darf bis zur nächsten Aktualisierung aus anderem Anlass oder bis 12 Monate nach Inkrafttreten der Regeln erfolgen, spätestens aber in der Übergangsfrist bis 01.08.2027[1, 2]."
+   }
+  ],
+  "todos": [
+   "Lücken zwischen vorhandenen ADT-Verfahren und den neuen Anforderungen je Fonds feststellen und bis 01.02.2027 schließen.",
+   "Eligible-market-Test und Bestandsfonds auf Positionen in Neuemissionen prüfen, die künftig innerhalb von 20 Geschäftstagen zugelassen sein müssen.",
+   "Prospekte um Erläuterung der ADT-Richtlinien ergänzen, Frist bis 01.08.2027.",
+   "Stresstest-Verfahren mit der neuen Handbook-Guidance abgleichen."
+  ],
+  "timeline": [
+   {
+    "date": "23.02.2026",
+    "label": "Konsultation endet",
+    "kind": "schritt"
+   },
+   {
+    "date": "13.08.2026",
+    "label": "PS26/17 veröffentlicht",
+    "kind": "kern"
+   },
+   {
+    "date": "01.02.2027",
+    "label": "Inkrafttreten",
+    "kind": "frist"
+   },
+   {
+    "date": "01.08.2027",
+    "label": "Ende Übergangsfrist",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Kapitel 1: Summary",
+    "items": [
+     "Anlass sind die IOSCO-Empfehlungen vom Mai 2025 auf Basis der FSB-Empfehlungen von 2023[2].",
+     "Die Konsultation endete am 23.02.2026 mit 9 Antworten, die Rückmeldung war überwiegend zustimmend[2].",
+     "Die Regeln gelten ab 01.02.2027, teils mit Übergang bis 01.08.2027[2].",
+     "Eine weitere Konsultation zu illiquiden Anlagen wie Immobilienfonds folgt, ebenso zu kleinen Änderungen am LTAF-Regime[2].",
+     "Die Kosten-Nutzen-Analyse bleibt unverändert, Nettokosten rund 13,7 Mio. GBP, jährlich rund 1,6 Mio. GBP[2]."
+    ]
+   },
+   {
+    "heading": "Kapitel 2: Promoting effective use of anti-dilution tools",
+    "items": [
+     "Alle AFMs müssen ADTs sowie Richtlinien und Verfahren zu ihrem Einsatz haben[2].",
+     "Die Aktivierung und Kalibrierung bleiben im Ermessen des AFM[2].",
+     "Soft closure bleibt unverändert, mit 60 Tagen Vorankündigung, und wird weiter beobachtet[2].",
+     "CP26/28 betrifft das Liquiditätsmanagement für AIFMs nicht autorisierter AIFs[2]."
+    ]
+   },
+   {
+    "heading": "Kapitel 3: Calibration of anti-dilution tools",
+    "items": [
+     "Kalibrierung berücksichtigt explizite und implizite Kosten, die true-cost-Formulierung entfällt[2].",
+     "Für NURS mit illiquiden Anlagen gilt keine Sonderregel, Spread oder Anpassung sollen angenommene Handelskosten illiquider Positionen abbilden[2].",
+     "Rückblickende Überprüfung nach COLL 6.3.8BR umformuliert[2].",
+     "Dual-priced Fonds: Mechanismus neu beschrieben[2].",
+     "Keine Ausnahme für Feeder-Fonds[2].",
+     "Prospektangaben bleiben weitgehend wie konsultiert, mit Anpassungsfrist[2]."
+    ]
+   },
+   {
+    "heading": "Kapitel 4: UCITS schemes and NURS liquidity risk management",
+    "items": [
+     "Listed-asset-Presumption entfällt, Geldmarktinstrumente behalten ihre Vermutung[2].",
+     "Ausnahme für Neuemissionen auf 20 Geschäftstage verkürzt[2].",
+     "Vorschlag: Derivate auf nicht zugelassene Neuemissionen untersagen[2].",
+     "Neue Guidance zu Stresstests und guter Praxis, einschließlich der Erwartung, dass tägliche Handelbarkeit nicht stets optimal ist[2]."
+    ]
+   },
+   {
+    "heading": "Kapitel 5: Other matters",
+    "items": [
+     "Der verfügbare Auszug enthält dieses Kapitel nicht. Es wird hier nicht dargestellt[2]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Ab wann gelten die neuen Regeln?",
+    "a": "Ab 01.02.2027. Für Prospektanpassung und die verkürzte Ausnahme für Neuemissionen gilt eine Übergangsfrist bis 01.08.2027[1, 2]."
+   },
+   {
+    "q": "Müssen AFMs ADTs aktivieren?",
+    "a": "Sie müssen ADTs verfügbar halten und Verfahren haben. Wann sie aktiviert werden, entscheidet der AFM, soweit Verwässerung ein wesentliches Risiko darstellt[2]."
+   },
+   {
+    "q": "Was ändert sich beim Eligible-market-Test?",
+    "a": "Die Listed-asset-Presumption entfällt. Die Ausnahme für Neuemissionen wird auf 20 Geschäftstage nach Emission verkürzt, statt 1 Jahr[2]."
+   }
+  ],
+  "impact": "mittel",
+  "open_points": [
+   "Der Quelltext enthält nur Kapitel 1 bis 4 teilweise, Kapitel 5 und der Rechtstext (Appendix 1) fehlen.",
+   "Die Seite nennt als Stand 21.10.2026 eine Aktualisierung der S. 28 und 33 wegen geänderter Nummerierung, der Inhalt ist nicht dargestellt.",
+   "Konkrete Pflichten der Verwahrstellen sind nicht belegt."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "ADT-Aktivierungs- und Wirksamkeitskontrolle",
+     "change": "AFMs müssen ADTs verfügbar halten und deren Einsatz sowie die rückblickende Wirkung nach COLL 6.3.8BR beurteilen. Das erfordert eine dokumentierte Kontrolle[2].",
+     "steps": [
+      "Die Fachbereiche dokumentieren je Fonds, welches ADT eingesetzt wird und nach welchen Kriterien Verwässerung festgestellt wird.",
+      "Das Risikomanagement führt eine regelmäßige Überprüfung durch, die beurteilt, inwieweit ADTs die faire Behandlung der Anteilinhaber bewirkt haben.",
+      "Die Geschäftsleitung erhält die Ergebnisse zur Würdigung und Challenge."
+     ]
+    },
+    {
+     "name": "Eligible-market-Test für Neuemissionen",
+     "change": "Die Ausnahme für kürzlich emittierte Wertpapiere verkürzt sich auf 20 Geschäftstage und die Listed-asset-Presumption entfällt[2].",
+     "steps": [
+      "Das Portfoliomanagement erfasst alle Bestandspositionen in Neuemissionen ohne Zulassung.",
+      "Das Risikomanagement prüft bei jedem Erwerb, ob die Zulassung innerhalb von 20 Geschäftstagen gesichert ist.",
+      "Die Liquidität wird je Wertpapier und Markt dokumentiert."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Kalibrierung und Preisfestsetzung",
+     "change": "Explizite und implizite Liquiditätskosten sind je Transaktion zu berücksichtigen, um das Liquiditätsprofil zu erhalten[2].",
+     "steps": [
+      "Das Portfoliomanagement definiert Kostenmodelle auf Basis früherer Transaktionen oder Marktdaten.",
+      "Die Bewertungsstelle wendet bei Fonds mit gemischtem Portfolio angenommene Handelskosten illiquider Positionen im Spread an.",
+      "Die Abweichung vom Zielprofil wird laufend dokumentiert."
+     ]
+    },
+    {
+     "name": "Liquiditäts-Stresstests",
+     "change": "Neue Handbook-Guidance auf Basis einer UK-Fassung der ESMA-Leitlinien[2].",
+     "steps": [
+      "Das Risikomanagement gleicht das bestehende Stresstest-Konzept mit der Guidance ab.",
+      "Lücken werden vor dem 01.02.2027 behoben.",
+      "Die Ergebnisse werden der Geschäftsleitung vorgelegt."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Liquiditätsrisiko- und ADT-Richtlinie",
+     "change": "Richtlinien und Verfahren müssen Erkennung, Beurteilung und Auswahl des ADT regeln[2].",
+     "steps": [
+      "Die Rechtsabteilung ergänzt die Richtlinie um die drei Pflichtinhalte.",
+      "Governance- und Challenge-Prozesse durch die Geschäftsleitung werden aufgenommen.",
+      "Die Richtlinie wird vor dem 01.02.2027 freigegeben."
+     ]
+    },
+    {
+     "name": "Fondsprospekte",
+     "change": "Die ADT-Richtlinien sind im Prospekt zu erläutern, mit Übergangsfrist bis 01.08.2027[2].",
+     "steps": [
+      "Die Fachbereiche listen alle Prospekte mit Änderungsbedarf auf.",
+      "Die Anpassung wird mit der nächsten ohnehin geplanten Aktualisierung verbunden.",
+      "Die Frist 01.08.2027 wird überwacht."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Produktmanagement / Fachbereiche",
+     "detail": "Passt Fondsprospekte, Kalibrierung und Redemption Terms an.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Überwacht die Umsetzung und die Prüfung der Guidance.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Rechtsabteilung",
+     "detail": "Passt Prospekte und Richtlinien an.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Vorstand / Aufsichtsrat",
+     "detail": "Übernimmt Governance und Challenge der Liquiditätssteuerung.",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, fca.org.uk",
+    "url": "https://www.fca.org.uk/publications/policy-statements/ps26-17-enhancing-fund-liquidity-risk-management"
+   },
+   {
+    "label": "ps26-17",
+    "url": "https://www.fca.org.uk/publication/policy/ps26-17.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-01",
+   "model": "sonnet",
+   "source": "HTML, 2 Quelle(n), 43734 Zeichen, gekürzt auf 43943",
+   "dropped": 1,
+   "tokens": 25714
+  }
+ },
  "ukcoll-2026-10-08-cp26-35-ruecknahmefristen-fuer-fonds-mit-illiquiden-anlagen": {
   "h1": "Rücknahmefristen für illiquide NURS-Fonds: FCA-Konsultation (CP26/35)",
   "seo_title": "CP26/35: Rücknahmefristen für illiquide NURS-Fonds",
@@ -74871,6 +75183,325 @@
    "source": "HTML, 2 Quelle(n), 269977 Zeichen, gekürzt auf 73675",
    "dropped": 0,
    "tokens": 51458
+  }
+ },
+ "ukconsumercredit-2026-11-23-ps26-24-vereinfachte-regeln-fuer-kreditwerbung-in-conc-3": {
+  "h1": "FCA PS26/24: Vereinfachte Kreditwerberegeln in CONC 3 (PS26/24)",
+  "seo_title": "CONC 3 Kreditwerbung: FCA PS26/24 vereinfacht Regeln",
+  "meta_description": "FCA streicht überholte Werberegeln in CONC 3 und setzt auf die Consumer Duty. Neu ist nur CONC 3.5.11R zu Sicherheiten, mit 3 Monaten Umsetzungsfrist.",
+  "lead": "Die FCA hat am 23.11.2026 die finalen Regeln zur Vereinfachung der Werberegeln für Verbraucherkredite in CONC 3 veröffentlicht. Sie gelten für Kreditgeber, Vermittler und Gibraltar-Firmen, überwiegend sofort, die Änderung zu Sicherheiten ab 23.02.2027.",
+  "aka": [
+   "PS26/24",
+   "CP26/15 Ergebnis",
+   "CONC 3 Vereinfachung",
+   "FCA Consumer Credit Financial Promotions",
+   "Representative APR Single APR"
+  ],
+  "summary": "Die FCA streicht in CONC 3 mehrere Regeln und Hinweise, die sie für zu detailliert, veraltet oder mit der Consumer Duty doppelt hält. Statt der Einzelvorgaben gilt das Ergebnis der Duty zum Kundenverständnis (PRIN 2A.5.3R) zusammen mit der beibehaltenen Regel, dass Werbung klar, redlich und nicht irreführend sein muss (CONC 3.3.1R)[1, 3].\n\nEntfallen sind unter anderem die Beispiele in CONC 3.3.10G Nr. 1 bis 5, die Regel zu eingeschränkten Ausdrücken (CONC 3.5.12R) und das gesamte Kapitel CONC 3.6 zu Krediten, die auf Grundstücken gesichert sind. Die Beispiele in CONC 3.3.10G Nr. 6 bis 8 zu Schuldenlösungen wandern nach CONC 3.9[2, 3].\n\nEine echte Verschärfung gibt es nur bei CONC 3.5.11R: Auf eine Sicherheit oder einen Bürgen muss die Werbung hinweisen, wenn sie verlangt wird oder wahrscheinlich verlangt wird. Dafür gilt eine Umsetzungsfrist von 3 Monaten, also bis 23.02.2027[3].\n\nBei nur einem beworbenen APR darf das Wort representative entfallen. Das ist eine Erleichterung, die die FCA wegen breiter Zustimmung aus der Diskussion übernommen hat, ohne förmlich dazu zu konsultieren[3].\n\nBisher zulässige Werbung bleibt zulässig, außer bei Sicherheiten. Der Teil des Papiers zu APR und Kostenangaben endet ohne Regeländerung, die FCA forscht und konsultiert weiter und will das mit der Reform des Consumer Credit Act abstimmen[1, 3].",
+  "overview": [
+   "Nach der Einführung der Consumer Duty hatte die FCA zugesagt, ihre Werberegeln für Verbraucherkredite auf Überschneidungen zu prüfen. Im April 2026 folgte CP26/15 mit einem Konsultationsteil zu CONC 3 und einem Diskussionsteil zu APR und Kostenangaben. Die Konsultation lief vom 29.04.2026 bis 17.06.2026, es gingen 80 Antworten ein. Die meisten unterstützten die Vereinfachung[1, 2, 3].",
+   "PS26/24 bestätigt die Vorschläge im Kern und ändert nur zwei Punkte: den Wortlaut von CONC 3.5.11R und den Wegfall der Umsetzungsfrist für alles außer 3.5.11R. Hinzu kommt der Wegfall von representative bei einem einzigen APR sowie eine Klarstellung für Gibraltar-Firmen, auf die CONC 3 anwendbar ist. Zu alternativen Kostenangaben schlägt die FCA noch keine Regeln vor, sie sammelt weiter Evidenz und will die Ergebnisse mit der Reform des Consumer Credit Act abstimmen[3]."
+  ],
+  "facts": [
+   {
+    "label": "Dokument",
+    "value": "FCA Policy Statement PS26/24, Antwort auf CP26/15"
+   },
+   {
+    "label": "Veröffentlicht",
+    "value": "23.11.2026"
+   },
+   {
+    "label": "Geltung",
+    "value": "Überwiegend sofort, CONC 3.5.11R nach 3 Monaten (23.02.2027)"
+   },
+   {
+    "label": "Betroffene Regeln",
+    "value": "CONC 3.2, 3.3, 3.5, 3.6, 3.8, 3.9"
+   },
+   {
+    "label": "Neue Pflicht",
+    "value": "Nur CONC 3.5.11R (Sicherheit oder Bürge)"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Kreditgeber",
+    "note": "Verbraucherkredit, Werbung und Kommunikation",
+    "detail": "Betroffen sind vor allem Werbefreigabe und Textbausteine. Nur CONC 3.5.11R bringt eine neue Pflicht, der Rest sind Erleichterungen.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Kreditvermittler",
+    "note": "Werbung und Kundenkommunikation",
+    "detail": "Die Änderungen in CONC 3.2, 3.3 und 3.5 gelten auch für Vermittler. Das Kapitel CONC 3.7 selbst wurde nicht geändert.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Gibraltar-Firmen",
+    "note": "Kreditfirmen mit CONC 3 Anwendung",
+    "detail": "Die FCA ergänzt eine Regel, dass die Änderungen für Gibraltar-Firmen gelten, auf die CONC 3 anwendbar ist.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Schuldenberater",
+    "note": "Debt counsellors und debt adjusters",
+    "detail": "CONC 3.9 wird um die verschobenen Beispiele aus CONC 3.3.10G Nr. 6 bis 8 ergänzt. Sonst bleibt das Kapitel unverändert.",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "CONC 3.3.10G Nr. 1 bis 5",
+    "title": "Beispiele irreführender Praktiken entfallen",
+    "text": "Die Beispiele für Praktiken, die wahrscheinlich gegen die Regel klar, redlich und nicht irreführend verstoßen, entfallen. Die FCA sieht die Themen durch das Ergebnis der Duty zum Kundenverständnis abgedeckt. Verbraucher- und Branchenvertreter wollten die Beispiele behalten oder als Leitlinie außerhalb des Handbuchs erhalten. Die FCA lehnt das ab, weil zusätzliche Vorgaben die gewollte Flexibilität einschränken. Die Praktiken sind damit nicht erlaubt, sie werden über die Duty und CONC 3.3.1R beurteilt[2, 3]."
+   },
+   {
+    "ref": "CONC 3.3.10G Nr. 6 bis 8, Nr. 9",
+    "title": "Schuldenlösungen nach CONC 3.9 verschoben",
+    "text": "Die Beispiele zu unfairen Geschäftspraktiken bei Schuldenlösungen ziehen nach CONC 3.9 zu den Regeln für debt counsellors und debt adjusters um. Die FCA hält sie weiter für nötig, um Schaden bei Produkten für Kunden in finanziellen Schwierigkeiten zu begrenzen. CONC 3.3.10(9)G zur Refinanzierung bei Umschuldung bleibt erhalten. Die Leitlinien zu CONC 3.3.1R in CONC 3.3.6G bis 3.3.9AG bleiben ebenfalls. Inhaltlich ändert sich nichts, nur die Fundstelle[2, 3]."
+   },
+   {
+    "ref": "CONC 3.5.11R",
+    "title": "Sicherheit oder Bürge: neue Auslegung der Hinweispflicht",
+    "text": "Bisher musste eine Werbung angeben, wenn eine Sicherheit verlangt werden kann, samt Art der Sicherheit. Künftig gilt die Pflicht nur, wenn eine Sicherheit (einschließlich Bürgschaft) verlangt wird oder wahrscheinlich verlangt wird. Die Konsultationsfassung sagte nur verlangt wird. Die FCA ergänzte wahrscheinlich, damit Firmen die Pflicht nicht umgehen, indem sie bei wenigen Kunden auf die Sicherheit verzichten. Typische Fälle sind Logbook-Kredite, gesicherte Kreditkarten und Kredite mit Bürgen. Firmen müssen den Hinweis überprüfen, wenn sich ihre Anforderungen ändern. Hier gilt eine Frist von 3 Monaten[2, 3]."
+   },
+   {
+    "ref": "CONC 3.5.12R",
+    "title": "Eingeschränkte Ausdrücke entfallen",
+    "text": "Die Regel mit einer Liste von Ausdrücken, die nur unter bestimmten Bedingungen verwendet werden dürfen, entfällt. Kritiker fürchteten niedrigere Standards und befürchteten, dass Kunden ohne die Pflicht, weekly equivalent nur bei wöchentlichen Zahlungen zu verwenden, irregeführt werden. Die FCA verweist auf PRIN 2A.5.3R, PRIN 2A.2.1R und PRIN 2A.2.2R sowie CONC 3.3.1R. Firmen müssen sicherstellen, dass jede Begrifflichkeit verständlich ist und nicht irreführt[2, 3]."
+   },
+   {
+    "ref": "CONC 3.6",
+    "title": "Kapitel zu auf Grundstücken gesicherten Krediten gestrichen",
+    "text": "CONC 3.6 zu Werbung für Kreditverträge, die auf Grundstücken gesichert sind, entfällt. Das Kapitel enthielt Elemente der aufgehobenen Consumer Credit (Advertisements) Regulations 2004. Die FCA hält diese Kreditart für äußerst selten, weil sie meist unter das Regime für regulierte Hypothekenkredite fällt. Die Duty nimmt die Verbraucherwarnungen nicht auf. Die FCA hält den Schaden für sehr klein, weil bei diesen Krediten selten ein Wohnhaus betroffen ist und CONC 3.3.1R mit der Duty gilt[2, 3]."
+   },
+   {
+    "ref": "CONC 3.2.3G, 3.3.1R(1A)(d), (e), (1B), 3.3.2R, 3.3.7G, 3.3.8G, 3.3.11G, 3.3.12G, 3.5.10R, 3.8.2R(2), 3.8.3G, 3.8.4G",
+    "title": "Regeln mit Überschneidung zur Duty entfallen",
+    "text": "Diese Regeln und Hinweise entfallen, weil die Duty dasselbe oder mehr verlangt. Das betrifft die Definition von prominent, Verständlichkeit für das durchschnittliche Mitglied der Zielgruppe, Verschleierungsverbot, Fairness von Vergleichen, einfache Sprache und Lesbarkeit, Hinweise zu irreführenden Vermittlungen und zum Überziehungskredit, die Hinweispflicht bei Pflicht-Nebenleistungen (zum Beispiel Versicherung) und zwei Aussagen zu Gesicherten Krediten und ungeeigneten Produkten. Die FCA verweist auf PRIN 2A.5.7G, PRIN 2A.5.10R, PRIN 2A.2.1R, PRIN 2A.2.8R und PRIN 2A.2.14R sowie FG22/5. CONC 3.3.1R bleibt als Auffangregel. Die Entfernung heißt nicht, dass das Verhalten erlaubt ist[2, 3]."
+   },
+   {
+    "ref": "CONC 3.2.2G, 3.3.9G",
+    "title": "Veraltete Verweise gestrichen",
+    "text": "Der Verweis auf die Privacy and Electronic Communications Regulations in CONC 3.2.2G entfällt, weil sie unabhängig vom Verweis gelten. Der Hinweis zu Preisangaben bei Premium-Rufnummern in CONC 3.3.9G entfällt, weil Firmen solche Nummern für den Kundenservice nach den Consumer Contracts Regulations 2013 grundsätzlich nicht nutzen dürfen. Der Schutz bleibt außerhalb des Handbuchs bestehen[2, 3]."
+   },
+   {
+    "ref": "CONC 3.5 (Regel zum APR)",
+    "title": "Wort representative entfällt bei einem einzigen APR",
+    "text": "Wenn eine Firma zu einer Werbung nur einen APR anbietet, darf das Wort representative vor dem APR entfallen. Die FCA hat dies nach nahezu einhelliger Zustimmung in der Diskussion (Frage 21) übernommen, ohne förmlich darüber zu konsultieren. Zwei Antwortende wollten das Wort aus Gründen der Vergleichbarkeit behalten. Die Firma muss den APR so darstellen, dass Kunden nicht glauben, sie seien automatisch für das Produkt geeignet. Die Nutzung ist freiwillig, bestehende Werbung darf bleiben[3]."
+   },
+   {
+    "ref": "CONC 3.3.1AG, CONC 3.3.11AG(1)",
+    "title": "Anpassung an DMCCA",
+    "text": "Der Entwurf sah vor, den Hinweis in CONC 3.3.11AG(1) an die Änderungen durch den Digital Markets, Competition and Consumer Act 2024 anzupassen, der die Unfair-Trading-Regeln neu fasste. Die FCA bleibt bei den Vorschlägen, abgesehen von kleinen Änderungen im Entwurf. Zur Frage der Verbände, wie die Preistransparenz nach Abschnitt 230 DMCCA bei Einladungen zum Kauf neben FSMA gilt, äußert die FCA sich nur allgemein: Sie wählt im Einzelfall das geeignete Instrument aus FSMA oder DMCCA[2, 3]."
+   },
+   {
+    "ref": "",
+    "title": "Umsetzung und Gibraltar",
+    "text": "Die vorgeschlagene Umsetzungsfrist von 3 Monaten entfällt für alle Änderungen außer CONC 3.5.11R. Die Begründung: Die Änderungen nehmen Pflichten weg, bestehende zulässige Werbung bleibt zulässig. Für CONC 3.5.11R gilt weiter die Frist von 3 Monaten. Außerdem ergänzt die FCA eine Regel, dass die Änderungen für Gibraltar-Firmen gelten, auf die CONC 3 anwendbar ist, weil es einige Gibraltar-Kreditgeber mit Erlaubnis für das Vereinigte Königreich gibt[3]."
+   },
+   {
+    "ref": "",
+    "title": "Diskussionsteil: keine Regeländerung bei APR",
+    "text": "Zu alternativen Kostenangaben fehlt der Konsens. Die FCA konsultiert deshalb nicht und veröffentlicht nur das Feedback. Die Trigger für den Representative APR (Zugang zu Kredit, Vergleich, Anreiz) sind unverändert, ebenso die 51 %-Schwelle und das Representative example. Der Anreiz-Trigger wurde am stärksten kritisiert. Es gab kaum Unterstützung dafür, die Trigger ganz aufzugeben. Die FCA will weitere Forschung betreiben und das mit der Reform des Consumer Credit Act abstimmen[1, 3]."
+   }
+  ],
+  "todos": [
+   "Werbebibliothek und Textbausteine für Kredite daraufhin prüfen, ob sie Hinweise auf Sicherheit oder Bürgen enthalten müssen, und die Texte bis 23.02.2027 an die Fassung von CONC 3.5.11R anpassen.",
+   "Interne Werbeleitfäden und Checklisten mit Verweisen auf entfallene Regeln (CONC 3.3.10G Nr. 1 bis 5, 3.5.12R, 3.6, 3.2.3G, 3.3.9G) bereinigen und auf PRIN 2A.5 und CONC 3.3.1R umstellen.",
+   "Bei Werbung mit nur einem APR entscheiden, ob das Wort representative entfällt, und prüfen, ob der Text nicht Zusagen zur Annahme suggeriert.",
+   "Debt-Beratung: Verweise auf CONC 3.3.10G Nr. 6 bis 8 auf CONC 3.9 ändern."
+  ],
+  "timeline": [
+   {
+    "date": "17.06.2026",
+    "label": "Ende Konsultationsfrist",
+    "kind": "schritt"
+   },
+   {
+    "date": "23.11.2026",
+    "label": "PS26/24 veröffentlicht",
+    "kind": "kern"
+   },
+   {
+    "date": "23.02.2027",
+    "label": "CONC 3.5.11R gilt",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Kapitel 1 Zusammenfassung",
+    "items": [
+     "CP26/15 wollte CONC 3 straffen, indem zu detaillierte, veraltete oder mit der Duty doppelte Vorgaben entfallen[3].",
+     "Es gingen 80 Antworten von Firmen, Verbänden, Verbraucherorganisationen, Einzelpersonen und Wohltätigkeitsorganisationen ein. Die meisten unterstützten die Vorschläge, einige wollten Detailvorgaben oder Leitlinien behalten[3].",
+     "Die FCA setzt die Vorschläge um, mit zwei kleinen Änderungen: Formulierung in CONC 3.5.11R und Wegfall der Umsetzungsfrist außer bei 3.5.11R[3].",
+     "Eine Regel für Gibraltar-Firmen wird ergänzt. Die FCA sieht keine Auswirkung auf die Kompatibilitätserklärung und hält die Änderungen nicht für wesentlich im Sinn von s.138I(5) FSMA[3]."
+    ]
+   },
+   {
+    "heading": "Kapitel 2 Vereinfachung von CONC 3, finale Regeln",
+    "items": [
+     "Die FCA lehnt zusätzliche Leitlinien ab, weil Vorgaben die Flexibilität des ergebnisorientierten Ansatzes begrenzen. Sie verweist auf ihre pragmatische Aufsicht und ihren Enforcement Watch vom Juli 2026[3].",
+     "Revising CONC 3.3.10G: Nr. 1 bis 5 entfallen, Nr. 6 bis 8 gehen nach CONC 3.9, Nr. 9 bleibt. CONC 3.3.1R bleibt wegen des privaten Klagerechts[2, 3].",
+     "CONC 3.5.11R: Hinweis auf Sicherheit, wenn sie verlangt wird oder wahrscheinlich verlangt wird. Die Offenlegung kann sonst zu spät im Kundenweg kommen[3].",
+     "CONC 3.5.12R und CONC 3.6 entfallen. Die FCA hält das Risiko für gering, weil die Kreditart selten ist[3].",
+     "Weitere Streichungen wegen Überschneidung mit der Duty und wegen veralteter Verweise (CONC 3.2.2G, 3.3.9G)[3].",
+     "One APR: representative darf bei einem einzigen APR entfallen. Umsetzung: kein Übergang außer für CONC 3.5.11R[3]."
+    ]
+   },
+   {
+    "heading": "Kapitel 3 Feedback zum Diskussionspapier zur Kostenangabe",
+    "items": [
+     "Zwei Querschnittsthemen: Änderungen sollen mit der Reform des Consumer Credit Act abgestimmt werden, und es braucht mehr Forschung[3].",
+     "Die Trigger für den Representative APR sind umstritten. Der Anreiz-Trigger wurde am stärksten kritisiert, der Vergleichs-Trigger am wenigsten. Kaum jemand wollte nur auf die Duty setzen[3].",
+     "Bei alternativen Kostenangaben gab es breite Unterstützung dafür, den APR beizubehalten und zu ergänzen, etwa durch Gesamtbetrag oder Kosten in Pfund und Pence. Über Art und Anwendungsfälle gab es keinen Konsens[3].",
+     "Das Diskussionspapier schlug auch vor, die 51 %-Schwelle zu ändern. Eine schrittweise Anhebung hätte laut vielen Antwortenden wenig Wirkung[3].",
+     "Die meisten Antwortenden stellten den Wert der Representative examples in Frage, vor allem in kurzen digitalen Anzeigen[3].",
+     "Die FCA konsultiert nicht, will die Optionen weiter verfeinern und mit Interessengruppen sowie weiteren Tests untersuchen[3]."
+    ]
+   },
+   {
+    "heading": "Weitere Hinweise aus der Konsultation (CP26/15)",
+    "items": [
+     "Die Konsultation nennt als nicht betroffene Bereiche CONC 3.4, 3.7, 3.7A und 3.9 (außer Verschiebung von CONC 3.3.10G)[2].",
+     "Die FCA will die Wirkung mit Aufsicht, Financial Lives Surveys und neuen Product Sales Data Returns beobachten[2]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Muss bestehende Kreditwerbung sofort geändert werden?",
+    "a": "Nein. Die FCA sagt, bestehende zulässige Werbung bleibt zulässig. Ausnahme ist der Hinweis auf Sicherheiten nach CONC 3.5.11R, wofür 3 Monate gelten[3]."
+   },
+   {
+    "q": "Was bedeutet die Änderung bei CONC 3.5.11R?",
+    "a": "Ein Hinweis auf eine Sicherheit oder einen Bürgen ist nötig, wenn diese verlangt wird oder wahrscheinlich verlangt wird. Bei rein fallabhängigen Sicherheiten ist er nicht mehr zwingend[3]."
+   },
+   {
+    "q": "Ändert sich etwas beim Representative APR?",
+    "a": "Nur das Wort representative darf bei einem einzigen APR entfallen. Trigger, 51 %-Schwelle und Representative example bleiben unverändert[3]."
+   }
+  ],
+  "impact": "mittel",
+  "open_points": [
+   "Die SEITE spricht bei der Einschränkung von Wertpapieren. Die Quelle meint security im Sinn von Sicherheit oder Bürgschaft (CONC 3.5.11R), nicht Wertpapiere.",
+   "Der genaue Wortlaut der Handbuchänderungen (Appendix 1) und die Kostennutzenanalyse liegen im vorliegenden Auszug nicht vor. Die Frist 23.02.2027 stammt aus der SEITE, die Quelle nennt nur 3 Monate.",
+   "Der Quelltext ist im Diskussionsteil abgeschnitten. Die Antworten der FCA zu den Fragen 17 ff. fehlen."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Freigabekontrolle für Werbung mit Sicherheiten",
+     "change": "Nach CONC 3.5.11R muss Werbung auf eine Sicherheit oder einen Bürgen hinweisen, wenn diese verlangt wird oder wahrscheinlich verlangt wird. Das ist die einzige neue Pflicht aus PS26/24.",
+     "steps": [
+      "Das Produktmanagement erstellt eine Liste aller beworbenen Produkte, bei denen Sicherheiten oder Bürgen üblich sind, und bestimmt für jedes, ob die Sicherheit verlangt oder wahrscheinlich verlangt wird.",
+      "Die Werbefreigabe ergänzt für diese Produkte einen Pflichthinweis mit Art der Sicherheit und prüft vor Freigabe, ob er in jedem Kanal enthalten ist.",
+      "Compliance dokumentiert jährlich, ob sich die Kreditvergabepraxis geändert hat, und passt den Hinweis dann an.",
+      "Bis 23.02.2027 liegt für jedes betroffene Produkt ein Prüfnachweis vor."
+     ]
+    },
+    {
+     "name": "Prüfung der Werbeverständlichkeit nach PRIN 2A.5",
+     "change": "Mit dem Wegfall von CONC 3.2.3G, 3.3.1R(1A)(d), (e), 3.3.2R und weiteren Regeln stützt sich die Aufsicht auf die Duty. Die Firmen müssen daher selbst nachweisen, dass Werbung verständlich ist.",
+     "steps": [
+      "Compliance legt Prüfkriterien für Prominenz, einfache Sprache, Lesbarkeit und Vollständigkeit fest, abgeleitet aus PRIN 2A.5.7G und FG22/5.",
+      "Die Freigabestelle hält bei jeder Freigabe fest, welches Kriterium geprüft wurde und mit welchem Ergebnis.",
+      "Die Interne Revision prüft stichprobenartig, ob die Freigaben nachvollziehbar sind."
+     ]
+    },
+    {
+     "name": "Prüfung von Begriffen und Vergleichen in Werbung",
+     "change": "Die Regel zu eingeschränkten Ausdrücken (CONC 3.5.12R) und die Vergleichsregel (CONC 3.3.1R(1B)) entfallen. Begriffe und Vergleiche müssen sich an CONC 3.3.1R und der Duty messen lassen.",
+     "steps": [
+      "Compliance erstellt eine Liste der verwendeten Schlüsselbegriffe und prüft jeden Begriff auf Irreführung.",
+      "Vergleiche in Werbung müssen fair, ausgewogen und aussagekräftig sein; die Freigabe dokumentiert das."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Werbefreigabeprozess für Verbraucherkredite",
+     "change": "Der Prozess kann sich auf weniger Einzelvorgaben stützen, muss aber das Ergebnis der Duty nachweisen. Die Entfernung von CONC 3.6 und anderen Regeln wirkt sich auf Checklisten aus.",
+     "steps": [
+      "Compliance streicht entfallene Regeln aus den Checklisten und verweist auf PRIN 2A.5.3R und CONC 3.3.1R.",
+      "Der Prozess behält nur die Pflichten, die weiter gelten, etwa CONC 3.5.11R und die Beibehaltung von Representative APR und Representative example.",
+      "Compliance stellt sicher, dass kein Werbematerial wegen der Änderung ungeprüft aktualisiert wird."
+     ]
+    },
+    {
+     "name": "APR-Darstellung bei einem einzigen APR",
+     "change": "Bei einem einzigen APR darf das Wort representative entfallen. Der APR darf nicht den Eindruck erwecken, jeder Kunde erhalte den Satz automatisch.",
+     "steps": [
+      "Das Produktmanagement bestimmt, welche Produkte nur einen APR haben.",
+      "Die Werbetexte erhalten einen Hinweis auf Bonität und Voraussetzungen, wo der APR stehen bleibt.",
+      "Compliance entscheidet, ob die Änderung genutzt wird, und zieht bei Nichtnutzung keine Änderung nach."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Werberichtlinie Verbraucherkredit",
+     "change": "Die Richtlinie verweist vermutlich auf entfallene Regeln. Sie muss auf den neuen Stand gebracht werden, mit Verweis auf die Duty und CONC 3.3.1R.",
+     "steps": [
+      "Die Rechtsabteilung gleicht die Richtlinie mit der Liste entfallener Regeln ab und streicht überholte Verweise.",
+      "Die Richtlinie enthält eine Regel zum Hinweis auf Sicherheiten nach CONC 3.5.11R.",
+      "Der Vorstand genehmigt die geänderte Richtlinie."
+     ]
+    },
+    {
+     "name": "Richtlinie zur Schuldenberatung",
+     "change": "Die Beispiele aus CONC 3.3.10G Nr. 6 bis 8 stehen künftig in CONC 3.9.",
+     "steps": [
+      "Die Rechtsabteilung ändert die Verweise auf CONC 3.9.",
+      "Compliance prüft, ob die Texte zur Schuldenberatung die Beispiele weiter abbilden."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Passt Freigabekriterien, Checklisten und Überwachung an und dokumentiert den Duty-Nachweis für Werbung.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Produktmanagement / Fachbereiche",
+     "detail": "Bestimmt, bei welchen Produkten Sicherheiten üblich sind, und liefert Texte für den Hinweis.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Vertrieb / Markt",
+     "detail": "Aktualisiert Werbetexte und Kanäle, vor allem bei Sicherheiten und beim APR.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Rechtsabteilung",
+     "detail": "Gleicht Richtlinien mit den entfallenen und neuen Normen ab.",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, fca.org.uk",
+    "url": "https://www.fca.org.uk/publications/policy-statements/ps26-24-simplifying-financial-promotions-rules-consumer-credit"
+   },
+   {
+    "label": "cp26-15",
+    "url": "https://www.fca.org.uk/publication/consultation/cp26-15.pdf"
+   },
+   {
+    "label": "ps26-24",
+    "url": "https://www.fca.org.uk/publication/policy/ps26-24.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-01",
+   "model": "sonnet",
+   "source": "HTML, 3 Quelle(n), 201803 Zeichen, gekürzt auf 114498",
+   "dropped": 2,
+   "tokens": 54240
   }
  },
  "ukcreditunion-2026-11-03-nordirland-pra-regeln-zu-neuen-credit-union-befugnissen-cp15-26": {
@@ -75983,6 +76614,273 @@
    "tokens": 10836
   }
  },
+ "ukcyber-2026-11-19-gemeinsame-konsultation-zum-management-von-cyberrisiken-cp17-26-gc26-9": {
+  "h1": "Cyberrisiko und Cyberresilienz: Konsultation (CP17/26, GC26/9)",
+  "seo_title": "Cyber risk and resilience: CP17/26 Konsultation",
+  "meta_description": "PRA, Bank of England und FCA konsultieren bis 26.02.2027 zu Erwartungen an Cyberrisikomanagement und Cyberresilienz. Keine neuen Regeln, nur Klarstellung.",
+  "lead": "PRA, Bank of England und FCA haben am 19.11.2026 eine gemeinsame Konsultation zu grundsätze- und ergebnisorientierten Erwartungen an das Cyberrisikomanagement veröffentlicht. Stellungnahmen sind bis zum 26.02.2027 möglich[1].",
+  "aka": [
+   "CP17/26",
+   "GC26/9",
+   "Cyber risk and resilience management",
+   "PRA FCA Cyber Konsultation",
+   "Supervisory Statement Cyberrisiko"
+  ],
+  "summary": "Die PRA, die Bank of England und die FCA haben am 19.11.2026 ein gemeinsames Consultation Paper zum Management von Cyberrisiken und Cyberresilienz veröffentlicht (CP17/26 der PRA/Bank, GC26/9 der FCA)[1].\n\nDas Papier schlägt grundsätze- und ergebnisorientierte Erwartungen vor. Es führt keine neuen Regeln ein, sondern stellt klar, wie Firmen bestehende Anforderungen in einem Cyberkontext erfüllen sollen[1].\n\nDie Klarstellungen betreffen Governance, operative Resilienz, operationelles Risiko und das Management von Drittparteirisiken[1].\n\nDie Erwartungen sollen in einem Supervisory Statement der PRA und in Final Guidance der FCA (SS/FG) münden. Der Entwurf liegt als Teil der Konsultation vor[1].\n\nZusätzlich liegen zwei nicht bindende Effective-Practices-Dokumente zu Cyberrisiken im Zusammenhang mit künstlicher Intelligenz und Quantencomputing vor. Dazu läuft keine formale Konsultation, Rückmeldungen sind aber erwünscht[1].\n\nDie Konsultation endet am 26.02.2027. Antworten gehen per E-Mail an beide Aufsichtsadressen[1].",
+  "overview": [
+   "Die drei Aufsichten begründen die Initiative mit wachsender Häufigkeit, Raffinesse und Wirkung von Cyberbedrohungen, weil Firmen zunehmend von Technologie und vernetzten Diensten abhängen. Firmen brauchen laut Papier starke Cyberkontrollen und die Fähigkeit, Vorfälle schnell zu erkennen, einzudämmen und sich davon zu erholen. Das diene der Sicherheit und Solidität der Firmen, dem geordneten Funktionieren der Märkte und dem Verbraucherschutz[1].",
+   "Das CP schlägt keine neuen Regeln vor. Es verdeutlicht, wie bestehende Anforderungen in den Bereichen Governance, operative Resilienz, operationelles Risiko und Drittparteirisikomanagement im Cyberkontext zu erfüllen sind. Der Entwurf des Supervisory Statement und der Final Guidance liegt zur Konsultation vor. Die beiden Effective-Practices-Dokumente zu KI und Quantencomputing ergänzen ihn, sind aber getrennt und nicht bindend[1]."
+  ],
+  "facts": [
+   {
+    "label": "Veröffentlicht",
+    "value": "19.11.2026"
+   },
+   {
+    "label": "Kennungen",
+    "value": "CP17/26 (PRA/Bank of England), GC26/9 (FCA)"
+   },
+   {
+    "label": "Herausgeber",
+    "value": "PRA, Bank of England, FCA"
+   },
+   {
+    "label": "Konsultationsende",
+    "value": "26.02.2027"
+   },
+   {
+    "label": "Charakter",
+    "value": "Keine neuen Regeln, Klarstellung bestehender Anforderungen"
+   },
+   {
+    "label": "Begleitdokumente",
+    "value": "Effective Practices zu KI und Quantencomputing, nicht bindend"
+   }
+  ],
+  "audience": [
+   {
+    "name": "PRA-Firmen",
+    "note": "Von der PRA beaufsichtigte Firmen",
+    "detail": "Das CP ist ein gemeinsames Papier der Aufsichten. Die genaue Abgrenzung der erfassten Firmentypen nennt die Quellenseite nicht.",
+    "status": "betroffen"
+   },
+   {
+    "name": "FCA-Firmen",
+    "note": "Von der FCA beaufsichtigte Firmen",
+    "detail": "Die FCA konsultiert unter GC26/9 und plant Final Guidance. Die Abgrenzung der Firmentypen steht nicht in der Quelle.",
+    "status": "betroffen"
+   },
+   {
+    "name": "FMIs",
+    "note": "Rückmeldung zu Effective Practices",
+    "detail": "Die Aufsichten erbitten von Firmen und Finanzmarktinfrastrukturen Feedback zu den Effective-Practices-Dokumenten.",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "CP17/26, GC26/9",
+    "title": "Grundsätze- und ergebnisorientierte Erwartungen",
+    "text": "Die Aufsichten schlagen Erwartungen vor, die auf Grundsätzen und Ergebnissen beruhen statt auf Einzelvorgaben. Firmen sollen belegen können, dass sie Cyberrisiken wirksam steuern. Das Papier trifft keine Einzelregelungen zu Kontrollen oder Schwellen, sofern die Quelle nichts nennt[1]."
+   },
+   {
+    "ref": "CP17/26",
+    "title": "Keine neuen Regeln",
+    "text": "Das CP führt keine neuen Regeln ein. Es klärt, wie Firmen bestehende Anforderungen in den relevanten Bereichen erfüllen sollen. Institute sollten ihre vorhandenen Kontrollen am Entwurf messen, nicht ein neues Regelwerk aufsetzen[1]."
+   },
+   {
+    "ref": "CP17/26",
+    "title": "Geltungsbereiche der Klarstellung",
+    "text": "Die Klarstellung betrifft Governance, operative Resilienz, operationelles Risiko und das Management von Drittparteirisiken, jeweils im Cyberkontext. Institute sollten diese vier Felder im Gap-Abgleich getrennt betrachten[1]."
+   },
+   {
+    "ref": "CP17/26",
+    "title": "Zielbild Erkennen, Eindämmen, Erholen",
+    "text": "Laut Papier brauchen Firmen starke Cyberkontrollen und die Fähigkeit, Vorfälle schnell zu erkennen, einzudämmen und sich zu erholen. Das nennt die Aufsicht als Maßstab für Sicherheit, Solidität, Marktfunktion und Verbraucherschutz[1]."
+   },
+   {
+    "ref": "SS/FG (Entwurf)",
+    "title": "Supervisory Statement und Final Guidance",
+    "text": "Die Erwartungen sind in einem Entwurf des Supervisory Statement und der Final Guidance (SS/FG) niedergelegt. Dieser Entwurf ist Gegenstand der Konsultation. Das Veröffentlichungsdatum der Endfassung nennt die Quelle nicht[1]."
+   },
+   {
+    "ref": "Effective Practices",
+    "title": "Zwei nicht bindende Dokumente zu KI und Quantum",
+    "text": "Die Aufsichten veröffentlichen Effective Practices zu Cyberrisiken mit KI und mit Quantencomputing. Sie ergänzen den SS/FG-Entwurf, sind aber getrennt und nicht bindend. Es gibt keine formale Konsultation, Feedback von Firmen und FMIs ist erwünscht[1]."
+   },
+   {
+    "ref": "Konsultationsfrist",
+    "title": "Frist 26.02.2027",
+    "text": "Die Konsultation endet am Freitag, 26.02.2027. Antworten gehen an GC26-9@fca.org.uk und CP17_26@bankofengland.co.uk[1]."
+   }
+  ],
+  "todos": [
+   "Entwurf des SS/FG lesen und bestehende Cyberkontrollen in einer Gap-Analyse zu Governance, operativer Resilienz, operationellem Risiko und Drittparteirisiko abgleichen.",
+   "Entscheiden, ob das Institut bis 26.02.2027 eine Stellungnahme an beide Aufsichtsadressen abgibt, und intern Zuständigkeiten und Abstimmung festlegen.",
+   "Die Effective-Practices-Dokumente zu KI und Quantencomputing auswerten und gegen Cyberstrategie und Bedrohungsbild des Instituts halten.",
+   "Beobachten, wann die Endfassung von SS und Final Guidance erscheint."
+  ],
+  "timeline": [
+   {
+    "date": "19.11.2026",
+    "label": "CP17/26 und GC26/9 veröffentlicht",
+    "kind": "kern"
+   },
+   {
+    "date": "26.02.2027",
+    "label": "Konsultationsende",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Anlass und Zielsetzung",
+    "items": [
+     "Cyberbedrohungen nehmen an Häufigkeit, Raffinesse und möglicher Wirkung zu, weil Firmen stärker von Technologie und vernetzten Diensten abhängen[1].",
+     "Firmen brauchen starke Cyberkontrollen und die Fähigkeit, Vorfälle schnell zu erkennen, einzudämmen und sich davon zu erholen[1].",
+     "Das Ziel sind Sicherheit und Solidität der Firmen, geordnet funktionierende Märkte und Verbraucherschutz[1]."
+    ]
+   },
+   {
+    "heading": "Inhalt des Consultation Papers",
+    "items": [
+     "Das CP enthält Vorschläge für grundsätze- und ergebnisorientierte Erwartungen zum Management von Cyberrisiko und Cyberresilienz[1].",
+     "Es führt keine neuen Regeln ein, sondern klärt, wie Firmen bestehende Anforderungen erfüllen[1].",
+     "Genannte Bereiche sind Governance, operative Resilienz, operationelles Risiko und Drittparteirisikomanagement im Cyberkontext[1]."
+    ]
+   },
+   {
+    "heading": "Draft Supervisory Statement und Final Guidance",
+    "items": [
+     "Die Erwartungen sind in einem Entwurf von Supervisory Statement und Final Guidance (SS/FG) zum Cyberrisikomanagement gefasst[1].",
+     "Die Effective-Practices-Dokumente ergänzen diesen Entwurf, bleiben aber getrennt[1]."
+    ]
+   },
+   {
+    "heading": "Effective Practices zu KI und Quantencomputing",
+    "items": [
+     "Die Aufsichten haben zwei Dokumente zu Cyberrisiken im Zusammenhang mit künstlicher Intelligenz und mit Quantencomputing veröffentlicht[1].",
+     "Die Dokumente sind nicht bindend[1].",
+     "Eine formale Konsultation findet nicht statt, die Aufsichten begrüßen aber Feedback von Firmen und FMIs zu Verbesserungen[1]."
+    ]
+   },
+   {
+    "heading": "Rückmeldungen und nächste Schritte",
+    "items": [
+     "Die Konsultation endet am Freitag, 26.02.2027[1].",
+     "Antworten sind an GC26-9@fca.org.uk und CP17_26@bankofengland.co.uk zu senden[1]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Führt CP17/26 neue Regeln ein?",
+    "a": "Nein. Das CP klärt laut Quelle, wie Firmen bestehende Anforderungen zu Governance, operativer Resilienz, operationellem Risiko und Drittparteirisiko im Cyberkontext erfüllen sollen[1]."
+   },
+   {
+    "q": "Bis wann kann ich Stellung nehmen?",
+    "a": "Bis Freitag, 26.02.2027. Antworten gehen an GC26-9@fca.org.uk und CP17_26@bankofengland.co.uk[1]."
+   },
+   {
+    "q": "Sind die Dokumente zu KI und Quantencomputing verbindlich?",
+    "a": "Nein. Die Effective Practices sind nicht bindend und nicht Gegenstand einer formalen Konsultation, Feedback ist aber erwünscht[1]."
+   }
+  ],
+  "impact": "mittel",
+  "open_points": [
+   "Die Quelle nennt weder Inhalte der Erwartungen im Einzelnen noch Zeitpunkt der Endfassung oder Geltungsbeginn von SS und Final Guidance.",
+   "Die Abgrenzung der erfassten Firmentypen geht aus der Quelle nicht hervor.",
+   "Die Zusammenfassung der Seite nennt Schutz, Erkennung und Wiederherstellung als Themen, die Quelle belegt dies nur allgemein als Zielbild."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Gap-Analyse Cyberkontrollen gegen SS/FG-Entwurf",
+     "change": "Der Entwurf von SS und Final Guidance legt dar, wie bestehende Anforderungen im Cyberkontext zu erfüllen sind. Bestehende Kontrollen müssen dagegen gespiegelt werden, auch wenn keine neuen Regeln entstehen[1].",
+     "steps": [
+      "Die Cyberrisikofunktion zieht den SS/FG-Entwurf heran und ordnet jede Erwartung einer bestehenden Kontrolle zu.",
+      "Das Institut dokumentiert Lücken je Bereich Governance, operative Resilienz, operationelles Risiko und Drittparteirisiko mit Verantwortlichem und Termin.",
+      "Die Ergebnisse gehen vor Konsultationsende am 26.02.2027 an die Geschäftsleitung zur Entscheidung über eine Stellungnahme."
+     ]
+    },
+    {
+     "name": "Erkennung, Eindämmung und Wiederherstellung bei Vorfällen",
+     "change": "Die Aufsichten erwarten, dass Firmen Vorfälle schnell erkennen, eindämmen und sich davon erholen. Das Institut muss belegen, dass diese Fähigkeiten tatsächlich funktionieren[1].",
+     "steps": [
+      "Die IT stellt für die letzten Vorfälle und Übungen Erkennungs-, Eindämmungs- und Wiederherstellungszeiten zusammen.",
+      "Das Risikocontrolling vergleicht diese Zeiten mit den eigenen Toleranzen und hält Abweichungen fest.",
+      "Die Interne Revision plant eine Prüfung der Wirksamkeit dieser Kontrollen ein."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Abgabe einer Konsultationsantwort",
+     "change": "Die Konsultation endet am 26.02.2027, Antworten gehen an zwei Postfächer der Aufsichten[1].",
+     "steps": [
+      "Compliance benennt einen Verantwortlichen und sammelt Rückmeldungen aus IT, Risiko und Auslagerungsmanagement.",
+      "Die Rechtsabteilung prüft den Antwortentwurf vor Versand an GC26-9@fca.org.uk und CP17_26@bankofengland.co.uk.",
+      "Das Institut versendet die Antwort vor dem 26.02.2027 und archiviert sie."
+     ]
+    },
+    {
+     "name": "Steuerung von Drittparteirisiken im Cyberkontext",
+     "change": "Das Papier klärt Erwartungen zum Management von Drittparteirisiko im Cyberkontext. Die Einbindung von Dienstleistern ist somit Teil der Gap-Analyse[1].",
+     "steps": [
+      "Das Zentrale Auslagerungsmanagement listet Dienstleister mit Cyberbezug und die vertraglich vereinbarten Sicherheitsanforderungen.",
+      "Es gleicht diese Anforderungen mit dem SS/FG-Entwurf ab und hält Lücken schriftlich fest.",
+      "Es legt Maßnahmen für Verträge mit Lücken fest."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Cyber- und Informationssicherheitsrichtlinie",
+     "change": "Die Richtlinie sollte an Governance, Resilienz und Drittparteirisiko des Entwurfs gemessen werden, damit die Endfassung ohne große Umstellung umgesetzt werden kann[1].",
+     "steps": [
+      "Die Verantwortlichen markieren Abschnitte, die die Erwartungen des Entwurfs nicht abdecken.",
+      "Sie bereiten Änderungsvorschläge vor, setzen sie aber erst nach Vorliegen der Endfassung in Kraft.",
+      "Der Vorstand wird über Lücken und Zeitplan informiert."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Koordiniert Gap-Analyse und Konsultationsantwort und beobachtet die Endfassung von SS und Final Guidance.",
+     "workload": "mittel"
+    },
+    {
+     "name": "IT",
+     "detail": "Liefert Fakten zu Erkennung, Eindämmung und Wiederherstellung und bewertet die Effective Practices zu KI und Quantencomputing.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Zentrales Auslagerungsmanagement",
+     "detail": "Gleicht Drittparteiverträge mit den Erwartungen zum Cyberrisiko ab.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Vorstand / Aufsichtsrat",
+     "detail": "Entscheidet über Stellungnahme und Umsetzungsplanung, Governance gehört zu den Themen des CP.",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, bankofengland.co.uk",
+    "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/cyber-risk-and-resilience-management-consultation-paper"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-01",
+   "model": "sonnet",
+   "source": "HTML, 1 Quelle(n), 3452 Zeichen, gekürzt auf 3632",
+   "dropped": 0,
+   "tokens": 13306
+  }
+ },
  "ukemir-2026-11-02-ps26-21-neues-ausnahmeverfahren-fuer-gruppeninterne-derivate-ab-2027": {
   "h1": "UK EMIR: neues Verfahren für gruppeninterne Derivate ab 2027 (PS26/21)",
   "seo_title": "PS26/21: UK EMIR Intragroup-Ausnahmen ab 2027",
@@ -76842,6 +77740,315 @@
    "tokens": 54127
   }
  },
+ "ukicaap-2026-11-18-o-sii-puffer-pra-will-freigabe-im-systemstress-klarstellen-cp16-26": {
+  "h1": "O-SII-Puffer: PRA will Freigabe im Stress klarstellen (CP16/26)",
+  "seo_title": "O-SII-Puffer Freigabe: PRA CP16/26 Konsultation",
+  "meta_description": "PRA konsultiert bis 18.02.2027 zu SoP4/16: O-SII-Puffer kann im Schock auf null sinken. Indikative Frist, Wiederaufbau über Jahre, 12 Monate je Stufe.",
+  "lead": "Die PRA schlägt vor, SoP4/16 um einen neuen Abs. 4.7 zu ergänzen: Im Schock kann sie O-SII-Pufferquoten senken, auch auf null. Die Konsultation CP16/26 läuft bis 18.02.2027 und betrifft britische O-SII-Institute.",
+  "aka": [
+   "CP16/26",
+   "SoP4/16",
+   "O-SII buffer release",
+   "O-SII-Puffer Freigabe",
+   "PRA Kapitalpuffer Nutzbarkeit"
+  ],
+  "summary": "Die PRA will SoP4/16 um einen neuen Abs. 4.7 ergänzen. Danach kann sie O-SII-Pufferquoten im Schock senken, auch auf null, und nutzt dafür ihr bestehendes Aufsichtsermessen[1].\n\nEine Senkung erwartet die PRA, wenn Verluste drohen, die Institute zu übermäßigen Kreditkürzungen zum Kapitalschutz bewegen könnten, und eine Freigabe des CCyB allein nicht genügt. Die Entscheidung ist ein Gesamturteil in Abstimmung mit dem FPC und kein mechanischer Test[1].\n\nBei Freigabe nennt die PRA einen indikativen Zeitraum, in dem keine Erhöhung erwartet wird. Der Zeitraum ist kein automatischer Wiederaufbauplan und kann verlängert werden[1].\n\nDer Wiederaufbau dauert typischerweise mehrere Jahre. Bei gestuften Erhöhungen haben Institute grundsätzlich 12 Monate bis zur Erfüllung jeder angekündigten Quote, in Ausnahmefällen weniger[1].\n\nDie Senkung wirkt automatisch auf den ALRB. Die PRA prüft zudem Anpassungen bei Gruppen-Add-ons, und künftige Stresstest-Hurdle-Rates sollen die geltenden O-SII-Quoten abbilden[1].\n\nNormalbetrieb-Kalibrierung, Jahresfestsetzung und Anwendungskreis bleiben unverändert. Stellungnahmen sind bis 18.02.2027 möglich, die geänderte SoP soll mit Veröffentlichung der endgültigen Policy gelten[1].",
+  "overview": [
+   "Kapitalpuffer sollen im Stress Verluste auffangen, ohne dass Banken die Kreditvergabe übermäßig kürzen. Die PRA sieht Hemmnisse durch Marktstigma, unklare Aufsichtsreaktionen und automatische Ausschüttungsbeschränkungen. Als früheren nationalen Schritt zu einem einfacheren Rahmen mit einem freigebbaren Puffer (FPC/PRA, Juli 2026) will sie klarstellen, wie sie ihr bestehendes Ermessen für den O-SII-Puffer nutzen würde[1].",
+   "Die Änderungen betreffen SoP4/16. Sie führen keine neuen Regeln, Meldepflichten oder Systemanforderungen ein, und die PRA erwartet keine Kosten für Institute. Für Compliance-Officer relevant sind vor allem die Kapitalplanung im Stressfall, die Kommunikation von Quoten und die Konsultationsbeteiligung[1]."
+  ],
+  "facts": [
+   {
+    "label": "Dokument",
+    "value": "CP16/26, veröffentlicht am 18.11.2026"
+   },
+   {
+    "label": "Geänderte Policy",
+    "value": "SoP4/16, neuer Abs. 4.7 und Annex mit Szenarien"
+   },
+   {
+    "label": "Frist Stellungnahme",
+    "value": "18.02.2027"
+   },
+   {
+    "label": "Geltungsbeginn",
+    "value": "Mit Veröffentlichung der endgültigen Policy"
+   },
+   {
+    "label": "Anwendungskreis",
+    "value": "Ring-fenced banks, Einlageninstitute mit mehr als £35 Mrd. Kerneinlagen ohne wesentliche Handelsaktivitäten, große Building Societies"
+   },
+   {
+    "label": "Kosten für Institute",
+    "value": "Laut PRA keine erwartet"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Ring-fenced Banks",
+    "note": "Im O-SII-Anwendungskreis",
+    "detail": "Ring-fenced banks gehören zu den relevanten O-SIIs, für die die Freigabeklarstellung gilt[1].",
+    "status": "betroffen"
+   },
+   {
+    "name": "Einlageninstitute",
+    "note": "Über £35 Mrd. Kerneinlagen",
+    "detail": "UK-Einlageninstitute mit mehr als £35 Mrd. Kerneinlagen und ohne wesentliche Handelsaktivitäten fallen in den Anwendungskreis[1].",
+    "status": "betroffen"
+   },
+   {
+    "name": "Building Societies",
+    "note": "Große Institute",
+    "detail": "Große Building Societies sind erfasst. Die PRA erwartet für Mutuals keine abweichende Auswirkung[1].",
+    "status": "betroffen"
+   },
+   {
+    "name": "Übrige Institute",
+    "note": "Nicht vom O-SII-Puffer erfasst",
+    "detail": "Institute ohne O-SII-Puffer sind nicht Adressat. Relative Wettbewerbseffekte im Schock hält die PRA für begrenzt[1].",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "SoP4/16, neuer Abs. 4.7",
+    "title": "Klarstellung des Freigabeermessens",
+    "text": "Die PRA stellt klar, dass sie O-SII-Pufferquoten im Schock senken kann, auch auf null. Ein wirtschaftlicher Schock gilt als außergewöhnlicher Umstand, in dem das bestehende Ermessen für abweichende Quoten greift. Eine niedrigere Quote senkt die Kapitalschwelle für automatische Ausschüttungsbeschränkungen. Institute sollten dies in Stressplanung und Kapitalsteuerung abbilden[1]."
+   },
+   {
+    "ref": "CP16/26 Ziff. 3.5 und 3.6",
+    "title": "Kriterien der Freigabeentscheidung",
+    "text": "Die PRA erwartet eine Senkung, wenn drohende Verluste Institute zu Kreditkürzungen über das nach Konjunkturaussichten gerechtfertigte Maß hinaus veranlassen könnten und eine CCyB-Freigabe durch den FPC allein nicht ausreicht. Faktoren sind Art des Schocks, Finanzsystem, Marktfunktion, tatsächliche und erwartete Verluste, Kapitalpositionen und Risiko defensiver Kreditkürzungen. Es gibt keinen mechanischen Test, und eine CCyB-Freigabe führt nicht automatisch zur O-SII-Freigabe[1]."
+   },
+   {
+    "ref": "SoP-Annex, Ziff. 3.7 und 3.8",
+    "title": "Drei illustrative Freigabeszenarien",
+    "text": "Der Annex baut auf den CCyB-Szenarien des FPC auf und bindet keine Behörde. Erstens kann ein großer externer Schock eine Freigabe rechtfertigen, wenn die CCyB-Freigabe nicht genügt. Zweitens kann die PRA bei eskalierendem Stress die Puffer zunächst unverändert lassen und bei Verschärfung neu prüfen. Drittens ist Freigabe unwahrscheinlich bei mildem Abschwung, ausreichender CCyB-Freigabe oder Markt- und Nichtbankenstress ohne Gefahr für die Kreditversorgung[1]."
+   },
+   {
+    "ref": "CP16/26 Ziff. 3.9 und 3.10",
+    "title": "Indikativer Zeitraum ohne Erhöhung",
+    "text": "Bei Freigabe nennt die PRA einen Zeitraum, in dem keine Erhöhung erwartet wird. Sie berücksichtigt Art und erwartete Dauer des Stresses und FPC-Maßnahmen, auch einen indikativen CCyB-Zeitraum. Der Zeitraum ist kein automatischer Wiederaufbauplan und kann verlängert werden, etwa wenn Wertberichtigungen verzögert auftreten[1]."
+   },
+   {
+    "ref": "CP16/26 Ziff. 3.11 bis 3.13",
+    "title": "Wiederaufbau und Umsetzungsfrist",
+    "text": "Zum Ende des Zeitraums prüft die PRA, ob Institute aufbauen können, ohne die Kreditvergabe an kreditwürdige Kunden zu kürzen. Maßgeblich sind Erholung, Kreditbedingungen, Verluste, Profitabilität, Kapitalerzeugung, Pufferverbrauch, Risiko weiterer Schocks und FPC-Entscheidungen. Der Aufbau dauert typischerweise mehrere Jahre. Bei gestuften Erhöhungen gelten grundsätzlich 12 Monate je Stufe, in Ausnahmefällen kürzer[1]."
+   },
+   {
+    "ref": "SoP-Annex, Ziff. 3.14 und 3.15",
+    "title": "Drei illustrative Wiederaufbaupfade",
+    "text": "Pfad 1 ist ein relativ schnellerer, meist mehrjähriger Aufbau bei starker Erholung und Kapitalerzeugung sowie begrenzten Verlusten. Pfad 2 ist ein gradueller Aufbau bei moderater Erholung. Pfad 3 ist ein längerer Zeitraum oder eine Verlängerung bei schwacher Erholung, erheblichen Verlusten oder anhaltender Unsicherheit. Die Szenarien und die qualitative Grafik sind weder abschließend noch bindend[1]."
+   },
+   {
+    "ref": "CP16/26 Ziff. 3.16 und 3.17",
+    "title": "ALRB und Gruppen-Add-ons",
+    "text": "Der O-SII-Puffer spiegelt sich im ALRB, der sich an ihm orientiert. Eine Senkung wirkt daher automatisch auf den ALRB. Bei Freigabe prüft die PRA entsprechende Änderungen am PRA buffer group risk add-on und am leverage ratio group add-on, soweit anwendbar[1]."
+   },
+   {
+    "ref": "CP16/26 Ziff. 3.18",
+    "title": "Stresstest-Hurdle-Rates",
+    "text": "In künftigen Bank Capital Stress Tests sollen die O-SII-Hurdle-Rates die geltenden O-SII-Quoten abbilden. Der Stresstest soll Institute nicht zu einem schnelleren Wiederaufbau eines freigegebenen Puffers zwingen, als FPC und PRC beabsichtigen[1]."
+   },
+   {
+    "ref": "CP16/26 Ziff. 2.9 und 2.10",
+    "title": "Umsetzung und Kommunikation",
+    "text": "Die geänderte SoP soll mit Veröffentlichung der endgültigen Policy gelten. Regeländerungen, Meldepflichten und Handeln im Normalbetrieb sind nicht erforderlich. Bei Freigabe teilt die PRA neue Quoten, Anwendungsdatum und indikativen Zeitraum mit. Beim Wiederaufbau teilt sie Quoten und Umsetzungsfrist mit[1]."
+   }
+  ],
+  "todos": [
+   "Stellungnahme zu CP16/26 bis 18.02.2027 prüfen und gegebenenfalls einreichen, mit Angabe zur Namensveröffentlichung.",
+   "Entwurf von Abs. 4.7 und Annex von SoP4/16 (Appendix 1) gegen die eigene Kapital- und Stressplanung abgleichen.",
+   "Management-Aktionen im Stressfall so definieren, dass freigegebenes Kapital zur Verlustabsorption und Kreditvergabe genutzt wird.",
+   "Leverage-Ratio-Planung und Gruppen-Add-ons auf Effekte einer O-SII-Senkung prüfen."
+  ],
+  "timeline": [
+   {
+    "date": "18.11.2026",
+    "label": "CP16/26 veröffentlicht",
+    "kind": "kern"
+   },
+   {
+    "date": "18.02.2027",
+    "label": "Ende Konsultationsfrist",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "1: Executive summary",
+    "items": [
+     "Kapitalpuffer sollen im Stress genutzt werden, doch Marktstigma, Aufsichtsreaktionen und Ausschüttungsbeschränkungen hemmen die Nutzung[1].",
+     "Im Juli 2026 haben FPC und PRA Arbeiten zur Nutzbarkeit und Freigabefähigkeit von Puffern vorgestellt, langfristig mit Ziel eines einfacheren Rahmens um einen freigebbaren Puffer[1].",
+     "Die Änderungen betreffen SoP4/16. Die PRA könnte Quoten senken, auch auf null, wenn die CCyB-Freigabe allein nicht genügt[1].",
+     "Normalbetrieb-Kalibrierung, FPC-Rahmen, Jahresfestsetzung und Anwendungskreis bleiben unverändert, und es entstehen keine Kosten[1]."
+    ]
+   },
+   {
+    "heading": "2: Overview",
+    "items": [
+     "Die Änderungen sind in Appendix 1 dargestellt: neuer Abs. 4.7, indikativer Zeitraum und illustrative Szenarien[1].",
+     "Anwendungskreis sind relevante O-SIIs: ring-fenced banks, Einlageninstitute mit mehr als £35 Mrd. Kerneinlagen ohne wesentliche Handelsaktivitäten und große Building Societies[1].",
+     "O-SII-Institute stellen einen wesentlichen Teil der Kreditversorgung, daher könnten defensive Maßnahmen Schocks verstärken[1].",
+     "FPC pflegt den Rahmen, die PRA identifiziert O-SIIs und setzt jährlich Quoten[1].",
+     "Die SoP gilt mit Veröffentlichung der endgültigen Policy, Rückmeldungen sind bis 18.02.2027 möglich[1]."
+    ]
+   },
+   {
+    "heading": "3: The PRA’s proposals",
+    "items": [
+     "Ein wirtschaftlicher Schock gilt als außergewöhnlicher Umstand, der das bestehende Ermessen zur Freigabe eröffnet[1].",
+     "Die Entscheidung folgt einem Gesamturteil in Abstimmung mit dem FPC, kein mechanischer Test, keine automatische Kopplung an die CCyB[1].",
+     "Es gibt drei Freigabe- und drei Wiederaufbauszenarien als Annex, die nicht bindend sind[1].",
+     "Der indikative Zeitraum begründet keinen automatischen Wiederaufbauplan, der Aufbau dauert typischerweise mehrere Jahre mit grundsätzlich 12 Monaten je Stufe[1].",
+     "Der ALRB folgt automatisch, Gruppen-Add-ons prüft die PRA, Stresstest-Hurdle-Rates sollen die geltenden Quoten abbilden[1]."
+    ]
+   },
+   {
+    "heading": "4: PRA objectives, cost benefit and ‘have regards’ analysis",
+    "items": [
+     "Die Vorschläge stützen das Sicherheits- und Solidaritätsziel, indem sie Unsicherheit in Stress verringern[1].",
+     "Zu den Sekundärzielen erwartet die PRA Unterstützung von Wachstum und Wettbewerbsfähigkeit, Wettbewerbseffekte seien begrenzt[1].",
+     "Die PRA sieht Konsistenz mit dem Basel-Rahmen für inländische systemrelevante Banken[1].",
+     "Es werden keine Kosten für Institute oder wesentliche Umsetzungskosten der PRA erwartet. Eine Freigabe würde die strukturelle Resilienz zeitweise senken, was die PRA gegen die Nutzbarkeit abwägt[1].",
+     "Das CBA Panel wurde nicht konsultiert, da keine Regeländerung vorliegt und die Wesentlichkeitsschwelle unterschritten ist[1]."
+    ]
+   },
+   {
+    "heading": "5: Additional information",
+    "items": [
+     "Es wurden keine gesetzlichen Panels konsultiert[1].",
+     "Die Auswirkung auf Mutuals ist laut PRA nicht anders als auf andere Institute[1].",
+     "Die PRA sieht keine Gleichstellungsfolgen nach s.149 Equality Act 2010[1]."
+    ]
+   },
+   {
+    "heading": "6: Responding to the consultation",
+    "items": [
+     "Antworten sind bis Donnerstag, 18.02.2027 möglich, Adresse CP16_26@bankofengland.co.uk[1].",
+     "Antwortende sollen angeben, ob Vorschläge Personen mit geschützten Merkmalen nach dem Equality Act 2010 betreffen[1].",
+     "Die PRA veröffentlicht eine Zusammenfassung und nennt Namen nur mit Einwilligung, die jederzeit widerrufen werden kann[1]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Ändert CP16/26 die Höhe des O-SII-Puffers im Normalbetrieb?",
+    "a": "Nein. Kalibrierung, Jahresfestsetzung und Anwendungskreis bleiben unverändert. Es geht nur um die Klarstellung der Freigabe im Schock[1]."
+   },
+   {
+    "q": "Wie lange haben Institute nach Beginn des Wiederaufbaus Zeit?",
+    "a": "Bei gestuften Erhöhungen grundsätzlich 12 Monate je angekündigter Quote. In Ausnahmefällen kann die PRA eine kürzere Frist setzen[1]."
+   },
+   {
+    "q": "Führt eine CCyB-Freigabe automatisch zur O-SII-Freigabe?",
+    "a": "Nein. Die PRA entscheidet nach Gesamturteil in Abstimmung mit dem FPC. Sie erwartet eine Senkung, wenn die CCyB-Freigabe allein nicht genügt[1]."
+   }
+  ],
+  "impact": "mittel",
+  "open_points": [
+   "Der Wortlaut von Abs. 4.7 und des Annex liegt nur in Appendix 1 (PDF) vor, das nicht Teil der QUELLE ist.",
+   "Die QUELLE nennt keine Dauer des indikativen Zeitraums und keine Zahlenwerte für Quoten oder Wiederaufbaupfade.",
+   "Das konkrete Datum des Geltungsbeginns steht noch nicht fest und hängt von der endgültigen Policy ab."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Kapitalplanung mit Pufferfreigabe im Schock",
+     "change": "Die PRA stellt klar, dass O-SII-Quoten im Schock auf null sinken können. Das senkt die Schwelle für automatische Ausschüttungsbeschränkungen und verändert die Kapitalplanung im Stressfall[1].",
+     "steps": [
+      "Das Kapitalmanagement bildet ein Szenario ab, in dem die O-SII-Quote auf null sinkt, und weist den Effekt auf die Ausschüttungsschwelle aus.",
+      "Das Institut dokumentiert, ab welchen Verlusten es freigegebenes Kapital zur Verlustabsorption und Kreditvergabe nutzt.",
+      "Die Planung unterscheidet einen indikativen Zeitraum ohne Erhöhung vom späteren, typischerweise mehrjährigen Wiederaufbau.",
+      "Das Institut hinterlegt Wiederaufbaustufen mit 12 Monaten je Stufe als Planungsannahme und testet kürzere Fristen in Ausnahmefällen."
+     ]
+    },
+    {
+     "name": "Leverage-Ratio-Steuerung und ALRB",
+     "change": "Der ALRB orientiert sich am O-SII-Puffer, daher wirkt eine Senkung automatisch auf ihn. Gruppen-Add-ons kann die PRA ebenfalls anpassen[1].",
+     "steps": [
+      "Das Institut berechnet, wie sich eine O-SII-Senkung auf den ALRB und die Leverage-Ratio-Anforderung auswirkt.",
+      "Die Gruppensicht ergänzt Annahmen zu möglichen Änderungen am PRA buffer group risk add-on und am leverage ratio group add-on.",
+      "Das Reporting weist Quoten und Anwendungsdaten nach Mitteilung der PRA in der Planung aus."
+     ]
+    },
+    {
+     "name": "Stresstest-Hurdle-Rates",
+     "change": "Künftige Bank Capital Stress Tests sollen O-SII-Hurdle-Rates mit den geltenden O-SII-Quoten verknüpfen, damit kein schnellerer Wiederaufbau erzwungen wird[1].",
+     "steps": [
+      "Das Stresstest-Team ordnet die Hurdle-Rates den geltenden O-SII-Quoten zu und dokumentiert die Annahme.",
+      "Das Institut prüft Ergebnisse gegen ein Szenario mit freigegebenem Puffer und hält Abweichungen fest."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Kommunikation bei Freigabe und Wiederaufbau",
+     "change": "Bei Freigabe teilt die PRA neue Quoten, Anwendungsdatum und indikativen Zeitraum mit, beim Wiederaufbau Quoten und Umsetzungsfrist[1].",
+     "steps": [
+      "Das Institut legt fest, wer Mitteilungen der PRA entgegennimmt und intern an Kapitalmanagement und Vorstand weitergibt.",
+      "Die Aktualisierung der Kapitalplanung auf neue Quoten erfolgt innerhalb eines definierten Zeitrahmens.",
+      "Das Institut bereitet Aussagen für Investoren, Analysten und Ratingagenturen vor, die die Nutzung des freigegebenen Puffers erläutern."
+     ]
+    },
+    {
+     "name": "Konsultationsantwort zu CP16/26",
+     "change": "Antworten sind bis 18.02.2027 möglich, die PRA veröffentlicht eine Zusammenfassung und Namen nur mit Einwilligung[1].",
+     "steps": [
+      "Die Rechtsabteilung wertet Abs. 4.7 und den Annex aus Appendix 1 aus und sammelt Rückfragen.",
+      "Das Institut entscheidet über Einreichung und Namensveröffentlichung und übermittelt die Antwort an CP16_26@bankofengland.co.uk.",
+      "Die Antwort geht vor der Frist 18.02.2027 ein."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Kapitalmanagement- und Stressmanagement-Policy",
+     "change": "Die Policy sollte das Vorgehen bei Freigabe des O-SII-Puffers abbilden[1].",
+     "steps": [
+      "Die Policy ergänzt Regeln zur Nutzung freigegebenen Kapitals für Verlustabsorption und Kreditvergabe.",
+      "Sie legt Entscheidungswege fest, wenn die PRA Quoten senkt oder Wiederaufbaustufen ankündigt.",
+      "Der Vorstand verabschiedet die Änderung nach Vorliegen der endgültigen SoP."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Vorstand / Aufsichtsrat",
+     "detail": "Beschließt Kapitalstrategie und Management-Aktionen für den Fall einer Pufferfreigabe.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Beobachtet das Verfahren, bewertet den SoP-Entwurf und stimmt Stellungnahme ab.",
+     "workload": "gering"
+    },
+    {
+     "name": "Rechtsabteilung",
+     "detail": "Prüft Abs. 4.7 und den Annex und begleitet die Konsultationsantwort.",
+     "workload": "gering"
+    },
+    {
+     "name": "Rechnungswesen / Einkauf",
+     "detail": "Setzt Quoten, ALRB und Gruppen-Add-ons in Kapital- und Leverage-Planung um.",
+     "workload": "mittel"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, bankofengland.co.uk",
+    "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/clarifying-the-pra-approach-to-the-implementation-of-the-o-sii-buffer-consultation-paper"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-01",
+   "model": "sonnet",
+   "source": "HTML, 1 Quelle(n), 25153 Zeichen, gekürzt auf 25366",
+   "dropped": 0,
+   "tokens": 21709
+  }
+ },
  "ukltaf-2026-10-08-cp26-35-widerruf-von-ltaf-ruecknahmeauftraegen-waehrend-der-frist": {
   "h1": "FCA: Rücknahmefristen für illiquide NURS und LTAF-Widerruf (CP26/35)",
   "seo_title": "CP26/35: FCA-Rücknahmefristen für NURS und LTAF",
@@ -77567,6 +78774,421 @@
    "source": "HTML, 2 Quelle(n), 657450 Zeichen, gekürzt auf 76207",
    "dropped": 0,
    "tokens": 40367
+  }
+ },
+ "ukmlr-2026-06-09-mlr-reform-2026-pooled-accounts-laenderrisiken-krypto-korrespondenz-und-schwelle": {
+  "h1": "MLR-Reform 2026: Änderungen der UK Money Laundering Regulations (SI 2026/621)",
+  "seo_title": "UK MLR Amendment 2026: Pooled Accounts, Krypto, EDD",
+  "meta_description": "UK Treasury ändert die MLRs 2017: Sterling-Schwellen, Pooled Accounts, FATF-Länderliste, Krypto-Korrespondenz. Geltung überwiegend ab 30.06.2026.",
+  "lead": "Das UK Treasury hat am 09.06.2026 die Money Laundering and Terrorist Financing (Amendment) Regulations 2026 (SI 2026/621) erlassen. Sie ändern die MLRs 2017 für Kredit- und Finanzinstitute, Kryptowertefirmen und weitere Verpflichtete, überwiegend ab 30.06.2026, die Korrespondenzpflichten für Kryptofirmen ab 01.02.2027.",
+  "aka": [
+   "MLR Amendment 2026",
+   "SI 2026/621",
+   "UK Geldwäscheverordnung Reform 2026",
+   "Money Laundering Regulations 2017 Änderung",
+   "Regulation 34A MLRs"
+  ],
+  "summary": "Die meisten Euro-Schwellen der MLRs werden 1:1 auf Sterling umgestellt, zum Beispiel 10,000 euros auf £10,000. Ausnahmen sind die Schwellen von 1,000 euros (reg 27 Abs. 1 Buchst. b und Abs. 7E, reg 64C, reg 64G), die auf £800 gesetzt werden, und 15,000 euros in reg 27 Abs. 2, die auf £12,000 gesetzt werden[1, 2].\n\nFür neue Pooled Accounts gilt künftig reg 29 Abs. 10 bis 18: Das Institut muss Zweck und Nutzung verstehen, mit dem Kundenprofil abgleichen, das Risiko bewerten und steuern. Der Kunde muss auf Anfrage Angaben zu den Personen hinter den gepoolten Geldern liefern und fünf Jahre lang Zahlungsaufzeichnungen führen[1, 2].\n\nDie zwingende verstärkte Sorgfalt für Länderrisiken knüpft nur noch an die FATF-Liste „Call for Action“ an („FATF call for action country“ ersetzt „high-risk third country“). Auffällige Transaktionen lösen verstärkte Sorgfalt aus, wenn sie „unusually complex or unusually large in each case given the nature of the transaction“ sind[1, 2].\n\nKreditinstitute dürfen Kunden insolventer Banken Konten eröffnen und Transaktionen erlauben, bevor die CDD abgeschlossen ist (reg 30ZA). Voraussetzung sind Identifizierung des Kunden und gegebenenfalls des Bevollmächtigten sowie ein Geschäftsbeginn binnen 30 Tagen nach dem Insolvenzdatum[1, 2].\n\nKryptowertefirmen unterliegen ab 01.02.2027 neuen verstärkten Sorgfaltspflichten bei Korrespondenzbeziehungen mit Anbietern aus Drittstaaten (reg 34A). Shell Banks sind verboten[1, 2].\n\nVon der FCA beaufsichtigte zugelassene Firmen müssen Unrichtigkeiten oder wesentliche Änderungen an Angaben nach reg 23 binnen 30 Tagen melden. Daneben erweitern die Regeln das Trust-Register, verschärfen die Kontrollwechsel-Regeln für Kryptofirmen (Schedule 6B) und ändern Vertraulichkeits- und Offenlegungsregeln[1, 2].",
+  "overview": [
+   "Die Verordnung ändert die Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017 (S.I. 2017/692, kurz MLRs) und in Teil 3 Schedule 3A des Terrorism Act 2000 sowie Schedule 9 des Proceeds of Crime Act 2002. Sie beruht auf dem Sanctions and Anti-Money Laundering Act 2018. Die Euro-Beträge werden auf Sterling umgestellt, außer wo das die FATF-Empfehlungen gefährden würde. Dazu kommen neue Sorgfaltspflichten für Pooled Accounts, eine Erleichterung für Kunden insolventer Banken, eine engere Länderlogik und neue Pflichten für Kryptowertefirmen[1, 2].",
+   "Die Verordnung gilt grundsätzlich 21 Tage nach dem Erlass vom 09.06.2026, also ab 30.06.2026. Reg 1 selbst gilt seit dem Folgetag. Reg 34A und die Ergänzung von Schedule 6 gelten ab 01.02.2027. Das neue Schedule 6B gilt teilweise sofort, im Übrigen ab 25.10.2027. Sie erstreckt sich auf England und Wales, Schottland und Nordirland. Auf der Quellseite ist ein Correction Slip vom 21.07.2026 vermerkt, dessen Inhalt in der Quelle nicht enthalten ist[1, 2]."
+  ],
+  "facts": [
+   {
+    "label": "Rechtsakt",
+    "value": "SI 2026/621, Money Laundering and Terrorist Financing (Amendment) Regulations 2026"
+   },
+   {
+    "label": "Erlassen",
+    "value": "09.06.2026 (Treasury)"
+   },
+   {
+    "label": "Geltung allgemein",
+    "value": "21 Tage nach Erlass, 30.06.2026"
+   },
+   {
+    "label": "Reg 34A (Krypto-Korrespondenz)",
+    "value": "ab 01.02.2027"
+   },
+   {
+    "label": "Schedule 6B",
+    "value": "teilweise ab 30.06.2026, im Übrigen ab 25.10.2027"
+   },
+   {
+    "label": "Geltungsbereich",
+    "value": "England und Wales, Schottland, Nordirland"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Kreditinstitute",
+    "note": "Pooled Accounts, Länderliste, Insolvenzkunden",
+    "detail": "Reg 29 Abs. 10 bis 18 (Pooled Accounts), reg 30ZA (Kunden insolventer Banken), neue Länderlogik in reg 33 und Schwellenwerte betreffen sie unmittelbar.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Finanzinstitute",
+    "note": "Schwellen, EDD-Auslöser, Meldung nach reg 23",
+    "detail": "Sterling-Schwellen, die neue Formulierung der EDD-Auslöser für Transaktionen, Pooled Accounts und die 30-Tage-Meldung an die FCA gelten für sie.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Kryptowertefirmen",
+    "note": "Reg 34A, Schedule 6B, Vertraulichkeit",
+    "detail": "Cryptoasset exchange providers und custodian wallet providers erhalten Korrespondenzpflichten, neue Kontrollwechsel-Regeln und die Vertraulichkeitsregeln nach reg 52A.",
+    "status": "betroffen"
+   },
+   {
+    "name": "TCSP und Berater",
+    "note": "Off-the-shelf firms, Trust-Register",
+    "detail": "Der Verkauf einer Vorratsgesellschaft wird erfasst und gilt als Geschäftsbeziehung. Das Trust-Register wird erweitert und die Ausnahmen für Trusts werden ergänzt.",
+    "status": "teilweise"
+   },
+   {
+    "name": "Makler und Händler",
+    "note": "Schwellen für Makler, Händler, Kunstmarkt",
+    "detail": "Die Schwellen für Immobilienmakler, High Value Dealers, Casinos und Kunstmarktteilnehmer lauten auf £10,000, die CDD-Auslöser für Vermieter-Makler und Kunstmarkt werden angeglichen.",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Reg 3, 8 bis 10, 14, 22, 32, 33",
+    "title": "Euro-Schwellen werden auf Sterling umgestellt",
+    "text": "Reg 3 Abs. 2 ersetzt „euros“ durch „sterling“. Die Beträge in reg 13 Abs. 4, reg 14 und reg 27 Abs. 3, 5, 7, 7A, 7C lauten auf £10,000 bzw. £2,000, in reg 15 Abs. 3 auf £1,000, bei E-Geld in reg 38 auf £150 bzw. £50. Abweichend gelten £800 (statt 1,000 euros) in reg 27 Abs. 1 Buchst. b und Abs. 7E sowie reg 64C Abs. 4 Buchst. b und reg 64G Abs. 1 Buchst. b, und £12,000 (statt 15,000 euros) in reg 27 Abs. 2. Alle Auslöserwerte im CDD-Handbuch und in den Systemen sind anzupassen[1, 2]."
+   },
+   {
+    "ref": "Reg 14 Buchst. f, g",
+    "title": "CDD-Auslöser für gelegentliche Transaktionen",
+    "text": "In reg 27 Abs. 7A und 7C wird „occasional“ ergänzt. Die Wendung „series of linked transactions“ wird durch „whether executed in a single operation or in several operations which appear to be linked“ ersetzt. Laut Explanatory Note gleicht das die Trigger für Vermieter-Makler und Kunstmarktteilnehmer an die für High Value Dealers an. Der Schwellenwert beträgt £10,000[1, 2]."
+   },
+   {
+    "ref": "Reg 5, 15, 21",
+    "title": "Neue Pflichten bei Pooled Accounts",
+    "text": "Für Pooled Accounts, die ab Inkrafttreten des neuen Abs. 10 eröffnet werden, muss das Institut Zweck und geplante Nutzung verstehen und sie mit Kundenwissen, Geschäft und Risikoprofil abgleichen. Bei fehlender Übereinstimmung sind aktualisierte CDD-Maßnahmen nötig. Danach bewertet es das Risiko und steuert es, auch durch mögliche Kontrollen am Konto. Die Angemessenheit muss gegenüber der Aufsicht nachweisbar sein (Abs. 11 bis 13). Reg 21 erlaubt, diese Maßnahmen bei vereinfachter Sorgfalt anzupassen[1, 2]."
+   },
+   {
+    "ref": "Reg 29 Abs. 14 bis 18",
+    "title": "Mitwirkung des Kunden bei Pooled Accounts",
+    "text": "Der Kunde muss auf Anfrage Informationen zur Identität der Personen liefern, für die Gelder im Pooled Account gehalten werden, sowie zu deren wirtschaftlich Berechtigten. Er führt schriftliche, aktuelle Aufzeichnungen aller Ein- und Auszahlungen fünf Jahre ab dem Zeitpunkt, an dem er die Zahlung für abgeschlossen hält oder halten muss. Strafverfolgungsbehörden erhalten auf Anfrage Angaben zum Kunden sowie zur Verwaltung und Nutzung. Legal professional privilege bleibt unberührt, Offenlegungen verletzen keine Vertraulichkeitspflicht[1, 2]."
+   },
+   {
+    "ref": "Reg 11, 12, 19",
+    "title": "Auslöser für auffällige Transaktionen",
+    "text": "In reg 19 Abs. 4, reg 19A Abs. 4 und reg 33 Abs. 1 Buchst. f Ziff. i wird „complex or unusually large“ ersetzt durch „unusually complex or unusually large in each case given the nature of the transaction“. Komplexität allein genügt nicht mehr, sie muss ungewöhnlich sein und sich an der Art der Transaktion messen lassen. Die Monitoring-Regeln und Szenarien sind entsprechend zu fassen[1, 2]."
+   },
+   {
+    "ref": "Reg 19, 23",
+    "title": "Länderrisiko: FATF call for action country",
+    "text": "In reg 33 Abs. 1 Buchst. b und reg 39 Abs. 4 tritt „FATF call for action country“ an die Stelle von „high-risk third country“. Gemeint ist ein Land auf der FATF-Liste „High-Risk Jurisdictions subject to a Call for Action“ in ihrer jeweils geltenden Fassung. Die zwingende EDD und die Einschränkung beim Reliance-Verfahren folgen damit dieser dynamischen Liste[1, 2]."
+   },
+   {
+    "ref": "Reg 16 bis 18",
+    "title": "Kunden insolventer Banken (reg 30ZA)",
+    "text": "Ein Kreditinstitut darf Kunden insolventer Banken oder Building Societies Konten eröffnen und Transaktionen erlauben, bevor die CDD abgeschlossen ist. Vorher sind der Kunde und gegebenenfalls ein Bevollmächtigter samt Vertretungsmacht zu identifizieren. Die übrigen Maßnahmen folgen so bald wie möglich. Wird ein Fall nach reg 33 Abs. 1 erkennbar, sind keine weiteren Transaktionen bis zur vollständigen CDD erlaubt. Erfasst sind Kunden, bei denen die Geschäftsbeziehung binnen 30 Tagen ab dem Insolvenzdatum beginnt. Reg 30 gilt dann nicht, reg 30A-Abgleiche dürfen nachgeholt werden[1, 2]."
+   },
+   {
+    "ref": "Reg 20, 1 Abs. 4",
+    "title": "Reg 34A: Korrespondenzbeziehungen bei Kryptofirmen",
+    "text": "Ab 01.02.2027 müssen Cryptoasset exchange providers und custodian wallet providers bei Korrespondenzbeziehungen mit einem Drittstaaten-Anbieter zusätzlich zu reg 33 Informationen zum Geschäft einholen, Ruf und Aufsichtsqualität prüfen, Kontrollen beurteilen, die Zustimmung der Geschäftsleitung für neue Beziehungen einholen, Verantwortlichkeiten dokumentieren und sich vergewissern, dass der Respondent direkte Kunden identifiziert und die Unterlagen liefern kann. Beziehungen mit Shell Banks sind untersagt[1, 2]."
+   },
+   {
+    "ref": "Reg 13",
+    "title": "Meldung von Änderungen nach reg 23",
+    "text": "Ein von der FCA beaufsichtigter Authorised person muss Änderungen oder Korrekturen an nach reg 23 gemeldeten Informationen binnen 30 Tagen melden. Die Frist beginnt mit dem Eintritt der wesentlichen Änderung oder der Entdeckung der Unrichtigkeit[1, 2]."
+   },
+   {
+    "ref": "Reg 24 bis 27, 35",
+    "title": "Trust-Register",
+    "text": "Trusts, die vor dem 06.10.2020 einen Grundstücksanteil im Vereinigten Königreich erworben haben und ihn bis Inkrafttreten halten, werden registerpflichtig, wenn sie nicht ausgenommen sind. Die Frist beträgt 01.09.2027. Die Stamp Duty Reserve Tax macht einen Trust nicht mehr steuerpflichtig im Sinne des Registers. Type C Trusts erhalten Zugang zu Informationen. Schedule 3A erhält neue Ausnahmen, darunter 23A mit £2,000, £10,000 und £5,000 Einkommen pro Jahr[1, 2]."
+   },
+   {
+    "ref": "Reg 37",
+    "title": "Schedule 6B: Kontrollwechsel bei Kryptofirmen",
+    "text": "Für vor dem 25.10.2027 registrierte Kryptofirmen gelten Teile von Part 12 FSMA mit Anpassungen. Kontrollerwerb liegt bei 10% der Anteile oder Stimmrechte, bei wesentlichem Einfluss oder bei Eintritt als wirtschaftlich Berechtigter vor. Erhöhungen werden bei 20%, 30% und 50% ausgelöst. Für nach diesem Datum Registrierte gilt ein ähnlicher Rahmen mit Modifikationen. Die FCA kann Restriction Notices erlassen[1, 2]."
+   },
+   {
+    "ref": "Reg 28 bis 31, 34, 36",
+    "title": "Aufsicht, Vertraulichkeit, Schedules",
+    "text": "Der registrar of companies fällt unter die Pflicht zur Zusammenarbeit (reg 50). Reg 52A (Vertraulichkeit) erfasst auch Cryptoasset businesses, die FCA-Offenlegungswege werden um FSMA-Ausnahmen (Section 348, 349) erweitert. Bei reg 52B genügt für die Verteidigung künftig Abs. 3 Buchst. a oder b. Schedule 1 ersetzt „International Association of Bookkeepers“ durch „Institute of Accountants and Bookkeepers“. Reg 30ZA und 34A werden relevant requirements in Schedule 6[1, 2]."
+   }
+  ],
+  "todos": [
+   "Alle Euro-Schwellen in CDD-Handbuch, Monitoring und Systemen auf die neuen Sterling-Beträge umstellen, insbesondere auf £800 und £12,000 in reg 27.",
+   "Prozess und Kontrollen für neue Pooled Accounts nach reg 29 Abs. 10 bis 18 aufsetzen und die Nachweisführung gegenüber der Aufsicht dokumentieren.",
+   "Länderlogik auf die FATF-Liste „Call for Action“ umstellen und Monitoring-Szenarien auf „unusually complex or unusually large“ ausrichten.",
+   "Kryptowertefirmen: Korrespondenz-Due-Diligence nach reg 34A bis 01.02.2027 einführen und Bestandsbeziehungen prüfen."
+  ],
+  "timeline": [
+   {
+    "date": "09.06.2026",
+    "label": "Erlass SI 2026/621",
+    "kind": "kern"
+   },
+   {
+    "date": "30.06.2026",
+    "label": "Geltung überwiegend",
+    "kind": "schritt"
+   },
+   {
+    "date": "01.02.2027",
+    "label": "Reg 34A gilt",
+    "kind": "frist"
+   },
+   {
+    "date": "25.10.2027",
+    "label": "Schedule 6B vollständig",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Teil 1: Einleitung (reg 1)",
+    "items": [
+     "Die Verordnung gilt 21 Tage nach Erlass, also ab 30.06.2026, soweit nichts anderes bestimmt ist[1, 2].",
+     "Reg 20 (reg 34A) und reg 36 Buchst. b gelten ab 01.02.2027[1, 2].",
+     "Reg 37 wirkt für die neuen Abs. 1, 2 und 5 von Schedule 6B nach 21 Tagen und im Übrigen ab 25.10.2027[1, 2].",
+     "Sie erstreckt sich auf England und Wales, Schottland und Nordirland[1, 2]."
+    ]
+   },
+   {
+    "heading": "Teil 2: Änderungen der MLRs 2017, reg 3 bis 15",
+    "items": [
+     "Reg 3 führt die Definition cryptoasset business ein und stellt Euro auf Sterling um[1, 2].",
+     "Reg 4 und 7 nehmen den Verkauf einer Vorratsgesellschaft („off-the-shelf firm“) in die Dienstleistungen und als Geschäftsbeziehung auf[1, 2].",
+     "Reg 5 erweitert reg 8, reg 6 schließt Rückversicherungsverträge aus dem Begriff Lebensversicherung aus[1, 2].",
+     "Reg 8 bis 10 stellen die Schwellen für Immobilienmakler, High Value Dealers, Casinos und Ausnahmen auf £10,000 bzw. £1,000 um[1, 2].",
+     "Reg 11 und 12 ändern den Auslöser für auffällige Transaktionen in reg 19 und reg 19A[1, 2].",
+     "Reg 13 schafft die 30-Tage-Meldepflicht an die FCA[1, 2]."
+    ]
+   },
+   {
+    "heading": "Teil 2: Sorgfaltspflichten, reg 14 bis 23",
+    "items": [
+     "Reg 14 passt die Beträge in reg 27 an (£800, £12,000, £10,000, £2,000) und präzisiert verknüpfte Transaktionen[1, 2].",
+     "Reg 15 und 21 regeln Pooled Accounts und die Anpassung bei vereinfachter Sorgfalt[1, 2].",
+     "Reg 16 bis 18 schaffen reg 30ZA und passen reg 30 und 30A an[1, 2].",
+     "Reg 19 und 23 ersetzen die Definition des Hochrisikodrittlands durch die FATF-Call-for-Action-Liste und ändern die EDD-Schwelle[1, 2].",
+     "Reg 20 fügt reg 34A mit sechs Pflichten, dem Verbot von Shell-Bank-Beziehungen und Definitionen ein[1, 2].",
+     "Reg 22 setzt die E-Geld-Beträge auf £150 und £50[1, 2]."
+    ]
+   },
+   {
+    "heading": "Teil 2: Trust-Register, reg 24 bis 27 und 35",
+    "items": [
+     "Reg 24 und 26 erweitern die Registerpflicht auf Trusts, die vor dem 06.10.2020 UK-Grundbesitz erworben haben und ihn halten[1, 2].",
+     "Die Registrierung ist für diese Trusts bis 01.09.2027 vorzunehmen[1, 2].",
+     "Reg 25 nimmt die SDRT aus reg 45 Abs. 14 und erweitert Abs. 10G[1, 2].",
+     "Reg 27 gibt Type C Trusts Informationszugang[1, 2].",
+     "Reg 35 ergänzt Schedule 3A um weitere ausgenommene Trusts, darunter Trusts nach Todesfall, Erbvergleiche, schottische survivorship destinations und die allgemeine Ausnahme 23A[1, 2]."
+    ]
+   },
+   {
+    "heading": "Teil 2: Aufsicht und Vertraulichkeit, reg 28 bis 34, 36",
+    "items": [
+     "Reg 28 bezieht den registrar of companies in die Zusammenarbeitspflicht ein[1, 2].",
+     "Reg 29 erweitert die Offenlegung um den Investigator für das Complaints Scheme nach Section 84 Financial Services Act 2012[1, 2].",
+     "Reg 30 und 31 erweitern reg 52A auf Cryptoasset businesses, ergänzen FSMA-Section 348 und 349 mit Anpassungen und ändern die Verteidigung in reg 52B[1, 2].",
+     "Reg 32 und 33 setzen reg 64C und 64G auf £800[1, 2].",
+     "Reg 34 ändert den Berufsverband in Schedule 1, reg 36 ergänzt Schedule 6[1, 2]."
+    ]
+   },
+   {
+    "heading": "Reg 37: Schedule 6B, Kontrollwechsel bei Kryptofirmen",
+    "items": [
+     "Für vor dem 25.10.2027 registrierte Firmen gilt Part 12 FSMA mit Modifikationen, die FCA ist zuständige Behörde[1, 2].",
+     "Kontrollerwerb: wirtschaftlich Berechtigter oder 10% der Anteile oder Stimmrechte oder wesentlicher Einfluss[1, 2].",
+     "Erhöhung bei 20%, 30%, 50%, Verminderung entsprechend. Für Fit-and-proper-Prüfung gilt reg 58A[1, 2].",
+     "Die Restriction Notice kann Einflussnahme durch wirtschaftlich Berechtigte untersagen[1, 2].",
+     "Straftatbestände nach Section 191F gelten mit Strafrahmen und der Verteidigung bei allen angemessenen Schritten[1, 2].",
+     "Für ab 25.10.2027 Registrierte gilt ein ähnlicher Rahmen[1, 2]."
+    ]
+   },
+   {
+    "heading": "Teil 3 und Explanatory Note",
+    "items": [
+     "Reg 38 und 39 ändern Terrorism Act 2000 und Proceeds of Crime Act 2002 gleichlautend: £10,000, Rückversicherungsausschluss, off-the-shelf firm, £1,000[1, 2].",
+     "Die Explanatory Note nennt FATF-Empfehlungen 13 und 15 als Grundlage für reg 34A[1, 2].",
+     "Sie verweist auf die Cryptoassets Order 2026 (S.I. 2026/102), die ab 25.10.2027 wirkt[1, 2].",
+     "Eine Folgenabschätzung liegt bei HM Treasury und auf legislation.gov.uk vor[1, 2]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Ab wann gilt die Verordnung?",
+    "a": "Grundsätzlich 21 Tage nach dem Erlass vom 09.06.2026, also ab 30.06.2026. Reg 34A gilt ab 01.02.2027, Schedule 6B im Übrigen ab 25.10.2027[1, 2]."
+   },
+   {
+    "q": "Gilt reg 29 für bestehende Pooled Accounts?",
+    "a": "Nach dem Wortlaut von reg 29 Abs. 10 gelten die Absätze 11 bis 17 für neue Pooled Accounts, die ab Inkrafttreten des Absatzes bereitgestellt werden. Bestandskonten sind nicht ausdrücklich erfasst[1, 2]."
+   },
+   {
+    "q": "Was ändert sich bei der Länderrisiko-EDD?",
+    "a": "Der zwingende Auslöser knüpft nur noch an Länder auf der FATF-Liste „Call for Action“ an, in ihrer jeweils geltenden Fassung[1, 2]."
+   },
+   {
+    "q": "Welche Frist gilt für Änderungsmeldungen an die FCA?",
+    "a": "30 Tage ab Eintritt der wesentlichen Änderung oder Entdeckung der Unrichtigkeit bei Angaben nach reg 23 (reg 23 Abs. 3A)[1, 2]."
+   }
+  ],
+  "impact": "hoch",
+  "open_points": [
+   "Der Correction Slip vom 21.07.2026 ist auf der Quellseite vermerkt, sein Inhalt liegt nicht vor.",
+   "Die Explanatory Note nennt den Ausschluss der Norges Bank, der operative Text in der Quelle enthält dazu keine Vorschrift.",
+   "In Schedule 6B Abs. 5 ist „registered cryptoasset business“ nur auf cryptoasset exchange providers bezogen, Abs. 2 nennt auch custodian wallet providers."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Schwellenwerte im CDD-Trigger-Set (reg 27, 38, 64C, 64G)",
+     "change": "Die Euro-Beträge lauten künftig auf Sterling, in reg 27 Abs. 1 Buchst. b, Abs. 7E, reg 64C und 64G auf £800 und in reg 27 Abs. 2 auf £12,000. Die Kontrollen müssen auf die neuen Werte laufen[1, 2].",
+     "steps": [
+      "Das Regelwerk und die Systemparameter für alle Auslöser aus reg 27, 38 und 64C bis 64G werden einzeln mit den neuen Werten abgeglichen und in einer Änderungsliste dokumentiert.",
+      "Compliance setzt £800 und £12,000 gesondert um, weil dort keine 1:1-Umstellung erfolgt.",
+      "Die IT führt die Parameter vor dem Wirksamwerden ein und testet Schwellenfälle mit Grenzwerten.",
+      "Die Interne Revision prüft die Umsetzung stichprobenartig."
+     ]
+    },
+    {
+     "name": "Pooled-Account-Kontrolle nach reg 29 Abs. 11 bis 13",
+     "change": "Bei neuen Pooled Accounts muss das Institut Zweck und Nutzung verstehen, mit dem Kundenprofil abgleichen, das Risiko bewerten und steuern und die Angemessenheit gegenüber der Aufsicht nachweisen[1, 2].",
+     "steps": [
+      "Das Institut erfasst bei Eröffnung Zweck und beabsichtigte Nutzung in einem Pflichtfeld und prüft die Übereinstimmung mit dem Kundenprofil.",
+      "Bei Abweichung löst es eine aktualisierte CDD aus und hält das Ergebnis fest.",
+      "Es bewertet das Risiko je Konto und legt fest, ob Kontrollen am Konto angemessen sind.",
+      "Es hält die Begründung so vor, dass sie der Aufsicht vorgelegt werden kann."
+     ]
+    },
+    {
+     "name": "Länderrisiko-Screening nach reg 33 Abs. 1 Buchst. b",
+     "change": "Der zwingende Auslöser richtet sich nach der FATF-Liste „Call for Action“ in der jeweils geltenden Fassung[1, 2].",
+     "steps": [
+      "Die Länderliste im System wird auf die FATF-Liste „Call for Action“ umgestellt und mit einem Prozess für Aktualisierungen verbunden.",
+      "Compliance entscheidet, ob andere Länder weiterhin nach interner Risikobewertung behandelt werden, und dokumentiert das.",
+      "Die Reliance-Regeln nach reg 39 Abs. 4 werden angepasst.",
+      "Compliance überwacht Änderungen der FATF-Liste."
+     ]
+    },
+    {
+     "name": "Transaktionsmonitoring: ungewöhnlich komplexe oder große Fälle",
+     "change": "Reg 19, 19A und 33 Abs. 1 Buchst. f Ziff. i fordern „unusually complex or unusually large in each case given the nature of the transaction“[1, 2].",
+     "steps": [
+      "Compliance überarbeitet die Szenarien so, dass die Ungewöhnlichkeit im Verhältnis zur Art der Transaktion bewertet wird.",
+      "Es dokumentiert, wie Referenzgruppen je Transaktionsart gebildet werden.",
+      "Die Änderung wird gegen offene Alerts getestet."
+     ]
+    },
+    {
+     "name": "Korrespondenz-Due-Diligence nach reg 34A",
+     "change": "Kryptofirmen müssen ab 01.02.2027 bei Drittstaaten-Respondents sechs Maßnahmen durchführen und Shell Banks ausschließen[1, 2].",
+     "steps": [
+      "Das Institut inventarisiert bestehende Korrespondenzbeziehungen mit Drittstaaten-Anbietern.",
+      "Es führt einen Fragebogen ein, der Geschäft, Ruf, Aufsicht und Kontrollen abdeckt.",
+      "Neue Beziehungen brauchen die dokumentierte Zustimmung der Geschäftsleitung.",
+      "Es vereinbart mit dem Respondent die Aufgabenverteilung und Zugriff auf CDD-Unterlagen und hält einen Shell-Bank-Check vor."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Kontoeröffnung für Kunden insolventer Banken (reg 30ZA)",
+     "change": "Kreditinstitute dürfen binnen 30 Tagen ab dem Insolvenzdatum Konten vor Abschluss der CDD eröffnen, wenn Kunde und Bevollmächtigter identifiziert sind[1, 2].",
+     "steps": [
+      "Das Institut legt einen Notfallprozess fest, der die Kundeneigenschaft bei der insolventen Bank feststellt und das Insolvenzdatum erfasst.",
+      "Es identifiziert Kunden und Bevollmächtigte nach reg 28 und hält die Vertretungsmacht fest.",
+      "Die restliche CDD läuft so bald wie möglich.",
+      "Bei Fällen nach reg 33 Abs. 1 sperrt es weitere Transaktionen bis zur vollständigen CDD."
+     ]
+    },
+    {
+     "name": "Meldung von Änderungen an die FCA (reg 23 Abs. 3A)",
+     "change": "Wesentliche Änderungen oder Unrichtigkeiten bei Angaben nach reg 23 sind binnen 30 Tagen zu melden[1, 2].",
+     "steps": [
+      "Das Institut benennt Verantwortliche für die Datenpflege der gemeldeten Angaben.",
+      "Es richtet einen Auslöser ein, der die 30-Tage-Frist ab Eintritt oder Entdeckung überwacht.",
+      "Es dokumentiert Meldungen und deren Zeitpunkt."
+     ]
+    },
+    {
+     "name": "Onboarding von Pooled Accounts",
+     "change": "Der Antragsprozess muss Zweck, Nutzung, Auskunftsrechte und Aufbewahrung durch den Kunden abdecken[1, 2].",
+     "steps": [
+      "Die Vertragsunterlagen enthalten die Pflicht des Kunden zur Auskunft über Hintermänner und wirtschaftlich Berechtigte.",
+      "Sie regeln die fünfjährige Aufzeichnung der Zahlungen.",
+      "Anfragen von Strafverfolgungsbehörden werden in einem Ablauf gebündelt."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "CDD-Handbuch und Schwellenwert-Anhang",
+     "change": "Alle Betragsangaben, die Länderdefinition, der Auslöser für auffällige Transaktionen und die Regeln zu Pooled Accounts müssen im Handbuch stehen[1, 2].",
+     "steps": [
+      "Compliance überarbeitet die Kapitel zu Schwellen, Länderrisiko und Transaktionsauslösern.",
+      "Es ergänzt ein Kapitel zu Pooled Accounts mit den Pflichten aus reg 29.",
+      "Der Vorstand genehmigt die geänderte Fassung."
+     ]
+    },
+    {
+     "name": "Richtlinie für Korrespondenzbeziehungen",
+     "change": "Für Kryptofirmen ist ab 01.02.2027 die Pflicht aus reg 34A abzubilden[1, 2].",
+     "steps": [
+      "Die Richtlinie regelt Informationsbeschaffung, Zustimmung der Geschäftsleitung und Dokumentation.",
+      "Sie enthält das Verbot von Shell-Bank-Beziehungen.",
+      "Sie nennt Zuständigkeiten und Wiedervorlagen."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Trägt die Anpassung von CDD-Handbuch, Länderlogik, Pooled-Account-Prozess und Meldungen.",
+     "workload": "hoch"
+    },
+    {
+     "name": "IT",
+     "detail": "Setzt Schwellenwerte, Länderliste und Monitoring-Szenarien um.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Vertrieb / Markt",
+     "detail": "Setzt Onboarding-Fragen für Pooled Accounts und Insolvenzkunden um.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Rechtsabteilung",
+     "detail": "Passt Verträge für Pooled Accounts und Korrespondenzbeziehungen an.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Vorstand / Aufsichtsrat",
+     "detail": "Genehmigt Richtlinien und neue Korrespondenzbeziehungen.",
+     "workload": "gering"
+    },
+    {
+     "name": "Interne Revision",
+     "detail": "Prüft die Umsetzung der Schwellen und Prozesse.",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, legislation.gov.uk",
+    "url": "https://www.legislation.gov.uk/uksi/2026/621/made"
+   },
+   {
+    "label": "uksi 20260621 en",
+    "url": "https://www.legislation.gov.uk/uksi/2026/621/pdfs/uksi_20260621_en.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-01",
+   "model": "sonnet",
+   "source": "HTML, 2 Quelle(n), 124028 Zeichen, gekürzt auf 65130",
+   "dropped": 1,
+   "tokens": 46041
   }
  },
  "ukofr-2026-11-10-si-2026-1183-uebergangsregelung-tmpr-bis-ende-2027-verlaengert": {
