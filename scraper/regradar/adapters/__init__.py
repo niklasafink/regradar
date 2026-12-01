@@ -20,6 +20,8 @@ from .bafinsearch import BafinSearchAdapter
 from .lux import LegiluxAdapter, ChdAdapter, CssfArchiveAdapter
 from .ch import (FinmaDocsAdapter, NsbAdapter, SixAdapter, OakAdapter, AmasAdapter,
                  FedlexAdapter)
+from .uk import (FcaAdapter, BoeAdapter, LegislationUkAdapter, HmtAdapter, OfsiAdapter,
+                 PsrAdapter, TprAdapter, FrcAdapter, IcoAdapter, UkscAdapter)
 
 ADAPTERS = {
     "rislaw": RisLawAdapter,
@@ -52,4 +54,14 @@ ADAPTERS = {
     "oak": OakAdapter,
     "amas": AmasAdapter,
     "fedlex": FedlexAdapter,
+    "ukfca": FcaAdapter,
+    "ukboe": BoeAdapter,
+    "uklegislation": LegislationUkAdapter,
+    "ukhmt": HmtAdapter,
+    "ukofsi": OfsiAdapter,
+    "ukpsr": PsrAdapter,
+    "uktpr": TprAdapter,
+    "ukfrc": FrcAdapter,
+    "ukico": IcoAdapter,
+    "uksc": UkscAdapter,
 }

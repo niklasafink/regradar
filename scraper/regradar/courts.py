@@ -18,7 +18,8 @@ from typing import Dict, List, Optional
 from . import claudellm, http
 from .db import utcnow
 
-SOURCES = ("cjeu", "rii", "ris_at_courts")
+SOURCES = ("cjeu", "rii", "ris_at_courts", "uk_courts")
+UK_COURTS = "uk_courts"       # UK Supreme Court: nur britische Rahmenwerke, kein Sammelbereich
 AT_COURTS = "ris_at_courts"   # OGH, VfGH, VwGH: nur österreichische Rahmenwerke
 AT_FALLBACK_FW = "atsonstige"
 SINCE = "2026-11-01"  # Entscheidungsdatum; älteres würde den Newsletter fluten
@@ -87,6 +88,9 @@ def web_url(url: str) -> str:
 
 
 def _decision_text(row) -> str:
+    if row["source_id"] == UK_COURTS:
+        from .adapters.uk import uksc_decision_text
+        return uksc_decision_text(row["canonical_url"])
     if row["source_id"] == AT_COURTS:
         from .adapters.base import strip_html
         res, _ = http.get(row["canonical_url"])
@@ -120,7 +124,8 @@ def parse(content: str, ids: List[int], known: Dict[str, str],
         if not isinstance(v, dict) or not isinstance(v.get("relevant"), bool):
             continue
         fw = v.get("framework") if v.get("framework") in known else fallback
-        out[i] = {"relevant": v["relevant"], "framework": fw,
+        # Ohne Sammelbereich (fallback "") zählt nur ein Urteil mit Rahmenwerk.
+        out[i] = {"relevant": v["relevant"] and bool(fw), "framework": fw,
                   "title": str(v.get("title") or "").strip()[:160]}
     return out
 
@@ -144,13 +149,14 @@ def judge(conn: sqlite3.Connection, limit: Optional[int] = None) -> Dict[int, di
     _ensure_table(conn)
     rows = conn.execute(
         """SELECT document_id, source_id, external_id, title, summary, canonical_url FROM documents
-           WHERE source_id IN ('cjeu', 'rii', 'ris_at_courts') AND publication_date >= ?
+           WHERE source_id IN ('cjeu', 'rii', 'ris_at_courts', 'uk_courts') AND publication_date >= ?
              AND document_id NOT IN (SELECT document_id FROM llm_court)
            ORDER BY publication_date DESC""", (SINCE,)).fetchall()
     rows = rows[:limit] if limit else rows
-    # Österreichische Entscheidungen kennen nur österreichische Rahmenwerke.
-    groups = (([r for r in rows if r["source_id"] != AT_COURTS], r"(?:EU|DE|EU\+DE)", FALLBACK_FW),
-              ([r for r in rows if r["source_id"] == AT_COURTS], "AT", AT_FALLBACK_FW))
+    # Österreichische und britische Entscheidungen kennen nur ihre Rahmenwerke.
+    groups = (([r for r in rows if r["source_id"] not in (AT_COURTS, UK_COURTS)], r"(?:EU|DE|EU\+DE)", FALLBACK_FW),
+              ([r for r in rows if r["source_id"] == AT_COURTS], "AT", AT_FALLBACK_FW),
+              ([r for r in rows if r["source_id"] == UK_COURTS], "UK", ""))
     for group, jurs, fallback in groups:
         known = frameworks(jurs)
         if not (group and claudellm.use_claude() and known):

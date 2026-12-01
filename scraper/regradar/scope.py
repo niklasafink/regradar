@@ -504,7 +504,7 @@ def extend_dora_kwg(scope: dict) -> dict:
     groups = scope.get("adressaten") or []
     if not groups or scope.get("art") == "keine_institute":
         return scope
-    if any("sitz_lu" in g["alle"] or "sitz_ch" in g["alle"] for g in groups):
+    if any({"sitz_lu", "sitz_ch", "taetig_uk"} & set(g["alle"]) for g in groups):
         return scope
     if "2022/2554" in normen or "DORA" in normen:
         have = {tuple(sorted(g["alle"])) for g in groups}
@@ -532,7 +532,7 @@ def extend_dora_kwg(scope: dict) -> dict:
 # neu laufen zu lassen (Befunde 11.11.2026, Nachprüfung an zehn
 # Institutsprofilen). Die Regeln stehen auch in SCOPE.md, damit neue Analysen
 # sie von vornherein einhalten.
-LOC = {"sitz_de", "sitz_lu", "sitz_eu", "taetig_de", "sitz_ch", "taetig_ch"}
+LOC = {"sitz_de", "sitz_lu", "sitz_eu", "taetig_de", "sitz_ch", "taetig_ch", "sitz_uk", "taetig_uk"}
 # Ortsmerkmale fremder Rechtsräume: Schweizer Recht (jur "CH") knüpft nie an sie an.
 FOREIGN_FOR_CH = {"sitz_de", "taetig_de", "sitz_lu", "sitz_eu"}
 INSURERS = {"versicherer_leben", "versicherer_kranken", "versicherer_schaden", "rueckversicherer",
@@ -630,8 +630,9 @@ def apply_guards(scope: dict, fw_id: str, fws: Dict[str, dict], arts: set, src: 
     # erhalten, wenn sonst keine Gruppe übrig bliebe. Die Regel „deutsches Recht
     # braucht Deutschland-Bezug" gilt nur für jur "DE" (siehe unten).
     if fw.get("jur") == "CH":
+        seat = "sitz_ch"
         try:
-            ch_tok = ["sitz_ch"] if "sitz_ch" in {f["id"] for f in _catalog()} else []
+            ch_tok = [seat] if seat in {f["id"] for f in _catalog()} else []
         except (OSError, ValueError, KeyError):
             ch_tok = []
         seen, cleaned = set(), []
@@ -646,6 +647,17 @@ def apply_guards(scope: dict, fw_id: str, fws: Dict[str, dict], arts: set, src: 
                 seen.add(key)
                 cleaned.append({**g, "alle": rest})
         groups = cleaned or groups
+    # Britisches Recht: jede Gruppe braucht genau den Bezug "taetig_uk" (UK-Sitz
+    # schließt ihn ein); deutsche, Luxemburger und EU-Ortsmerkmale sind Fehler.
+    if fw.get("jur") == "UK":
+        seen, cleaned = set(), []
+        for g in groups:
+            rest = [x for x in g["alle"] if x not in LOC] + ["taetig_uk"]
+            key = tuple(sorted(rest))
+            if key not in seen:
+                seen.add(key)
+                cleaned.append({**g, "alle": rest})
+        groups = cleaned
     # Deutsches Recht: jede Gruppe braucht den Bezug zu Deutschland.
     if fw.get("jur") == "DE":
         for g in groups:

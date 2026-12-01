@@ -5,6 +5,23 @@ Scraper-User-Agent). Verbandsquellen (LICENSED) sind bewusst nicht enthalten.
 FATF ist komplett hinter Cloudflare-Bot-Schutz (403 auf allen Pfaden) und
 wird nicht umgangen – daher keine FATF-Quelle.
 """
+import os
+import subprocess
+
+
+# Britische Quellen laufen erst, wenn der UK-Stand der Website gepusht ist:
+# Dann kennt origin/main den Rechtsraum, und der Stundenlauf schaltet sie von
+# selbst ein. Vorher entstünden Meldungen zu Rahmenwerken, die live fehlen.
+def _uk_published() -> int:
+    try:
+        out = subprocess.run(["git", "show", "origin/main:web/lib/juris.ts"], capture_output=True, text=True,
+                             cwd=os.path.dirname(os.path.abspath(__file__)), timeout=10)
+    except (OSError, subprocess.SubprocessError):
+        return 0
+    return int(out.returncode == 0 and 'id: "UK"' in out.stdout)
+
+
+UK_ENABLED = _uk_published()
 
 SOURCES = [
     # ---------------- Welle 1: Core Legal ----------------
@@ -718,6 +735,147 @@ SOURCES = [
         "poll_interval_minutes": 1440,
         "adapter": "bmfat",
         "enabled": 1,
+    },
+    # ---------------- Welle 12: Vereinigtes Königreich (30.11.2026) ----------------
+    {
+        "source_id": "uk_fca",
+        "name": "FCA (News und Publikationen)",
+        "authority": "FCA",
+        "jurisdiction": "UK",
+        "base_url": "https://www.fca.org.uk/news",
+        "discovery_url": "https://www.fca.org.uk/publications/rss.xml",
+        "discovery_type": "RSS",
+        "access_class": "PUBLIC",
+        "document_types": ["OTHER", "CONSULTATION", "FINAL_REPORT"],
+        "poll_interval_minutes": 360,
+        "adapter": "ukfca",
+        "enabled": UK_ENABLED,
+    },
+    {
+        "source_id": "uk_boe",
+        "name": "Bank of England und PRA (Publikationen, News)",
+        "authority": "Bank of England",
+        "jurisdiction": "UK",
+        "base_url": "https://www.bankofengland.co.uk/news",
+        "discovery_url": "https://www.bankofengland.co.uk/rss/prudential-regulation-publications",
+        "discovery_type": "RSS",
+        "access_class": "PUBLIC",
+        "document_types": ["OTHER", "CONSULTATION", "FINAL_REPORT", "SUPERVISORY_STATEMENT"],
+        "poll_interval_minutes": 360,
+        "adapter": "ukboe",
+        "enabled": UK_ENABLED,
+    },
+    {
+        "source_id": "uk_legislation",
+        "name": "legislation.gov.uk (neue Acts und Statutory Instruments)",
+        "authority": "legislation.gov.uk",
+        "jurisdiction": "UK",
+        "base_url": "https://www.legislation.gov.uk/new",
+        "discovery_url": "https://www.legislation.gov.uk/new/uksi/data.feed",
+        "discovery_type": "XML",
+        "access_class": "PUBLIC",
+        "document_types": ["LAW", "REGULATION"],
+        "poll_interval_minutes": 720,
+        "adapter": "uklegislation",
+        "enabled": UK_ENABLED,
+    },
+    {
+        "source_id": "uk_hmt",
+        "name": "GOV.UK: HM Treasury",
+        "authority": "HM Treasury",
+        "jurisdiction": "UK",
+        "base_url": "https://www.gov.uk/government/organisations/hm-treasury",
+        "discovery_url": "https://www.gov.uk/search/policy-papers-and-consultations.atom",
+        "discovery_type": "XML",
+        "access_class": "PUBLIC",
+        "document_types": ["CONSULTATION", "OTHER"],
+        "poll_interval_minutes": 360,
+        "adapter": "ukhmt",
+        "enabled": UK_ENABLED,
+    },
+    {
+        "source_id": "uk_ofsi",
+        "name": "GOV.UK: Office of Financial Sanctions Implementation",
+        "authority": "OFSI",
+        "jurisdiction": "UK",
+        "base_url": "https://www.gov.uk/government/organisations/office-of-financial-sanctions-implementation",
+        "discovery_url": "https://www.gov.uk/government/organisations/office-of-financial-sanctions-implementation.atom",
+        "discovery_type": "XML",
+        "access_class": "PUBLIC",
+        "document_types": ["GUIDELINE", "OTHER"],
+        "poll_interval_minutes": 720,
+        "adapter": "ukofsi",
+        "enabled": UK_ENABLED,
+    },
+    {
+        "source_id": "uk_psr",
+        "name": "Payment Systems Regulator",
+        "authority": "PSR",
+        "jurisdiction": "UK",
+        "base_url": "https://www.psr.org.uk/",
+        "discovery_url": "https://www.psr.org.uk/news-and-updates/latest-news/",
+        "discovery_type": "HTML",
+        "access_class": "PUBLIC",
+        "document_types": ["CONSULTATION", "FINAL_REPORT", "OTHER"],
+        "poll_interval_minutes": 720,
+        "adapter": "ukpsr",
+        "enabled": UK_ENABLED,
+    },
+    {
+        "source_id": "uk_tpr",
+        "name": "The Pensions Regulator (Pressemitteilungen)",
+        "authority": "The Pensions Regulator",
+        "jurisdiction": "UK",
+        "base_url": "https://www.thepensionsregulator.gov.uk/en/media-hub/press-releases",
+        "discovery_url": "https://www.thepensionsregulator.gov.uk/en/media-hub/press-releases",
+        "discovery_type": "HTML",
+        "access_class": "PUBLIC",
+        "document_types": ["OTHER"],
+        "poll_interval_minutes": 1440,
+        "adapter": "uktpr",
+        "enabled": UK_ENABLED,
+    },
+    {
+        "source_id": "uk_frc",
+        "name": "Financial Reporting Council (Governance, Stewardship)",
+        "authority": "FRC",
+        "jurisdiction": "UK",
+        "base_url": "https://www.frc.org.uk/news-and-events/news/",
+        "discovery_url": "https://www.frc.org.uk/news-and-events/news/",
+        "discovery_type": "HTML",
+        "access_class": "PUBLIC",
+        "document_types": ["OTHER"],
+        "poll_interval_minutes": 1440,
+        "adapter": "ukfrc",
+        "enabled": UK_ENABLED,
+    },
+    {
+        "source_id": "uk_ico",
+        "name": "Information Commissioner (Meldungen mit Finanzbezug)",
+        "authority": "ICO",
+        "jurisdiction": "UK",
+        "base_url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/",
+        "discovery_url": "https://ico.org.uk/sitemap/",
+        "discovery_type": "SITEMAP",
+        "access_class": "PUBLIC",
+        "document_types": ["OTHER", "CONSULTATION"],
+        "poll_interval_minutes": 1440,
+        "adapter": "ukico",
+        "enabled": UK_ENABLED,
+    },
+    {
+        "source_id": "uk_courts",
+        "name": "UK Supreme Court (Urteile)",
+        "authority": "UK Supreme Court",
+        "jurisdiction": "UK",
+        "base_url": "https://www.supremecourt.uk/news/latest-judgments",
+        "discovery_url": "https://www.supremecourt.uk/news/latest-judgments",
+        "discovery_type": "HTML",
+        "access_class": "PUBLIC",
+        "document_types": ["COURT_DECISION"],
+        "poll_interval_minutes": 1440,
+        "adapter": "uksc",
+        "enabled": UK_ENABLED,
     },
 ]
 

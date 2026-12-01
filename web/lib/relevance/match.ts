@@ -64,8 +64,8 @@ type GroupEval = { v: Tri; unknown: string[] };
    Wertpapierinstituten und Finanzholdings (Befund 11.11.2026: Leasing-
    Institute und Versicherer wurden nach SNCI und IRB gefragt). */
 const BANK_ONLY = new Set(["si", "lsi", "lsi_hi", "snci", "bedeutend_ivv", "osii", "gsii", "irb", "handelsbuch_klein"]);
-const BANKLIKE = ["ki", "ki_crr", "bausparkasse", "foerderbank", "wpi_gross", "finanzholding"];
-const SEATS = ["sitz_de", "sitz_lu", "sitz_ch", "sitz_at", "sitz_eu"];
+const BANKLIKE = ["ki", "ki_crr", "bausparkasse", "foerderbank", "wpi_gross", "finanzholding", "uk_building_society"];
+const SEATS = ["sitz_de", "sitz_lu", "sitz_ch", "sitz_at", "sitz_uk", "sitz_eu"];
 
 /** Merkmalswert für die Regeln: wie im Profil, dazu was sich sicher ergibt,
     auch wenn es (in älteren Profilen) nicht eingetragen ist: Ein Institut hat
@@ -76,6 +76,9 @@ export function ruleValue(p: Profile, id: string): Tri {
   if (v !== null) return v;
   if (SEATS.includes(id) && SEATS.some((s) => s !== id && featureValue(p, s) === true)) return false;
   if (id === "taetig_de" && featureValue(p, "sitz_de") === true) return true;
+  // Britisches Recht: Sitz im UK heißt dort tätig. Bei Sitz anderswo gilt ohne
+  // ausdrückliche Angabe „nein“, damit nicht jedes Haus nach dem UK gefragt wird.
+  if (id === "taetig_uk" && SEATS.some((s) => featureValue(p, s) === true)) return featureValue(p, "sitz_uk") === true;
   if (BANK_ONLY.has(id) && p.closed && !BANKLIKE.some((b) => featureValue(p, b) === true)) return false;
   // Global systemrelevant ist kein weniger bedeutendes Institut und kein Haus
   // unter 30 Mrd. € Bilanzsumme (Befund 11.11.2026: kleine Banken wurden
@@ -581,13 +584,13 @@ const pendingResult = (scope: Scope | undefined, frage?: { merkmal: string; frag
 
 /* Institutsart → Zielgruppen der Rahmenwerke (Framework.ents). */
 const ENT_FEATURES: Record<string, string[]> = {
-  CI: ["ki", "ki_crr", "bausparkasse", "foerderbank", "finanzholding"],
+  CI: ["ki", "ki_crr", "bausparkasse", "foerderbank", "finanzholding", "uk_building_society", "uk_credit_union"],
   IF: ["wpi", "wpi_gross", "wpi_mittel", "wpi_klein"],
   AM: ["kvg_ogaw", "kvg_aif", "kvg_registriert", "verwahrstelle"],
   PI: ["zi", "egi"],
   INS: ["versicherer_leben", "versicherer_kranken", "versicherer_schaden", "rueckversicherer", "pensionsfonds",
     "pensionskasse", "versicherungsholding"],
-  OTH: ["fdi", "leasing_factoring", "casp", "krypto_emittent", "handelsplatz", "zentralverwahrer", "ccp", "datenbereitstellung"],
+  OTH: ["uk_consumer_credit", "fdi", "leasing_factoring", "casp", "krypto_emittent", "handelsplatz", "zentralverwahrer", "ccp", "datenbereitstellung"],
 };
 const ENT_LABEL: Record<string, string> = {
   CI: "Kreditinstitute", IF: "Wertpapierinstitute", AM: "Kapitalverwaltungsgesellschaften", PI: "Zahlungs- und E-Geld-Institute",
@@ -617,8 +620,9 @@ export function offlineEstimate(p: Profile, t: MatchTarget, scope: Scope | undef
   if ((fw.jur === "DE" && featureValue(p, "taetig_de") === false)
     || (fw.jur === "LU" && (featureValue(p, "sitz_lu") === false || featureValue(p, "sitz_de") === true))
     || (fw.jur === "CH" && (featureValue(p, "sitz_ch") === false || featureValue(p, "sitz_de") === true))
-    || (fw.jur === "AT" && (featureValue(p, "sitz_at") === false || featureValue(p, "sitz_de") === true))) {
-    return out("nein", `Das Rahmenwerk „${fw.n.de}“ gilt nur in ${fw.jur === "DE" ? "Deutschland" : fw.jur === "LU" ? "Luxemburg" : fw.jur === "AT" ? "Österreich" : "der Schweiz"}.`);
+    || (fw.jur === "AT" && (featureValue(p, "sitz_at") === false || featureValue(p, "sitz_de") === true))
+    || (fw.jur === "UK" && ruleValue(p, "taetig_uk") === false)) {
+    return out("nein", `Das Rahmenwerk „${fw.n.de}“ gilt nur ${fw.jur === "UK" ? "" : "in "}${fw.jur === "DE" ? "Deutschland" : fw.jur === "LU" ? "Luxemburg" : fw.jur === "AT" ? "Österreich" : fw.jur === "UK" ? "im Vereinigten Königreich" : "der Schweiz"}.`);
   }
   const mine = Object.keys(ENT_FEATURES).filter((e) => ENT_FEATURES[e].some((f) => featureValue(p, f) === true));
   if (!mine.length) return out("unsicher", "Die Institutsart ist im Profil nicht angegeben.");

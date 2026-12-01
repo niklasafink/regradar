@@ -13,6 +13,7 @@ from difflib import SequenceMatcher
 from typing import List, Optional, Tuple
 from urllib.parse import urlparse
 
+from . import ukrules
 from .adapters.ch import fedlex_display
 from .splitjur import BASE, route_updates
 
@@ -43,7 +44,10 @@ MAX_PER_FRAMEWORK_BY_ID = {"bcbs": 12, **{f: 400 for f in (
     **{f: 100 for f in (
     "chfidleg", "chverhalten", "chkag", "chkonsol", "chgwg", "chsanktion", "chcrypto", "chident",
     "chict", "chauslag", "chki", "chdsg", "chtbtf", "chbankrs", "chdepo", "chfinmag", "chvag",
-    "chbvg", "chsix", "chnachhalt", "chsnb", "chzahlung", "chhypo", "chkkg", "chnarilo", "chbeg")}}
+    "chbvg", "chsix", "chnachhalt", "chsnb", "chzahlung", "chhypo", "chkkg", "chnarilo", "chbeg")},
+    # UK-Rahmenwerke: kuratierte Fassungshistorie ohne Kappung.
+    **{f: 100 for f in (
+    "ukcrr", "uksddt", "ukicaap", "ukliquidity", "ukleverage", "uklargeexp", "ukmifidpru", "ukresolution", "ukmrel", "ukrecovery", "ukfscs", "ukringfencing", "uksmcr", "ukremuneration", "ukgovernance", "ukopres", "ukoutsourcing", "ukincident", "ukcyber", "ukctp", "ukmodelrisk", "ukclimate", "ukreporting", "ukbuildsoc", "ukcreditunion", "ukfsma", "ukar", "ukfinprom", "uksysc", "ukconsumerduty", "ukcobs", "ukmifid", "uktxr", "ukcommod", "uktape", "ukmar", "ukemir", "ukccp", "uksftr", "ukbmr", "ukprospectus", "uklisting", "ukpisces", "ukssr", "ukcsd", "ukt1", "ukdss", "ukcass", "ukcomplaints", "ukmotorfinance", "ukconsumercredit", "ukbnpl", "ukmortgage", "ukcash", "ukaifm", "ukcoll", "uktoken", "ukltaf", "ukvalue", "ukofr", "ukmmf", "ukcci", "uksolvency", "ukma", "ukispv", "ukcaptive", "ukinsres", "ukicobs", "ukgipp", "ukinslaw", "ukpensions", "ukpsa2026", "uksdr", "uktcfd", "uksrs", "uktransition", "ukesgr", "ukstewardship", "ukcgc", "ukmlr", "uktravelrule", "ukpoca", "ukfcg", "uksanctions", "ukfraud", "ukbribery", "ukbeneficial", "ukpsr", "uksafeguard", "ukemr", "ukappfraud", "ukcop", "ukpsintegration", "ukfmi", "ukopenbank", "ukcrypto", "ukstablecoin", "ukcryptopromo", "ukgdpr", "ukpecr", "ukai", "ukcsrb", "ukwhistle", "uksecuritisation", "ukcra")}}
 
 # Reihenfolge wichtig: spezifische Regime vor generischen prüfen.
 FRAMEWORK_RULES = [
@@ -400,6 +404,12 @@ BIS_FOREIGN_RCAP = (
 BIS_SOURCES = {"bis", "bis_cpmi", "bis_fsi", "bis_press"}
 LLM_BIS_PREFIX = "[BIS] "
 LLM_CH_PREFIX = "[CH] "   # Schweizer Quellen (CH_SOURCES), siehe AUSNAHME Schweiz im Prompt
+LLM_UK_PREFIX = "[UK] "   # britische Quellen (UK_SOURCES), siehe AUSNAHME Vereinigtes Königreich im Prompt
+# Britische Quellen (30.11.2026): Zuordnung allein über ukrules.py. Gezeigt wird
+# nur ab UK_SINCE: Ältere Fassungen sind in data.ts kuratiert, und der Erstlauf
+# darf weder Website noch Newsletter mit Altbestand fluten.
+UK_SOURCES = ukrules.SOURCES
+UK_SINCE = "2026-11-01"
 # Finanzmarktinfrastrukturen (CPMI-IOSCO) und Statistik-Pressemeldungen sind
 # keine Bankenaufsichtsstandards.
 BIS_NOT_BANK_SUPERVISION = (
@@ -1021,7 +1031,7 @@ SOURCE_RULES["fedlex"] = [
 # EU-Rahmenwerke wie DORA, die alle Zielgruppen sehen.
 EXCLUSIVE_SOURCES = {"cssf", "cssf_archive", "legilux", "chd", "crf_lu",
                      "finma", "finma_docs", "ch_admin", "six_regulation", "oak_bv", "amas", "fedlex",
-                     "ris_at", "bmf_at"}
+                     "ris_at", "bmf_at"} | UK_SOURCES
 OFFTOPIC_DE = re.compile(
     r"beamten|besoldung|energiewirtschaft|energiebereich|agrar|tiergesundheit|"
     r"tierarznei|tierschutz|lebensmittel|landwirtschaft|forst|jagd|fischerei|"
@@ -1067,7 +1077,7 @@ TREATY_LAW = re.compile(
 LU_SOURCES = {"cssf", "cssf_archive", "legilux", "chd", "crf_lu"}
 AT_SOURCES = {"ris_at", "bmf_at"}
 # Schweizer und Luxemburger Scraper-Treffer, deren URL schon kuratiert in data.ts steht, entfallen.
-CURATED_DEDUP_SOURCES = LU_SOURCES | CH_SOURCES | AT_SOURCES  # Treffer mit URL aus data.ts entfallen
+CURATED_DEDUP_SOURCES = LU_SOURCES | CH_SOURCES | AT_SOURCES | UK_SOURCES  # Treffer mit URL aus data.ts entfallen
 _CURATED_URLS: Optional[set] = None
 
 
@@ -1085,6 +1095,15 @@ def _curated_urls() -> set:
             txt = ""
         _CURATED_URLS = {m.rstrip("/").lower() for m in re.findall(r'url:"(https?://[^"]+)"', txt)}
     return _CURATED_URLS
+
+
+def curated_hit(source_id: str, url: str) -> bool:
+    """True, wenn die URL schon kuratiert in data.ts steht. Britische Adressen
+    werden über ukrules.url_key verglichen (legislation.gov.uk hat je Rechtsakt
+    mehrere Ansichten)."""
+    if source_id in UK_SOURCES:
+        return ukrules.url_key(url) in {ukrules.url_key(u) for u in _curated_urls()}
+    return url.rstrip("/").lower() in _curated_urls()
 
 
 def _classify(text: str, forced: Optional[str] = None,
@@ -1115,6 +1134,8 @@ def _classify(text: str, forced: Optional[str] = None,
         return None
     if forced:
         return forced
+    if source_id in UK_SOURCES:
+        return ukrules.classify(title if title is not None else text, text, source_id)
     lowered = text.lower()
     for fw_id, pattern in SOURCE_RULES.get(source_id or "", []):
         if re.search(pattern, lowered):
@@ -1502,7 +1523,7 @@ def export_web(conn: sqlite3.Connection, path: Optional[str] = None) -> dict:
         praxis_text = "{} {}".format(r["title"] or "", r["summary"] or "")
         if r["source_id"] in PRAXIS_SOURCES:
             cat = _praxis_category(praxis_text, r["canonical_url"] or "")
-        elif r["source_id"] not in LEGISLATION_SOURCES and PRAXIS_REDE.search(r["title"] or ""):
+        elif r["source_id"] not in LEGISLATION_SOURCES | UK_SOURCES and PRAXIS_REDE.search(r["title"] or ""):
             cat = "rede"
         else:
             cat = None
@@ -1629,8 +1650,10 @@ def export_web(conn: sqlite3.Connection, path: Optional[str] = None) -> dict:
                 r["title"], notice_date(r["publication_date"], r["first_seen_at"]),
                 _hys_today, r["consultation_deadline"], r["source_id"]):
             continue
+        if r["source_id"] in UK_SOURCES and notice_date(r["publication_date"], r["first_seen_at"]) < UK_SINCE:
+            continue
         if (r["source_id"] in CURATED_DEDUP_SOURCES and r["canonical_url"]
-                and r["canonical_url"].rstrip("/").lower() in _curated_urls()):
+                and curated_hit(r["source_id"], r["canonical_url"])):
             continue
         # Dokumente der AMLA-Website gehören immer zum AMLA-Rahmenwerk;
         # Titel wie "Consultation on the draft RTS on Customer Due
@@ -1656,7 +1679,8 @@ def export_web(conn: sqlite3.Connection, path: Optional[str] = None) -> dict:
                 r["title"] or "", forced="sonstige", source_id=r["source_id"], title=r["title"], url=r["canonical_url"]):
             fw_id = "sonstige"
         if not fw_id:
-            if not FULL_EXPORT:
+            # Britische Meldungen ohne Rahmenwerk nie in einen Sammelbereich.
+            if not FULL_EXPORT or r["source_id"] in UK_SOURCES:
                 continue
             # Vollexport: bereits als einschlägig bewertet, aber ohne Rahmenwerk → Sammelbereich (keine Neubewertung)
             if not conn.execute("SELECT 1 FROM llm_relevance WHERE document_id=? AND relevant=1",
@@ -1674,7 +1698,8 @@ def export_web(conn: sqlite3.Connection, path: Optional[str] = None) -> dict:
     relevance = llm_classify(conn, [
         (r["document_id"], "{}{} – {}".format(
             LLM_BIS_PREFIX if r["source_id"] in BIS_SOURCES
-            else LLM_CH_PREFIX if r["source_id"] in CH_SOURCES else "",
+            else LLM_CH_PREFIX if r["source_id"] in CH_SOURCES
+            else LLM_UK_PREFIX if r["source_id"] in UK_SOURCES else "",
             _clean(r["title"], 200), _clean(r["summary"])))
         for r, _, _ in candidates if r["source_id"] not in COURT_SOURCES])
 

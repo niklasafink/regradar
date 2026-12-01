@@ -307,6 +307,11 @@ export function questionIds(p: Profile): string[] {
   // Sitz außerhalb Deutschlands oder unbekannt: Ob das Institut in Deutschland
   // tätig ist, entscheidet über alle nationalen Vorgaben und steht vorn.
   if (p.facts.sitz_de !== true) ids = ["taetig_de", ...ids];
+  // Britisches Recht: Häuser mit UK-Sitz bekommen die UK-Merkmale, alle anderen
+  // können eine UK-Tätigkeit angeben (ohne Angabe gilt sie als nicht gegeben).
+  if (p.facts.sitz_uk === true) {
+    ids = [...ids, ...(f("ki_crr") || f("ki") ? ["uk_sddt", "uk_ringfenced"] : []), "uk_enhanced_smcr", "uk_client_assets", "uk_appointed_reps", "uk_motor_finance"];
+  } else ids = [...ids, "taetig_uk"];
   // Merkmale aus Registern stehen fest und werden nicht erfragt.
   return ids.filter((id) => !["register", "ezb", "abgeleitet"].includes(p.sources[id] ?? ""));
 }
@@ -395,9 +400,10 @@ export function manualProfile(name: string, facts: Record<string, boolean>): Pro
   const p = emptyProfile(name, "manuell");
   for (const [id, v] of Object.entries(facts)) setFact(p, id, v, "nutzer", true);
   // Sitz ist eine Einfachauswahl: Die anderen Sitz-Merkmale stehen damit fest.
-  const seat = ["sitz_de", "sitz_lu", "sitz_eu"].find((id) => p.facts[id] === true);
+  const seats = ["sitz_de", "sitz_lu", "sitz_ch", "sitz_at", "sitz_uk", "sitz_eu"];
+  const seat = seats.find((id) => p.facts[id] === true);
   if (seat) {
-    for (const id of ["sitz_de", "sitz_lu", "sitz_eu"]) if (id !== seat) setFact(p, id, false, "abgeleitet", true);
+    for (const id of seats) if (id !== seat) setFact(p, id, false, "abgeleitet", true);
     if (seat === "sitz_de") setFact(p, "taetig_de", true, "abgeleitet");
   }
   p.closed = Object.keys(facts).some((id) => featureById(id)?.g === "art");

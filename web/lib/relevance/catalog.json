@@ -33,6 +33,9 @@
     { "id": "pensionskasse", "g": "art", "l": "Pensionskasse oder Sterbekasse (EbAV)" },
     { "id": "casp", "g": "art", "l": "Kryptowerte-Dienstleister (MiCA)" },
     { "id": "krypto_emittent", "g": "art", "l": "Emittent vermögenswertreferenzierter Token oder E-Geld-Token (MiCA)" },
+    { "id": "uk_building_society", "g": "art", "l": "UK Building Society" },
+    { "id": "uk_credit_union", "g": "art", "l": "UK Credit Union" },
+    { "id": "uk_consumer_credit", "g": "art", "l": "UK Consumer-Credit-Firma (FCA-Erlaubnis für Verbraucherkreditgeschäft)" },
     { "id": "finanzholding", "g": "art", "l": "Finanzholding- oder gemischte Finanzholding-Gesellschaft" },
     { "id": "versicherungsholding", "g": "art", "l": "Versicherungsholding" },
     { "id": "zweigstelle_drittstaat", "g": "art", "l": "Zweigstelle eines Drittstaateninstituts (§ 53 KWG)" },
@@ -96,6 +99,10 @@
     { "id": "handelsbuch_klein", "g": "aufsicht", "l": "Handelsbuchtätigkeit von geringem Umfang (Art. 94 CRR)" },
     { "id": "finanzielle_gegenpartei", "g": "aufsicht", "l": "Finanzielle Gegenpartei nach EMIR" },
 
+    { "id": "uk_enhanced_smcr", "g": "aufsicht", "l": "UK Enhanced Scope SM&CR Firm" },
+    { "id": "uk_sddt", "g": "aufsicht", "l": "UK Small Domestic Deposit Taker (SDDT, Strong and Simple)" },
+    { "id": "uk_ringfenced", "g": "aufsicht", "l": "UK Ring-fenced Body" },
+
     { "id": "bs_unter_5mrd", "g": "schwelle", "l": "Bilanzsumme bis 5 Mrd. €" },
     { "id": "bs_ab_15mrd", "g": "schwelle", "l": "Bilanzsumme ab 15 Mrd. €" },
     { "id": "bs_ab_30mrd", "g": "schwelle", "l": "Bilanzsumme ab 30 Mrd. €" },
@@ -115,6 +122,9 @@
     { "id": "krypto_aktiv", "g": "geschaeft", "l": "Hält Kryptowerte oder bietet Kryptodienstleistungen an" },
     { "id": "geldmarktfonds", "g": "geschaeft", "l": "Verwaltet Geldmarktfonds" },
     { "id": "eltif", "g": "geschaeft", "l": "Verwaltet ELTIF, EuVECA oder EuSEF" },
+    { "id": "uk_client_assets", "g": "geschaeft", "l": "Hält Kundengelder oder Kundenvermögen nach UK CASS" },
+    { "id": "uk_appointed_reps", "g": "geschaeft", "l": "Hat im Vereinigten Königreich Appointed Representatives" },
+    { "id": "uk_motor_finance", "g": "geschaeft", "l": "Kfz-Finanzierung im Vereinigten Königreich (auch Altverträge seit 2007)" },
     { "id": "versicherungsvertrieb", "g": "geschaeft", "l": "Vertrieb von Versicherungsprodukten (IDD)" },
     { "id": "auslagerung_wesentlich", "g": "geschaeft", "l": "Wesentliche Auslagerungen" },
     { "id": "ki_systeme", "g": "geschaeft", "l": "Setzt KI-Systeme mit hohem Risiko ein (z. B. Kreditwürdigkeitsprüfung)" },
@@ -123,7 +133,9 @@
     { "id": "sitz_de", "g": "recht", "l": "Sitz in Deutschland" },
     { "id": "sitz_lu", "g": "recht", "l": "Sitz in Luxemburg" },
     { "id": "sitz_ch", "g": "recht", "l": "Sitz in der Schweiz" },
+    { "id": "sitz_uk", "g": "recht", "l": "Sitz im Vereinigten Königreich" },
     { "id": "sitz_eu", "g": "recht", "l": "Sitz in einem anderen EU-/EWR-Staat" },
-    { "id": "taetig_de", "g": "recht", "l": "Tätig in Deutschland" }
+    { "id": "taetig_de", "g": "recht", "l": "Tätig in Deutschland" },
+    { "id": "taetig_uk", "g": "recht", "l": "Tätig im Vereinigten Königreich (Sitz, Zweigstelle oder grenzüberschreitendes Geschäft)" }
   ]
 }

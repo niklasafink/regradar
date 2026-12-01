@@ -295,6 +295,61 @@ export const HINTS: Record<string, Hint> = {
     pruefen: ["Ist das Institut in Österreich von der FMA zugelassen oder dort mit einer Zweigstelle tätig?"],
     quelle: "Firmenbuch, FMA-Unternehmensdatenbank",
   },
+  sitz_uk: {
+    hinweis: "Die Gesellschaft hat ihren Sitz im Vereinigten Königreich und untersteht der FCA oder PRA.",
+    pruefen: ["Ist das Institut von der FCA oder PRA zugelassen oder dort mit einer Zweigstelle tätig?"],
+    quelle: "Companies House, FCA Financial Services Register",
+  },
+  taetig_uk: {
+    hinweis: "Das Institut ist im Vereinigten Königreich tätig, über Sitz, Zweigstelle, Tochter oder grenzüberschreitendes Geschäft.",
+    pruefen: ["Gibt es eine Zweigstelle, eine FCA- oder PRA-Erlaubnis oder gezieltes Geschäft mit Kunden im Vereinigten Königreich?"],
+    quelle: "FCA Financial Services Register",
+  },
+  uk_building_society: {
+    hinweis: "Building Society nach dem Building Societies Act 1986.",
+    pruefen: ["Ist das Institut als Building Society eingetragen?"],
+    quelle: "FCA Mutuals Public Register",
+  },
+  uk_credit_union: {
+    hinweis: "Credit Union nach britischem Recht.",
+    pruefen: ["Ist das Institut als Credit Union eingetragen?"],
+    quelle: "FCA Mutuals Public Register",
+  },
+  uk_consumer_credit: {
+    hinweis: "Firma mit FCA-Erlaubnis für Verbraucherkreditgeschäft.",
+    pruefen: ["Hat das Institut eine FCA-Erlaubnis für Credit-related Regulated Activities?"],
+    quelle: "FCA Financial Services Register",
+  },
+  uk_enhanced_smcr: {
+    hinweis: "Die FCA führt das Unternehmen als Enhanced Scope SM&CR Firm.",
+    pruefen: ["Ist das Unternehmen nach SYSC 23 Annex 1 als Enhanced Scope Firm eingestuft?"],
+    quelle: "FCA Financial Services Register, SM&CR-Einstufung",
+  },
+  uk_sddt: {
+    hinweis: "Die PRA führt das Institut als Small Domestic Deposit Taker im Regime Strong and Simple.",
+    pruefen: ["Hat das Institut den SDDT-Status per Modification by Consent erhalten?"],
+    quelle: "PRA-Zulassungsunterlagen",
+  },
+  uk_ringfenced: {
+    hinweis: "Ring-fenced Body: Bank, die ihr Privatkundengeschäft abtrennen muss.",
+    pruefen: ["Fällt die Gruppe unter das Ring-fencing nach FSMA Part 9B?"],
+    quelle: "Offenlegungsbericht, PRA",
+  },
+  uk_client_assets: {
+    hinweis: "Das Institut hält Kundengelder oder Kundenvermögen, für die CASS gilt.",
+    pruefen: ["Umfasst die Erlaubnis das Halten von Client Money oder Custody Assets?"],
+    quelle: "FCA Financial Services Register",
+  },
+  uk_appointed_reps: {
+    hinweis: "Das Institut haftet als Principal für Appointed Representatives.",
+    pruefen: ["Sind Appointed Representatives im FCA Register zugeordnet?"],
+    quelle: "FCA Financial Services Register",
+  },
+  uk_motor_finance: {
+    hinweis: "Das Institut hat Kfz-Finanzierungen im Vereinigten Königreich vergeben oder vermittelt.",
+    pruefen: ["Gibt es Altverträge mit Provisionsvereinbarungen seit 2007?"],
+    quelle: "Kreditbestand, Provisionsverträge",
+  },
   sitz_ch: {
     hinweis: "Die Gesellschaft hat ihren Sitz in der Schweiz und untersteht der FINMA.",
     pruefen: ["Ist das Institut oder der Fonds in der Schweiz von der FINMA bewilligt oder einer Aufsichtsorganisation angeschlossen?"],

@@ -132,3 +132,30 @@ Nicht angebunden / bewusst offen:
 - FINMA „Anhörungen und Evaluationen“ (abgeschlossene Anhörungen) sowie FINMA-Stellungnahmen: nur laufende Anhörungen und die News-Meldungen. Seite `finma-aufsichtsmitteilungen` nutzt die JSON-Suche (Nr. 37).
 - admin.ch/gov-Medienmitteilungen direkt: nicht nötig, der Bundesfeed liefert dieselben Meldungen.
 - Fehlt im Katalog (`web/lib/relevance/catalog.json`) ein Merkmal `sitz_ch`, bleiben Schweizer Adressatengruppen ohne Ortsmerkmal; der Guard in `scope.py` ergänzt es automatisch, sobald es existiert.
+
+## Welle 12 — Vereinigtes Königreich (gebaut am 30.11.2026, noch nicht aktiviert)
+
+Anlass: 105 britische Rahmenwerke (`uk*`, jur `UK`) in data.ts ohne automatische Quellen. Adapter in `adapters/uk.py`, Auswahl und Zuordnung in `ukrules.py`. Alle UK-Quellen sind exklusiv (nie EU-/DE-Rahmenwerke, nie Sammelbereich), kuratierte URLs aus data.ts entfallen (`ukrules.url_key`), Reden werden nie gespeichert und erscheinen nicht in der Aufsichtspraxis. Ausschlüsse (nur am Titel): Enforcement und Insolvenzen einzelner Firmen und Personen, Warnungen, Personalien, Veranstaltungen, Statistik, Aufsichtsgebühren, Steuern, Pflege der Sanktionslisten. LLM-Relevanzfilter mit Präfix `[UK]` (`FORMAT` bleibt). Gezeigt wird erst ab `UK_SINCE` (01.11.2026); die Adapter holen ohne `--since` höchstens 45 Tage.
+
+Aktivierung: erst nach Commit und Deploy des UK-Frontends `UK_ENABLED = 1` in `registry.py` setzen.
+
+Abrufe nur mit dem Projekt-User-Agent; bei Fehlern (auch 403/429) endet der Lauf der Quelle.
+
+| # | Quelle | Zugriffsweg | Zuordnung |
+|---|---|---|---|
+| 46 | `uk_fca` | RSS News und Publikationen (je 20 Einträge, alle 6 h) | Stichwortregeln, Titel vor Teaser-Anfang |
+| 47 | `uk_boe` | drei RSS-Feeds (je 50 Einträge, alle 6 h) | wie FCA |
+| 48 | `uk_legislation` | Atom `new/ukpga`, `new/uksi`; Crawl-delay 5 s, alle 12 h | nur Titel, enge Regeln |
+| 49 | `uk_hmt` | GOV.UK-Such-Atom (Konsultationen, Papiere, News) | Stichwortregeln |
+| 50 | `uk_ofsi` | GOV.UK-Atom der Organisation | `uksanctions` |
+| 51 | `uk_psr` | HTML-Listen News, Konsultationen, Policy Statements | `ukcop`, `ukappfraud`, `ukopenbank`, `ukcash`, sonst `ukpsintegration` |
+| 52 | `uk_tpr` | HTML Pressemitteilungen | `ukpsa2026`, sonst `ukpensions` |
+| 53 | `uk_frc` | HTML News | nur `ukstewardship`, `ukcgc` |
+| 54 | `uk_ico` | Sitemap, Detailseiten (Crawl-delay 6 s, höchstens 15) | `ukpecr`, `ukai`, sonst `ukgdpr` |
+| 55 | `uk_courts` | supremecourt.uk (Crown Copyright, Open Government Licence), zuletzt verkündete Urteile | `courts.py`; ohne UK-Rahmenwerk nicht gezeigt |
+
+Nicht angebunden:
+
+- Find Case Law (caselaw.nationalarchives.gov.uk), auch der Atom-Feed: Die Open Justice Licence nimmt „computational analysis“ aus, laut „When you need permission“ ausdrücklich KI/LLM und die automatische Einordnung von Urteilen. Dafür gibt es eine kostenlose, gesondert zu beantragende Lizenz.
+- Draft Statutory Instruments (`ukdsi`) und Gesetzentwürfe im Parlament.
+

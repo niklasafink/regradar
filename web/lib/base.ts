@@ -29,9 +29,10 @@ export interface Framework {
   /** Rechtsraum; "LU" = luxemburgisches Fonds-/CSSF-Recht (nur sichtbar,
       wenn im Onboarding „Luxemburg" gewählt ist); "CH" = Schweizer Recht
       (FINMA, Bundesrecht; nur sichtbar, wenn im Onboarding „Schweiz"
-      gewählt ist); "INT" = internationale
+      gewählt ist); "UK" = Recht des Vereinigten Königreichs (nur sichtbar,
+      wenn „Großbritannien" gewählt ist); "INT" = internationale
       Standardsetzer (BIS/Basler Ausschuss), sichtbar für alle. */
-  id: string; topic: string; ents: string[]; jur: "EU" | "DE" | "LU" | "CH" | "AT" | "INT";
+  id: string; topic: string; ents: string[]; jur: "EU" | "DE" | "LU" | "CH" | "AT" | "UK" | "INT";
   n: Txt; ref: string;
   /** Umgangssprachliche Bezeichnungen und Abkürzungen (nur für die Suche). */
   alias?: string;

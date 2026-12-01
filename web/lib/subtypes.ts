@@ -50,7 +50,30 @@ const SPECIAL_BANK = [
   "loanorig",
 ];
 
-export const SUBTYPES: Subtype[] = [
+/* Britisches Recht je Institutsart (Zuordnung 01.12.2026, aus den
+   Adressatenkreisen der UK-Regeln in scopes.json). */
+const UK: Record<string, { fws: string[]; drop: string[] }> = {
+  leasing: { fws: ["ukar", "uksysc", "ukconsumerduty", "ukcomplaints", "ukmotorfinance", "ukconsumercredit", "ukmlr", "ukpoca", "ukfcg", "uksanctions", "ukfraud", "ukbribery", "ukbeneficial", "ukgdpr", "ukpecr", "ukai", "ukwhistle", "uksecuritisation"],
+    drop: ["uktravelrule"] },
+  factoring: { fws: ["ukmlr", "ukpoca", "ukfcg", "uksanctions", "ukfraud", "ukbribery", "ukbeneficial", "ukgdpr", "ukpecr", "ukai", "ukwhistle"],
+    drop: ["uktravelrule"] },
+  bausparkasse: { fws: ["ukcrr", "ukresolution", "ukrecovery", "ukfscs", "uksmcr", "ukremuneration", "ukgovernance", "ukopres", "ukoutsourcing", "ukincident", "ukcyber", "ukctp", "ukmodelrisk", "ukclimate", "ukreporting", "ukbuildsoc", "ukfsma", "ukmortgage", "ukcash", "ukmlr", "ukpoca", "ukfcg", "uksanctions", "ukfraud", "ukbribery", "ukbeneficial", "ukgdpr", "ukpecr", "ukai", "ukwhistle"],
+    drop: ["ukar", "ukfinprom", "uktravelrule"] },
+  pfandbriefbank: { fws: ["ukmlr", "ukpoca", "ukfcg", "uksanctions", "ukfraud", "ukbribery", "ukbeneficial", "ukgdpr", "ukpecr", "ukai", "ukwhistle"],
+    drop: ["uktravelrule"] },
+  foerderbank: { fws: ["ukmlr", "ukpoca", "ukfcg", "uksanctions", "ukfraud", "ukbribery", "ukbeneficial", "ukgdpr", "ukpecr", "ukai", "ukwhistle"],
+    drop: ["uktravelrule"] },
+  casp: { fws: ["ukcyber", "ukfsma", "ukmlr", "ukpoca", "ukfcg", "uksanctions", "ukfraud", "ukbribery", "ukbeneficial", "ukcrypto", "ukcryptopromo", "ukgdpr", "ukpecr", "ukai", "ukwhistle"],
+    drop: ["ukar"] },
+  token: { fws: ["ukfsma", "ukmlr", "ukpoca", "ukfcg", "uksanctions", "ukfraud", "ukbribery", "ukbeneficial", "ukcrypto", "ukstablecoin", "ukcryptopromo", "ukgdpr", "ukpecr", "ukai", "ukwhistle"],
+    drop: ["ukar", "ukfinprom", "uktravelrule"] },
+  venue: { fws: ["ukopres", "ukincident", "ukcyber", "ukctp", "ukfsma", "ukmifid", "ukmar", "ukemir", "uksftr", "ukbmr", "ukprospectus", "uklisting", "ukpisces", "ukcsd", "ukdss", "ukpoca", "ukfcg", "uksanctions", "ukfraud", "ukbribery", "ukbeneficial", "ukpsintegration", "ukfmi", "ukcrypto", "ukcryptopromo", "ukgdpr", "ukpecr", "ukai", "ukcsrb", "ukwhistle"],
+    drop: ["ukar", "ukfinprom"] },
+  holding: { fws: ["ukcrr", "ukmifidpru", "ukresolution", "ukrecovery", "ukremuneration", "ukreporting", "ukmar", "ukprospectus", "uklisting", "uktcfd", "uksrs", "uktransition", "ukcgc", "ukpoca", "uksanctions", "ukfraud", "ukbribery", "ukbeneficial", "ukgdpr", "ukpecr", "ukwhistle", "uksecuritisation"],
+    drop: [] },
+};
+
+const BASE: Subtype[] = [
   { id: "leasing", pl: "Leasinggesellschaften", slug: "leasing", g: "credit",
     n: { de: "Leasinggesellschaft", en: "Leasing company" },
     // Finanzierungsleasing an Verbraucher ist entgeltliche Finanzierungshilfe (§ 506 BGB).
@@ -92,6 +115,12 @@ export const SUBTYPES: Subtype[] = [
     fws: [...CROSS, "gwg", "amla", "marisk", "crr3", "ficod", "brrd", "ebagov", "srep", "irrbb", "instvergv", "itsrep", "fitproper",
       "ebaesg", "securitisation", "loanorig"] },
 ];
+
+export const SUBTYPES: Subtype[] = BASE.map((s) => ({
+  ...s,
+  fws: [...s.fws, ...(UK[s.id]?.fws ?? [])],
+  drop: [...(s.drop ?? []), ...(UK[s.id]?.drop ?? [])],
+}));
 
 /** Gehört das Rahmenwerk zu „Weitere Institute“ insgesamt? Ohne gewählte
     Institutsart gilt die Vereinigung: OTH-Rahmenwerke plus alle Arten. */

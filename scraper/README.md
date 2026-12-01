@@ -130,6 +130,13 @@ export DIP_API_KEY="..."
 | OAK BV | `oak` | Listen `oak-bv.admin.ch/de/weisungen` und `/de/mitteilungen` (HTML, Datum aus der Karte) |
 | AMAS | `amas` | Medienmitteilungen `am-switzerland.ch/de/medien-positionen/medien/medienmitteilungen` (HTML); Zirkulare liegen im Mitgliederbereich und werden nicht abgerufen |
 | Fedlex | `fedlex` | SPARQL `fedlex.data.admin.ch/sparqlendpoint` (JOLUX): neue konsolidierte Fassungen von 27 Erlassen (`FEDLEX_ACTS` in `adapters/ch.py`) |
+| FCA | `ukfca` | RSS `fca.org.uk/news/rss.xml` und `/publications/rss.xml`; Reden, Blogs und Forschung entfallen; Jurisdiktion `UK`, Zuordnung aller UK-Quellen nur über `ukrules.py`; Schalter `UK_ENABLED` in `registry.py` |
+| Bank of England / PRA | `ukboe` | RSS `prudential-regulation-publications`, `publications`, `news` |
+| legislation.gov.uk | `uklegislation` | Atom `new/ukpga` und `new/uksi`, nur Titel mit Finanzbezug, 5 s Pause |
+| GOV.UK (HM Treasury, OFSI) | `ukhmt`, `ukofsi` | Atom der GOV.UK-Suche und der OFSI-Seite |
+| PSR, The Pensions Regulator, FRC | `ukpsr`, `uktpr`, `ukfrc` | HTML-Listen (kein Feed) |
+| ICO | `ukico` | Sitemap plus Detailseite, nur Adressen mit Finanzbezug, 6 s Pause |
+| UK Supreme Court | `uksc` | `supremecourt.uk/news/latest-judgments` und Fallseite mit Press Summary; Relevanz prüft `courts.py` |
 
 **FATF** ist nicht angebunden: fatf-gafi.org liefert 403 auf allen Pfaden
 (Cloudflare-Bot-Schutz, auch mit Browser-User-Agent) — wird nicht umgangen.

@@ -103,7 +103,7 @@ const esc = (s: string): string =>
   s.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;");
 
 const JUR_LABEL: Record<Framework["jur"], string> = {
-  EU: "EU", DE: "Deutschland", LU: "Luxemburg", CH: "Schweiz", AT: "Österreich",
+  EU: "EU", DE: "Deutschland", LU: "Luxemburg", CH: "Schweiz", AT: "Österreich", UK: "Großbritannien",
   INT: "International",
 };
 

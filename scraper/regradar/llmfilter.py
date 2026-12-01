@@ -31,6 +31,8 @@ TIMEOUT = 90
 # Gleiches gilt für den [CH]-Zusatz (28.11.2026): er wirkt nur auf Schweizer
 # Quellen, die vorher nicht exportiert wurden und noch kein Urteil im Cache
 # haben. Ein Hochzählen würde alle bestehenden Urteile neu würfeln.
+# Ebenso der [UK]-Zusatz (30.11.2026): britische Quellen sind neu und ohne
+# Urteil im Cache.
 FORMAT = 4
 
 SYSTEM_PROMPT = (
@@ -100,6 +102,24 @@ SYSTEM_PROMPT = (
     "Pflichtenbezug für Finanzinstitute, FINMA-Beaufsichtigte oder "
     "Vorsorgeeinrichtungen erkennbar sein; allgemeine Cyber-, "
     "Datenschutz- und KI-Politik ohne Pflichten ist nicht relevant.\n\n"
+    "AUSNAHME Vereinigtes Königreich: Meldungen mit dem Präfix [UK] stammen "
+    "von FCA, Bank of England/PRA, legislation.gov.uk, HM Treasury, OFSI, PSR, "
+    "The Pensions Regulator, FRC oder ICO und werden bewusst verfolgt (eigene "
+    "britische Rahmenwerke; ein EU- oder DE-Bezug ist dafür nicht nötig). "
+    "RELEVANT sind dort: Acts und Statutory Instruments mit Pflichten für den "
+    "Finanzsektor, Konsultationen, Diskussionspapiere und Calls for Input, "
+    "Policy Statements, Supervisory Statements, Handbook- und "
+    "Rulebook-Änderungen, Leitlinien, Dear-CEO-artige Erwartungen an alle "
+    "Firmen eines Sektors, Reviews mit Good-and-Poor-Practice, neue Fristen "
+    "sowie allgemeine Lizenzen und Leitlinien zu Finanzsanktionen. NICHT "
+    "RELEVANT bleiben auch mit Präfix [UK]: Enforcement, Bußgelder, Verbote, "
+    "Gerichtsverfahren und Auflagen gegen einzelne Firmen oder Personen, "
+    "Insolvenzmeldungen zu einzelnen Firmen, Warnungen, Personalien, Reden, "
+    "Blogs, Veranstaltungen, Statistiken, Forschung, Jahres- und "
+    "Geschäftspläne ohne Pflichtenbezug, Gebühren der Aufsicht, "
+    "Pflege der Sanktionslisten und Steuerthemen. Bei HM Treasury, ICO und FRC "
+    "muss ein Pflichtenbezug für Finanzinstitute, Pensionseinrichtungen oder "
+    "(bei der FRC) deren Governance und Stewardship erkennbar sein.\n\n"
     "Ebenfalls NICHT RELEVANT: Mitteilungen über den Ein- oder Austritt "
     "einzelner Panelbanken oder Beitragszahler eines Referenzwerts (z. B. "
     "'Upcoming changes to the Euribor panel' – eine namentlich genannte Bank "

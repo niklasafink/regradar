@@ -10,6 +10,7 @@ const JURS: { id: string; de: string; en: string }[] = [
   { id: "LU", de: "Luxemburg", en: "Luxembourg" },
   { id: "CH", de: "Schweiz", en: "Switzerland" },
   { id: "AT", de: "Österreich", en: "Austria" },
+  { id: "UK", de: "Großbritannien", en: "United Kingdom" },
   { id: "INT", de: "International", en: "International" },
 ];
 

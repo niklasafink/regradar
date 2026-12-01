@@ -598,6 +598,11 @@ class ScopeGuards(unittest.TestCase):
         _, ids = self._run("cssfdistr", [["kvg_ogaw", "sitz_lu", "lic_fonds_vertrieb"]])
         self.assertEqual(ids, {("kvg_ogaw", "sitz_lu")})
 
+    def test_uk_recht_bekommt_taetig_uk(self):
+        self.FWS["ukmar"] = {"jur": "UK"}
+        _, ids = self._run("ukmar", [["ki_crr", "sitz_de"], ["wpi"], ["wpi", "sitz_uk"]])
+        self.assertEqual(ids, {("ki_crr", "taetig_uk"), ("wpi", "taetig_uk")})
+
     def test_marisk_ohne_wertpapierinstitute(self):
         _, ids = self._run("marisk", [["ki_crr", "sitz_de"], ["wpi", "sitz_de"]])
         self.assertEqual(ids, {("ki_crr", "sitz_de")})
@@ -2085,3 +2090,181 @@ class SwissSources(unittest.TestCase):
     def test_llm_prompt_schweiz(self):
         from regradar.llmfilter import SYSTEM_PROMPT
         self.assertIn("[CH]", SYSTEM_PROMPT)
+
+
+class UkSources(unittest.TestCase):
+    """Britische Quellen (30.11.2026): Parser, Zuordnung an echten Titeln, Trennung von EU/DE."""
+
+    def test_dates(self):
+        from regradar.adapters.uk import parse_date
+        for value in ("Monday, November 30, 2026 - 17:00", "Monday 30 November 2026", "30 November 2026",
+                      "30/11/2026", "Mon, 30 Nov 2026 09:30:00 Z", "2026-11-30T09:30:25+00:00"):
+            self.assertEqual(parse_date(value), "2026-11-30", value)
+        self.assertIsNone(parse_date("soon"))
+
+    def test_feeds_rss_and_atom(self):
+        from regradar.adapters.uk import parse_feed
+        rss = (b"<rss><channel><item><title>PS26/25: Rules</title><link>https://x/a</link>"
+               b"<description>d</description><category>Policy statements</category>"
+               b"<pubDate>Wednesday, November 25, 2026 - 10:00</pubDate></item></channel></rss>")
+        atom = (b'<feed xmlns="http://www.w3.org/2005/Atom"><entry><title>The Libya (Sanctions) Regulations 2026</title>'
+                b'<link rel="self" href="http://www.legislation.gov.uk/id/uksi/2026/1"/>'
+                b'<link href="http://www.legislation.gov.uk/uksi/2026/1/made"/>'
+                b'<link rel="alternate" type="application/pdf" href="http://x/data.pdf"/>'
+                b'<published>2026-11-26T10:00:00Z</published><summary>s</summary></entry></feed>')
+        self.assertEqual(parse_feed(rss)[0]["date"], "2026-11-25")
+        self.assertEqual(parse_feed(atom)[0]["link"], "http://www.legislation.gov.uk/uksi/2026/1/made")
+
+    def test_adapter_prefilters(self):
+        from regradar.adapters.uk import FcaAdapter, LegislationUkAdapter, fca_docs, legislation_docs
+        row = {"source_id": "uk_fca", "authority": "FCA"}
+        item = {"title": "T", "link": "https://www.fca.org.uk/news/speeches/x", "summary": "", "date": "2026-11-25",
+                "category": "Speeches"}
+        self.assertEqual(fca_docs(FcaAdapter(row), [item]), [])
+        leg = LegislationUkAdapter({"source_id": "uk_legislation", "authority": "legislation.gov.uk"})
+        docs = legislation_docs(leg, [
+            {"title": "The Aviation Security (Smaller Aerodromes) Order 2026", "link": "http://x/1",
+             "summary": "", "date": "2026-11-30"},
+            {"title": "The Libya (Sanctions) (EU Exit) (Amendment) Regulations 2026",
+             "link": "http://www.legislation.gov.uk/id/uksi/2026/2", "summary": "", "date": "2026-11-26"}],
+            "REGULATION")
+        self.assertEqual([(d.jurisdiction, d.detail_url) for d in docs],
+                         [("UK", "https://www.legislation.gov.uk/uksi/2026/2")])
+
+    def test_html_lists(self):
+        from regradar.adapters.uk import parse_frc, parse_psr, parse_tpr, parse_ico_page, ico_candidates
+        psr = ('<a class="m-publications__card" href="/publications/consultations/cp263-x/" title="t">'
+               '<h3 class="m-publications__heading">CP26/3 - Access</h3><p class="m-publications__date">15/10/2026</p></a>'
+               '<a href="/news-and-updates/latest-news/news/y/" class="m-grid__container" title="Read article">'
+               '<h3 class="m-grid__heading">Fraud &#xA3;</h3><time datetime="09/07/2026" class="d">09/07/2026</time></a>')
+        self.assertEqual([i["date"] for i in parse_psr(psr)], ["2026-10-15", "2026-07-09"])
+        tpr = ('<a class="govuk-link" href="/en/media-hub/press-releases/2026-press-releases/db">TPR consults</a>\n</dt>'
+               '<dd><div class="item-date-time"><span>\n Thursday 26 November 2026\n </span></div></dd>')
+        self.assertEqual(parse_tpr(tpr)[0]["date"], "2026-11-26")
+        frc = ('<div class="search__results-item-content"><a href="/news-and-events/news/2026/11/a/" '
+               'class="search__results-item-title">UK Stewardship Code</a>'
+               '<p class="search__results-item-metadata"> 10 November 2026 </p></div>')
+        self.assertEqual(parse_frc(frc)[0]["date"], "2026-11-10")
+        base = "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/"
+        xml = "".join("<loc>{}{}/</loc>".format(base, p) for p in (
+            "2026/11/guidance-for-banks-on-data-sharing", "2026/11/home-office-reprimanded",
+            "2026/09/old-banks-item"))
+        self.assertEqual(ico_candidates(xml, "2026-10-15"), [base + "2026/11/guidance-for-banks-on-data-sharing/"])
+        page = '<h1 class="x">Title</h1><ul><li><span>Date</span> <strong class="y">24 November 2026</strong></li></ul>'
+        self.assertEqual(parse_ico_page(page)["date"], "2026-11-24")
+
+    def test_supreme_court_case_page(self):
+        from regradar.adapters.uk import parse_uksc_case, uksc_case_paths
+        page = ('<h1 id="case-title" class="a">A (Appellant) v B Bank (Respondent)</h1>'
+                '<p id="judgment-date" class="p">28 October 2026</p>'
+                '<p id="neutral-citation-number" class="p">[2026] UKSC 36</p><p id="issue" class="p">Is it?</p>'
+                '<a href="https://supremecourt.uk/uploads/uksc_2025_0034_press_summary_1.pdf">x</a>')
+        case = parse_uksc_case(page)
+        self.assertEqual((case["date"], case["citation"], case["issue"]), ("2026-10-28", "[2026] UKSC 36", "Is it?"))
+        self.assertIn("press_summary", case["press"])
+        self.assertEqual(uksc_case_paths('<a href="/cases/uksc-2025-0119">'), ["/cases/uksc-2025-0119"])
+
+    def check(self, cases):
+        from regradar.webexport import _classify
+        for title, source, expected in cases:
+            with self.subTest(title=title):
+                self.assertEqual(_classify(title, title=title, source_id=source), expected)
+
+    def test_mapping_real_titles(self):
+        self.check([
+            ("PS21/26 – Reforms to securitisation requirements", "uk_boe", "uksecuritisation"),
+            ("PS20/26 – Amendments to the Large Exposures Framework – Part 2", "uk_boe", "uklargeexp"),
+            ("2026 Other Systemically Important Institutions (O-SIIs) buffer rates", "uk_boe", "ukicaap"),
+            ("CP17/26 and GC26/9 – Cyber risk and resilience management", "uk_boe", "ukcyber"),
+            ("Near-final Statement of Policy: The Bank of England’s approach to permissions in relation to CCP rules "
+             "(disclosure, outsourcing)", "uk_boe", "ukccp"),
+            ("DP2/26 – Credit Unions: Supporting sustainable growth and resilience", "uk_boe", "ukcreditunion"),
+            ("PS26/23: Client categorisation and conflicts of interest", "uk_fca", "ukcobs"),
+            ("PS26/24: Simplifying the financial promotions rules for consumer credit", "uk_fca", "ukconsumercredit"),
+            ("DP26/4: Reforming the UK benchmarks regime", "uk_fca", "ukbmr"),
+            ("Motor finance compensation scheme calculation", "uk_fca", "ukmotorfinance"),
+            ("Review of the Investment Firms Prudential Regime (IFPR)", "uk_fca", "ukmifidpru"),
+            ("Call for input: Reforming the Disclosure and Transparency Rules sourcebook", "uk_fca", "uklisting"),
+            ("The Financial Services and Markets Act 2000 (Cryptoassets) (Miscellaneous Amendments) Regulations 2026",
+             "uk_legislation", "ukcrypto"),
+            ("The Pension Schemes Act 2026 (Commencement No. 2 and Transitional Provisions) Regulations 2026",
+             "uk_legislation", "ukpsa2026"),
+            ("The Data (Use and Access) Act 2025 (Commencement No. 10) Regulations 2026", "uk_legislation", "ukgdpr"),
+            ("The Libya (Sanctions) (EU Exit) (Amendment) Regulations 2026", "uk_legislation", "uksanctions"),
+            ("The Collective Investment Schemes (Amendment etc.) (EU Exit) (Amendment) Regulations 2026",
+             "uk_legislation", "ukcoll"),
+            ("Government commits to safeguard face-to-face banking", "uk_hmt", "ukcash"),
+            ("OFSI General Licence INT/2026/11404204", "uk_ofsi", "uksanctions"),
+            ("PS26/2 Specific Direction 17 (Confirmation of Payee) - Removing the expiry date", "uk_psr", "ukcop"),
+            ("TPR launches consultation on DB surplus guidance", "uk_tpr", "ukpensions"),
+            ("Value of UK Corporate Governance Code flexibility highlighted in latest reporting review",
+             "uk_frc", "ukcgc"),
+        ])
+
+    def test_drops_individual_cases_warnings_people_events_tax(self):
+        self.check([(t, s, None) for t, s in (
+            ("Bank Sepah International Plc intention to enter administration", "uk_fca"),
+            ("Kandoo Car Credit Ltd enters administration", "uk_fca"),
+            ("FCA charges individual with money laundering", "uk_fca"),
+            ("FCA fines Example Bank plc £10m for anti-money laundering failings", "uk_fca"),
+            ("Geordie Shore star and illegal finfluencer sentenced for promoting high-risk investments", "uk_fca"),
+            ("Check the firm before you invest, FCA warns, as AI scams rise", "uk_fca"),
+            ("CP26/41: Regulatory fees and levies: policy proposals for 2027/28", "uk_fca"),
+            ("Daniel E. Pinto appointed to the Bank of England’s Financial Policy Committee", "uk_boe"),
+            ("Government reappoints AI Champions to drive next phase of AI in financial services", "uk_hmt"),
+            ("HM Treasury Market Engagement Group summary minutes – November 2026", "uk_hmt"),
+            ("The Bank Levy (Definitions and Amendments) Regulations 2026", "uk_legislation"),
+            ("The Proceeds of Crime Act 2002 (References to Financial Investigators) (Amendment) Order 2026",
+             "uk_legislation"),
+            ("The State Pension Revaluation for Transitional Pensions Order 2026", "uk_legislation"),
+            ("UK Financial Sanctions FAQs", "uk_ofsi"),
+            ("Financial sanctions notice: Russia", "uk_ofsi"),
+            ("FRC publishes 2027 UK and Irish digital reporting taxonomies", "uk_frc"),
+        )])
+
+    def test_uk_and_other_jurisdictions_stay_apart(self):
+        from regradar import webexport as w, ukrules
+        from regradar.courts import frameworks
+        uk_ids = set(frameworks("UK"))
+        targets = {fw for fw, _ in ukrules.RULES + ukrules.LEGISLATION_FALLBACK} | {
+            d for _, d in ukrules.NARROW.values() if d}
+        self.assertEqual(targets - uk_ids, set())
+        self.assertEqual(uk_ids - targets, set())     # jedes Rahmenwerk hat eine Regel
+        others = {fw for rules in list(w.SOURCE_RULES.values()) + [w.FRAMEWORK_RULES, w.TITLE_RULES]
+                  for fw, _ in rules}
+        self.assertEqual(others & uk_ids, set())
+        # DORA-Titel aus UK-Quelle fällt nie in ein EU-Rahmenwerk, und umgekehrt.
+        self.check([("DORA: critical ICT third-party providers", "uk_fca", None),
+                    ("MiCA: crypto-asset service providers", "uk_fca", "ukcrypto")])
+        self.assertNotIn(w._classify("Reforms to securitisation requirements", source_id="eba"), uk_ids)
+        self.assertTrue(ukrules.SOURCES <= w.EXCLUSIVE_SOURCES)
+        self.assertTrue(ukrules.SOURCES <= w.CURATED_DEDUP_SOURCES)
+        self.assertFalse(ukrules.SOURCES & w.SHOW_ALL_SOURCES)
+
+    def test_curated_urls_match_all_views_of_an_act(self):
+        from regradar.ukrules import url_key
+        keys = {url_key(u) for u in (
+            "https://www.legislation.gov.uk/uksi/2026/682/made",
+            "http://www.legislation.gov.uk/id/uksi/2026/682",
+            "https://www.legislation.gov.uk/uksi/2026/682/contents/made")}
+        self.assertEqual(keys, {"legislation.gov.uk/uksi/2026/682"})
+        self.assertNotEqual(url_key("https://www.fca.org.uk/a/made"), url_key("https://www.fca.org.uk/a"))
+
+    def test_court_without_framework_is_not_shown(self):
+        from regradar.courts import SOURCES, parse
+        got = parse('{"1": {"relevant": true, "framework": "sonstige", "title": "t"},'
+                    ' "2": {"relevant": true, "framework": "ukfsma", "title": "t"}}', [1, 2], {"ukfsma": "FSMA"}, "")
+        self.assertEqual((got[1]["relevant"], got[2]["relevant"]), (False, True))
+        self.assertIn("uk_courts", SOURCES)
+
+    def test_registry_switch_and_llm_prompt(self):
+        from regradar.adapters import ADAPTERS
+        from regradar.llmfilter import FORMAT, SYSTEM_PROMPT
+        from regradar.registry import SOURCES, UK_ENABLED
+        from regradar.ukrules import SOURCES as UK
+        rows = [s for s in SOURCES if s["jurisdiction"] == "UK"]
+        self.assertEqual({s["source_id"] for s in rows}, UK)
+        self.assertEqual({s["enabled"] for s in rows}, {UK_ENABLED})
+        self.assertTrue(all(s["adapter"] in ADAPTERS for s in rows))
+        self.assertIn("[UK]", SYSTEM_PROMPT)
+        self.assertEqual(FORMAT, 4)
