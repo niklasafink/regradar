@@ -317,23 +317,53 @@
     "2026-11-30"
    ],
    "keys": [
+    "durchfuehrungsverordnung-eu-2026-2625-der-kommission-vom-30-november-2026-mit-du",
     "nbg-sr-951-11-neue-fassung-gilt-ab-1-1-2027",
     "risk-weight-for-the-inter-american-investment-corporation",
     "various-technical-amendments"
    ],
-   "hook": "Am 01.01.2027 gilt eine neue Fassung des NBG. Was sich ändert, zeigt der Vergleich im Original.",
-   "folge": "Die neue konsolidierte Fassung des Nationalbankgesetzes (SR 951.11) gilt ab 01.01.2027. Prüfen Sie die geänderten Bestimmungen anhand des Originalvergleichs gegen Ihre internen Vorgaben.",
-   "cover": "Fedlex: Nationalbankgesetz in neuer Fassung",
+   "hook": "Schweiz: Neues Nationalbankgesetz gilt ab 01.01.2027, die Änderungen zeigt erst der Vergleich",
+   "folge": "Fedlex hat eine neue konsolidierte Fassung des Nationalbankgesetzes (SR 951.11) veröffentlicht, die ab 01.01.2027 gilt. Institute mit Schweiz-Bezug gleichen den Vergleich mit ihren internen Vorgaben ab.",
+   "cover": "Fedlex: Neue Fassung des Nationalbankgesetzes",
    "zeilen": [
-    "BCBS: Änderungen zu IMM und LCR, Stellungnahmen bis 14.01.2027",
-    "BCBS: Aufsicht darf für Forderungen an IDB Invest 0 % Risikogewicht zulassen"
+    "BCBS: Konsultation zu IMM-Korrektur und LCR-Fußnote bis 14.01.2027",
+    "EU-Amtsblatt: DVO (EU) 2026/2625 zu Solvency-II-Rückstellungen",
+    "BCBS: 0 % Risikogewicht für Forderungen gegenüber IDB Invest möglich"
    ],
-   "frage": "Wie gleichen Sie neue Gesetzesfassungen wie beim NBG mit Ihren internen Vorgaben ab?",
+   "frage": "Wie prüfen Sie bei Ihnen, ob eine neue Gesetzesfassung Ihre internen Vorgaben berührt?",
    "top": "nbg-sr-951-11-neue-fassung-gilt-ab-1-1-2027",
    "kern": {
-    "various-technical-amendments": "Bis 14.01.2027 läuft die Konsultation zur IMM-Korrektur für Netting-Sets unter einem Jahr und zum angepassten IADI-Verweis in der LCR.",
-    "risk-weight-for-the-inter-american-investment-corporation": "Aufsichtsbehörden dürfen Banken gestatten, auf Forderungen gegenüber IDB Invest ein Risikogewicht von 0 % anzuwenden.",
-    "nbg-sr-951-11-neue-fassung-gilt-ab-1-1-2027": "Ab 01.01.2027 gilt das Nationalbankgesetz in neuer konsolidierter Fassung; die geänderten Bestimmungen zeigt der Vergleich im Original."
+    "various-technical-amendments": "Der BCBS konsultiert eine Korrektur der Effective-EPE-Formel für Netting-Sets unter einem Jahr und eine LCR-Fußnote zu IADI-Grundsätzen; Frist 14.01.2027.",
+    "risk-weight-for-the-inter-american-investment-corporation": "Aufsichtsbehörden dürfen Banken für Forderungen gegenüber IDB Invest ein Risikogewicht von 0 % erlauben; die Bank steht jetzt in der MDB-Liste.",
+    "nbg-sr-951-11-neue-fassung-gilt-ab-1-1-2027": "Die neue konsolidierte Fassung des Nationalbankgesetzes (SR 951.11) gilt ab 01.01.2027; die Änderungen zeigt der Vergleich bei Fedlex.",
+    "durchfuehrungsverordnung-eu-2026-2625-der-kommission-vom-30-november-2026-mit-du": "Die Kommission hat die DVO (EU) 2026/2625 zu technischen Informationen für versicherungstechnische Rückstellungen unter Solvency II veröffentlicht."
+   },
+   "doppelt": [],
+   "fmt": 5,
+   "model": "google/gemini-2.5-flash"
+  },
+  "2026-12-02": {
+   "window": [
+    "2026-12-01"
+   ],
+   "keys": [
+    "krankenunterstuetzungskasse-hannover-vvag-i-l",
+    "starke-resilienz-und-starkes-risikomanagement-das-geht-nur-gemeinsam",
+    "texas-community-farm-llc-bafin-sieht-anhaltspunkte-fuer-fehlenden-verkaufsprospe"
+   ],
+   "hook": "Teils doppelt ausgegliedert: Die BaFin prüft 2027 gezielt die Governance von Versicherern.",
+   "folge": "Die BaFin untersucht 2027 bei ausgewählten Versicherern und Pensionsfonds Governance-Schwächen und greift bei Mängeln ein. Praktisch: Ausgliederungen, Unabhängigkeit der Funktionen und Private-Debt-Red-Flags prüfen.",
+   "cover": "BaFin: Governance und Private Debt im Fokus 2027",
+   "zeilen": [
+    "BaFin: Texas Community Farm bietet Ziegenherden-Anlagen ohne Verkaufsprospekt an",
+    "BaFin: Liquidation der Krankenunterstützungskasse Hannover beendet, Verein erloschen"
+   ],
+   "frage": "Wie dokumentieren Sie heute, welche Bereiche Ihres Hauses doppelt ausgegliedert sind?",
+   "top": "starke-resilienz-und-starkes-risikomanagement-das-geht-nur-gemeinsam",
+   "kern": {
+    "krankenunterstuetzungskasse-hannover-vvag-i-l": "Die BaFin gibt die Beendigung der Liquidation der Krankenunterstützungskasse Hannover VVaG i. L. bekannt; der Verein ist erloschen.",
+    "starke-resilienz-und-starkes-risikomanagement-das-geht-nur-gemeinsam": "Die BaFin prüft 2027 bei ausgewählten Versicherern und Pensionsfonds Governance-Schwächen und achtet besonders auf Private Debt.",
+    "texas-community-farm-llc-bafin-sieht-anhaltspunkte-fuer-fehlenden-verkaufsprospe": "Die BaFin sieht Anhaltspunkte, dass Texas Community Farm LLC Ziegenherden-Verträge in Deutschland ohne gebilligten Verkaufsprospekt öffentlich anbietet."
    },
    "doppelt": [],
    "fmt": 5,
