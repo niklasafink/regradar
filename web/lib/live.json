@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T23:09:26Z",
+  "generated_at": "2026-12-01T00:21:12Z",
   "updates": {
     "amla": [
       {
@@ -1432,6 +1432,27 @@
         "imp": "medium",
         "eff": "01.01.2027",
         "refnum": "SR 951.11"
+      }
+    ],
+    "ukai": [
+      {
+        "d": "30.11.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "fca.org.uk",
+        "ti": {
+          "de": "Persönliche KI-Agenten im Finanzsektor: gute Praxis und Verbesserungsbedarf",
+          "en": "Personal AI agents: good practice and areas for improvement"
+        },
+        "sl": "personal-ai-agents-good-practice-and-areas-for-improvement",
+        "s": {
+          "de": "Die FCA stellt erste Beispiele für gute und schlechte Praxis zu persönlichen KI-Agenten vor, die autonom für Verbraucher handeln können, etwa Finanzprodukte vergleichen, Formulare ausfüllen, Zahlungen ausführen oder Geld bewegen. Sie nennt Risiken wie nicht auftragsgemäßes Verhalten, möglicherweise fehlenden regulatorischen Schutz bei Verlusten sowie Cyber-, operationelle und Finanzkriminalitätsrisiken für Unternehmen. Die Beispiele sind illustrativ und nicht abschließend. Sie schaffen keine neuen Anforderungen und ersetzen nicht die Verantwortung der Unternehmen für ihre rechtlichen und regulatorischen Pflichten.\n\nRelevant sind sie für Finanzdienstleister und Technologieanbieter, einschließlich Entwicklern persönlicher KI-Agenten. Anbieter sollen vor einem Start im Vereinigten Königreich oder einem Angebot an dortige Verbraucher prüfen, welche Pflichten gelten und ob Tätigkeiten eine FCA-Zulassung erfordern, etwa als Zahlungsauslöse- oder Kontoinformationsdienst oder als regulierte Beratung. Als gute Praxis nennt die FCA zudem eine klare, leicht widerrufbare Zustimmung, angemessene Transaktionslimits und die Prüfung, ob über den Agenten vermittelte Kommunikation eine Financial Promotion ist. Gegen regulierte Finanzdienstleistungen ohne erforderliche Zulassung will die FCA vorgehen; der Einsatz eines Agenten oder anderen Dritten entbindet nicht von den einschlägigen Anforderungen.\n\nDie FCA will im Zeitverlauf weitere Beispiele ermitteln. Entwickler sollen Regulierer einschließlich der FCA frühzeitig vor dem Start einbinden; die Behörde verweist dafür unter anderem auf ihr AI Lab und für angehende Antragsteller auf den Pre-Application Support Service (PASS).",
+          "en": "The FCA sets out early examples of good and poor practice on personal AI agents that can act autonomously for consumers, for instance by comparing financial products, completing forms, making payments or moving money. It highlights risks such as agents not doing what consumers intend, consumers possibly lacking expected regulatory protections for losses, and cyber, operational and financial crime risks for firms. The examples are illustrative and non-exhaustive. They create no new requirements and do not replace firms' responsibility to meet their legal and regulatory obligations.\n\nThey are relevant to financial services firms and technology providers, including developers of personal AI agents. Before launching an agent in the UK or making it available to UK consumers, firms should consider their obligations, including whether its activities require FCA authorisation, for example as a payment initiation or account information service or as regulated advice. Good practice also includes explicit, easily revocable consent, appropriate transaction limits and assessing whether communications passed through an agent amount to financial promotions. The FCA will act where it finds regulated financial services being provided without the required authorisation; using an agent or other third party does not remove the need to comply with relevant requirements.\n\nThe FCA will identify further examples over time. Developers should engage with regulators, including the FCA, early and before launch; the FCA points to channels including its AI Lab and, for firms considering applying for authorisation or registration, its pre-application support service (PASS)."
+        },
+        "url": "https://www.fca.org.uk/publications/good-and-poor-practice/personal-ai-agents",
+        "imp": "medium"
       }
     ],
     "vubericht": [
@@ -3323,6 +3344,46 @@
         "imp": "low"
       }
     ],
+    "ukicaap": [
+      {
+        "d": "27.11.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "bankofengland.co.uk",
+        "ti": {
+          "de": "PRA: Liste 2026 der global systemrelevanten Institute (G-SIIs) mit Sitz in Großbritannien",
+          "en": "2026 list of UK headquartered Global Systemically Important Institutions (G-SIIs)"
+        },
+        "sl": "2026-list-of-uk-headquartered-global-systemically-important-institutions-g-siis",
+        "s": {
+          "de": "Die PRA hat die Liste 2026 der global systemrelevanten Institute (G-SIIs) mit Hauptsitz im Vereinigten Königreich offengelegt, samt Teilkategorien, Scores und G-SII-Puffern. HSBC Holdings Plc ist in Teilkategorie 3 eingestuft (Score 377, Puffer 2 %), Barclays Plc in Teilkategorie 2 (Score 272, Puffer 1,5 %) und Standard Chartered Plc in Teilkategorie 1 (Score 140, Puffer 1 %).\n\nDie Einstufungen und die zugehörigen Pufferquoten betreffen diese drei Institutsgruppen.\n\nDie genannten Puffer gelten ab dem 01.01.2028. Die Liste und die Zuordnung zu den Teilkategorien werden jährlich aktualisiert.",
+          "en": "The PRA has disclosed the 2026 list of UK headquartered Global Systemically Important Institutions (G-SIIs), including their sub-categories, scores and G-SII buffers. HSBC Holdings Plc is in sub-category 3 (score 377, buffer 2%), Barclays Plc in sub-category 2 (score 272, buffer 1.5%) and Standard Chartered Plc in sub-category 1 (score 140, buffer 1%).\n\nThe allocations and associated buffer rates concern these three groups.\n\nThe buffers will apply from 1 January 2028. The list and sub-category allocations will be updated annually."
+        },
+        "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/2026-list-of-uk-headquartered-gsiis",
+        "imp": "high"
+      },
+      {
+        "d": "27.11.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "bankofengland.co.uk",
+        "ti": {
+          "de": "PRA: O-SII-Pufferquoten 2026 für Ring-fenced Banks und Building Societies",
+          "en": "2026 Other Systemically Important Institutions (O-SIIs) buffer rates"
+        },
+        "sl": "2026-other-systemically-important-institutions-o-siis-buffer-rates",
+        "s": {
+          "de": "Die PRA hat die O-SII-Pufferquoten 2026 nach dem Rahmenwerk des Financial Policy Committee (FPC) festgelegt, das zuletzt am 29.07.2025 aktualisiert wurde. In Prozent der RWA gelten für die Ring-fenced-Bank-(RFB-)Teilgruppen folgende Quoten: Lloyds Banking Group 2,0 %, NatWest 1,5 % sowie HSBC, Barclays und Santander UK je 1,0 %. Für die Nationwide Building Society beträgt die Quote 1,0 %. Grundlage ist der Durchschnitt der UK Leverage Exposure Measure zu den Quartalsenden 2025.\n\nDie Quoten gelten für alle Risikopositionen, bei RFBs auf teilkonsolidierter und bei der Building Society auf konsolidierter Basis. Sie betreffen nur einen Teil der im Verfahren 2025 identifizierten O-SIIs. 2026 gab es keine neue Einstufung, da im Juli 2026 auf einen Identifizierungszyklus von mindestens einmal alle zwei Jahre umgestellt wurde.\n\nUnterliegt die Gruppe einer RFB keinem G-SIB-Puffer oder liegt dessen Quote unter der O-SII-Quote, erhöhen sich auf Gruppenebene der PRA-Puffer und der Leverage Ratio Group Add-on. So soll in der Gruppe ausreichend und angemessen verteiltes Kapital für globale und inländische Systemrisiken vorhanden sein. Die veröffentlichten O-SII-Pufferquoten gelten ab dem 01.01.2028.",
+          "en": "The PRA has set the 2026 O-SII buffer rates under the framework of the Financial Policy Committee (FPC), last updated on 29 July 2025. As a percentage of RWAs, the rates for ring-fenced bank (RFB) sub-groups are 2.0% for Lloyds Banking Group, 1.5% for NatWest, and 1.0% each for HSBC, Barclays and Santander UK. The rate for Nationwide Building Society is 1.0%. The rates are based on the average of quarter-end UK leverage exposure measure data over 2025.\n\nThe rates apply to all exposures, on a sub-consolidated basis for RFBs and on a consolidated basis for the building society. They cover only a subset of the O-SIIs identified in the 2025 designation exercise. No new designation took place in 2026, following the move in July 2026 to an identification cycle of at least once every two years.\n\nIf an RFB's group is not subject to a G-SIB buffer, or its G-SIB buffer rate is lower than the O-SII rate, both the group PRA buffer and the Leverage Ratio Group Add-on will increase. This is intended to ensure that the group holds sufficient, appropriately distributed capital against global and domestic systemic risks. The published O-SII buffer rates will apply from 1 January 2028."
+        },
+        "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/o-sii-buffer-rates-for-ring-fenced-banks-and-large-building-societies",
+        "imp": "high"
+      }
+    ],
     "doratlpt": [
       {
         "d": "26.11.2026",
@@ -3799,6 +3860,110 @@
         "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Konsultation/2016/kon_0116_kenntnisanforderung_ba.html",
         "imp": "medium",
         "refnum": "Konsultation 01/2016"
+      }
+    ],
+    "ukbmr": [
+      {
+        "d": "26.11.2026",
+        "t": {
+          "de": "Konsultation",
+          "en": "Consultation"
+        },
+        "src": "fca.org.uk",
+        "ti": {
+          "de": "FCA-Diskussionspapier zur Reform des britischen Benchmark-Regimes (DP26/4)",
+          "en": "DP26/4: Reforming the UK benchmarks regime"
+        },
+        "sl": "dp26-4-reforming-the-uk-benchmarks-regime",
+        "s": {
+          "de": "Die FCA beschreibt im Diskussionspapier DP26/4, wie sie das künftige britische Benchmark-Regime umsetzen will. Die Regierung beabsichtigt, die UK BMR durch das Specified Authorised Benchmarks Regime (SABR) zu ersetzen. Es soll nur Benchmarks erfassen, die erhebliche nachteilige Risiken für die britischen Finanzmärkte bergen können und die die Regierung auf Empfehlung der FCA anhand gesetzlicher Kriterien benennt. Das Papier behandelt unter anderem den Ansatz für diese Empfehlungen, Anforderungen an Administratoren, Nutzer und Kontributoren, FCA-Basisstandards sowie die Umsetzung.\n\nAngesprochen sind u. a. britische und ausländische Benchmark-Administratoren, Lieferanten von Inputdaten, Marktdatenanbieter und Nutzer wie Asset Manager, Wholesale-Banken, Börsen und Unternehmen. Die meisten Benchmarks und ihre Administratoren sollen aus der Regulierung fallen, während Administratoren benannter Benchmarks eine FCA-Zulassung beantragen müssen und beaufsichtigt werden. Zugelassene Firmen sollen als Nutzer nicht mehr auf regulierte Benchmarks beschränkt sein. Da die meisten Benchmarks dann keiner regulatorischen Aufsicht unterliegen, sollten sie laut FCA gegebenenfalls prüfen, ob im Risikomanagement zusätzliche Due Diligence nötig ist.\n\nStellungnahmen sind bis zum 22.01.2027 möglich. Die FCA strebt an, im Sommer 2027 ein Konsultationspapier mit Entwürfen für Regeln und Leitlinien zu veröffentlichen.",
+          "en": "In Discussion Paper DP26/4, the FCA sets out how it plans to implement the future UK benchmarks regime. The government intends to replace the UK BMR with the Specified Authorised Benchmarks Regime (SABR). It will apply only to benchmarks that may pose significant adverse risks to UK financial markets, which the government will designate against statutory criteria following FCA recommendation. The paper covers, among other things, the approach to these recommendations, requirements for administrators, users and contributors, baseline FCA standards and implementation.\n\nThe intended audience includes UK and overseas benchmark administrators, input data providers, market data providers and users such as asset managers, wholesale banks, exchanges and corporates. Most benchmarks and their administrators are to fall outside regulation, while administrators of specified benchmarks will have to apply for FCA authorisation and will be supervised. Authorised firms using benchmarks will no longer be required to use regulated ones. As most benchmarks will then lack regulatory oversight, the FCA says these users may wish to consider whether their risk management requires further due diligence.\n\nFeedback is due by 22 January 2027. The FCA aims to publish a consultation paper with draft rules and guidance in summer 2027."
+        },
+        "url": "https://www.fca.org.uk/publications/discussion-papers/dp26-4-reforming-uk-benchmarks-regime",
+        "imp": "medium",
+        "refnum": "DP26/4"
+      }
+    ],
+    "uksanctions": [
+      {
+        "d": "26.11.2026",
+        "t": {
+          "de": "Verordnung",
+          "en": "Regulation"
+        },
+        "src": "legislation.gov.uk",
+        "ti": {
+          "de": "Britische Libyen-Sanktionen: Änderungsverordnung 2026 (S.I. 2026/1236)",
+          "en": "The Libya (Sanctions) (EU Exit) (Amendment) Regulations 2026 (S.I. 2026/1236)"
+        },
+        "sl": "the-libya-sanctions-eu-exit-amendment-regulations-2026",
+        "s": {
+          "de": "Die Statutory Instrument 2026 No. 1236 ändert die britischen Libya (Sanctions) (EU Exit) Regulations 2020 und nimmt Bezug auf die UN-Sicherheitsratsresolutionen 2769 (2025) und 2819 (2026). Die Designierungskriterien werden erweitert, unter anderem um raffinierte Erdölprodukte, die illegale Ausfuhr von Rohöl, Erdölprodukten oder anderen natürlichen Ressourcen zur Unterstützung bewaffneter Gruppen oder krimineller Netzwerke sowie bestimmte Exporte von Rohöl und Erdölprodukten und zugehörige Dienstleistungen, die Libyens Wirtschaft oder Staatseinnahmen gefährden. Die Regelungen zum partiellen Asset Freeze werden zudem um Gelder, teils auch wirtschaftliche Ressourcen, ergänzt, die nach diesen Resolutionen übertragen wurden, einschließlich Zinsen und sonstiger Erträge daraus.\n\nNach der neuen Regulation 20A darf niemand eine selbst verlangte Zahlung von einer designierten Person erhalten, wenn sie unmittelbar aus bestimmten „relevant funds“ geleistet wird und der Empfänger weiß oder begründeten Verdacht hat, Gelder von einer designierten Person zu erhalten. Verstöße sind strafbar; es gelten die Ausnahme- und Lizenzregelungen in Part 8. Außerdem werden Verbote zur Ausfuhr, Lieferung und Bereitstellung beschränkter Güter bzw. Technologie auf designierte Personen bezogen, was neben Zahlungsempfängern auch für Unternehmen mit entsprechendem Handelsgeschäft relevant ist. Die Regulations erstrecken sich auf England und Wales, Schottland und Nordirland.\n\nDie Änderungen wurden am 24.11.2026 erlassen und treten am 16.12.2026 in Kraft.",
+          "en": "Statutory Instrument 2026 No. 1236 amends the UK Libya (Sanctions) (EU Exit) Regulations 2020 and refers to UN Security Council resolutions 2769 (2025) and 2819 (2026). It broadens the designation criteria to cover, among other things, refined petroleum products, illicit exports of crude oil, refined petroleum products or other natural resources to support armed groups or criminal networks, and certain oil exports and associated services that threaten Libya's economy or state revenues. The partial asset freeze provisions are also supplemented to cover funds, and in part economic resources, transferred under these resolutions, including interest and other earnings on them.\n\nUnder new regulation 20A, a person must not receive a payment they have requested or demanded from a designated person if it results directly from the use of certain “relevant funds” and the recipient knows or has reasonable cause to suspect that they are receiving funds from a designated person. Contravention is an offence, and the exceptions and licensing provisions in Part 8 apply. Prohibitions on exporting, supplying and making available restricted goods or technology are also extended with reference to designated persons, making the changes relevant to businesses engaged in such trade as well as to payment recipients. The Regulations extend to England and Wales, Scotland and Northern Ireland.\n\nThe amendments were made on 24 November 2026 and come into force on 16 December 2026."
+        },
+        "url": "https://www.legislation.gov.uk/uksi/2026/1236/made",
+        "imp": "medium"
+      },
+      {
+        "d": "24.11.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "gov.uk",
+        "ti": {
+          "de": "OFSI General Licence: Humanitäre und zivile Hilfe im Jemen (INT/2026/11404204)",
+          "en": "OFSI General Licence: Yemen Humanitarian and Civilian Support (INT/2026/11404204)"
+        },
+        "sl": "ofsi-general-licence-int-2026-11404204",
+        "s": {
+          "de": "Das britische Office of Financial Sanctions Implementation (OFSI) hat am 24.11.2026 die General Licence INT/2026/11404204 zu humanitären Tätigkeiten und Aktivitäten zur Unterstützung der Zivilbevölkerung im Jemen erteilt. Rechtsgrundlage ist Regulation 33 der Yemen (Sanctions) (EU Exit) (No. 2) Regulations 2020. Neben der Lizenz wurde eine Publication Notice veröffentlicht.\n\nRelevant ist dies für Personen, die die General Licence nutzen wollen. Die vollständigen Erlaubnisse und Nutzungsbedingungen ergeben sich aus dem Lizenztext, den sie heranziehen sollten. Der vorliegende Auszug nennt dazu keine Einzelheiten.",
+          "en": "On 24 November 2026, the UK Office of Financial Sanctions Implementation (OFSI) issued General Licence INT/2026/11404204 on humanitarian and civilian support activities in Yemen. It was issued under regulation 33 of the Yemen (Sanctions) (EU Exit) (No. 2) Regulations 2020. A publication notice was released alongside the licence.\n\nThis is relevant for persons intending to use the General Licence. They should consult the licence itself for full details of the permissions and usage requirements. The available excerpt does not set out these details."
+        },
+        "url": "https://www.gov.uk/government/publications/ofsi-general-licence-int202611404204",
+        "imp": "low"
+      }
+    ],
+    "ukpsa2026": [
+      {
+        "d": "26.11.2026",
+        "t": {
+          "de": "Verordnung",
+          "en": "Regulation"
+        },
+        "src": "legislation.gov.uk",
+        "ti": {
+          "de": "Pension Schemes Act 2026: Inkrafttreten zur Indexierung von Entschädigungen (SI 2026/1241)",
+          "en": "Pension Schemes Act 2026 (Commencement No. 2 and Transitional Provisions) Regulations 2026"
+        },
+        "sl": "the-pension-schemes-act-2026-commencement-no-2-and-transitional-provisions-regul",
+        "s": {
+          "de": "Die Regulations 2026 Nr. 1241 (C. 108), erlassen am 24.11.2026, setzen laut Teaser die Sections 109 bis 111 des Pension Schemes Act 2026 in Kraft. Section 109 (Großbritannien) und Section 110 (Nordirland) betreffen die Indexierung laufender Entschädigungszahlungen für Dienstzeiten vor 1997.\n\nRelevant ist dies für Entschädigungen im Zusammenhang mit betrieblichen Pensionssystemen, für die das Board des Pension Protection Fund die Verantwortung übernommen hat. Für bestimmte Anspruchsberechtigte, auch bei Entschädigung aus einer Pension Compensation Credit, gilt der frühere Termin nicht. Die Ausnahme setzt voraus, dass das System eine im GMP-Indexierungszeitraum erworbene Guaranteed Minimum Pension (GMP) für die betreffende indexierte Dienstzeit vorsah. Zudem durften die maßgeblichen Systemregeln für diese Dienstzeit vor 1997 keine jährliche Erhöhung verlangen, abgesehen von einer auf die GMP oder die Erfüllung einer GMP-Gleichstellungspflicht beschränkten Vorgabe. Für Unklarheiten, etwa über die GMP oder die Erhöhungsregeln, legen die Regulations fest, wovon auszugehen ist.\n\nDie Sections 109 und 110 treten, soweit noch nicht in Kraft, am 31.12.2026 in Kraft, außer in den Ausnahmefällen. Für alle Zwecke gilt als Termin der 31.12.2027; der Teaser nennt diese Staffelung für die Sections 109 bis 111.",
+          "en": "The Regulations, SI 2026 No. 1241 (C. 108), made on 24 November 2026, bring sections 109 to 111 of the Pension Schemes Act 2026 into force, according to the teaser. Section 109 (Great Britain) and section 110 (Northern Ireland) concern the indexation of periodic compensation for pre-1997 service.\n\nThis is relevant to compensation linked to occupational pension schemes for which the Board of the Pension Protection Fund has assumed responsibility. The earlier date does not apply to certain entitled persons, including in cases of compensation on the discharge of a pension compensation credit. The exception requires that the scheme provided a guaranteed minimum pension (GMP), accrued during the GMP indexation period, in relation to the relevant GMP indexed service. In addition, the admissible scheme rules must not have required annual increases for that pre-1997 service, other than a requirement limited to the GMP or to complying with a GMP equalisation obligation. The Regulations set out what is to be assumed where matters such as the GMP or the increase rules are unclear.\n\nSections 109 and 110, so far as not already in force, commence on 31 December 2026, except in the excepted cases. The date for all purposes is 31 December 2027; the teaser states this staggered timing for sections 109 to 111."
+        },
+        "url": "https://www.legislation.gov.uk/uksi/2026/1241/made",
+        "imp": "low"
+      }
+    ],
+    "ukpensions": [
+      {
+        "d": "26.11.2026",
+        "t": {
+          "de": "Leitlinien",
+          "en": "Guidelines"
+        },
+        "src": "thepensionsregulator.gov.uk",
+        "ti": {
+          "de": "TPR-Konsultation: Guidance zu Überschüssen in DB-Pensionssystemen",
+          "en": "TPR launches consultation on DB surplus guidance"
+        },
+        "sl": "tpr-launches-consultation-on-db-surplus-guidance",
+        "s": {
+          "de": "The Pensions Regulator (TPR) konsultiert den Entwurf einer neuen Guidance, die Trustees leistungsorientierter Pensionssysteme (Defined Benefit, DB) bei Entscheidungen über die Freigabe von Überschüssen (surplus release) unterstützen soll. Vorrang hat die Sicherheit der Leistungen für die Mitglieder. Trustees sollen zuerst das langfristige Ziel des Systems und realistische Wege dorthin festlegen, jede Verwendung von Überschüssen muss dazu sowie zur Finanzierungs-, Anlage- und Endgame-Strategie passen. Ein Überschuss bedeutet nicht, dass er freigegeben werden sollte, und Trustees sind nicht verpflichtet, ihn an den Arbeitgeber auszuschütten.\n\nDie richtige Entscheidung hängt laut TPR von Finanzierungsstand, Anlagestrategie und Arbeitgeber-Covenant des jeweiligen Systems ab. Trustees sollen Beratung einholen, und alle Entscheidungen sollen auf guter Governance beruhen, wobei Entscheidungen und Gründe klar zu dokumentieren sind. TPR verweist auf die vielfach verbesserte Finanzierungslage: 80 % der DB-Systeme sind auf Basis geringer Abhängigkeit (low dependency basis) voll ausfinanziert.\n\nDie Konsultation läuft bis zum 22.01.2027 und richtet sich an Trustees, Arbeitgeber, Berater und weitere an der DB-Finanzierung Interessierte. Ihre Rückmeldungen sollen in die finale Guidance einfließen. Das DWP hatte am 24.11.2026 seine Antwort zum Verordnungsentwurf über DB-Überschüsse veröffentlicht.",
+          "en": "The Pensions Regulator (TPR) is consulting on new draft guidance to help trustees of defined benefit (DB) pension schemes consider surplus release. The security of members' benefits is the priority. Trustees should first agree the scheme's long-term objective and consider credible routes to it, and any use of surplus must be consistent with that objective and with the funding, investment and endgame strategy. Having a surplus does not mean it should be released, and trustees are not required to release it to the employer.\n\nAccording to TPR, the right decision depends on the scheme's funding position, investment strategy and employer covenant. Trustees should take advice, and good governance should underpin all decisions, with decisions and the reasons for them clearly recorded. TPR points to improved funding at many schemes: 80% of DB schemes are now fully funded on a low dependency basis.\n\nThe consultation is open until 22 January 2027 and invites views from trustees, employers, advisers and others with an interest in DB funding. The feedback is intended to help shape the final guidance. The DWP published its response to the draft regulations on DB surplus on 24 November 2026."
+        },
+        "url": "https://www.thepensionsregulator.gov.uk/en/media-hub/press-releases/2026-press-releases/tpr-launches-consultation-on-db-surplus-guidance",
+        "imp": "medium"
       }
     ],
     "aifmd2": [
@@ -4313,6 +4478,27 @@
         "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62024TJ0532",
         "imp": "low",
         "refnum": "T-532/24"
+      }
+    ],
+    "uksecuritisation": [
+      {
+        "d": "25.11.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "bankofengland.co.uk",
+        "ti": {
+          "de": "Großbritannien: PRA und FCA reformieren Verbriefungsregeln",
+          "en": "Regulators implement growth-friendly securitisation reforms"
+        },
+        "sl": "regulators-implement-growth-friendly-securitisation-reforms",
+        "s": {
+          "de": "PRA und FCA haben überarbeitete Verbriefungsregeln veröffentlicht, die verhältnismäßiger und weniger detailliert vorschreibend sein sollen. Die Due-Diligence- und Transparenzanforderungen werden vereinfacht, wobei für Investoren und Emittenten dieselben Standards beim Verstehen und Offenlegen von Risiken gelten sollen. Beim Risikoselbstbehalt gibt es flexiblere Optionen, es bleibt aber bei mindestens 5 % des Werts der Verbriefung. Bestimmte einfache und umsichtige Wiederverbriefungen zur Deckung des Finanzierungs- und Liquiditätsbedarfs werden zugelassen, im Übrigen bleibt das Verbot bestehen.\n\nDie Reformen betreffen den britischen Verbriefungsrahmen und damit laut Mitteilung die Anforderungen an Unternehmen, darunter Emittenten und Investoren. Nach Schätzung sinken die Kosten der Branche über die nächsten zehn Jahre um rund 168 Mio. £. Die Aufsichtsbehörden wollen unnötige Kosten verringern und zugleich die Finanzstabilität wahren.\n\nDie PRA hat finale Regeln veröffentlicht. Die Regeln der FCA sind „near-final“, da die zugehörige Rechtsverordnung (statutory instrument) von HM Treasury zwar vorgelegt, aber noch nicht erlassen wurde. Die FCA will ihre finalen Regeln kurz nach deren Erlass festlegen und erwartet keine wesentlichen Änderungen.",
+          "en": "The PRA and FCA have published revised securitisation rules designed to make requirements more proportionate and less prescriptive. Due diligence and transparency requirements are simplified, holding investors and issuers to the same standards of understanding and disclosing risks. Risk retention options become more flexible, but at least 5% of the securitisation's value must still be retained. Some simple and prudent re-securitisations will be allowed to support funding and liquidity needs, while the ban on the wider practice continues.\n\nThe reforms concern the UK securitisation framework and, according to the release, the requirements for firms, including issuers and investors. They are estimated to reduce industry costs by around £168 million over the next decade. The regulators aim to cut unnecessary costs while maintaining financial stability.\n\nThe PRA has published final rules. The FCA's rules are near-final because the related statutory instrument has been laid by HM Treasury but not yet made. The FCA intends to make its final rules shortly after the instrument is made and does not expect significant changes."
+        },
+        "url": "https://www.bankofengland.co.uk/news/2026/november/regulators-implement-growth-friendly-securitisation-reforms",
+        "imp": "high"
       }
     ],
     "wpimarisk": [
@@ -4976,6 +5162,27 @@
         "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Konsultation/2024/kon_09_24_Kryptomaerktemitteilungs-VO_KMMV.html",
         "imp": "medium",
         "refnum": "Konsultation 09/2024"
+      }
+    ],
+    "uklisting": [
+      {
+        "d": "24.11.2026",
+        "t": {
+          "de": "Konsultation",
+          "en": "Consultation"
+        },
+        "src": "fca.org.uk",
+        "ti": {
+          "de": "FCA Call for Input: Reform der Disclosure and Transparency Rules (DTRs)",
+          "en": "Call for input: Reforming the Disclosure and Transparency Rules sourcebook"
+        },
+        "sl": "call-for-input-reforming-the-disclosure-and-transparency-rules-sourcebook",
+        "s": {
+          "de": "Die FCA bittet in einem Call for Input um Stellungnahmen dazu, wie sich das Sourcebook Disclosure Guidance and Transparency Rules (DTRs) vereinfachen und modernisieren lässt. Betroffen sind u. a. die periodische Finanzberichterstattung (DTR 4), Stimmrechtsmitteilungen (DTR 5), Corporate Governance (DTR 7), der National Storage Mechanism und die Primary Information Providers (PIPs). Gefragt wird nach Praxistauglichkeit, Zusammenspiel mit anderen Regimen, Kosten und Verhältnismäßigkeit sowie nach den Folgen von KI, maschinenlesbaren Daten, Tokenisierung, Dematerialisierung und kontinuierlicherem Handel. Die Leitlinien zur UK MAR in DTR 1 bis 3 sind nicht Gegenstand der Überprüfung; behandelt werden jedoch Vorgaben in DTR 1 und DTR 1A zu Verwaltung, Kommunikation und Verbreitung im Notfall.\n\nAngesprochen sind Emittenten, auch ausländische, deren Aktien oder Schuldtitel an britischen regulierten Märkten notiert sind bzw. gehandelt werden, sowie Emittenten an Prescribed Markets, die DTR 5 einhalten müssen. Hinzu kommen Investoren im Anwendungsbereich von DTR 5, PIPs, Kanzleien, Investmentbanken und andere Berater und Intermediäre sowie Analysten, Datenanbieter und sonstige Nutzer von Unternehmensveröffentlichungen. Ziel der FCA ist ein Rahmen, der sich auf anlagerelevante oder aufsichtlich zweckdienliche Informationen konzentriert und vermeidbare Überschneidungen und Compliance-Kosten abbaut.\n\nStellungnahmen und Gesprächsanfragen sind bis zum 12.01.2027 möglich. Abhängig vom Feedback kann die FCA 2027 konkrete Regeländerungen zur Konsultation stellen; gezielte Änderungen mit früherem Nutzen könnten stufenweise vorgezogen werden. Die FCA prüft zudem das Zusammenspiel mit dem Regierungsprogramm Modernising Corporate Reporting.",
+          "en": "The FCA has issued a call for input on how to simplify and modernise the Disclosure Guidance and Transparency Rules sourcebook (DTRs). It covers areas including periodic financial reporting (DTR 4), voting rights notifications (DTR 5), corporate governance (DTR 7), the National Storage Mechanism and primary information providers (PIPs). The FCA asks about how the rules work in practice, their interaction with other regimes, costs and proportionality, and the effects of AI, machine-readable data, tokenisation, dematerialisation and more continuous trading. The UK MAR guidance in DTR 1 to 3 is outside the scope of the review, although administrative, communication and contingency dissemination provisions in DTR 1 and DTR 1A are considered.\n\nThe call is aimed at issuers, including overseas issuers, whose shares or debt are listed and/or traded on UK regulated markets, and at issuers on prescribed markets that must comply with DTR 5. It also addresses investors in scope of DTR 5, PIPs, law firms, investment banks and other advisers and intermediaries, as well as analysts, data providers and other users of company disclosures. The FCA's ambition is a framework focused on information that is material to investment decisions or serves a clear supervisory purpose, with less avoidable overlap and lower compliance costs.\n\nResponses and requests to engage can be submitted until 12 January 2027. Subject to feedback, the FCA may consult on specific rule changes in 2027, and targeted changes offering earlier benefits could be taken forward in stages. It is also considering how any changes should interact with the Government's Modernising Corporate Reporting programme."
+        },
+        "url": "https://www.fca.org.uk/publications/calls-input/call-input-reforming-disclosure-and-transparency-rules-sourcebook",
+        "imp": "low"
       }
     ],
     "dltpilot": [
@@ -5837,6 +6044,27 @@
         "imp": "low"
       }
     ],
+    "ukcrypto": [
+      {
+        "d": "20.11.2026",
+        "t": {
+          "de": "Verordnung",
+          "en": "Regulation"
+        },
+        "src": "legislation.gov.uk",
+        "ti": {
+          "de": "UK: Änderungen am Kryptoasset-Regime u. a. zu Stablecoins und Financial Promotions (SI 2026/1219)",
+          "en": "FSMA 2000 (Cryptoassets) (Miscellaneous Amendments) Regulations 2026 (SI 2026/1219)"
+        },
+        "sl": "the-financial-services-and-markets-act-2000-cryptoassets-miscellaneous-amendment",
+        "s": {
+          "de": "Das britische Statutory Instrument 2026/1219 ändert den Regulierungsrahmen für bestimmte Kryptoasset-Aktivitäten. In der Regulated Activities Order nimmt ein neuer Art. 43A bestimmte Arrangements vom regulierten „safeguarding and administering investments“ aus. Das betrifft Vermögenswerte, die zu dem in Art. 88G(2)(b) genannten Zweck im Zusammenhang mit einem UK qualifying stablecoin gehalten werden, sofern der Emittent die Part-4A-Erlaubnis zur Ausgabe dieses Stablecoins hat. Die Financial Promotion Order erhält neue bzw. erweiterte Ausnahmen, etwa für Mitteilungen nach den Marktmissbrauchsvorschriften für Kryptoassets und für bestimmte Mitteilungen zu qualifying cryptoassets, die nach den Regeln einer zugelassenen Handelsplattform oder von der FCA verlangt oder erlaubt sind. Auch die Regelungen für ausländische Kommunikatoren werden angepasst.\n\nRelevant ist dies vor allem für Stablecoin-Emittenten, Betreiber von Kryptohandelsplattformen und Anbieter, die Kryptoassets oder Stablecoin-Transaktionen bewerben. Bestimmte Mitteilungen zu Handel, Vermittlung und Beratung rund um die Übertragung oder den Tausch von UK qualifying stablecoins werden von der Financial Promotion Restriction ausgenommen. Dies gilt nicht für den Tausch in andere qualifying cryptoassets, die keine UK qualifying stablecoins sind, und diese Ausnahme erfasst keine Übertragungen mit Rückgaberecht. Eine gesonderte Ausnahme für bestimmte Sicherheiten- (title transfer) und Rückkaufkonstellationen greift nicht, wenn die übertragende bzw. rückkaufende Partei Verbraucher ist oder unter eine von der FCA bestimmte Kategorie fällt. Der vorliegende Textauszug bricht bei den Änderungen an Schedule 1 ab.\n\nDie Verordnung wurde am 18.11.2026 erlassen und tritt grundsätzlich am Tag danach in Kraft. Die Regulations 2 und 3, zu denen die Änderungen an den beiden genannten Orders gehören, treten am 25.10.2027 in Kraft. Das Instrument wurde wegen eines Fehlers in S.I. 2026/102 erstellt und wird allen bekannten Empfängern jenes Instruments kostenlos zur Verfügung gestellt.",
+          "en": "UK Statutory Instrument 2026/1219 amends the regulatory regime for certain cryptoasset activities. In the Regulated Activities Order, a new article 43A excludes certain arrangements from the regulated activity of safeguarding and administering investments. It covers assets held for the purpose set out in article 88G(2)(b) in relation to a UK qualifying stablecoin, where the issuer has Part 4A permission to issue that stablecoin. The Financial Promotion Order gains new or extended exemptions, for example for communications under the cryptoasset market abuse provisions and for certain communications on qualifying cryptoassets required or permitted by the FCA or by the rules of an authorised trading platform. The provisions on overseas communicators are also amended.\n\nThis is relevant in particular to stablecoin issuers, cryptoasset trading platform operators and firms promoting cryptoassets or stablecoin transactions. Certain communications on dealing, arranging and advising relating to the transfer or exchange of UK qualifying stablecoins are exempted from the financial promotion restriction. This does not apply to exchanges into qualifying cryptoassets other than UK qualifying stablecoins, and this exemption does not cover transfers subject to a right of return. A separate exemption for certain title transfer collateral and repurchase arrangements does not apply where the transferring or repurchasing party is a consumer or falls within a category specified by FCA rules. The available text excerpt breaks off within the amendments to Schedule 1.\n\nThe Regulations were made on 18 November 2026 and generally come into force the following day. Regulations 2 and 3, which include the amendments to the two Orders mentioned, come into force on 25 October 2027. The instrument was made in consequence of a defect in S.I. 2026/102 and is being issued free of charge to all known recipients of that instrument."
+        },
+        "url": "https://www.legislation.gov.uk/uksi/2026/1219/made",
+        "imp": "high"
+      }
+    ],
     "crr3": [
       {
         "d": "19.11.2026",
@@ -6582,6 +6810,67 @@
           "en": "BaFin has updated its guidance on the Payment Services Supervision Act (ZAG) (as of July 2024). The guidance explains the scope of the ZAG, particularly the definition of payment services, the exemption criteria, and the licensing and registration requirements for payment and e-money institutions.\n\nIt elaborates on the individual payment service categories under Section 1 (1) sentence 2 ZAG, which constitute the positive list of payment services and implement Art. 4 No. 3 PSD 2. It clarifies that the licensing or registration requirement also applies if payment services are provided merely as an ancillary activity. This guidance replaces the version from November 29, 2017.\n\nThe ZAG originally transferred giro, money remittance, and credit card business from the KWG into a new regulatory regime and later expanded the scope of payment services to include payment initiation and account information services. The guidance is relevant for all companies that offer or intend to offer payment services or e-money business in Germany, as it clarifies the supervisory requirements and the distinction from other financial services."
         },
         "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Merkblatt/mb_111222_zag.html",
+        "imp": "medium"
+      }
+    ],
+    "ukicobs": [
+      {
+        "d": "19.11.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "fca.org.uk",
+        "ti": {
+          "de": "FCA und Ombudsman: Versicherer sollen Schadenbearbeitung verbessern",
+          "en": "Insurance firms called on to improve claims handling"
+        },
+        "sl": "insurance-firms-called-on-to-improve-claims-handling",
+        "s": {
+          "de": "FCA und Financial Ombudsman Service haben einen Bericht dazu veröffentlicht, worauf Versicherer achten müssen, damit Schadenfälle zügig, klar und fair bearbeitet werden. Er zeigt Verbesserungsmöglichkeiten auf, erläutert die wichtigsten einzuhaltenden Regeln und baut auf den Erkenntnissen der FCA-Untersuchung von 2025 zur Hausrat-, Gebäude- und Reiseversicherung auf. Die Hilfestellung stützt sich auf Beschwerden beim Ombudsman und bewegt sich im Rahmen der bestehenden Regeln.\n\nVersicherer sollen Schadenfälle voranbringen, Kunden klar und rechtzeitig informieren und Verantwortung übernehmen, wenn bei in ihrem Auftrag tätigen Dritten Probleme auftreten. Zwar sind 79 % der Anspruchsteller mit der Schadenbearbeitung zufrieden, Verbesserungsbedarf besteht aber beim Verbraucherverständnis und bei der Servicequalität. Die FCA verweist zudem auf 6 eröffnete Consumer-Duty-Untersuchungen im Versicherungsbereich, davon 3 zu möglicher mangelhafter Schadenbearbeitung und Fair-Value-Defiziten in der Hausrat-, Gebäude- und Reiseversicherung.\n\nDer Bericht erscheint im Vorfeld vorgeschlagener Gesetzesänderungen, nach denen FCA und Ombudsman regelmäßig gemeinsame thematische Berichte zu Lehren aus der Beschwerdebearbeitung erstellen müssten. Bis Ende dieses Jahres will die FCA über den Fortschritt bei ihren Zusagen aus der Antwort von Dezember 2025 auf die Super-Complaint von Which? informieren.",
+          "en": "The FCA and the Financial Ombudsman Service have published a report on what insurers need to focus on so that claims are handled promptly, clearly and fairly. It highlights areas for improvement, explains the key rules firms must meet and builds on the findings of the FCA's 2025 review of home and travel insurance. The guidance draws on Ombudsman complaints and is aimed at strengthening claims handling in line with existing rules.\n\nInsurers are called on to keep claims moving, give customers clear and timely updates, and take responsibility when problems arise with third parties working on their behalf. While 79% of claimants are satisfied with claims handling, improvements are needed in consumer understanding and service quality. The FCA also notes that it has opened 6 insurance Consumer Duty investigations, including 3 involving potential poor claims handling and fair value failures in home and travel insurance.\n\nThe report comes ahead of proposed legislative changes that would require the FCA and the Ombudsman to produce regular joint thematic reports on lessons from complaints handling. By the end of this year, the FCA will publish an update on progress against the commitments in its December 2025 response to the Which? super-complaint."
+        },
+        "url": "https://www.fca.org.uk/news/news-stories/insurance-firms-called-improve-claims-handling",
+        "imp": "medium"
+      }
+    ],
+    "ukfsma": [
+      {
+        "d": "19.11.2026",
+        "t": {
+          "de": "Verordnung",
+          "en": "Regulation"
+        },
+        "src": "legislation.gov.uk",
+        "ti": {
+          "de": "UK: Weitere Rechtsvorschriften für FMI Sandbox anpassbar (SI 2026/1215)",
+          "en": "The Financial Services and Markets Act 2023 (Addition of Relevant Enactments) Regulations 2026"
+        },
+        "sl": "the-financial-services-and-markets-act-2023-addition-of-relevant-enactments-regu",
+        "s": {
+          "de": "Das britische Statutory Instrument 2026 No. 1215 erweitert die Liste der „relevant enactments“ in Section 17(3) des Financial Services and Markets Act 2023. Neu aufgenommen werden unter anderem der Insolvency Act 1986, die Insolvency (Northern Ireland) Order 1989, der Companies Act 1989, der Financial Services (Banking Reform) Act 2013 und die Payment Services Regulations 2017. Hinzu kommen der National Debt Act 1870, der Finance Act 1916, der Rehabilitation of Offenders Act 1974, die Rehabilitation of Offenders (Northern Ireland) Order 1978 und die Regulations for the Payment of Dividends von 1957.\n\nRelevant ist dies für FMI-Sandboxes, in denen neue Technologien oder Praktiken bei Finanzmarktinfrastruktur-Tätigkeiten erprobt werden. Bestehende und künftige Sandboxes können nun auch die Wirkung oder Anwendung der ergänzten Vorschriften modifizieren. Eine vollständige Folgenabschätzung wurde nicht erstellt, da keine oder keine wesentlichen Auswirkungen auf den privaten, gemeinnützigen oder öffentlichen Sektor erwartet werden.\n\nDie Regulations wurden am 18.11.2026 erlassen und treten laut Text am Tag danach, dem 19.11.2026, in Kraft. Sie erstrecken sich auf England und Wales, Schottland und Nordirland.",
+          "en": "UK Statutory Instrument 2026 No. 1215 expands the list of “relevant enactments” in section 17(3) of the Financial Services and Markets Act 2023. Additions include the Insolvency Act 1986, the Insolvency (Northern Ireland) Order 1989, the Companies Act 1989, the Financial Services (Banking Reform) Act 2013 and the Payment Services Regulations 2017. Also added are the National Debt Act 1870, the Finance Act 1916, the Rehabilitation of Offenders Act 1974, the Rehabilitation of Offenders (Northern Ireland) Order 1978 and the 1957 Regulations for the Payment of Dividends.\n\nThe change is relevant to FMI sandboxes, which test new technologies or practices in financial market infrastructure activities. Existing and future sandboxes can now also modify the effect or application of the added legislation. No full impact assessment was produced, as no or no significant impact on the private, voluntary or public sector is foreseen.\n\nThe Regulations were made on 18 November 2026 and, according to the text, come into force the following day, 19 November 2026. They extend to England and Wales, Scotland and Northern Ireland."
+        },
+        "url": "https://www.legislation.gov.uk/uksi/2026/1215/made",
+        "imp": "low"
+      },
+      {
+        "d": "03.11.2026",
+        "t": {
+          "de": "Verordnung",
+          "en": "Regulation"
+        },
+        "src": "legislation.gov.uk",
+        "ti": {
+          "de": "UK-Gibraltar: Übergangsregeln für Finanzdienstleistungen um 12 Monate verlängert",
+          "en": "The Financial Services (Gibraltar) (Amendment) (EU Exit) Regulations 2026"
+        },
+        "sl": "the-financial-services-gibraltar-amendment-eu-exit-regulations-2026",
+        "s": {
+          "de": "Die Financial Services (Gibraltar) (Amendment) (EU Exit) Regulations 2026 (S.I. 2026 No. 1154) verlängern die Übergangsregelungen in Parts 2 und 3 der gleichnamigen Regulations von 2019 (S.I. 2019/589) um 12 Monate. Dazu wird in Regulation 12(1), die das Auslaufen dieser Teile regelt, die Jahresangabe „2026“ durch „2027“ ersetzt.\n\nDie Übergangsregelungen ermöglichen bestimmten Kategorien von Firmen mit Sitz in Gibraltar, Finanzdienstleistungen im Vereinigten Königreich zu erbringen. Zudem erleichtern sie vergleichbaren britischen Firmen den Zugang zum Finanzdienstleistungsmarkt Gibraltars. Das HM Treasury sieht keine oder keine wesentlichen Auswirkungen auf den privaten, gemeinnützigen oder öffentlichen Sektor und hat daher keine vollständige Folgenabschätzung, sondern eine De-minimis-Folgenabschätzung erstellt.\n\nDie Regulations wurden am 02.11.2026 erlassen und am 03.11.2026 dem Parlament vorgelegt. Sie treten am 16.12.2026 in Kraft und erstrecken sich auf England und Wales, Schottland und Nordirland.",
+          "en": "The Financial Services (Gibraltar) (Amendment) (EU Exit) Regulations 2026 (S.I. 2026 No. 1154) extend by 12 months the transitional arrangements under Parts 2 and 3 of the 2019 Regulations of the same name (S.I. 2019/589). To do so, they replace \"2026\" with \"2027\" in regulation 12(1), which governs the expiry of those Parts.\n\nThe transitional arrangements enable specified categories of Gibraltar-based firms to provide financial services in the United Kingdom. They also facilitate access by similar types of UK-based firms to Gibraltar's financial services market. HM Treasury foresees no, or no significant, impact on the private, voluntary or public sector, so it has produced a de minimis impact assessment rather than a full one.\n\nThe Regulations were made on 2 November 2026 and laid before Parliament on 3 November 2026. They come into force on 16 December 2026 and extend to England and Wales, Scotland and Northern Ireland."
+        },
+        "url": "https://www.legislation.gov.uk/uksi/2026/1154/made",
         "imp": "medium"
       }
     ],
@@ -7656,6 +7945,103 @@
         "imp": "low"
       }
     ],
+    "ukccp": [
+      {
+        "d": "16.11.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "bankofengland.co.uk",
+        "ti": {
+          "de": "BoE: Finales Policy Statement zur Mobilisation neuer CCPs",
+          "en": "BoE policy statement: requirements and permissions powers for mobilisation of new CCPs"
+        },
+        "sl": "the-bank-of-england-s-approach-to-using-its-requirements-and-permissions-powers",
+        "s": {
+          "de": "Die Bank of England hat ein Policy Statement mit ihrem finalen Statement of Policy (SoP) zur Mobilisation neuer CCPs veröffentlicht, einer optionalen Phase nach der Anerkennung und vor dem regulären Betrieb. Über ein freiwilliges Requirement (VREQ) werden der CCP für den gesamten vereinbarten Zeitraum im Einzelfall kalibrierte De-minimis-Grenzen auferlegt. Wo angemessen, kann die Bank auf Antrag bestimmte Regeln vorübergehend modifizieren oder von ihnen befreien. Das SoP nennt auch die Antragsinhalte, das Verfahren und die Bewertungsfaktoren.\n\nRelevant ist dies für alle künftigen britischen CCPs, die eine Anerkennung durch die Bank anstreben. Etablierten britischen CCPs steht die Mobilisation nicht offen, sie können aber Rule Permissions, Waiver oder Modifikationen sowie Requirements nach dem FSMA beantragen. Gegenüber dem Entwurf gibt es kleinere Klarstellungen, u. a. ein neues Kapitel zur Änderung eines VREQ mit möglichen Folgen von Verstößen gegen die De-minimis-Grenzen. Permissions sollen laut Erwartung der Bank nur bei erfolgreichem VREQ-Antrag erteilt werden. Verlängerungen können außergewöhnliche Umstände flexibler berücksichtigen, die Mitteilungsfrist beträgt nun „idealerweise“ drei Monate. Die Bank wird den Mobilisation-Status veröffentlichen; die CCPs müssen De-minimis-Vorgaben und etwaige Permissions gegenüber aktuellen und potenziellen Clearingmitgliedern und, soweit machbar, Kunden offenlegen.\n\nDer Mobilisation-Antrag soll zusammen mit dem Anerkennungsantrag eingereicht werden. Er besteht aus einem vorläufigen VREQ-Antrag und, falls Permissions angestrebt werden, einem vorläufigen Permissions-Antrag. Beide werden parallel zur Anerkennung vorläufig geprüft, damit sie zum Zeitpunkt der Anerkennung rechtswirksam gestellt und sofort bewertet werden können.",
+          "en": "The Bank of England has published a policy statement containing its final Statement of Policy (SoP) on the mobilisation of new CCPs, a discretionary stage after recognition and before business-as-usual operations. Through a voluntary requirement (VREQ), a CCP will be subject to de minimis limits, calibrated case by case, throughout the agreed mobilisation period. Where appropriate and sought, the Bank may temporarily modify or waive certain rules. The SoP also sets out application contents, the process and the assessment factors.\n\nThe policy is relevant to all prospective UK CCPs seeking recognition by the Bank. Mobilisation is not available to established UK CCPs, but they can apply for rule permissions, waivers or modifications, and requirements under FSMA. Minor clarifications to the draft include a new chapter on varying a VREQ, covering potential consequences of breaching de minimis limits. The Bank expects that permissions would only be given where the VREQ application is successful. The wording on extensions now allows more flexibility for exceptional circumstances, and the notification period is now “ideally” three months. The Bank will publish a CCP's mobilisation status, and CCPs must share their de minimis requirements and any permissions with current and prospective clearing members and, where feasible, clients.\n\nMobilisation applications should be submitted alongside recognition applications. They consist of a provisional VREQ application and, where permissions are sought, a provisional permissions application. Both will be provisionally assessed alongside recognition so that they can be legally made and immediately assessed at the point of recognition."
+        },
+        "url": "https://www.bankofengland.co.uk/paper/2026/ps/the-boes-approach-to-using-its-requirements-and-permissions-to-facilitate-mobilisation-of-new-ccps",
+        "imp": "low"
+      },
+      {
+        "d": "16.11.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "bankofengland.co.uk",
+        "ti": {
+          "de": "CCPs: Position im Default Waterfall und Kalibrierung von Pro-rata-Second-Skin-in-the-Game",
+          "en": "Default waterfall positioning and pro-rata second skin-in-the-game for CCPs"
+        },
+        "sl": "the-impact-of-default-waterfall-positioning-on-pro-rata-second-skin-in-the-game",
+        "s": {
+          "de": "Die Bank of England hat eine technische Notiz zur Kalibrierung anteiliger (pro-rata) Anforderungen an das Second Skin-in-the-Game (SSITG) zentraler Gegenparteien (CCPs) veröffentlicht. In einem vereinfachten Expected-Loss-Modell vergleicht sie zwei stilisierte Ausgestaltungen des Default Waterfall: Entweder greift das SSITG erst nach dem vorfinanzierten Ausfallfonds, oder es wird anteilig gleichzeitig mit diesem verbraucht. Unter den getroffenen Annahmen führt die Pro-rata-Variante bei gleichem Nominalbetrag zu einem höheren erwarteten Verlust der CCP, weil das SSITG früher belastet wird.\n\nFür die Praxis ist die Analyse vor allem beim Thema CCP-Eigenmittel im Default Waterfall relevant. In der Sensitivitätsanalyse entsprechen rund 17 % bis 49 % des Betrags der Single-Tranche-Variante einem gleichwertigen Pro-rata-SSITG. Im zentralen Fall (Wahrscheinlichkeit von 99,5 % dafür, dass das SSITG nicht genutzt wird) sind es etwa 32 % bzw. ein Drittel. Laut Notiz sind dies illustrative Schätzwerte auf Basis vereinfachender Annahmen, die das aufsichtliche Ermessen stützen können; sie sind keine mechanische Kalibrierungsregel und kein Ersatz für Szenariomodellierung mit tatsächlichen Daten. Als verwandtes Dokument ist das near-final Policy Statement „Ensuring the resilience of CCPs“ verlinkt.",
+          "en": "The Bank of England has published a technical note on calibrating pro-rata second skin-in-the-game (SSITG) requirements for central counterparties (CCPs). Using a simplified expected-loss framework, it compares two stylised default waterfall designs: SSITG is either positioned after the prefunded default fund or consumed pro rata alongside it. Under the assumptions used, the pro-rata design produces a higher expected loss for the CCP for the same nominal amount because SSITG is exposed earlier.\n\nIn practical terms, the analysis mainly concerns CCPs' own resources in the default waterfall. In the sensitivity analysis, pro-rata SSITG equivalent to the single-tranche design ranges from about 17% to 49% of the single-tranche amount. In the central case (a 99.5% probability that SSITG is not used), the figure is about 32%, or one third. According to the note, these are illustrative estimates based on simplifying assumptions that may support policy judgement; they are not a mechanistic calibration rule or a substitute for scenario-based modelling using actual data. The near-final policy statement “Ensuring the resilience of CCPs” is listed as a related link."
+        },
+        "url": "https://www.bankofengland.co.uk/paper/2026/the-impact-of-default-waterfall-positioning-on-pro-rata-second-ssitg-requirements-for-ccp",
+        "imp": "low"
+      },
+      {
+        "d": "16.11.2026",
+        "t": {
+          "de": "Mitteilung",
+          "en": "Statement"
+        },
+        "src": "bankofengland.co.uk",
+        "ti": {
+          "de": "BoE: Supervisory Statement zu CCP-Margins (near-final)",
+          "en": "Near-final Supervisory statement on CCP margin"
+        },
+        "sl": "near-final-supervisory-statement-on-ccp-margin",
+        "s": {
+          "de": "Die Bank of England hat ein Supervisory Statement (SS) zu CCP-Margins in nahezu finaler Fassung (near-final) veröffentlicht. Es erläutert vor allem die aufsichtlichen Erwartungen an den Umgang mit der Prozyklizität von Initial Margins, auch bei Entwicklung und Überprüfung der Margin-Modelle, sowie an das Portfolio Margining. Hinzu kommen Leitlinien zu vorausschauenden Margin-Simulationstools und zur Pflicht, Margins laufend zu überwachen. Hintergrund ist, dass große, unerwartete Anstiege der Initial Margin Liquiditätsengpässe bei Teilnehmern verstärken und so zu Risiken für die Finanzstabilität beitragen können.\n\nDas SS ist relevant für alle von der Bank beaufsichtigten CCPs sowie für UK-Einheiten, die bei ihr die Anerkennung als Recognised Central Counterparty beantragen wollen. Es ergänzt die CCP-Regeln im Bank of England FMI Rulebook und ist zusammen mit diesen zu lesen. CCPs sollen die Auswirkungen von Modelldesign und Modelländerungen auf die Prozyklizität vollständig berücksichtigen und beim Portfolio Margining vorsichtig vorgehen. Prozyklizität soll dabei nicht isoliert, sondern im Zusammenhang mit Margin Coverage und Margin Cost bewertet werden.",
+          "en": "The Bank of England has published a near-final Supervisory Statement (SS) on CCP margin. It mainly explains supervisory expectations on managing initial margin procyclicality, including in the design and review of margin models, and on portfolio margining. It also gives guidance on forward-looking margin simulation tools and the requirement to monitor margin continuously. The background is that large, unexpected increases in initial margin can amplify participants' liquidity strains and thereby contribute to financial stability risks.\n\nThe SS is relevant to all CCPs supervised by the Bank and to UK entities planning to apply to it for recognition as a recognised central counterparty. It complements the CCP rules in the Bank of England FMI Rulebook and should be read together with them. CCPs are expected to consider in full how model design and model revisions affect procyclicality, and to take a prudent approach to portfolio margining. Procyclicality should not be assessed in isolation but in the context of margin coverage and margin cost."
+        },
+        "url": "https://www.bankofengland.co.uk/paper/2026/ss/near-final-supervisory-statement-on-ccp-margin",
+        "imp": "medium"
+      },
+      {
+        "d": "16.11.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "bankofengland.co.uk",
+        "ti": {
+          "de": "BoE: Near-final SoP zu CCP-Genehmigungen (Offenlegung, Auslagerung, Interoperabilität)",
+          "en": "BoE near-final SoP: CCP permissions for disclosure, outsourcing and interoperability"
+        },
+        "sl": "near-final-statement-of-policy-the-bank-of-england-s-approach-to-permissions-in",
+        "s": {
+          "de": "Die Bank of England hat near-final Statements of Policy (SoPs) dazu veröffentlicht, wie sie über drei Arten von Genehmigungen nach den CCP rules (FMI Rulebook) entscheidet. Diese betreffen die abgeänderte Offenlegung oder Nichtoffenlegung vorgeschriebener Informationen, die Auslagerung wesentlicher Tätigkeiten im Zusammenhang mit dem Risikomanagement sowie neue Interoperabilitätsvereinbarungen und wesentliche Änderungen bestehender. Wo relevant, regeln die SoPs auch die Änderung und den Widerruf von Genehmigungen, wofür die Bank ihre Befugnisse nach s138BA FSMA nutzt.\n\nRelevant sind die SoPs für alle anerkannten britischen CCPs und systemrelevante ausländische CCPs. Für Offenlegungsgenehmigungen ist ein schriftlicher Antrag mit Formular und Nachweisen nötig, etwa dazu, warum eine Offenlegung Geschäftsgeheimnisse oder die Sicherheit und Solidität der CCP gefährden würde. Soll gar nicht offengelegt werden, ist zu begründen, warum eine abgeänderte Offenlegung nicht ausreicht. Die Bank kann Genehmigungen an Bedingungen knüpfen, etwa an einen Zeitplan für die spätere vollständige Offenlegung.\n\nDie SoPs stehen unter dem Vorbehalt, dass HM Treasury die finalen Rechtsvorschriften zur Aufhebung der Titel III–V der UK EMIR und zur Neufassung des CCP-Rahmens erlässt. Über Anträge auf Offenlegungsgenehmigungen will die Bank in der Regel innerhalb von 30 Geschäftstagen entscheiden, außer bei außergewöhnlichen Umständen. CCPs, die einen Genehmigungsantrag erwägen, sollen möglichst frühzeitig über ihren üblichen Aufsichtskontakt auf die Bank zugehen.",
+          "en": "The Bank of England has published near-final Statements of Policy (SoPs) on its approach to three types of permission under the CCP rules (FMI Rulebook). They cover modified disclosure or non-disclosure of mandated information, outsourcing of major activities linked to risk management, and new interoperability arrangements or material changes to existing ones. Where relevant, the SoPs also address variation and revocation of permissions, for which the Bank uses its powers under s138BA FSMA.\n\nThe SoPs are relevant to all recognised UK CCPs and systemic overseas CCPs. A disclosure permission requires a written application with a form and supporting evidence, including why disclosure would put business secrets or the CCP's safety and soundness at risk. If non-disclosure is proposed, the CCP must explain why modified disclosure cannot address those risks. The Bank may attach conditions, such as a timeline for future full disclosure.\n\nThe SoPs are subject to HM Treasury making the final legislation revoking Titles III–V of UK EMIR and restating the new CCP framework. For disclosure permissions, the Bank generally expects to decide within 30 business days, unless there are exceptional circumstances. It encourages CCPs considering a permission application to engage early through their usual supervisory contact."
+        },
+        "url": "https://www.bankofengland.co.uk/paper/2026/sop/near-final-sop-boes-approach-to-permissions-in-relation-to-ccp-rules",
+        "imp": "low"
+      },
+      {
+        "d": "16.11.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "bankofengland.co.uk",
+        "ti": {
+          "de": "Bank of England: Einstufung (Tiering) von Nicht-UK-CCPs (near-final Statement of Policy)",
+          "en": "Near-final Statement of Policy: BoE approach to tiering non-UK CCPs"
+        },
+        "sl": "near-final-statement-of-policy-the-bank-of-england-s-approach-to-tiering-non-uk",
+        "s": {
+          "de": "Die Bank of England (BoE) hat ein nahezu finales Statement of Policy zum „Tiering“ von CCPs mit Sitz außerhalb des Vereinigten Königreichs veröffentlicht. Es konkretisiert die gesetzlichen Kriterien, nach denen die BoE bestimmt, ob eine solche CCP für die Finanzstabilität des Vereinigten Königreichs systemrelevant ist oder dies voraussichtlich wird. Vorgesehen ist ein zweistufiges Verfahren. In der ersten Stufe (Triage) wird bei Anerkennungsanträgen u. a. geprüft, ob die CCP in den letzten fünf Kalenderjahren vor Antragstellung zu irgendeinem Zeitpunkt mindestens 10 Mrd. GBP Initial Margin britischer Clearingmitglieder über alle Dienste hinweg gehalten hat. Als weiterer Indikator werden Default-Fund-Beiträge mit einer Schwelle von mindestens 1 Mrd. GBP herangezogen.\n\nDas Dokument ist relevant für Nicht-UK-CCPs, die die Anerkennung durch die BoE für Clearingdienste im Vereinigten Königreich anstreben, sowie für die zuständigen Heimatbehörden. Die BoE muss die Einstufung unter bestimmten Umständen auch bei bereits anerkannten CCPs prüfen. Als „systemic“ eingestufte, anerkannte CCPs unterliegen der direkten britischen Aufsicht und den einschlägigen CCP-Regeln der BoE. Bei „non-systemic“ CCPs liegt die Aufsicht primär bei der Heimatbehörde, auf deren Aufsicht und Regulierung sich die BoE stützt.\n\nDas Statement steht unter dem Vorbehalt, dass HM Treasury die Rechtsvorschriften zur Aufhebung der Titel III bis V der UK EMIR und zur Neufassung des CCP-Rahmens erlässt. Es kann sich daher noch ändern, auch bei den Verweisen auf die Gesetzesentwürfe. Die BoE beabsichtigt, es nach Erlass der betreffenden Rechtsvorschriften zu finalisieren.",
+          "en": "The Bank of England (BoE) has published a near-final Statement of Policy on the tiering of non-UK CCPs. It further specifies the statutory criteria under which the BoE determines whether such a CCP is, or is likely to become, systemically important to UK financial stability. The approach consists of a two-stage process. In stage 1 (triage) of recognition applications, indicators include whether the CCP has held at least GBP 10 billion of UK clearing member initial margin across all services at any point in the last five calendar years before the application. Default fund contributions are a further indicator, with a threshold of at least GBP 1 billion.\n\nThe document is relevant to non-UK CCPs seeking BoE recognition to provide clearing services in the UK and to relevant home authorities. In certain circumstances, the BoE must also consider the determination for already recognised CCPs. Recognised CCPs designated as systemic are subject to direct UK supervision and the relevant BoE CCP rules. Non-systemic CCPs are primarily supervised by their home authority, to whose supervision and regulation the BoE will defer.\n\nThe statement is subject to HM Treasury making the legislation that revokes Titles III-V of UK EMIR and restates the CCP framework. It may therefore still change, including its references to draft legislation. The BoE intends to finalise it once the relevant legislation has been made."
+        },
+        "url": "https://www.bankofengland.co.uk/paper/2026/sop/near-final-statement-of-policy-the-boes-approach-to-tiering-non-uk-ccps",
+        "imp": "low"
+      }
+    ],
     "chgwg": [
       {
         "d": "12.11.2026",
@@ -7885,6 +8271,46 @@
         "imp": "medium"
       }
     ],
+    "ukopres": [
+      {
+        "d": "11.11.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "fca.org.uk",
+        "ti": {
+          "de": "FCA-Review: Cyber- und operationale Resilienz von Handelsplätzen",
+          "en": "Operational resilience of trading venues"
+        },
+        "sl": "operational-resilience-of-trading-venues",
+        "s": {
+          "de": "Die FCA hat die Cyber- und operationale Resilienz einer Stichprobe von Handelsplätzen untersucht und stellt gute Praktiken und Schwächen dar. Die Handelsinfrastruktur sei im Allgemeinen widerstandsfähig, Handelsplätze müssten aber alle Abhängigkeiten verstehen und die Resilienz entlang der gesamten Lieferkette testen. Verbesserungsbedarf besteht vor allem bei Verantwortlichkeiten und unabhängiger Prüfungssicherheit, beim End-to-End-Verständnis von Services, bei gruppeninternen und Drittdienstleistungen, bei Tests der Reaktion und Wiederherstellung sowie bei Eskalation, Lessons Learned und Mängelbehebung.\n\nRelevant ist die Untersuchung für britische Handelsplätze (MTFs, OTFs, Recognised Investment Exchanges), in Teilen auch für Unternehmen, die auf deren Daten-, Konnektivitäts-, Ausführungs- oder Meldedienste angewiesen sind. Neue Anforderungen führt die FCA nicht ein; Handelsplätze sollen die Ergebnisse aber im Kontext ihres Geschäftsmodells und der Marktentwicklungen prüfen. Auch bei Nutzung von Gruppenfunktionen bleibt die regulierte britische Einheit für die Resilienz ihrer UK-Aktivitäten verantwortlich. Kritisiert werden zudem teils begrenzt belegte Board-Aufsicht, lückenhaftes Service Mapping und oft nur grobe Exit-Strategien für Drittdienstleister.\n\nHandelsplätze sollen sich außerdem auf die Regeln der FCA zur Meldung operationaler Vorfälle vorbereiten, die am 18.03.2027 in Kraft treten, und nötige Anpassungen von Prozessen und Systemen prüfen.",
+          "en": "The FCA assessed the cyber and operational resilience of a sample of trading venues, setting out good practices and weaknesses. It finds trading infrastructure generally resilient, but venues need to understand all their dependencies and test resilience right across their supply chain. The most common areas for improvement are accountability and independent assurance, end-to-end understanding of services, intra-group and third-party services, response and recovery testing, and incident escalation, lessons learned and remediation.\n\nThe review is relevant to UK trading venues (MTFs, OTFs, recognised investment exchanges), and parts of it may be relevant to firms relying on venue data, connectivity, execution or reporting services. The FCA is not introducing new requirements, but venues should consider the findings in light of their business models and market changes. The UK regulated entity remains responsible for the resilience of its UK activities even when it uses group teams. The FCA also points to limited evidence of board oversight at some venues, gaps in service mapping and often only high-level exit strategies for third-party providers.\n\nVenues should also prepare for the FCA's operational incident reporting rules, which come into force on 18 March 2027, and consider any necessary changes to processes and systems."
+        },
+        "url": "https://www.fca.org.uk/publications/multi-firm-reviews/operational-resilience-trading-venues",
+        "imp": "medium"
+      },
+      {
+        "d": "11.11.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "fca.org.uk",
+        "ti": {
+          "de": "FCA: Operational Resilience in der Praxis nachweisen – Erkenntnisse aus Self-Assessments",
+          "en": "Operational resilience: demonstrating resilience in practice"
+        },
+        "sl": "operational-resilience-demonstrating-resilience-in-practice",
+        "s": {
+          "de": "Die FCA veröffentlicht Beobachtungen aus ihrer Prüfung der Self-Assessments zur Operational Resilience für 2025 bis 2026. Unternehmen könnten demnach besser belegen, was sie bei schweren, aber plausiblen Störungen schon jetzt leisten können, statt sich auf geplante Remediation, Transformationsprogramme oder künftige Investitionen zu stützen. Den wichtigsten Entwicklungsbedarf sieht die FCA bei der Qualität der Nachweise, wobei stärkere Self-Assessments etwa die Reaktion auf schwere Cyberstörungen, das Management wesentlicher Drittparteienabhängigkeiten sowie verbleibende Risiken und Fähigkeitslücken besser belegen. Die Beobachtungen sind ausdrücklich keine neuen Anforderungen und ergänzen die im März 2026 veröffentlichten Erkenntnisse, ohne sie zu ersetzen.\n\nBesonders relevant ist die Veröffentlichung für Unternehmen im Anwendungsbereich der Regeln in SYSC 15A, die deren Einhaltung mindestens jährlich sowie bei wesentlichen Änderungen des Geschäfts oder Marktes überprüfen müssen. Die FCA empfiehlt, die Erkenntnisse zur Stärkung des nächsten Self-Assessments zu nutzen. Der vorliegende Auszug nennt Beispiele guter und schwacher Praxis zu Important Business Services und Impact Tolerances, etwa ergänzend zu zeitbasierten auch nicht zeitbasierte Messgrößen. Beim Mapping kritisiert die FCA unter anderem ungeprüfte Annahmen zur Resilienz von Dritt-, Gruppen- oder gemeinsam genutzten Diensten und einen zu starken Fokus auf Technologie.",
+          "en": "The FCA has published observations from its review of firms' 2025 to 2026 operational resilience self-assessments. Its findings suggest firms could do more to demonstrate what they can deliver now during severe but plausible disruption, rather than relying on planned remediation, transformation programmes or future investment. The main area for development is the quality of evidence, with stronger self-assessments better evidencing, for example, the response to severe cyber disruption, the management of material third party dependencies, and residual risks and capability gaps. The FCA states that the observations are not new requirements; they build on, but do not replace, the insights published in March 2026.\n\nThe publication is most relevant to firms in scope of the rules in SYSC 15A, which must review their compliance at least annually and upon material changes to their business or market. The FCA suggests using the insights to strengthen the next self-assessment. The available excerpt gives examples of good and poor practice on important business services and impact tolerances, such as using non-time-based measures alongside time-based ones. On mapping, the FCA criticises, among other things, untested assumptions about the resilience of third party, group or shared services and an excessive focus on technology."
+        },
+        "url": "https://www.fca.org.uk/publications/good-and-poor-practice/operational-resilience-demonstrating-resilience-practice",
+        "imp": "medium"
+      }
+    ],
     "ebaownfunds": [
       {
         "d": "06.11.2026",
@@ -7954,6 +8380,27 @@
             "d": "05.11.2026"
           }
         ]
+      }
+    ],
+    "ukgdpr": [
+      {
+        "d": "05.11.2026",
+        "t": {
+          "de": "Verordnung",
+          "en": "Regulation"
+        },
+        "src": "legislation.gov.uk",
+        "ti": {
+          "de": "Data (Use and Access) Act 2025: Neuregeln zu Geburten- und Sterberegistern (S.I. 2026/1167)",
+          "en": "Data (Use and Access) Act 2025 (Commencement No. 10) Regulations 2026 (S.I. 2026/1167)"
+        },
+        "sl": "the-data-use-and-access-act-2025-commencement-no-10-regulations-2026",
+        "s": {
+          "de": "Die Commencement Regulations (S.I. 2026/1167) setzen die Sections 61 bis 65 des Data (Use and Access) Act 2025 in Kraft, soweit sie noch nicht gelten. Sie betreffen die Geburten- und Sterberegister, darunter die Form der Registerführung, die Anforderungen an die Unterzeichnung, den Umgang mit bestehenden Registern und Aufzeichnungen sowie Folgeänderungen. Unter anderem wird Section 25 des Births and Deaths Registration Act 1953 neu gefasst und dessen Sections 26 bis 28 werden gestrichen. Bestimmte vorhandene elektronische Kopien aus der Zeit ab dem 01.07.2009 sind als Register zu behandeln.\n\nSection 62 regelt Pflichten der local authorities zur Bereitstellung und Wartung von Ausstattung und Einrichtungen, die der Registrar General für die Registerämter für erforderlich hält. Section 64 enthält zudem Regelungen zu Registern beim Registrar General und bei den superintendent registrars. Pflichten für Finanzunternehmen nennt der Text nicht.\n\nDie genannten Bestimmungen treten am 09.11.2026 in Kraft. Für Section 61(3) ist als Zeitpunkt 00:01 Uhr an diesem Tag festgelegt, um eine Ermächtigungsgrundlage in Section 26 des Gesetzes von 1953 für die abgestimmte Änderung nachgeordneter Vorschriften zu wahren.",
+          "en": "These Commencement Regulations (S.I. 2026/1167) bring into force sections 61 to 65 of the Data (Use and Access) Act 2025, so far as not already in force. The provisions concern registers of births and deaths, including the form in which they are kept, signing requirements, the treatment of existing registers and records, and consequential amendments. Among other things, section 25 of the Births and Deaths Registration Act 1953 is replaced and sections 26 to 28 are omitted. Certain existing electronic copies dating from 1 July 2009 onwards are to be treated as the register.\n\nSection 62 sets out local authorities' obligations to provide and maintain equipment and facilities that the Registrar General considers necessary for the registration offices. Section 64 also covers registers held by the Registrar General and superintendent registrars. The text does not mention any obligations for financial firms.\n\nThe specified provisions come into force on 9 November 2026. Section 61(3) is timed for 12.01 am that day to preserve an enabling power in section 26 of the 1953 Act for the coordinated amendment of secondary legislation."
+        },
+        "url": "https://www.legislation.gov.uk/uksi/2026/1167/made",
+        "imp": "low"
       }
     ],
     "emir": [

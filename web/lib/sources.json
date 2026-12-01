@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T23:06:32Z",
+  "generated_at": "2026-12-01T00:12:52Z",
   "sources": [
     {
       "id": "eurlex",
@@ -392,6 +392,86 @@
       "jurisdiction": "AT",
       "access": "HTML",
       "url": "https://www.bmf.gv.at/"
+    },
+    {
+      "id": "uk_fca",
+      "name": "FCA (News und Publikationen)",
+      "authority": "FCA",
+      "jurisdiction": "UK",
+      "access": "RSS",
+      "url": "https://www.fca.org.uk/news"
+    },
+    {
+      "id": "uk_boe",
+      "name": "Bank of England und PRA (Publikationen, News)",
+      "authority": "Bank of England",
+      "jurisdiction": "UK",
+      "access": "RSS",
+      "url": "https://www.bankofengland.co.uk/news"
+    },
+    {
+      "id": "uk_legislation",
+      "name": "legislation.gov.uk (neue Acts und Statutory Instruments)",
+      "authority": "legislation.gov.uk",
+      "jurisdiction": "UK",
+      "access": "XML",
+      "url": "https://www.legislation.gov.uk/new"
+    },
+    {
+      "id": "uk_hmt",
+      "name": "GOV.UK: HM Treasury",
+      "authority": "HM Treasury",
+      "jurisdiction": "UK",
+      "access": "XML",
+      "url": "https://www.gov.uk/government/organisations/hm-treasury"
+    },
+    {
+      "id": "uk_ofsi",
+      "name": "GOV.UK: Office of Financial Sanctions Implementation",
+      "authority": "OFSI",
+      "jurisdiction": "UK",
+      "access": "XML",
+      "url": "https://www.gov.uk/government/organisations/office-of-financial-sanctions-implementation"
+    },
+    {
+      "id": "uk_psr",
+      "name": "Payment Systems Regulator",
+      "authority": "PSR",
+      "jurisdiction": "UK",
+      "access": "HTML",
+      "url": "https://www.psr.org.uk/"
+    },
+    {
+      "id": "uk_tpr",
+      "name": "The Pensions Regulator (Pressemitteilungen)",
+      "authority": "The Pensions Regulator",
+      "jurisdiction": "UK",
+      "access": "HTML",
+      "url": "https://www.thepensionsregulator.gov.uk/en/media-hub/press-releases"
+    },
+    {
+      "id": "uk_frc",
+      "name": "Financial Reporting Council (Governance, Stewardship)",
+      "authority": "FRC",
+      "jurisdiction": "UK",
+      "access": "HTML",
+      "url": "https://www.frc.org.uk/news-and-events/news/"
+    },
+    {
+      "id": "uk_ico",
+      "name": "Information Commissioner (Meldungen mit Finanzbezug)",
+      "authority": "ICO",
+      "jurisdiction": "UK",
+      "access": "SITEMAP",
+      "url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/"
+    },
+    {
+      "id": "uk_courts",
+      "name": "UK Supreme Court (Urteile)",
+      "authority": "UK Supreme Court",
+      "jurisdiction": "UK",
+      "access": "HTML",
+      "url": "https://www.supremecourt.uk/news/latest-judgments"
     }
   ]
 }
