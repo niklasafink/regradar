@@ -74897,6 +74897,467 @@
    "tokens": 60635
   }
  },
+ "ukfcg-2026-10-23-cp26-38-neufassung-des-fcg-zu-betrug-krypto-sanktionen-und-proliferation": {
+  "h1": "FCA-Konsultation zum Financial Crime Guide: Betrug, Krypto, Sanktionen (CP26/38)",
+  "seo_title": "CP26/38: FCA ändert den Financial Crime Guide",
+  "meta_description": "CP26/38: Die FCA will den Financial Crime Guide zu Betrug, Krypto, Sanktionen, PF, Datensicherheit und BaaS ändern. Frist für Antworten: 24.12.2026.",
+  "lead": "Die FCA konsultiert seit dem 23.10.2026 Änderungen an ihrem Financial Crime Guide (FCG) für alle Firmen, die sie in Bezug auf Finanzkriminalität beaufsichtigt. Stellungnahmen sind bis zum 24.12.2026 möglich; ein Datum für das Inkrafttreten des Entwurfs steht noch nicht fest.",
+  "aka": [
+   "CP26/38",
+   "FCA Financial Crime Guide Updates",
+   "FCG Konsultation 2026",
+   "Financial Crime Guide (Amendment) Instrument",
+   "FCA FCG APP Fraud Sanktionen Krypto"
+  ],
+  "summary": "Die FCA will den FCG zu Betrug, Kryptowerten, Sanktionen, Proliferationsfinanzierung (PF), Datensicherheit, Systemen und Kontrollen sowie Geldwäsche und Terrorismusfinanzierung ändern. Der Leitfaden enthält keine Regeln und keine neuen Anforderungen; die FCA erwartet aber, dass Firmen ihn lesen, berücksichtigen und mit eigenem Urteil wirksame Richtlinien und Kontrollen aufbauen[2].\n\nBeim Betrug entsteht ein neuer Abschnitt zu Authorised-Push-Payment-Betrug (APP Fraud) und Money Mules mit den Bereichen Onboarding, Monitoring und Meldewesen. Als schlechte Praxis gilt unter anderem, nur ausgehende Zahlungen zu überwachen oder neue Monitoring-Alerts nicht zügig umzusetzen[2].\n\nAb dem 25.10.2027 brauchen Firmen für bestimmte regulierte Kryptoaktivitäten in Großbritannien eine FCA-Zulassung; die Pflichten aus den Money Laundering Regulations (MLRs) gelten weiter. Der FCG soll dazu Praxisbeispiele zu EDD, Onboarding, Monitoring, Blockchain-Analytik und zur Travel Rule liefern[2].\n\nDas Sanktionskapitel soll neben Finanzsanktionen auch Handelssanktionen abdecken und die Rollen von OFSI, OTSI, HMRC und FCA klären. Zudem will die FCA die Erwartungen zu Screening, Umgehungserkennung, Drittanbieter-Tools und PF einschließlich Exportkontrollen und Dual-Use-Gütern ausbauen[2].\n\nRegulierte Firmen bleiben in Banking-as-a-Service- (BaaS) und Embedded-Finance-Modellen, bei Auslagerungen sowie beim Einsatz von KI und anderen Drittanbieter-Tools verantwortlich. Die Tools müssen zum Risikoprofil und Risikoappetit passen sowie getestet und validiert werden[2].\n\nStellungnahmen zu fünf Fragen sind bis zum 24.12.2026 möglich. Danach will die FCA ihr Feedback und den finalen Leitfadentext in einem Policy Statement veröffentlichen[1, 2].",
+  "overview": [
+   "Mit CP26/38 will die FCA ihren Financial Crime Guide an neue Risiken anpassen, etwa durch KI, Kryptowerte und sich wandelnde Sanktionsregime. Anlass sind Erkenntnisse aus der Aufsicht, das seit der letzten Aktualisierung weiterentwickelte britische Sanktionsregime, die Entwicklung der Kryptoregulierung und der wachsende Einsatz von KI und Drittanbieter-Tools in Finanzkriminalitätskontrollen[1, 2]. Der Leitfaden enthält Selbstbewertungsfragen sowie Beispiele guter und schlechter Praxis. Firmen sollen außerdem die britischen System Priorities einbeziehen, um zu zeigen, wie sie Finanzkriminalitätsrisiken begegnen[2].",
+   "Rechtlich handelt es sich um allgemeine, nicht bindende Leitlinien. Eine Abweichung zeigt für sich allein keinen Regelverstoß an (FCG 1.1.7). Die FCA hat deshalb keine Kosten-Nutzen-Analyse erstellt und erwartet keine erheblichen Kosten[2]. Für deutsche Institutsgruppen ist die Konsultation vor allem relevant, soweit Einheiten der Finanzkriminalitätsaufsicht der FCA unterliegen."
+  ],
+  "facts": [
+   {
+    "label": "Dokument",
+    "value": "CP26/38 Financial Crime Guide Updates, Konsultation der FCA"
+   },
+   {
+    "label": "Veröffentlicht",
+    "value": "23.10.2026"
+   },
+   {
+    "label": "Konsultationsfrist",
+    "value": "24.12.2026, per Online-Formular oder an cp26-38@fca.org.uk"
+   },
+   {
+    "label": "Rechtsnatur",
+    "value": "Nicht bindende allgemeine Leitlinien, keine neuen Regeln"
+   },
+   {
+    "label": "Krypto-Zulassungsregime",
+    "value": "Ab 25.10.2027"
+   },
+   {
+    "label": "Nächster Schritt",
+    "value": "Policy Statement mit finalem FCG-Text, Termin nicht genannt"
+   }
+  ],
+  "audience": [
+   {
+    "name": "FCA-Firmen",
+    "note": "Alle Firmen mit FCA-Aufsicht zu Fin. Crime",
+    "detail": "Die Konsultation richtet sich an alle Firmen, die die FCA zu Finanzkriminalität beaufsichtigt, auch nach den MLRs.",
+    "status": "betroffen"
+   },
+   {
+    "name": "PSP und E-Geld",
+    "note": "APP Fraud, Money Mules, Zahlerangaben",
+    "detail": "Grundlage des Betrugsteils sind Prüfungen bei PSP, darunter Retailbanken sowie Zahlungs- und E-Geld-Firmen.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Kryptofirmen",
+    "note": "MLR-registriert oder künftig zugelassen",
+    "detail": "FCG 3 und 7 werden besonders relevant. Ab 25.10.2027 ist für bestimmte regulierte Kryptoaktivitäten eine Zulassung nötig.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Annex-I-Institute",
+    "note": "Aufsicht nach den MLRs",
+    "detail": "SYSC-Regeln zur Finanzkriminalität gelten für nur nach MLRs beaufsichtigte Institute nicht. FCG 2, 3 und 7 helfen bei der Pflichterfüllung.",
+    "status": "betroffen"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "FCG 4 (CP Ziff. 2.3)",
+    "title": "Neuer Abschnitt zu APP Fraud und Money Mules",
+    "text": "Der neue Abschnitt gliedert sich in Onboarding, Monitoring und Reporting. Beim Onboarding sollen Checks sowohl Betrug als auch das Weiterleiten von Betrugserlösen mindern. Indikatoren für APP Fraud sind etwa geänderte Verhaltensbiometrie oder erwartete Kontoumsätze, negative Confirmation-of-Payee-Ergebnisse, neue Empfänger mit hohen Beträgen und zunehmend verzweifelter Kundenton. Für Money Mules nennt die FCA unerklärte Eingänge, rasche Weiterverteilung, Veränderungen bei ruhenden Konten, geänderte Online-Banking-Zugangsdaten sowie unplausible Geräte- oder Kontaktdatenänderungen. Institute sollten ihre Szenarien gegen diese Liste abgleichen und eingehende wie ausgehende Zahlungen abdecken[2]."
+   },
+   {
+    "ref": "FCG 4 (CP Ziff. 2.3 bis 2.6)",
+    "title": "Betrugs-Governance, Meldungen und Anlagebetrug",
+    "text": "Die FCA stärkt die Inhalte zu Betrugsrisikoanalyse, Governance, Aufsicht, MI und Assurance. Beispiele sollen zeigen, wie Firmen mit Schulung, Analysetools und Präventionskontrollen auf neue Betrugsmuster reagieren. Erwartet werden Richtlinien und Verfahren für Betrugsmeldungen an Behörden; Beiträge zu Datenaustauschinitiativen befürwortet die FCA. Schlechte Praxis ist, trotz konkreter Hinweise nicht zu handeln oder Entscheidungen für oder gegen Meldungen an Betrugsdatenbanken nicht umfassend zu dokumentieren. Der überarbeitete Teil nennt keine einzelnen APP-Betrugsarten. Die Leitlinien zum Anlagebetrug gehen im APP-Abschnitt auf; Firmen sollen die Risiken verschiedener Typologien berücksichtigen[2]."
+   },
+   {
+    "ref": "FCG 3.2.3",
+    "title": "Risikoanalyse: Krypto, Mittelherkunft, PF",
+    "text": "Firmen sollen Risiken aus den Branchen ihrer Kunden und Geschäftspartner bewerten. Beim Onboarding zählt auch das Risiko des Sektors, aus dem Vermögen oder Mittel stammen (mit Verweis auf Reg. 18A MLRs). Stammen sie aus Kryptoaktivitäten, sind etwa die Jurisdiktion des genutzten Kryptodienstes sowie Anonymitäts-, Privacy- und dezentrale Produkte zu betrachten. Neue Selbstbewertungsfragen für Kryptofirmen betreffen Privacy Coins, Mixer, Tumbler, stark dezentrale oder automatisierte Aktivitäten ohne erkennbaren Intermediär sowie unregulierte Kundenaktivitäten mit Bezug zu Ländern mit abweichender Regulierung. Die Frage zu Geschäftsbereichen mit höherem Risiko umfasst ML, TF und PF[2]."
+   },
+   {
+    "ref": "FCG 3.2.4",
+    "title": "CDD: Digitale Identitäten, Tools, Stablecoins",
+    "text": "Elektronische Identifizierung und digitale Identitätslösungen können verlässliche Quellen sein, wenn sie von der zu prüfenden Person unabhängig, gegen Betrug und Missbrauch gesichert und ausreichend verlässlich für den Identitätsnachweis sind. Dabei ist die Regierungsleitlinie zu digitalen Identitäten zu beachten. Beim Einsatz Dritter für wesentliche Teile der CDD oder des Transaktionsmonitorings bleibt die Firma verantwortlich. UK-zugelassene Stablecoin-Emittenten oder ihre Dienstleister sollen CDD bei Onboarding und Rücktausch in angemessener Zeit durchführen (Reg. 27, 28 MLRs). Der Rücktausch soll erst nach Erfüllung der relevanten Finanzkriminalitätspflichten erfolgen[2]."
+   },
+   {
+    "ref": "FCG 3.2.5, 3.2.7, 3.2.8",
+    "title": "Monitoring und EDD bei Kryptobezug",
+    "text": "EDD ist laut Entwurf auch erforderlich, wenn Blockchain-Analysen auf Verbindungen zu kriminellen oder sanktionierten Aktivitäten hindeuten. In diesem Zusammenhang sollen Firmen eine Stärkung ihrer AML-Richtlinien erwägen, wenn sie nicht in UK emittierten qualifying stablecoins ausgesetzt sind, besonders bei abweichender Regulierung. Gute Praxis sind risikogerechte EDD etwa bei Mitteln aus unhosted wallets, Mixern, Tumblern oder Privacy Coins, EDD für Transaktionen mit unhosted wallets, On-Chain-Monitoring und dokumentierte Audit Trails für Regeln und Entscheidungen. Schlechte Praxis sind starre Hop-Grenzen ohne Risikobezug und Drittanbieter-Scores, deren Grundlage die Firma nicht erklären oder belegen kann[2]."
+   },
+   {
+    "ref": "FCG 3.2.13",
+    "title": "Travel Rule und Meldung säumiger PSP",
+    "text": "Der Abschnitt richtet sich nach der Entwurfsfassung an PSP (bisher nach Wortlaut: Banken) und an Kryptofirmen unter SYSC 6.3. Für Kryptotransfers registrierter Kryptofirmen gelten Travel-Rule-Pflichten seit dem 01.09.2023: Angaben zu Auftraggeber und Begünstigtem erheben, verifizieren und übermitteln. Bei fehlenden Angaben sollen Firmen einen Nachforderungsprozess haben und risikobasiert über die Transaktion entscheiden, wenn die Angaben nicht zu beschaffen sind. Anhaltende Verstöße sind der FCA zu melden. PSP, die wiederholt fehlende Pflichtangaben eines anderen PSP feststellen, sollen die FCA an repeatedlyfailingpsp@fca.org.uk informieren. Die CP nennt Praxisbeispiele auch für Intermediary Service Providers[2]."
+   },
+   {
+    "ref": "FCG 7 (CP Ziff. 2.14 bis 2.19)",
+    "title": "Finanz- und Handelssanktionen neu aufgestellt",
+    "text": "Das Kapitel soll Handelssanktionen neben Finanzsanktionen behandeln. Zuständig sind laut CP OFSI für Finanz- und OTSI für Handelssanktionen; HMRC bei vermuteten Verstößen mit Bezug zu Exportkontrollen oder Zoll; die FCA, wenn Schwächen in Systemen und Kontrollen vorliegen können. Ausgebaut werden Governance, MI, Risikoanalyse (Umgehung, Drittländer, Sektor- und Handelssanktionen), CDD, Screening, Umgehungserkennung, Asset Freezing, Lizenzen und Meldungen. Bei Drittanbietern ist auch die Aufsicht über Hersteller-Einstellungen und die rechtzeitige, vollständige und korrekte Einspielung der Listendaten zu sichern. Monitoring über Namensscreening hinaus (Güter, Schiffe, Häfen) wird angeregt[2]."
+   },
+   {
+    "ref": "FCG 7 (CP Ziff. 2.20 bis 2.23)",
+    "title": "Proliferationsfinanzierung ausgebaut",
+    "text": "Die FCA erkennt an, dass PF ähnliche Mechanismen wie die Sanktionsumgehung nutzen kann, und erläutert die Steuerung über bestehende Kontrollen. Neue Selbstbewertungsfragen und Beispiele betreffen strategische Exportkontrollen, Dual-Use- und Militärgüter, dokumentierte Melde- und Eskalationsverfahren bei vermuteten PF-Verstößen, die Einbindung von PF in die Risikoanalyse und die Reaktion auf veröffentlichte Typologien. Als Fehler gilt, PF-Risiken nicht in Onboarding, CDD, Screening und Transaktionsmonitoring einzubeziehen. Erscheint vor Finalisierung eine neue Proliferation Finance National Risk Assessment, will die FCA darauf verweisen[2]."
+   },
+   {
+    "ref": "CP Ziff. 2.24, 2.25; FCG 3.2.3",
+    "title": "Datensicherheit, Cyber und KI-Risiken",
+    "text": "Rechtsverweise werden an den Data Protection Act 2018 und die UK GDPR angepasst. Die Governance-Erwartungen umfassen künftig die Einbindung des Boards und eine verbesserte Krisenkommunikation. Selbstbewertungen sollen KI, synthetischen Identitätsbetrug und Risiken digitaler Assets abdecken; Fallstudien werden um Bedrohungen wie Deepfakes und um Lehren aus Enforcement-Fällen ergänzt. Nach FCG 3.2.3 sollen Firmen prüfen, ob Datenverlust oder Cybervorfälle Finanzkriminalitätsrisiken auslösen und, wo angemessen, zusätzliches Monitoring, Kundenschutz, aufsichtliche Meldungen, Beweissicherung oder die Reparatur betroffener Kontrollen erfordern[2]."
+   },
+   {
+    "ref": "FCG 2.2.1; CP Ziff. 2.26, 2.27",
+    "title": "BaaS, Embedded Finance und KI-Tools",
+    "text": "Firmen sollen festlegen und überwachen, wie Finanzkriminalitätsverantwortung entlang der Lieferkette verteilt ist. Erbringen Dritte, Auslagerungsunternehmen oder Partner Onboarding, Zahlungsaktivitäten oder andere operative Leistungen, bleiben regulierte Firmen für angemessene Systeme und Kontrollen verantwortlich. Das gilt auch für White-Label-Modelle; laut CP unabhängig davon, ob der BaaS-Nutzer reguliert ist. Für KI und andere Drittanbieter-Tools verlangt die CP Governance und Aufsicht, Verhältnismäßigkeit zu Risikoprofil und Risikoappetit sowie Tests und Validierung. Die Verantwortung für die Risiken verbleibt bei der Firma[2]."
+   },
+   {
+    "ref": "FCG 3.2.10, 3.2.11",
+    "title": "Behördenkooperation, SARs, Court Orders",
+    "text": "Der Begriff Production Orders wird durch Investigative Court Orders ersetzt. Selbstbewertungsfragen verlangen einen dokumentierten Prozess mit klaren Zeitplänen und den raschen Abruf von Unterlagen. Mitarbeitende und Verfahren sollen die Unterschiede bei Schwellen und Ausnahmen zwischen Defence Against Money Laundering SARs nach POCA 2002 und Defences Against Terrorist Financing nach Terrorism Act 2000 kennen. Die CP nennt dazu auch Schulungen. Firmen dürfen andere Stellen für legitime öffentliche Interessen unterstützen, einschließlich Strafverfolgung und nationaler Sicherheit, und sollen dafür, wo zweckdienlich, Arbeitsbeziehungen zu Behörden pflegen[2]."
+   },
+   {
+    "ref": "CP Ziff. 2.30; FCG 3.1, 3.4",
+    "title": "MLR-Änderungen, EU-Bezüge und Verweise",
+    "text": "Der FCG soll die MLR-Änderungen vom Juni 2026 abbilden und EU-Regeln sowie EU-Aufsichtsbehörden nicht mehr heranziehen. FCG 3.1.7A zu den ESA-Leitlinien wird gestrichen. In FCG 3.1.8 stehen FCA-Leitlinien neben den JMLSG-Vorgaben; der Verweis auf ESA-Leitlinien entfällt offenbar. Die National Risk Assessment 2025 ersetzt die Fassung 2020 und FG25/3 zu PEPs den Verweis auf FG17/6. Bei Korrespondenzbanken nennt das Beispiel nun Non-UK statt Non-EEA. Im EDD-Teil erscheint der Begriff FATF call for action country neben high risk third country. Die genaue neue Definition ist am markierten Originaltext zu klären[2]."
+   }
+  ],
+  "todos": [
+   "Bis zum 24.12.2026 über eine Stellungnahme entscheiden, vor allem zu Anlagebetrug (Frage 1), Formulierungen (Frage 2) und unbeabsichtigten Folgen (Frage 4).",
+   "Gap-Analyse der UK-Kontrollen zu APP Fraud, Money Mules, Sanktionen, PF und Datensicherheit gegen die Beispiele guter und schlechter Praxis erstellen.",
+   "Verantwortlichkeiten, Verträge und Tests für Drittanbieter-Tools, Auslagerungen und BaaS-Ketten inventarisieren und Lücken dokumentieren.",
+   "Bei geplanten Kryptoaktivitäten in UK die Finanzkriminalitätskontrollen für den Zulassungsantrag und das Regime ab dem 25.10.2027 aufbauen.",
+   "Das Policy Statement beobachten und den finalen FCG-Text mit dem Entwurf abgleichen."
+  ],
+  "timeline": [
+   {
+    "date": "01.09.2023",
+    "label": "Travel Rule für Kryptotransfers",
+    "kind": "schritt"
+   },
+   {
+    "date": "23.10.2026",
+    "label": "CP26/38 veröffentlicht",
+    "kind": "kern"
+   },
+   {
+    "date": "24.12.2026",
+    "label": "Ende der Konsultation",
+    "kind": "frist"
+   },
+   {
+    "date": "25.10.2027",
+    "label": "Neues UK-Krypto-Regime",
+    "kind": "schritt"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Chapter 1: Summary",
+    "items": [
+     "Die FCA will, dass der FCG klar ist, aktuelle Erkenntnisse abbildet und Firmen hilft, passende Kontrollen zu bestimmen und zu bewerten[2].",
+     "Der Leitfaden enthält keine Regeln und keine neuen Anforderungen. Firmen sollen ihn zusammen mit eigenem Urteil für wirksame Richtlinien und Kontrollen nutzen[2].",
+     "Die System Priorities sollen einfließen. Ihr Rahmen wird mit Fokus auf Public Private Partnership weiterentwickelt[2].",
+     "Ziele sind weniger Finanzkriminalität, Vertrauen in das Finanzsystem und Verbraucherschutz durch risikoangemessene Kontrollen[2].",
+     "Die FCA will den Erfolg anhand von Beteiligung und Rückmeldungen bewerten und nimmt auch Hinweise zu nicht behandelten Themen entgegen[2]."
+    ]
+   },
+   {
+    "heading": "Chapter 2: Proposed changes, Fraud und Cryptoassets",
+    "items": [
+     "Beim Onboarding sind gute Praxis ein ganzheitliches Kundenbild, mehrere Quellen für Verhaltensprofile, Betrugsdatenbanken, das Erkennen von Vulnerabilität und Checks auf synthetische oder gefälschte Dokumente. Schlecht sind lückenhafte Aufzeichnungen, Basischecks ohne Gesamtbild und das Erkennen von Vulnerabilität erst nach dem Betrug[2].",
+     "Beim Monitoring zählen Prüfung und Tests von Alerts, Kundenwarnungen, rasche Mule-Untersuchungen und Reaktionsverfahren. Schwächen sind unzureichende Schulung, fehlende Feedbackschleifen, reiner Outbound-Fokus, verspätete neue Alerts und nicht bewertete Kundenwarnungen[2].",
+     "Beim Reporting sind gute Praxis das Teilen von APP-Trends über systemweite Initiativen, rascher Austausch wichtiger Informationen, Einzelfallbewertung von Mule-Fällen und zügige Meldung an Branchendatenbanken[2].",
+     "Die Updates stützen sich auf Prüfberichte zu Betrugskontrollen und Beschwerden, Money Mules, National Fraud Database und Romance Fraud. Sie passen zur UK-Betrugspolitik, etwa APP-Erstattung, verlangsamte Zahlungen bei begründetem Betrugsverdacht, Economic Crime Plan 2 und Fraud Strategy 2026 bis 2029[2].",
+     "Die FCA verweist beim Anlagebetrug zudem auf Firm Checker, Warnliste, Verbraucherinformationen und ihr internationales Vorgehen gegen illegale Influencer[2].",
+     "Kryptofirmen im Sinne der MLRs (Exchange- und Custodian-Wallet-Anbieter) müssen sich seit Januar 2020 registrieren. Neben MLRs gelten unter anderem Terrorism Act 2000 und POCA 2002; die FCA-Regeln zur Finanzkriminalität sind in PS26/13 veröffentlicht[2].",
+     "Die National Risk Assessment 2025 stuft bei Kryptowerten das ML-Risiko als hoch und das TF-Risiko als mittel ein. Governance soll auch bei Start-ups mit dem Wachstum mitgehen. Eine neue Selbstbewertungsfrage soll die Pflichten nach POCA und Terrorism Act abgrenzen[2]."
+    ]
+   },
+   {
+    "heading": "Chapter 2: Financial and trade sanctions und Proliferation financing",
+    "items": [
+     "Firmen sollen ihre Sanktionsexposition verstehen und Kontrollen daran ausrichten. Aufsichtsarbeit zeigt Bedarf an Hilfe bei Expositionsbewertung und Kontrolltests[2].",
+     "Zu betrachten sind Kunden, Gegenparteien, Intermediäre, Jurisdiktionen, Güter, Dienstleistungen, Transaktionen, Zahlungen und Zahlungsnachrichten[2].",
+     "Beim Screening trennt das Kapitel künftig klarer zwischen Richtlinien, Listenmanagement, Kalibrierung, Tests und Alert-Bearbeitung. Zum Alert-Management gehören Ressourcen, Rückstände, interne Entscheidungsstandards und Audit Trails[2].",
+     "Die Umgehungserkennung soll Typologien, Datenanalysen, thematische Reviews und Transaktionsmonitoring nutzen[2].",
+     "Bei Asset Freezing, Lizenzen und Verdachtsverstößen geht es auch um Eskalation, Ursachenanalyse und Behördenmeldungen. Governance umfasst Aufsicht durch die Geschäftsleitung, Eskalation, Schulung und Kontrollüberwachung. Neuere Enforcement-Beispiele werden ergänzt[2].",
+     "PF soll in Risikoanalyse, Onboarding, CDD, Screening und Monitoring einfließen. Exportkontrollen, Dual-Use- und Militärgüter erhalten eigene Hinweise[2]."
+    ]
+   },
+   {
+    "heading": "Chapter 2: Data security, Systems and controls, ML/TF und Folgeänderungen",
+    "items": [
+     "Der Abschnitt zur Datensicherheit wird zu Rechtsverweisen, Board-Einbindung, Krisenkommunikation und KI-bezogenen Selbstbewertungen modernisiert. Auch der Teil zu den fünf Irrtümern über Datenverlust und Identitätsbetrug wird aktualisiert[2].",
+     "Bei BaaS und Embedded Finance bleibt die regulierte Firma für wirksame Kontrollen entlang der gesamten Lieferkette verantwortlich[2].",
+     "KI und Drittanbieter-Tools brauchen Governance, Aufsicht, Tests und Validierung. Die elektronische Verifizierung wird ausführlicher behandelt[2].",
+     "Die FCA betont die Resilienz des Bankensektors als kritische nationale Infrastruktur und will Kooperation und Informationsaustausch zwischen Firmen, Aufsicht und Strafverfolgung stärken[2].",
+     "Folgeänderungen betreffen die MLR-Novelle vom Juni 2026, EU-Verweise, Links, neuere Ergebnisbeispiele, zusätzliches Material und kleinere Redaktion[2]."
+    ]
+   },
+   {
+    "heading": "Chapter 3: How to respond und Annex 1: Questions",
+    "items": [
+     "Frage 1 nennt laut UK Finance von 2024 auf 2025 beim Anlagebetrug 26 % mehr Fälle und 40 % höhere Verluste. Gefragt wird nach Erkennungsproblemen und gewünschten Leitlinien[2].",
+     "Fragen 2 bis 4 betreffen die Zustimmung zum Wortlaut mit Begründung bei Ablehnung, künftige Kapitel oder Themen und unbeabsichtigte Folgen[2].",
+     "Frage 5 bittet um Vorschläge zur Entwicklung und Veröffentlichung von Leitlinien, etwa über Online- oder Präsenzsitzungen[2].",
+     "Die FCA erwägt künftig Frage-Antwort-Sitzungen und eigenständige Leitlinien ohne vorherige Konsultation, wo diese nicht erforderlich ist. Diese sollen später in den FCG einfließen[1].",
+     "Antworten gehen über das Online-Formular, per E-Mail oder an Financial Crime Policy, 12 Endeavour Square, London E20 1JN. Wer nicht das Formular nutzt, soll die Zustimmung zur Veröffentlichung angeben und stets seine Eigenschaft nennen. Organisationen werden namentlich veröffentlicht[2]."
+    ]
+   },
+   {
+    "heading": "Annex 2 bis 4: Cost benefit analysis, Compatibility statement, Abbreviations",
+    "items": [
+     "Eine Kosten-Nutzen-Analyse entfällt. Die FCA erwartet weder wesentlich mehr Compliance-Aufwand noch wesentliche Folgen für Verbraucherkosten, Produkte, Wettbewerb oder Wirtschaft[2].",
+     "Die Vorschläge sollen vor allem funktionierende Märkte fördern und auch Integrität, Verbraucherschutz sowie das sekundäre Wettbewerbs- und Wachstumsziel unterstützen. Innovative, technologiegestützte Ansätze bleiben möglich[2].",
+     "Die FCA sieht keine Änderung der Pflichten der Geschäftsleitung, keine wesentlich abweichenden Effekte auf Genossenschaften und andere mutual societies und keine wesentlichen Auswirkungen auf geschützte Gruppen nach dem Equality Act 2010[2].",
+     "Bei Umweltzielen sieht die FCA keine Relevanz, nimmt aber ESG-Hinweise entgegen. Sie bewertet die Vorschläge nach den Grundsätzen des LRRA und des Regulators’ Code als unterstützend und verhältnismäßig[2].",
+     "Annex 4 erläutert die Abkürzungen, darunter APP, BaaS, CDD, COP, EDD, MLRs, OFSI, PSPs und PF[2]."
+    ]
+   },
+   {
+    "heading": "Appendix 1: Draft Handbook text, FCG 1 Introduction und FCG 2 Systems and controls",
+    "items": [
+     "Der Entwurf des Financial Crime Guide (Amendment) Instrument 202X stützt sich auf s.139A FSMA, Reg. 120(1) Payment Services Regulations 2017 und Reg. 60(1) Electronic Money Regulations 2011. Das Datum des Inkrafttretens ist offen[2].",
+     "FCG 1.1.5 erklärt alle Teile, besonders FCG 3 und 7, für zugelassene Kryptofirmen für relevant. Für Annex-I- und MLR-registrierte Kryptofirmen sind FCG 3 und 7 mit SYSC, vor allem SYSC 6, relevant. FCG 7 heißt Sanctions and proliferation finance[2].",
+     "FCG 1.2.3 verlangt eine risikobasierte, verhältnismäßige Anwendung nach Art, Größe und Komplexität. So wird von einer nationalen Retailbank mehr Engagement in Branchenbemühungen gegen Betrug erwartet als von einer kleinen lokalen Building Society[2].",
+     "FCG 2.2.2 nennt als gute Praxis, dass die Geschäftsleitung Inhalt, Qualität und Relevanz der MI laufend prüft und hinterfragt. Schlecht ist MI ohne genug Detail und Kontext für risikobasierte Entscheidungen[2].",
+     "FCG 2.2.3 enthält als Beispiel, dass eine Firma das Zusammenwirken von Betrugs- und Geldwäschebekämpfung bedacht hat[2].",
+     "FCG 2.2.4 nennt die Risikobetrachtung bei neuen Produkten und Services. Kundenrisiken, auch ruhender oder inaktiver Kunden, sind laufend zu bewerten, mit dokumentierten Offboarding-Verfahren[2]."
+    ]
+   },
+   {
+    "heading": "Appendix 1: FCG 3 Money laundering, 3.1 bis 3.2.4",
+    "items": [
+     "FCG 3 gilt für Firmen unter SYSC 3.2.6A bis J oder SYSC 6.3 sowie für Annex-I-Institute, Kryptofirmen und E-Geld-Institute unter MLR-Aufsicht der FCA. AML-Governance soll ab der frühesten Wachstumsphase mit Größe und Komplexität mitwachsen[2].",
+     "Der Informationsaustausch nach s.188 Economic Crime and Corporate Transparency Act 2023 soll risikobasierte Entscheidungen stützen. Er darf nicht kommerziellen Zwecken oder unangemessenem Kundenausschluss dienen; Datenschutzpflichten sind zu beachten[2].",
+     "Gute Praxis sind Public-Private- und Private-Private-Partnerschaften und Kundenakten, die zeigen, wie die Risikoanalyse Kontrollen je Beziehung und Transaktion bestimmt. Schlecht sind ungeprüft übernommene Gruppenanalysen bei UK-Einheiten, fehlende UBO-Prozesse bei Managern in Private Markets mit komplexen Strukturen, unzureichende Risikoanalysen und unbeaufsichtigt ausgelagerte CDD/EDD[2].",
+     "Vor Geschäftsbeziehungen mit bestimmten Rechtsträgern (Gesellschaften nach Part 21A Companies Act 2006, LLPs, eligible Scottish partnerships) ist ein Registrierungsnachweis einzuholen. Wesentliche Abweichungen im Sinne von Schedule 3AZA MLRs sind an Companies House zu melden[2].",
+     "Für Pooled Client Accounts ist Reg. 29 MLRs zu beachten, gegebenenfalls einschließlich Abs. 11 bis 17. Für insolvente Bankkunden gilt Reg. 30ZA. Kopien der CDD-Unterlagen sind aufzubewahren. Kryptofirmen sollen Technik prüfen, etwa zur Erkennung geklonter Dokumente[2].",
+     "Gute CDD-Praxis sind dokumentierte Eigentums- und Kontrollstrukturen samt Gründen für Komplexität, Service Level Agreements mit regelmäßiger Tool-Prüfung, Freigaben erst bei ausreichender CDD und Blockchain-Analytik bei der Mittelherkunft. Schlecht sind Adverse-News-Tools ohne Prüfung der Datenquellen und Nachgeben bei Sprachproblemen oder Kundeneinwänden[2]."
+    ]
+   },
+   {
+    "heading": "Appendix 1: FCG 3.2.5 bis 3.4 Monitoring, EDD, Kooperation, Zahlungen, Quellen",
+    "items": [
+     "Schlechtes Monitoring ignoriert Änderungen der Beziehung oder erwarteter Aktivität, nutzt bei Kryptobezug keine Daten- oder Blockchain-Analytik oder hat keinen formalen Prozess. Gute Praxis aktualisiert CDD und Risikobewertung bei wesentlichen Profiländerungen und kalibriert Tools[2].",
+     "Die Herkunft von Mitteln und Vermögen wird als wichtig statt nur nützlich beschrieben; bei PEPs ist ihre Feststellung Pflicht[2].",
+     "Der EDD-Teil nennt Korrespondenzbeziehungen (Reg. 33, 34; für Kryptofirmen Reg. 34A) mit Freigabe der Geschäftsleitung. Er nennt auch PEPs samt Angehörigen und engen Vertrauten, wobei inländische PEPs nach Reg. 35(3A) als Ausgangspunkt ein geringeres Risiko haben[2].",
+     "EDD gilt auch bei ungewöhnlich komplexen oder großen Transaktionen, ungewöhnlichen Mustern oder fehlendem wirtschaftlichem oder rechtlichem Zweck. Dann sind Hintergrund und Zweck soweit möglich zu untersuchen und das Monitoring zu verstärken[2].",
+     "Fehlende Freigabe der Geschäftsleitung bei PEPs oder Non-UK-Korrespondenzbanken verstößt laut Beispiel gegen die MLRs. Als weiteres EDD-Beispiel erscheinen Informationen zu Screening, PEP-Verfahren, Kontoüberwachung und SARs von Respondenzbanken[2].",
+     "Mitarbeitende können an den Nominated Officer melden, der eine NCA-Meldung prüft. Gefragt wird nach Verständnis der Meldewege, Gründen für ausbleibende Meldungen und Nachweisen zu SAR-Entscheidungen. Überflüssige Angaben auf Court Orders sind schlechte Praxis[2].",
+     "Als Quellen nennt FCG 3.4.1 die MLRs, die NCA-Website, die National Risk Assessment 2025 und die JMLSG-Leitlinien[2]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Führt CP26/38 neue Pflichten ein?",
+    "a": "Laut FCA nein. Der FCG ist nicht bindende allgemeine Leitlinie. Eine Abweichung belegt allein keinen Regelverstoß. Gesetzliche Pflichten, etwa aus den MLRs, bleiben bestehen[2]."
+   },
+   {
+    "q": "Bis wann und wie kann man Stellung nehmen?",
+    "a": "Bis zum 24.12.2026 über das Online-Formular der FCA. Wer es nicht nutzen kann, schreibt an cp26-38@fca.org.uk oder per Post an Financial Crime Policy der FCA[1, 2]."
+   },
+   {
+    "q": "Wann gilt der neue FCG-Text?",
+    "a": "Das ist offen. Der Instrumententwurf nennt beim Inkrafttreten nur einen Platzhalter. Die FCA will den finalen Text nach der Konsultation in einem Policy Statement veröffentlichen[2]."
+   },
+   {
+    "q": "Was gilt für Anlagebetrug?",
+    "a": "Die Leitlinien dazu gehen im neuen APP-Fraud-Abschnitt auf. Die FCA fragt in Frage 1, welche Herausforderungen bestehen und welche zusätzlichen Hinweise nötig sind[2]."
+   }
+  ],
+  "impact": "mittel",
+  "open_points": [
+   "Die Quelle ist gekürzt: Der Entwurfstext reicht nur bis FCG 3.4.1. Der Wortlaut zu Betrug, Sanktionen, PF, Datensicherheit und weiteren Teilen liegt nicht vor; diese Inhalte beruhen auf der CP-Zusammenfassung. Der Seitentitel spricht von Neufassung, die Quelle von Aktualisierungen.",
+   "Unterstreichungen und Streichungen fehlen im Textauszug. Vorher-Nachher-Angaben sind teils aus der Wortfolge abgeleitet, und nicht jede Passage ist sicher neu. Offen sind etwa die FATF-Länderdefinition (inklusive Increased Monitoring) und die Frage zu ESA-Leitlinien in FCG 3.2.13.",
+   "Inkrafttreten und Termin des Policy Statements sind nicht genannt. Annex 4 schreibt OFTI, der übrige Text OTSI."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "APP-Fraud- und Money-Mule-Monitoring",
+     "change": "Der neue FCG-4-Abschnitt nennt konkrete Indikatoren und kritisiert ein Monitoring, das nur ausgehende Zahlungen betrachtet oder neue Alerts verspätet einführt.",
+     "steps": [
+      "Die Betrugsprävention gleicht jedes Szenario mit den genannten Indikatoren ab, etwa Verhaltensbiometrie, COP-Ergebnis, neue Empfänger mit hohen Beträgen, ruhende Konten und Gerätewechsel, und erstellt eine Abdeckungsmatrix.",
+      "Die IT stellt sicher, dass eingehende und ausgehende Zahlungen überwacht werden, und dokumentiert verbleibende Lücken mit Maßnahmenplan.",
+      "Das Fraud-Team führt eine Feedbackschleife ein, in der Falluntersuchungen zu Regeländerungen führen, und misst die Zeit bis zur Produktivsetzung neuer Alerts.",
+      "Die Fachverantwortlichen testen Alerts und bewerten die Wirkung von Kundenwarnungen mit dokumentierten Ergebnissen."
+     ]
+    },
+    {
+     "name": "Sanktionsscreening und Listenmanagement",
+     "change": "FCG 7 soll Screening-Richtlinien, Listenmanagement, Kalibrierung, Tests und Alert-Bearbeitung klarer trennen und die Aufsicht über Hersteller-Einstellungen bei Drittanbieter-Tools betonen.",
+     "steps": [
+      "Die Sanktionsfunktion inventarisiert alle vom Anbieter vorkonfigurierten Einstellungen und dokumentiert für jede eine Begründung und einen internen Verantwortlichen.",
+      "Die IT prüft, ob Listenaktualisierungen rechtzeitig, vollständig und korrekt ankommen, und hält das Ergebnis als Abgleichnachweis fest.",
+      "Compliance legt Test- und Kalibrierungsnachweise sowie Standards für Alert-Entscheidungen mit Audit Trail fest.",
+      "Die Teamleitung berichtet Rückstände und Ressourcenbedarf der Alert-Bearbeitung in der MI an die Geschäftsleitung."
+     ]
+    },
+    {
+     "name": "Erkennung von Sanktionsumgehung und PF",
+     "change": "Die FCA regt Monitoring über das Namensscreening hinaus an und will PF in Risikoanalyse, Onboarding, CDD, Screening und Transaktionsmonitoring verankert sehen.",
+     "steps": [
+      "Compliance bewertet die Exposition gegenüber Gütern, Schiffen, Häfen, Dienstleistungen, Drittländern, strategischen Exportkontrollen, Dual-Use- und Militärgütern und dokumentiert das Ergebnis.",
+      "Das Monitoring-Team ordnet veröffentlichte Typologien eigenen Szenarien oder thematischen Reviews zu und begründet nicht umgesetzte Typologien.",
+      "Der Vertrieb erhebt bei exponierten Kunden Eigentumsstrukturen, verbundene Parteien, Gegenparteien und relevante Handelsinformationen als Teil der Kundenakte."
+     ]
+    },
+    {
+     "name": "CDD- und Monitoring-Tools von Drittanbietern, auch KI",
+     "change": "Firmen bleiben verantwortlich. Tools müssen verhältnismäßig, getestet, validiert und in ihren Ergebnissen erklärbar sein; ungeprüfte Datenquellen und unerklärte Scores sind Negativbeispiele.",
+     "steps": [
+      "Compliance erstellt ein Inventar aller KI- und Drittanbieter-Tools in der Finanzkriminalitätsabwehr mit Zweck, Risikoprofilbezug und Verantwortlichem.",
+      "Die Modellverantwortlichen testen und validieren jedes Tool, einschließlich der Verfahren zur digitalen Identitätsprüfung, und dokumentieren Datenquellen und Scoring-Logik nachvollziehbar.",
+      "Das Auslagerungsmanagement vereinbart Service Level Agreements und prüft Qualität und Eignung der Leistungen regelmäßig mit Protokoll."
+     ]
+    },
+    {
+     "name": "Krypto-EDD und Blockchain-Analytik",
+     "change": "Der Entwurf verbindet Blockchain-Befunde, unhosted wallets, Mixer und Privacy Coins mit EDD und lehnt starre Hop-Grenzen ohne Risikobezug ab.",
+     "steps": [
+      "Compliance definiert EDD-Auslöser für Befunde zu kriminellen oder sanktionierten Aktivitäten, unhosted wallets, Mixer, Tumbler und Privacy Coins.",
+      "Das Monitoring-Team ersetzt pauschale Hop-Regeln durch begründete risikobasierte Parameter und hält jede Regel und Entscheidung im Audit Trail fest.",
+      "Die Risikofunktion bewertet die Exposition gegenüber nicht in UK emittierten qualifying stablecoins und dokumentiert, ob AML-Verfahren zu stärken sind."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Kunden-Onboarding, Risikobewertung und Offboarding",
+     "change": "Onboarding soll Betrugs- und Mule-Risiken in einem ganzheitlichen Kundenbild erfassen. Ruhende Kunden bleiben unter Prüfung, und Offboarding braucht dokumentierte Verfahren.",
+     "steps": [
+      "Der Vertrieb ergänzt das Onboarding um Quellen für Verhaltensprofile, Betrugsdatenbanken, Vulnerabilitätsmerkmale und Checks auf synthetische oder gefälschte Dokumente und dokumentiert jeden Check.",
+      "Compliance ergänzt die Bewertung von Mittel- und Vermögensherkunft um das Sektorrisiko, bei Kryptoherkunft um Jurisdiktion und Art des genutzten Dienstes.",
+      "Der Fachbereich nimmt ruhende und inaktive Kunden in die periodische Prüfung auf und beschreibt den Offboarding-Ablauf schriftlich.",
+      "Die Kundenakte zeigt nachvollziehbar, welche Kontrollen die Risikobewertung für Beziehung und Transaktionen ausgelöst hat."
+     ]
+    },
+    {
+     "name": "Betrugsmeldungen und Datenaustausch",
+     "change": "Erwartet werden Meldeverfahren, zügige Einträge in Branchendatenbanken, Einzelfallbewertung von Mules und umfassende Dokumentation auch bei Nichtmeldung.",
+     "steps": [
+      "Das Fraud-Team legt Kriterien und Fristen für Meldungen an Behörden und Betrugsdatenbanken fest und dokumentiert jede Entscheidung mit Begründung.",
+      "Die Fallbearbeitung verfolgt eingehende konkrete Hinweise bis zu einer nachweisbaren Maßnahme.",
+      "Compliance prüft die Teilnahme an Datenaustauschinitiativen und klärt mit dem Datenschutz die Grenzen, bei s.188 ECCTA auch das Verbot kommerzieller Nutzung."
+     ]
+    },
+    {
+     "name": "Zahlungs- und Kryptotransfers nach Travel Rule",
+     "change": "Fehlende Angaben brauchen Nachforderung und risikobasierte Entscheidung; anhaltende Verstöße anderer Anbieter gehören zur FCA.",
+     "steps": [
+      "Der Zahlungsverkehr beschreibt Nachforderung, Entscheidungsoptionen und Dokumentation bei unvollständigen Angaben.",
+      "Compliance definiert, wann ein anderer PSP als wiederholt säumig gilt, und richtet den Meldeweg an repeatedlyfailingpsp@fca.org.uk ein.",
+      "Kryptoeinheiten prüfen, ob Erhebung, Verifizierung und Übermittlung der Angaben zu Auftraggeber und Begünstigtem funktionieren, und gleichen dies mit den FCA-Erwartungen zur Travel Rule ab."
+     ]
+    },
+    {
+     "name": "Bearbeitung von Investigative Court Orders und SARs",
+     "change": "Die Terminologie wechselt, und die Selbstbewertung verlangt einen dokumentierten Prozess, raschen Aktenabruf und Klarheit über POCA- und Terrorism-Act-Schwellen.",
+     "steps": [
+      "Die Rechtsabteilung ersetzt Production Order in Vorlagen und Verfahren durch Investigative Court Order und legt Bearbeitungszeitpläne fest.",
+      "Compliance testet den Aktenabruf an Beispielfällen und hält Dauer und Lücken fest.",
+      "Die Geldwäschefunktion dokumentiert Gründe für SAR-Entscheidungen und analysiert, warum Meldungen an den Nominated Officer ausbleiben."
+     ]
+    },
+    {
+     "name": "Cyber- und Datenvorfälle mit Finanzkriminalitätsbezug",
+     "change": "Vorfälle sollen auf Folgen wie Account Takeover, Identitätsdiebstahl oder gestörtes Screening untersucht werden.",
+     "steps": [
+      "Die IT ergänzt den Incident-Prozess um eine Übergabe an die Finanzkriminalitätsfunktion.",
+      "Compliance prüft je Vorfall Zusatzmonitoring, Kundenschutz, Meldungen, Beweissicherung und die Wiederherstellung betroffener CDD-, Screening-, Monitoring- und SAR-Kontrollen.",
+      "Die Krisenkommunikation wird mit Beteiligung des Boards geübt und das Ergebnis dokumentiert."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Finanzkriminalitäts-Risikoanalyse",
+     "change": "Die Analyse soll Kunden- und Partnersektoren, Kryptobezug, PF, neue Produkte, ruhende Kunden und Cyberfolgen abbilden.",
+     "steps": [
+      "Compliance ergänzt die Methodik um diese Faktoren und beantwortet die neuen Selbstbewertungsfragen schriftlich.",
+      "UK-Einheiten deutscher oder anderer Gruppen prüfen die Gruppenanalyse gegen UK-AML-Anforderungen und dokumentieren nötige lokale Ergänzungen.",
+      "Compliance verknüpft Ergebnisse mit den angewandten Kontrollen und legt sie der Geschäftsleitung vor."
+     ]
+    },
+    {
+     "name": "Sanktions-, PF- und Betrugsrichtlinien",
+     "change": "Handelssanktionen, PF-Eskalation, Behördenzuständigkeiten und stärkere Betrugs-Governance sollen abgebildet werden.",
+     "steps": [
+      "Compliance ergänzt Zuständigkeiten und Meldewege für OFSI, OTSI, HMRC und FCA samt Ursachenanalyse nach Verstößen.",
+      "Die Richtlinienverantwortlichen dokumentieren Eskalation und Meldung vermuteter PF-Verstöße sowie Asset Freezing und Lizenzen.",
+      "Das Fraud-Team ergänzt Risikoanalyse, Governance, MI und Assurance und regelt die Reaktion auf Money Mules."
+     ]
+    },
+    {
+     "name": "AML-Handbuch mit UK-Verweisen",
+     "change": "EU- und ESA-Bezüge entfallen, MLR-Änderungen vom Juni 2026 und aktuelle Quellen sollen einfließen.",
+     "steps": [
+      "Compliance ersetzt veraltete Verweise, etwa auf NRA 2020 und FG17/6, durch NRA 2025 und FG25/3.",
+      "Die Rechtsabteilung gleicht die Länderrisikoregeln mit dem geltenden MLR-Text ab, bevor sie Definitionen aus dem FCG-Entwurf übernimmt.",
+      "Compliance ergänzt die Unterscheidung zwischen POCA- und Terrorism-Act-Pflichten in Richtlinie und Schulungsmaterial."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Führt Gap-Analyse und Stellungnahme und passt Risikoanalyse, AML-, Sanktions-, PF- und Betrugsvorgaben samt Schulungen an.",
+     "workload": "hoch"
+    },
+    {
+     "name": "IT",
+     "detail": "Unterstützt Monitoring, Listenversorgung, Tool-Validierung, Aktenabruf und die Verzahnung von Cybervorfällen mit Finanzkriminalitätskontrollen.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Zahlungsverkehr / Marktservice",
+     "detail": "Prüft Inbound- und Outbound-Monitoring, COP-Signale, fehlende Zahlungsangaben und die Meldung wiederholt säumiger PSP.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Zentrales Auslagerungsmanagement",
+     "detail": "Sichert Verantwortlichkeiten, Verträge und laufende Aufsicht bei ausgelagerter CDD, Screening-Tools, BaaS und White Labelling.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Vorstand / Aufsichtsrat",
+     "detail": "Hinterfragt MI, verantwortet AML-Maßnahmen, wird bei Datensicherheit und Krisenkommunikation eingebunden und genehmigt Hochrisikobeziehungen wie PEPs.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Vertrieb / Markt",
+     "detail": "Setzt erweiterte Onboarding-, CDD- und Herkunftsprüfungen um und erkennt Hinweise auf Betrug und Kundenvulnerabilität.",
+     "workload": "mittel"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, fca.org.uk",
+    "url": "https://www.fca.org.uk/publications/consultation-papers/cp26-38-financial-crime-guide-updates"
+   },
+   {
+    "label": "cp26-38",
+    "url": "https://www.fca.org.uk/publication/consultation/cp26-38.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-01",
+   "model": "sonnet",
+   "source": "HTML, 2 Quelle(n), 176648 Zeichen, gekürzt auf 73628",
+   "dropped": 0,
+   "tokens": 54127
+  }
+ },
  "ukltaf-2026-10-08-cp26-35-widerruf-von-ltaf-ruecknahmeauftraegen-waehrend-der-frist": {
   "h1": "FCA: Rücknahmefristen für illiquide NURS und LTAF-Widerruf (CP26/35)",
   "seo_title": "CP26/35: FCA-Rücknahmefristen für NURS und LTAF",
@@ -75555,6 +76016,1529 @@
    "source": "HTML, 2 Quelle(n), 10036 Zeichen, gekürzt auf 8466",
    "dropped": 2,
    "tokens": 17442
+  }
+ },
+ "ukpsa2026-2026-11-03-konsultation-zu-guided-retirement-standardloesungen-fuer-die-auszahlung": {
+  "h1": "Guided Retirement: Konsultation zu DC-Standardlösungen (Pension Schemes Act 2026)",
+  "seo_title": "Guided Retirement: Konsultation bis 22.12.2026",
+  "meta_description": "Guided Retirement: DWP, FCA und TPR konsultieren bis 22.12.2026 zu Standardlösungen für DC-Betriebsrenten bei treuhand- und vertragsbasierten Anbietern.",
+  "lead": "DWP, FCA und The Pensions Regulator konsultieren erste Vorschläge zu Guided Retirement für treuhand- und vertragsbasierte Pensionsanbieter. Die Konsultation endet am 22.12.2026 um 23:59 Uhr.",
+  "aka": [
+   "Guided Retirement Consultation",
+   "Guided retirement: policy consultation",
+   "Default Pension UK",
+   "Pension Schemes Act 2026 Guided Retirement",
+   "DC-Standardlösung Ruhestand"
+  ],
+  "summary": "Wer in einer beitragsorientierten (DC) Betriebsrente spart, soll beim Zugriff auf die Leistungen keine komplexen Entscheidungen mehr treffen müssen. Die ersten Vorschläge dazu richten sich an treuhand- und vertragsbasierte Anbieter[1].\n\nDie Anforderungen sollen in Sekundärrecht zum Pension Schemes Act 2026 und in FCA-Regeln stehen. Die FCA-Regeln sollen soweit möglich die gleichen Ergebnisse erreichen[1].\n\nDie Beispielstrecke ohne Beratung ordnet Personen über Fragen einer passenden Default Pension je Kohorte zu. Hält der Anbieter eine einzige Standardlösung für alle für bedarfsgerecht, entfällt die Zuordnung[2].\n\nVor dem Fortfahren in dieser Strecke müssen die Stronger-Nudge-Pflichten zu Pension Wise erfüllt sein. Nach einer Bedenkpause kann die Person die Standardlösung annehmen oder selbst über ihre Einkommensentnahme entscheiden[2].\n\nDie Übersichtsstrecke beginnt schon beim Beitritt: Sie zeigt Kommunikation zum Einkommenszweck, jährliche Prognosen und mögliche Mitgliederbefragungen. In der Auszahlungsphase folgen jährliche Einkommensinformationen und Warnungen bei wesentlichen Änderungen der Standardlösung[3].\n\nStellungnahmen sind online oder per E-Mail bis 22.12.2026, 23:59 Uhr, möglich. Die Übersichtsseite nannte zuvor den 21.12.2026[1].",
+  "overview": [
+   "Das Department for Work and Pensions (DWP), die FCA, The Pensions Regulator und Torsten Bell MP haben die Konsultation am 03.11.2026 veröffentlicht[1]. Die Vorschläge sind in enger Zusammenarbeit von DWP, HM Treasury, FCA und The Pensions Regulator entstanden[1]. Sie geben den ersten Stand der politischen Überlegungen wieder[1]. Gefragt sind Rückmeldungen zur Wirksamkeit, Machbarkeit und praktischen Umsetzung[1].",
+   "Rechtlicher Anknüpfungspunkt für das Sekundärrecht sind die Bestimmungen zu Guided Retirement in Part 2, Chapter 6 des Pension Schemes Act 2026[1]. Daneben stehen FCA-Regeln[1]. Zu den Unterlagen gehören zwei Ablaufbeschreibungen: eine Beispielstrecke für Mitglieder ohne Beratung und eine Übersicht vom Beitritt bis zur Auszahlungsphase[1, 2, 3]. Parallel konsultiert die Regierung einen Verordnungsentwurf zu Retirement Collective Pension Schemes[1]."
+  ],
+  "facts": [
+   {
+    "label": "Veröffentlichung",
+    "value": "03.11.2026, zuletzt aktualisiert am 12.11.2026"
+   },
+   {
+    "label": "Konsultationsfrist",
+    "value": "22.12.2026, 23:59 Uhr"
+   },
+   {
+    "label": "Herausgeber",
+    "value": "DWP, FCA, The Pensions Regulator, Torsten Bell MP"
+   },
+   {
+    "label": "Rechtsgrundlage",
+    "value": "Pension Schemes Act 2026, Part 2, Chapter 6; dazu FCA-Regeln"
+   },
+   {
+    "label": "Verfahrensstand",
+    "value": "Erste Politikvorschläge in offener Konsultation"
+   },
+   {
+    "label": "Antwortweg",
+    "value": "Online oder an consultation.guidedretirement@dwp.gov.uk"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Vertragsanbieter",
+    "note": "Contract-based Pensionsanbieter",
+    "status": "betroffen",
+    "detail": "Die Vorschläge zur Umsetzung von Guided Retirement erfassen sie. FCA-Regeln sollen soweit möglich gleiche Ergebnisse wie das Sekundärrecht erreichen."
+   },
+   {
+    "name": "Trust-Anbieter",
+    "note": "Trust-based Pensionsanbieter",
+    "status": "betroffen",
+    "detail": "Die Vorschläge erfassen auch treuhandbasierte Anbieter. Anforderungen sollen in Sekundärrecht zum Pension Schemes Act 2026 geregelt werden."
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Part 2, Chapter 6 PSA 2026",
+    "title": "Zwei Regelungswege für Guided Retirement",
+    "text": "Die Konsultation stellt erste Überlegungen zu Anforderungen vor, die in Sekundärrecht zum Pension Schemes Act 2026 und in FCA-Regeln festgelegt werden sollen. Die FCA-Regeln zielen darauf, soweit möglich die gleichen Ergebnisse zu erreichen. Ziel der Regierung ist, dass DC-Betriebsrentensparer nicht länger komplexe Entscheidungen über den Zugriff auf ihre Leistungen treffen müssen. Institute sollten bestimmen, welcher Regelungsweg für welches ihrer Angebote maßgeblich wäre[1]."
+   },
+   {
+    "ref": "Übersichtsstrecke, Nr. 2",
+    "title": "Kommunikation schon in der Ansparphase",
+    "text": "Die dargestellte Strecke setzt mit dem Beitritt zum Anbieter ein. In der Ansparphase soll Kommunikation die Erwartung prägen, dass die Pension im Ruhestand Einkommen liefern soll. Personen können über Umfragen, Mitgliederpanels oder ähnliche Formate um Informationen gebeten werden, die in die Gestaltung der Standardlösungen einfließen. Sie erhalten jährlich eine Information zum erwarteten Alterseinkommen. Genannt sind Statutory Money Purchase Illustrations und alternative Darstellungen nach Standards des Financial Reporting Council oder des Conduct of Business Sourcebook[3]."
+   },
+   {
+    "ref": "Beispielstrecke, Nr. 2 bis 4",
+    "title": "Zugriffswunsch und Zuordnung",
+    "text": "Die Person meldet sich beim Anbieter und gibt an, ob sie eine Pension Commencement Lump Sum (PCLS) nimmt und den Rest investiert lässt, eine PCLS mit Einkommen aus dem Rest kombiniert oder Einkommen entnimmt. Ist eine Standardlösung verfügbar, wird die Person darüber informiert. Fragen dienen dazu, sie einer passenden Default Pension zuzuordnen. Sie kann antworten oder die Antwort verweigern. Kommt der Anbieter zum Ergebnis, dass Bedürfnisse und Interessen der Mitglieder zu einer einzigen Standardlösung für alle führen, entfällt die Zuordnung. Institute brauchen dafür eine nachvollziehbare Zuordnungs- oder Begründungslogik[2]."
+   },
+   {
+    "ref": "Beide Strecken, PCLS",
+    "title": "PCLS: Aufklärung über das spätere Einkommen",
+    "text": "Will die Person eine PCLS nehmen und den Rest investiert lassen, erhält sie laut Beispielstrecke eine Mitteilung zu den Auswirkungen auf das künftige Alterseinkommen, etwa mit Illustrationen oder Beispielen. Sie erfährt, dass es eine Default Pension gibt. Der Anbieter muss zu diesem Zeitpunkt keine konkrete Standardlösung bereitstellen[2]. Auch die Übersichtsstrecke sieht beim PCLS-Wunsch eine Information zur Wirkung auf die Höhe des künftigen Einkommens und einen Hinweis auf die Standardlösung des Anbieters vor[3]."
+   },
+   {
+    "ref": "Beispielstrecke, Nr. 6 bis 9",
+    "title": "Angebot, Stronger Nudge und Bedenkpause",
+    "text": "Die Person erhält entweder die kohortenbasierte Standardlösung, der sie zugeordnet wurde, oder die einzige Standardlösung des Anbieters. Dazu bekommt sie Informationen zur Lösung und weitere relevante Mitteilungen. Danach folgt der Stronger Nudge: Die Person wird gefragt, ob für sie ein Pension-Wise-Termin gebucht werden soll, oder sie bestätigt, dass sie die Pension-Wise-Beratung bereits erhalten hat. Die Pflichten müssen erfüllt sein, bevor die Person fortfahren kann. Eine Unterbrechung der Strecke gibt ihr anschließend Zeit, die Standardlösung zu überdenken[2]."
+   },
+   {
+    "ref": "Übersichtsstrecke, Nr. 5",
+    "title": "Ablauf am Zugriffszeitpunkt",
+    "text": "Die Person kontaktiert den Anbieter, um auf die Pension zuzugreifen. Der Anbieter bestätigt ihr die Standardlösung. Er bietet an, einen Pension-Wise-Termin zu buchen, oder holt nach den Stronger-Nudge-Anforderungen ein Opt-out ein. Dieser Schritt kann gleichzeitig mit einem anderen Schritt der Strecke stattfinden. Für die Prozessgestaltung ist wichtig: Die Beispielstrecke verlangt zugleich, dass die Stronger-Nudge-Pflichten vor dem Fortfahren erfüllt sind[2, 3]."
+   },
+   {
+    "ref": "Beide Strecken, Abschluss",
+    "title": "Annahme, Transfer oder Alternative",
+    "text": "Wer die Standardlösung in der Beispielstrecke annimmt, füllt einen Antrag mit Bank- und persönlichen Daten aus, stimmt der Standardlösung zu und erhält daraus Alterseinkommen. Wer ablehnt, wählt eine Alternative[2]. Die Übersicht nennt nach dem Zugriffszeitpunkt weitere Ergebnisse: Es gibt keinen weiteren Kontakt und das Geld bleibt investiert. Oder die Standardlösung wird innerhalb des Schemes nach Antrag ausgezahlt. Erfordert sie einen Transfer, wird die Einwilligung im Leistungsantrag eingeholt und die Pension an das aufnehmende Scheme übertragen. Als weiteres Ergebnis kann die Person eine Alternative wählen[3]."
+   },
+   {
+    "ref": "Übersichtsstrecke, Nr. 7",
+    "title": "Laufende Information in der Auszahlungsphase",
+    "text": "Die Übersichtsstrecke endet nicht mit der ersten Zahlung. In der Auszahlungsphase erhält die Person jährliche Aktualisierungen zu ihrem Einkommen. Außerdem erhält sie Warnungen zu wesentlichen Änderungen, die die Standardlösung betreffen. Institute sollten daraus ableiten, dass sie einen wiederkehrenden Versand und ein anlassbezogenes Warnverfahren benötigen könnten. Die vorliegenden Unterlagen definieren nicht, wann eine Änderung wesentlich ist[3]."
+   }
+  ],
+  "todos": [
+   "Bis 22.12.2026, 23:59 Uhr, über eine Stellungnahme entscheiden und Rückmeldungen zu Wirksamkeit, Machbarkeit und praktischer Umsetzung einreichen.",
+   "Das vollständige Konsultationsdokument auf Fragen, Detailanforderungen und Zeitplan auswerten.",
+   "Bestehende Zugriffsstrecken gegen beide Ablaufbeschreibungen abgleichen und Lücken dokumentieren, besonders bei PCLS, Zuordnung und Stronger Nudge.",
+   "Daten, Systeme und Kommunikation für Zuordnung, Transfer und Auszahlungsphase in einer vorläufigen Gap-Analyse erfassen."
+  ],
+  "timeline": [
+   {
+    "date": "03.11.2026",
+    "label": "Konsultation veröffentlicht",
+    "kind": "kern"
+   },
+   {
+    "date": "12.11.2026",
+    "label": "Fristangabe geändert",
+    "kind": "schritt"
+   },
+   {
+    "date": "22.12.2026",
+    "label": "Ende der Konsultation",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Gegenstand, Ziel und Verfahrensstand",
+    "items": [
+     "Die Konsultation erbittet Ansichten zu ersten Vorschlägen, wie treuhand- und vertragsbasierte Anbieter Guided Retirement umsetzen sollen[1].",
+     "Die Regierung will erreichen, dass Sparer in DC-Betriebsrenten beim Zugriff auf ihre Leistungen keine komplexen Entscheidungen mehr treffen müssen[1].",
+     "Die Anforderungen sollen in Sekundärrecht nach Part 2, Chapter 6 des Pension Schemes Act 2026 und in FCA-Regeln stehen, die soweit möglich gleiche Ergebnisse anstreben[1].",
+     "DWP, HM Treasury, FCA und The Pensions Regulator haben die Vorschläge in enger Zusammenarbeit entwickelt[1]."
+    ]
+   },
+   {
+    "heading": "Ansparphase und Annäherung an den Zugriff",
+    "items": [
+     "Nach dem Beitritt soll Kommunikation vermitteln, dass die Pension dem Einkommen im Ruhestand dient[3].",
+     "Anbieter können Personen über Umfragen, Mitgliederpanels oder ähnliche Aktivitäten kontaktieren, um Informationen für die Gestaltung von Standardlösungen zu gewinnen[3].",
+     "Personen erhalten jährlich das erwartete Alterseinkommen über Statutory Money Purchase Illustrations und alternative Illustrationen nach Standards des Financial Reporting Council oder des Conduct of Business Sourcebook[3].",
+     "Nähert sich der Zugriff, wird die Person über ihre Optionen informiert[3].",
+     "In dieser Phase erhält sie auch Informationen zur Konsolidierung[3]."
+    ]
+   },
+   {
+    "heading": "Pension Commencement Lump Sum (PCLS)",
+    "items": [
+     "Für eine PCLS kontaktiert die Person den Anbieter und erhält Informationen zur Wirkung auf die Höhe des künftigen Einkommens[3].",
+     "Der Anbieter erinnert sie daran, dass er eine Default Pension anbietet[3].",
+     "Bleibt der Rest investiert, erklärt eine Mitteilung die Folgen der PCLS, etwa durch Illustrationen oder Beispiele. Die Person wird über die Verfügbarkeit einer Default Pension informiert[2].",
+     "In diesem Fall muss der Anbieter zu diesem Zeitpunkt keine konkrete Default Pension bereitstellen[2]."
+    ]
+   },
+   {
+    "heading": "Beispielstrecke ohne Beratung: Zugriffswunsch und Zuordnung",
+    "items": [
+     "Die Person kontaktiert den Anbieter und nennt eine von drei Absichten: PCLS mit investiertem Rest, PCLS mit Einkommen aus dem Rest oder Einkommen aus der Pension[2].",
+     "Bei verfügbarer Standardlösung wird die Person informiert und mit einer Reihe von Fragen einer passenden Default Pension zugeordnet[2].",
+     "Im Zuordnungsprozess kann die Person die Fragen beantworten oder die Antwort verweigern[2].",
+     "Angeboten wird die zugeordnete kohortenbasierte Standardlösung[2].",
+     "Ergibt die Beurteilung des Anbieters, dass Bedürfnisse und Interessen der Mitglieder zu einer Standardlösung für alle führen, wird diese angeboten und die Zuordnung entfällt[2].",
+     "Die Person erhält Informationen zur Default Pension und weitere relevante Mitteilungen[2]."
+    ]
+   },
+   {
+    "heading": "Beispielstrecke ohne Beratung: Stronger Nudge, Entscheidung und Abschluss",
+    "items": [
+     "Die Person wird gefragt, ob ein Pension-Wise-Termin für sie gebucht werden soll, oder bestätigt, dass sie bereits Pension-Wise-Beratung erhalten hat[2].",
+     "Die Stronger-Nudge-Pflichten müssen vor dem Fortfahren erfüllt sein[2].",
+     "Eine Unterbrechung gibt Zeit, die Standardlösung zu überdenken. Danach wird gefragt, ob die Person damit fortfahren oder selbst wählen will, wie sie Einkommen entnimmt[2].",
+     "Bei Ablehnung wählt die Person eine alternative Option[2].",
+     "Bei Annahme füllt sie einen Antrag mit Bank- und persönlichen Daten aus, stimmt der Default Pension zu und erhält daraus Alterseinkommen[2]."
+    ]
+   },
+   {
+    "heading": "Übersichtsstrecke: Zugriffszeitpunkt und Ergebnisse",
+    "items": [
+     "Beim Zugriffskontakt bestätigt der Anbieter die Standardlösung[3].",
+     "Er bietet eine Pension-Wise-Buchung an oder holt nach den Stronger-Nudge-Anforderungen ein Opt-out ein. Der Schritt kann gleichzeitig mit einem anderen erfolgen[3].",
+     "Ein mögliches Ergebnis ist, dass kein weiterer Kontakt folgt und das Vermögen investiert bleibt[3].",
+     "Bei einer Standardlösung innerhalb des Schemes wird ein Leistungsantrag ausgefüllt und die Default Pension gezahlt[3].",
+     "Bei einer Standardlösung mit Transfer wird die Einwilligung im Leistungsantrag eingeholt und die Pension an das aufnehmende Scheme übertragen[3].",
+     "Die Person kann auch eine alternative Option wählen[3]."
+    ]
+   },
+   {
+    "heading": "Auszahlungsphase",
+    "items": [
+     "Die Person erhält jährliche Aktualisierungen zu ihrem Einkommen[3].",
+     "Sie erhält Warnungen zu wesentlichen Änderungen, die die Default Pension betreffen[3]."
+    ]
+   },
+   {
+    "heading": "Unterlagen, Teilnahme und Parallelverfahren",
+    "items": [
+     "Zur Konsultation gehören das Konsultationsdokument in HTML sowie je zwei Seiten zur Beispielstrecke ohne Beratung und zur Übersichtsstrecke als PDF[1].",
+     "Antworten sind online oder per E-Mail an consultation.guidedretirement@dwp.gov.uk möglich[1].",
+     "Die Frist endet am 22.12.2026 um 23:59 Uhr. Am 12.11.2026 wurde das Datum auf der Übersichtsseite vom 21.12.2026 auf den 22.12.2026 geändert[1].",
+     "Die Regierung hat außerdem einen Verordnungsentwurf zu Retirement Collective Pension Schemes zur Konsultation veröffentlicht[1]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Bis wann läuft die Konsultation zu Guided Retirement?",
+    "a": "Sie endet am 22.12.2026 um 23:59 Uhr. Die Übersichtsseite nannte zunächst den 21.12.2026 und wurde am 12.11.2026 geändert. Antworten sind online oder per E-Mail möglich[1]."
+   },
+   {
+    "q": "Muss jeder Anbieter mehrere Standardlösungen für verschiedene Kohorten haben?",
+    "a": "Nach der Beispielstrecke nicht zwingend. Bestimmt der Anbieter, dass die Bedürfnisse und Interessen der Mitglieder zu einer Standardlösung für alle führen, entfällt die Zuordnung. Es handelt sich um eine Unterlage zur Konsultation[1, 2]."
+   },
+   {
+    "q": "Müssen Personen die Standardlösung annehmen?",
+    "a": "Nein, die dargestellten Strecken sehen Alternativen vor. In der Beispielstrecke kann die Person nach einer Bedenkpause selbst wählen, wie sie Einkommen aus ihrer Pension entnimmt[2, 3]."
+   },
+   {
+    "q": "Was passiert, wenn die Standardlösung einen Transfer erfordert?",
+    "a": "Laut Übersichtsstrecke wird die Einwilligung als Teil des Leistungsantrags eingeholt. Danach wird die Pension an das aufnehmende Scheme übertragen[3]."
+   }
+  ],
+  "impact": "mittel",
+  "open_points": [
+   "Der Text des Konsultationsdokuments liegt nicht vor. Dargestellt sind die Übersichtsseite und zwei Ablaufbeschreibungen. Konsultationsfragen, Detailanforderungen, Ausnahmen, Übergangsregeln und geplanter Geltungsbeginn fehlen, ebenso der Vergleich zum geltenden Stand.",
+   "Beim Stronger Nudge nennt die Beispielstrecke die Bestätigung bereits erhaltener Pension-Wise-Beratung, die Übersichtsstrecke ein Opt-out. Auch die Reihenfolge ist verschieden detailliert. Das Verhältnis beider Darstellungen bleibt offen.",
+   "Die Ablaufbeschreibungen erläutern weder die Zuordnungskriterien und die Folgen verweigerter Antworten noch wesentliche Änderungen. Offen bleibt auch, wann beim PCLS-Fall mit investiertem Rest eine konkrete Standardlösung bereitzustellen ist."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Zuordnung zur kohortenbasierten oder einzigen Default Pension",
+     "change": "Die Beispielstrecke sieht eine Zuordnung über Fragen vor. Sie entfällt, wenn der Anbieter nur eine Standardlösung für alle als Ergebnis der Mitgliederbedürfnisse und -interessen bestimmt[2].",
+     "steps": [
+      "Das Produktmanagement dokumentiert, welche Bedürfnisse und Interessen für eine oder mehrere Standardlösungen sprechen, und legt das Ergebnis als Entscheidungsvorlage vor.",
+      "Der Fachbereich entwirft Testfälle, die jede Antwortkombination einer Standardlösung zuordnen, und hält Abweichungen in einem Testprotokoll fest.",
+      "Der Fachbereich beschreibt den Fall verweigerter Antworten, den die Strecke ausdrücklich vorsieht, und kennzeichnet die noch ungeklärte Rechtsfolge als offene Frage für die Stellungnahme[2]."
+     ]
+    },
+    {
+     "name": "Stronger-Nudge-Sperre vor dem Fortfahren",
+     "change": "Nach der Beispielstrecke kann die Person erst fortfahren, wenn die Stronger-Nudge-Pflichten erfüllt sind[2]. Die Übersichtsstrecke erlaubt, den Schritt gleichzeitig mit einem anderen durchzuführen, und nennt Buchungsangebot oder Opt-out[3].",
+     "steps": [
+      "Compliance gleicht den heutigen Ablauf mit beiden Darstellungen ab und dokumentiert, wo Buchung, Bestätigung früherer Beratung und Opt-out erfasst werden.",
+      "Die IT testet in einer Konzeptversion, dass ein Fall ohne erfüllten Stronger Nudge nicht zum Antrag gelangt. Das Ergebnis ist ein Testnachweis.",
+      "Compliance formuliert zur unterschiedlichen Darstellung von Bestätigung und Opt-out eine Klärungsfrage für die Konsultationsantwort."
+     ]
+    },
+    {
+     "name": "Einkommenshinweis bei PCLS-Anfragen",
+     "change": "Beide Strecken sehen bei einem PCLS-Wunsch Informationen zu den Folgen für das künftige Einkommen und einen Hinweis auf die Standardlösung vor[2, 3]. Bei investiertem Rest ist laut Beispielstrecke noch keine konkrete Standardlösung bereitzustellen[2].",
+     "steps": [
+      "Der Vertrieb erfasst alle Kanäle, über die PCLS-Anfragen eingehen, und markiert Kanäle ohne Hinweis zum künftigen Einkommen.",
+      "Das Produktmanagement entwirft Illustrationen oder Beispiele, die die Wirkung der PCLS auf das spätere Einkommen verständlich zeigen.",
+      "Compliance prüft stichprobenartig an Testfällen, ob Einkommenshinweis und Information zur Default Pension vorliegen, und dokumentiert Lücken."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Zugriffsstrecke von der Anfrage bis zur ersten Zahlung",
+     "change": "Die Beispielstrecke verbindet Zugriffswunsch, Zuordnung, Angebot, Information, Stronger Nudge, Bedenkpause, Entscheidung und Antrag[2].",
+     "steps": [
+      "Der Fachbereich bildet den Ist-Prozess neben den Schritten der Beispielstrecke ab und erstellt eine Liste der Abweichungen.",
+      "Die IT bewertet, ob ein Fall während der Bedenkpause gespeichert und später fortgesetzt werden kann, und benennt den Anpassungsbedarf[2].",
+      "Der Vertrieb entwirft getrennte Abläufe für Annahme und Ablehnung, damit eine alternative Option ohne Abschluss der Default Pension wählbar bleibt[2].",
+      "Der Zahlungsbereich stellt fest, wie Bankdaten aus dem Antrag in die Einkommenszahlung gelangen, und dokumentiert die Schnittstelle[2]."
+     ]
+    },
+    {
+     "name": "Auszahlung innerhalb des Schemes oder per Transfer",
+     "change": "Die Übersichtsstrecke unterscheidet die Zahlung innerhalb des Schemes von einer Standardlösung mit Transfer, bei der die Einwilligung im Leistungsantrag eingeholt wird[3].",
+     "steps": [
+      "Das Produktmanagement bewertet für jede mögliche Standardlösung, ob sie intern erbracht würde oder einen Transfer erfordert, und dokumentiert die Variante.",
+      "Die Rechtsabteilung entwirft für Transferfälle eine Einwilligung im Leistungsantrag und hält offene Rechtsfragen fest.",
+      "Die IT beschreibt die Datenübergabe an das aufnehmende Scheme und einen Statusnachweis vom Antrag bis zum abgeschlossenen Transfer."
+     ]
+    },
+    {
+     "name": "Kommunikation von der Ansparphase bis zur Auszahlung",
+     "change": "Die Übersicht sieht Erwartungsmanagement, jährliche Prognosen, Informationen zu Optionen und Konsolidierung sowie in der Auszahlungsphase jährliche Einkommensupdates und Warnungen bei wesentlichen Änderungen vor[3].",
+     "steps": [
+      "Der Fachbereich erstellt eine Kommunikationsmatrix mit Anlass, Zeitpunkt, Kanal und Verantwortlichen für jede dieser Mitteilungen.",
+      "Das Produktmanagement vergleicht die heutigen jährlichen Prognosen mit den genannten Darstellungsformen, also SMPI und alternativen Illustrationen nach FRC- oder COBS-Standards, und dokumentiert Lücken[3].",
+      "Die IT bewertet, ob Systeme jährliche Einkommensupdates und anlassbezogene Warnungen an Bezieher einer Default Pension auslösen können.",
+      "Compliance sammelt Beispiele für möglicherweise wesentliche Änderungen und leitet daraus eine Klärungsfrage zur Definition ab."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Regelwerk zur Gestaltung von Default Pensions",
+     "change": "Die Unterlagen sehen kohortenbasierte Standardlösungen oder eine einzige Lösung für alle vor und nennen Mitgliederinformationen als mögliche Grundlage der Gestaltung[2, 3]. Die Anforderungen sind erst vorgeschlagen[1].",
+     "steps": [
+      "Das Produktmanagement entwirft eine vorläufige Leitlinie, die Datenquellen, Entscheidungsgründe und Zuständigkeiten für die Gestaltung der Standardlösungen beschreibt.",
+      "Die Rechtsabteilung ordnet jedes Angebot dem vorgesehenen Sekundärrecht oder den FCA-Regeln zu und hält Unklarheiten schriftlich fest[1].",
+      "Compliance kennzeichnet die Leitlinie als Entwurf und legt fest, dass sie nach Veröffentlichung weiterer Regelungstexte neu abgeglichen wird."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Produktmanagement / Fachbereiche",
+     "detail": "Bewertet eine oder mehrere Standardlösungen, Kohortenzuordnung, PCLS-Illustrationen, Transfervarianten und die Informationen für die Auszahlungsphase.",
+     "workload": "hoch"
+    },
+    {
+     "name": "IT",
+     "detail": "Bewertet Zuordnungsfragen, Stronger-Nudge-Sperre, Bedenkpause, Antragsdaten, Transferübergabe und wiederkehrende Mitteilungen in den Systemen.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Vertrieb / Markt",
+     "detail": "Gleicht Kundenkontakte und Kundenstrecken beim Zugriff ab, besonders PCLS-Anfragen, Angebot der Default Pension und den Weg zu Alternativen.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Verfolgt die Konsultation, koordiniert die Antwort bis 22.12.2026 und dokumentiert Abweichungen zwischen beiden Ablaufbeschreibungen[1].",
+     "workload": "mittel"
+    },
+    {
+     "name": "Rechtsabteilung",
+     "detail": "Ordnet Sekundärrecht und FCA-Regeln den Angeboten zu und bewertet die Einwilligung bei Transfers[1, 3].",
+     "workload": "mittel"
+    },
+    {
+     "name": "Datenschutz",
+     "detail": "Bewertet als Umsetzungsempfehlung den Umgang mit Zuordnungsantworten, Befragungsdaten, Bankdaten und persönlichen Antragsdaten[2, 3].",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, gov.uk",
+    "url": "https://www.gov.uk/government/consultations/guided-retirement-policy-consultation"
+   },
+   {
+    "label": "Example non-advised member journey Screen reader",
+    "url": "https://assets.publishing.service.gov.uk/media/6ae2123a460c1346f7be785a/Example_non-advised_member_journey_Screen_reader.pdf"
+   },
+   {
+    "label": "High-level member journey Screen reader",
+    "url": "https://assets.publishing.service.gov.uk/media/6ae3652782273a0adc7b8342/High-level_member_journey_Screen_reader.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-01",
+   "model": "sonnet",
+   "source": "HTML, 3 Quelle(n), 8994 Zeichen, gekürzt auf 9455",
+   "dropped": 0,
+   "tokens": 21623
+  }
+ },
+ "uksecuritisation-2026-11-25-ps26-25-fast-finale-fca-regeln-zur-verbriefungsreform": {
+  "h1": "UK-Verbriefungsreform: fast finale FCA-Regeln (PS26/25)",
+  "seo_title": "PS26/25: FCA-Regeln zur UK-Verbriefungsreform",
+  "meta_description": "PS26/25: FCA reformiert UK-Verbriefungsregeln. Neue Due Diligence ab 01.01.2027, meiste SECN-Änderungen ab 25.05.2027. Noch nicht formell erlassen.",
+  "lead": "Die FCA hat am 25.11.2026 mit PS26/25 fast finale Regeln für einen verhältnismäßigeren UK-Verbriefungsrahmen veröffentlicht, die Investoren, Originatoren, Sponsoren, SSPEs und CLO-Häuser betreffen. Die Due-Diligence-Anforderungen sollen sich ab 01.01.2027 ändern, die meisten übrigen SECN-Änderungen ab 25.05.2027 gelten.",
+  "aka": [
+   "PS26/25",
+   "FCA Securitisation Reform",
+   "UK Securitisation Framework",
+   "SECN Änderungen 2027",
+   "CP26/6 Policy Statement"
+  ],
+  "summary": "Die Due Diligence institutioneller Investoren wird verhältnismäßiger und prinzipienbasiert. Investoren bekommen mehr Spielraum, wie sie Verbriefungsrisiken bewerten, und die neuen Anforderungen sollen ab 01.01.2027 gelten[1].\n\nDie FCA reduziert die vorgeschriebenen Meldevorlagen, streicht die XML-Pflicht und beendet die verpflichtende Meldung an Securitisation Repositories. Für alle beibehaltenen Vorlagen, auch für CLOs, dürfen Firmen die EU-Vorlagen nutzen[1].\n\nGezielte Wiederverbriefungen werden mit vorgeschriebenen Schutzvorkehrungen zulässig. Dazu nennt die FCA kleinere technische Änderungen bei der Kreditvergabe und beim L-förmigen Risikoselbstbehalt[1].\n\nDie Regeln sind erst fast final. Die FCA will sie formell beschließen, sobald das Treasury die Securitisation Regulations 2024 geändert hat, und erwartet keine wesentlichen Abweichungen[1].\n\nNach Erlass der Regeln gelten die meisten Änderungen am Securitisation Sourcebook (SECN) ab 25.05.2027. Ab diesem Tag sollen auch die neuen Vorlagen in Kraft treten[1].",
+  "overview": [
+   "PS26/25 folgt auf die Konsultation CP26/6, die vom 17.02.2026 bis 18.05.2026 lief. Zuvor hatte die FCA mit CP23/17 und PS24/4 die Verbriefungsregeln in das FCA Handbook überführt. CP26/6 baut darauf auf und entstand gemeinsam mit der PRA[1]. Ziel ist ein Rahmen mit weniger unnötiger Detailvorgabe. Als Kernschutz bleiben Transparenz, wirksame Due Diligence der Investoren und die Angleichung der Interessen. Investoren sollen weiter die Informationen erhalten, die sie zur Risikobewertung brauchen[1].",
+   "Nach Darstellung der FCA helfen Verbriefungen Banken und anderen Kreditgebern, Kredite an Haushalte und Unternehmen zu finanzieren und Risiken besser zu steuern. Die Reform soll die Integrität des britischen Finanzsystems schützen und stärken. Sie soll zudem Wachstum und Wettbewerbsfähigkeit unterstützen, Hürden abbauen und Investoren besseren Zugang zu globalen Märkten geben[1]. Für PRA-zugelassene Firmen hat die PRA ein eigenes Policy Statement veröffentlicht[1]."
+  ],
+  "facts": [
+   {
+    "label": "Dokument",
+    "value": "FCA Policy Statement PS26/25 mit fast finalen Regeln und Leitlinien"
+   },
+   {
+    "label": "Veröffentlicht",
+    "value": "25.11.2026"
+   },
+   {
+    "label": "Due Diligence",
+    "value": "Neue Anforderungen ab 01.01.2027"
+   },
+   {
+    "label": "Übrige SECN-Regeln",
+    "value": "Mehrheit der Änderungen ab 25.05.2027"
+   },
+   {
+    "label": "Offener Schritt",
+    "value": "Änderung der Securitisation Regulations 2024 durch das Treasury, dann formeller FCA-Beschluss"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Inst. Investoren",
+    "note": "Neue Due Diligence ab 01.01.2027",
+    "detail": "Institutionelle Verbriefungsinvestoren, darunter UK-regulierte Asset Manager, Versicherer und Pensionsanbieter.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Originator/Sponsor",
+    "note": "Transparenz, Meldewege, Selbstbehalt",
+    "detail": "Originatoren, ursprüngliche Kreditgeber und Sponsoren. Für PRA-zugelassene Firmen gibt es zusätzlich ein PRA Policy Statement.",
+    "status": "betroffen"
+   },
+   {
+    "name": "SSPEs",
+    "note": "Zweckgesellschaften der Verbriefung",
+    "detail": "Securitisation Special Purpose Entities gehören ausdrücklich zu den Adressaten von PS26/25.",
+    "status": "betroffen"
+   },
+   {
+    "name": "CLO-Häuser",
+    "note": "Neue CLO-Vorlage, EU-Vorlage nutzbar",
+    "detail": "Firmen, die CLOs emittieren oder verwalten. Vorgesehen ist Annex 4A. Auch EU-Vorlagen sollen die UK-Anforderungen erfüllen können.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Dienstleister",
+    "note": "Beteiligte am Verbriefungsprozess",
+    "detail": "Sonstige Dienstleister und Marktteilnehmer im Verbriefungsprozess zählt die FCA zur Zielgruppe.",
+    "status": "betroffen"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "SECN, Due Diligence",
+    "title": "Due Diligence wird prinzipienbasiert (ab 01.01.2027)",
+    "text": "Die neuen Regeln machen die Due Diligence verhältnismäßiger und prinzipienbasiert. Investoren erhalten mehr Flexibilität, wie sie Verbriefungsrisiken bewerten. Die Änderung soll ab 01.01.2027 gelten[1]. CP26/6 hatte dazu unter anderem vorgeschlagen: ausreichende Informationen des Herstellers sicherstellen, die Tabelle in SECN 4.2.1R(e) durch Leitlinien ersetzen und die Prüfung der Kreditvergabeprozesse methodisch offenlassen. Auch die vorgeschriebene Liste der Strukturmerkmale sollte entfallen[2]. Institute sollten ihre Prüfmethodik jetzt überarbeiten und jede Einzelregel am Regeltext abgleichen.",
+    "title_note": ""
+   },
+   {
+    "ref": "SECN 4.2.1B G (Vorschlag CP26/6)",
+    "title": "Selbstbehalt: Konsultationsvorschlag zur Prüfung durch Investoren",
+    "text": "CP26/6 schlug vor, die Pflicht der Investoren zur Prüfung des 5%-Selbstbehalts beim Hersteller zu ersetzen. Investoren sollten sich stattdessen vergewissern, dass ein Mechanismus ihr wirtschaftliches Interesse mit dem des Herstellers angleicht. Leitlinien in SECN 4.2.1B G sollten zeigen, wie das gelingt[2]. Die FCA hält an der Interessenangleichung als Kernschutz fest[1]. Der ausgewertete Auszug enthält die Antwort der FCA zu diesem Vorschlag nicht. Institute sollten ihre 5%-Prüfung daher erst ändern, wenn sie die finale Regel im PDF abgeglichen haben."
+   },
+   {
+    "ref": "SECN 11 und 12",
+    "title": "Weniger Vorlagen, mehr Prinzipien",
+    "text": "Die FCA verringert die Zahl der vorgeschriebenen Meldevorlagen[1]. Der fast finale Regeltext streicht SECN 11 Annex 9 (Esoteric), Annex 10 (NPE-Zusatz) und die Annexes 11 bis 15. Annex 11 betrifft ABCP-Basiswerte, die Annexes 12 und 13 Investorenberichte, die Annexes 14 und 15 Insiderinformationen und wesentliche Ereignisse, jeweils für Non-ABCP und ABCP. SECN 12 zu Format und Standardvorlagen entfällt vollständig. Neu ist Annex 10A als NPE-Zusatz[2]. Institute müssen Berichtsprozesse, die auf gestrichenen Vorlagen beruhen, neu zuordnen und die verbleibenden inhaltlichen Offenlegungspflichten im Regeltext bestimmen."
+   },
+   {
+    "ref": "SECN 11 Annex 2A bis 10A",
+    "title": "Beibehaltene und neue Vorlagen ab 25.05.2027",
+    "text": "Zu den konsultierten beibehaltenen Vorlagen verlinkt die FCA: Annex 2A (Wohnimmobilien), 4A (CLOs), 5A (Automobil), 6A (Konsumentenkredite), 8A (Leasing) und 10A (NPE-Zusatz). Hinzu kommt die gemeinsame PRA/FCA-Vorlage für Meldungen privater Verbriefungen. Die Vorlagen gelten noch nicht und sollen ab 25.05.2027 in Kraft treten. Die Links dienen nur der Information, maßgeblich wird das Handbook nach Erlass der Regeln[1]. Institute sollten Feldmappings je Anlageklasse vorbereiten und gegen die finale Handbook-Fassung freigeben."
+   },
+   {
+    "ref": "SECN 11",
+    "title": "EU-Vorlagen für alle beibehaltenen Vorlagen nutzbar",
+    "text": "Firmen dürfen die EU-Vorlagen für alle beibehaltenen Vorlagen einschließlich CLOs nutzen, um die UK-Anforderungen zu erfüllen[1]. In der Konsultation hatte Frage 39 die Nutzung der aktuellen EU-Basiswertvorlagen nur für bestimmte Anlageklassen angesprochen[2]. Institute sollten je Transaktion entscheiden, ob sie die UK- oder die EU-Vorlage verwenden, und die Wahl mit Datenquelle und Verantwortlichem dokumentieren."
+   },
+   {
+    "ref": "",
+    "title": "Keine XML-Pflicht mehr",
+    "text": "Die FCA hebt die Pflicht zur Verwendung des Datenformats XML auf[1]. Frage 12 der Konsultation betraf diesen Punkt, Frage 13 die Formate der Datenfelder in den beibehaltenen Vorlagen[2]. Die Aufhebung der Pflicht ist von den Feldvorgaben zu trennen: Der fast finale Regeltext definiert für Felder weiterhin Datentyp, Format und teils Maximallänge[2]. Institute sollten vor einem Rückbau von XML-Strecken klären, welche Formate Empfänger vertraglich erwarten."
+   },
+   {
+    "ref": "",
+    "title": "Pflichtmeldung an Securitisation Repositories endet",
+    "text": "Die verpflichtende Meldung an Securitisation Repositories, also zentrale Datenbanken für Verbriefungsinformationen, entfällt[1]. Der formelle Erlass der Regeln setzt Änderungen des Treasury an den Securitisation Regulations 2024 voraus. Die Mehrheit der SECN-Änderungen gilt danach ab 25.05.2027[1]. Institute sollten bestehende Meldestrecken nicht vorzeitig abschalten. Sie sollten den Stichtag für diese Änderung am finalen Instrument bestätigen und Verträge mit Repositories und Meldedienstleistern auf Kündigungs- und Anpassungsklauseln prüfen."
+   },
+   {
+    "ref": "",
+    "title": "Gezielte Wiederverbriefung wird zulässig",
+    "text": "Die neuen Regeln erlauben gezielte Wiederverbriefungen mit vorgeschriebenen Schutzvorkehrungen[1]. Die Konsultation fragte, ob von der FCA regulierte institutionelle Investoren in die vorgeschlagenen Arten von Wiederverbriefungen investieren dürfen sollen[2]. Welche Arten und Schutzvorkehrungen gelten, geht aus dem ausgewerteten Text nicht hervor. Institute dürfen daraus keine allgemeine Freigabe ableiten. Vor jeder Investition oder Strukturierung ist die Einordnung am Regeltext nötig."
+   },
+   {
+    "ref": "SECN 8.2 und Selbstbehalt",
+    "title": "Kreditvergabe und L-förmiger Selbstbehalt",
+    "text": "Die FCA nennt kleinere technische Änderungen zur Kreditvergabe und zum L-förmigen Risikoselbstbehalt[1]. CP26/6 hatte vorgeschlagen, die Kreditvergaberegeln in SECN 8.2 klarzustellen und den L-förmigen Selbstbehalt als zulässige Form anzuerkennen[2]. Die Voraussetzungen und die Berechnung dieser Form sind im Auszug nicht enthalten. Hersteller, die sie nutzen wollen, sollten Struktur und Dokumentation erst auf Basis des Regeltexts festlegen."
+   },
+   {
+    "ref": "SECN 11 Annex 10A",
+    "title": "NPE-Zusatz mit 36 Monaten Inkassohistorie",
+    "text": "Der Auszug zum NPE-Zusatz verlangt als Pflichtfelder 36 Monatswerte vor dem Pool-Stichtag für den rechtlich offenen Saldo (NPH3 bis NPH38), den überfälligen Saldo (NPH39 bis NPH74), Rückzahlungen ohne Sicherheitenverkauf (NPH75 bis NPH110) und Erlöse aus Sicherheitenverwertung (NPH111 bis NPH146). Jeder Monat steht in einem eigenen Feld, beginnend mit dem jüngsten. Format ist 9(11).99 mit maximal 14 Zeichen[2]. Institute mit NPE-Verbriefungen müssen prüfen, ob ihre Systeme diese Historie je Kredit vollständig liefern."
+   }
+  ],
+  "todos": [
+   "Bis 01.01.2027 die Due-Diligence-Methodik für Verbriefungsinvestments gegen die fast finalen Regeln abgleichen und die Freigabe vorbereiten.",
+   "Den Erlass der Treasury-Verordnung und den formellen FCA-Beschluss überwachen und Abweichungen zum fast finalen Text nachziehen.",
+   "Je Transaktion und Anlageklasse die künftige Vorlage (UK oder EU) festlegen und die Datenfelder bis 25.05.2027 umsetzen.",
+   "Meldestrecken an Securitisation Repositories, XML-Schnittstellen und zugehörige Verträge inventarisieren und die Umstellung an den bestätigten Stichtag koppeln.",
+   "Bei PRA-zugelassenen Einheiten das parallele PRA Policy Statement in die Gap-Analyse einbeziehen."
+  ],
+  "timeline": [
+   {
+    "date": "25.11.2026",
+    "label": "PS26/25 veröffentlicht",
+    "kind": "kern"
+   },
+   {
+    "date": "01.01.2027",
+    "label": "Neue Due-Diligence-Regeln",
+    "kind": "frist"
+   },
+   {
+    "date": "25.05.2027",
+    "label": "Meiste SECN-Änderungen gelten",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Chapter 1 Summary: Ziele, Stand und nächste Schritte",
+    "items": [
+     "Die FCA will den Rahmen verhältnismäßiger und wirksamer machen und hält an Transparenz, wirksamer Investoren-Due-Diligence und Interessenangleichung fest[1].",
+     "Die fast finalen Regeln und Leitlinien sollen den Firmen früh Klarheit geben und die Abstimmung mit der PRA ermöglichen[1].",
+     "Der formelle Erlass folgt nach den Änderungen des Treasury an den Securitisation Regulations 2024. Wesentliche Änderungen erwartet die FCA nicht[1].",
+     "Nach Erlass ändern sich die Due-Diligence-Anforderungen ab 01.01.2027. Die meisten SECN-Änderungen gelten ab 25.05.2027[1]."
+    ]
+   },
+   {
+    "heading": "Chapter 2 Due Diligence",
+    "items": [
+     "Im Ergebnis wird die Due Diligence verhältnismäßiger und prinzipienbasiert, mit mehr Flexibilität bei der Risikobewertung[1].",
+     "Zur Informationsprüfung schlug CP26/6 vor, dass Investoren ausreichende Informationen vom Hersteller erhalten. Die Tabelle in SECN 4.2.1R(e) sollte entfallen und durch Leitlinien ergänzt werden (Fragen 1 und 2)[2].",
+     "Zur Kreditvergabe sollten Investoren sich ein eigenes Urteil über die Robustheit der Prozesse bilden, ohne vorgeschriebene Methode (Frage 3)[2].",
+     "Beim Selbstbehalt sollte statt der Prüfung der 5%-Regel ein Nachweis genügen, dass ein Mechanismus die Interessen angleicht. SECN 4.2.1B G sollte dazu Leitlinien geben (Fragen 4 und 5)[2].",
+     "Vor der Investition sollte die vorgeschriebene Liste der Strukturmerkmale entfallen. Die Due Diligence für STS-Verbriefungen sollte einfacher werden (Frage 6)[2].",
+     "Während des Haltens einer Position sollten bestimmte laufende Due-Diligence-Anforderungen entfallen (Frage 7). Das Kapitel enthält zudem einen Abschnitt zu weiterem Feedback[2]."
+    ]
+   },
+   {
+    "heading": "Chapter 3 Transparency: Vorlagen und Datenformate",
+    "items": [
+     "Konsultiert wurde ein prinzipienbasierter Ansatz für Basiswerte bestimmter Anlageklassen mit Streichung der Annexes 3, 4, 7 und 9 in SECN 11 und 12 sowie Änderungen an SECN 11.3 (Fragen 8 und 9)[2].",
+     "Für ABCP, Investorenberichte und Ereignismeldungen sollten prinzipienbasierte Anforderungen die Annexes 11 bis 15 ersetzen, bei ABCP über SECN 6.2.1R(1)(b) (Fragen 10 und 11)[2].",
+     "Weitere Fragen betrafen den Wegfall der XML-Vorgabe, die Feldformate und die Nichtanwendung der Basiswertvorlagen bei Verbriefungen mit nur einem Basiswert (Fragen 12 bis 14)[2].",
+     "Vorlagen für Wohnimmobilien, Auto, Konsum, Leasing und NPE sollten bleiben und an die Loan-Level-Vorlagen der Bank of England angeglichen werden. Für Wohnimmobilien war Leitlinie SECN 11.3.8G vorgesehen (Fragen 15 bis 17 und 40)[2].",
+     "Für CLOs wurde eine eigene Vorlage Annex 4A konsultiert, einschließlich ihrer Felder und der Anwendung in der Warehouse-Phase. Vereinfacht werden sollten auch die No-Data-Regeln (Fragen 18 bis 21)[2].",
+     "Im Ergebnis gibt es weniger vorgeschriebene Vorlagen und keine XML-Pflicht. EU-Vorlagen sind für alle beibehaltenen Vorlagen einschließlich CLOs nutzbar[1]."
+    ]
+   },
+   {
+    "heading": "Chapter 3 Transparency: Offenlegung, Repositories und Meldungen",
+    "items": [
+     "CP26/6 schlug vor, öffentliche und private Verbriefungen bei den meisten Transparenzpflichten nicht mehr unterschiedlich zu behandeln (Frage 22)[2].",
+     "Die verpflichtende Meldung an Securitisation Repositories endet[1]. Die Streichung war Gegenstand von Frage 23[2].",
+     "Nach SECN 6.2.1R(2) sollten alle Transaktionsdokumente sowie Offering Circular, Prospekt oder Term Sheet bereitgestellt werden. Die Dokumentenliste in Buchst. b bis g und die Transaktionszusammenfassung nach SECN 6.2.1R(3) sollten entfallen (Fragen 24, 25 und 27)[2].",
+     "Geändert werden sollten auch der Zeitpunkt für finale Dokumente nach SECN 6.2.2R(2) und, wegen des Wegfalls der Zusammenfassung, die Offenlegung zum Selbstbehalt in SECN 5 und 6.2.1R(2) (Fragen 26 und 28)[2].",
+     "Konsultiert wurden Änderungen an Meldungen privater Verbriefungen an FCA und PRA und eine Klarstellung zur Berichtsfrequenz bei langer erster Zinsperiode (Fragen 29 und 30)[2]. Die FCA verlinkt eine PRA/FCA-Vorlage für private Meldungen[1].",
+     "Frage 31 prüfte, ob SECN 6.2.5R Emissionen behindert, weil die Norm nur britisches Vertraulichkeits- und Datenschutzrecht erfasst. Frage 32 bat um Alternativen zu den Transparenzvorschlägen[2]."
+    ]
+   },
+   {
+    "heading": "Chapters 4 und 5: STS Notifications und Resecuritisation",
+    "items": [
+     "Für private Verbriefungen schlug CP26/6 vor, dass Originatoren und Sponsoren entscheiden, ob die vollständige oder eine anonymisierte STS-Meldung veröffentlicht wird (Frage 33)[2].",
+     "Frage 34 stellte dazu einen Alternativvorschlag zur Wahl. Dessen Inhalt und die Entscheidung der FCA sind im Auszug nicht enthalten[2].",
+     "Zur Wiederverbriefung wurde konsultiert, ob von der FCA regulierte institutionelle Investoren in bestimmte Arten investieren dürfen (Frage 35)[2].",
+     "Die neuen Regeln erlauben gezielte Wiederverbriefungen mit vorgeschriebenen Schutzvorkehrungen[1]."
+    ]
+   },
+   {
+    "heading": "Chapters 6 und 7: Credit Granting und L-Shaped Risk Retention",
+    "items": [
+     "Zur Kreditvergabe sollten die Regeln in SECN 8.2 klargestellt werden. Die Konsultation fragte auch nach Alternativen (Frage 36)[2].",
+     "Der L-förmige Risikoselbstbehalt sollte eine zulässige Form des Selbstbehalts werden (Frage 37)[2].",
+     "Die FCA nennt in ihrer Übersicht kleinere technische Änderungen zur Kreditvergabe und zum L-förmigen Selbstbehalt[1]."
+    ]
+   },
+   {
+    "heading": "Chapter 8 Implementation",
+    "items": [
+     "Konsultiert wurden sechs Monate zwischen Veröffentlichung des finalen SECN-Instruments und Inkrafttreten, unter der Annahme weitgehend unveränderter Vorschläge (Frage 38)[2].",
+     "Frage 39 betraf die Nutzung aktueller EU-Basiswertvorlagen für bestimmte Anlageklassen anstelle der neuen SECN-11-Vorlagen[2].",
+     "Als Termine nennt die FCA nun den 01.01.2027 für die Due Diligence und den 25.05.2027 für die Mehrheit der übrigen SECN-Änderungen[1]."
+    ]
+   },
+   {
+    "heading": "Chapter 9 Feedback to Discussion Chapter sowie Annexes 1 bis 3",
+    "items": [
+     "Das Diskussionskapitel fragte zu CLOs, ob Verhaltensregeln wie Selbstbehalt und Kreditvergabestandards angemessen sind und was verbessert werden kann (Frage 41)[2].",
+     "Für Whole Business Securitisations (WBS) und Correlation Trading Portfolios (CTP) ging es um Verhältnismäßigkeit und mögliche vollständige oder teilweise Ausnahmen, etwa bei Selbstbehalt oder Transparenz (Fragen 42 bis 45)[2].",
+     "Frage 46 bat um weitere Verbriefungstypen, für die Ausnahmen in Betracht kommen. Das Kapitel enthält auch sonstiges Feedback und eine Antwort der FCA, deren Wortlaut im Auszug fehlt[2].",
+     "Annex 1 behandelt die Kosten-Nutzen-Analyse mit Abschnitten zu Transparenz, Securitisation Repositories und Due Diligence (Frage 47)[2].",
+     "Annex 2 ist die Liste der Einsender, Annex 3 das Abkürzungsverzeichnis[2]."
+    ]
+   },
+   {
+    "heading": "Appendix 1 Near-final rules: Streichungen und Anhänge",
+    "items": [
+     "Das Rechtsinstrument trägt im Entwurf die Platzhalternummer FCA 2026/XX[2].",
+     "SECN 11 Annex 9, Annex 10 und die Annexes 11 bis 15 werden vollständig gestrichen, ebenso das gesamte Kapitel SECN 12. Nach SECN 11 Annex 10 wird Annex 10A neu eingefügt[2].",
+     "Geändert werden die Übersichten zu Aufzeichnungs-, Melde- und Gebührenpflichten (Sch 1 bis 3). Der Auszug zeigt dort unter anderem die Meldung nach SECN 2.5.4R, wenn eine Verbriefung die STS-Kriterien nicht mehr erfüllt[2].",
+     "Er zeigt dort auch Einträge zu Repositories (SECN 9.5.4R(8), 9.6.9D(6), 9.6.22D(3)) und Gebührenverweise (u. a. FEES 3.2.7R, 4.2.11R). Ob diese bleiben oder gestrichen werden, ist ohne Änderungsmarkierung nicht erkennbar[2]."
+    ]
+   },
+   {
+    "heading": "Appendix 1: Datenfelder für NPE-Zusatz und Leasing",
+    "items": [
+     "Der NPE-Zusatz umfasst Angaben zu Schuldnerstatus, Rechtsverfahren, Urteilen, Forbearance, externem Inkasso, Sicherheiten, Verwertung und Auktionen. Felder sind als Mandatory oder Optional sowie Static oder Dynamic gekennzeichnet[2].",
+     "NPH1 muss die Verbriefungskennung aus NP1 übernehmen (28 Zeichen). Die Kreditkennung in NPH2 muss NP2 entsprechen, die Sicherheitenkennung NP41 der Kennung in der Basiswertvorlage (je 50 Zeichen). Für die Kennungen in NPH2 und NP41 gilt ein Änderungsverbot für die meldende Stelle[2].",
+     "Codes gibt es etwa für den Rechtsstatus des Schuldners in NP8 (LCRP, UCRP, LFND, UFND, PSHP, INDV) und die Verfahrensart in NP9 (CPRR, CPRI, PRCM, PRIP, PRTR, PRIS, OTHR)[2].",
+     "Das optionale Feld NP31 erfasst den Status im Mortgage Arrears Resolution Process: NMRP, EMRP, MP23, MP24, MP28, MP29, MP42, MP45, MP47, MPSC, MPAR oder OTHR[2].",
+     "Leasingfelder erfassen u. a. Leasingart (AL72: Finanzierung, Operating, Sonstige, ND), Amortisationsart (AL67), Ballonbetrag (AL69) und verbrieften Restwert bei Beginn (AL58) sowie aktuell mit Datum (AL73, AL74)[2].",
+     "Der aktuelle Saldo (AL57) zum Pool-Stichtag schließt am Fahrzeug besicherte Beträge ein, etwa kapitalisierte Gebühren als Teil des Kapitals. Zinsrückstände und Strafbeträge zählen nicht. Beginn und Fälligkeit (AL50, AL51) sind im Format MM-YYYY anzugeben[2].",
+     "Als Referenzzins sieht AL81 u. a. SONIA, EURIBOR für 1, 3, 6 und 12 Monate, BoE Base Rate, ECB Base Rate und Standard Variable Rate vor. Weitere Felder betreffen etwa Basel-III-Segment, NACE-Code, Zahlungsfrequenzen sowie Hersteller, Modell und Baujahr des Objekts[2]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Ab wann gelten die neuen Regeln aus PS26/25?",
+    "a": "Nach Erlass der Regeln ändern sich die Due-Diligence-Anforderungen ab 01.01.2027. Die Mehrheit der übrigen SECN-Änderungen gilt ab 25.05.2027[1]."
+   },
+   {
+    "q": "Sind die Regeln schon endgültig?",
+    "a": "Nein. Sie sind fast final. Die FCA will sie formell beschließen, sobald das Treasury die Securitisation Regulations 2024 geändert hat. Wesentliche Änderungen erwartet sie nicht[1]."
+   },
+   {
+    "q": "Dürfen Firmen EU-Vorlagen verwenden?",
+    "a": "Ja. Nach den neuen Regeln können Firmen die EU-Vorlagen für alle beibehaltenen Vorlagen einschließlich CLOs nutzen, um die UK-Anforderungen zu erfüllen[1]."
+   },
+   {
+    "q": "Muss noch an ein Securitisation Repository gemeldet werden?",
+    "a": "Die neuen Regeln beenden die Pflichtmeldung[1]. Sie sind aber noch nicht formell erlassen. Die meisten SECN-Änderungen gelten ab 25.05.2027. Den Stichtag für diesen Punkt sollten Sie am finalen Instrument bestätigen[1]."
+   }
+  ],
+  "impact": "hoch",
+  "open_points": [
+   "Im ausgewerteten, gekürzten PDF-Auszug fehlen Feedback und Antworten der FCA. Offen bleibt die finale Ausgestaltung u. a. zu 5%-Prüfung, laufender Due Diligence, STS-Veröffentlichung, Wiederverbriefung, L-Selbstbehalt sowie öffentlichen und privaten Verbriefungen.",
+   "Der Regeltext liegt nur in Ausschnitten und ohne erkennbare Änderungsmarkierung vor. Änderungen in Sch 1 bis 3 sind nicht bestimmbar, Feldlisten sind unvollständig und die Codes zur Zinsart (AL80) sind verstümmelt.",
+   "Ein Termin für die Treasury-Verordnung ist nicht genannt, auch nicht die Folge für den 01.01.2027 bei späterem Erlass. Der Inhalt des PRA Policy Statement liegt nicht vor."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Due-Diligence-Prüfung vor Investition in Verbriefungen",
+     "change": "Die Anforderungen werden ab 01.01.2027 prinzipienbasiert und lassen Investoren mehr Spielraum bei der Methode der Risikobewertung[1].",
+     "steps": [
+      "Die für Investments zuständige Einheit stellt jede Position ihrer bisherigen Prüfcheckliste dem fast finalen SECN-Text gegenüber und kennzeichnet sie als Pflicht, Leitlinie oder interne Vorgabe.",
+      "Das Risikomanagement legt fest und begründet, nach welchen Kriterien Prüfungstiefe und Informationsbedarf je Verbriefungstyp bestimmt werden, damit der neue Spielraum nachvollziehbar ausgeübt wird.",
+      "Compliance bestätigt vor dem 01.01.2027, ob der formelle Erlass erfolgt ist, und dokumentiert, welche Regelfassung die Prüfung anwendet.",
+      "Die Fachbereiche halten für jedes Investment die verwendeten Herstellerinformationen und das eigene Urteil in einer prüffähigen Akte fest."
+     ]
+    },
+    {
+     "name": "Prüfung der Interessenangleichung und des Selbstbehalts",
+     "change": "CP26/6 schlug vor, die Investorenprüfung der 5%-Selbstbehaltsregel durch die Vergewisserung über einen Mechanismus zur Interessenangleichung zu ersetzen[2]. Die finale Lösung ist im Auszug nicht belegt.",
+     "steps": [
+      "Compliance gleicht SECN 4.2 einschließlich der Leitlinie in SECN 4.2.1B G im vollständigen PDF ab und hält schriftlich fest, ob der Vorschlag übernommen wurde.",
+      "Die Investmenteinheit behält die bestehende 5%-Prüfung bei, bis das Ergebnis dieses Abgleichs und die Geltung der neuen Regel bestätigt sind.",
+      "Bei Übernahme des Vorschlags definiert das Risikomanagement, welche Nachweise einen ausreichenden Angleichungsmechanismus belegen, und ergänzt die Freigabevorlage."
+     ]
+    },
+    {
+     "name": "Datenqualität für beibehaltene Vorlagen und NPE-Historie",
+     "change": "Ab 25.05.2027 sollen die neuen Vorlagen gelten[1]. Der NPE-Zusatz enthält Pflichtfelder mit 36 Monatswerten und feste Regeln zum Abgleich von Kennungen[2].",
+     "steps": [
+      "Die Datenverantwortlichen mappen je Anlageklasse jedes Pflichtfeld auf ein Quellsystem und erstellen eine Lückenliste mit Verantwortlichen.",
+      "Die IT richtet Validierungen ein, die NPH1 gegen NP1, NPH2 gegen NP2 und NP41 gegen die Sicherheitenkennung der Basiswertvorlage abgleichen und Änderungen der Kennungen in NPH2 und NP41 verhindern[2].",
+      "Das NPE-Reporting prüft je Kredit, ob die vier Zeitreihen über 36 Monate vor dem Pool-Stichtag vollständig, absteigend ab dem jüngsten Monat und im Format 9(11).99 vorliegen[2].",
+      "Das Leasing-Reporting testet die Saldoberechnung für AL57, sodass Zinsrückstände und Strafbeträge ausgeschlossen und am Fahrzeug besicherte Kapitalbestandteile enthalten sind[2]."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Verbriefungsreporting und Wahl der Vorlage",
+     "change": "Vorlagen entfallen, XML ist nicht mehr vorgeschrieben und EU-Vorlagen können für alle beibehaltenen UK-Vorlagen genutzt werden[1].",
+     "steps": [
+      "Das Reporting erstellt ein Inventar aller Transaktionen mit heute genutzten SECN-Vorlagen, Formaten und Empfängern.",
+      "Die Transaktionsverantwortlichen entscheiden je Transaktion zwischen UK- und EU-Vorlage und dokumentieren Begründung und Datenquellen.",
+      "Für gestrichene Vorlagen wie Investorenberichte und Ereignismeldungen bestimmt die Rechtsabteilung die verbleibenden inhaltlichen und vertraglichen Pflichten. Das Ergebnis ist ein neuer Berichtskalender.",
+      "Die IT plant Tests so, dass die neuen Strecken vor dem 25.05.2027 abgenommen sind, und hält die bisherigen bis zum bestätigten Stichtag betriebsbereit."
+     ]
+    },
+    {
+     "name": "Meldung an Securitisation Repositories",
+     "change": "Die verpflichtende Meldung an Repositories wird abgeschafft[1].",
+     "steps": [
+      "Das Reporting listet alle Meldestrecken, Repositories und Dienstleister je Transaktion auf.",
+      "Die Rechtsabteilung prüft, ob Transaktionsdokumente oder Dienstleisterverträge eine Repository-Meldung unabhängig von der Regulierung verlangen, und benennt den Anpassungsbedarf.",
+      "Das Projektteam erstellt einen Abschaltplan, der erst nach Bestätigung von Erlass und Stichtag ausgelöst wird und die weitere Bereitstellung der Informationen an Investoren sicherstellt."
+     ]
+    },
+    {
+     "name": "Strukturierung neuer Transaktionen",
+     "change": "Gezielte Wiederverbriefungen werden mit Schutzvorkehrungen zulässig. Hinzu kommen technische Änderungen zu Kreditvergabe und L-förmigem Selbstbehalt[1].",
+     "steps": [
+      "Das Produktmanagement erfasst laufende und geplante Strukturen, die eine Wiederverbriefung oder einen L-förmigen Selbstbehalt nutzen könnten.",
+      "Die Rechtsabteilung leitet aus dem Regeltext die zulässigen Arten, Bedingungen und Schutzvorkehrungen ab und erstellt dazu ein Freigabememo.",
+      "Die Kreditfunktion gleicht ihre Vergabeprozesse mit dem geänderten SECN 8.2 ab und dokumentiert Abweichungen mit Maßnahmen."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Investment- und Due-Diligence-Richtlinie für Verbriefungen",
+     "change": "Detailvorgaben weichen einem prinzipienbasierten Ansatz, der ab 01.01.2027 gelten soll[1].",
+     "steps": [
+      "Der Richtlinieneigner formuliert Grundsätze zur eigenen Risikobewertung, zum Informationsbedarf und zur Dokumentation.",
+      "Er ergänzt eine Übergangsklausel, die die Anwendung an den formellen Erlass der Regeln knüpft.",
+      "Das zuständige Gremium beschließt die Fassung rechtzeitig vor dem 01.01.2027 und legt fest, wer Abweichungen von den internen Prüfstandards genehmigen darf."
+     ]
+    },
+    {
+     "name": "Reporting- und Transparenzrichtlinie",
+     "change": "Vorlagenbestand, Datenformat und Meldewege ändern sich, die meisten SECN-Änderungen ab 25.05.2027[1].",
+     "steps": [
+      "Die Reportingfunktion ersetzt Verweise auf SECN 12 und gestrichene Annexes durch die finalen Fundstellen[2].",
+      "Sie regelt die Zulassung von EU-Vorlagen, die Formatwahl ohne XML-Pflicht und die Verantwortung für Feldqualität.",
+      "Compliance prüft die Angaben zu privaten Meldungen gegen die finale PRA/FCA-Vorlage und gibt die Richtlinie frei."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Überwacht Treasury-Verordnung und FCA-Beschluss, steuert die Gap-Analyse für beide Stichtage und gleicht offene Punkte am vollständigen PDF ab.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Produktmanagement / Fachbereiche",
+     "detail": "Passen Investment-Due-Diligence, Strukturierung, Vorlagenwahl und Berichtsabläufe an. Betroffen sind Investoren- und Herstellerseite einschließlich CLO-Geschäft.",
+     "workload": "hoch"
+    },
+    {
+     "name": "IT",
+     "detail": "Setzt Feldmappings, Validierungen und Formatumstellung bis zum 25.05.2027 um und plant das Ende der Repository-Schnittstellen.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Rechtsabteilung",
+     "detail": "Prüft Transaktions- und Dienstleisterverträge, ordnet UK- und PRA-Anwendbarkeit ein und bewertet Wiederverbriefung, L-Selbstbehalt und Dokumentenbereitstellung.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Vorstand / Aufsichtsrat",
+     "detail": "Entscheidet im Rahmen der internen Zuständigkeiten über geänderte Investmentgrundsätze und eine mögliche Nutzung neuer Strukturen.",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, fca.org.uk",
+    "url": "https://www.fca.org.uk/publications/policy-statements/ps26-25-rules-reforming-uk-securitisation-framework"
+   },
+   {
+    "label": "ps26-25",
+    "url": "https://www.fca.org.uk/publication/policy/ps26-25.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-01",
+   "model": "sonnet",
+   "source": "HTML, 2 Quelle(n), 44419 Zeichen, gekürzt auf 44631",
+   "dropped": 3,
+   "tokens": 43179
+  }
+ },
+ "uksolvency-2026-05-21-ps13-26-neue-vorgaben-fuer-zweigstellen-auslaendischer-versicherer": {
+  "h1": "PS13/26: PRA-Regeln für UK-Zweigstellen von Drittlandversicherern",
+  "seo_title": "PS13/26: PRA-Regeln für Drittland-Versicherer",
+  "meta_description": "PS13/26: Seit 21.05.2026 gilt für UK-Zweigstellen die Subsidiarisierungsschwelle von 600 Mio. Pfund. Die meisten weiteren Änderungen gelten ab 31.12.2026.",
+  "lead": "Die PRA hat am 21.05.2026 mit PS13/26 ihre finale Policy für UK-Zweigstellen von Versicherern und Rückversicherern aus Drittländern veröffentlicht. Die höhere Subsidiarisierungsschwelle von 600 Mio. Pfund gilt seit diesem Tag, die meisten weiteren Änderungen gelten ab 31.12.2026.",
+  "aka": [
+   "PS13/26",
+   "CP20/25",
+   "Insurance third-country branches",
+   "PRA Subsidiarisierungsschwelle",
+   "Solvency UK Drittland-Zweigstellen"
+  ],
+  "summary": "Die PRA kann ab einer bestimmten Höhe FSCS-geschützter Versicherungsverbindlichkeiten eine Tochtergesellschaft statt einer Zweigstelle erwarten[1]. Diese Schwelle liegt seit dem 21.05.2026 bei 600 statt 500 Mio. Pfund.\n\nDie PRA streicht die Quartalsmeldungen für alle Zweigstellen. Die Konsultation sah zudem vor, die bisherige Berichtserleichterung per Zustimmungsverfahren (Modification by Consent, MbC) durch Regeln mit quantitativen Schwellen zu ersetzen und deren Meldeanforderungen anzupassen[1].\n\nZweigstellen, die auf das vollständige Berichtswesen wechseln, müssen dieses für Geschäftsjahre mit Ende ab dem 31.12.2027 liefern. Die meisten weiteren Änderungen gelten bereits ab dem 31.12.2026.\n\nCP20/25 schlug außerdem vor, die Erleichterung für reine Rückversicherungszweigstellen dauerhaft in die Regeln zu übernehmen und die Erwartungen an ORSA-Bericht und Abwicklungsbericht zu klären[1]. Die bisherige MbC-Vorlage befreit von den Regeln 8.1 bis 8.3 des Teils Third Country Branches und läuft spätestens mit Ablauf des 31.07.2029 aus[3].\n\nPS13/26 betrifft bestehende Drittland-Zweigstellen und Versicherer ohne Hauptsitz im UK oder in Gibraltar, die eine UK-Zweigstelle betreiben wollen[1]. Für Swiss general insurers im Sinne des PRA Rulebook gelten andere Anforderungen[1].",
+  "overview": [
+   "PS13/26 ist das Policy Statement der Prudential Regulation Authority (PRA) zur Konsultation CP20/25 und beantwortet die dazu eingegangenen Stellungnahmen[1]. CP20/25 stützte sich auf Erfahrungen aus der Einführung der Solvency-II-Reformen und des geänderten Rahmens für Drittland-Zweigstellen[1]. Die Vorschläge sollten neu erkannte Unstimmigkeiten beheben, den Rahmen weiter straffen und die Erwartungen an Zweigstellen klären[1]. Die höhere Subsidiarisierungsschwelle sollte die Inflation seit ihrer Festlegung abbilden[1]. Insgesamt erwartete die PRA, dass die Vorschläge die internationale Wettbewerbsfähigkeit und das Wachstum der britischen Wirtschaft unterstützen[1].",
+   "Das Policy Statement enthält die finale Policy als aktualisierte Dokumente und geänderte Regeln[1]. Betroffen sind die Teile Third Country Branches und Reporting des PRA Rulebook sowie SS44/15, SoP7/24, SoP6/24, SS41/15, SoP1/19 und SS19/16[1]. Der ausgewertete Quelltext ist gekürzt. Er zeigt den Beginn des Überblickskapitels und zwei Vorlagen früherer MbC-Anordnungen, nicht aber den finalen Regeltext. Die unten als Vorschlag bezeichneten Punkte beschreiben deshalb den Stand von CP20/25."
+  ],
+  "facts": [
+   {
+    "label": "Kennung",
+    "value": "PS13/26, Policy Statement der PRA zu CP20/25"
+   },
+   {
+    "label": "Veröffentlichung",
+    "value": "21.05.2026"
+   },
+   {
+    "label": "Subsidiarisierungsschwelle",
+    "value": "600 Mio. Pfund statt 500 Mio. Pfund, seit 21.05.2026"
+   },
+   {
+    "label": "Weitere Änderungen",
+    "value": "Überwiegend ab 31.12.2026"
+   },
+   {
+    "label": "Vollständiges Berichtswesen",
+    "value": "Bei Wechsel für Geschäftsjahre mit Ende ab 31.12.2027"
+   },
+   {
+    "label": "Ausnahme",
+    "value": "Swiss general insurers: abweichende Anforderungen"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Drittland-Zweige",
+    "note": "Bestehende Versicherungszweigstellen im UK",
+    "status": "betroffen",
+    "detail": "PS13/26 ist für alle Third-country branch undertakings im Sinne des PRA Rulebook relevant."
+   },
+   {
+    "name": "UK-Antragsteller",
+    "note": "Versicherer, die eine UK-Zweigstelle planen",
+    "status": "betroffen",
+    "detail": "Erfasst sind Erst- und Rückversicherer ohne Hauptsitz im UK oder in Gibraltar, die als Zweigstelle im UK tätig werden wollen."
+   },
+   {
+    "name": "Reine Rück-Zweige",
+    "note": "Eigener Vorschlag zur bisherigen MbC",
+    "status": "betroffen",
+    "detail": "CP20/25 schlug vor, die Erleichterung aus der MbC für reine Rückversicherungszweigstellen dauerhaft in die Regeln zu übernehmen."
+   },
+   {
+    "name": "Swiss gen. insurer",
+    "note": "Es gelten andere Anforderungen",
+    "status": "nicht betroffen",
+    "detail": "Die Vorschläge gelten nicht für Swiss general insurers im Sinne des PRA Rulebook."
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Subsidiarisierungsschwelle",
+    "title": "Schwelle steigt auf 600 Mio. Pfund",
+    "text": "Die Schwelle bezieht sich auf Versicherungsverbindlichkeiten, die durch das Financial Services Compensation Scheme (FSCS) gedeckt sind. Oberhalb davon kann die PRA erwarten, dass das Drittlandunternehmen eine Tochtergesellschaft statt einer Zweigstelle gründet[1]. CP20/25 schlug wegen der Inflation eine Anhebung von 500 auf 600 Mio. Pfund vor[1]. Der höhere Wert gilt seit dem 21.05.2026. Institute sollten interne Limite, Prognosen und Eskalationsmarken auf den neuen Wert umstellen. Die Formulierung „may expect“ beschreibt eine mögliche Erwartung der PRA, keinen im Text belegten Automatismus[1]."
+   },
+   {
+    "ref": "Reporting",
+    "title": "Quartalsmeldungen entfallen",
+    "text": "Die PRA streicht die Quartalsmeldungen für alle Zweigstellen. Alle Konsultationsteilnehmer hatten die Einstellung der Quartalsberichte im Rahmen der Berichtsänderungen begrüßt[1]. Die MbC-Vorlage von 2024 verweist noch auf quartalsweise Templates mit einer Frist von 30 Geschäftstagen nach Quartalsende[2]. Institute sollten Meldekalender und Produktionsstrecken anpassen. Vor dem Abschalten ist anhand des finalen Regeltexts zu klären, ab welcher Periode der Wegfall greift und wie er die Q2-Einreichung behandelt."
+   },
+   {
+    "ref": "Reporting 2.2(1), CP20/25",
+    "title": "Schwellenbasierte Regeln statt Reporting-MbC",
+    "text": "CP20/25 schlug neue Regeln mit quantitativen Schwellen vor. Sie sollen die MbC zu Solvency II Reporting 2.2(1) für Drittland-Versicherungszweigstellen ersetzen und die darin festgelegten Meldeanforderungen ändern[1]. Mehrere Teilnehmer begrüßten die Übernahme der MbCs in das PRA Rulebook[1]. Die Höhe der Schwellen steht nicht im vorliegenden Auszug. Institute müssen sie im finalen Teil Reporting nachschlagen und ihre Einstufung dokumentieren."
+   },
+   {
+    "ref": "Vollständiges Berichtswesen",
+    "title": "Wechsel in das volle Reporting",
+    "text": "Zweigstellen, die auf das vollständige Berichtswesen wechseln, müssen es für Geschäftsjahre mit Ende ab dem 31.12.2027 liefern. In der Konsultation hatte ein Teilnehmer auf den Cliff-Edge-Effekt für die wenigen Zweigstellen hingewiesen, die durch den Vorschlag in das volle Reporting wechseln würden[1]. Betroffene sollten früh klären, welche zusätzlichen Daten, Systeme und Ressourcen sie benötigen."
+   },
+   {
+    "ref": "CP20/25, Meldetemplates",
+    "title": "Zwei jährliche Templates erneut vorgesehen",
+    "text": "Zu den Berichtsvorschlägen gehörte, zwei jährliche Meldetemplates wieder einzuführen[1]. Die Teilnehmer hielten dies für kostspielig, die meisten stimmten aber dem Ziel zu[1]. Der Auszug nennt weder die Templates noch die finale Entscheidung. Institute sollten beides im finalen Regeltext feststellen, bevor sie den Datenbedarf für den Jahresbericht festlegen."
+   },
+   {
+    "ref": "Third Country Branches 8.1 bis 8.3",
+    "title": "Erleichterung für reine Rückversicherer",
+    "text": "CP20/25 schlug vor, die Erleichterung aus der MbC für reine Rückversicherungszweigstellen durch eine Regeländerung dauerhaft zu verankern[1]. Die MbC-Vorlage befreit von den Regeln 8.1 bis 8.3 des Teils Solvency II UK Firms, Third Country Branches[3]. Sie wirkt ab 31.12.2024 und endet mit Ablauf des 31.07.2029 oder früher, wenn die genannten Regeln aufgehoben werden oder für das Unternehmen nicht mehr gelten[3]. Institute mit dieser MbC sollten den finalen Regeltext mit ihrer Anordnung abgleichen."
+   },
+   {
+    "ref": "ORSA und Abwicklungsbericht",
+    "title": "Erwartungen an zwei Berichte",
+    "text": "CP20/25 schlug vor, die Erwartungen an Drittland-Zweigstellen für den Bericht zum Own Risk and Self Assessment (ORSA) und für den Abwicklungsbericht (resolution report) zu klären[1]. Die finale Policy umfasst unter anderem aktualisierte Fassungen von SS19/16 zum ORSA und SS41/15[1]. Der Auszug nennt die inhaltlichen Erwartungen nicht. Institute sollten ihre Berichtsvorlagen gegen die finalen Dokumente abgleichen."
+   },
+   {
+    "ref": "EIOPA Branch Guidelines",
+    "title": "Leitlinien teils übernehmen, Rest abschalten",
+    "text": "CP20/25 schlug vor, ausgewählte relevante und noch verbliebene EIOPA-Leitlinien zur Aufsicht über Drittland-Zweigstellen in Regeln und Policy der PRA neu zu fassen[1]. Die übrigen Branch Guidelines sollten nicht mehr angewendet werden[1]. Institute mit internen Verweisen auf diese Leitlinien sollten jeden Verweis der neuen PRA-Fundstelle zuordnen oder als entfallen kennzeichnen."
+   },
+   {
+    "ref": "PS13/26, Anhänge 1 bis 7",
+    "title": "Geänderte Regeln und Aufsichtsdokumente",
+    "text": "Anhang 1 enthält die Änderungen an den Rulebook-Teilen Third Country Branches und Reporting[1]. Die Anhänge 2 bis 7 enthalten SS44/15, SoP7/24, SoP6/24, SS41/15, SoP1/19 und SS19/16[1]. Sie betreffen unter anderem Zweigstellenzulassung und -aufsicht, Meldebefreiungen, Governance, ORSA und die Auslegung von EU-Leitlinien[1]. CP20/25 sah auch vor, kleinere Unstimmigkeiten in verschiedenen Bereichen der Zweigstellen-Policy zu beheben[1]."
+   }
+  ],
+  "todos": [
+   "Interne Limite und Prognosen für FSCS-geschützte Verbindlichkeiten auf die Schwelle von 600 Mio. Pfund umstellen.",
+   "Bis zum 31.12.2026 eine Gap-Analyse gegen die finalen Regeln und die Dokumente in den Anhängen 1 bis 7 abschließen.",
+   "Meldekalender um den Wegfall der Quartalsmeldungen bereinigen und den Beginn des Wegfalls am Regeltext belegen.",
+   "Die Einstufung nach den Berichtsschwellen feststellen und bei Wechsel in das volle Reporting ein Umsetzungsprojekt für Geschäftsjahre mit Ende ab 31.12.2027 starten.",
+   "Bestehende MbC-Anordnungen erfassen und je Anordnung Ablösung, Laufzeit und Folgemaßnahme dokumentieren."
+  ],
+  "timeline": [
+   {
+    "date": "31.12.2024",
+    "label": "MbC-Vorlagen wirksam",
+    "kind": "schritt"
+   },
+   {
+    "date": "21.05.2026",
+    "label": "PS13/26, neue Schwelle gilt",
+    "kind": "kern"
+   },
+   {
+    "date": "31.12.2026",
+    "label": "Meiste weitere Änderungen",
+    "kind": "frist"
+   },
+   {
+    "date": "31.12.2027",
+    "label": "Volles Reporting: GJ-Ende ab",
+    "kind": "frist"
+   },
+   {
+    "date": "31.07.2029",
+    "label": "Spätestes Ende Rück-MbC",
+    "kind": "schritt"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "1: Overview: Gegenstand, Ziele und Dokumente (1.1 bis 1.3)",
+    "items": [
+     "PS13/26 gibt Rückmeldung zu den Antworten auf CP20/25 zur Umsetzung der Policy für Drittland-Versicherungszweigstellen und zu weiteren Aktualisierungen[1].",
+     "CP20/25 sollte neu erkannte Unstimmigkeiten aus den Reformen beheben, den Rahmen straffen und Erwartungen klären[1].",
+     "Die Subsidiarisierungsschwelle sollte wegen der Inflation von 500 auf 600 Mio. Pfund steigen[1].",
+     "Die PRA erwartete von den Vorschlägen insgesamt Unterstützung für Wettbewerbsfähigkeit und Wachstum der britischen Wirtschaft[1].",
+     "Die finale Policy ändert die Rulebook-Teile Third Country Branches und Reporting und umfasst SS44/15, SoP7/24 und SoP6/24[1].",
+     "Hinzu kommen SS41/15, SoP1/19 und SS19/16[1]."
+    ]
+   },
+   {
+    "heading": "1: Overview: Anwendungsbereich (1.4)",
+    "items": [
+     "Das Dokument ist für alle Third-country branch undertakings im Sinne des PRA Rulebook relevant[1].",
+     "Es betrifft auch Erst- und Rückversicherer ohne Hauptsitz im UK oder in Gibraltar, die als Zweigstelle im UK tätig werden wollen[1].",
+     "Die Vorschläge gelten nicht für Swiss general insurers im Sinne des PRA Rulebook, für die andere Anforderungen bestehen[1]."
+    ]
+   },
+   {
+    "heading": "1: Overview: Background (1.5 bis 1.7)",
+    "items": [
+     "Vorgeschlagen waren die höhere Schwelle und schwellenbasierte Berichtsregeln anstelle der Reporting-MbC einschließlich geänderter Meldeanforderungen[1].",
+     "Die Erleichterung für reine Rückversicherungszweigstellen sollte dauerhaft in den Regeln verankert werden[1].",
+     "Die Erwartungen an ORSA-Bericht und Abwicklungsbericht sollten klarer werden[1].",
+     "Ausgewählte EIOPA Branch Guidelines sollten in PRA-Regeln und -Policy übergehen, die übrigen nicht mehr gelten. Außerdem sollten kleinere Unstimmigkeiten entfallen[1].",
+     "Die PRA berücksichtigt Stellungnahmen, veröffentlicht sie mit ihrer Antwort und veröffentlicht Einzelheiten zu wesentlichen Änderungen[1].",
+     "Zu den gesetzlich zu berücksichtigenden Aspekten verweist die PRA auf die Erläuterung in CP20/25, gegebenenfalls unter Einbezug der Konsultationsantworten[1]."
+    ]
+   },
+   {
+    "heading": "1: Overview: Summary of responses (1.8 bis 1.10)",
+    "items": [
+     "Die PRA nennt 14 Antworten. Namen mit Zustimmung stehen in Anhang 9, zudem erwähnt sie 6 Antworten ohne Zustimmung zur Namensnennung[1].",
+     "Die höhere Schwelle fand starke Unterstützung, weil sie die langfristige Planungssicherheit und eine effizientere Kapitalnutzung fördere[1].",
+     "Einige Teilnehmer forderten eine noch stärkere Anhebung im Einklang mit der Inflation[1].",
+     "Mehrere begrüßten die Übernahme der MbCs in das Rulebook. Ein Teilnehmer verwies auf den Cliff-Edge-Effekt beim Wechsel in das volle Reporting[1].",
+     "Die Wiedereinführung zweier jährlicher Templates galt als kostspielig, wobei die meisten dem Ziel zustimmten[1].",
+     "Den Wegfall der Quartalsmeldungen begrüßten alle Teilnehmer[1]."
+    ]
+   },
+   {
+    "heading": "MbC-Vorlage zu Reporting 2.2(1): Grundlage und Regeländerungen",
+    "items": [
+     "Die Anordnung beruht auf Section 138A FSMA, wirkt ab 31.12.2024 und bezieht sich auf das Teil Reporting in der Fassung vom 31.12.2024[2].",
+     "Sie endet, wenn eine der in Nr. 4 genannten Regeln aufgehoben wird oder für das Unternehmen aus anderen Gründen als der Anordnung nicht mehr gilt[2].",
+     "Nach geändertem Reporting 2.2(1) umfassen Quartals- und Jahreseinreichungen von Drittland-Zweigstellen nur die aufgeführten Templates in den angegebenen Fristen[2].",
+     "Reporting 2.5A nennt regelmäßige jährliche, halbjährliche und quartalsweise Templates nach Maßgabe von 2.2(1) sowie den Kapiteln 2A und 7[2].",
+     "Nach 2.5B sind Quartalstemplates der Art. 6 Abs. 1, 21A Abs. 6 und 37 in Kapitel 2A binnen 30 Geschäftstagen nach Quartalsende einzureichen, unter Verweis auf 2.2(1)[2].",
+     "Die Art. 37 bis 50 in Kapitel 2A gelten, soweit anwendbar, vorbehaltlich 2.2(1) für Drittland-Zweigstellen außer Swiss general insurers[2]. Für Begriffe gelten die Auslegungsregeln des Rulebook[2]."
+    ]
+   },
+   {
+    "heading": "MbC-Vorlage zu Reporting 2.2(1): Templates im bisherigen Umfang",
+    "items": [
+     "In der Spalte zu Quartal 2 erscheinen IR.01.01.08 (Inhalt der Einreichung), IR.01.02.07 (Basisinformationen) und IR.02.01.08 (Bilanz)[2].",
+     "Jährlich aufgeführt sind IR.01.01.07, IR.01.02.07, IR.01.03.01, IR.01.04.07, IR.02.01.07, IR.02.03.07 und IR.05.03.01[2].",
+     "Ebenfalls jährlich: IR.05.04.07, IR.05.07.01, IR.05.08.01, IR.05.09.01, IR.12.01.01, IR.12.05.01 und IR.12.06.01[2].",
+     "Ferner IR.14.01.01, IR.16.01.01, IR.17.01.01, IR.18.02.01, IR.19.02.01 (allgemeine Haftpflicht, Unterklassen) und IR.21.04.01 (Cyber-Zeichnungsrisiko)[2].",
+     "Hinzu kommen IR.30.05.01, IR.31.01.01, IRR.01.01.07, IRR.12.01.01 und IRR.17.01.01. Die Wiedergabe enthält anschließend Auslassungszeichen[2]."
+    ]
+   },
+   {
+    "heading": "MbC-Vorlage für reine Rückversicherungszweigstellen",
+    "items": [
+     "Rechtsgrundlage ist Section 138A FSMA. Nach Abs. 1 kann die PRA mit Zustimmung des Unternehmens Regeln ausschließen oder ändern[3].",
+     "Nach Abs. 7 Buchst. b kann sie eine Anordnung mit Zustimmung ändern, und die Vorlage sieht eine solche Änderung vor[3].",
+     "Sie befreit von den Regeln 8.1 bis 8.3 des Teils Third Country Branches in der Fassung vom 31.12.2024[3].",
+     "Sie wirkt ab 31.12.2024 und endet mit Ablauf des 31.07.2029 oder früher bei Aufhebung oder Nichtanwendbarkeit der genannten Regeln[3].",
+     "Für Begriffe gelten die Auslegungsregeln des PRA Rulebook[3]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Ab wann gilt die neue Subsidiarisierungsschwelle?",
+    "a": "Seit dem 21.05.2026 liegt sie bei 600 statt 500 Mio. Pfund FSCS-geschützter Verbindlichkeiten."
+   },
+   {
+    "q": "Muss oberhalb der Schwelle immer eine Tochtergesellschaft gegründet werden?",
+    "a": "Der Quelltext sagt, dass die PRA oberhalb der Schwelle eine Tochtergesellschaft erwarten kann. Einen Automatismus beschreibt er nicht[1]."
+   },
+   {
+    "q": "Gilt PS13/26 auch für Antragsteller?",
+    "a": "Ja. Relevant ist es auch für Versicherer und Rückversicherer ohne Hauptsitz im UK oder in Gibraltar, die als Zweigstelle im UK tätig werden wollen. Für Swiss general insurers gelten andere Anforderungen[1]."
+   },
+   {
+    "q": "Wann ist das vollständige Reporting erstmals zu liefern?",
+    "a": "Zweigstellen, die dorthin wechseln, müssen es für Geschäftsjahre mit Ende ab dem 31.12.2027 liefern."
+   }
+  ],
+  "impact": "mittel",
+  "open_points": [
+   "Der Quelltext ist gekürzt und reicht im PS nur bis Nr. 1.10. Finaler Regeltext, Feedback, Änderungen gegenüber dem Entwurf und Anhänge fehlen. Berichtsschwellen, Templates, ORSA- und Abwicklungsberichtsinhalte sind daher nicht belegt.",
+   "Geltungsdaten und Wegfall der Quartalsmeldungen stützen sich auf die Seite. Der genaue Beginn des Wegfalls und die Folge für die Q2-Einreichung sind im Auszug nicht belegt.",
+   "Die MbC-Dokumente sind Vorlagen mit Platzhaltern. Unter- und Durchstreichungen sind im Text nicht erkennbar, die Templateliste enthält Auslassungen. Ihre Ablösung durch die finalen Regeln ist nicht belegt."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Überwachung der FSCS-geschützten Verbindlichkeiten",
+     "change": "Die Schwelle, ab der die PRA eine Tochtergesellschaft erwarten kann [1], liegt seit dem 21.05.2026 bei 600 statt 500 Mio. Pfund.",
+     "steps": [
+      "Das Risikocontrolling ersetzt in Limitsystemen und Berichten den Wert von 500 Mio. Pfund durch 600 Mio. Pfund.",
+      "Die zuständige Funktion stellt dem aktuellen Bestand FSCS-geschützter Verbindlichkeiten eine Planprognose gegenüber und dokumentiert den Abstand zur Schwelle.",
+      "Das Institut legt eine eigene Frühwarnmarke mit Eskalation an die Geschäftsleitung fest, damit eine mögliche Erwartung zur Subsidiarisierung rechtzeitig sichtbar wird.",
+      "Compliance hält fest, dass die Quelle von einer möglichen Erwartung der PRA spricht, und dokumentiert die Bewertung bei Annäherung an die Schwelle[1]."
+     ]
+    },
+    {
+     "name": "Einstufung nach quantitativen Berichtsschwellen",
+     "change": "CP20/25 sah vor, die Reporting-MbC durch Regeln mit quantitativen Schwellen zu ersetzen und die Meldeanforderungen zu ändern[1].",
+     "steps": [
+      "Das Meldewesen entnimmt die finalen Schwellen und Bezugsgrößen dem geänderten Teil Reporting in Anhang 1 des PS[1].",
+      "Es berechnet die Einstufung der Zweigstelle und legt Datenquellen, Stichtag und Ergebnis nachvollziehbar ab.",
+      "Compliance lässt die Einstufung durch eine zweite Person bestätigen und legt anhand des Regeltexts fest, wann sie neu zu prüfen ist.",
+      "Ergibt sich ein Wechsel in das volle Reporting, meldet die Funktion dies an die Leitung und stößt die Umsetzung für Geschäftsjahre mit Ende ab 31.12.2027 an."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Aufsichtliche Meldeproduktion der Zweigstelle",
+     "change": "Die Quartalsmeldungen entfallen für alle Zweigstellen. Die bisherige MbC-Vorlage ordnet den Umfang noch nach Quartals- und Jahreseinreichungen[2].",
+     "steps": [
+      "Das Meldewesen belegt am finalen Regeltext, welche Perioden vom Wegfall erfasst sind und wie die in der MbC-Vorlage genannte Q2-Einreichung zu behandeln ist[2].",
+      "Es passt danach Meldekalender, Zuständigkeiten und Fristenüberwachung an und dokumentiert jede entfallene Einreichung mit Fundstelle.",
+      "Die IT deaktiviert nicht mehr benötigte Produktionsläufe erst nach dieser Bestätigung und sichert Daten, die für verbleibende Berichte nötig sind.",
+      "Das Meldewesen gleicht den Jahresumfang mit der bisherigen Templateliste ab [2] und weist neue, entfallene und geänderte Templates in einer Mapping-Tabelle aus."
+     ]
+    },
+    {
+     "name": "Umstellung auf das vollständige Berichtswesen",
+     "change": "Wechselnde Zweigstellen müssen das volle Berichtswesen für Geschäftsjahre mit Ende ab dem 31.12.2027 liefern. Ein Teilnehmer hatte auf den Cliff-Edge-Effekt hingewiesen[1].",
+     "steps": [
+      "Betroffene Zweigstellen vergleichen ihren heutigen Meldeumfang mit dem vollen Umfang nach finalem Regeltext und erstellen eine Liste der Datenlücken.",
+      "Meldewesen und IT erstellen einen Projektplan mit Budget, Verantwortlichen und Testläufen, der vor dem ersten betroffenen Geschäftsjahresende abgeschlossen ist.",
+      "Die Zweigstellenleitung erhält regelmäßig den Umsetzungsstand und entscheidet über zusätzliche Ressourcen."
+     ]
+    },
+    {
+     "name": "ORSA- und Abwicklungsberichterstattung",
+     "change": "CP20/25 sah vor, die Erwartungen an Drittland-Zweigstellen für den ORSA-Bericht und den Abwicklungsbericht zu klären[1].",
+     "steps": [
+      "Das Risikomanagement gleicht die ORSA-Gliederung mit den finalen Fassungen von SS19/16 und SS41/15 ab [1] und dokumentiert Abweichungen.",
+      "Die für den Abwicklungsbericht zuständige Funktion ermittelt die finale Fundstelle im PS-Paket und stellt Inhalt und Turnus dem eigenen Bericht gegenüber.",
+      "Beide Funktionen legen Maßnahmen mit Termin fest und beachten dabei das jeweils im finalen Dokument genannte Geltungsdatum."
+     ]
+    },
+    {
+     "name": "Zulassung und Strukturplanung für UK-Zweigstellen",
+     "change": "PS13/26 betrifft auch Versicherer, die eine UK-Zweigstelle anstreben[1]. Die Policy zur Zulassung und Aufsicht in SoP7/24 ist Teil des Pakets[1].",
+     "steps": [
+      "Antragsteller bewerten in ihrer Strukturentscheidung die erwarteten FSCS-geschützten Verbindlichkeiten gegen die Schwelle von 600 Mio. Pfund.",
+      "Die Rechtsabteilung gleicht Antragsunterlagen mit der finalen Fassung von SoP7/24 ab und überarbeitet veraltete Verweise.",
+      "Die Geschäftsleitung erhält eine dokumentierte Abwägung zwischen Zweigstelle und Tochtergesellschaft einschließlich der Planannahmen."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Meldewesenhandbuch und Verzeichnis der MbC-Anordnungen",
+     "change": "Die Berichtsvorschriften ändern sich, und CP20/25 sah vor, zwei MbC-Erleichterungen in Regeln zu überführen[1].",
+     "steps": [
+      "Das Meldewesen streicht überholte Quartalsprozesse nach Bestätigung des Geltungsbeginns und ergänzt die Einstufungslogik nach finalem Regeltext.",
+      "Compliance erfasst jede erhaltene MbC mit Referenz, befreiten oder geänderten Regeln und Endbedingung[2, 3].",
+      "Für die Rückversicherer-MbC hält Compliance fest, dass sie spätestens mit Ablauf des 31.07.2029 endet, früher bei Aufhebung oder Nichtanwendbarkeit der Regeln[3].",
+      "Das Institut gleicht außerdem bestehende Meldebefreiungen mit der aktualisierten SoP6/24 ab [1] und dokumentiert den Handlungsbedarf."
+     ]
+    },
+    {
+     "name": "Governance-, ORSA- und Zweigstellenrichtlinien",
+     "change": "Die finale Policy aktualisiert SS44/15, SS41/15, SS19/16 und SoP1/19[1]. CP20/25 sah zudem die teilweise Neufassung und im Übrigen die Nichtanwendung der EIOPA Branch Guidelines vor[1].",
+     "steps": [
+      "Compliance sucht in internen Regelwerken alle Verweise auf diese Dokumente und die EIOPA Branch Guidelines.",
+      "Die Fachbereiche ordnen jedem Verweis die finale PRA-Fundstelle zu oder kennzeichnen ihn anhand des finalen Texts als entfallen.",
+      "Die zuständigen Gremien genehmigen die geänderten Richtlinien passend zum jeweiligen Geltungsbeginn, für die meisten weiteren Änderungen bis zum 31.12.2026."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Rechnungswesen / Einkauf",
+     "detail": "Soweit das aufsichtliche Meldewesen hier liegt: Kalender, Templates, Einstufung und gegebenenfalls das Projekt zum vollen Reporting umsetzen.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Compliance führt die Gap-Analyse gegen die Anhänge, pflegt das MbC-Verzeichnis und überwacht die Geltungsdaten.",
+     "workload": "mittel"
+    },
+    {
+     "name": "IT",
+     "detail": "Meldestrecken für Quartalsberichte nach Bestätigung anpassen und bei einem Wechsel zusätzliche Daten für das volle Reporting bereitstellen.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Rechtsabteilung",
+     "detail": "Bestehende MbC-Anordnungen, Verweise auf EIOPA-Leitlinien und Zulassungsunterlagen mit den finalen Regeln abgleichen.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Vorstand / Aufsichtsrat",
+     "detail": "Die Leitung bewertet den Abstand zur Schwelle von 600 Mio. Pfund, die Rechtsformfrage und Ressourcen für das Reporting.",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, bankofengland.co.uk",
+    "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/may/insurance-third-country-branches-policy-statement"
+   },
+   {
+    "label": "direction-for-modification-by-consent-of-solvency-ii-reporting-2-2-1-for-third-country",
+    "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/authorisations/waivers-and-modifications-of-rules/2024/direction-for-modification-by-consent-of-solvency-ii-reporting-2-2-1-for-third-country.pdf"
+   },
+   {
+    "label": "direction-for-modification-by-consent-for-pure-reinsurance-branches",
+    "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/authorisations/waivers-and-modifications-of-rules/2024/direction-for-modification-by-consent-for-pure-reinsurance-branches.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-01",
+   "model": "sonnet",
+   "source": "HTML, 3 Quelle(n), 44177 Zeichen, gekürzt auf 12308",
+   "dropped": 0,
+   "tokens": 24534
+  }
+ },
+ "uksolvency-2026-07-29-ps18-26-aenderungen-an-berichtswesen-offenlegung-und-eigenmittel-genehmigungen": {
+  "h1": "Solvency UK: Änderungen an Meldewesen, Offenlegung und Eigenmitteln (PS18/26)",
+  "seo_title": "PS18/26: Solvency UK Meldewesen zum Jahresende 2026",
+  "meta_description": "PRA PS18/26: MA-Templates ersetzen MALIR 1 bis 7, IR.22.02 entfällt, Reporting-Regeln gelten ab 31.12.2026, eine Eigenmittel-Genehmigung wird gestrichen.",
+  "lead": "Die PRA hat am 29.07.2026 mit PS18/26 Änderungen am Solvency-UK-Berichtswesen und an der Offenlegung sowie den Wegfall einer Genehmigungspflicht bei Eigenmitteln finalisiert. Betroffen sind vor allem britische Versicherer, Gruppen und Lloyd’s; das Änderungsinstrument zum Reporting Part tritt am 31.12.2026 in Kraft.",
+  "aka": [
+   "PS18/26",
+   "PRA2026/20",
+   "Solvency UK Reporting Amendments 2026",
+   "CP22/25 Policy Statement",
+   "MALIR Nachfolger MA-Templates"
+  ],
+  "summary": "Die PRA finalisiert Änderungen am Meldewesen und an der Offenlegung aus CP22/25. Bei einer Reihe von Vorschlägen folgt sie dem Entwurf, daneben gibt es Abweichungen. Die Umsetzung zielt auf die Jahresendmeldungen 2026 mit einem einzigen Taxonomie-Update[1].\n\nFirmen mit Matching-Adjustment-Genehmigung (MA) melden jährlich MA.00.01, MA.00.02, MA.01.01, MA.02.01 und MA.03.01 samt erläuternder Dokumentation. Diese Templates treten an die Stelle von MALIR 1 bis 7, die Frist im geänderten Wortlaut beträgt 130 Geschäftstage nach Geschäftsjahresende[2].\n\nDas Template IR.22.02 zur Projektion künftiger Zahlungsströme für den Best Estimate je MA-Portfolio wird samt Ausfüllhinweisen gestrichen. Zudem ändert das Instrument Vorgaben zu AoC.01 sowie Template-Verweise für Zweigniederlassungen aus Drittstaaten und aktualisiert zahlreiche Links auf Templates und Hinweise[2].\n\nDie Genehmigungspflicht für eine Einstufung von Eigenmitteln entfällt. Die PRA setzt diesen Vorschlag 1 aus CP4/26 weitgehend wie konsultiert um und ändert dazu auch die Teile Own Funds, Group Supervision und Reporting ihres Rulebook[1].\n\nDie PRA bestätigt außerdem die Aufhebung von SS37/15 zu Meldecodes für interne Modelle. Die finalen Unterlagen enthalten zudem SS7/18 zum Matching Adjustment und das zugehörige Formular für ergänzende Angaben[1].",
+  "overview": [
+   "PS18/26 beantwortet die Rückmeldungen zu zwei Konsultationen: CP22/25 zum Berichtswesen und zur Offenlegung sowie Vorschlag 1 aus CP4/26 zu den Eigenmitteln. CP22/25 soll Probleme beheben, die nach der 2024 umgesetzten Reform des Solvency-UK-Meldewesens auftraten. Im Mittelpunkt stehen Klarheit, Konsistenz und Datenqualität. CP4/26 zielt auf bekannte Fehler und Unstimmigkeiten im Eigenmittelrahmen, um vermeidbaren Aufwand zu senken[1].",
+   "Die rechtliche Umsetzung im Meldewesen enthält unter anderem das Instrument PRA2026/20 (PRA Rulebook: Solvency II Firms: Reporting Amendment Instrument 2026). Es stützt sich auf s. 137G, 137T und 192J des Financial Services and Markets Act 2000 und tritt am 31.12.2026 in Kraft. Referenzierte Templates, Anhänge und Ausfüllhinweise sind Bestandteil der Regeln[2]."
+  ],
+  "facts": [
+   {
+    "label": "Dokument",
+    "value": "Policy Statement PS18/26 der PRA vom 29.07.2026"
+   },
+   {
+    "label": "Grundlage",
+    "value": "CP22/25 und Vorschlag 1 aus CP4/26"
+   },
+   {
+    "label": "Instrument",
+    "value": "PRA2026/20, Änderung des Reporting Part"
+   },
+   {
+    "label": "Inkrafttreten",
+    "value": "31.12.2026 (PRA2026/20)"
+   },
+   {
+    "label": "Umsetzungsziel",
+    "value": "Meldungen zum Jahresende 2026, ein Taxonomie-Update"
+   },
+   {
+    "label": "Aufgehoben",
+    "value": "SS37/15 zu Meldecodes für interne Modelle"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Solvency-II-Firmen",
+    "note": "UK-Versicherer im Solvency-UK-Regime",
+    "status": "betroffen",
+    "detail": "PS18/26 ist für UK Solvency II firms relevant. Meldebögen, Offenlegung und Eigenmittelregeln sind je nach Geschäftsmodell anzupassen."
+   },
+   {
+    "name": "Lloyd’s",
+    "note": "Society, Mitglieder und Managing Agents",
+    "status": "betroffen",
+    "detail": "Die PRA nennt die Society of Lloyd’s sowie ihre Mitglieder und Managing Agents ausdrücklich als Adressaten."
+   },
+   {
+    "name": "Versich.-Gruppen",
+    "note": "Erst- und Rückversicherungsgruppen",
+    "status": "betroffen",
+    "detail": "Gruppen sind adressiert. Für interne Modelle regelt der geänderte Wortlaut auch die Gruppenmeldung AoC.01."
+   },
+   {
+    "name": "UK-Holdings",
+    "note": "Britische Holdinggesellschaften",
+    "status": "betroffen",
+    "detail": "UK Holdings sind adressiert und melden gegebenenfalls AoC.01 für Gruppen mit mehr als einer Firma mit internem Modell."
+   },
+   {
+    "name": "Drittland-Zweige",
+    "note": "UK-Zweige ausländischer (Rück-)Versicherer",
+    "status": "betroffen",
+    "detail": "Die Inhalte aus CP22/25 sind auch für Versicherer und Rückversicherer mit UK-Zweigniederlassung aus einem Drittstaat relevant."
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Rulebook Reporting 2A, Art. 18A",
+    "title": "Neue MA-Templates statt MALIR 1 bis 7",
+    "text": "Firmen mit MA-Genehmigung übermitteln jährlich MA.00.01, MA.00.02, MA.01.01, MA.02.01 und MA.03.01 aus Kapitel 9. Sie enthalten Portfoliokennzahlen sowie Detaildaten zu Aktiva und Passiva der MA-Portfolios. Dazu kommt erläuternde Dokumentation nach den Abschnitten MA.00 bis MA.03 in Kapitel 10. Die bisherigen Verweise auf MALIR 1 bis 7 und den Abschnitt MALIR werden ersetzt. Institute müssen Datenmodell, Befüllung und Dokumentation auf die neue Struktur umstellen[2]."
+   },
+   {
+    "ref": "Reporting 2.5A(2)(e), 2.5B(11)",
+    "title": "MA-Meldung: Berichte und Frist",
+    "text": "Nr. 2.5A(2)(e) führt nun die erläuternde Dokumentation zu den fünf MA-Templates als regelmäßigen Bericht. Nr. 2.5B(11) bezeichnet diese als jährliche quantitative Meldebögen. Templates und Dokumentation nach Art. 18A, 42A und 47A sind spätestens 130 Geschäftstage nach Geschäftsjahresende einzureichen. Der Wortlaut knüpft an das erste Geschäftsjahresende ab dem 31.12.2024 an. Wirkt die MA-Genehmigung erst später, zählt das erste Geschäftsjahresende danach, sofern dies der spätere Zeitpunkt ist[2]."
+   },
+   {
+    "ref": "Kap. 9.83, 9.89 bis 9.92, 10.83",
+    "title": "MALIR-Templates und Hinweise gestrichen",
+    "text": "Gestrichen werden MALIR 1 (Firmendaten), 2 (Zahlungsströme der Aktiva), 3 (Zahlungsströme der Passiva), 4 (Ergebnisse des MA-Portfolios), 5 (Matching-Tests), 6 (weitere Angaben zu Aktiva) und 7 (Abstimmung mit IR.06.02) sowie die MALIR-Hinweise. Neu sind MA.00.01 (Basisdaten der Firma), MA.00.02 (MA-Portfolios), MA.01.01 (Portfolio-Aktiva), MA.02.01 (Zahlungsströme) und MA.03.01 (Testergebnisse) mit Hinweisen in Nr. 10.89 bis 10.92. Der Auszug belegt keine Zuordnung zwischen alten und neuen Feldern[2]."
+   },
+   {
+    "ref": "Art. 18 Abs. 1(e); 9.44; 10.44",
+    "title": "IR.22.02 wird gestrichen",
+    "text": "Vorher verlangte Art. 18 Abs. 1(e) ein Template zur Projektion künftiger Zahlungsströme für die Berechnung des Best Estimate je MA-Portfolio, auszufüllen nach Abschnitt IR.22.02. Nachher ist die Bestimmung gestrichen. Auch das Template in Nr. 9.44 und die Hinweise in Nr. 10.44 entfallen. Der Textauszug schreibt die Kennung als „IRR.22.02.01“. Institute sollten die Erzeugung dieses Meldebogens zum Geltungsbeginn stilllegen und vorher klären, ob die Daten an anderer Stelle gebraucht werden[2]."
+   },
+   {
+    "ref": "Art. 19, Art. 35; Nr. 9.82",
+    "title": "AoC.01: Inhalt neu gefasst",
+    "text": "Firmen mit internem Modell übermitteln jährlich AoC.01 zur Analysis of Change nach SCR Internal Models 13A. Der geänderte Wortlaut nennt quantitative Angaben, eine unterstützende qualitative Analyse und erläuternde Dokumentation nach Abschnitt AoC.01 in Kapitel 10. Art. 35 gilt für Gruppen: Meldepflichtig sind Firmen und gegebenenfalls UK Holdings, wenn die Gruppe mehr als eine Firma mit internem Modell umfasst. Nr. 9.82 beschreibt das Template entsprechend. Institute sollten alle drei Bestandteile im Meldepaket sicherstellen[2]."
+   },
+   {
+    "ref": "Reporting 2.5B(3), (8), (9)",
+    "title": "Fristen für QMC.01 und AoC.01",
+    "text": "Im Änderungstext gilt: QMC.01 samt qualitativen Angaben und Dokumentation nach Art. 6 Abs. 3 ist 55 Geschäftstage nach jedem Quartalsende fällig. AoC.01 samt Analyse und Dokumentation ist solo 70 und für Gruppen 100 Geschäftstage nach Geschäftsjahresende fällig. Bei AoC.01 beginnt die Pflicht mit dem ersten Geschäftsjahresende ab dem 31.12.2025. Wirkt die erste Modellgenehmigung erst nach diesem Datum, zählt das erste Geschäftsjahresende nach ihrem Wirksamwerden. Welche Fristbestandteile neu sind, lässt der Auszug nicht sicher erkennen. In Nr. 9 wird die Schreibweise „group’s“ angepasst, redaktionell[2]."
+   },
+   {
+    "ref": "Art. 39 Abs. 1(e), 44 Abs. 1(d), 9.13(c)",
+    "title": "Drittland-Zweige: Verweis auf IR.05.04",
+    "text": "Betroffen ist das Template zu Nichtlebens-Erträgen, Aufwendungen und Geschäftsmodellanalyse für Versicherungs- und reine Rückversicherungszweige. Nr. 9.13(c) streicht IR.05.04.07. In Art. 39 und 44 steht im Auszug „IR.05.04.071“. Das deutet auf den Ersatz der Endung 07 durch 01 hin, also IR.05.04.01. Diese Lesart folgt aus dem Text ohne erkennbare Änderungsmarkierung und ist am Original zu bestätigen. Die Ausfüllhinweise bleiben in Abschnitt IR.05.04 verortet. Art. 39 gilt vorbehaltlich Art. 42B[2]."
+   },
+   {
+    "ref": "Art. 42A, 47A",
+    "title": "MA-Meldung für Drittland-Zweige",
+    "text": "Drittland-Zweigunternehmen mit MA-Genehmigung melden jährlich die fünf neuen MA-Templates samt erläuternder Dokumentation. Art. 42A verlangt die Angaben für die Geschäftstätigkeit jeder Versicherungszweigniederlassung aus einem Drittstaat. Art. 47A verlangt sie für jede reine Rückversicherungszweigniederlassung. Datenhaltung und Meldung müssen also je Zweigniederlassung abgrenzbar sein[2]."
+   },
+   {
+    "ref": "Kap. 9 und 10",
+    "title": "Links auf Templates und Hinweise geändert",
+    "text": "Das Instrument ändert in vielen Nummern der Kapitel 9 und 10 den Verweis „here“ auf Templates und Ausfüllhinweise. Betroffen sind unter anderem IR.01, IR.02, IR.05, IR.06.02, IR.11.01, IR.12, IR.23, IR.25, IR.26, IR.27, IR.28 und IR.30. Da verlinkte Dokumente Teil der Regeln sind, sollten Institute jede verlinkte Fassung mit ihrem Stand vergleichen. Welche Inhalte sich geändert haben, zeigt der Auszug nicht[2]."
+   },
+   {
+    "ref": "CP4/26, Vorschlag 1",
+    "title": "Eigenmittel: Genehmigungspflicht entfällt",
+    "text": "CP4/26 schlug vor, eine Genehmigungspflicht für die Einstufung von Eigenmitteln zu streichen und das Meldewesen anzupassen. Die PRA finalisiert dies weitgehend wie konsultiert. Geändert werden der Reporting Part, der Own Funds Part, der Group Supervision Part sowie Meldebögen und Hinweise. Die Umsetzung ist auf die Jahresendmeldungen 2026 abgestimmt. Institute müssen ihre Einstufungs- und Genehmigungsabläufe anhand der finalen Anhänge anpassen[1]."
+   },
+   {
+    "ref": "PS18/26, Nr. 1.6 und 1.7",
+    "title": "SS7/18, MA-Formular und SS37/15",
+    "text": "Zur finalen Policy gehören SS7/18 zum Matching Adjustment (Anh. 5) und das Formular für ergänzende MA-Angaben aus den Insurance rule permissions and notifications (Anh. 6). Die PRA bestätigt außerdem die Aufhebung von SS37/15 zu Berichtscodes und Komponenten interner Modelle. Institute sollten interne Verweise auf SS37/15 entfernen und Verfahren, die auf SS7/18 oder dem Formular aufbauen, mit den neuen Fassungen abgleichen[1]."
+   }
+  ],
+  "todos": [
+   "Gap-Analyse aller genutzten Templates und Ausfüllhinweise gegen die finalen Fassungen aus Anh. 2 und 4 von PS18/26 erstellen.",
+   "MA-Meldestrecke von MALIR 1 bis 7 auf MA.00.01 bis MA.03.01 samt Dokumentation umstellen und IR.22.02 stilllegen.",
+   "Taxonomie-Update für die Jahresendmeldungen 2026 in Meldesoftware, Datenfeeds und Validierungen einplanen und testen.",
+   "Eigenmittel-Richtlinie und Genehmigungsworkflow an den Wegfall der Genehmigungspflicht anpassen, nach Prüfung von Anh. 3.",
+   "Interne Verweise auf SS37/15, MALIR und gestrichene Templates bereinigen."
+  ],
+  "timeline": [
+   {
+    "date": "02.07.2026",
+    "label": "PRA2026/20 beschlossen",
+    "kind": "schritt"
+   },
+   {
+    "date": "29.07.2026",
+    "label": "PS18/26 veröffentlicht",
+    "kind": "kern"
+   },
+   {
+    "date": "31.12.2026",
+    "label": "Reporting-Instrument in Kraft",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "1: Overview, Gegenstand und Aufbau (Nr. 1.1 bis 1.5)",
+    "items": [
+     "PS18/26 enthält die Rückmeldungen und die finale Policy zu CP22/25 und zu Vorschlag 1 aus CP4/26[1].",
+     "Die PRA stimmt beide Umsetzungen aufeinander ab, damit Firmen alle Meldeänderungen mit einem Taxonomie-Update für die Jahresendmeldungen 2026 umsetzen können[1].",
+     "CP22/25 adressierte von Firmen und PRA erkannte Probleme nach der Reform von 2024, mit Fokus auf Klarheit, Konsistenz und Datenqualität[1].",
+     "CP22/25 schlug zudem vor, bei Drittland-Zweigunternehmen Daten zu projizierten Verbindlichkeiten des Financial Services Compensation Scheme (FSCS) zu erheben. Ziel war eine wirksame Aufsicht über Versicherungszweige[1].",
+     "Ebenfalls vorgeschlagen war, die MALIR-Templates von Excel auf XBRL umzustellen[1].",
+     "CP4/26 schlug gezielte Korrekturen am Eigenmittelrahmen nach der Überführung der Solvency-UK-Vorgaben in das PRA Rulebook und die Policy-Dokumente 2024 vor[1]."
+    ]
+   },
+   {
+    "heading": "1: Overview, finale Unterlagen und Adressaten (Nr. 1.6 bis 1.9)",
+    "items": [
+     "Kapitel 2 behandelt CP22/25. Eine Reihe von Vorschlägen ist wie konsultiert finalisiert, Abweichungen stehen unter „changes to draft policy“[1].",
+     "Zu CP22/25 gehören Änderungen am Reporting Part (Anh. 2), an Melde- und Offenlegungstemplates samt Hinweisen (Anh. 4), SS7/18 (Anh. 5) und das MA-Formular (Anh. 6). SS37/15 wird gestrichen[1].",
+     "Kapitel 3 behandelt Vorschlag 1 aus CP4/26. Er ist weitgehend wie konsultiert finalisiert[1].",
+     "Dazu gehören weitere Änderungen am Reporting Part (Anh. 2), am Own Funds Part (Anh. 3, Annex A), am Group Supervision Part (Anh. 3, Annex B) und an Templates und Hinweisen (Anh. 4)[1].",
+     "Adressaten sind UK Solvency II firms, Lloyd’s mit Mitgliedern und Managing Agents, Versicherungs- und Rückversicherungsgruppen und UK Holdings. Die CP22/25-Inhalte betreffen auch Drittland-Zweigunternehmen[1]."
+    ]
+   },
+   {
+    "heading": "1: Overview, Background (ab Nr. 1.10)",
+    "items": [
+     "Die PRA schloss die Überprüfung der Melde- und Offenlegungspflichten 2024 mit PS15/24 ab. Nach ihrer Einschätzung entfiel dadurch eine erhebliche Zahl von Templates[1].",
+     "CP22/25 schlug Klarstellungen sowie die Behebung von Inkonsistenzen und Fehlern in Templates und Hinweisen vor, auch als Antwort auf Anfragen von Firmen[1].",
+     "Vorgeschlagen war der Übergang auf NACE 2.1 für IR.06.02 (Aktivaliste), IR.11.01 (als Sicherheit gehaltene Aktiva) und das neue MA-Template MA.01.01[1].",
+     "Vorgeschlagen waren außerdem zwei Meldeänderungen für Drittland-Zweige im Zusammenhang mit CP20/25 und kleinere technische Anpassungen. Der Auszug erwähnt dazu PS13/26 vom Mai 2026 und bricht dort ab[1]."
+    ]
+   },
+   {
+    "heading": "PRA2026/20: Befugnisse, Templates, Inkrafttreten (Teile A bis F)",
+    "items": [
+     "Die PRA stützt das Instrument auf s. 137G (allgemeine Regeln), s. 137T (ergänzende Befugnisse) und s. 192J (Informationspflichten von Mutterunternehmen) des FSMA 2000. Diese Befugnisse sind für s. 138G(2) benannt[2].",
+     "Templates, Anhänge und Ausfüllhinweise, auf die die Regeln verweisen, sind Teil des Instruments und werden elektronisch verlinkt[2].",
+     "Das Instrument tritt am 31.12.2026 in Kraft und trägt den Titel „PRA Rulebook: Solvency II Firms: Reporting Amendment Instrument 2026“. Der Beschluss ist auf den 02.07.2026 datiert[2]."
+    ]
+   },
+   {
+    "heading": "Annex, Reporting Part 2: Reporting to the PRA",
+    "items": [
+     "Nr. 2.5A(2) nennt als Berichte für interne Modelle die Dokumentation zu QMC.01 nach Art. 6 Abs. 3 und zu AoC.01 nach Art. 19 und 35[2].",
+     "Für MA-Firmen nennt Nr. 2.5A(2)(e) die erläuternde Dokumentation zu den neuen MA-Templates nach Art. 18A, 42A und 47A[2].",
+     "QMC.01 ist 55 Geschäftstage nach Quartalsende fällig, AoC.01 solo 70 und für Gruppen 100 Geschäftstage nach Geschäftsjahresende[2].",
+     "Die MA-Templates samt Dokumentation sind 130 Geschäftstage nach Geschäftsjahresende fällig[2]."
+    ]
+   },
+   {
+    "heading": "Annex, Reporting Part 2A: Reports and Templates",
+    "items": [
+     "Art. 6 Abs. 3 verlangt von Firmen mit internem Modell quartalsweise QMC.01 zu Modelländerungen mit qualitativen Angaben und Dokumentation nach Abschnitt QMC.01[2].",
+     "Art. 18 Abs. 1(e) zu den Cashflow-Projektionen je MA-Portfolio wird gestrichen[2].",
+     "Art. 18A, 42A und 47A stellen Einzelfirmen und Drittland-Zweige auf MA.00.01 bis MA.03.01 um[2].",
+     "Art. 19 und 35 regeln AoC.01 solo und für Gruppen mit quantitativen Angaben, qualitativer Analyse und Dokumentation[2].",
+     "Art. 39 und 44 passen für Drittland-Zweige den Verweis auf das Template IR.05.04 an[2]."
+    ]
+   },
+   {
+    "heading": "Annex, Reporting Part 9: Reporting and Disclosure Templates",
+    "items": [
+     "Geänderte Links betreffen IR.01.01 bis IR.01.04, IR.02.01, IR.05.03, IR.05.04, IR.05.06, IR.05.07, IR.06.02, IR.08.01, IR.11.01, IR.12.01, IR.12.05, IR.12.06, IR.16.01 und IR.17.01[2].",
+     "Ebenso betroffen sind IR.18.01, IR.18.02, IR.19.01, IR.19.02, IR.21.04, IR.22.03, IR.23.01 bis IR.23.04, IR.25.04 und IR.25.05[2].",
+     "Hinzu kommen IR.26.01 bis IR.26.07, IR.27.01, IR.28.01, IR.28.02, IR.30.07, IR.30.08, IR.31.01 und IR.33.01[2].",
+     "IR.05.04.07 (Nr. 9.13(c)) und IR.22.02 (Nr. 9.44) werden gestrichen[2].",
+     "Nr. 9.81 und 9.82 führen QMC.01 und AoC.01. Nr. 9.83 mit MALIR 1 bis 7 entfällt, Nr. 9.89 bis 9.92 führen die neuen MA-Templates ein[2]."
+    ]
+   },
+   {
+    "heading": "Annex, Reporting Part 10: Data Item Instructions",
+    "items": [
+     "Geänderte Links betreffen Hinweise zu IR.01.01 bis IR.01.04, IR.02.01, IR.02.02, IR.05.02 bis IR.05.07, IR.06.02, IR.06.03, IR.08.01, IR.09.01, IR.11.01, IR.12.01, IR.12.04 bis IR.12.06, IR.14.01 und IR.16.01[2].",
+     "Weiter betroffen sind IR.17.01, IR.18.01, IR.18.02, IR.19.01, IR.19.02, IR.20.01, IR.21.02, IR.21.04, IR.22.03, IR.22.07, IR.23.01 bis IR.23.04 und IR.25.04 bis IR.25.06[2].",
+     "Dazu kommen IR.26.01 bis IR.26.07, IR.27.01, IR.28.01, IR.28.02, IR.30.03, IR.30.05 bis IR.30.08, IR.31.01, IR.32.01, IR.33.01, IR.35.01, IR.36.01, IR.36.02 und IR.36.04[2].",
+     "Die Hinweise zu IR.22.02 (Nr. 10.44) und MALIR (Nr. 10.83) werden gestrichen. Nr. 10.89 bis 10.92 führen die Hinweise MA.00 bis MA.03. Nr. 10.88 bleibt als leere Bestimmung vermerkt[2]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Ab wann gelten die geänderten Meldevorschriften?",
+    "a": "Das Instrument PRA2026/20 tritt am 31.12.2026 in Kraft[2]. Die PRA richtet die Umsetzung auf die Jahresendmeldungen 2026 mit einem einzigen Taxonomie-Update aus[1]."
+   },
+   {
+    "q": "Was ersetzt die MALIR-Templates 1 bis 7?",
+    "a": "MA.00.01, MA.00.02, MA.01.01, MA.02.01 und MA.03.01 mit erläuternder Dokumentation. Die Frist im geänderten Wortlaut beträgt 130 Geschäftstage nach Geschäftsjahresende[2]."
+   },
+   {
+    "q": "Was ändert sich bei den Eigenmitteln?",
+    "a": "Eine Genehmigungspflicht für die Einstufung von Eigenmitteln wird gestrichen, mit Folgeänderungen im Meldewesen. Die PRA setzt den Vorschlag weitgehend wie konsultiert um[1]."
+   },
+   {
+    "q": "Sind Drittland-Zweigniederlassungen betroffen?",
+    "a": "Ja, die CP22/25-Inhalte sind für sie relevant[1]. Das Instrument ändert unter anderem ihre MA-Meldungen und den Verweis auf das Template IR.05.04[2]."
+   }
+  ],
+  "impact": "hoch",
+  "open_points": [
+   "Die QUELLE ist gekürzt: Kapitel 2 und 3 samt Abweichungen vom Entwurf und die Anh. 3 bis 6 fehlen. Offen sind die finale Fassung zu NACE 2.1, FSCS-Daten und XBRL sowie Details und Geltungsbeginn der Eigenmitteländerung. Den Bezug auf bestimmte nachrangige Verbindlichkeiten nennt nur die SEITE.",
+   "In Anh. 2 sind Streichungen und Einfügungen nicht unterscheidbar. Vorher-nachher-Aussagen sind teils aus dem Kontext abgeleitet. „IRR.22.02.01“ und „IR.05.04.071“ sind am Original zu prüfen. Geänderte Links belegen noch keine konkrete inhaltliche Änderung.",
+   "PRA2026/20 ist auf den 02.07.2026 datiert, PS18/26 auf den 29.07.2026. Der Auszug erklärt nicht, wie die Startregeln ab 31.12.2024 und 31.12.2025 mit dem Inkrafttreten am 31.12.2026 zusammenwirken oder ob Übergangsregeln gelten."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Vollständigkeit des MA-Meldepakets",
+     "change": "Das MA-Meldepaket besteht nach Art. 18A, 42A und 47A aus fünf neuen Templates und erläuternder Dokumentation, weshalb auf MALIR 1 bis 7 ausgerichtete Vollständigkeitskontrollen nicht mehr passen[2].",
+     "steps": [
+      "Das Meldewesen ersetzt die MALIR-Checkliste durch eine Checkliste für MA.00.01, MA.00.02, MA.01.01, MA.02.01, MA.03.01 und die Dokumentation je Abschnitt MA.00 bis MA.03.",
+      "Die Fristenkontrolle hinterlegt 130 Geschäftstage nach Geschäftsjahresende und dokumentiert für jede MA-Genehmigung, welches Geschäftsjahresende maßgeblich ist.",
+      "Drittland-Zweigunternehmen richten die Kontrolle je Zweigniederlassung ein, sodass für jede ein abgegrenztes Meldepaket vorliegt."
+     ]
+    },
+    {
+     "name": "Abstimmung der MA-Daten mit der Aktivaliste IR.06.02",
+     "change": "Mit MALIR 7 entfällt das Template, das bisher die Abstimmung mit IR.06.02 abbildete; der Auszug zeigt nicht, ob die neuen MA-Templates diese Abstimmung fortführen[2].",
+     "steps": [
+      "Das Meldewesen sucht in den finalen Hinweisen zu MA.00 bis MA.03 und IR.06.02 nach Abstimmvorgaben und hält das Ergebnis schriftlich fest.",
+      "Die Datenqualitätsfunktion entscheidet, ob sie die Abstimmung als interne Kontrolle weiterführt, und dokumentiert Verantwortliche, Toleranzen und den Umgang mit Differenzen.",
+      "Vor dem ersten Abgabelauf liegt ein Testabgleich zwischen MA-Portfoliodaten und IR.06.02 mit erklärten Abweichungen vor."
+     ]
+    },
+    {
+     "name": "Fristen- und Inhaltskontrolle für QMC.01 und AoC.01",
+     "change": "Die geänderten Bestimmungen verlangen bei internen Modellen die Templates mit qualitativen Bestandteilen und erläuternder Dokumentation innerhalb von 55 Geschäftstagen (QMC.01) sowie 70 oder 100 Geschäftstagen (AoC.01 solo oder Gruppe)[2].",
+     "steps": [
+      "Das Meldewesen gleicht den Fristenkalender mit Nr. 2.5B(3), (8) und (9) ab und korrigiert abweichende Einträge.",
+      "Das Modellteam legt für jede Abgabe fest, wer quantitative Daten, qualitative Analyse und Dokumentation liefert und freigibt.",
+      "Gruppen prüfen, ob mehr als eine Firma ein internes Modell nutzt, und halten fest, welche Firma oder UK Holding AoC.01 nach Art. 35 einreicht."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Jahresendmeldung 2026 und Taxonomie-Update",
+     "change": "Die PRA bündelt die Meldeänderungen aus CP22/25 und CP4/26 in einem Taxonomie-Update für die Jahresendmeldungen 2026, und das Reporting-Instrument tritt am 31.12.2026 in Kraft[1, 2].",
+     "steps": [
+      "Die Projektleitung Meldewesen erstellt eine Änderungsmatrix je Template und Hinweisdokument mit dem Vergleich zwischen bisher genutzter und neu verlinkter Fassung.",
+      "Die IT spielt die neue Taxonomie in die Meldesoftware ein und testet Mappings, Validierungen und Einreichung mit Testdaten.",
+      "Das Meldewesen legt je Gesellschaft und Zweigniederlassung fest, ab welcher Abgabe welche Fassung gilt, und lässt offene Abgrenzungsfragen rechtlich klären.",
+      "Vor der Abgabe liegt ein dokumentierter Probelauf mit Fehlerliste, Verantwortlichen und Freigabe vor."
+     ]
+    },
+    {
+     "name": "MA-Datenstrecke und Wegfall von IR.22.02",
+     "change": "Die MA-Meldung wechselt auf fünf neue Templates, und die Cashflow-Projektion je MA-Portfolio in IR.22.02 wird als Meldung gestrichen[2]. CP22/25 hatte zudem den Wechsel von Excel auf XBRL für die MALIR-Meldung vorgeschlagen[1].",
+     "steps": [
+      "Aktuariat und Kapitalanlage ordnen anhand der finalen Hinweise jedes Feld der neuen Templates einer Datenquelle zu und listen Datenlücken auf.",
+      "Die IT plant die XBRL-Erzeugung, nachdem das Meldewesen die finale Formatvorgabe in Anh. 2 und 4 bestätigt hat.",
+      "Das Meldewesen prüft vor der Abschaltung von IR.22.02, ob interne Berichte oder Kontrollen diese Daten nutzen, und sichert benötigte Datenflüsse."
+     ]
+    },
+    {
+     "name": "Einstufung von Eigenmittelbestandteilen",
+     "change": "Mit Vorschlag 1 aus CP4/26 entfällt eine Genehmigungspflicht für die Einstufung von Eigenmitteln, begleitet von Änderungen in den Teilen Own Funds, Group Supervision und Reporting[1].",
+     "steps": [
+      "Das Kapitalmanagement ermittelt anhand von Anh. 3, welche Einstufungsfälle keine Genehmigung mehr benötigen und welche Anforderungen an die Einstufung bestehen bleiben.",
+      "Die Rechtsabteilung klärt den Geltungsbeginn und den Umgang mit laufenden oder geplanten Anträgen und dokumentiert das Ergebnis.",
+      "Das Meldewesen übernimmt die Folgeänderungen in den Eigenmittel-Meldebögen und testet die Befüllung."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Melderichtlinie und Fristenhandbuch",
+     "change": "Verweise auf MALIR 1 bis 7, IR.22.02, IR.05.04.07 und SS37/15 sind durch die Änderungen ganz oder teilweise überholt[1, 2].",
+     "steps": [
+      "Das Meldewesen durchsucht Richtlinien, Arbeitsanweisungen und Kontrollbeschreibungen nach diesen Kennungen und ersetzt oder streicht sie nach Abgleich mit den finalen Anhängen.",
+      "Das Fristenhandbuch weist QMC.01, AoC.01 und die MA-Meldung mit Frist, Bestandteilen und verantwortlicher Stelle aus.",
+      "Die zuständige Funktion gibt die neue Fassung frei und vermerkt, ab welcher Abgabe sie gilt."
+     ]
+    },
+    {
+     "name": "Eigenmittel-Richtlinie",
+     "change": "Regelungen, die für die Einstufung zwingend die nun gestrichene Genehmigung vorsehen, müssen an den Own Funds Part und den Group Supervision Part in neuer Fassung angepasst werden[1].",
+     "steps": [
+      "Das Kapitalmanagement markiert alle Genehmigungsschritte und gleicht sie mit Anh. 3 von PS18/26 ab.",
+      "Es definiert für entfallende Genehmigungen eine interne Einstufungsprüfung mit Begründung und Freigabe als Umsetzungsempfehlung."
+     ]
+    },
+    {
+     "name": "Matching-Adjustment-Vorgaben nach SS7/18",
+     "change": "Die PRA veröffentlicht mit PS18/26 eine finale Policy zu SS7/18 und zum Formular für ergänzende MA-Angaben[1].",
+     "steps": [
+      "Die MA-Verantwortlichen vergleichen Anh. 5 und 6 mit den bisher genutzten Fassungen und listen jede Änderung mit betroffenem internen Dokument auf.",
+      "Sie aktualisieren Vorlagen und Abläufe für MA-Anträge und Mitteilungen, soweit der Vergleich Abweichungen zeigt."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Rechnungswesen / Einkauf",
+     "detail": "Das aufsichtliche Meldewesen, soweit hier angesiedelt, stellt Templates, Hinweise, Fristen und Abstimmungen auf die neuen Fassungen um und steuert die Jahresendmeldung 2026.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Produktmanagement / Fachbereiche",
+     "detail": "Aktuariat, Kapitalanlage, Modellteam und Kapitalmanagement liefern MA-Daten und AoC-Analysen und passen die Eigenmitteleinstufung an.",
+     "workload": "hoch"
+    },
+    {
+     "name": "IT",
+     "detail": "Die IT setzt das Taxonomie-Update um, baut Datenfeeds für die MA-Templates, legt IR.22.02 still und testet Validierungen und Einreichung.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Rechtsabteilung",
+     "detail": "Sie klärt Geltungsbeginn, Abgrenzungsfragen und Folgen der gestrichenen Eigenmittel-Genehmigung anhand der finalen Rechtsinstrumente.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Compliance überwacht die Umsetzung bis zum Inkrafttreten am 31.12.2026 und prüft, ob Richtlinien und Kontrollen die neuen Regeln abdecken.",
+     "workload": "mittel"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, bankofengland.co.uk",
+    "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/july/solvency-uk-policy-statement"
+   },
+   {
+    "label": "ps1826app2",
+    "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/policy-statement/2026/july/ps1826app2.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-01",
+   "model": "sonnet",
+   "source": "HTML, 2 Quelle(n), 85888 Zeichen, gekürzt auf 24802",
+   "dropped": 0,
+   "tokens": 34087
   }
  },
  "vubericht-2026-11-27-bafin-va-nb-xbrl-taxonomie-1-2-0-zip": {
