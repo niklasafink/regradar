@@ -172,7 +172,7 @@ export function FrameworkDetail({ p, f, t, parent, kids: allKids, siblings, abou
           </p>
         </div>
         <div className="mt-1.5 flex items-start justify-between gap-4">
-          <h1 className="font-heading max-w-4xl text-balance text-2xl font-medium tracking-tight sm:text-3xl">
+          <h1 className="font-heading min-w-0 max-w-4xl hyphens-auto break-words text-balance text-2xl font-medium tracking-tight sm:text-3xl">
             {tx(lang, f.n)}
           </h1>
           <RelevanceStatus target={`f:${f.id}`} className="mt-1" />
@@ -363,7 +363,7 @@ export function FrameworkDetail({ p, f, t, parent, kids: allKids, siblings, abou
           </Carousel>
         )}
 
-        <div className={`mt-8 grid items-start gap-6 lg:grid-cols-[minmax(0,1fr)_290px] ${view !== "chrono" ? "hidden" : ""}`}>
+        <div className={`mt-8 grid grid-cols-[minmax(0,1fr)] items-start gap-6 lg:grid-cols-[minmax(0,1fr)_290px] ${view !== "chrono" ? "hidden" : ""}`}>
           {/* Update-Verlauf als Zeitleiste */}
           <div>
             {ups.length === 0 && (
@@ -397,7 +397,7 @@ export function FrameworkDetail({ p, f, t, parent, kids: allKids, siblings, abou
               return (
                 <div
                   key={i}
-                  className="grid grid-cols-[4.5rem_auto_1fr] gap-x-4 sm:grid-cols-[6rem_auto_1fr] sm:gap-x-6"
+                  className="grid grid-cols-[4.5rem_auto_minmax(0,1fr)] gap-x-4 sm:grid-cols-[6rem_auto_minmax(0,1fr)] sm:gap-x-6"
                 >
                   {/* Datum links */}
                   <span className="num pt-4 text-right text-xs font-medium leading-4 text-slate-500">
@@ -417,7 +417,7 @@ export function FrameworkDetail({ p, f, t, parent, kids: allKids, siblings, abou
                   </div>
 
                   <article
-                    className={`rounded-2xl border border-slate-200 bg-white p-4 shadow-[0_1px_2px_rgb(31_30_26/0.04),0_4px_14px_rgb(31_30_26/0.07)] ${last ? "" : "mb-3"}`}
+                    className={`min-w-0 break-words rounded-2xl border border-slate-200 bg-white p-4 shadow-[0_1px_2px_rgb(31_30_26/0.04),0_4px_14px_rgb(31_30_26/0.07)] ${last ? "" : "mb-3"}`}
                   >
                   <div className="flex flex-wrap items-center gap-2 text-xs">
                     <span className="rounded-full bg-slate-100 px-2.5 py-0.5 font-medium text-slate-600">

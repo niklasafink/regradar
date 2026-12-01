@@ -397,7 +397,7 @@ export const FRAMEWORKS: Framework[] = [
     n:{de:"EBA-Leitlinien zu Geldwäsche-Risikofaktoren und Sorgfaltspflichten",en:"EBA guidelines on ML/TF risk factors and customer due diligence"},
     sn:{de:"Risikofaktoren",en:"Risk factors"},
     alias:"ML/TF Risk Factors, Risikofaktoren-Leitlinien, Customer Due Diligence, CDD, Sorgfaltspflichten, EBA/GL/2021/02, EBA/GL/2023/03, EBA/GL/2024/01, CASP Risikofaktoren",
-    ref:"EBA/GL/2021/02, EBA/GL/2023/03, EBA/GL/2024/01", cond:null,
+    ref:"EBA/GL/2021/02, EBA/GL/2023/03, EBA/GL/2024/01", cond:{k:"cross",any:["aml"]},
     refUrl:"https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2021/963637/Final%20Report%20on%20Guidelines%20on%20revised%20ML%20TF%20Risk%20Factors.pdf",
     u:[
       {refnum:"EBA/GL/2024/01", d:"16.01.2024", eff:"30.12.2024", t:{de:"Leitlinien",en:"Guidelines"}, src:"eba.europa.eu",
@@ -425,7 +425,7 @@ export const FRAMEWORKS: Framework[] = [
     n:{de:"EBA-Leitlinien zur Fernidentifizierung (Remote Customer Onboarding)",en:"EBA guidelines on remote customer onboarding"},
     sn:{de:"Fernidentifizierung",en:"Remote onboarding"},
     alias:"Remote Customer Onboarding, Fernidentifizierung, Videoident, digitale Identifizierung, Onboarding-Lösungen, EBA/GL/2022/15, Art. 13 AMLD",
-    ref:"EBA/GL/2022/15", cond:null,
+    ref:"EBA/GL/2022/15", cond:{k:"cross",any:["aml"]},
     refUrl:"https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2022/EBA-GL-2022-15%20GL%20on%20remote%20customer%20onboarding/1043884/Guidelines%20on%20the%20use%20of%20Remote%20Customer%20Onboarding%20Solutions.pdf",
     u:[
       {refnum:"EBA/GL/2022/15", d:"22.11.2022", eff:"02.10.2023", t:{de:"Leitlinien",en:"Guidelines"}, src:"eba.europa.eu",
@@ -443,7 +443,7 @@ export const FRAMEWORKS: Framework[] = [
     n:{de:"EBA-Leitlinien zur Geldwäsche-Compliance-Funktion und zum Geldwäschebeauftragten",en:"EBA guidelines on AML/CFT compliance management and the compliance officer"},
     sn:{de:"Geldwäschebeauftragter",en:"AML compliance officer"},
     alias:"Geldwäschebeauftragter, AML Compliance Officer, AML/CFT Compliance Function, Compliance-Funktion, EBA/GL/2022/05, Art. 8 AMLD",
-    ref:"EBA/GL/2022/05", cond:null,
+    ref:"EBA/GL/2022/05", cond:{k:"cross",any:["aml"]},
     refUrl:"https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2022/EBA-GL-2022-05%20GLs%20on%20AML%20compliance%20officers/1035126/Guidelines%20on%20AMLCFT%20compliance%20officers.pdf",
     u:[
       {refnum:"EBA/GL/2022/05", d:"14.06.2022", eff:"01.12.2022", t:{de:"Leitlinien",en:"Guidelines"}, src:"eba.europa.eu",
@@ -461,7 +461,7 @@ export const FRAMEWORKS: Framework[] = [
     n:{de:"EBA-Leitlinien zum Zugang zu Finanzdienstleistungen (De-Risking)",en:"EBA guidelines on access to financial services (de-risking)"},
     sn:{de:"De-Risking",en:"De-risking"},
     alias:"De-Risking, Zugang zu Finanzdienstleistungen, Access to Financial Services, Kontokündigung Geldwäsche, Basiskonto Geldwäscherisiko, EBA/GL/2023/04",
-    ref:"EBA/GL/2023/04", cond:null,
+    ref:"EBA/GL/2023/04", cond:{k:"cross",any:["aml"]},
     refUrl:"https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2023/1054144/Guidelines%20on%20MLTF%20risk%20management%20and%20access%20to%20financial%20services.pdf",
     u:[
       {refnum:"EBA/GL/2023/04", d:"31.03.2023", eff:"03.11.2023", t:{de:"Leitlinien",en:"Guidelines"}, src:"eba.europa.eu",
@@ -1557,7 +1557,7 @@ export const FRAMEWORKS: Framework[] = [
   { id:"ebaqualholdings", jur:"EU", parent:"crr3",
     about:{de:"Gemeinsame Leitlinien von EBA, EIOPA und ESMA zur aufsichtlichen Beurteilung des Erwerbs und der Erhöhung qualifizierter Beteiligungen an Kredit-, Wertpapier- und Versicherungsunternehmen: Anzeigeverfahren, Zuverlässigkeit und Finanzkraft des Erwerbers, gemeinsam handelnde Personen, Herkunft der Mittel und Liste der einzureichenden Unterlagen. In Deutschland Teil der Inhaberkontrolle nach § 2c KWG und der Inhaberkontrollverordnung.",
            en:"Joint guidelines of the EBA, EIOPA and ESMA on the prudential assessment of acquisitions and increases of qualifying holdings in credit institutions, investment firms and insurers: notification procedure, reputation and financial soundness of the proposed acquirer, acting in concert, source of funds and the list of information to be submitted. In Germany part of the holder control under section 2c KWG and the Holder Control Regulation."},
-    topic:"GOV", ents:["CI","IF"],
+    topic:"GOV", ents:["CI","IF","INS"],
     n:{de:"Inhaberkontrolle: Bewertung des Erwerbs qualifizierter Beteiligungen (Gemeinsame Leitlinien)",en:"Holder control: assessment of acquisitions of qualifying holdings (joint guidelines)"},
     sn:{de:"Qualifizierte Beteiligungen",en:"Qualifying holdings"},
     alias:"Qualifying Holdings, qualifizierte Beteiligung, Inhaberkontrolle, Inhaberkontrollverfahren, InhKontrollV, Inhaberkontrollverordnung, § 2c KWG, Erwerb bedeutender Beteiligungen, Acquisition of Qualifying Holdings, Proposed Acquirer, Erwerber, Acting in Concert, gemeinsam handelnde Personen, Source of Funds, Herkunft der Mittel, Art. 22 CRD, JC/GL/2016/01, JC 2016 01",
@@ -2382,7 +2382,7 @@ export const FRAMEWORKS: Framework[] = [
     n:{de:"Einlagensicherung: Beiträge und Anlage der Mittel (EBA-Leitlinien)",en:"Deposit guarantee schemes: contributions and investment of funds (EBA guidelines)"},
     sn:{de:"DGS-Beiträge und Mittel",en:"DGS contributions and funds"},
     alias:"DGS-Beiträge, DGS Contributions, Einlagensicherungsbeiträge, verfügbare Finanzmittel, Available Financial Means, AFM, EBA/GL/2023/02, EBA/CP/2026/12, DGSD3",
-    ref:"EBA/GL/2023/02, EBA/CP/2026/12", cond:null,
+    ref:"EBA/GL/2023/02, EBA/CP/2026/12", cond:{k:"act",any:["deposits"]},
     refUrl:"https://www.eba.europa.eu/activities/single-rulebook/regulatory-activities/depositor-protection/guidelines-methods",
     u:[
       {refnum:"EBA/CP/2026/12", d:"23.07.2026", deadline:"26.10.2026", t:{de:"Konsultation",en:"Consultation"}, src:"eba.europa.eu",
@@ -2405,7 +2405,7 @@ export const FRAMEWORKS: Framework[] = [
     n:{de:"Stresstests der Einlagensicherungssysteme (EBA-Leitlinien)",en:"Stress tests of deposit guarantee schemes (EBA guidelines)"},
     sn:{de:"DGS-Stresstests",en:"DGS stress tests"},
     alias:"DGS Stress Tests, Einlagensicherung Stresstest, Single Customer View, SCV, Einzeldatei, EBA/GL/2021/10",
-    ref:"EBA/GL/2021/10", cond:null,
+    ref:"EBA/GL/2021/10", cond:{k:"act",any:["deposits"]},
     refUrl:"https://www.eba.europa.eu/activities/single-rulebook/regulatory-activities/depositor-protection/guidelines-stress-tests",
     u:[
       {refnum:"EBA/GL/2021/10", d:"15.09.2021", eff:"15.09.2021", t:{de:"Leitlinien",en:"Guidelines"}, src:"eba.europa.eu",
@@ -3691,7 +3691,7 @@ export const FRAMEWORKS: Framework[] = [
           en:"Regulation (EU) 2022/858 allows authorised DLT trading venues, DLT settlement systems and combined trading and settlement systems temporary exemptions from MiFIR and CSDR for tokenised shares, bonds and fund units within size thresholds. Applicable from 23 March 2023."}}
     ]},
 
-  { id:"dltpilotde", jur:"DE", parent:"dltpilot", sn:{de:"Deutschland: eWpG",en:"Germany: eWpG"},
+  { id:"dltpilotde", jur:"DE", verwandt:["dltpilot"], sn:{de:"Deutschland: eWpG",en:"Germany: eWpG"},
     about:{de:"Deutsches Recht der elektronischen Wertpapiere und Kryptowertpapierregister nach dem eWpG. Das eWpG beruht nicht auf der DLT-Pilotregelung, sondern ergänzt sie thematisch.",en:"German law on electronic securities and crypto securities registers under the eWpG. The eWpG is not based on the DLT Pilot Regulation; it complements it thematically."}, topic:"MKT", ents:["CI","AM","IF"],
     n:{de:"Elektronische Wertpapiere (eWpG)",en:"German Electronic Securities Act (eWpG)"},
     alias:"eWpG, elektronische Wertpapiere, Kryptowertpapiere, Kryptowertpapierregister",
@@ -3711,10 +3711,10 @@ export const FRAMEWORKS: Framework[] = [
      der Manager-Sicht – Verwahrstellenpflichten laufen für Banken über
      outsourcing/mifid mit. */
   { id:"aifmd2", jur:"EU",
-    about:{de:"Verwaltung alternativer Investmentfonds und OGAW: Zulassung, Organisation, Auslagerung, Liquiditätsinstrumente und Verwahrstelle.",en:"Management of alternative investment funds and UCITS: authorisation, organisation, delegation, liquidity tools and depositary."}, topic:"FND", ents:["AM"],
-    n:{de:"AIFMD II und OGAW-Richtlinie",en:"AIFMD II and UCITS Directive"},
+    about:{de:"Verwaltung alternativer Investmentfonds: Zulassung und Organisation der Fondsverwalter, Auslagerung, Kreditfonds, Liquiditätsmanagement-Instrumente, Verwahrstelle und Meldewesen. Grundlagen des OGAW-Regimes stehen unter der OGAW-Richtlinie, der Fondsvertrieb unter CBDF.",en:"Management of alternative investment funds: authorisation and organisation of managers, delegation, loan-originating funds, liquidity management tools, depositary and reporting. The UCITS regime is covered under the UCITS Directive, fund distribution under CBDF."}, topic:"FND", ents:["AM"],
+    n:{de:"AIFMD II (AIFM-Richtlinie)",en:"AIFMD II (AIFM Directive)"},
     alias:"AIFMD 2, AIFMD II, UCITS, OGAW, KAGB, Kapitalanlagegesetzbuch, KVG, Kapitalverwaltungsgesellschaft, AIF, Alternative Investmentfonds, Verwahrstelle, Depositary, KAMaRisk, Spezialfonds, Kreditfonds",
-    ref:"RL (EU) 2024/927", cond:null,
+    ref:"RL 2011/61/EU, RL (EU) 2024/927", cond:null,
     refUrl:"https://eur-lex.europa.eu/eli/dir/2024/927/oj/eng",
     /* Chronologie inkl. früherer Fassungen gegen EUR-Lex/Cellar, bafin.de, recht.bund.de bzw. eba.europa.eu geprüft (Stand 03.09.2026). */
     u:[
@@ -3748,11 +3748,6 @@ export const FRAMEWORKS: Framework[] = [
        ti:{de:"AIFMD II im Amtsblatt: Kreditfonds, Liquiditätsinstrumente und Auslagerung",en:"AIFMD II in the Official Journal: loan-originating funds, liquidity tools and delegation"},
        s:{de:"Die Richtlinie (EU) 2024/927 ändert AIFM- und OGAW-Richtlinie: EU-weites Regime für kreditvergebende AIF, Pflicht zur Auswahl von mindestens zwei Liquiditätsmanagement-Instrumenten, präzisierte Auslagerungs- und Berichtspflichten, Regeln zur Verwahrstelle. Umsetzung bis 16.04.2026.",
           en:"Directive (EU) 2024/927 amends the AIFM and UCITS Directives: an EU-wide regime for loan-originating AIFs, an obligation to select at least two liquidity management tools, clarified delegation and reporting duties and depositary rules. Transposition by 16 April 2026."}},
-      {refnum:"RL 2014/91/EU", eff:"18.03.2016", d:"28.08.2014", t:{de:"Richtlinie",en:"Directive"}, src:"eur-lex.europa.eu",
-       url:"https://eur-lex.europa.eu/eli/dir/2014/91/oj/deu",
-       ti:{de:"OGAW V: Verwahrstelle, Vergütung und Sanktionen",en:"UCITS V: depositary, remuneration and sanctions"},
-       s:{de:"Die Richtlinie 2014/91/EU gleicht die OGAW-Richtlinie an die AIFM-Richtlinie an: strengere Haftung und Aufgaben der Verwahrstelle, Vergütungsregeln für Fondsmanager und harmonisierte Sanktionen. Umsetzung bis 18.03.2016.",
-          en:"Directive 2014/91/EU aligns the UCITS Directive with the AIFM Directive: stricter depositary liability and duties, remuneration rules for fund managers and harmonised sanctions. Transposition by 18 March 2016."}},
       {refnum:"BGBl. 2013 I S. 1981", eff:"22.07.2013", d:"04.07.2013", t:{de:"Gesetz",en:"Act"}, src:"gesetze-im-internet.de",
        url:"https://www.gesetze-im-internet.de/kagb/",
        ti:{de:"Kapitalanlagegesetzbuch: AIFM-Richtlinie umgesetzt, Investmentgesetz abgelöst",en:"Capital Investment Code: AIFM Directive transposed, Investment Act replaced"},
@@ -3763,11 +3758,6 @@ export const FRAMEWORKS: Framework[] = [
        ti:{de:"AIFM-Richtlinie: Aufsicht über Verwalter alternativer Investmentfonds",en:"AIFM Directive: supervision of alternative investment fund managers"},
        s:{de:"Die Richtlinie 2011/61/EU unterwirft Manager von Hedgefonds, Private-Equity-, Immobilien- und sonstigen Nicht-OGAW-Fonds einer Zulassungspflicht und Vorgaben zu Risikomanagement, Liquidität, Vergütung, Verwahrstelle und Transparenz und schafft den EU-Vertriebspass. Umsetzung bis 22.07.2013.",
           en:"Directive 2011/61/EU subjects managers of hedge funds, private equity, real estate and other non-UCITS funds to authorisation and rules on risk management, liquidity, remuneration, depositary and transparency and creates the EU marketing passport. Transposition by 22 July 2013."}},
-      {refnum:"RL 2009/65/EG", eff:"01.07.2011", d:"17.11.2009", t:{de:"Richtlinie",en:"Directive"}, src:"eur-lex.europa.eu",
-       url:"https://eur-lex.europa.eu/eli/dir/2009/65/oj/deu",
-       ti:{de:"OGAW IV: Neufassung der OGAW-Richtlinie",en:"UCITS IV: recast of the UCITS Directive"},
-       s:{de:"Die Richtlinie 2009/65/EG konsolidiert die OGAW-Richtlinie von 1985 und führt den Verwaltungsgesellschaftspass, grenzüberschreitende Fondsverschmelzungen, Master-Feeder-Strukturen und die wesentlichen Anlegerinformationen (KIID) ein. Umsetzung bis 01.07.2011.",
-          en:"Directive 2009/65/EC consolidates the 1985 UCITS Directive and introduces the management company passport, cross-border fund mergers, master-feeder structures and the key investor information document (KIID). Transposition by 1 July 2011."}}
     ]},
 
   { id:"eltif", jur:"EU",
@@ -4471,7 +4461,7 @@ export const FRAMEWORKS: Framework[] = [
           en:"Obliges large companies to risk-based human rights and environmental due diligence along the chain of activities and to a climate transition plan. Downstream business relationships of the financial sector are initially exempt; a review clause is included."}}
     ]},
 
-  { id:"lksgde", jur:"DE", parent:"lksg", sn:{de:"Deutschland: LkSG",en:"Germany: LkSG"},
+  { id:"lksgde", jur:"DE", verwandt:["lksg"], sn:{de:"Deutschland: LkSG",en:"Germany: LkSG"},
     about:{de:"Menschenrechtliche und umweltbezogene Sorgfaltspflichten in der Lieferkette für Unternehmen ab 1.000 Beschäftigten in Deutschland: Risikoanalyse, Grundsatzerklärung, Präventions- und Abhilfemaßnahmen, Beschwerdeverfahren. Eine Änderung zur Streichung der Berichtspflicht ist im Bundestag in Beratung.",en:"Human rights and environmental due diligence in supply chains for companies with at least 1,000 employees in Germany. An amendment removing the reporting duty is before the Bundestag."}, topic:"ESG", ents:["CI","AM","IF","PI","INS","OTH"],
     n:{de:"Lieferkettensorgfaltspflichtengesetz (LkSG)",en:"German Supply Chain Due Diligence Act (LkSG)"},
     alias:"LkSG, Lieferkettengesetz, Lieferkettensorgfaltspflichtengesetz",
@@ -5089,7 +5079,7 @@ export const FRAMEWORKS: Framework[] = [
     about:{de:"Deutsche Eignungsanforderungen an Geschäftsleiter, Aufsichtsorgane und Inhaber von Schlüsselfunktionen samt Anzeige- und Prüfverfahren. Seit dem BRUBEG (31.03.2026) gilt im KWG ein eigenes Eignungsregime für Inhaber von Schlüsselfunktionen (§ 25e KWG).",en:"German suitability requirements for managers, supervisory bodies and key function holders, including notification procedures. Since the BRUBEG (31 March 2026) the KWG has its own regime for key function holders (section 25e)."}, topic:"GOV", ents:["CI","IF","AM","INS","PI"],
     n:{de:"Fit & Proper: KWG, VAG und BaFin",en:"Fit & proper: KWG, VAG and BaFin"},
     alias:"Geschäftsleiter, Aufsichtsrat, Verwaltungsrat, § 25e KWG, BRUBEG, Rundschreiben 11/2025, FAP-Anzeigen, Merkblatt Geschäftsleiter, Merkblatt Aufsichtsorgane",
-    ref:"§§ 25c–25e KWG, BaFin-Rundschreiben 11/2025", cond:null,
+    ref:"§§ 25c–25e KWG, § 24 VAG, KAGB, BaFin-Rundschreiben 11/2025 (BA), 9/2023 und 10/2023 (VA)", cond:null,
     refUrl:"https://www.recht.bund.de/bgbl/1/2026/81/VO.html",
     u:[
       {d:"04.09.2026", t:{de:"Mitteilung",en:"Statement"}, src:"bafin.de",
@@ -5621,7 +5611,7 @@ export const FRAMEWORKS: Framework[] = [
           en:"UCITS, Part II UCIs, SIFs and SICARs submit monthly financial data to the CSSF in the U 1.1 format for statistical and supervisory purposes. The amendment by 25/871 of 7 February 2025 updates the requirements."}}
     ]},
 
-  { id:"cssfmanco", jur:"LU",
+  { id:"cssfmanco", jur:"LU", parent:"ucits", sn:{de:"Luxemburg: ManCo und Verwahrstellen",en:"Luxembourg: ManCo and depositaries"},
     about:{de:"Organisation und Risikomanagement Luxemburger OGAW-Verwaltungsgesellschaften, Anforderungen an UCI-Administratoren (Registerführung, NAV-Berechnung, Kundenkommunikation) und an Verwahrstellen von OGAW und Teil-II-OGA.",
            en:"Organisation and risk management of Luxembourg UCITS management companies, requirements for UCI administrators (registrar, NAV calculation, client communication) and for depositaries of UCITS and Part II UCIs."},
     topic:"GOV", ents:["AM"],

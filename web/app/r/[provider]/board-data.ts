@@ -5,13 +5,14 @@ import { SUBTYPES } from "@/lib/subtypes";
 import type { BoardProps } from "./board-client";
 
 /* Kacheldaten für das Board, gemeinsam für Zielgruppen- und Institutsart-Seiten.
-   Kinder erscheinen nur als Chips auf der Elternkachel; `all` enthält sie,
+   Kinder erscheinen als Chips auf der Elternkachel; `all` enthält sie,
    damit die Kennzahlen sie mitzählen (wie auf der Startseite). Rahmenwerke,
    die nicht zur Zielgruppe gehören (bei Institutsarten möglich), verlinken
    auf ihre kanonische Seite. */
 export function boardData(p: Provider, all: FrameworkView[], activeSub?: string): Omit<BoardProps, "p"> {
   const ids = new Set(all.map((f) => f.id));
-  const list = all.filter((f) => !f.parent);
+  // Ohne sichtbares Elternteil (abweichende Zielgruppen) eigene Kachel statt unsichtbar.
+  const list = all.filter((f) => !f.parent || !ids.has(f.parent));
   const topics = topicsWithContent(list).map((t) => ({
     id: t.id, n: t.n, d: t.d,
     fws: t.fws.map((f) => ({

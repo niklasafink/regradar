@@ -7,7 +7,7 @@ import re
 from urllib.parse import urlparse
 
 # Dach-IDs mit deutschem Kind "<id>de".
-SPLIT = ("nis2", "sanctions", "dgsd", "complaints", "hinschg", "ecspr", "zkg", "dltpilot", "crs",
+SPLIT = ("nis2", "sanctions", "dgsd", "complaints", "hinschg", "ecspr", "zkg", "crs",
          "dsgvo", "lksg", "consumer", "krzwmg", "fitproper", "mcd", "pfandbg", "sonstige")
 CHILD = {f: ("desonstige" if f == "sonstige" else f + "de") for f in SPLIT}
 BASE = {c: f for f, c in CHILD.items()}

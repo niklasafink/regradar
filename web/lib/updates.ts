@@ -4,6 +4,7 @@
 // stabil bleiben.
 
 import type { Framework, Update } from "./data";
+import mergedSlugs from "./mergedSlugs.json";
 import { dt, FRAMEWORKS } from "./logic";
 
 export const slugify = (s: string): string =>
@@ -64,6 +65,11 @@ export const LEGACY_SLUGS: Map<string, string> = (() => {
     if (!from) continue;
     const legacy = p.slug.replace(new RegExp(`^${p.fw.id}-`), `${from}-`);
     if (legacy !== p.slug && !idx.bySlug.has(legacy)) out.set(legacy, p.slug);
+  }
+  // Zusammengeführte Dubletten (mergedSlugs.json): Links aus verschickten Mails
+  // führen auf die verbliebene Fassung.
+  for (const [old, now] of Object.entries(mergedSlugs)) {
+    if (!idx.bySlug.has(old) && idx.bySlug.has(now)) out.set(old, now);
   }
   return out;
 })();

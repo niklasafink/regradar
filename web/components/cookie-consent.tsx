@@ -7,12 +7,11 @@ import { useStore } from "@/lib/store";
 /**
  * Cookie-/Consent-Banner nach Vorbild vergabehero.eu (Karte unten rechts).
  *
- * Notwendige Technik (Hosting, Sprachwahl) und die anonyme DataFast-
- * Reichweitenmessung (lädt in layout.tsx) laufen immer. Die Analyse-
- * Einwilligung steuert zweierlei: Google Analytics (nur wenn
- * NEXT_PUBLIC_GA_ID gesetzt) und ob personenbezogene Daten wie die
- * Newsletter-E-Mail an DataFast gesendet werden dürfen (identify-Guard
- * in lib/track.ts über hasAnalyticsConsent).
+ * Ohne Einwilligung läuft nur notwendige Technik (Hosting, Sprachwahl).
+ * DataFast und Google Analytics (nur wenn NEXT_PUBLIC_GA_ID gesetzt) laden
+ * erst nach der Analyse-Einwilligung; sie deckt auch die Verknüpfung mit der
+ * Newsletter-E-Mail ab (identify-Guard in lib/track.ts). So steht es in der
+ * Datenschutzerklärung.
  */
 
 const STORAGE_KEY = "rr.consent";
@@ -39,6 +38,35 @@ function writeConsent(analytics: boolean): Consent {
     localStorage.setItem(STORAGE_KEY, JSON.stringify(c));
   } catch {}
   return c;
+}
+
+let dataFastLoaded = false;
+
+function loadDataFast() {
+  if (dataFastLoaded || typeof document === "undefined") return;
+  dataFastLoaded = true;
+  const s = document.createElement("script");
+  s.defer = true;
+  s.src = "https://datafa.st/js/script.js";
+  s.dataset.websiteId = "dfid_7B0yBIFRvLP0qQU8RjMFI";
+  s.dataset.domain = "regradar.de";
+  document.head.appendChild(s);
+}
+
+/** Entfernt DataFast-Cookies ohne Einwilligung (auch Altbestand und Widerruf). */
+function dropDataFastCookies() {
+  const parts = window.location.hostname.split(".");
+  const domains = ["", `; domain=.${parts.slice(-2).join(".")}`];
+  for (const name of ["datafast_visitor_id", "datafast_session_id"]) {
+    for (const domain of domains) {
+      document.cookie = `${name}=; path=/; max-age=0${domain}`;
+    }
+  }
+}
+
+function loadAnalytics() {
+  loadDataFast();
+  loadGoogleAnalytics();
 }
 
 let gaLoaded = false;
@@ -78,7 +106,7 @@ export function hasConsentDecision(): boolean {
     frühere Ablehnung). Schließt einen ggf. offenen Banner. */
 export function grantAnalyticsConsent() {
   writeConsent(true);
-  loadGoogleAnalytics();
+  loadAnalytics();
   window.dispatchEvent(new Event(GRANT_EVENT));
 }
 
@@ -110,11 +138,9 @@ export function CookieConsent() {
 
   useEffect(() => {
     const stored = readConsent();
-    if (!stored) {
-      setVisible(true);
-    } else if (stored.analytics) {
-      loadGoogleAnalytics();
-    }
+    if (!stored) setVisible(true);
+    if (stored?.analytics) loadAnalytics();
+    else dropDataFastCookies();
     const open = () => {
       setAnalytics(readConsent()?.analytics ?? false);
       setSettings(true);
@@ -134,12 +160,11 @@ export function CookieConsent() {
 
   const decide = (allowAnalytics: boolean) => {
     writeConsent(allowAnalytics);
-    // Anonymes Goal (einwilligungsfrei): misst die Opt-in-Quote des Banners
-    window.datafast?.("cookie_consent_decided", {
-      analytics: allowAnalytics ? "granted" : "declined",
-    });
     if (allowAnalytics) {
-      loadGoogleAnalytics();
+      window.datafast?.("cookie_consent_decided", { analytics: "granted" });
+      loadAnalytics();
+    } else {
+      dropDataFastCookies();
     }
     setVisible(false);
     setSettings(false);
@@ -158,8 +183,8 @@ export function CookieConsent() {
       </p>
       <p className="mt-2 text-[13px] leading-relaxed text-slate-600">
         {de
-          ? "Wir verwenden notwendige Cookies für die Grundfunktionen der Website und messen die Nutzung anonym. Mit Ihrer Einwilligung setzen wir zusätzlich Analyse-Cookies und dürfen Ihre Nutzungsdaten mit Ihrer E-Mail-Adresse verknüpfen, z. B. bei der Newsletter-Anmeldung."
-          : "We use necessary cookies for the basic functions of this website and measure usage anonymously. With your consent, we also set analytics cookies and may link your usage data with your email address, e.g. when you sign up for the newsletter."}
+          ? "Wir verwenden notwendige Cookies für die Grundfunktionen der Website. Mit Ihrer Einwilligung messen wir die Nutzung mit Analyse-Cookies und dürfen Ihre Nutzungsdaten mit Ihrer E-Mail-Adresse verknüpfen, z. B. bei der Newsletter-Anmeldung."
+          : "We use necessary cookies for the basic functions of this website. With your consent, we measure usage with analytics cookies and may link your usage data with your email address, e.g. when you sign up for the newsletter."}
       </p>
 
       {settings && (
@@ -189,8 +214,8 @@ export function CookieConsent() {
               </span>
               {" — "}
               {de
-                ? "Google Analytics zur Nutzungsanalyse sowie die Verknüpfung Ihrer Nutzungsdaten mit Ihrer E-Mail-Adresse in DataFast (z. B. bei Newsletter-Anmeldung)."
-                : "Google Analytics for usage analysis, and linking your usage data with your email address in DataFast (e.g. on newsletter sign-up)."}
+                ? "Nutzungsanalyse mit DataFast (und Google Analytics, falls aktiv) sowie die Verknüpfung Ihrer Nutzungsdaten mit Ihrer E-Mail-Adresse (z. B. bei Newsletter-Anmeldung)."
+                : "Usage analysis with DataFast (and Google Analytics, if enabled), and linking your usage data with your email address (e.g. on newsletter sign-up)."}
             </span>
           </label>
         </div>

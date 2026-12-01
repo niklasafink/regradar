@@ -155,7 +155,7 @@ FRAMEWORK_RULES = [
     ("ebagroupsupport", r"group financial support|gruppeninterne[nr]? finanzielle[nr]? unterstützung|business reorgani[sz]ation plan|reorganisationsplan"),
     ("ebaenvscen", r"environmental scenario|esg scenario analysis|umweltszenario|klimaszenario|climate scenario analysis"),
     ("srep", r"\bsrep\b|supervisory review and evaluation|supervisory stress test|aufsichtlicher überprüfungs|"
-             r"eigenmittelempfehlung|pillar 2 guidance|\bp2g\b"),
+             r"eigenmittelempfehlung|pillar 2 guidance|\bp2g\b|lsi-stresstest"),
     ("irrbb", r"\birrbb\b|\bcsrbb\b|interest rate risk in the banking book|zinsänderungsrisik|credit spread risk"),
     ("ebagov", r"internal governance|interne[n]? governance"),
     ("ebapog", r"^(?![\s\S]*insurance (undertaking|distribut))[\s\S]*?(product oversight|\bpog\b|retail banking products)"),
@@ -189,9 +189,9 @@ FRAMEWORK_RULES = [
                r"\bipr\b|instant payments regulation|sepa instant|sepa-echtzeit"),
     # DLT-Pilotregelung vor MiCA: Kryptowertpapiere/DLT-Marktinfrastrukturen
     # sind Finanzinstrumente und fallen gerade nicht unter MiCA.
+    ("dltpilotde", r"kryptowertpapier|elektronische[sn]? wertpapier|\bewpg\b"),
     ("dltpilot", r"dlt[\s-]*pilot|pilot[\s-]*regime|pilotregelung|"
-                 r"distributed[\s-]*ledger|\bdlt\b|"
-                 r"kryptowertpapier|crypto securit|elektronische[sn]? wertpapier|\bewpg\b|"
+                 r"distributed[\s-]*ledger|\bdlt\b|crypto securit|"
                  r"tokenisier|tokeni[sz](ed|ation)"),
     # Steuertransparenz (CRS/DAC8/CARF) vor MiCA: "Melderahmen für Kryptowerte"
     # ist Steuerrecht, kein Kryptoaufsichtsrecht (CARF-Gesetze landeten
@@ -245,7 +245,7 @@ FRAMEWORK_RULES = [
             r"csdr refit|settlement efficiency|abwicklungseffizienz|wertpapierabwicklung|securities settlement"),
     ("dgsd", r"einlagensicherung|deposit guarantee|deposit insurance|\bdgsd\b|\beinsig\b|\bcmdi\b|"
             r"sicherungssystem|entschädigungseinrichtung|einlagensicherungsgesetz|deposit protection"),
-    ("prospectus", r"\bprospekt|prospectus|listing act|wertpapier-informationsblatt"),
+    ("prospectus", r"\bprospekt|basisprospekt|prospectus|listing act|wertpapier-informationsblatt"),
     ("tfr", r"geldtransfer-?verordnung|transfer of funds|travel rule|transfers of crypto|"
            r"\btfr\b|geldtransferverordnung"),
     ("sanctions", r"finanzsanktion|financial sanction|sanktionspaket|sanctions package|embargo|"
@@ -342,7 +342,13 @@ FRAMEWORK_RULES = [
                r"notleidende[rn]? kredite|non-performing (loans?|exposures?)|\bnpls?\b|\bnpes?\b"),
     ("mcd", r"wohnimmobilienkredit|mortgage credit|immobiliar-verbraucherdarlehen|immokwplv|"
             r"hypothekarkredit|baufinanzierung|\bmcd\b(?=[\s\S]*(mortgage|kredit|credit))"),
-    ("aifmd2", r"\baifmd\b|\bkagb\b|\bogaw\b|\bucits\b|investmentfonds|investment fund|kapitalverwaltung|\baif\b|"
+    ("cbdf", r"cross-border distribution of (investment )?funds|grenzüberschreitende[nr]? vertrieb(s)? von (investment)?fonds|"
+             r"2019/1156|2019/1160|\bcbdf\b|pre-marketing|marketing communications?(?=[\s\S]*(fund|ucits|\baifs?\b))|"
+             r"werbemitteilungen(?=[\s\S]*(fonds|ogaw|\baifs?\b))"),
+    ("ucits", r"^(?![\s\S]*(\baifs?\b|\baifmd\b|\baifms?\b|alternative investment fund|alternativer? investmentfonds|"
+              r"2011/61|2024/927|\bkagb\b|kapitalverwaltung|\bkvgs?\b))[\s\S]*(\bucits\b|\bogaw\b|2009/65|2010/43|"
+              r"2016/438|ucits directive|ogaw-richtlinie)"),
+    ("aifmd2", r"2011/61|2024/927|\baifmd\b|\bkagb\b|\bogaw\b|\bucits\b|investmentfonds|investment fund|kapitalverwaltung|\baif\b|"
               r"alternative investment fund|\bkvgs?\b|verwahrstelle|depositar|ogaw-richtlinie|ucits directive|spezialfonds|publikumsfonds|kreditfonds|loan-originating"),
     # ESG-Spezialrechtsakte vor CSRD/SFDR (deren Muster fangen "taxonom",
     # "esg" und "sustainab" generisch ab).
@@ -364,6 +370,7 @@ FRAMEWORK_RULES = [
     ("solvency", r"solvency|solvabilität|versicherungsaufsicht|\bvag\b|\biorp\b|occupational retirement|insurance stress test|reinsurance|"
                 r"solvency ii|solvency 2|solvabilität ii|\borsa\b|\bscr\b|solvenzkapital|versicherungsunternehmen|insurance undertaking|rückversicher"),
     ("idd", r"versicherungsvertrieb|insurance distribution|"
+           r"white-label[\s\S]{0,80}versicher|versicher[\s\S]{0,80}white-label|"
            r"versicherungsvermittl|insurance intermediar|\bibips?\b|versicherungsanlageprodukt|insurance-based investment|versicherungsmakler"),
     ("ebaict", r"guidelines on ict and security risk|leitlinien zu ikt- und sicherheitsrisik"),
     # BCBS 239 / RDARR: Aufsichtsthema der EZB, der BaFin (MaRisk AT 4.3.4 bis 06/2026) und
@@ -373,6 +380,7 @@ FRAMEWORK_RULES = [
     ("bcbs", r"bcbs[\s-]*239|risk data aggregation|\brdarr\b|risikodatenaggregation|"
              r"basel committee on banking supervision|basler ausschuss"),
     ("crr3", r"\bcrr\b|\bcrd\b|eigenmittel|\bbasel\b|output floor|own funds|kapitalpuffer|capital requirement|"
+            r"systemrisikopuffer|systemic risk buffer|"
             r"basel (iii|iv|3|4)|kreditrisiko|credit risk|liquidity coverage|\blcr\b|\bnsfr\b|leverage ratio|verschuldungsquote|\bkwg\b|kreditwesengesetz|\bsrep\b|\bicaap\b|\bilaap\b|bankenpaket|banking package|eigenkapitalanforderung|risikogewichtete|risk-weighted|"
             # BRUBEG (CRD-VI-Umsetzung im KWG): Kurzname, „Bankenrichtlinie(n)"
             # in BGBl-/DIP-/BMF-/Bundesbank-Titeln und die Richtlinie 2024/1619.
@@ -450,7 +458,7 @@ BAFIN_SEARCH_RULES = [
     # als WpHG allgemein).
     ("bspkg", r"bauspar|\bbspkg\b|finanzierung aus einer hand"),
     ("macomp", r"macomp|compliance-funktion|anlage at 9"),
-    ("consumer", r"zahlungskont|vergleichswebsite"),
+    ("zkg", r"zahlungskont|vergleichswebsite"),
     ("aifmd2", r"\bfinma\b"),
     ("srep", r"\bsrep\b|eigenmittelempfehlung"),
     ("ebadod", r"ausfalldefinition"),
@@ -475,7 +483,7 @@ BAFIN_SEARCH_RULES = [
     ("ebaifrem", r"vergütungsanzeigen für wertpapierinstitute|wertpapierinstituts-vergütung|vergütungsmeldungen wertpapierinstitute"),
     ("ebaifprud", r"befreiung von liquiditätsanforderungen"),
     ("tfr", r"geldtransferverordnung"),
-    ("dltpilot", r"kryptowertpapierregister"),
+    ("dltpilotde", r"kryptowertpapierregister"),
     ("fitproper", r"geschäftsleiter|geschäftsleitung von|fachliche[rn]? eignung|zuverlässigkeit|personenanzeigen|aufsichtsorgan"),
     ("aifmd2", r"kamarisk|verwahrstelle und kapitalverwaltungsgesellschaft|\bkagb\b|investmentvermögen|"
                r"kapitalverwaltungsgesellschaft|\baif\b|ogaw|\binvg\b|thema: investmentfonds"),
@@ -488,14 +496,15 @@ BAFIN_SEARCH_RULES = [
     ("irrbb", r"zinsänderungsrisik|irrbb|csrbb"),
     ("wpimarisk", r"wpi marisk"),
     ("zagmarisk", r"zag-marisk|risikomanagement von zag"),
-    ("complaints", r"beschwerde"),
+    ("complaints", r"beschwerdemanagement|beschwerdebericht|beschwerdeabwicklung|beschwerdebearbeitung|kundenbeschwerden"),
     ("ficod", r"finanzkonglomerat"),
     ("ebaqualholdings", r"inhaberkontrolle|qualifizierte[rn]? beteiligung|bedeutenden beteiligung"),
     ("gwg", r"geldwäsche|§ 25h|§ 25n|geldkarte|§ 24c|terrorismusfinanzierung|underground-banking|"
             r"identifi(?:zierung|kation) von flüchtlingen|\bfatf\b"),
     ("psd3", r"kontozugangsschnittstelle|internetzahlungen|kartenausgebende"),
     ("zag", r"\bzag\b|zahlungsdienst|e-geld|zahlungsvorgänge"),
-    ("consumer", r"governance von bankprodukten|steuerung von finanzprodukten|prämiensparvertr|zinsanpassungsklausel"),
+    ("ebapog", r"governance von bankprodukten|steuerung von finanzprodukten im privatkundengeschäft"),
+    ("consumer", r"steuerung von finanzprodukten|prämiensparvertr|zinsanpassungsklausel"),
     ("dora", r"\bbait\b|anforderungen an die it\b|\bdora\b"),
     ("itsrep", r"risikotragfähigkeitsinformationen|aufsichtlicher finanzinformationen|informationen zur risikotragfähigkeit"),
     ("securitisation", r"verbriefung|gewichteten durchschnittlichen laufzeit"),
@@ -503,6 +512,7 @@ BAFIN_SEARCH_RULES = [
     ("emir", r"\bemir\b|zentrale gegenpartei|intragruppenausnahme"),
     ("idd", r"versicherungsvermittl|versicherungsvertrieb|gruppenversicherung|wohlverhaltensaufsicht|sondervergütungsverbot"),
     ("mago", r"geschäftsorganisation von (?:versicher|einrichtungen|kleinen)|eigene[rn]? risikobeurteilung"),
+    ("sonstige", r"leistungsantr"),
     ("solvency", r"\(va\)|thema: kapitalanlagen von versicherern"),
     # Wertpapiergeschäft: Positionslimits (§ 54 WpHG), Transparenz,
     # Produktintervention, Wertpapierdienstleistungs-Tatbestände.
@@ -540,24 +550,38 @@ SOURCE_RULES = {
     "bis_fsi": BIS_SECONDARY_RULES,
     "bis_press": BIS_RULES,
     "cssf": [
+        # Steuerverordnungen (TAX_ONLY kennt nur Deutsch) und Bank-Rundschreiben.
+        (None, r"subscription tax|capital duty|taxe d.abonnement|07/290|14/585|iml 95/120|iml 96/126|iml 98/143"),
+        # Altrundschreiben nach eigener Nummer, bevor die in Klammern genannten
+        # Änderungsrundschreiben greifen ("as amended by 21/790").
+        ("luaifm", r"iml 91/75|26/912"),
+        ("cssf18698", r"12/546|11/508|05/185|03/108|22/806|25/883|outsourcing arrangements"),
+        ("cssfdistr", r"11/509|07/277|regulation no 20-10|regulation no 15-03|marketing of foreign"),
+        ("cssfspecial", r"law of 19 july 1991"),
         # Nummerngenaue Regeln zuerst (Welle 21.11.2026): Berichtswesen, ManCo-
         # Organisation, Vertrieb, ESG, OGAW-Produkte, Spezialfonds. Sie gehen den
         # allgemeinen Stichworten (Fondsmanager, IFM, OGAW) weiter unten vor.
         ("cssfreport", r"21/789|21/790|23/839|15/627|25/871|15/633|23/844|25/894|19/708|"
                        r"self-assessment questionnaire(?!.{0,40}long form)|management letter|separate report|"
-                       r"non-authori[sz]ed (funds?|aif)"),
-        ("cssfmanco", r"10-04|11/512|22/811|25/900|16/644|18/697|uci administrators?|\bucia\b"),
+                       r"non-authori[sz]ed (funds?|aif)|15/612|02/81|10/467|14/581|task of auditors"),
+        ("cssfmanco", r"10-04|11/512|22/811|25/900|16/644|18/697|uci administrators?|\bucia\b|07/308|05/176"),
         ("cssfdistr", r"22/810|22/795|pre-marketing|cross-border (distribution|marketing)|\bcbdf\b|"
                       r"european passport|marketing communications?|management notifications?"),
         (None, r"esg ratings regulation"),
         ("cssfesg", r"24/863|\bsfdr\b|sustainable finance disclosure|fund names?|esg or sustainability"),
-        ("cssfucits", r"20/764|26/911|25/877|18/696|performance fees?|master[- ]feeder|stress test scenarios|\bmmfr\b|mmf handbook"),
+        ("cssfucits", r"20/764|26/911|25/877|18/696|performance fees?|master[- ]feeder|stress test scenarios|\bmmfr\b|mmf handbook|"
+                      r"14/592|13/559|08/380|08/339|20/736|14/588|14/598|98/144|etfs and other ucits issues|eligible assets|"
+                      r"statistical data collection"),
         ("cssfspecial", r"15-07|15-08"),
         ("cssfict", r"20/750|22/828|25/881|26/915|ict and security risk management|"
                     r"informations- und kommunikationstechnologie|psp ict assessment"),
         ("lulmt", r"liquidity management tool|\blmts?\b|26/910|swing pricing|side pocket|redemption gate|anti-dilution"),
         ("cssf24856", r"24/856|nav (calculation )?errors?|non-compliance with (the )?investment rules|"
                       r"investment (restriction|rule) breach|02/77"),
+        # AML-Texte für Fonds nennen "IFM": vor die Fondsmanager-Regel. FATF- und
+        # EBA-Weiterleitungen fängt die Regel weiter unten ab.
+        ("cssfaml", r"^(?![\s\S]*(\bfatf\b|european banking authority|\beba\b))[\s\S]*(aml/cft|money laundering)"),
+        ("luaifm", r"law of 17 december 2010|law of 12 july 2013"),
         ("cssf18698", r"18/698|22/806|25/883|outsourcing|substance requirement|conducting officers?|dirigeants?|"
                       r"investment fund managers?(?! and)|\bifms?\b|delegation oversight"),
         # Archivtexte (Welle 7): weitere Stichworte für ältere Fondsrundschreiben.
@@ -585,9 +609,22 @@ SOURCE_RULES = {
     # die Regeln des Feeds (wird unten gesetzt); Legilux und Chambre-Dossiers
     # tragen französische Titel.
     "legilux": [
+        # Steuer- und Haushaltsgesetze.
+        (None, r"imp[ôo]ts? sur (le revenu|la fortune)|taxe d.abonnement|taxe sur la valeur ajout|droits? d.enregistrement|"
+               r"droit fixe sur les apports|budget des recettes et des d[ée]penses|droits d.accise|"
+               r"coop[ée]ration administrative dans le domaine fiscal|r[ée]serve de compensation"),
         # Sanktionslisten/Embargo-Verordnungen sind kein Fondsrecht.
         (None, r"russie|cr[ií]m[eé]e|s[eé]bastopol|exploration|double usage|exportation|embargo|bi?ens .{0,20}transfert"),
         ("cssfict", r"r[eé]silience op[eé]rationnelle num[eé]rique"),
+        # Mantelgesetze: Es zählt der Hauptzweck am Titelanfang, nicht die Liste
+        # der mitgeänderten Gesetze (OGA, SICAR, Geldwäsche).
+        (None, r"^[\s\S]{0,250}(lettres de gage|services de paiement|monnaie [ée]lectronique|march[ée]s d.instruments financiers|"
+               r"commissions d.interchange|indices utilis[ée]s comme indices de r[ée]f[ée]rence|soci[ée]t[ée] europ[ée]enne|"
+               r"titres d[ée]mat[ée]rialis[ée]s|prospectus pour valeurs|family office|2013/36|2019/878)|2019/2034|"
+               r"point d.acc[eè]s unique europ[ée]en"),
+        ("cssfdistr", r"distribution transfrontali[eè]re|2019/1160"),
+        ("luaifm", r"^loi du [^:;]{0,30}(concernant les organismes de placement collectif|relative aux gestionnaires de fonds "
+                   r"d.investissement alternatifs)|fonds de capital-risque europ[ée]ens|fonds europ[ée]ens d.investissement [àa] long terme"),
         ("cssfspecial", r"fonds d.investissement sp[eé]cialis[eé]s|soci[eé]t[eé]s? d.investissement en capital [aà] risque|"
                         r"fonds d.investissement altern\w+ r[eé]serv[eé]s|sicar"),
         ("cssfaml", r"blanchiment|financement du terrorisme|b[eé]n[eé]ficiaires effectifs|mesures restrictives|"
@@ -747,6 +784,8 @@ NOISE = re.compile(
     r"geldbuße|bußgeld|zwangsgeld|verwarnt|workshop|webinar|anmeldung|"
     r"tragic incident|condolence|stakeholder group|stakeholder event|photo gallery|"
     r"anordnung über die vertretung|vertretung der bundesrepublik|"
+    # BaFin-Monatsüberblick: verlinkt nur einzeln erfasste Inhalte.
+    r"^kompakt (januar|februar|märz|april|mai|juni|juli|august|september|oktober|november|dezember) 20\d\d\b|"
     r"stellenausschreibung|management board meeting|"
     # Einzelinstitut-/Einzeladministrator-Meldungen ohne Regelungswirkung für
     # die breite Zielgruppe (nur EIN benanntes Unternehmen betroffen, keine
@@ -776,6 +815,13 @@ NOISE = re.compile(
     # Öffentlicher Sektor ohne Bezug zu Instituten (BfDI-Informationsfreiheit,
     # Cybersicherheitsprogramme der Bundesverwaltung).
     r"informationsfreiheit|bundestransparenzgesetz|cybersicherheit der bundesverwaltung", re.IGNORECASE)
+
+# Nur für den BaFin-Sammelbereich: Reden, Interviews und Schwellenwerte eines
+# einzelnen Referenzwerts stehen oft nur im Teaser.
+SHOW_ALL_TEXT_NOISE = re.compile(
+    r"in (seiner|ihrer) rede\b|\brede (beim|bei der|auf dem|anlässlich)\b|im interview\b|gastbeitrag|meinungsbeitrag\b|"
+    r"(index|referenzwert)\w*[\s\S]{0,60}schwelle[\s\S]{0,40}überschritten", re.IGNORECASE)
+UNLICENSED_WARNING_URL = re.compile(r"/verbrauchermitteilung/unerlaubte/", re.IGNORECASE)
 
 # Veranstaltungsseiten (EIOPA "media/events", EBA "publications-and-media/
 # events"): Anhörungen und Präsentationen zu Dokumenten, die selbst eigens
@@ -845,7 +891,7 @@ NOT_A_CONSULTATION = re.compile(
 # BaFin veröffentlicht ein Rundschreiben mehrfach: als Rundschreiben-Seite,
 # als gleichnamige Download-Seite (URL teils nicht aufrufbar) und als
 # erläuternde Meldung. Für den Leser ist das EINE Neuerung.
-BAFIN_CIRCULAR_NO = re.compile(r"(?:rundschreiben|aufsichtsmitteilung)\s+(\d{1,2}/20\d{2})", re.IGNORECASE)
+BAFIN_CIRCULAR_NO = re.compile(r"(rundschreiben|aufsichtsmitteilung|konsultation)\s+(\d{1,2}/20\d{2})", re.IGNORECASE)
 BAFIN_CIRCULAR_WINDOW_DAYS = 3
 
 # Die beiden Regeln oben (HYS_NOT_YET, Rundschreiben-Fassungen) entfernen
@@ -875,6 +921,30 @@ def _doc_type(r) -> str:
             and NOT_A_CONSULTATION.search(r["title"] or "")):
         return "OTHER"
     return doc_type
+
+
+def _circular_keys(text: str) -> set:
+    """{(Art, Nummer)}: "Konsultation 11/2026" ist nicht "Rundschreiben 11/2026"."""
+    return {(art.lower(), no) for art, no in BAFIN_CIRCULAR_NO.findall(text)}
+
+
+def _circular_duplicates(circulars: dict) -> set:
+    """{(Art, Nummer): [(Rang, Datum, Dokument, erstmals gesehen)]} -> Dokumente,
+    die entfallen. Unter einer Konsultationsnummer laufen oft mehrere Entwürfe
+    (21/2021: fünf Anzeigenverordnungen), daher nur das Paar aus erläuternder
+    Meldung (Rang 0) und einem Dokument."""
+    out = set()
+    for (art, _), group in circulars.items():
+        if art == "konsultation" and sorted(g[0] == 0 for g in group) != [False, True]:
+            continue
+        group = sorted(group)
+        keep_iso = group[0][1]
+        for _, iso, doc_id, first_seen in group[1:]:
+            gap = _days_apart(iso, keep_iso)
+            if (gap is not None and gap <= BAFIN_CIRCULAR_WINDOW_DAYS
+                    and first_seen >= STRICT_SINCE):
+                out.add(doc_id)
+    return out
 
 
 def _bafin_circular_rank(url: Optional[str]) -> int:
@@ -942,7 +1012,9 @@ CH_DROP = (
     r"automatische[rn]? informationsaustausch|besteuerung|steuerlich|steuerrecht|steuerreform|steuerabkommen|krankenversicher|unfallversicher|sozialversicherungsabkommen|\bahv\b|"
     r"invalidenversicherung|mutterschaft|pflegeversicherung|"
     # Reden/Artikel
-    r"\b(referat|rede|vortrag) (von|des|der|zum|zur)\b")
+    r"\b(referat|rede|vortrag) (von|des|der|zum|zur)\b|"
+    # Stellungnahmen der Aufsicht zu laufenden Vernehmlassungen
+    r"\bbegrüsst\b")
 CH_RULES = [
     (None, CH_DROP),
     # Spezifische Rundschreiben und Normen zuerst.
@@ -959,13 +1031,16 @@ CH_RULES = [
     ("chcrypto", r"krypto|stablecoin|\bdlt\b|blockchain|zahlungsmittelinstitut|digital assets?|"
                  r"distributed ledger|registerwertrecht|tokenisier"),
     ("chki", r"künstliche[nr]? intelligenz|ki-konvention|\bki\b|ki-modell|ki-anwendung"),
-    ("chict", r"2023/1\b|operationelle[rn]? risiken und (operationelle[rn]? )?(resilienz|widerstandsfähigkeit)|operationelle resilienz|cyberrisik|cyber-risik|cyber-resilienz|cybersicherheitsverordnung|cyberangriff|cybervorfall|meldepflicht für cyber|\bikt\b|informationssicherheit|\bbacs\b|"
+    ("chict", r"2023/1\b|operationelle[rn]? risiken und (operationelle[rn]? )?(resilienz|widerstandsfähigkeit)|operationelle resilienz|cyberrisik|cyber-risik|cyber-resilienz|cybersicherheitsverordnung|cyberangriff|cyber-?attack|cybervorfall|meldepflicht für cyber|\bikt\b|informationssicherheit|\bbacs\b|"
               r"betrugsrisiken|digitale betrug|quantum|datenabfluss"),
+    # Versicherer-Rundschreiben vor den allgemeinen Themenwörtern.
+    ("chvag", r"corporate governance\s*[–-]\s*versicherer|tarifierung\s*[–-]\s*berufliche vorsorge|"
+              r"betriebsrechnung berufliche vorsorge"),
     ("chauslag", r"2018/3\b|auslagerung|outsourcing|2017/1\b|corporate governance"),
     ("chfinmag", r"\bfinmag\b|finanzmarktaufsichtsgesetz|direktübermittlung|2017/6\b|amtshilfe|"
                  r"art\. 42c|25\.071"),
     ("chdsg", r"datenschutz|\bdsg\b|\bedöb\b|personendaten"),
-    ("chkonsol", r"2025/4\b|konsolidierte aufsicht|finanzgruppe"),
+    ("chkonsol", r"2025/4\b|konsolidierte aufsicht"),
     ("chtbtf", r"too big to fail|\btbtf\b|systemrelevant|verantwortlichkeitsregime|liquidity backstop|"
                r"\bplb\b|notfallplan|stabilisierungsplan|ausländischer beteiligungen|26\.027"),
     ("chdepo", r"einlagensicherung|esisuisse|einlegerliste|bankinsolvenz|abwicklungsplanung|"
@@ -988,7 +1063,7 @@ CH_RULES = [
     ("chbeg", r"bucheffekten"),
     ("chbankrs", r"2019/2\b|zinsrisiken|eigenmittel|liquiditätsverordnung|\bliqv\b|\berv\b|"
                  r"risikoverteilung|basel iii|bankenverordnung|\bbankv\b|bankengesetz|\bbankg\b|"
-                 r"banken und wertpapierhäuser|2008/21|2015/2\b"),
+                 r"banken und wertpapierhäuser|2008/21|2015/2\b|rechnungslegung"),
     ("chfidleg", r"fidleg|fidlev|\bfinig\b|\bfiniv\b|finanzdienstleistungsgesetz|finanzinstitutsgesetz|"
                  r"vermögensverwalt|wertpapierhäus|\btrustees?\b|beraterregister|ombudsstelle|"
                  r"basisinformationsblatt|prospekt"),
@@ -999,7 +1074,12 @@ for _src in ("finma", "finma_docs", "ch_admin"):
 # SIX: alles, was keine Einzelfall-Meldung ist, gehört zu den Marktverhaltensregeln.
 SOURCE_RULES["six_regulation"] = [(None, CH_DROP), ("chsix", r"[\s\S]")]
 # OAK BV: ausschliesslich berufliche Vorsorge.
-SOURCE_RULES["oak_bv"] = [("chbvg", r"[\s\S]")]
+# Papiere an Aufsichtsbehörden, Revisionsstellen und Experten treffen keine Institute.
+SOURCE_RULES["oak_bv"] = [
+    (None, r"aufsichtsbehörden|revisionsstelle|qualitätssicherung in der revision|zulassung von experten|"
+           r"einordnung (der|von) experten"),
+    ("chbvg", r"[\s\S]"),
+]
 # AMAS: Verbandsmeldungen ohne Regelungsbezug fallen weg.
 SOURCE_RULES["amas"] = [
     (None, CH_DROP),
@@ -1106,6 +1186,16 @@ def curated_hit(source_id: str, url: str) -> bool:
     return url.rstrip("/").lower() in _curated_urls()
 
 
+OVERRIDES_PATH = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "zuordnung.json")
+
+
+def load_overrides(path: str = OVERRIDES_PATH) -> dict:
+    """Geprüfte Einzelzuordnungen {Quell-URL: Rahmenwerk oder None = nicht
+    zeigen}. Sie gehen den Regeln vor; Regeln bleiben für neue Meldungen."""
+    with open(path, encoding="utf-8") as f:
+        return json.load(f)["urls"]
+
+
 def _classify(text: str, forced: Optional[str] = None,
               source_id: Optional[str] = None,
               title: Optional[str] = None,
@@ -1114,7 +1204,7 @@ def _classify(text: str, forced: Optional[str] = None,
     Finanzgesetzen auch Asylsuchende, Krankenversicherung u. ä.)."""
     if NOISE.search(text):
         return None
-    if url and INDIVIDUAL_MEASURE_URL.search(url):
+    if url and (INDIVIDUAL_MEASURE_URL.search(url) or UNLICENSED_WARNING_URL.search(url)):
         return None
     if url and EVENT_URL.search(url):
         return None
@@ -1209,7 +1299,9 @@ def _curated_entries() -> dict:
 CH_ALWAYS_EXPIRED = re.compile(r"covid|corona", re.IGNORECASE)
 CH_TIME_BOUND = re.compile(
     r"konsultation|vernehmlassung|anhörung|\bentwurf|temporär|vorübergehend|übergangsfrist|"
-    r"erinnerung|prüfungsschwerpunkte|abschlussprüfungen|(halb)?jahresabschlüsse|^aufhebung",
+    r"erinnerung|prüfungsschwerpunkte|abschlussprüfungen|(halb)?jahresabschlüsse|^aufhebung|"
+    r"stand des (bewilligungs|nachdokumentations)prozess(?![\s\S]*schwellenwert)|fahrplan für den bewilligungsprozess|"
+    r"verspäteten gesuchen|aktionsplan für versicherungsvermittl|nächste schritte der finma",
     re.IGNORECASE)
 CH_TIME_BOUND_DAYS = 365
 # SIX meldet Änderungen an Regularien. Nach drei Jahren stehen sie im geltenden
@@ -1608,6 +1700,7 @@ def export_web(conn: sqlite3.Connection, path: Optional[str] = None) -> dict:
                     if r["source_id"] in ("bis", "bis_cpmi", "bis_fsi")
                     and r["publication_date"]}
     bafin_search_dupes = _bafin_search_overlaps(rows) | _superseded_hearings(rows)
+    overrides = load_overrides()
     candidates = []
     for r in rows:
         if _too_thin(r):
@@ -1675,9 +1768,13 @@ def export_web(conn: sqlite3.Connection, path: Optional[str] = None) -> dict:
             source_id=r["source_id"], title=r["title"], url=r["canonical_url"])
         # Der Titel läuft durch NOISE (Warnungen, Termine, Personalien). Nur
         # der Titel: Teaser nennen "Anmeldung" o. ä. auch bei echten Meldungen.
-        if not fw_id and show_all(r, kept) and _classify(
+        if not fw_id and show_all(r, kept) and not SHOW_ALL_TEXT_NOISE.search(r["summary"] or "") and _classify(
                 r["title"] or "", forced="sonstige", source_id=r["source_id"], title=r["title"], url=r["canonical_url"]):
             fw_id = "sonstige"
+        override = overrides.get(r["canonical_url"], False)
+        if override is None:
+            continue
+        fw_id = override or fw_id
         if not fw_id:
             # Britische Meldungen ohne Rahmenwerk nie in einen Sammelbereich.
             if not FULL_EXPORT or r["source_id"] in UK_SOURCES:
@@ -1771,31 +1868,21 @@ def export_web(conn: sqlite3.Connection, path: Optional[str] = None) -> dict:
         if r["source_id"] not in ("bafin", "bafin_search"):
             continue
         rank = _bafin_circular_rank(r["canonical_url"])
-        numbers = set(BAFIN_CIRCULAR_NO.findall(
-            "{} {}".format(r["title"] or "", r["summary"] or "")))
+        numbers = _circular_keys("{} {}".format(r["title"] or "", r["summary"] or ""))
         # Die erläuternde Meldung nennt die Nummer oft erst im Text ("In
         # ihrem Rundschreiben gibt die Bafin bekannt …"): Volltext (gecacht).
         if (not numbers and rank == 0
                 and re.search(r"rundschreiben|aufsichtsmitteilung|/meldung/",
                               (r["canonical_url"] or "").lower())):
-            numbers = set(BAFIN_CIRCULAR_NO.findall(
-                fetch_fulltext(conn, r["document_id"], r["canonical_url"]) or ""))
+            numbers = _circular_keys(fetch_fulltext(conn, r["document_id"], r["canonical_url"]) or "")
         # Eine Sammelmeldung zu mehreren Rundschreiben ersetzt keines davon.
         if rank == 0 and len(numbers) != 1:
             continue
         iso = (r["publication_date"] or r["first_seen_at"] or "")[:10]
-        for no in numbers:
-            circulars.setdefault(no, []).append(
+        for key in numbers:
+            circulars.setdefault(key, []).append(
                 (rank, iso, r["document_id"], r["first_seen_at"] or ""))
-    circular_dupes = set()
-    for group in circulars.values():
-        group.sort()
-        keep_iso = group[0][1]
-        for _, iso, doc_id, first_seen in group[1:]:
-            gap = _days_apart(iso, keep_iso)
-            if (gap is not None and gap <= BAFIN_CIRCULAR_WINDOW_DAYS
-                    and first_seen >= STRICT_SINCE):
-                circular_dupes.add(doc_id)
+    circular_dupes = _circular_duplicates(circulars)
     selected = [x for x in selected if x[0]["document_id"] not in circular_dupes]
 
     # Pressemitteilung + Dokument derselben Veröffentlichung (unterschiedliche

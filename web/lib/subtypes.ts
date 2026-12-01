@@ -29,7 +29,7 @@ export const SUBTYPE_GROUPS: { id: Subtype["g"]; n: Txt }[] = [
 ];
 
 /* Querschnittsrecht, das jedes dieser Unternehmen trifft. */
-const CROSS = ["sanctions", "dsgvo", "aiact", "hinschg", "csrd", "lksg", "dataact", "cra"];
+const CROSS = ["sanctions", "dsgvo", "aiact", "hinschg", "csrd", "lksg", "lksgde", "dataact", "cra"];
 
 /* Leasing und Factoring: Finanzdienstleistungsinstitute nach § 1 Abs. 1a
    Satz 2 Nr. 9/10 KWG mit eingeschränktem KWG-Regime. DORA gilt über
@@ -106,7 +106,7 @@ const BASE: Subtype[] = [
     fws: [...CROSS, "dora", "amla", "gwg", "mica"] },
   { id: "venue", pl: "Handelsplatzbetreiber", slug: "handelsplatz", g: "markets",
     n: { de: "Handelsplatzbetreiber", en: "Trading venue operator" },
-    fws: [...CROSS, "boersg", "dora", "mifid", "mar", "csdr", "dltpilot", "misp"] },
+    fws: [...CROSS, "boersg", "dora", "mifid", "mar", "csdr", "dltpilot", "dltpilotde", "misp"] },
   { id: "holding", pl: "Finanzholdings", slug: "finanzholding", g: "group",
     n: { de: "Finanzholding", en: "Financial holding company" },
     // Pflichten auf konsolidierter Ebene; gemischte Finanzholdings zusätzlich FICOD.

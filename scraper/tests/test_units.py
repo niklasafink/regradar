@@ -180,7 +180,7 @@ class FrameworkClassification(unittest.TestCase):
         self.assertIsNone(_classify("Self-assessment questionnaire (revised Long Form Report)", source_id="cssf"))
         self.assertIsNone(_classify("Application of the ESG Ratings Regulation and the new disclosure requirements under the SFDR", source_id="cssf"))
         # Ohne Quellenkontext greifen die Lux-Regeln nicht.
-        self.assertEqual(_classify("ESMA Guidelines on Liquidity Management Tools of UCITS"), "aifmd2")
+        self.assertEqual(_classify("ESMA Guidelines on Liquidity Management Tools of UCITS and open-ended AIFs"), "aifmd2")
 
     def test_umgangssprachliche_begriffe(self):
         from regradar.webexport import _classify
@@ -763,6 +763,80 @@ class RepublicationAndXbrl(unittest.TestCase):
         from regradar.webexport import _classify
         t = "wertixmarkets(.)com: Bafin warnt vor Website"
         self.assertIsNone(_classify(t, forced="sonstige", source_id="bafin", title=t))
+
+
+
+class MappingReview20261130(unittest.TestCase):
+    """QS 30.11.2026: Zuordnung neuer Rahmenwerke."""
+
+    def check(self, cases):
+        from regradar.webexport import _classify
+        for title, source, expected in cases:
+            with self.subTest(title=title):
+                self.assertEqual(_classify(title, title=title, source_id=source), expected)
+
+    def test_ucits_and_cbdf_have_rules(self):
+        self.check([
+            ("ESMA consults on UCITS eligible assets directive review", "esma", "ucits"),
+            ("ESMA guidelines on marketing communications under the Regulation on cross-border distribution of funds", "esma", "cbdf"),
+            ("ESMA final report on liquidity management tools of UCITS and open-ended AIFs", "esma", "aifmd2"),
+            ("Directive (EU) 2024/927 amending Directives 2011/61/EU and 2009/65/EC", "esma", "aifmd2"),
+        ])
+
+    def test_luxembourg_omnibus_laws_follow_main_purpose(self):
+        self.check([
+            ("Loi du 13 juillet 2007 relative aux marchés d’instruments financiers et portant modification de la loi "
+             "relative à la lutte contre le blanchiment", "legilux", None),
+            ("Loi du 17 décembre 2010 concernant les organismes de placement collectif et modifiant la loi relative aux "
+             "fonds d’investissement spécialisés", "legilux", "luaifm"),
+            ("Loi du 26 mars 2012 portant modification de la loi du 13 février 2007 relative aux fonds d’investissement "
+             "spécialisés", "legilux", "cssfspecial"),
+            ("Règlement grand-ducal relatif à la taxe d’abonnement des fonds d’investissement spécialisés", "legilux", None),
+        ])
+
+    def test_cssf_aml_before_fund_manager_rule(self):
+        self.check([
+            ("FAQ regarding the AML/CFT Market Entry Form (Funds and IFMs)", "cssf", "cssfaml"),
+            ("Circular CSSF 22/805 Revised EBA Guidelines on outsourcing arrangements", "cssf", "cssf18698"),
+        ])
+
+    def test_switzerland(self):
+        self.check([
+            ("FINMA-Aufsichtsmitteilung 05/2020: Meldepflicht von Cyber-Attacken gemäss Art. 29 Abs. 2 FINMAG", "finma_docs", "chict"),
+            ('2020/01 FINMA-Rundschreiben "Rechnungslegung – Banken"', "finma_docs", "chbankrs"),
+            ('2017/02 FINMA-Rundschreiben "Corporate Governance – Versicherer"', "finma_docs", "chvag"),
+            ("OAK BV Weisung W 04/2013: Prüfung und Berichterstattung der Revisionsstelle", "oak_bv", None),
+        ])
+
+    def test_bafin_digest_and_warning_pages(self):
+        from regradar.webexport import SHOW_ALL_TEXT_NOISE, _classify
+        self.assertIsNone(_classify("Kompakt Oktober 2026", forced="sonstige", source_id="bafin"))
+        self.assertIsNone(_classify(
+            "x", forced="sonstige", source_id="bafin",
+            url="https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Verbrauchermitteilung/unerlaubte/2026/m.html"))
+        self.assertTrue(SHOW_ALL_TEXT_NOISE.search("sagt der Bafin-Präsident in seiner Rede beim Bankentag"))
+
+    def test_consultation_and_circular_numbers_stay_apart(self):
+        from regradar.webexport import _circular_keys
+        self.assertEqual(_circular_keys("Konsultation 11/2026 - Rundschreiben 11/2026"),
+                         {("konsultation", "11/2026"), ("rundschreiben", "11/2026")})
+
+    def test_one_consultation_number_can_cover_several_drafts(self):
+        from regradar.webexport import _circular_duplicates
+        seen = "2026-10-31T00:00:00Z"
+        five = [(1, "2021-12-03", i, seen) for i in range(5)]
+        self.assertEqual(_circular_duplicates({("konsultation", "21/2021"): five}), set())
+        pair = [(0, "2026-11-18", "meldung", seen), (2, "2026-11-18", "download", seen)]
+        self.assertEqual(_circular_duplicates({("konsultation", "12/2026"): pair}), {"download"})
+
+    def test_overrides_point_to_known_frameworks(self):
+        import re
+        from regradar import webexport as w
+        with open(os.path.join(os.path.dirname(w.WEB_LIVE_PATH), "data.ts"), encoding="utf-8") as f:
+            ids = set(re.findall(r'id:\s*"([a-z0-9_]+)",\s*jur', f.read())) | {"sonstige", "desonstige", "atsonstige"}
+        overrides = w.load_overrides()
+        self.assertTrue(overrides)
+        self.assertEqual({v for v in overrides.values() if v} - ids, set())
 
 
 class Courts(unittest.TestCase):
@@ -2033,7 +2107,8 @@ class SwissSources(unittest.TestCase):
             ("FINMA-Aufsichtsmitteilung 05/2026: Quantum Computing", "finma_docs", "chict"),
             ("FINMA-Aufsichtsmitteilung 01/2026: Verwahrung von kryptobasierten Vermögenswerten", "finma_docs", "chcrypto"),
             ("FINMA-Aufsichtsmitteilung 07/2026: Aufsicht über die Vermögensverwalter und Trustees", "finma_docs", "chfidleg"),
-            ("FINMA begrüsst die Vernehmlassungsvorlagen des Bundesrates zum Gesetzespaket zur Stärkung des TBTF-Dispositivs", "finma", "chtbtf"),
+            # Stellungnahme der Aufsicht zu laufendem Verfahren: kein Update (QS 30.11.2026).
+            ("FINMA begrüsst die Vernehmlassungsvorlagen des Bundesrates zum Gesetzespaket zur Stärkung des TBTF-Dispositivs", "finma", None),
             ("Sanktionen: Russland und Belarus", "finma", "chsanktion"),
             ("Ukraine: Der Bundesrat setzt das 21. Sanktionspaket um", "ch_admin", "chsanktion"),
             ("Der Bundesrat beschliesst eine Anhebung des Mindestzinssatzes auf 2%", "ch_admin", "chbvg"),

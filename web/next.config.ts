@@ -19,8 +19,8 @@ const PROVIDER_SLUGS: Record<string, string> = {
 };
 
 // Sicherheits-Header für alle Antworten. Die CSP erlaubt Inline-Skripte (Next.js,
-// JSON-LD, DataFast-Queue) und die beiden Analyse-Dienste: DataFast immer,
-// Google Analytics erst nach Einwilligung (components/cookie-consent.tsx);
+// JSON-LD, DataFast-Queue) und die beiden Analyse-Dienste DataFast und Google
+// Analytics, beide erst nach Einwilligung (components/cookie-consent.tsx);
 // vercel.live für die Vercel-Toolbar.
 const CSP = [
   "default-src 'self'",
