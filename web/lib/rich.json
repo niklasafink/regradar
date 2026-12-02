@@ -77348,6 +77348,907 @@
    "tokens": 16137
   }
  },
+ "ukcrypto-2026-06-30-ps26-11-regeln-fuer-handelsplaetze-handel-verwahrung-lending-und-staking": {
+  "h1": "FCA Crypto-Regime: Handelsplätze, Handel, Lending, Staking (PS26/11)",
+  "seo_title": "PS26/11 FCA Kryptowerte: QCATP, Best Execution, Staking",
+  "meta_description": "FCA PS26/11: finale Regeln für QCATP, Best Execution mit drei UK-Preisquellen, Execution-Venue-Pflicht, PFOF und DeFi. Start laut Seite am 25.10.2027.",
+  "lead": "Die FCA veröffentlicht mit PS26/11 ihre finalen Regeln und Leitlinien für erlaubnispflichtige Kryptowerte-Tätigkeiten wie QCATP-Betrieb, Dealing, Arranging, Lending, Staking und Verwahrung. Anbieter müssen Prozesse und Systeme bis zum Start am 25.10.2027 anpassen.",
+  "aka": [
+   "PS26/11",
+   "FCA Crypto Regime Policy Statement",
+   "QCATP Regeln",
+   "UK Kryptowerte Best Execution",
+   "CRYPTO Sourcebook"
+  ],
+  "summary": "Die FCA behält den Rahmen aus CP25/14, CP25/40 und CP26/4 bei und ändert gezielt nach. Principal Dealer sind von der Pre-Trade-Transparenz ausgenommen, in Anlehnung an den Ansatz bei Nicht-Eigenkapitalinstrumenten im traditionellen Finanzsektor[1].\n\nBei Best Execution sollen Firmen Preise von mindestens drei verlässlichen UK-zugelassenen Ausführungsplätzen prüfen, soweit verfügbar. Sie müssen nicht dort ausführen und keine mechanischen Einzelprüfungen je Transaktion durchführen, brauchen aber wirksame Gesamtvorkehrungen mit periodischer Post-Trade-Analyse[1].\n\nFür UK-Privatkunden und Elective Professional Clients muss die Ausführung auf UK-zugelassenen Plätzen erfolgen. Das gilt jetzt auch für sonstiges Arranging, und Gruppen-Liquiditätsbeschaffung bei nicht zugelassenen QCATPs ist als Principal weder systematisch noch überwiegend erlaubt[1].\n\nQCATP-Betreiber dürfen Matched Principal Trading betreiben und eigene Token zulassen. Affiliates dürfen handeln, wenn Konflikte gemindert werden. Zahlungen für Orderflow (PFOF) dürften die Anforderungen kaum erfüllen[1].\n\nFür Lending, Borrowing und Staking bleiben Schutzregeln für Privatkunden bestehen, Verwahrung folgt CASS 17 mit Anpassungen. Bei DeFi gelten Regeln, wo eine kontrollierende Stelle identifizierbar ist[1].\n\nDie FCA will im September 2026 zu optionalen Aufschubmechanismen konsultieren, etwa für Execution Policy und Execution Venue bis Januar 2028 und für die Zulassung ohne QCDD bis April 2028[1].",
+  "overview": [
+   "PS26/11 fasst die finalen Regeln und Leitlinien der FCA für die vom Regulated Activities Order definierten Kryptowerte-Tätigkeiten zusammen: Betrieb einer qualifying cryptoasset trading platform (QCATP), Dealing, Arranging, Lending und Borrowing, Staking, Verwahrung und der aktuelle Ansatz zu DeFi. Das Dokument wertet Rückmeldungen zu CP25/14, CP25/40 und CP26/4 aus[1].",
+   "Die Konsultationsrückmeldungen waren überwiegend zustimmend. Kritik betraf vor allem Pre-Trade-Transparenz für Principal Dealer, UK-Ausführungsplatz-Pflicht, Best Execution, den Umfang des Arranging und den Umgang mit internationalen Firmen. Die FCA hat den Rahmen beibehalten und gezielt nachgeschärft. Das Dokument ist zusammen mit PS26/9 (Admissions, Disclosures, Marktmissbrauch), PS26/12 (Aufsichtsrecht) und PS26/13 (übergreifende Handbook-Anforderungen) zu lesen[1]."
+  ],
+  "facts": [
+   {
+    "label": "Dokument",
+    "value": "FCA Policy Statement PS26/11, Juni 2026"
+   },
+   {
+    "label": "Bezug",
+    "value": "CP25/14, CP25/40, CP26/4"
+   },
+   {
+    "label": "Start des Regimes",
+    "value": "Oktober 2027 (laut Seite 25.10.2027)"
+   },
+   {
+    "label": "Best Execution",
+    "value": "Preise von mindestens 3 UK-zugelassenen Plätzen prüfen, soweit verfügbar"
+   },
+   {
+    "label": "Settlement",
+    "value": "Abwicklung innerhalb von 24 Stunden nach Ausführung einleiten (Leitlinie)"
+   },
+   {
+    "label": "Geplante Aufschübe",
+    "value": "Konsultation im September 2026"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Krypto-Plattformen",
+    "note": "QCATP-Betreiber",
+    "detail": "Betreiber von UK QCATPs unterliegen Zugangs-, Konflikt-, Retail-, Settlement- und Transparenzregeln, auch aus dem Ausland bei UK-Verbrauchern.",
+    "status": "betroffen"
+   },
+   {
+    "label": "",
+    "name": "Krypto-Intermediäre",
+    "note": "Dealer, Agent, Arranger",
+    "detail": "Best Execution, Offenlegung, Orderbearbeitung, Ausführungsplatz-Pflicht und PFOF-Erwartung gelten für Dealing und Arranging.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Banken",
+    "note": "bei Kryptodienstleistungen",
+    "detail": "Nur soweit sie die genannten Kryptowerte-Tätigkeiten im UK-Anwendungsbereich ausüben. Die Quelle nennt Banken nicht ausdrücklich.",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Kap. 2, Rz. 2.3 bis 2.11",
+    "title": "UK-Präsenz und Zweigstellenmodell für QCATPs",
+    "text": "Wer eine QCATP in UK oder aus dem Ausland für UK-Verbraucher betreibt, braucht FCA-Zulassung. Eine UK-Rechtseinheit kann unter Umständen mit der Zulassung einer ausländischen QCATP über eine UK-Zweigstelle kombiniert werden. Ein separates UK-Orderbuch ist dabei nicht erforderlich. Die Eignung wird im Einzelfall am Zulassungstor geprüft. COBS und DISP gelten bei Branch-QCATPs nur für UK-Nutzer[1]."
+   },
+   {
+    "ref": "Kap. 2, Rz. 2.12 bis 2.23",
+    "title": "Plattformzugang, Algorithmen, Market Making",
+    "text": "QCATP-Betreiber müssen nichtdiskriminierende Zugangsregeln mit objektiven Kriterien und nichtdiskretionäre Ausführungsregeln festlegen. Systeme und Kontrollen müssen angemessen zu Größe und Art des Geschäfts sein. Algorithmenhandel bleibt prinzipienbasiert, ohne zusätzliche Leitlinien. Ein Kill Switch muss nicht global wirken, lokale Zugangskontrollen können genügen. Anreizprogramme und Vereinbarungen mit Market Makern sind zu dokumentieren und offenzulegen[1]."
+   },
+   {
+    "ref": "Kap. 2, Rz. 2.24 bis 2.30",
+    "title": "Retail-Schutz und QCDD",
+    "text": "UK-Privatkunden dürfen nur auf Kryptowerte zugreifen, die mit A&D-konformem QCDD zum Handel zugelassen sind, außer bei UK-emittierten qualifizierten Stablecoins. Vor Orderaufgabe sind sie auf alle relevanten QCDD und SDD zu verweisen. Für alle Nutzer sind Benachrichtigung bei Handelsrücknahme sowie klare Angaben zu Bedingungen, Gebühren, Regeln, Settlement und Interessenkonflikten nötig. Geplant ist ein optionaler Aufschub um sechs Monate[1]."
+   },
+   {
+    "ref": "Kap. 2, Rz. 2.31 bis 2.44",
+    "title": "Interessenkonflikte und Settlement",
+    "text": "Matched Principal Trading ist erlaubt, ebenso ein Principal-Dealing-Desk in derselben Einheit, der die eigene QCATP nicht nutzen darf. Affiliates dürfen handeln, eigene Token dürfen zugelassen werden. Bei Kreditrisiko außer Settlement-Risiko ist rechtliche Trennung vorgesehen. Personal Account Dealing orientiert sich an COBS 11.7. Settlement darf intern oder extern erfolgen, auch off-chain. Die Einleitung wird innerhalb von 24 Stunden erwartet[1]."
+   },
+   {
+    "ref": "Kap. 3, Rz. 3.4 bis 3.17",
+    "title": "Best Execution und drei Preisquellen",
+    "text": "Firmen müssen ausreichende Schritte für das bestmögliche Ergebnis unternehmen (Preis, Kosten, Geschwindigkeit). Mindestens drei verlässliche Preisquellen UK-zugelassener Plätze sind zu prüfen, UK-QCATP-Preise vorrangig. Keine Pflicht, dort auszuführen oder diese Plätze in der Policy zu nennen. Nicht-UK-Plätze mit gleichwertigen Standards dürfen zusätzlich betrachtet werden. Ergebnisse müssen mindestens so gut sein wie bei diesen UK-Plätzen. Matched Principal Trading auf der eigenen QCATP ist ausgenommen[1]."
+   },
+   {
+    "ref": "Kap. 3, Rz. 3.18 bis 3.31",
+    "title": "Offenlegung, Pre-Trade, Orderbearbeitung",
+    "text": "Firmen müssen vor Ausführung ihre Rolle offenlegen, auch ob sie als Principal oder Agent handeln. Ausführung außerhalb einer UK QCATP erfordert Information und ausdrückliche vorherige Zustimmung. Principal Dealer legen Festpreis, Gültigkeitsdauer und Gebühren offen. Bei Matched Principal Trading auf der eigenen QCATP entfallen Preis und Dauer. Orderbearbeitung muss zügig und fair sein[1]."
+   },
+   {
+    "ref": "Kap. 3, Rz. 3.32 bis 3.41",
+    "title": "Ausführungsplatz-Pflicht",
+    "text": "Bei Ausführung oder Weiterleitung für UK-Privatkunden oder Elective Professionals muss auf einem UK-zugelassenen Platz ausgeführt werden. Beim sonstigen Arranging sind alle angemessenen Schritte nötig. Als Principal darf keine systematische oder überwiegende Liquiditätsbeschaffung bei nicht UK-zugelassenen Gruppen-QCATPs erfolgen. Ein reiner Pass-through ist unzulässig. Konsultation zu Aufschub um drei Monate bis Januar 2028[1]."
+   },
+   {
+    "ref": "Kap. 3, Rz. 3.42 bis 3.48",
+    "title": "Zulassung zum Handel für Retail",
+    "text": "Vor Dealing oder Arranging für UK-Privatkunden muss der Kryptowert auf einer Retail-UK-QCATP gehandelt werden können, ein QCDD verfügbar sein und er darf nicht überall zurückgezogen sein. QCDD und SDD sind vor Transaktionsbeginn bereitzustellen. Geplanter Aufschub um sechs Monate bis April 2028[1]."
+   },
+   {
+    "ref": "Kap. 3, Rz. 3.49 bis 3.58",
+    "title": "Konflikte, PFOF",
+    "text": "Eigenhandel und Kundenausführung sind mindestens funktional zu trennen, einschließlich getrennter Governance. Weitere Maßnahmen sind nötig, wenn das nicht reicht. PFOF dürfte Best Execution, Konfliktregeln und Inducement-Beschränkung kaum erfüllen[1]."
+   }
+  ],
+  "todos": [
+   "Geschäftsmodell gegen die Ausführungsplatz-Pflicht abgleichen und Liquiditätsquellen sowie Gruppen-QCATPs bewerten.",
+   "Execution Policy mit Preisprüfung bei drei UK-Plätzen und periodischer Post-Trade-Analyse überarbeiten.",
+   "Offenlegungen zu Rolle, Principal-Preis und Zustimmung zur Ausführung außerhalb UK QCATP anpassen.",
+   "Konsultation im September 2026 zu den Aufschubmechanismen beobachten."
+  ],
+  "timeline": [
+   {
+    "date": "30.06.2026",
+    "label": "PS26/11 veröffentlicht",
+    "kind": "kern"
+   },
+   {
+    "date": "25.10.2027",
+    "label": "Start des Regimes",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Kapitel 1 Summary",
+    "items": [
+     "Die FCA legt finale Regeln für QCATP, Dealing, Arranging, Lending, Staking, Safeguarding und DeFi vor[1].",
+     "Principal Dealer sind von der Pre-Trade-Transparenz ausgenommen[1].",
+     "Für DeFi gelten Regeln bei identifizierbarer kontrollierender Stelle, Leitlinien zur Bewertung der Dezentralisierung folgen[1]."
+    ]
+   },
+   {
+    "heading": "Kapitel 2 Cryptoasset Trading Platforms",
+    "items": [
+     "Zulassung kann über UK-Einheit plus UK-Zweigstelle erfolgen, ohne separates UK-Orderbuch[1].",
+     "Zugangs- und Betriebsregeln sind nichtdiskriminierend, Algorithmenregeln prinzipienbasiert[1].",
+     "Retail-Zugang nur zu Token mit QCDD, ausgenommen UK-Stablecoins[1].",
+     "MPT, Affiliate-Handel und eigene Token sind mit Konfliktminderung erlaubt[1].",
+     "Settlement soll innerhalb von 24 Stunden eingeleitet werden[1]."
+    ]
+   },
+   {
+    "heading": "Kapitel 3 Cryptoasset Intermediaries",
+    "items": [
+     "Best Execution ohne mechanische Einzelprüfung, mit Prüfung von drei UK-Preisquellen[1].",
+     "Rollen-Offenlegung und Zustimmung zur Ausführung außerhalb UK QCATP[1].",
+     "Ausführungsplatz-Pflicht gilt auch für sonstiges Arranging[1].",
+     "Zulassung zum Handel als Voraussetzung für Retail-Geschäft[1].",
+     "PFOF dürfte Anforderungen nicht erfüllen, Personal Account Dealing wird angewandt[1]."
+    ]
+   },
+   {
+    "heading": "Kapitel 4 bis 10 (Quelle gekürzt)",
+    "items": [
+     "Die Kapitel 4 bis 10 (Transparenz, Record Keeping, Lending, Safeguarding, Staking, DeFi, Kosten-Nutzen) liegen im bereitgestellten Quelltext nicht vor[1].",
+     "Inhalte dazu stammen nur aus der Zusammenfassung in Kapitel 1[1]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Muss ich auf den drei geprüften Plätzen ausführen?",
+    "a": "Nein. Die Preisprüfung bei mindestens drei UK-zugelassenen Plätzen ist keine Ausführungspflicht. Die Ergebnisse müssen aber mindestens so gut sein wie dort[1]."
+   },
+   {
+    "q": "Ist PFOF erlaubt?",
+    "a": "Die FCA erwartet, dass Intermediäre mit PFOF Best Execution, Konfliktregeln und Inducement-Beschränkungen kaum erfüllen[1]."
+   },
+   {
+    "q": "Brauche ich ein separates UK-Orderbuch?",
+    "a": "Nein, bei Zulassung einer ausländischen QCATP über eine Zweigstelle nicht. Es erfolgt eine Gesamtbewertung der Firma[1]."
+   }
+  ],
+  "impact": "hoch",
+  "open_points": [
+   "Kapitel 4 bis 10 fehlen im gekürzten Quelltext, Details zu Lending, Safeguarding, Staking, DeFi sind nicht belegt.",
+   "Aufschubmechanismen sind nur angekündigt und nicht beschlossen.",
+   "Das Startdatum 25.10.2027 stammt von der Seite, die Quelle nennt nur Oktober 2027."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Preisprüfung bei drei UK-Ausführungsplätzen",
+     "change": "Firmen mit Best-Execution-Pflicht sollen mindestens drei verlässliche Preisquellen UK-zugelassener Plätze prüfen, UK-QCATP-Preise vorrangig, ohne mechanische Einzelprüfung[1].",
+     "steps": [
+      "Die Handelsabteilung legt fest, welche UK-Plätze als Preisquellen dienen und wie Preise für Benchmarks genutzt werden.",
+      "Compliance richtet eine periodische Post-Trade-Analyse ein, die Ergebnisse mit den UK-Plätzen für vergleichbare Orders abgleicht.",
+      "Das Ergebnis wird dokumentiert, sodass nachweisbar ist, dass die Policy mindestens gleich gute Ergebnisse liefert."
+     ]
+    },
+    {
+     "name": "Kontrolle der Ausführungsplatz-Pflicht",
+     "change": "Orders von UK-Privatkunden und Elective Professionals müssen auf UK-zugelassenen Plätzen ausgeführt werden, Arranging erfordert angemessene Schritte[1].",
+     "steps": [
+      "Das Institut erfasst je Order den tatsächlichen Ausführungsplatz und prüft ihn gegen die Liste UK-zugelassener Plätze.",
+      "Beim Arranging wird geprüft, an welche Firmen Kunden weitergeleitet werden und ob diese die Regeln einhalten.",
+      "Bei Principal-Geschäft wird der Anteil der Liquidität von nicht zugelassenen Gruppen-QCATPs überwacht."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Kundenaufklärung vor Ausführung",
+     "change": "Rolle als Principal oder Agent, Möglichkeit der Ausführung außerhalb einer UK QCATP sowie Festpreis, Dauer und Gebühren sind vorab offenzulegen[1].",
+     "steps": [
+      "Produktmanagement ergänzt den Orderprozess um Rollenangabe je Order.",
+      "Vertrieb holt vor Ausführung außerhalb einer UK QCATP die ausdrückliche Zustimmung ein.",
+      "Principal Dealer zeigen Preis, Gültigkeit und Gebühren vor Ausführung an."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Order Execution Policy",
+     "change": "Die Policy muss Best-Execution-Faktoren, Ausführungsplätze und Post-Trade-Analyse abbilden, die Zustimmung zur aktualisierten Policy soll nach geplantem Aufschub bis Januar 2028 vorliegen[1].",
+     "steps": [
+      "Rechtsabteilung überarbeitet die Policy anhand der neuen Leitlinien.",
+      "Zustimmung der Kunden zur aktualisierten Policy wird eingeholt.",
+      "Verfolgung der Konsultation im September 2026 zum Aufschub."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Setzt Best Execution, Konfliktregeln, PFOF-Bewertung und Post-Trade-Analyse um.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Produktmanagement / Fachbereiche",
+     "detail": "Passt Tokenangebot an QCDD- und Zulassungsanforderungen an.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Rechtsabteilung",
+     "detail": "Überarbeitet Policies, Offenlegungen und prüft Zweigstellenmodell.",
+     "workload": "mittel"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originaldokument (PDF)",
+    "url": "https://www.fca.org.uk/publication/policy/ps26-11.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-02",
+   "model": "sonnet",
+   "source": "PDF, 1 Quelle(n), 538539 Zeichen, gekürzt auf 70084",
+   "dropped": 0,
+   "tokens": 36060
+  }
+ },
+ "ukcrypto-2026-06-30-ps26-12-prudentielles-regime-fuer-kryptowertefirmen": {
+  "h1": "Prudentielles Regime für Kryptowertefirmen (FCA PS26/12)",
+  "seo_title": "PS26/12 FCA: Prudentielles Regime Kryptowerte",
+  "meta_description": "FCA PS26/12: Eigenmittel, K-Faktoren und PMR für Kryptowertefirmen. K-SII sinkt auf 1 %, K-NCP 40 %. Regime startet am 25.10.2027.",
+  "lead": "Die FCA legt mit PS26/12 den endgültigen Kapitalrahmen für Kryptowertefirmen fest (COREPRU, CRYPTOPRU). Das Regime startet am 25.10.2027; das Authorisation Gateway öffnet im Herbst 2026.",
+  "aka": [
+   "PS26/12",
+   "CRYPTOPRU",
+   "COREPRU",
+   "UK Crypto Prudential Regime",
+   "FCA Kryptowerte Eigenmittelanforderungen"
+  ],
+  "summary": "Die FCA behält den Rahmen aus CP25/15 und CP25/42 weitgehend bei und nimmt gezielte Nachjustierungen vor. Drei Punkte ändern sich materiell: K-SII sinkt von 2 % auf 1 %, das Marktrisiko-Regime wird vereinfacht (K-NCP, K-CCD) und die Offenlegung wird proportionaler[1].\n\nKryptowerte, die vorsichtig bewertbar und zum Handel auf einer UK qualifying cryptoasset trading platform zugelassen sind, unterliegen einer einheitlichen Netto-Positionsanforderung von 40 % (K-NCP) und einem Volatilitätsabschlag von 40 % bei K-CCD. Alle anderen Kryptowerte werden vom Kapital abgezogen und bei K-CCD mit 100 % Volatilitätsabschlag belegt[1].\n\nBei den Eigenmitteln gilt der konsultierte Stand: Immaterielle Vermögenswerte (auch als immateriell bilanzierte Kryptowerte), selbst emittierte oder in der Angebotskontrolle gehaltene Kryptowerte sowie latente Steueransprüche werden vollständig von CET1 abgezogen. UK-issued qualifying stablecoins sind vom Abzug ausgenommen[1].\n\nDie Mindestkapitalanforderung ist der höchste Wert aus PMR (75.000 bis 750.000 GBP je Tätigkeit), FOR und K-Faktor-Anforderung. Für K-RCS, K-CCO, K-CTF und K-CCS bleiben die Koeffizienten unverändert; bei K-CCO und K-CTF kommen Klarstellungen zur Abgrenzung gegenüber MIFIDPRU hinzu[1].\n\nFirmen mit Zulassung nach CRYPTOPRU und MIFIDPRU müssen beide Regime einhalten. Parallel konsultiert die FCA zu den Guidance-Papieren GC26/4 und GC26/5 zur Gesamtrisikobeurteilung[1].",
+  "overview": [
+   "PS26/12 ist das Policy Statement zum prudentiellen Regime für regulierte Kryptowertefirmen. Es beantwortet die Konsultationen CP25/15 (Eigenmittel, PMR, FOR, K-SII, K-QCS) und CP25/42 (weitere Tätigkeiten, K-Faktoren, Marktrisiko, Gesamtrisikobeurteilung). COREPRU ist das Kern-Sourcebook, CRYPTOPRU das sektorspezifische Sourcebook für Firmen mit regulierten Kryptowerte-Tätigkeiten nach den Cryptoassets Regulations. Beide gelten für CRYPTOPRU firms[1].",
+   "Die Rückmeldungen waren grundsätzlich zustimmend zur Anlehnung an bestehende Regime, aber kritisch bei Kalibrierung und Wettbewerbsfähigkeit. Die FCA hat den Rahmen weitgehend beibehalten und nur K-SII, K-NCP und K-CCD substanziell geändert. Die Seiten 1 bis 4 der Kapitel 4 bis 8 (Konzentrationsrisiko, Liquid Assets, Gesamtrisikobeurteilung, Offenlegung, Kosten-Nutzen-Analyse) liegen der Zusammenfassung nur mit Titeln vor[1]."
+  ],
+  "facts": [
+   {
+    "label": "Kennung",
+    "value": "Policy Statement PS26/12 (Juni 2026), zu CP25/15 und CP25/42"
+   },
+   {
+    "label": "Beginn des Regimes",
+    "value": "25.10.2027; Authorisation Gateway öffnet im Herbst 2026"
+   },
+   {
+    "label": "K-SII",
+    "value": "1 % (vorher 2 %) des durchschnittlichen ausstehenden Qualifying Stablecoin"
+   },
+   {
+    "label": "K-NCP / K-CCD",
+    "value": "40 % bei bewertbaren, handelszugelassenen Kryptowerten; sonst Abzug bzw. 100 % bei K-CCD"
+   },
+   {
+    "label": "PMR",
+    "value": "75.000 bis 750.000 GBP je nach Tätigkeit"
+   },
+   {
+    "label": "Anwendungsbereich",
+    "value": "CRYPTOPRU firms; PRA-authorised persons ausgenommen"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Kryptowertefirmen",
+    "note": "CRYPTOPRU firms",
+    "detail": "Alle Firmen mit Erlaubnis für eine CRYPTOPRU-Tätigkeit müssen COREPRU und CRYPTOPRU anwenden.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Stablecoin-Emittenten",
+    "note": "UK-issued qualifying stablecoin",
+    "detail": "K-SII sinkt auf 1 %; PMR 350.000 GBP; Abzugsausnahme für eigene UK-issued qualifying stablecoins.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Wertpapierinstitute",
+    "note": "Doppelt zugelassene MIFIDPRU-Firmen",
+    "detail": "Firmen mit beiden Zulassungen erfüllen beide Regime; Eigenmittel nach COREPRU, K-Faktoren werden addiert.",
+    "status": "teilweise"
+   },
+   {
+    "name": "Ausländische Firmen",
+    "note": "UK-Zweigstellen",
+    "detail": "Brauchen FCA-Zulassung; sollen Ergebnisse des Regimes und Entsprechung im Heimatstaat darlegen.",
+    "status": "betroffen"
+   },
+   {
+    "name": "PRA-Institute",
+    "note": "PRA-authorised persons",
+    "detail": "Die Definition der CRYPTOPRU firm schließt PRA-authorised persons aus.",
+    "status": "nicht betroffen"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Kap. 3, K-SII",
+    "title": "K-SII von 2 % auf 1 % gesenkt",
+    "text": "Vorher 2 %, nachher 1 % des Durchschnitts der Qualifying Stablecoins, die der Emittent einlösen muss (ohne regelbedingte Abzüge). Basis ist der Tageswert der letzten 9 Monate ohne die jüngsten 3 Monate, arithmetisches Mittel der verbleibenden 6 Monate. Begründung: 1:1-Deckung, Statutory Trust, Abstimmung, Rücknahmeregime und CASS 16 senken das Restrisiko. Kein Tapering, keine Staffelung, kein Cap. Eigene Bestände des Emittenten zählen nicht mit[1]."
+   },
+   {
+    "ref": "Kap. 1 Ziff. 1.4, Kap. 3",
+    "title": "Einheitliche 40 % für K-NCP und K-CCD",
+    "text": "Die zuvor vorgeschlagene komplexere Kategorisierung entfällt. Kryptowerte, die vorsichtig bewertbar und zu einer UK qualifying cryptoasset trading platform zugelassen sind, unterliegen einer Netto-Risikoposition von 40 % bei K-NCP und einem Volatilitätsabschlag von 40 % bei K-CCD. Andere Kryptowerte werden vom regulatorischen Kapital abgezogen und bei K-CCD mit 100 % Abschlag belegt. Firmen müssen ihre Positionen entsprechend einstufen[1]."
+   },
+   {
+    "ref": "Kap. 2",
+    "title": "Eigenmittelabzüge bleiben unverändert",
+    "text": "Vollabzug von CET1 für immaterielle Vermögenswerte, auch Kryptowerte, die nach den Rechnungslegungsstandards immateriell sind. Abzug für Kryptowerte, die nicht auf einer UK qualifying cryptoasset trading platform gehandelt werden oder im Handelsbuch nicht prudent bewertbar sind, sowie für selbst oder von Connected Parties emittierte Kryptowerte. Zum Verkauf gehaltene Bestände sollen als Vorräte gelten und unterliegen den K-Faktoren statt dem Abzug[1]."
+   },
+   {
+    "ref": "Kap. 2",
+    "title": "Gross-Long-Basis und Control of Supply",
+    "text": "Der Abzugsbetrag für selbst emittierte oder kontrollierte Kryptowerte wird auf Gross-Long-Basis berechnet; Shortpositionen sind nicht unabhängig. Control of Supply erfasst Einfluss auf die Verfügbarkeit, nicht bloßes Ermöglichen des Handels. Es gibt keine quantitativen Schwellen; Firmen wenden COREPRU 3 nach Substance over Form an. Der Kreis der Connected Parties bleibt, einschließlich Gruppenmitgliedern[1]."
+   },
+   {
+    "ref": "Kap. 3, PMR",
+    "title": "PMR-Sätze nach Tätigkeit",
+    "text": "350.000 GBP für Ausgabe von Qualifying Stablecoins, 150.000 GBP für Verwahrung, Handelsplattform und Staking, 75.000 GBP für Dealing as Agent und Arranging Deals, 750.000 GBP für Dealing as Principal. Keine Übergangsfristen, da der PMR eine Zulassungsbedingung ist. Die Mindestanforderung ist der höchste Wert aus PMR, FOR und K-Faktoren[1]."
+   },
+   {
+    "ref": "Kap. 3, FOR",
+    "title": "FOR und abzugsfähige Ausgaben",
+    "text": "Eine wesentliche Erhöhung liegt bei 30 % mehr geplanten Jahresausgaben oder 2 Mio. GBP mehr FOR vor. Gas Fees sind zu 100 % abzugsfähig, wenn sie an Kunden weitergegeben werden, sonst zu 80 %. Nicht abziehbar sind Kosten für Global Shared Services, Compliance-Technologie, Abschreibungen und Cybersicherheit. Nicht wiederkehrende F&E-Abschreibungen, Smart-Contract-Audits und Protokollentwicklung sind abziehbar. Die Zahlungswährung ändert nichts[1]."
+   },
+   {
+    "ref": "Kap. 3, K-CCO, K-CTF, K-CCS",
+    "title": "Operationelle K-Faktoren und Abgrenzung",
+    "text": "K-QCS heißt jetzt K-RCS (0,04 %). K-CCO und K-CTF betragen je 0,1 %, K-CCS 0,04 %. Orders, die nur UK-issued qualifying stablecoins enthalten, sind keine Cryptoasset Orders. K-CCO erfasst auch den Betreiber einer Handelsplattform. Bei gemischten Orders gelten K-CCO und K-COH bzw. K-CTF und K-DTF je für das jeweilige Bein getrennt. Bei Verwahrung und Staking derselben Werte gilt nur K-RCS[1]."
+   },
+   {
+    "ref": "Kap. 3, K-RCS",
+    "title": "Delegierte Verwahrung zählt doppelt",
+    "text": "Kryptowerte bei Drittverwahrern bleiben im K-RCS des delegierenden Instituts, und der beauftragte Verwahrer muss sie ebenfalls einbeziehen. Die FCA nimmt die scheinbare Doppelzählung bewusst in Kauf, da beide Firmen unterschiedliche Risiken tragen. Ein Rabatt oder risikobasiertes Modell ist abgelehnt. Das Verfahren wird bei mehr Daten überprüft[1]."
+   },
+   {
+    "ref": "Kap. 2 Ziff. 2.39 bis 2.44",
+    "title": "Zusammenspiel mit MIFIDPRU und Anträge",
+    "text": "Bei Doppelzulassung gilt: Eigenmittel nach COREPRU, höchster PMR beider Regime, FOR nach COREPRU, K-Faktoren addiert. Anträge und Meldungen laufen über das Online-System der FCA. Eine bereits unter MIFIDPRU oder UK CRR erteilte Erlaubnis für CET1-Instrumente muss nicht neu beantragt werden. Die Klarstellungen aus PS25/14 (seit 01.04.2026) zu den 15 %- und 60 %-Grenzen sind in COREPRU 3 übernommen[1]."
+   }
+  ],
+  "todos": [
+   "Eigenmittelrechnung nach COREPRU 3 aufsetzen: Abzüge für immaterielle Werte, selbst emittierte Kryptowerte und latente Steuern prüfen und auf Gross-Long-Basis ermitteln.",
+   "Alle Tätigkeiten auf PMR, FOR und anwendbare K-Faktoren (K-SII, K-RCS, K-CCO, K-CTF, K-CCS, K-NCP, K-CCD) abbilden und die höchste Anforderung vor dem Gateway planen.",
+   "Kryptowertebestände nach Handelszulassung auf einer UK qualifying cryptoasset trading platform und prudenter Bewertbarkeit einstufen.",
+   "Zulassungsunterlagen und Anträge für Kapitalinstrumente über das FCA-Online-System vorbereiten."
+  ],
+  "timeline": [
+   {
+    "date": "01.04.2026",
+    "label": "PS25/14 in Kraft",
+    "kind": "schritt"
+   },
+   {
+    "date": "30.06.2026",
+    "label": "PS26/12 veröffentlicht",
+    "kind": "kern"
+   },
+   {
+    "date": "25.10.2027",
+    "label": "Start des Kryptowerte-Regimes",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Kapitel 1 Summary",
+    "items": [
+     "Die FCA setzt den endgültigen prudentiellen Rahmen für Kapital, Liquidität, Risikomanagement und Offenlegung[1].",
+     "Der Rahmen bleibt weitgehend erhalten; K-SII sinkt von 2 % auf 1 %, das Marktrisiko wird vereinfacht und die Offenlegung proportionaler[1].",
+     "Für Stablecoins gelten die Regeln für jeden Emittenten eines Qualifying Stablecoin Product mit UK-issued qualifying stablecoin[1].",
+     "Zu GC26/4 und GC26/5 (Guidance zur Gesamtrisikobeurteilung) konsultiert die FCA parallel[1]."
+    ]
+   },
+   {
+    "heading": "Kapitel 2 Own funds, Definition und Zusammensetzung",
+    "items": [
+     "Es gilt die 3-Stufen-Struktur CET1, AT1 und T2 wie bei MIFIDPRU; Firmen dürfen allein mit CET1-Posten (Stammaktien, Gewinnrücklagen) auskommen[1].",
+     "Neue Kapitalinstrumente sind zulässig, wenn sie die Kernmerkmale in COREPRU 3 erfüllen[1].",
+     "Vollabzug gilt für immaterielle Werte, nicht gehandelte oder nicht prudent bewertbare Kryptowerte, selbst oder von Connected Parties emittierte Kryptowerte und latente Steueransprüche[1].",
+     "Ausgenommen vom Abzug sind UK-issued qualifying stablecoins, wegen CASS 16[1].",
+     "Abzug auf Gross-Long-Basis; keine Schwellen für Control of Supply; Close Relative ist Glossary-Begriff[1]."
+    ]
+   },
+   {
+    "heading": "Kapitel 3 Own funds requirements: PMR und FOR",
+    "items": [
+     "PMR: 350.000, 150.000, 75.000 und 750.000 GBP je Tätigkeit; keine Übergangsregeln. Der PMR für Dealing as Principal entspricht dem MIFIDPRU-Anfangskapital[1].",
+     "FOR ist ein Näherungswert für Abwicklungskosten der ganzen Firma, nicht nur der Kryptotätigkeit[1].",
+     "Wesentliche Erhöhung: 30 % der Ausgaben oder 2 Mio. GBP FOR. Konzerninterne Service Level Agreements fallen unter COREPRU 4.3.5R[1].",
+     "Gas Fees: 100 % bei Weitergabe, sonst 80 % abziehbar. Shared Services, Abschreibungen und Cybersicherheit nicht abziehbar[1]."
+    ]
+   },
+   {
+    "heading": "Kapitel 3 Operationelle K-Faktoren",
+    "items": [
+     "Kapitalanforderung ist der höchste Wert aus PMR, FOR und KFR; bei mehreren Tätigkeiten werden K-Faktoren aggregiert[1].",
+     "K-SII 1 %; Aktivitätstest ist die Ausgabe eines Qualifying Stablecoin; reine Infrastrukturanbieter und UK-Töchter ohne Tätigkeit nach Art. 9M sind nicht erfasst[1].",
+     "K-RCS 0,04 % für alle Verwahrer, auch bei Delegation in beide Richtungen. K-CCO 0,1 %, K-CTF 0,1 %, K-CCS 0,04 %[1].",
+     "Bei Staking liegt K-CCS erst über dem PMR von 150.000 GBP, wenn die gestakten Kundenwerte 375 Mio. GBP übersteigen[1]."
+    ]
+   },
+   {
+    "heading": "Kapitel 3 Exposure-based K-Faktoren",
+    "items": [
+     "K-NCP, K-CCD und K-CON bilden die exposure-basierten K-Faktoren für Firmen mit Handelsbuch[1].",
+     "Das Handelsbuch wird wie bei MIFIDPRU definiert; Verwaltung und Bewertung entsprechen MIFIDPRU, mit Additional Value Adjustment als CET1-Abzug[1].",
+     "Final gelten 40 % bei K-NCP und K-CCD für bewertbare, handelszugelassene Kryptowerte, sonst Abzug bzw. 100 % bei K-CCD[1]."
+    ]
+   },
+   {
+    "heading": "Kapitel 4 bis 8 (Inhalt nicht vollständig vorliegend)",
+    "items": [
+     "Kapitel 4 Concentration risk, 5 Liquid assets requirement, 6 Overall risk assessment, 7 Public disclosure of prudential information und 8 Cost Benefit Analysis sind im Inhaltsverzeichnis genannt[1].",
+     "Die Offenlegung soll laut Summary proportionaler werden; Details liegen im Quelltext nicht vor[1]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Ab wann gilt das Regime?",
+    "a": "Das Regime startet am 25.10.2027. Das Authorisation Gateway öffnet im Herbst 2026. Eine Zulassung setzt die Erfüllung des PMR voraus[1]."
+   },
+   {
+    "q": "Welche Kryptowerte unterliegen dem 40-%-Satz?",
+    "a": "Kryptowerte, die vorsichtig bewertbar und zu einer UK qualifying cryptoasset trading platform zugelassen sind: 40 % bei K-NCP und K-CCD. Andere werden abgezogen[1]."
+   },
+   {
+    "q": "Müssen eigene Stablecoin-Bestände abgezogen werden?",
+    "a": "UK-issued qualifying stablecoins sind vom Abzug ausgenommen. Andere vom Emittenten gehaltene Stablecoins werden nach COREPRU 3.3.39R abgezogen[1]."
+   },
+   {
+    "q": "Gibt es Übergangsfristen für den PMR?",
+    "a": "Nein. Der PMR ist eine Zulassungsbedingung, eine Phasing-in-Lösung widerspräche dem[1]."
+   }
+  ],
+  "impact": "hoch",
+  "open_points": [
+   "Der Quelltext ist gekürzt; Kapitel 3 endet bei K-NCP, Kapitel 4 bis 8 (u. a. Konzentrationsrisiko, ILAR, Gesamtrisikobeurteilung, Offenlegung) fehlen im Detail.",
+   "Ein genaues Datum für die Öffnung des Authorisation Gateway im Herbst 2026 ist nicht angegeben.",
+   "Details zu K-CON, Liquid Assets und den Offenlegungspflichten sind im Original nachzulesen."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Eigenmittelabzüge nach COREPRU 3",
+     "change": "Immaterielle Werte, nicht handelszugelassene oder nicht prudent bewertbare Kryptowerte sowie selbst oder von Connected Parties emittierte Kryptowerte sind vollständig von CET1 abzuziehen; UK-issued qualifying stablecoins sind ausgenommen.",
+     "steps": [
+      "Der Finanzbereich bildet Figure 1 als Prüfkaskade in der Eigenmittelrechnung ab und dokumentiert pro Bestand das Ergebnis.",
+      "Das Risikocontrolling bestimmt den Abzug für selbst emittierte Werte auf Gross-Long-Basis ohne Anrechnung von Shortpositionen.",
+      "Compliance erstellt eine Liste der Connected Parties einschließlich Gruppenmitgliedern und Close Relatives."
+     ]
+    },
+    {
+     "name": "Kontrolle der Mindestkapitalanforderung (PMR, FOR, KFR)",
+     "change": "Die Mindestanforderung ist der höchste Wert aus PMR, FOR und K-Faktor-Anforderung; welche Komponente bindet, kann sich über die Zeit ändern.",
+     "steps": [
+      "Das Risikocontrolling berechnet alle drei Komponenten in jeder Berichtsperiode und dokumentiert die bindende Komponente.",
+      "Die Finanzabteilung überwacht Ausgabenanstiege gegen die Schwellen 30 % und 2 Mio. GBP FOR.",
+      "Das Institut hinterlegt eine Warnschwelle, ab der ein K-Faktor den PMR übersteigt."
+     ]
+    },
+    {
+     "name": "Klassifizierung von Handelsbuchpositionen",
+     "change": "Die Einstufung als handelszugelassen und prudent bewertbar entscheidet über 40 % K-NCP bzw. Abzug und 100 % Volatilitätsabschlag bei K-CCD.",
+     "steps": [
+      "Das Marktrisiko-Team führt ein Register aller Kryptowerte mit Plattformzulassung und Bewertungsnachweis.",
+      "Die Bewertungsfunktion testet monatlich die prudente Bewertbarkeit und dokumentiert Ausfälle.",
+      "Die Treasury-Funktion simuliert die Kapitalwirkung beider Pfade."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Berechnung K-SII, K-RCS, K-CCO, K-CTF, K-CCS",
+     "change": "Neue Koeffizienten (1 %, 0,04 %, 0,1 %) mit 6-Monats-Durchschnitt und 3-Monats-Lag; Stablecoin-Orders sind aus Cryptoasset Orders ausgenommen; gemischte Orders werden je Bein getrennt erfasst.",
+     "steps": [
+      "Das Meldewesen setzt die Tagesdatenreihen für Stablecoin-Umlauf, Verwahrung, Staking und Orders auf.",
+      "Die Datenverantwortlichen trennen Kryptobein und MiFID-Bein bei gemischten Geschäften für K-CCO/K-COH und K-CTF/K-DTF.",
+      "Das Institut definiert die Modifikation für Zeiträume unter 9 Monaten Datenhistorie."
+     ]
+    },
+    {
+     "name": "Delegierte Verwahrung",
+     "change": "Werte bei Drittverwahrern zählen im K-RCS des Delegierenden und des Beauftragten.",
+     "steps": [
+      "Die Verwahrstelle bildet delegierte und übernommene Bestände getrennt ab.",
+      "Das Auslagerungsmanagement dokumentiert Auswahl, Überwachung und Review des Drittverwahrers."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Kapitalplanung und ICARA-ähnliche Risikobeurteilung",
+     "change": "Die Gesamtrisikobeurteilung kann höhere Kapitalbedarfe als die Mindestanforderungen ergeben; K-Faktoren sind nur einfache Proxies.",
+     "steps": [
+      "Der Vorstand verankert in der Kapitalrichtlinie, dass der höhere Wert aus Gesamtrisikobeurteilung und Mindestanforderung gilt.",
+      "Das Risikomanagement beobachtet GC26/4 und GC26/5 und passt die Richtlinie an."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Prüft Connected-Party-Liste, Zulassungsanträge und Einordnung der Tätigkeiten nach CRYPTOPRU.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Rechnungswesen / Einkauf",
+     "detail": "Ermittelt Eigenmittel, Abzüge, FOR und Gas-Fee-Abzüge.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Vorstand / Aufsichtsrat",
+     "detail": "Verantwortet Kapitalplanung, Gateway-Zeitplan und Entscheidung über Geschäftsmodell.",
+     "workload": "mittel"
+    },
+    {
+     "name": "IT",
+     "detail": "Liefert Tagesdaten für K-Faktoren und Orderflüsse.",
+     "workload": "mittel"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originaldokument (PDF)",
+    "url": "https://www.fca.org.uk/publication/policy/ps26-12.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-02",
+   "model": "sonnet",
+   "source": "PDF, 1 Quelle(n), 468094 Zeichen, gekürzt auf 70084",
+   "dropped": 0,
+   "tokens": 40042
+  }
+ },
+ "ukcrypto-2026-06-30-ps26-9-zulassung-zum-handel-offenlegung-und-marktmissbrauchsregime": {
+  "h1": "Crypto-Regime: Admissions & Disclosures und MARC (FCA PS26/9)",
+  "seo_title": "FCA PS26/9 Krypto Zulassung und Marktmissbrauch",
+  "meta_description": "FCA PS26/9: Finale Regeln zu Zulassung, QCDD-Offenlegung und Marktmissbrauchsregime (MARC) für UK-Kryptohandelsplattformen und Intermediäre.",
+  "lead": "Die FCA hat im Policy Statement PS26/9 die finalen Regeln zu Zulassung und Offenlegung (A&D) und zum Marktmissbrauchsregime für Kryptowerte (MARC) veröffentlicht. Sie treffen vor allem Betreiber von UK QCATPs mit Privatkundenzugang. Ein Geltungsbeginn steht im vorliegenden Quellenauszug nicht.",
+  "aka": [
+   "PS26/9",
+   "QCDD Offenlegungsdokument",
+   "UK QCATP Zulassungsregeln",
+   "MARC Kryptowerte",
+   "CRYPTO 3 Sourcebook"
+  ],
+  "summary": "Retail UK QCATPs dürfen einen Kryptowert (außer UK-emittierten Stablecoins) nur zum Handel zulassen, wenn sie nach einer Due Diligence vernünftig überzeugt sind, dass die Zulassung den Interessen von Privatanlegern voraussichtlich nicht schadet. Zudem muss ein QCDD veröffentlicht und im FCA-Repository hinterlegt sein, vorbehaltlich begrenzter Ausnahmen[1].\n\nDie bisherige Ausnahme für Kryptowerte, die mit bereits zugelassenen Werten derselben Plattform fungibel sind, entfällt. Für jeden Kryptowert ist damit ein eigenes QCDD nötig, vorhandene Inhalte dürfen aber wiederverwendet werden[1].\n\nBei neuen Informationen, wesentlichen Fehlern oder Ungenauigkeiten zwischen QCDD-Veröffentlichung und Zulassung ist ein SDD zu veröffentlichen. Nach der Zulassung besteht keine Aktualisierungspflicht, dann greift MARC[1].\n\nMARC verbietet Insiderhandel, unrechtmäßige Offenlegung von Insiderinformationen und Marktmanipulation. UK QCATPs und Intermediäre brauchen angemessene Systeme und Kontrollen, große UK QCATPs zusätzlich On-Chain-Monitoring und plattformübergreifenden Informationsaustausch[1].\n\nDie FCA kündigt für September 2026 eine Konsultation zu einer Aufschubregelung an, voraussichtlich 6 Monate für bereits im Umlauf befindliche Kryptowerte. Der Vorschlag kann sich noch ändern[1].",
+  "overview": [
+   "PS26/9 enthält die finalen Regeln der FCA zu Admissions & Disclosures (A&D) und zum Market Abuse Regime for Cryptoassets (MARC) im Designated Activities Regime. Es reagiert auf die Konsultation CP25/41. Die Rückmeldungen unterstützten den Rahmen überwiegend. Die FCA hat den Ansatz weitgehend beibehalten und gezielt nachgeschärft, etwa bei Due Diligence, Zulassungskriterien, SDD-Auslöser, Widerrufsrechten und einem festgelegten Digital Token Identifier (DTI) Standard[1].",
+   "A&D wirkt als Zugangstor für den Handel auf UK QCATPs. Die meisten Regeln richten sich direkt an die Betreiber, die teils eigene Regeln für Antragsteller schaffen müssen. Nachbarpapiere regeln UK-emittierte Stablecoins (PS26/10) und Intermediärspflichten (PS26/11). Der Quellenauszug endet im Kapitel 2 bei Veröffentlichung und Hinterlegung. Zu MARC liegen nur die Aussagen aus Kapitel 1 vor[1]."
+  ],
+  "facts": [
+   {
+    "label": "Dokument",
+    "value": "Policy Statement PS26/9 zu Konsultation CP25/41"
+   },
+   {
+    "label": "Veröffentlicht",
+    "value": "30.06.2026"
+   },
+   {
+    "label": "Regelwerk",
+    "value": "CRYPTO Sourcebook, Cryptoassets Regulations 2026, RAO"
+   },
+   {
+    "label": "Kernpflicht A&D",
+    "value": "Due Diligence, QCDD, Upload ins FCA-Repository"
+   },
+   {
+    "label": "Aufbewahrung",
+    "value": "mindestens 5 Jahre, bis 7 Jahre auf Verlangen der FCA"
+   },
+   {
+    "label": "Aufschub",
+    "value": "Konsultation im September 2026, voraussichtlich 6 Monate"
+   }
+  ],
+  "audience": [
+   {
+    "name": "UK-QCATP-Betreiber",
+    "note": "Gatekeeper für Zulassung und Offenlegung",
+    "detail": "Betreiber mit Privatkundenzugang müssen Zulassungskriterien, Due Diligence, QCDD-Prüfung, Veröffentlichung und Hinterlegung leisten. Große Plattformen haben MARC-Zusatzpflichten.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Intermediäre",
+    "note": "QCDD-Verfügbarkeit und MARC-Meldungen",
+    "detail": "Nach PS26/11 müssen sie ein A&D-konformes QCDD sicherstellen und QCDD und SDDs bereitstellen. MARC verlangt Systeme und Kontrollen sowie Meldungen an UK QCATPs.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Antragsteller",
+    "note": "Emittenten und Antragsteller auf Zulassung",
+    "detail": "Sie erstellen QCDD und SDD, müssen Plattformregeln erfüllen und tragen Verantwortung und Haftung für den Inhalt. Widerrufsrechte können gelten.",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "CRYPTO 3.2, 3.3",
+    "title": "Kernprinzip der Zulassung vorangestellt",
+    "text": "Eine UK QCATP darf einen Kryptowert nur zulassen, wenn sie vernünftig überzeugt ist, dass die Zulassung den Interessen von Privatanlegern voraussichtlich nicht schadet und das QCDD die Bedingungen erfüllt. Die Regeln gelten nur für Plattformen, die für Privatanleger zugänglich sind. Die Ausnahmen für reinen Handel unter qualifizierten Anlegern entfallen weitgehend, außer bei Beschränkung einzelner Assets auf Nicht-Privatkunden[1]."
+   },
+   {
+    "ref": "CRYPTO 3.2",
+    "title": "Zulassungskriterien präzisiert",
+    "text": "Betreiber müssen risikobasierte, objektive Kriterien festlegen, vom Leitungsorgan genehmigen, veröffentlichen und überprüfen. Neu: „fitness and propriety“ heißt jetzt „integrity and reputation“, mit Hinweisen zu Verfahren, Aufsichtsmaßnahmen und negativen Informationen. „Sustainability“ wird durch „continuing viability“ ersetzt. Die Pflicht, die „Qualität“ des QCDD zu berücksichtigen, entfällt. Detaillierte Methodiken oder Einzelablehnungen müssen nicht veröffentlicht werden[1]."
+   },
+   {
+    "ref": "CRYPTO 3.2.1R",
+    "title": "Due Diligence und Prüfmaßstab",
+    "text": "Betreiber müssen angemessene Schritte unternehmen, um ausreichende Informationen zu beschaffen. Fehlende Informationen fließen in die Bewertung ein. Die FCA prüft, ob ein robuster, dokumentierter Prozess befolgt wurde, das genügt aber allein nicht. Die Plattform muss im Einzelfall die Grundlage ihrer Überzeugung belegen können. Verstöße begründen keinen Schadensersatzanspruch nach s. 138D FSMA[1]."
+   },
+   {
+    "ref": "Verifizierung",
+    "title": "Nicht verifizierbare Informationen",
+    "text": "Zulassung bleibt möglich, wenn die Plattform verhältnismäßige Schritte unternommen hat und vernünftig schließt, dass die Unsicherheit nicht zu Nachteilen führt. Anträge sind gegen öffentliche oder zugängliche Quellen zu prüfen. Der separate Investor Detriment Assessment Report entfällt, nicht verifizierbare Informationen sind aber aufzuzeichnen. Die QCDD-Alternative „angemessene Verifizierungsbemühungen plus Offenlegung“ entfällt. Per Leitlinie genügt jedoch ein klarer, deutlicher Hinweis im QCDD oder SDD[1]."
+   },
+   {
+    "ref": "CRYPTO 3 Aufzeichnungen",
+    "title": "Aufbewahrung 5 und bis 7 Jahre",
+    "text": "Aufzeichnungen zu Due Diligence, Zulassungsentscheidungen, QCDD- und SDD-Prüfungen und Veröffentlichungsentscheidungen sind mindestens 5 Jahre zu führen, auf Verlangen der FCA bis zu 7 Jahre. Das gleicht CRYPTO 3 an CRYPTO 5 und 6 an. Neu ist die Pflicht, Informationen festzuhalten, die für die Anlegerschadensbewertung nicht beschafft oder verifiziert werden konnten[1]."
+   },
+   {
+    "ref": "Ausnahmen QCDD",
+    "title": "Fungibilitätsausnahme gestrichen",
+    "text": "Die konsultierte Ausnahme für fungible Kryptowerte entfällt. Begründung: uneinheitliche Anwendung und das Risiko, dass Werte mit unterschiedlichen Risiken ohne QCDD zugelassen werden. Für jeden Wert ist ein QCDD nötig, vorbehaltlich anderer Ausnahmen (UK-emittierte Stablecoins, Nur-Qualified-Investor-Handel). Vorhandene Informationen dürfen wiederverwendet werden. Auch Unterlagen nach EU-Regime sind nutzbar, wenn sie Cryptoassets Regulations, Plattformregeln und FCA-Regeln erfüllen[1]."
+   },
+   {
+    "ref": "SDD-Auslöser",
+    "title": "SDD bei neuen Informationen vor Zulassung",
+    "text": "Ein SDD ist nötig, wenn der QCDD-Ersteller nach Veröffentlichung, aber vor Zulassung neue Informationen, einen Fehler oder eine Ungenauigkeit zu QCDD oder SDD erfährt, die für Käufer wesentlich sein können. Schwelle unverändert, Wortlaut klarer. Wesentlich ist, was die Bewertung nach reg. 13(1)(a) bis (f) beeinträchtigen kann. Nach Zulassung gibt es keine Aktualisierungspflicht. Die Zusammenfassung muss darauf hinweisen[1]."
+   },
+   {
+    "ref": "CRYPTO 3.4",
+    "title": "Inhalt, DTI und Zusammenfassung",
+    "text": "Ergebnisorientierte Vorgaben ohne Pflichtvorlage. Leitlinien nennen Governance, Merkmale und Nutzung, operationale Resilienz, Protokolle und Technik, Eigentum, Handelsentwicklung und wesentliche Ereignisse. Neu ist ein festgelegter DTI-Standard samt Definition, mit Ausweichkennung, wenn er nicht verfügbar ist. Die Key-Information-Zusammenfassung (konsultiert: höchstens 2 Seiten A4, Klartext) hat zusätzliche Inhaltsvorgaben, aber kein Standardformat[1]."
+   },
+   {
+    "ref": "Veröffentlichung",
+    "title": "Hinterlegung, Website und Haftungshinweis",
+    "text": "Genehmigte QCDDs und SDDs sind im FCA-Repository zu hinterlegen und auf der Plattform-Website zu veröffentlichen, bevor der Handel beginnt. Neu ist ein deutlicher Hinweis, dass QCDDs und SDDs keiner FCA-Genehmigung bedürfen und nicht genehmigt sind. Ein maschinenlesbares Format wird noch nicht verlangt. Konsultiert war zudem ein LEI mit Status „issued“ für die Nutzung des Repositorys[1]."
+   },
+   {
+    "ref": "MARC",
+    "title": "MARC-Anpassungen nach Konsultation",
+    "text": "Der branchengeführte Ansatz und die Schwelle für große UK QCATPs bleiben. Die On-Chain-Monitoring-Pflicht großer Plattformen wird enger gefasst. Geklärt werden Offenlegung von Insiderinformationen und Intermediärsmeldungen an UK QCATPs, legitime Marktpraktiken und Beispiele für Insiderinformationen. Die Details stehen im Kapitel 3, das im Quellenauszug fehlt[1]."
+   }
+  ],
+  "todos": [
+   "Zulassungskriterien, Due-Diligence-Prozess und Aufzeichnungspflichten gegen die finalen CRYPTO-3-Regeln abgleichen, inklusive „integrity and reputation“ und „continuing viability“.",
+   "Bestehende Zulassungen auf die gestrichene Fungibilitätsausnahme prüfen und QCDD-Erstellung für Folgezulassungen einplanen.",
+   "Plattformregeln für QCDD und SDD, DTI-Kennung, Haftungshinweis und Upload ins FCA-Repository anpassen.",
+   "MARC-Anforderungen aus PS26/9 Kapitel 3 im Original auswerten und Konsultation zur Aufschubregelung (September 2026) beobachten."
+  ],
+  "timeline": [
+   {
+    "date": "30.06.2026",
+    "label": "PS26/9 veröffentlicht",
+    "kind": "kern"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Kapitel 1: Summary",
+    "items": [
+     "A&D und MARC sollen Marktintegrität, Transparenz und Verbraucherschutz stärken[1].",
+     "Retail UK QCATPs führen vor Zulassung eine Due Diligence durch und stellen sicher, dass ein QCDD veröffentlicht und im FCA-Repository hinterlegt wird[1].",
+     "MARC verbietet Insiderhandel, unrechtmäßige Offenlegung und Marktmanipulation, mit Zusatzpflichten für große UK QCATPs[1].",
+     "Die FCA konsultiert im September 2026 zu einem voraussichtlich 6-monatigen Aufschub für bereits im Umlauf befindliche Kryptowerte[1]."
+    ]
+   },
+   {
+    "heading": "Kapitel 2: Admissions & Disclosures, Anwendungsbereich und Hintergrund",
+    "items": [
+     "Die A&D-Regeln gelten für Zulassungen auf Retail UK QCATPs, für bestimmte öffentliche Angebote an Privatanleger und für Werbung zur Zulassung[1].",
+     "UK-emittierte Stablecoins sind in PS26/10 geregelt. Für sie gelten nur die Aufzeichnungspflichten der UK QCATP[1].",
+     "Anleger können bei unwahren oder irreführenden QCDD oder SDD Schadensersatz vom Verantwortlichen verlangen[1].",
+     "Die A&D-Regeln schützen nicht vor Betrug, Scam Tokens können weiter auftreten[1]."
+    ]
+   },
+   {
+    "heading": "Zulassungskriterien und Due Diligence",
+    "items": [
+     "87 Prozent der Antwortenden unterstützten veröffentlichte Kriterien, 92 Prozent die Due Diligence[1].",
+     "Der Rahmen bleibt ergebnisorientiert, die FCA schreibt keine Einheitsmethodik vor[1].",
+     "Plattformen müssen angemessene Schritte zur Informationsbeschaffung unternehmen und ihre Überzeugung im Einzelfall belegen[1].",
+     "Die Pflicht zur Dokumentation bleibt, ein separater Bericht zur Anlegerschadensbewertung entfällt[1]."
+    ]
+   },
+   {
+    "heading": "Aufzeichnungen",
+    "items": [
+     "88 Prozent unterstützten die Aufbewahrung. Die FCA bleibt bei mindestens 5 Jahren[1].",
+     "Auf Verlangen sind Aufzeichnungen bis zu 7 Jahre zu führen, angeglichen an CRYPTO 5 und 6[1]."
+    ]
+   },
+   {
+    "heading": "QCDD und SDD",
+    "items": [
+     "Ein QCDD ist Voraussetzung der Zulassung, 90 Prozent stimmten zu. Die Fungibilitätsausnahme ist gestrichen[1].",
+     "Jedes QCDD hat einen Verantwortlichen, der haften kann. Standardvorlagen oder gemeinsame Dokumente ändern die Verantwortung nicht[1].",
+     "Der SDD ist ein reiner Mechanismus vor der Zulassung, 95 Prozent waren zustimmend oder neutral[1].",
+     "Ersteller, die nicht Emittent sind, dürfen öffentlich oder zugängliche Informationen nutzen, bleiben aber verantwortlich[1]."
+    ]
+   },
+   {
+    "heading": "Inhalt, Zusammenfassung und Branchenstandards",
+    "items": [
+     "85 Prozent unterstützten den ergebnisorientierten Ansatz. Die FCA ergänzt Leitlinien zu Hauptinformationskategorien[1].",
+     "Der DTI-Standard wird vorgegeben, eine alternative Kennung ist unter Bedingungen zulässig[1].",
+     "Alle Antwortenden unterstützten die Kurzzusammenfassung, ein Standardformat wird nicht vorgeschrieben[1].",
+     "89 Prozent sehen eine Rolle für branchengeführte Vorlagen, die Verantwortung verschieben sie nicht[1]."
+    ]
+   },
+   {
+    "heading": "Interessenkonflikte, Veröffentlichung und Hinterlegung",
+    "items": [
+     "91 Prozent unterstützten Offenlegung von Interessenkonflikten bei Eigenzulassungen oder Zulassungen für Gruppenunternehmen. Die Vorgaben bleiben im Wesentlichen[1].",
+     "Plattformen müssen Kriterien dann gleich streng anwenden und Konfliktmaßnahmen und Entscheidungen aufzeichnen[1].",
+     "QCDD und SDD sind vor Handelsbeginn im FCA-Repository und auf der Website zu veröffentlichen. 91 Prozent stimmten zu[1].",
+     "Ein Hinweis muss klarstellen, dass die Dokumente nicht von der FCA genehmigt sind[1]."
+    ]
+   },
+   {
+    "heading": "Kapitel 3: Market Abuse Regime for Cryptoassets",
+    "items": [
+     "MARC verbietet Insiderhandel, unrechtmäßige Offenlegung und Manipulation nach den Regulations 22, 24 und 28 der Cryptoassets Regulations[1].",
+     "Der branchengeführte Rahmen und die Schwelle für große Plattformen bleiben, On-Chain-Monitoring wird enger gefasst[1].",
+     "Der Text des Kapitels liegt im Quellenauszug nicht vor[1]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Wer muss das QCDD veröffentlichen?",
+    "a": "Die Retail UK QCATP prüft, genehmigt und veröffentlicht das QCDD und lädt es ins FCA-Repository hoch. Verantwortlich für den Inhalt ist die nach CRYPTO 3.6 benannte Person[1]."
+   },
+   {
+    "q": "Gilt die Fungibilitätsausnahme noch?",
+    "a": "Nein. Die FCA hat sie gestrichen. Vorhandene Informationen dürfen aber für ein neues QCDD wiederverwendet werden[1]."
+   },
+   {
+    "q": "Muss das QCDD nach der Zulassung aktualisiert werden?",
+    "a": "Nein. Ein SDD ist nur zwischen QCDD-Veröffentlichung und Zulassung vorgesehen. Danach greift das MARC-Offenlegungsregime[1]."
+   }
+  ],
+  "impact": "hoch",
+  "open_points": [
+   "Kapitel 3 (MARC) und 4 sowie die Anhänge fehlen im Quellenauszug, die konkreten MARC-Pflichten sind nicht abgebildet.",
+   "Ein Geltungsbeginn der Regeln ist im Auszug nicht genannt, die Aufschubregelung (voraussichtlich 6 Monate) ist noch in Arbeit."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Pre-Admission-Test und Due Diligence",
+     "change": "Die UK QCATP muss vor jeder Zulassung vernünftig überzeugt sein, dass Privatanlegern kein Nachteil droht, und die Grundlage im Einzelfall belegen[1].",
+     "steps": [
+      "Das Institut dokumentiert je Zulassung die beschafften Informationen und die Begründung, warum die Zulassung nicht zum Nachteil führt.",
+      "Compliance dokumentiert Anfragen beim Antragsteller und Abgleiche mit öffentlichen Quellen als Prüfspur.",
+      "Informationen, die nicht beschafft oder verifiziert werden konnten, hält das Institut gesondert in den Aufzeichnungen fest."
+     ]
+    },
+    {
+     "name": "QCDD- und SDD-Prüfung vor Zulassung",
+     "change": "Die Plattform prüft, ob das QCDD die Anforderungen erfüllt und wahr und nicht irreführend ist. Ein SDD ist bei wesentlichen neuen Informationen nötig[1].",
+     "steps": [
+      "Das Institut führt eine Checkliste je QCDD ein, die Inhalte, DTI, Haftungshinweis, Konflikte und Zusammenfassung abdeckt.",
+      "Es überwacht den Zeitraum zwischen QCDD-Veröffentlichung und Zulassung auf SDD-Auslöser und sperrt die Zulassung bis zur SDD-Veröffentlichung.",
+      "Nicht verifizierbare Angaben sind klar und deutlich im QCDD zu kennzeichnen."
+     ]
+    },
+    {
+     "name": "Hinterlegung im FCA-Repository",
+     "change": "QCDDs und SDDs sind vor Handelsbeginn hochzuladen und auf der Website zu veröffentlichen[1].",
+     "steps": [
+      "Das Institut legt einen Freigabeschritt fest, der den Handelsstart bis zum Upload blockiert.",
+      "Es pflegt eine aktuelle Liste aller QCDDs und SDDs zugelassener Kryptowerte.",
+      "Es klärt, ob es einen LEI mit Status „issued“ braucht und beantragt ihn gegebenenfalls."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Zulassungsprozess für Kryptowerte",
+     "change": "Der Prozess braucht Kriterien, Entscheidungsdokumentation, Ablehnung bei voraussichtlichem Anlegernachteil und Konfliktsteuerung bei Eigenzulassungen[1].",
+     "steps": [
+      "Das Institut legt Zulassungskriterien mit Mindestfaktoren aus CRYPTO 3.2 fest und lässt sie vom Leitungsorgan genehmigen.",
+      "Es veröffentlicht die Kriterien auf der Website und überprüft sie regelmäßig.",
+      "Bei Eigenzulassungen oder Anträgen von Gruppenmitgliedern wendet es die Kriterien gleich streng an und dokumentiert Konfliktmaßnahmen."
+     ]
+    },
+    {
+     "name": "Bestehende Listings und Folgezulassungen",
+     "change": "Wegen der gestrichenen Fungibilitätsausnahme braucht jeder Wert ein eigenes QCDD, für Altbestände ist ein Aufschub in Konsultation[1].",
+     "steps": [
+      "Das Institut inventarisiert alle gelisteten Werte und deren Dokumentationsstand.",
+      "Es plant QCDD-Erstellung für Folgewerte und nutzt vorhandene Inhalte unter Einhaltung der Regeln.",
+      "Es verfolgt die Konsultation im September 2026 zum Aufschub."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Plattformregelwerk (Rulebook)",
+     "change": "Das Rulebook muss Anforderungen an Antragsteller zu QCDD, SDD, DTI und Verantwortung enthalten[1].",
+     "steps": [
+      "Rechtsabteilung ergänzt Pflichten der Antragsteller zu QCDD und SDD inklusive Ablauf der SDD-Veröffentlichung.",
+      "Sie ergänzt Regeln zu Verantwortlichkeit, Widerrufsrechten und Haftungshinweis.",
+      "Sie ergänzt Aufbewahrungsvorgaben von mindestens 5 Jahren, bis 7 Jahre auf Verlangen der FCA."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Verantwortet Due Diligence, Zulassungskriterien, Aufzeichnungen und Umsetzung von MARC.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Rechtsabteilung",
+     "detail": "Passt Rulebook und Verantwortlichkeitsklauseln an und klärt Haftung bei QCDD und SDD.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Produktmanagement / Fachbereiche",
+     "detail": "Steuert Listings, QCDD-Erstellung und Kommunikation mit Antragstellern.",
+     "workload": "mittel"
+    },
+    {
+     "name": "IT",
+     "detail": "Setzt Repository-Upload, DTI-Kennung und Veröffentlichung um.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Vorstand / Aufsichtsrat",
+     "detail": "Genehmigt die Zulassungskriterien über das Leitungsorgan.",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originaldokument (PDF)",
+    "url": "https://www.fca.org.uk/publication/policy/ps26-9.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-02",
+   "model": "sonnet",
+   "source": "PDF, 1 Quelle(n), 451862 Zeichen, gekürzt auf 70083",
+   "dropped": 0,
+   "tokens": 38902
+  }
+ },
  "ukcrypto-2026-09-16-ps26-18-perimeter-leitlinie-wann-kryptotaetigkeiten-eine-erlaubnis-brauchen": {
   "h1": "FCA-Perimeter-Leitlinie für Kryptotätigkeiten (PS26/18)",
   "seo_title": "PS26/18 FCA Crypto Perimeter Guidance: Erlaubnispflicht",
@@ -86763,6 +87664,876 @@
    "source": "HTML, 3 Quelle(n), 280531 Zeichen, gekürzt auf 114801",
    "dropped": 1,
    "tokens": 64111
+  }
+ },
+ "ukt1-2025-02-19-fca-erwartungen-zur-vorbereitung-auf-t-1": {
+  "h1": "T+1 im Vereinigten Königreich: FCA-Erwartungen und AST-Umsetzungsplan",
+  "seo_title": "T+1 Settlement UK: FCA-Erwartungen bis 11.10.2027",
+  "meta_description": "FCA erwartet für T+1 ab 11.10.2027 Projektplan, Budget, Systemumstellung und Testbereitschaft bis Ende 2026. Fondsanteile sollen in T+2 abwickeln.",
+  "lead": "Die FCA erwartet von Unternehmen, dass sie ihre Systeme und Prozesse für die Umstellung des britischen Wertpapiermarkts auf T+1 am 11.10.2027 anpassen und bis Ende 2026 testbereit sind. Für Fondsanteile empfiehlt sie T+2 ab demselben Tag.",
+  "aka": [
+   "T+1 UK",
+   "UK T+1 Settlement",
+   "verkürzte Wertpapierabwicklung UK",
+   "Accelerated Settlement Taskforce",
+   "UK-TCC"
+  ],
+  "summary": "Die FCA erwartet, dass Unternehmen bereits einen abgeschlossenen T+1-Projektplan und das nötige Budget haben, die geplanten System- und Prozessänderungen jetzt umsetzen und bis Ende 2026 testbereit sind[1]. Sind Unternehmen für den Oktober 2027 nicht vorbereitet, kann die FCA zum Schutz der Marktintegrität tätig werden[1].\n\nAb 11.10.2027 soll für Geschäfte in übertragbaren Wertpapieren an britischen Handelsplätzen die Abwicklung spätestens am ersten Geschäftstag nach dem Handelstag erfolgen statt am zweiten[1, 3]. Der Entwurf eines Statutory Instrument ersetzt dafür Art. 5 Abs. 2 UK CSDR und nimmt unter anderem privat verhandelte Geschäfte, bilaterale gemeldete Geschäfte und Wertpapierfinanzierungsgeschäfte aus[3].\n\nDer Umsetzungsplan der Accelerated Settlement Taskforce (AST) enthält den UK T+1 Code of Conduct (UK-TCC) mit zwölf kritischen und siebenundzwanzig dringend empfohlenen Maßnahmen. Kritisch sind etwa Allokation und Bestätigung bis 23:59 Uhr UK-Zeit an T+0 und Abwicklungsanweisungen an das CSD bis 05:59 Uhr an T+1[2].\n\nFür UK authorised funds und recognised schemes, die überwiegend in T+1-Märkte investieren, unterstützt die FCA die Verbandsempfehlung, Transaktionen in Fondsanteilen ab 11.10.2027 in T+2 abzuwickeln[1]. Die AST empfiehlt dasselbe für Zeichnungen und Rücknahmen von Mutual Funds[2].\n\nDie EU wechselt am 11.10.2027 auf T+1, die Schweiz plant den Wechsel für Oktober 2027[1]. Für Eurobonds, Exchange Traded Products und Nicht-GB-ISIN-Anleihen empfiehlt die AST befristete Ausnahmen bis zum Wechsel des jeweiligen Heimatmarkts[2].",
+  "overview": [
+   "Der britische Markt stellt die Abwicklung von Wertpapiergeschäften am 11.10.2027 von T+2 auf T+1 um. Wer eine Aktie oder Anleihe kauft, erhält sie dann innerhalb eines Geschäftstags. Ziel sind effizientere Finanzmärkte und weniger Risiko[1]. Die AST koordiniert und steuert den Wechsel, die FCA unterstützt ihn gemeinsam mit dem Treasury und der Bank of England[1]. Der Gesetzgeber setzt den Termin über einen Entwurf zur Änderung von Art. 5 Abs. 2 UK CSDR mit Inkrafttreten am 11.10.2027 um[3].",
+   "Die FCA führt den Wechsel nicht selbst an. Sie will sicherstellen, dass Unternehmen und Handelsplätze vorbereitet sind, indem sie Hinweise veröffentlicht, weiter beaufsichtigt und den Markt beobachtet. Sie kann direkt oder über Verbände mit Unternehmen sprechen, wie diese ihre Aktivitäten an den AST-Empfehlungen ausrichten[1]. Die FCA ist mit dem Stand der Vorbereitung bisher weitgehend zufrieden[1]. Der AST-Umsetzungsplan liefert den inhaltlichen Maßstab: Er definiert Scope, Fristen und erwartetes Verhalten für alle Marktteilnehmer, die im britischen Großhandelsmarkt für Kassawertpapiere aktiv sind, unabhängig von Rechtsform und Sitz[2]."
+  ],
+  "facts": [
+   {
+    "label": "Startdatum T+1 (UK)",
+    "value": "11.10.2027 [1, 3]"
+   },
+   {
+    "label": "Testbereitschaft laut FCA",
+    "value": "Ende 2026, Systemänderungen laufen 2026 [1]"
+   },
+   {
+    "label": "Rechtsgrundlage",
+    "value": "Art. 5 Abs. 2 UK CSDR, Änderung per Statutory Instrument (Entwurf) [3]"
+   },
+   {
+    "label": "Fondsanteile",
+    "value": "T+2 ab 11.10.2027 empfohlen [1]"
+   },
+   {
+    "label": "Koordination",
+    "value": "Accelerated Settlement Taskforce (AST) [1]"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Banken",
+    "note": "Sell-side, Custodians, Broker in UK-Märkten",
+    "detail": "Der UK-TCC gilt für alle Marktteilnehmer im britischen Großhandelsmarkt für Kassawertpapiere, wo auch immer sie ihren Sitz haben, darunter Banken, Broker und Custodians.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Wertpapierinstitute",
+    "note": "Händler, Market-Maker, Broker",
+    "detail": "Handelshäuser, Market-Maker und Broker fallen ausdrücklich unter den UK-TCC, etwa bei Allokation, Bestätigung und Abwicklungsanweisungen.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Asset Manager",
+    "note": "Buy-side, Fonds mit T+3 oder T+4",
+    "detail": "Buy-side-Teilnehmer fallen unter den UK-TCC. Für Fonds gilt die Empfehlung T+2 für Zeichnung und Rücknahme ab 11.10.2027.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Handelsplätze, CCP",
+    "note": "Handelsplätze, CCPs, CSDs und Mitglieder",
+    "detail": "Handelsplätze, CCPs und CSDs müssen Regelwerke, Systeme und Prozesse prüfen und aktualisieren, Handelsplätze zusätzlich Dividenden- und Onboarding-Verfahren.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Institute ohne UK-Bezug",
+    "note": "Ohne UK-Handel oder UK-CSD",
+    "detail": "Die Quelle richtet sich an Marktteilnehmer, die im britischen Markt aktiv sind. Ohne UK-Geschäft folgt aus der Meldung keine unmittelbare Pflicht.",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "FCA-Seite, What firms should do",
+    "title": "Projektplan, Budget und AST-Empfehlungen",
+    "text": "Unternehmen sollen bereits die AST-Empfehlungen auf Relevanz geprüft, T+1-Projektpläne abgeschlossen und das benötigte Budget gesichert haben. Die FCA erwartet, dass sie die Änderungen aus ihren Projektplänen jetzt umsetzen. Der Zeitplan der FCA lautet: 2025 Projektplan und Budget, 2026 Änderungen an Systemen und Prozessen, 2027 Tests vor dem Oktober. Institute gleichen ihren Plan gegen diese Meilensteine ab[1]."
+   },
+   {
+    "ref": "FCA-Seite, Actions for 2026",
+    "title": "Systemumstellung und Testbereitschaft bis Ende 2026",
+    "text": "Unternehmen sollen 2026 die geplanten Änderungen beginnen und bis Jahresende testen können. Das umfasst Änderungen und Tests operativer Systeme und Prozesse, Vereinbarungen mit Drittdienstleistern und Counterparty-Arrangements. Angemessene Automatisierung soll Verarbeitungskapazität, Abwicklungsgeschwindigkeit und Resilienz bei Zusatzvolumen und Marktstress erhöhen. Fragen zu Empfehlungen richtet man an die AST als Koordinator[1]."
+   },
+   {
+    "ref": "FCA-Seite, What firms should do / Our role",
+    "title": "Aufsichtliche Konsequenzen bei fehlender Vorbereitung",
+    "text": "Sind Unternehmen für die Frist im Oktober 2027 nicht vorbereitet, kann die FCA zum Schutz der Marktintegrität Maßnahmen ergreifen. Sie überwacht den Markt, beaufsichtigt weiter und kann direkt oder über Verbände erfragen, wie Unternehmen sich vorbereiten und wie ihre Aktivitäten zu den AST-Empfehlungen passen. Die FCA ist bisher weitgehend zufrieden[1]."
+   },
+   {
+    "ref": "FCA-Seite, Settlement of trades in investment funds",
+    "title": "Fondsanteile: T+2 ab 11.10.2027",
+    "text": "Im Mai 2025 empfahlen Asset-Management-Verbände, die Abwicklung von Fondsanteilen ab 11.10.2027 auf T+2 zu stellen, also zwei Geschäftstage nach dem Handel. Die FCA hält das für UK authorised funds und recognised schemes, die überwiegend in T+1-Märkte investieren, für anlegerfreundlich. Sie unterstützt die Empfehlung und ruft zur frühen Planung mit allen Beteiligten der Vertriebskette auf[1]."
+   },
+   {
+    "ref": "Draft SI, Art. 2 (Art. 5 Abs. 2 UK CSDR)",
+    "title": "Ersetzung von Art. 5 Abs. 2 UK CSDR",
+    "text": "Der Entwurf ersetzt Art. 5 Abs. 2 durch eine Regel, nach der bei Geschäften in übertragbaren Wertpapieren an einem UK trading venue der vorgesehene Abwicklungstag spätestens der erste Geschäftstag nach dem Handelstag ist. Er tritt am 11.10.2027 in Kraft und gilt für England und Wales, Schottland und Nordirland. Das ist der Rechtsrahmen für das T+1-Datum[3]."
+   },
+   {
+    "ref": "Draft SI, Art. 5 Abs. 2 Buchst. a bis d, Abs. 2A",
+    "title": "Ausnahmen von der T+1-Pflicht",
+    "text": "Ausgenommen bleiben privat verhandelte und am UK trading venue ausgeführte Geschäfte, bilateral ausgeführte und an ein UK trading venue gemeldete Geschäfte sowie das erste Geschäft bei Erstverbuchung nach Art. 3 Abs. 2. Neu ist Buchst. d: relevante Geschäfte, soweit sie Geschäfte in übertragbaren Wertpapieren sind. Das sind Wertpapier- oder Warenleihe, Entleihe, Buy-sell-back, Sell-buy-back und Repo im Sinne von Art. 3 Nr. 7 bis 9 der Verordnung (EU) 2015/2365[3]."
+   },
+   {
+    "ref": "UK-TCC, SETT 01 bis SETT 03",
+    "title": "Kritische Settlement-Maßnahmen und Zeitfenster",
+    "text": "Allokation und Bestätigung erfolgen so früh wie zumutbar, vor Fristen von Intermediären und spätestens 23:59 Uhr UK-Zeit an T+0, elektronisch nach anerkanntem Industriestandard (SETT 01, bis 31.12.2026). Abwicklungsanweisungen an das CSD sind spätestens 05:59 Uhr an T+1 abzuschließen (SETT 02, bis 11.10.2027). Richtlinien und Verfahren dafür sind bis 31.12.2026 einzuführen (SETT 03). Die CREST-Öffnungszeiten an T+0 verlängern sich bis 21:00 Uhr[2]."
+   },
+   {
+    "ref": "UK-TCC, STAT 01, SFT 01, SFT 02, FMI 01 bis 02",
+    "title": "Weitere kritische Maßnahmen",
+    "text": "Alle Teilnehmer führen die Core Principles und Templates des FMSB-Standards für SSIs ein (STAT 01, bis 31.12.2026). Verleiher und Entleiher automatisieren Recalls und Rückgabeanweisungen nach ISLA-Praxis (SFT 01, bis 31.12.2026). Recall-Annahmeschluss ist der Handelsschluss der LSE, Entleiher sollen Recalls auch nach 16:00 Uhr an T+0 möglichst an T+1 erfüllen (SFT 02, ab 11.10.2027). FMIs prüfen Verfahren und Technik bis 31.12.2025 und setzen Updates bis 31.12.2026 um[2]."
+   },
+   {
+    "ref": "UK-TCC, Scope nach Instrumenten",
+    "title": "Scope und Ausnahmen nach Instrumenttyp",
+    "text": "Cash Equities in UK-Handelslinie, die im UK-CSD abwickeln, unterliegen T+1 ohne Ausnahme. Gilts wickeln bereits mit T+1 ab, GB-ISIN-Unternehmensanleihen sollen auf T+1 wechseln. Eurobonds und Nicht-GB-ISIN-Anleihen folgen dem Heimatmarkt, ETPs bleiben bis zum EU-Wechsel in T+2. Für diese drei Gruppen empfiehlt die AST befristete Ausnahmen. SFTs sollen ausdrücklich ausgenommen werden. Bei Derivaten wird T+1 für physische Lieferung erwartet, Details von ISDA und FIA folgen bis Ende 2026[2]."
+   },
+   {
+    "ref": "UK-TCC, Highly Recommended actions",
+    "title": "Dringend empfohlene Maßnahmen",
+    "text": "Dazu zählen die Prüfung bilateraler Verträge und Service-Level-Zeiten bis 31.12.2026 (SETT 06), systematische Nutzung von Auto Partial und Auto Shaping (SETT 07, 08) und Hold & Release (SETT 10). Weitere Punkte: Überprüfung der Impact Tolerances unter T+1 (FMI 04, bis 11.10.2027 und fortlaufend), Prüfung des Stamp-Duty-Status von Gegenparteien (STAT 04), Dividenden- und Claims-Prozesse (COAC 01, 02) und vier FX-Maßnahmen[2]."
+   },
+   {
+    "ref": "AST-Plan, Addendum September 2025",
+    "title": "Änderungen des Plans im Addendum und Erratum",
+    "text": "Das Addendum vom September 2025 benennt unter anderem FMI 02 von CREST Modernisation in CREST Transformation um, ergänzt bei SFT 01 und 02 Recall- und Rückgabeabläufe, ersetzt prevailing market practice durch ISLA market practice und korrigiert die Frist in FMI 04 auf 11.10.2027. Hinzu kommen eine Klarstellung zu STAT 04, eine zusätzliche Empfehlung FX 04.00 (nun siebenundzwanzig dringend empfohlene Maßnahmen) und der aktualisierte Derivate-Abschnitt[2]."
+   },
+   {
+    "ref": "AST-Plan, ENV 10.00 und ENV 11.00",
+    "title": "Fondsverstöße und Fondsabwicklung T+2",
+    "text": "Die AST empfiehlt Fonds mit UK-Domizil, einen T+2-Zyklus parallel zum T+1-Termin einzuführen, weil Fonds mit T+3 oder T+4 sonst eine Finanzierungslücke zum Wertpapierabwicklungstag haben. Bei Cash- und Kreditlimits nach den FCA COLL-Rules können zeitliche Abweichungen zu mehr Verstößen führen. Die Branche hält sie für passiv, die FCA kann aber aktive Meldung verlangen. Verbände und FCA überwachen die Zahlen[2]."
+   }
+  ],
+  "todos": [
+   "Projektplan, Budget und Meilensteine gegen die FCA-Erwartungen abgleichen: Systemänderungen 2026, Testbereitschaft bis Ende 2026, Tests 2027[1].",
+   "Interne Prozesse gegen UK-TCC-Maßnahmen prüfen, vor allem Allokation und Bestätigung bis 23:59 Uhr an T+0 und CSD-Anweisungen bis 05:59 Uhr an T+1[2].",
+   "Verträge und Service-Level mit Drittdienstleistern, Custodians und Gegenparteien auf T+1-Fristen durchsehen und anpassen[1, 2].",
+   "Bei Fondsgeschäft die Umstellung der Fondsabwicklung auf T+2 ab 11.10.2027 planen und mit der Vertriebskette abstimmen[1].",
+   "Den Gesetzgebungsstand des Statutory Instrument verfolgen und den Scope für eigene Instrumente und Geschäftstypen festhalten[3]."
+  ],
+  "timeline": [
+   {
+    "date": "19.02.2025",
+    "label": "FCA-Seite veröffentlicht",
+    "kind": "kern"
+   },
+   {
+    "date": "20.11.2025",
+    "label": "Draft SI veröffentlicht",
+    "kind": "schritt"
+   },
+   {
+    "date": "11.10.2027",
+    "label": "Start T+1 in UK und EU",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Executive Summary des AST-Umsetzungsplans",
+    "items": [
+     "Der Plan ist das dritte und letzte Ergebnis der AST in ihrer heutigen Form und beruht auf der Arbeit von mehr als 450 Experten aus 116 Marktteilnehmern in fünf Workstreams[2].",
+     "Er empfiehlt 11.10.2027 als ersten Handelstag mit T+1 und die Festlegung durch eine Änderung des UK CSDR per Statutory Instrument[2].",
+     "Der UK-TCC enthält zwölf kritische Maßnahmen in vier Bereichen sowie siebenundzwanzig dringend empfohlene Maßnahmen in sechs Bereichen und fünf erwartete Verhaltensweisen wie Compliance, Automatisierung und action this day[2]."
+    ]
+   },
+   {
+    "heading": "Introduction: Hintergrund und Adressaten des UK-TCC",
+    "items": [
+     "Die AST wurde im Rahmen der Edinburgh Reforms im Dezember 2022 unter Charlie Geffen gegründet. Im März 2024 folgte der Geffen-Bericht mit zehn Empfehlungen, die die Regierung annahm[1, 2].",
+     "Im September 2024 veröffentlichte die Technical Group Entwurfsempfehlungen zur Konsultation bis Ende Oktober 2024. Der Plan vom Februar 2025 ersetzt sie[2].",
+     "Der UK-TCC gilt für alle professionellen Marktteilnehmer im britischen Großhandelsmarkt für Kassawertpapiere, wo auch immer sie sitzen, darunter Sell-side, Buy-side, Händler, Broker, Handels-, Clearing- und Abwicklungsstellen sowie Custodians[2].",
+     "Der UK-TCC besteht aus empfohlenen Maßnahmen mit Umsetzungsdatum und erwarteten Verhaltensweisen. Maßnahmen sollen zusätzlich so früh wie zumutbar umgesetzt werden[2]."
+    ]
+   },
+   {
+    "heading": "1.1 T+1 implementation date",
+    "items": [
+     "Die AST wählte Montag, den 11.10.2027, als optimalen Starttermin. Der Geffen-Bericht empfahl spätestens den 31.12.2027[2].",
+     "Kriterien waren Phasen hoher Aktivität: Jahresende, Index-Rebalancing, Dividendensaison April bis Juni, Verfallstage von Futures und Optionen und Feiertage. Dazu kamen Swift-Standardrelease, Quartalsenden und Ferienzeiten[2].",
+     "Die Regierung soll per Sekundärgesetzgebung Art. 5 Abs. 2 UK CSDR um eine T+1-Pflicht ab diesem Datum ändern[2]."
+    ]
+   },
+   {
+    "heading": "1.2 und 1.3 UK-TCC scope, Recommendation Zero, nach Instrumenttyp",
+    "items": [
+     "Der Scope ist als Recommendation Zero gefasst, weil die Erfahrung aus Nordamerika zeigt, dass eine frühe, klare Definition entscheidend ist. Die Kernannahme lautet, dass UK und EU gleichzeitig wechseln und alle bisher erfassten Instrumente in den Scope fallen[2].",
+     "Die bisherigen Ausnahmen für privat verhandelte, bilateral gemeldete und erstverbuchte Geschäfte sollen bleiben. OTC- und SI-Geschäfte sollen per Marktkonvention auf T+1 folgen[2].",
+     "Cash Equities in UK-Handelslinie (UK-Handelsplatz, UK-CSD CREST) unterliegen T+1 ohne Ausnahme. Nicht-UK-Handelslinien folgen weiter ihrem Heimatmarkt[2].",
+     "Gilts wickeln bereits mit T+1 ab. GB-ISIN-Unternehmensanleihen (unter 2.000 Abwicklungen pro Tag) sollen auf T+1 wechseln[2].",
+     "Eurobonds und Nicht-GB-ISIN-Anleihen sowie ETPs sollen befristete Ausnahmen bis zum Wechsel von EU bzw. Heimatmarkt erhalten. SFTs sollen ausdrücklich ausgenommen werden[2].",
+     "Mutual Funds liegen nicht im Scope, sollen aber Zeichnung und Rücknahme auf T+2 stellen. Derivate folgen für physische Lieferung des Underlyings T+1 per Konvention, Details von ISDA und FIA bis Ende 2026[2]."
+    ]
+   },
+   {
+    "heading": "1.4 Recommendations for the implementation of Scope",
+    "items": [
+     "Statute: Art. 5 Abs. 2 UK CSDR bleibt im Anwendungsbereich gleich (übertragbare Wertpapiere, UK-Handelsplatz, UK-CSD), mit den allgemeinen und befristeten Ausnahmen[2].",
+     "Trading venue rulebooks: Es sind keine Scope-Änderungen nötig, nur die Standard-Abwicklungszyklen und Verweise werden auf T+1 angepasst[2].",
+     "Market convention: Bestehende Konventionen sollen so angepasst werden, dass sie zeitgleich zu T+1 wechseln, auch für OTC und Systematic Internaliser[2]."
+    ]
+   },
+   {
+    "heading": "1.5 UK-TCC actions: kritische Maßnahmen",
+    "items": [
+     "Drei Kategorien: Critical Actions, Highly Recommended Actions und Post-trade environment Actions. Die kritischen Maßnahmen sollen alle Teilnehmer vollständig erfüllen[2].",
+     "Scope: Zero A (HMT ändert UK CSDR), Zero B (Handelsplätze ändern Regelwerke), Zero C (alle Handelsparteien befolgen T+1 ab 11.10.2027)[2].",
+     "Settlement SETT 01 bis 03: Allokation und Bestätigung bis 23:59 Uhr an T+0, CSD-Anweisungen bis 05:59 Uhr an T+1, Richtlinien und Verfahren bis 31.12.2026[2].",
+     "FMI 01a bis 02, STAT 01, SFT 01 und 02 mit den genannten Fristen. EUI veröffentlicht den CREST-Transformation-Zeitplan und vermeidet größere Plattformänderungen um den Starttermin[2]."
+    ]
+   },
+   {
+    "heading": "1.5 Highly Recommended actions",
+    "items": [
+     "Settlement: Monitoring-Kennzahl und Veröffentlichung durch AST und EUI (SETT 04, 05), Vertragsprüfung (SETT 06), Auto Partial und Auto Shaping (SETT 07, 08), PSET/PSAF (SETT 09) und Hold & Release (SETT 10), Debt New Issuance (SETT 11)[2].",
+     "FMIs: Regelwerke abgleichen (FMI 03), Impact Tolerances unter T+1 überprüfen (FMI 04), Branchensimulationen mit T+1-Szenarien (FMI 05)[2].",
+     "Static Data: SSI- und KYC-Onboarding als Mitgliedschaftsbedingung bei Handelsplätzen ohne CCP-Clearing (STAT 02), Prüfung der Stammdatenfunktionen (STAT 03), Stamp-Duty-Status von Gegenparteien (STAT 04)[2].",
+     "Corporate Actions, SFT und FX: einheitliches Dividendenverfahren der LSE (COAC 01), Claims-Prozesse (COAC 02), Meldung von Verkäufen an Leihvermittler (SFT 04), FX-Settlement-Risiko, CLS und Teilabwicklungen (FX 02 bis 04)[2]."
+    ]
+   },
+   {
+    "heading": "Post-trade environment actions (ENV 01 bis 12)",
+    "items": [
+     "Dies sind Aufrufe vor allem an Regierung und Regulierer. Sie sind für T+1 nicht zwingend, sollen aber die Effizienz erhöhen[2].",
+     "Vorgeschlagen sind Handel nach 18:00 Uhr mit Early Bargain, ein Equity Consolidated Tape vor T+1 (FCA), Kennungen wie ISIN, MIC und FIGI bei Neuemissionen und Abschaffung von Papierzertifikaten[2].",
+     "Digitale Identität auch für juristische Personen, LEI-Pflicht als Zulassungsbedingung (PRA, FCA) und automatische LEI-Vergabe durch Companies House[2].",
+     "Onboarding nach FMSB-Standard unter Beachtung der Geldwäschevorgaben, Digital KYC, Behandlung von Fondsverstößen als passiv (ENV 10) und Fondsabwicklung in T+2 (ENV 11)[2]."
+    ]
+   },
+   {
+    "heading": "Recommended next steps 2025 bis 2027",
+    "items": [
+     "2025: Marktteilnehmer gleichen interne Prozesse mit dem UK-TCC ab, erstellen Projektplan, sichern Budget und starten Verhaltensänderungen und Automatisierung[2].",
+     "2026: Umsetzung laufender Prozessänderungen, Prüfung der Playbook-Aktionen. FMIs veröffentlichen notwendige Regelwerksänderungen, die AST veröffentlicht ein Playbook[2].",
+     "2027: Umsetzung der Playbook-Vorgaben, Tests der Prozesse und der gesamten T+1-Fähigkeit, Implementation Command Centre der AST. Danach werden offene Übergangsthemen behoben[2].",
+     "Wer früher T+1-fähig ist, soll das tun. Ein T+1-Zyklus im T+2-Umfeld dient als Testumgebung[2]."
+    ]
+   },
+   {
+    "heading": "FCA-Seite und Entwurf des Statutory Instrument",
+    "items": [
+     "Die FCA beschreibt ihre Rolle: Hinweise per Website und Reden, laufende Aufsicht, Marktbeobachtung. Zeitplan 2025 Plan und Budget, 2026 Umsetzung, 2027 Tests[1].",
+     "Am 20.11.2025 veröffentlichte die Regierung den Entwurf eines Statutory Instrument samt Policy Note. Im Februar 2025 hatte die AST den Abschlussbericht vorgelegt, den die Regierung annahm[1].",
+     "Der Entwurf (Central Securities Depositories (Amendment) (Intended Settlement Date) Regulations 2026) tritt am 11.10.2027 in Kraft. Er ändert nur Art. 5 Abs. 2 und führt Abs. 2A zur Definition der relevanten Geschäfte ein[3].",
+     "Andere Rechtsräume: USA, Kanada, Mexiko und Argentinien wechselten im Mai 2024, die EU am 11.10.2027, die Schweiz plant Oktober 2027[1]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Ab wann gilt T+1 im Vereinigten Königreich?",
+    "a": "Der britische Markt wechselt am 11.10.2027 auf T+1. Der Entwurf des Statutory Instrument tritt an diesem Tag in Kraft, die EU wechselt am selben Tag[1, 3]."
+   },
+   {
+    "q": "Was erwartet die FCA bis Ende 2026?",
+    "a": "Unternehmen sollen Projektplan und Budget haben, geplante Änderungen an Systemen, Prozessen, Drittanbieter- und Counterparty-Vereinbarungen umsetzen und diese bis Ende 2026 testen können[1]."
+   },
+   {
+    "q": "Gilt T+1 auch für Wertpapierfinanzierungsgeschäfte?",
+    "a": "Nach dem Entwurf des Statutory Instrument nicht. Wertpapier- und Warenleihe, Buy-sell-back, Sell-buy-back und Repo sind in Art. 5 Abs. 2 Buchst. d und Abs. 2A ausgenommen[3]."
+   },
+   {
+    "q": "Was gilt für Fondsanteile?",
+    "a": "Die FCA unterstützt die Empfehlung, Fondsanteile von UK authorised funds und recognised schemes, die überwiegend in T+1-Märkte investieren, ab 11.10.2027 in T+2 abzuwickeln[1]."
+   }
+  ],
+  "impact": "hoch",
+  "open_points": [
+   "Der Statutory-Instrument-Text liegt nur als Entwurf (2026 No. ohne Nummer) vor. Ob und in welcher Fassung er verabschiedet wurde, ergibt sich aus der Quelle nicht.",
+   "Der Entwurfstext enthält keine befristeten Ausnahmen für Eurobonds, Nicht-GB-ISIN-Anleihen und ETPs, die der AST-Plan empfiehlt. Die Quelle klärt das Verhältnis nicht.",
+   "Der AST-Plan liegt nur bis ENV 12.00 vor (Quelle gekürzt). Rest von ENV 12, Kapitel 2 und 3 und die Anhänge fehlen."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Zeitfenster Allokation und Bestätigung bis 23:59 Uhr an T+0 (SETT 01)",
+     "change": "Allokation und Bestätigung müssen so früh wie zumutbar, vor Fristen von Intermediären und spätestens 23:59 Uhr UK-Zeit an T+0 erfolgen, elektronisch nach anerkanntem Industriestandard, etwa über ETC-Plattformen. Frist ist 31.12.2026[2].",
+     "steps": [
+      "Das Institut misst für Trades im UK-Scope die Uhrzeit von Allokation und Bestätigung je Gegenpartei und weist Fälle nach 23:59 Uhr UK-Zeit in einem Bericht aus[2].",
+      "Die Betriebsabteilung ersetzt manuelle oder Batch-Bestätigungen durch elektronische Verfahren mit anerkanntem Industriestandard und Datenwörterbuch[2].",
+      "Das Ergebnis ist eine Liste der Gegenparteien und Intermediäre mit deren Fristen, die vor 31.12.2026 gegen die interne Zielzeit abgeglichen ist[2]."
+     ]
+    },
+    {
+     "name": "Frist für Abwicklungsanweisungen bis 05:59 Uhr an T+1 (SETT 02)",
+     "change": "Anweisungen an das CSD müssen so früh wie zumutbar und spätestens 05:59 Uhr UK-Zeit an T+1 erfolgen. CREST ist an T+0 bis 21:00 Uhr geöffnet. Maßgebend ist der Starttermin 11.10.2027[2].",
+     "steps": [
+      "Das Institut vergleicht die internen Cut-offs für Anweisungen mit 05:59 Uhr an T+1 und passt Batch-Läufe sowie Nachtverarbeitung an[2].",
+      "IT und Operations testen die Zustellung von Anweisungen an CREST im verlängerten T+0-Fenster bis 21:00 Uhr und dokumentieren das Ergebnis im Testprotokoll[2].",
+      "Das Institut verankert die Frist in Service-Level mit Custodians und Brokern, damit Intermediäre früher als 05:59 Uhr liefern[2]."
+     ]
+    },
+    {
+     "name": "Nachweis der Testbereitschaft bis Ende 2026",
+     "change": "Die FCA erwartet, dass Unternehmen bis Ende 2026 geplante Änderungen an Systemen, Prozessen, Drittanbieter- und Counterparty-Vereinbarungen testen können. Bei fehlender Vorbereitung kann sie zum Schutz der Marktintegrität eingreifen[1].",
+     "steps": [
+      "Das Projektmanagement führt einen Plan-Ist-Abgleich der Meilensteine 2026 und dokumentiert Abweichungen mit Gegenmaßnahmen und Verantwortlichen[1].",
+      "Das Institut erstellt eine Liste testbereiter und noch nicht testbarer Systeme, Drittanbieter und Gegenparteien mit Datum der Testbereitschaft[1].",
+      "Der Vorstand erhält einen Statusbericht zu Budget und Testbereitschaft, damit er auf FCA-Rückfragen antworten kann[1]."
+     ]
+    },
+    {
+     "name": "Überwachung von Fondslimits und Verstößen (ENV 10)",
+     "change": "Bei Fonds nach den FCA COLL-Rules können zeitliche Abweichungen zwischen Fondsabwicklung und Wertpapierabwicklung Cash- und Kreditlimits häufiger verletzen. Die Branche hält solche Verstöße für passiv, die FCA kann aktive Meldung verlangen[2].",
+     "steps": [
+      "Das Risikomanagement der Fonds stellt Cash- und Kreditlimits unter T+1 und T+2-Szenarien mit Prognose der Limitüberschreitungen dar[2].",
+      "Compliance legt fest, welche Verstöße aktiv gemeldet werden, solange keine abweichende Einordnung der FCA vorliegt[2].",
+      "Die Verantwortlichen werten Verstöße nach Umstellung aus und melden sie an Verbände oder FCA[2]."
+     ]
+    },
+    {
+     "name": "SSI-Austausch und Stamp-Duty-Status der Gegenparteien (STAT 01, STAT 04)",
+     "change": "Alle Teilnehmer führen die Core Principles und Templates des FMSB-Standards für SSIs bis 31.12.2026 ein und prüfen den Stamp-Duty-Status ihrer Gegenparteien (nur Befreiung aufgrund des rechtlichen Status)[2].",
+     "steps": [
+      "Das Institut gleicht SSI-Datensätze mit den FMSB-Templates ab und schließt Lücken bis 31.12.2026[2].",
+      "Das Onboarding erfasst den SD/SDRT-Status neuer Gegenparteien. Bestandskunden werden nachgeprüft und das Ergebnis im Stammdatensystem gespeichert[2].",
+      "Ein Stichprobentest weist nach, dass Stammdaten für T+1 ausreichend vollständig sind (STAT 03)[2]."
+     ]
+    },
+    {
+     "name": "Securities-Lending-Recalls und Rückgaben (SFT 01, 02, 04)",
+     "change": "Recalls und Rückgabeanweisungen sind nach ISLA-Praxis zu automatisieren (bis 31.12.2026). Der Annahmeschluss für Recalls richtet sich nach dem Handelsschluss der LSE, ab 11.10.2027 sollen Entleiher Recalls auch nach 16:00 Uhr möglichst an T+1 erfüllen[2].",
+     "steps": [
+      "Verleiher und Entleiher automatisieren Recall- und Return-Nachrichten mit standardisierten Daten[2].",
+      "Das Buy-side-Institut meldet Verkäufe nach Ausführung zeitnah an Leihvermittler, um Recalls im Cut-off zu ermöglichen[2].",
+      "Das Institut hinterlegt Recall-Cut-offs und Rückgabefristen nach ISLA-Praxis in seinen Arbeitsanweisungen[2]."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Trade-Bestätigung, Allokation und CSD-Anweisung",
+     "change": "Der gesamte Post-Trade-Ablauf verkürzt sich auf einen Geschäftstag. Allokation, Bestätigung (bis 23:59 Uhr an T+0) und Anweisung (bis 05:59 Uhr an T+1) müssen elektronisch und mit Industriestandards laufen[2].",
+     "steps": [
+      "Das Institut dokumentiert Ende-zu-Ende den Ablauf vom Handel bis zur Anweisung mit Uhrzeiten, Schnittstellen und Verantwortlichen[2].",
+      "Es ersetzt manuelle Schritte durch Straight-through-Processing mit Kennungen für Gegenpartei, Instrument und Transaktion[2].",
+      "Es definiert Eskalationsregeln für Fehlmatches am Abend von T+0[2]."
+     ]
+    },
+    {
+     "name": "Corporate-Action-Claims und Dividendenverarbeitung",
+     "change": "Claims-Richtlinien, -Prozesse und -Systeme sind bis 31.12.2025 zu prüfen und bis 31.12.2026 für T+1 anzupassen (COAC 02a, 02b). Handelsplätze prüfen das LSE-Dividendenverfahren (COAC 01)[2].",
+     "steps": [
+      "Das Institut prüft Claims-Prozesse gegen Marktpraxis und listet Anpassungen für den kürzeren Zyklus auf[2].",
+      "Es setzt die Anpassungen in Systemen um und testet Claims-Szenarien um Stichtage der Dividendensaison[2].",
+      "Es stimmt sich mit Registraren, Brokern und CSDs zu Fristen ab[2]."
+     ]
+    },
+    {
+     "name": "Zeichnung und Rücknahme von Fondsanteilen",
+     "change": "Die Abwicklung von Fondsanteilen soll ab 11.10.2027 in T+2 erfolgen, wo Fonds überwiegend in T+1-Märkte investieren. Viele Fonds haben heute T+3 oder T+4[1, 2].",
+     "steps": [
+      "Das Produktmanagement legt je Fonds fest, ob er überwiegend in T+1-Märkte investiert und damit unter die FCA-Unterstützung fällt[1].",
+      "Es plant die Änderung der Handelsregeln und stimmt Transferstelle, Verwahrstelle und Vertriebspartner ab[1].",
+      "Es prüft die Liquiditätssteuerung und die Zahlungswege für kürzere Zyklen (ENV 12)[2]."
+     ]
+    },
+    {
+     "name": "Onboarding von Gegenparteien",
+     "change": "Der Onboarding-Prozess soll unter T+1 schneller gehen. Empfohlen sind der FMSB-Standard für Client Onboarding und die Erfassung der LEI beim Onboarding, unter Beachtung der Geldwäschevorgaben[2].",
+     "steps": [
+      "Das Institut gleicht seine Dokumentenanforderungen mit dem FMSB-Standard ab und reduziert Abweichungen[2].",
+      "Es erfasst die LEI jeder Gegenpartei beim Onboarding[2].",
+      "Es hält die Geldwäsche-Prüfung auch bei beschleunigtem Onboarding vollständig ein[2]."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Richtlinien und Verfahren für Allokation, Bestätigung und Anweisung (SETT 03)",
+     "change": "Marktteilnehmer führen bis 31.12.2026 Richtlinien und Verfahren ein, die die Fristen aus SETT 01 und SETT 02 sicherstellen[2].",
+     "steps": [
+      "Compliance und Operations ergänzen die Arbeitsanweisungen um die Fristen 23:59 Uhr an T+0 und 05:59 Uhr an T+1[2].",
+      "Das Institut legt Zuständigkeiten, Kontrollen und Eskalationen für Fristüberschreitungen fest[2].",
+      "Die Interne Revision prüft die Richtlinie nach Inkraftsetzung auf Umsetzung[2]."
+     ]
+    },
+    {
+     "name": "Verträge und Service-Level mit Gegenparteien und Drittdienstleistern (SETT 06)",
+     "change": "Alle bilateralen Vereinbarungen für Aktivitäten im T+1-Scope sind bis 31.12.2026 zu prüfen, vor allem Service-Level-Zeiten und Fristen. Die FCA nennt Vereinbarungen mit Drittdienstleistern als Teil der Umstellung[1, 2].",
+     "steps": [
+      "Die Rechtsabteilung erstellt eine Liste der Verträge mit Fristen und Cut-offs[2].",
+      "Das Institut verhandelt Anpassungen, wo Zeiten nicht zu T+1 passen[2].",
+      "Das Auslagerungsmanagement bestätigt von Dienstleistern die T+1-Fähigkeit schriftlich[1]."
+     ]
+    },
+    {
+     "name": "Dealing-Regeln und Fondsdokumentation für T+2",
+     "change": "Fondsbedingungen und Dealing-Regeln müssen zur Abwicklung in T+2 ab 11.10.2027 passen, soweit das Institut Fonds verwaltet, die überwiegend in T+1-Märkte investieren[1].",
+     "steps": [
+      "Das Produktmanagement prüft Fondsunterlagen auf Zeichnungs- und Rücknahmefristen[1].",
+      "Die Rechtsabteilung bereitet Änderungen vor und stimmt sie mit Anlegerinformationen ab[1].",
+      "Das Institut plant die Kommunikation an Vertriebspartner rechtzeitig vor dem Stichtag[1]."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Prüft Richtlinien auf T+1-Fristen, überwacht Fondslimits und Onboarding unter Geldwäschepflichten.",
+     "workload": "hoch"
+    },
+    {
+     "name": "IT",
+     "detail": "Setzt Automatisierung, Anweisungsfenster bis 05:59 Uhr und Tests bis Ende 2026 um.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Zahlungsverkehr / Marktservice",
+     "detail": "Verantwortet Bestätigung, Allokation, Anweisung, SSI und Claims im kürzeren Zyklus.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Produktmanagement / Fachbereiche",
+     "detail": "Plant die Umstellung der Fondsabwicklung auf T+2 und deren Abstimmung mit der Vertriebskette.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Zentrales Auslagerungsmanagement",
+     "detail": "Holt T+1-Bestätigungen von Dienstleistern ein und passt Service-Level an.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Vorstand / Aufsichtsrat",
+     "detail": "Gibt Budget frei und überwacht Projektstand und Testbereitschaft angesichts möglicher FCA-Maßnahmen.",
+     "workload": "mittel"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, fca.org.uk",
+    "url": "https://www.fca.org.uk/markets/about-t1-settlement"
+   },
+   {
+    "label": "AST-Final-Final-Report",
+    "url": "https://acceleratedsettlement.co.uk/wp-content/uploads/2025/09/AST-Final-Final-Report.pdf"
+   },
+   {
+    "label": "T+1 draft SI",
+    "url": "https://assets.publishing.service.gov.uk/media/691c8fab5a253e2c40d706f6/T+1_draft_SI.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-02",
+   "model": "sonnet",
+   "source": "HTML, 3 Quelle(n), 124600 Zeichen, gekürzt auf 80300",
+   "dropped": 3,
+   "tokens": 54525
+  }
+ },
+ "ukt1-2025-11-20-treasury-verordnungsentwurf-t-1-ab-11-10-2027": {
+  "h1": "T+1 in UK: Draft SI zu Art. 5 UK CSDR (Intended Settlement Date Regulations 2026)",
+  "seo_title": "T+1 UK: Draft SI zur Abwicklung ab 11.10.2027",
+  "meta_description": "HM Treasury legt Entwurf für T+1 in UK vor: Art. 5 UK CSDR wird zum 11.10.2027 geändert. Ausnahmen für SFT und Privatgeschäfte bleiben.",
+  "lead": "HM Treasury hat am 20.11.2025 den Entwurf einer Verordnung veröffentlicht, die den Abwicklungszyklus für Wertpapiergeschäfte an britischen Handelsplätzen von T+2 auf T+1 verkürzt. Sie soll am 11.10.2027 in Kraft treten.",
+  "aka": [
+   "T+1 UK",
+   "Accelerated Settlement T+1",
+   "UK CSDR Art. 5 Änderung",
+   "Intended Settlement Date Regulations 2026",
+   "UK-TCC"
+  ],
+  "summary": "Der Entwurf ändert Art. 5 Abs. 2 der UK CSDR: Der vorgesehene Abwicklungstag für übertragbare Wertpapiere, die an einem UK trading venue ausgeführt werden, liegt künftig spätestens am ersten Geschäftstag nach dem Handelstag, bisher war es der zweite[1, 2].\n\nDie Verordnung soll am 11.10.2027 in Kraft treten und für England, Wales, Schottland und Nordirland gelten[2].\n\nVon der T+1-Pflicht ausgenommen bleiben privat verhandelte Geschäfte, bilateral ausgeführte und an den Handelsplatz gemeldete Geschäfte sowie die erste Transaktion bei der Erstverbuchung nach Art. 3 Abs. 2. Neu ist eine Ausnahme für Wertpapierfinanzierungsgeschäfte wie Wertpapierleihe, Buy-sell-back und Repo, soweit sie übertragbare Wertpapiere betreffen[2].\n\nDie Regierung veröffentlicht den Entwurf vor der Einbringung ins Parlament, um die Vorbereitung der Marktteilnehmer zu erleichtern, und erbat technische Kommentare bis 27.02.2026. Die endgültige Verordnung will sie vor dem 11.10.2027 einbringen[1].\n\nDie operative Umsetzung steuert der Technical Group Report vom 06.02.2025 mit 12 kritischen und 26 dringend empfohlenen Maßnahmen (UK-TCC). Wichtige Fristen sind 23:59 Uhr UK-Zeit am Handelstag für Allokation und Bestätigung sowie 05:59 Uhr UK-Zeit am Folgetag für Abwicklungsanweisungen an den Zentralverwahrer[1, 3].",
+  "overview": [
+   "Die britische Regierung hat im Februar 2025 zugesagt, T+1 ab dem 11.10.2027 als Standard-Abwicklungszyklus gesetzlich vorzuschreiben. Grundlage ist der Bericht der Technical Group unter Vorsitz von Andrew Douglas, den die Regierung am 19.02.2025 vollständig angenommen hat[1]. Mit dem Entwurf der Central Securities Depositories (Amendment) (Intended Settlement Date) Regulations 2026 zeigt HM Treasury nun, wie die Pflicht rechtlich umgesetzt werden soll. Der Entwurf ist kurz: Er ersetzt Art. 5 Abs. 2 der Verordnung (EU) Nr. 909/2014 in der britischen Fassung (UK CSDR) und führt eine neue Definition in Abs. 2A ein[2].",
+   "Die praktischen Anforderungen stehen im Technical Group Report, dem UK T+1 Code of Conduct (UK-TCC). Er beschreibt Umfang, Maßnahmen mit Fristen und erwartete Verhaltensweisen für alle Marktteilnehmer, die im britischen Wholesale-Kassamarkt aktiv sind, unabhängig von Rechtsform und Sitz[3]. Der Bericht ist eine Branchenempfehlung und kein Gesetz. Rechtlich bindend wird nur die geänderte UK CSDR. Der Bericht unterstellt als Grundannahme, dass UK und EU zeitgleich auf T+1 umstellen[3]."
+  ],
+  "facts": [
+   {
+    "label": "Rechtsakt",
+    "value": "Central Securities Depositories (Amendment) (Intended Settlement Date) Regulations 2026 (Entwurf)"
+   },
+   {
+    "label": "Geänderte Norm",
+    "value": "Art. 5 Abs. 2 der Verordnung (EU) Nr. 909/2014 in britischer Fassung (UK CSDR)"
+   },
+   {
+    "label": "Inkrafttreten",
+    "value": "11.10.2027"
+   },
+   {
+    "label": "Kommentarfrist",
+    "value": "27.02.2026 (technische Kommentare zum Entwurf)"
+   },
+   {
+    "label": "Geltungsbereich",
+    "value": "England, Wales, Schottland und Nordirland"
+   },
+   {
+    "label": "Umsetzungsplan",
+    "value": "Technical Group Report vom 06.02.2025: 12 kritische und 26 dringend empfohlene Maßnahmen"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Banken",
+    "note": "Sell-side, Handel und Abwicklung in UK",
+    "detail": "Betroffen sind Banken, die Wertpapiere an UK trading venues handeln oder in UK-Zentralverwahrern abwickeln, auch bei Sitz außerhalb UK[3].",
+    "status": "betroffen"
+   },
+   {
+    "name": "KVGs",
+    "note": "Buy-side, Fonds mit UK-Wertpapieren",
+    "detail": "Asset Manager sind Marktteilnehmer im Sinne des UK-TCC. Offene Fonds sollen laut Bericht Zeichnung und Rücknahme auf T+2 umstellen[3].",
+    "status": "betroffen"
+   },
+   {
+    "name": "Wertpapierinstitute",
+    "note": "Broker, Market-Maker, Handelshäuser",
+    "detail": "Broker und Handelshäuser fallen unter den UK-TCC. Sie müssen die Fristen für Allokation, Bestätigung und Anweisung einhalten[3].",
+    "status": "betroffen"
+   },
+   {
+    "name": "Verwahrer",
+    "note": "Custodians und Zentralverwahrer",
+    "detail": "Custodians und Handels-, Clearing- und Abwicklungsstellen (Handelsplätze, CCPs, CSDs) nennt der Bericht ausdrücklich als Adressaten[3].",
+    "status": "betroffen"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Art. 2 Entwurf-SI, Art. 5 Abs. 2 UK CSDR",
+    "title": "Abwicklungsfrist von T+2 auf T+1",
+    "text": "Vorher galt als spätester vorgesehener Abwicklungstag der zweite Geschäftstag nach dem Handelstag. Nachher gilt der erste Geschäftstag nach dem Handelstag, und zwar für Geschäfte in übertragbaren Wertpapieren, die an einem UK trading venue ausgeführt werden[2]. Die Erläuterung nennt es eine Verkürzung der Höchstfrist vom zweiten auf den ersten Geschäftstag[2]. Institute müssen ihre Handels-, Matching- und Abwicklungsprozesse für diese Geschäfte auf den verkürzten Zyklus auslegen.",
+    "ref_note": ""
+   },
+   {
+    "ref": "Art. 5 Abs. 2 Buchst. a bis c UK CSDR",
+    "title": "Bestehende Ausnahmen bleiben erhalten",
+    "text": "Die T+1-Pflicht gilt nicht für privat verhandelte und am UK trading venue ausgeführte Geschäfte, für bilateral ausgeführte und an einen UK trading venue gemeldete Geschäfte sowie für die erste Transaktion, bei der die Wertpapiere nach Art. 3 Abs. 2 erstmals in Buchform erfasst werden[2]. Der Technical Group Report empfiehlt, diese Ausnahmen beizubehalten. So bleibt Market-Makern die Abwicklungsflexibilität, mit der sie Abwicklungsstörungen auffangen und die Liquidität kleinerer Werte stützen[3]. Institute müssen je Transaktion klären, ob die Pflicht greift[3].",
+    "ref_note": ""
+   },
+   {
+    "ref": "Art. 5 Abs. 2 Buchst. d, Abs. 2A UK CSDR",
+    "title": "Neue Ausnahme für Wertpapierfinanzierungsgeschäfte",
+    "text": "Neu ist Buchst. d: Von der T+1-Pflicht ausgenommen sind relevante Transaktionen, soweit sie Geschäfte in übertragbaren Wertpapieren sind. Abs. 2A definiert sie als Wertpapier- oder Warenleihe, Wertpapier- oder Warenborging, Buy-sell-back, Sell-buy-back und Repo, jeweils im Sinne von Art. 3 Nr. 7 bis 9 der Verordnung (EU) 2015/2365[2]. Der Bericht begründet das mit dem fehlenden Standardzyklus und mit Termingeschäften. Er nennt den bisherigen Anwendungsbereich der UK CSDR für SFTs unklar[3].",
+    "ref_note": ""
+   },
+   {
+    "ref": "Art. 1 Entwurf-SI",
+    "title": "Inkrafttreten und räumlicher Geltungsbereich",
+    "text": "Die Verordnung tritt am 11.10.2027 in Kraft und gilt für England, Wales, Schottland und Nordirland[2]. Der Entwurf wurde nach Section 3(10) und 84(3) des Financial Services and Markets Act 2023 zur Billigung durch Beschluss beider Parlamentskammern vorgelegt. Das Treasury hat laut Text FCA, PRA und Bank of England konsultiert[2]. Die Regierung will die endgültige Verordnung vor dem 11.10.2027 einbringen, vorbehaltlich der technischen Kommentare[1].",
+    "ref_note": ""
+   },
+   {
+    "ref": "Bericht Ziff. 1.1",
+    "title": "Wahl des Starttermins 11.10.2027",
+    "text": "Der Geffen-Bericht empfahl die Umstellung spätestens bis 31.12.2027. Die Technical Group wählte Montag, den 11.10.2027 und vermied dabei Jahresende, Index-Rebalancing, die Dividendensaison April bis Juni, Verfallstermine von Futures und Optionen sowie Feiertage. Auch das jährliche Swift-Standards-Release, Quartalsenden und Ferienzeiten wurden berücksichtigt[3]. Institute können ihre Projektplanung und Freeze-Zeiten auf dieses Datum ausrichten.",
+    "ref_note": ""
+   },
+   {
+    "ref": "Bericht Ziff. 1.3 und 1.4",
+    "title": "Umfang je Instrument und Transaktionsart",
+    "text": "Britische Aktien mit UK trading line gelten als T+1 ohne Ausnahme, Gilts sind bereits T+1. Corporate Bonds mit GB-ISIN sollen auf T+1 wechseln[3]. Für Eurobonds, Anleihen ohne GB-ISIN und ETPs empfiehlt der Bericht befristete Ausnahmen bis zur EU-Umstellung beziehungsweise Umstellung des Heimatmarktes, für SFTs eine dauerhafte Ausnahme. Für Derivate steht die Klärung 2025 aus[3]. Der Entwurf-SI enthält nur die Ausnahmen für Privatgeschäfte, bilaterale Geschäfte, Erstverbuchung und SFTs[2].",
+    "ref_note": ""
+   },
+   {
+    "ref": "Bericht Ziff. 1.4 Buchst. b und c",
+    "title": "Handelsplatz-Regelwerke und Marktkonvention",
+    "text": "Handelsplatz-Regelwerke schreiben laut Bericht keine Zyklen je Instrument vor, wenden aber teils einen Standardzyklus von T+2 an. Dieser und die Verweise sind auf T+1 zu ändern[3]. Marktkonventionen für OTC- und Systematic-Internaliser-Geschäfte sollen gleichzeitig auf T+1 angepasst werden, sofern keine Ausnahme greift[3]. Institute stellen so sicher, dass Geschäfte außerhalb von Art. 5 nicht auseinanderlaufen.",
+    "ref_note": ""
+   },
+   {
+    "ref": "UK-TCC SETT 01 bis 03",
+    "title": "Kritische Abwicklungsmaßnahmen und Fristen",
+    "text": "Allokation und Bestätigung müssen so früh wie vertretbar, vor Fristen von Intermediären und spätestens um 23:59 Uhr UK-Zeit am Handelstag erfolgen, elektronisch nach anerkanntem Branchenstandard (SETT 01, bis 31.12.2026). Abwicklungsanweisungen an den Zentralverwahrer sind spätestens um 05:59 Uhr UK-Zeit am T+1 einzureichen (SETT 02, bis 11.10.2027)[3]. Richtlinien und Verfahren zur Einhaltung beider Fristen sind bis 31.12.2026 einzurichten (SETT 03). CREST verlängert die Öffnungszeit am Handelstag bis 21:00 Uhr[3].",
+    "ref_note": ""
+   },
+   {
+    "ref": "UK-TCC STAT 01, SFT 01 und 02",
+    "title": "Static Data und Wertpapierleihe",
+    "text": "Alle Marktteilnehmer setzen bis 31.12.2026 die Grundsätze und Vorlagen des FMSB-Standards für Standard Settlement Instructions (SSI) um (STAT 01). Verleiher und Entleiher automatisieren Rückrufe mit standardisierten Daten bis 31.12.2026 (SFT 01). Ab 11.10.2027 gelten Branchenstandards für Cut-off-Zeiten und Rückgabefristen. Die Frist für Rückrufe zum Folgetag richtet sich nach dem Handelsschluss der London Stock Exchange (SFT 02)[3].",
+    "ref_note": ""
+   },
+   {
+    "ref": "UK-TCC, dringend empfohlene Maßnahmen",
+    "title": "26 dringend empfohlene Maßnahmen",
+    "text": "Sie umfassen elf Maßnahmen zur Abwicklung, drei zu FMI, drei zu Static Data, vier zu Corporate Actions, zwei zu SFT und drei zu FX[3]. Beispiele: Prüfung bilateraler Verträge auf Service-Level-Zeiten bis 31.12.2026 (SETT 06), Überprüfung der Impact Tolerances unter T+1 (FMI 04), Prüfung des Stamp-Duty-Status der Gegenparteien (STAT 04), Anpassung der Claims-Prozesse für Corporate Actions bis 31.12.2026 (COAC 02b)[3].",
+    "ref_note": ""
+   },
+   {
+    "ref": "Bericht Ziff. 1.3 Nr. 6, ENV 10 und 11",
+    "title": "Fonds: Zeichnung und Rücknahme auf T+2",
+    "text": "Investmentfonds liegen außerhalb des T+1-Umfangs, sind aber betroffen, weil ihre Wertpapiere schneller abwickeln als die meist T+3 oder T+4 laufenden Zeichnungen und Rücknahmen[3]. Der Bericht empfiehlt T+2 für Zeichnung und Rücknahme, als Empfehlung statt Pflicht. Er regt an, Verstöße gegen Kredit- und Barmittelgrenzen nach COLL als passiv zu behandeln[3].",
+    "ref_note": ""
+   }
+  ],
+  "todos": [
+   "Betroffene Geschäfte nach Handelsplatz, Abwicklungsort und Transaktionsart klassifizieren und mit den Ausnahmen in Art. 5 Abs. 2 und 2A abgleichen.",
+   "Eigene Prozesse gegen die UK-TCC-Maßnahmen mit Zwischenfristen 31.12.2025, 31.12.2026 und 11.10.2027 abgleichen und einen Projektplan mit Budget aufsetzen.",
+   "Interne Zeitfenster für Allokation und Bestätigung bis 23:59 Uhr am Handelstag und für Anweisungen bis 05:59 Uhr am T+1 einrichten und testen.",
+   "Verträge mit Brokern, Custodians und Dienstleistern auf Service-Level-Zeiten prüfen und das Gesetzgebungsverfahren zur endgültigen SI beobachten."
+  ],
+  "timeline": [
+   {
+    "date": "28.03.2024",
+    "label": "Taskforce-Bericht (Geffen)",
+    "kind": "schritt"
+   },
+   {
+    "date": "06.02.2025",
+    "label": "Technical Group Report",
+    "kind": "schritt"
+   },
+   {
+    "date": "19.02.2025",
+    "label": "Antwort der Regierung",
+    "kind": "schritt"
+   },
+   {
+    "date": "20.11.2025",
+    "label": "Draft SI veröffentlicht",
+    "kind": "kern"
+   },
+   {
+    "date": "27.02.2026",
+    "label": "Frist technische Kommentare",
+    "kind": "frist"
+   },
+   {
+    "date": "11.10.2027",
+    "label": "T+1 und Inkrafttreten",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Draft SI: Zitierung, Inkrafttreten, Geltung (Art. 1)",
+    "items": [
+     "Die Regelung heißt Central Securities Depositories (Amendment) (Intended Settlement Date) Regulations 2026[2].",
+     "Sie tritt am 11.10.2027 in Kraft und gilt in England, Wales, Schottland und Nordirland[2].",
+     "Der Entwurf wurde nach Section 3(10) und 84(3) des Financial Services and Markets Act 2023 zur Billigung durch Beschluss beider Kammern vorgelegt, nach Konsultation von FCA, PRA und Bank of England[2]."
+    ]
+   },
+   {
+    "heading": "Draft SI: Änderung von Art. 5 der UK CSDR (Art. 2)",
+    "items": [
+     "Art. 5 Abs. 2 wird ersetzt: Für Geschäfte in übertragbaren Wertpapieren, die an einem UK trading venue ausgeführt werden, liegt der vorgesehene Abwicklungstag spätestens am ersten Geschäftstag nach dem Handelstag[2].",
+     "Ausgenommen sind privat verhandelte Geschäfte, bilateral ausgeführte und an den Handelsplatz gemeldete Geschäfte sowie die erste Transaktion bei Erstverbuchung nach Art. 3 Abs. 2[2].",
+     "Zusätzlich ausgenommen sind relevante Transaktionen, soweit sie Geschäfte in übertragbaren Wertpapieren sind. Abs. 2A zählt Leihe, Borging, Buy-sell-back, Sell-buy-back und Repo nach der Verordnung (EU) 2015/2365 auf[2].",
+     "Die Erläuterung hält fest, dass die Höchstfrist vom zweiten auf den ersten Geschäftstag sinkt. Die Folgenabschätzung liegt bei HM Treasury und auf legislation.gov.uk[2]."
+    ]
+   },
+   {
+    "heading": "Aktualisierung der Seite von HM Treasury (November 2025)",
+    "items": [
+     "Die Regierung veröffentlicht den Entwurf vor der Einbringung ins Parlament, um Klarheit über die geplante Anwendung der T+1-Pflicht zu geben[1].",
+     "Technische Kommentare wurden bis 27.02.2026 erbeten[1].",
+     "Die endgültige SI soll vor dem 11.10.2027 eingebracht werden, damit Zeit für das Gesetzgebungsverfahren und die parlamentarische Prüfung bleibt[1]."
+    ]
+   },
+   {
+    "heading": "Hintergrund: Taskforce und Technical Group (Februar 2025)",
+    "items": [
+     "Charlie Geffen leitete ab Dezember 2022 die Accelerated Settlement Taskforce. Ihr Bericht vom 28.03.2024 empfahl T+1 spätestens bis Ende 2027[1, 3].",
+     "Die Technical Group unter Andrew Douglas veröffentlichte ihren Bericht am 06.02.2025 mit 12 kritischen und 26 dringend empfohlenen Maßnahmen und dem Starttermin 11.10.2027[1].",
+     "Die Regierung nahm alle Empfehlungen am 19.02.2025 an. Sie strebt eine europaweit abgestimmte Umstellung an, weil sie die Kosten senkt[1].",
+     "An dem Plan arbeiteten über 450 Freiwillige aus 116 Firmen in fünf Workstreams[3]."
+    ]
+   },
+   {
+    "heading": "Ziff. 1.2 und 1.3 UK-TCC: Umfang (Empfehlung Zero)",
+    "items": [
+     "Britische Aktien mit UK trading line sind ohne Ausnahme T+1, Aktien mit Handels- und Abwicklung außerhalb UK folgen ihrem lokalen Zyklus. Gilts sind bereits T+1[3].",
+     "Corporate Bonds mit GB-ISIN sollen T+1 werden. Das Volumen liegt unter 2.000 Abwicklungen pro Tag[3].",
+     "Eurobonds, Anleihen ohne GB-ISIN und ETPs sollen befristet ausgenommen werden. Für SFTs wird eine ausdrückliche Ausnahme empfohlen, für Derivate bleibt die Klärung offen[3].",
+     "Fonds liegen außerhalb des Umfangs. Zeichnungen und Rücknahmen sollen auf T+2 umgestellt werden[3]."
+    ]
+   },
+   {
+    "heading": "Ziff. 1.4 UK-TCC: Umsetzung des Umfangs",
+    "items": [
+     "Der Umfang wird über Gesetz, Handelsplatz-Regelwerke und Marktkonvention umgesetzt[3].",
+     "Im Gesetz bleibt der Anwendungsbereich von Art. 5 Abs. 2 wie bisher, die allgemeinen Ausnahmen bestehen fort, dazu kommen befristete Ausnahmen für Eurobonds, Anleihen ohne GB-ISIN, ETPs und alle SFTs[3].",
+     "Standardzyklen in Handelsplatz-Regelwerken sind auf T+1 zu aktualisieren, Marktkonventionen für OTC- und SI-Geschäfte folgen gleichzeitig[3]."
+    ]
+   },
+   {
+    "heading": "Ziff. 1.5 UK-TCC: Kritische Maßnahmen",
+    "items": [
+     "Zero A bis C: HMT ändert die UK CSDR, Handelsplätze passen ihre Regelwerke an, alle Handelsparteien halten ab 11.10.2027 die T+1-Pflicht ein[3].",
+     "SETT 01 bis 03: Frist 23:59 Uhr am T+0 für Allokation und Bestätigung, 05:59 Uhr am T+1 für Anweisungen, passende Richtlinien bis 31.12.2026[3].",
+     "FMI 01a, 01b und 02: FMIs prüfen bis 31.12.2025 ihre Systeme und setzen bis 31.12.2026 Anpassungen um. EUI veröffentlicht den CREST-Modernisierungsplan bis 30.06.2025[3].",
+     "STAT 01, SFT 01 und 02: SSI-Standard, automatisierte Rückrufe und Cut-off-Zeiten für Wertpapierleihe[3]."
+    ]
+   },
+   {
+    "heading": "Dringend empfohlene Maßnahmen und Post-trade-Maßnahmen",
+    "items": [
+     "Dringend empfohlen sind unter anderem Settlement-Monitoring, Vertragsprüfung, Auto-Partial, Auto-Shaping, PSET/PSAF, Hold & Release und der Prozess für Neuemissionen von Schuldtiteln[3].",
+     "Weitere Maßnahmen betreffen Impact Tolerances (FMI 04), SSI und KYC der Handelsplätze (STAT 02), Stamp Duty (STAT 04), Dividendenprozess (COAC 01), Claims (COAC 02), Rückrufe bei SFT (SFT 03, 04) und FX (FX 01 bis 03)[3].",
+     "Die Post-trade-Maßnahmen ENV 01 bis 14 sind Aufforderungen an Regierung und Aufsicht, etwa zu LEI-Pflicht und -Vergabe, Digital KYC, Fondsverstößen, Mutual-Fund-Zyklus und BACS. Sie sind für T+1 nicht wesentlich[3]."
+    ]
+   },
+   {
+    "heading": "Empfohlene nächste Schritte 2025 bis 2027",
+    "items": [
+     "2025 prüfen Marktteilnehmer ihre Prozesse gegen den UK-TCC, erstellen einen Projektplan, sichern das Budget und starten Automatisierungsprojekte[3].",
+     "2026 setzen sie Prozessänderungen um und prüfen das von der AST zu veröffentlichende Playbook[3].",
+     "2027 setzen sie das Playbook um und testen die volle T+1-Fähigkeit. Die AST richtet ein Implementation Command Centre ein[3].",
+     "Frühere Einhaltung ist möglich: Eine Firma kann intern T+1 betreiben, während der Markt noch T+2 abwickelt[3]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Was ändert sich für Geschäfte an britischen Handelsplätzen?",
+    "a": "Der vorgesehene Abwicklungstag liegt spätestens am ersten Geschäftstag nach dem Handelstag statt am zweiten. Das gilt ab 11.10.2027 für übertragbare Wertpapiere, die an einem UK trading venue ausgeführt werden[2]."
+   },
+   {
+    "q": "Welche Geschäfte sind von der T+1-Pflicht ausgenommen?",
+    "a": "Privat verhandelte Geschäfte, bilateral ausgeführte und gemeldete Geschäfte, die erste Transaktion bei Erstverbuchung nach Art. 3 Abs. 2 sowie Leihe, Borging, Buy-sell-back, Sell-buy-back und Repo mit übertragbaren Wertpapieren[2]."
+   },
+   {
+    "q": "Ist der UK-TCC verbindlich?",
+    "a": "Der Technical Group Report ist eine Branchenempfehlung. Verbindlich wird nur die geänderte UK CSDR. Der Bericht erwartet aber, dass alle Marktteilnehmer die Maßnahmen umsetzen[3]."
+   }
+  ],
+  "impact": "hoch",
+  "open_points": [
+   "Der Stand nach Ablauf der Kommentarfrist am 27.02.2026 ist in der Quelle nicht belegt. Ob und wann die endgültige SI eingebracht oder beschlossen wurde, bleibt offen.",
+   "Der Entwurf-SI enthält keine befristeten Ausnahmen für Eurobonds, Anleihen ohne GB-ISIN und ETPs, die der Bericht empfiehlt, und keine Regelung zu Derivaten. Ob die Endfassung davon abweicht, ist nicht belegt.",
+   "Der Bericht liegt in der Quelle nur gekürzt vor und bricht bei den erwarteten Verhaltensweisen (Ziff. 1.6.1) ab. Ein abgestimmter EU-Starttermin ist nur als Erwartung belegt."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Klassifizierung der Geschäfte nach Art. 5 Abs. 2 und 2A UK CSDR",
+     "change": "Ab 11.10.2027 gilt T+1 für Geschäfte an UK trading venues, mit Ausnahmen für Privatgeschäfte, bilaterale Geschäfte, Erstverbuchung und SFTs. Institute müssen je Transaktion entscheiden, ob die Pflicht greift[2, 3].",
+     "steps": [
+      "Die Compliance erstellt eine Entscheidungsmatrix nach Handelsplatz, Ausführungsart, Abwicklungsort und Instrumentenart, die jede Handelsart einer der vier Ausnahmen oder der T+1-Pflicht zuordnet.",
+      "Der Handelsbereich hinterlegt im Orderflow Kennzeichen für privat verhandelte und bilateral gemeldete Geschäfte, damit die Abwicklung den richtigen Zyklus erhält.",
+      "Die Operations prüft SFT-Geschäfte gegen die Definition in Abs. 2A und dokumentiert, welche Produkte als relevante Transaktionen gelten.",
+      "Die Interne Revision prüft die Matrix an Stichproben auf korrekte Zuordnung und hält Abweichungen fest."
+     ]
+    },
+    {
+     "name": "Fristenkontrolle für Allokation, Bestätigung und Anweisung",
+     "change": "Allokation und Bestätigung müssen spätestens um 23:59 Uhr UK-Zeit am Handelstag erfolgen, Abwicklungsanweisungen spätestens um 05:59 Uhr UK-Zeit am T+1[3].",
+     "steps": [
+      "Das Institut richtet ein Monitoring ein, das nicht allozierte oder unbestätigte Geschäfte vor 23:59 Uhr am Handelstag meldet.",
+      "Die Operations legt interne Cut-offs vor den Fristen von Intermediären fest, mit Eskalation an den Teamleiter.",
+      "Die IT stellt sicher, dass die Systeme die Zeiten in GMT und BST korrekt behandeln.",
+      "Das Ergebnis ist ein Tagesbericht über verpasste Fristen mit Ursache."
+     ]
+    },
+    {
+     "name": "Überprüfung bilateraler Verträge und Service-Level-Zeiten",
+     "change": "Der Bericht empfiehlt, bilaterale Vereinbarungen mit Gegenparteien und Dritten bis 31.12.2026 auf Zeiten und Fristen für T+1-Geschäfte zu prüfen (SETT 06)[3].",
+     "steps": [
+      "Die Rechtsabteilung inventarisiert Verträge mit Brokern, Custodians und Dienstleistern, die in-scope-Geschäfte stützen.",
+      "Sie vergleicht vertragliche Fristen mit den Fristen 23:59 Uhr am T+0 und 05:59 Uhr am T+1 und markiert Konflikte.",
+      "Sie verhandelt Anpassungen und dokumentiert den Stand je Vertrag bis 31.12.2026."
+     ]
+    },
+    {
+     "name": "Stammdatenkontrolle für SSI und Stamp-Duty-Status",
+     "change": "Alle Marktteilnehmer sollen bis 31.12.2026 den FMSB-Standard für Standard Settlement Instructions umsetzen (STAT 01) und den Stamp-Duty-Status der Gegenparteien erfassen (STAT 04)[3].",
+     "steps": [
+      "Das Institut gleicht SSI-Bestände mit den Vorlagen des FMSB-Standards ab und korrigiert fehlerhafte Einträge.",
+      "Es erhebt den Stamp-Duty- oder SDRT-Status bestehender Gegenparteien und speichert ihn im Stammdatensystem.",
+      "Im Onboarding wird der Status verpflichtend erfasst, die Revision prüft Stichproben."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Trade-Allokation und Bestätigung",
+     "change": "Allokation und Bestätigung müssen elektronisch nach anerkanntem Branchenstandard erfolgen, einschließlich ETC-Plattformen, bis 31.12.2026[3].",
+     "steps": [
+      "Das Institut identifiziert manuelle Allokations- und Bestätigungsschritte und plant ihre Automatisierung.",
+      "Es bindet eine ETC-Plattform oder einen automatisierten Dienst an.",
+      "Es testet den Ablauf mit Gegenparteien und misst den Anteil der Geschäfte, die bis 23:59 Uhr bestätigt sind."
+     ]
+    },
+    {
+     "name": "Wertpapierleihe und Rückrufe",
+     "change": "Rückrufe sind zu automatisieren (SFT 01, bis 31.12.2026), und ab 11.10.2027 richtet sich die Frist für Rückrufe zum Folgetag nach dem Handelsschluss der London Stock Exchange (SFT 02)[3].",
+     "steps": [
+      "Verleiher und Entleiher richten elektronische Rückrufnachrichten mit standardisierten Daten ein.",
+      "Die Buy-side meldet Verkäufe zeitnah nach Ausführung an Leih-Intermediäre (SFT 04).",
+      "Interne Cut-off-Zeiten werden an die Branchenpraxis und den LSE-Handelsschluss angepasst."
+     ]
+    },
+    {
+     "name": "Fondsabwicklung und Liquiditätssteuerung",
+     "change": "Die Wertpapiere eines Fonds wickeln schneller ab als Zeichnung und Rücknahme (häufig T+3 oder T+4). Der Bericht empfiehlt T+2 und erwartet Verstöße gegen Barmittel- und Kreditgrenzen[3].",
+     "steps": [
+      "Die Fondsadministration analysiert die Finanzierungslücke je Fonds mit dem neuen Zyklus.",
+      "Sie prüft die Umstellung des Zeichnungs- und Rücknahmezyklus auf T+2.",
+      "Sie bewertet Grenzverletzungen und stimmt die Behandlung als passiv mit der Aufsicht ab."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Richtlinien zu Allokation, Bestätigung und Abwicklung",
+     "change": "Das Institut muss Richtlinien und Verfahren einführen, die die Fristen aus SETT 01 und SETT 02 sicherstellen (SETT 03, bis 31.12.2026)[3].",
+     "steps": [
+      "Die Compliance schreibt die Abwicklungsrichtlinie um und nimmt die Fristen und Verantwortlichkeiten auf.",
+      "Der Vorstand genehmigt die Richtlinie und das Budget bis 31.12.2026.",
+      "Die Revision prüft nach Einführung die Einhaltung."
+     ]
+    },
+    {
+     "name": "Auslagerungs- und Dienstleisterregelwerk",
+     "change": "FMIs prüfen auch Drittanbieter (FMI 01a, bis 31.12.2025). Institute sollen Verträge mit Dritten auf Fristen prüfen (SETT 06)[3].",
+     "steps": [
+      "Das Auslagerungsmanagement fragt die Dienstleister nach dem T+1-Bereitschaftsstand und Änderungsplänen.",
+      "Es nimmt Zeitvorgaben und Testpflichten für T+1 in die Service-Level-Vereinbarungen auf.",
+      "Es meldet Lücken an den Vorstand."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Klassifiziert Geschäfte nach Ausnahmen, verfolgt das Verfahren zur endgültigen SI und aktualisiert Richtlinien.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Zahlungsverkehr / Marktservice",
+     "detail": "Setzt Allokation, Bestätigung, Anweisung bis 05:59 Uhr, SSI und Leihe-Rückrufe operativ um.",
+     "workload": "hoch"
+    },
+    {
+     "name": "IT",
+     "detail": "Automatisiert Matching, ETC-Anbindung, Zeitfenster und Stammdaten, führt Tests bis 2027.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Rechtsabteilung",
+     "detail": "Prüft bilaterale Verträge auf Fristen und begleitet den Wortlaut der SI.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Vorstand / Aufsichtsrat",
+     "detail": "Gibt Budget und Projektplan frei und setzt den Ton der Geschäftsleitung.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Interne Revision",
+     "detail": "Prüft Klassifizierung, Fristenkontrollen und Umsetzungsstand der UK-TCC-Maßnahmen.",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, gov.uk",
+    "url": "https://www.gov.uk/government/publications/accelerated-settlement-t1"
+   },
+   {
+    "label": "T+1 draft SI",
+    "url": "https://assets.publishing.service.gov.uk/media/691c8fab5a253e2c40d706f6/T+1_draft_SI.pdf"
+   },
+   {
+    "label": "Accelerated Settlement Technical Group report - Feb 2025",
+    "url": "https://assets.publishing.service.gov.uk/media/67a4974aa9f973ede06b3c1c/Accelerated_Settlement_Technical_Group_report_-_Feb_2025.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-02",
+   "model": "sonnet",
+   "source": "HTML, 3 Quelle(n), 120062 Zeichen, gekürzt auf 80221",
+   "dropped": 1,
+   "tokens": 49398
   }
  },
  "ukwhistle-2026-10-12-konsultation-zur-reform-des-hinweisgeberschutzes-und-zu-sfo-praemien": {
