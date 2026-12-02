@@ -73998,6 +73998,357 @@
    "tokens": 28454
   }
  },
+ "ukcci-2025-12-08-ps25-20-endgueltige-regeln-fuer-consumer-composite-investments": {
+  "h1": "Consumer Composite Investments: endgültige FCA-Regeln (PS25/20)",
+  "seo_title": "CCI-Regime FCA: PS25/20 Endregeln und Fristen",
+  "meta_description": "FCA PS25/20: Endgültige Regeln für Consumer Composite Investments. Optionale Übergangsphase ab 06.04.2026, verbindlich ab 08.06.2027.",
+  "lead": "Die FCA hat am 08.12.2025 mit PS25/20 die endgültigen Regeln für Produktinformationen zu Consumer Composite Investments (CCI) veröffentlicht. Sie ersetzen PRIIPs KID und UCITS KIID. Hersteller dürfen ab 06.04.2026 wählen, ab 08.06.2027 gilt das neue Regime verbindlich.",
+  "aka": [
+   "CCI-Regime",
+   "PS25/20",
+   "UK PRIIPs-Nachfolger",
+   "UK Produktzusammenfassung statt KID",
+   "Consumer Composite Investments"
+  ],
+  "summary": "Die FCA ersetzt die starren Dokumente PRIIPs KID und UCITS KIID durch eine Produktzusammenfassung, deren Gestaltung Hersteller weitgehend frei wählen[1]. Vorgeschrieben bleiben nur Inhalte, die nach gemeinsamen Standards berechnet werden: Kosten, Risiko und Rendite sowie Wertentwicklung in der Vergangenheit[1].\n\nDas Regime gilt für jede Firma, die ein CCI herstellt oder an Privatanleger vertreibt. Hersteller sind Personen, die ein CCI schaffen, entwickeln, gestalten, ausgeben, verwalten oder betreiben. Vertriebe bieten ein CCI an, beraten dazu oder verkaufen es[1].\n\nDie Übergangsphase beginnt mit Inkrafttreten der Rechtsvorschrift am 06.04.2026. Ab dann können Hersteller wählen, ob sie eine Produktzusammenfassung erstellen oder die bisherigen Offenlegungspflichten weiter erfüllen. Die Wahl steht auch Herstellern von Overseas Funds Regime (OFR) Schemes offen[1].\n\nDie Regeln gelten verbindlich ab 08.06.2027, nach einer Umsetzungsfrist von 18 Monaten für Systeme und Verfahren[1].\n\nVertriebe erhalten Spielraum, die Schlüsselinformationen in eigene Kundenstrecken einzubetten[1]. Der Konsultationsentwurf CP24/30 sah dafür eine maschinenlesbare Datei mit Kerninformationen, ein Risikoband von 1 bis 10 und eine Schwelle von 50.000 GBP für Nicht-Privatprodukte vor. Der Wortlaut von PS25/20 liegt hier nicht vor[2].",
+  "overview": [
+   "Hintergrund ist die Entscheidung von Government und FCA, die aus assimiliertem EU-Recht stammenden PRIIPs-Regeln und UCITS-Offenlegungspflichten durch einen britischen Rahmen zu ersetzen[2]. Die FCA will Anlegern knappe, klare Informationen zum richtigen Zeitpunkt geben und Firmen Raum für aktivere, verbraucherorientierte Kommunikation lassen. Leitmaßstab ist, was für Verbraucher am besten funktioniert[1]. Die Regeln setzen Mindestanforderungen, die Firmen freiwillig um zusätzliche Informationen ergänzen dürfen[1].",
+   "Die Übergangsphase beginnt am 06.04.2026 und endet mit der verbindlichen Geltung am 08.06.2027[1]. Dieser Text stützt sich auf die Landingpage zu PS25/20 und auf den Konsultationsentwurf CP24/30 vom Dezember 2024. Aussagen aus CP24/30 sind Vorschläge und können in den endgültigen Regeln anders ausfallen. Sie sind deshalb als Vorschlag gekennzeichnet[2]."
+  ],
+  "facts": [
+   {
+    "label": "Kennung",
+    "value": "PS25/20, Policy Statement der FCA [1]"
+   },
+   {
+    "label": "Veröffentlicht",
+    "value": "08.12.2025 [1]"
+   },
+   {
+    "label": "Beginn der Übergangsphase",
+    "value": "06.04.2026, Hersteller können wählen [1]"
+   },
+   {
+    "label": "Verbindliche Geltung",
+    "value": "08.06.2027 nach 18 Monaten Umsetzungsfrist [1]"
+   },
+   {
+    "label": "Ersetzt",
+    "value": "PRIIPs KID und UCITS KIID (NURS-KII) [2]"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Fondsmanager",
+    "note": "Hersteller von Fonds, auch OFR-Fonds",
+    "detail": "Hersteller erstellen die Produktzusammenfassung und die Kerninformationen. Die Wahlmöglichkeit ab 06.04.2026 gilt auch für OFR-Schemes[1].",
+    "status": "betroffen"
+   },
+   {
+    "name": "Emittenten",
+    "note": "Strukturierte Produkte, Derivate, CFDs",
+    "detail": "Strukturierte Einlagen, Wertpapiere mit eingebetteten Derivaten, CoCos und CFDs sind im Entwurf ausdrücklich als CCI genannt[2].",
+    "status": "betroffen"
+   },
+   {
+    "name": "Vertriebe",
+    "note": "Berater, Vermögensverwalter, Plattformen",
+    "detail": "Vertriebe gestalten die Kundenstrecke und stellen Schlüsselinformationen früh bereit[1]. Entwurf: Sie prüfen, ob eine aktuelle Zusammenfassung vorliegt[2].",
+    "status": "betroffen"
+   },
+   {
+    "name": "Versicherer",
+    "note": "Anbieter von Versicherungsanlageprodukten",
+    "detail": "Versicherungsanlageprodukte (IBIPs) sind im Entwurf als CCI aufgeführt. Für Multi-Option-Produkte sah der Entwurf Optionen für die Darstellung vor[2].",
+    "status": "betroffen"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "PS25/20, Was sich ändert",
+    "title": "Flexible Produktzusammenfassung statt starrem KID",
+    "text": "Hersteller erhalten erhebliche Freiheit bei der Gestaltung der Produktzusammenfassung. Vertriebe können eigene, aktivere Kundenstrecken gestalten, die die Schlüsselinformationen hervorheben[1]. Nach CP24/30 entfallen Format- und Vorlagenvorgaben. Das PRIIPs KID ist heute ein eigenständiges Dokument mit festem Muster und höchstens 3 Seiten A4[2]. Institute sollten Vorlagen und Layoutvorgaben neu bewerten und gleichzeitig prüfen, welche Pflichtinhalte unverändert bleiben müssen.",
+    "severity": ""
+   },
+   {
+    "ref": "PS25/20, Standardisierung",
+    "title": "Standardisierung nur bei Kernthemen",
+    "text": "Standardisierte Anforderungen gelten nur für Inhalte, die zwingend enthalten sein müssen. Verbraucher sollen Kosten, Risiko und Rendite sowie Wertentwicklung vergleichen können, die nach gemeinsamen Standards berechnet sind[1]. Die Regeln sind Mindestanforderungen. Zusätzliche Informationen sind erlaubt, wenn sie das Verständnis fördern[1]. Berechnungen müssen daher einheitlich nach den FCA-Methoden erfolgen, die Darstellung bleibt Firmenentscheidung.",
+    "severity": ""
+   },
+   {
+    "ref": "CP24/30 Kap. 5",
+    "title": "Kosten: Zusammenfassung über 12 Monate (Vorschlag)",
+    "text": "Das PRIIPs KID zeigt Kosten über 3 Haltedauern als Einzelwert in Prozent und Geldbetrag als Reduction in Yield. Der Entwurf schlug vor, die Kosten über einen Zeitraum von 12 Monaten zusammenzufassen. Performancegebühren und Carried Interest sollen mit Erläuterung und Beispielen dargestellt werden. Firmen sollen frei beschreiben dürfen, was Kosten bedeuten und wie sie auf die Rendite wirken[2]. Ob diese Vorschläge unverändert gelten, ist anhand von PS25/20 zu prüfen.",
+    "severity": ""
+   },
+   {
+    "ref": "CP24/30 Kap. 6",
+    "title": "Risiko: Skala 1 bis 10 (Vorschlag)",
+    "text": "Statt der Skala 1 bis 7 aus Kredit- und Marktrisiko nach Cornish-Fisher-Entwicklung schlug der Entwurf eine Skala 1 bis 10 auf Basis der Produktvolatilität vor. Firmen sollen den Indikator bei wesentlichen Risiken oder Produktmerkmalen wie einer Kapitalgarantie anpassen können. Der Risikowert muss auf einer horizontalen linearen Skala von 1 bis 10 stehen. Risiko und Rendite sollen gemeinsam erläutert werden[2].",
+    "severity": ""
+   },
+   {
+    "ref": "CP24/30 Kap. 7",
+    "title": "Wertentwicklung: 10-Jahres-Grafik (Vorschlag)",
+    "text": "Der Entwurf sah eine Grafik zur früheren Wertentwicklung über 10 Jahre vor, soweit verfügbar. Sie soll an die Stelle der Szenariobeschreibungen im PRIIPs KID treten. Die Wertentwicklungsdaten müssen jährlich aktualisiert werden[2]. Hersteller prüfen, ob Datenhistorien über 10 Jahre vorhanden sind und wie fehlende Jahre auszuweisen sind.",
+    "severity": ""
+   },
+   {
+    "ref": "CP24/30 Kap. 4",
+    "title": "Pflichten von Hersteller und Vertrieb (Vorschlag)",
+    "text": "Hersteller erstellen eine eigenständige Produktzusammenfassung und die zugrunde liegenden Kerninformationen und stellen beides den Vertrieben rechtzeitig vor Vertriebsbeginn bereit. Prüfung und Aktualisierung müssen mindestens alle 12 Monate erfolgen, wesentliche Änderungen sind den Vertrieben zu melden. Vertriebe dürfen eine eigene Zusammenfassung erstellen, die den Kerninformationen nicht widersprechen darf. Substanzielle Änderungen brauchen die schriftliche Zustimmung des Herstellers[2].",
+    "severity": ""
+   },
+   {
+    "ref": "CP24/30 Kap. 4",
+    "title": "Maschinenlesbare Datei, Vorverkauf, Nachverkauf (Vorschlag)",
+    "text": "Hersteller sollen Kerninformationen in einer maschinenlesbaren Datei ohne Vorlage bereitstellen, die nicht für Anleger bestimmt ist. Vertriebe dürfen ohne verfügbare Zusammenfassung nicht beraten oder verkaufen. Nach einem Verkauf ist eine Kopie auf einem dauerhaften Datenträger zu liefern. Die FCA fragte, ob die Definition des Datenträgers einem digitalen Ansatz im Weg steht[2].",
+    "severity": ""
+   },
+   {
+    "ref": "CP24/30 Kap. 3",
+    "title": "Anwendungsbereich und Schwelle 50.000 GBP (Vorschlag)",
+    "text": "Ein CCI ist eine Anlage, deren Rendite von der Wertentwicklung indirekter Anlagen abhängt. Ausdrücklich eingeschlossen sind unter anderem strukturierte Einlagen, Fonds, Closed-ended Funds, CoCos, CFDs und IBIPs. Ausgeschlossen sind unter anderem Pensionsprodukte und reine Schutzverträge. Für Nicht-Privatprodukte schlug der Entwurf eine Mindestanlage von 50.000 GBP statt 100.000 GBP unter PRIIPs vor. Typische Make-whole-Klauseln sollen Anleihen nicht in den Anwendungsbereich ziehen[2].",
+    "severity": ""
+   },
+   {
+    "ref": "PS25/20, Übergang",
+    "title": "Optionale Übergangsphase ab 06.04.2026",
+    "text": "Mit Inkrafttreten der Rechtsvorschrift am 06.04.2026 können Hersteller zwischen Produktzusammenfassung und den bisher geltenden Offenlegungspflichten wählen. Das gilt auch für OFR-Schemes. Die Regeln aus PS25/20 gelten verbindlich ab 08.06.2027[1]. Der Entwurf CP24/30 sah für UCITS eine Freistellung bis Ende 2026 und für Closed-ended Investment Companies 12 Monate vor. Prüfen Sie, ob PS25/20 davon abweicht[2].",
+    "severity": ""
+   }
+  ],
+  "todos": [
+   "Bestandsaufnahme: Welche Produkte sind CCI, welche Dokumente (KID, KIID, NURS-KII) werden heute erstellt, und für welche wählen wir ab 06.04.2026 den Wechsel?",
+   "Berechnungsmethoden für Kosten, Risiko und Wertentwicklung nach PS25/20 abgleichen und Datenflüsse zwischen Hersteller und Vertrieb festlegen.",
+   "Kundenstrecken so planen, dass Schlüsselinformationen früh erscheinen, und die Dokumentation für die Nachverkaufsübermittlung klären.",
+   "Projekt mit Meilenstein 08.06.2027 aufsetzen und den vollständigen PS25/20-Text gegen die Annahmen aus CP24/30 prüfen."
+  ],
+  "timeline": [
+   {
+    "date": "08.12.2025",
+    "label": "PS25/20 mit Endregeln",
+    "kind": "kern"
+   },
+   {
+    "date": "06.04.2026",
+    "label": "Rechtsvorschrift tritt in Kraft",
+    "kind": "schritt"
+   },
+   {
+    "date": "08.06.2027",
+    "label": "Regime voll in Kraft",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "PS25/20: Was sich ändert und für wen",
+    "items": [
+     "Die FCA stellt auf einen flexibleren, verhältnismäßigen Ansatz um, der Innovation und verbraucherorientierte Kommunikation ermöglicht[1].",
+     "Hersteller haben erhebliche Gestaltungsfreiheit bei Produktzusammenfassungen, Vertriebe bei den Kundenstrecken[1].",
+     "Standardisiert sind nur Inhalte zu Kosten, Risiko, Rendite und früherer Wertentwicklung[1].",
+     "Die Regeln gelten für Hersteller und Vertriebe von CCI. Hersteller schaffen, entwickeln, gestalten, geben aus, verwalten oder betreiben ein CCI, Vertriebe bieten an, beraten oder verkaufen[1]."
+    ]
+   },
+   {
+    "heading": "PS25/20: Nächste Schritte und Übergang",
+    "items": [
+     "Die optionale Übergangsphase beginnt mit Inkrafttreten der Rechtsvorschrift am 06.04.2026[1].",
+     "Hersteller wählen ab dann zwischen Produktzusammenfassung und den bisher geltenden Offenlegungspflichten, auch bei OFR-Schemes[1].",
+     "Die Regeln treten am 08.06.2027 in Kraft, nach einer Umsetzungsfrist von 18 Monaten[1]."
+    ]
+   },
+   {
+    "heading": "CP24/30 Kap. 1: Zusammenfassung und Anwendungsbereich",
+    "items": [
+     "Vorschlag: Ein CCI ist eine Anlage, deren Rendite von indirekten Anlagen abhängt. Ausdrücklich genannt sind strukturierte Einlagen, derivatehaltige Wertpapiere, Fondswertpapiere, Closed-ended Funds, CoCos, CFDs und IBIPs[2].",
+     "Ausgeschlossen sind etwa Pensionsprodukte und reine Schutzverträge[2].",
+     "Die Regeln gelten für Hersteller und Vertriebe an Privatanleger im Vereinigten Königreich, auch für Nichtzugelassene über die Designated Activities Regime Befugnisse[2]."
+    ]
+   },
+   {
+    "heading": "CP24/30 Kap. 2: Der weitere Kontext",
+    "items": [
+     "Das Regime knüpft an das Consumer Duty an und soll ergebnisorientiert sein[2].",
+     "Ausländische Hersteller sind erfasst, auch über das OFR. Die FCA erhofft sich bessere Informationsflüsse zu britischen Vertrieben[2].",
+     "Closed-ended Investment Companies sollen nach Absicht der Regierung unter das CCI-Regime fallen[2]."
+    ]
+   },
+   {
+    "heading": "CP24/30 Kap. 3: Anwendung des CCI-Regimes",
+    "items": [
+     "Vorschlag: Ein CCI braucht eine Produktzusammenfassung, wenn es an Privatanleger vertrieben wird oder werden kann[2].",
+     "Vertriebe dürfen ohne Produktzusammenfassung nicht beraten oder verkaufen[2].",
+     "Für Nicht-Privatprodukte galt im Entwurf eine Mindestanlage von 50.000 GBP je Endanleger[2].",
+     "Für Übergang und Closed-ended Investment Companies sah der Entwurf 18 beziehungsweise 12 Monate vor[2]."
+    ]
+   },
+   {
+    "heading": "CP24/30 Kap. 4: Verantwortung in der Vertriebskette",
+    "items": [
+     "Hersteller erstellen Zusammenfassung und Kerninformationen und aktualisieren sie mindestens alle 12 Monate[2].",
+     "Die Zusammenfassung enthält Anlageziel, Risiko, Wertentwicklung, Kosten, Angaben zu Ombudsmann und FSCS. Risiko und Kosten müssen hervorgehoben sein[2].",
+     "Vertriebe prüfen Aktualität, liefern vor dem Verkauf Zusammenfassung oder deren Inhalt und danach eine Kopie auf einem dauerhaften Datenträger[2].",
+     "Firmen müssen kooperieren und dürfen Beteiligte nicht durch Auslassung täuschen. Nichtzugelassene Hersteller erhalten grundlegende Product-Governance-Standards[2]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Ab wann gelten die neuen CCI-Regeln?",
+    "a": "Die optionale Übergangsphase beginnt am 06.04.2026. Hersteller können dann zwischen Produktzusammenfassung und bisherigen Pflichten wählen. Verbindlich gelten die Regeln ab 08.06.2027[1]."
+   },
+   {
+    "q": "Wer ist Hersteller, wer Vertrieb eines CCI?",
+    "a": "Hersteller ist, wer ein CCI schafft, entwickelt, gestaltet, ausgibt, verwaltet oder betreibt. Vertrieb ist, wer es anbietet, dazu berät oder es verkauft[1]."
+   },
+   {
+    "q": "Gilt die Wahlmöglichkeit auch für OFR-Fonds?",
+    "a": "Ja. Die Option, zwischen Produktzusammenfassung und bestehenden Pflichten zu wählen, steht allen Herstellern offen, auch Herstellern von OFR-Schemes[1]."
+   },
+   {
+    "q": "Gibt es noch eine feste Vorlage wie das KID?",
+    "a": "Nein. Hersteller gestalten die Produktzusammenfassung weitgehend frei. Standardisiert sind nur Inhalte zu Kosten, Risiko, Rendite und Wertentwicklung[1]."
+   }
+  ],
+  "impact": "hoch",
+  "open_points": [
+   "Der vollständige Wortlaut von PS25/20 und die Handbook-Texte lagen nicht vor. Quelle sind die Landingpage und der Entwurf CP24/30, dessen Vorschläge sich in den Endregeln geändert haben können.",
+   "CP25/9 (weitere Vorschläge) und die separate Konsultation zu Übergangsvorschriften liegen nicht vor. Offen ist, ob die Fristen für UCITS und Closed-ended Investment Companies aus CP24/30 gelten.",
+   "Die Quelle CP24/30 war gekürzt. Product Governance für Nichtzugelassene, Kapitel 5 bis 9 und die Kosten-Nutzen-Analyse konnten nicht vollständig ausgewertet werden."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Prüfung der Produktzusammenfassung auf Aktualität und Vollständigkeit",
+     "change": "Nach dem Entwurf CP24/30 müssen Hersteller Produktzusammenfassung und Kerninformationen mindestens alle 12 Monate überprüfen und wesentliche Änderungen den Vertrieben melden. Vertriebe müssen vor dem Vertrieb prüfen, dass eine aktuelle Zusammenfassung vorliegt[2].",
+     "steps": [
+      "Ein Hersteller richtet einen jährlichen Prüfzyklus je Produkt ein, dessen Ergebnis eine dokumentierte Freigabe oder Korrektur der Zusammenfassung ist.",
+      "Der Hersteller legt Auslöser für außerplanmäßige Updates fest, etwa wesentliche Änderungen bei Kosten, Risiko oder Wertentwicklung, und meldet sie nachweisbar an die Vertriebe.",
+      "Ein Vertrieb führt vor jeder Produktaufnahme und Beratung eine Kontrolle des Stands der Zusammenfassung durch und protokolliert das Datum."
+     ]
+    },
+    {
+     "name": "Kontrolle der Kosten-, Risiko- und Performanceberechnung",
+     "change": "Kosten, Risiko und Wertentwicklung müssen nach gemeinsamen Standards berechnet sein, damit Verbraucher sie vergleichen können[1]. Der Entwurf sah geänderte Methoden vor, darunter eine Risikoskala 1 bis 10 und eine Grafik über 10 Jahre[2].",
+     "steps": [
+      "Das Produktmanagement bildet die Berechnungen der FCA-Methode nach PS25/20 in einer dokumentierten Rechenlogik ab.",
+      "Die Fachbereiche vergleichen für eine Stichprobe von Produkten die Ergebnisse alt und neu und erklären Abweichungen im Prüfprotokoll.",
+      "Die Interne Revision prüft vor dem 08.06.2027, ob die Kontrolle für alle in den Anwendungsbereich fallenden Produkte wirksam ist."
+     ]
+    },
+    {
+     "name": "Kontrolle auf irreführende Darstellung in der Kundenstrecke",
+     "change": "Hersteller und Vertriebe müssen sicherstellen, dass Inhalte klar, redlich und nicht irreführend sind. Der Entwurf verlangt, dass Kosten und Risiko hervorgehoben sind und die Zusammenfassung nicht übermäßig auf Querverweise setzt[2]. Vertriebe sollen nach dem Consumer Duty Belege für gute Ergebnisse haben[2].",
+     "steps": [
+      "Das Institut definiert Prüfkriterien für Klarheit, Hervorhebung von Kosten und Risiko sowie Verzicht auf übermäßige Querverweise.",
+      "Die Compliance prüft Musterstrecken je Kanal vor Freigabe und dokumentiert das Ergebnis.",
+      "Das Institut erhebt Kennzahlen aus Beschwerden und Kundenverhalten und wertet sie jährlich aus."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Datenaustausch zwischen Hersteller und Vertrieb",
+     "change": "Nach CP24/30 stellen Hersteller Zusammenfassung und Kerninformationen rechtzeitig vor Vertriebsbeginn bereit, die Kerninformationen in maschinenlesbarer Datei. Vertriebe und Hersteller müssen kooperieren und Informationen austauschen[2].",
+     "steps": [
+      "Der Hersteller definiert Datenfelder und Format der maschinenlesbaren Datei und stimmt sie mit den größten Vertriebspartnern ab.",
+      "Der Vertrieb richtet eine Importroutine ein, die die Kerninformationen in seine Systeme übernimmt, und klärt die Verantwortung bei Abweichungen.",
+      "Beide Seiten vereinbaren Eskalationswege für Fälle, in denen der Vertrieb eine inhaltliche Änderung für nötig hält."
+     ]
+    },
+    {
+     "name": "Bereitstellung von Informationen vor und nach dem Verkauf",
+     "change": "Die FCA will, dass Schlüsselinformationen früh in der Kundenstrecke erscheinen[1]. Nach dem Entwurf muss nach einem Verkauf eine Kopie der Zusammenfassung auf einem dauerhaften Datenträger vorliegen[2].",
+     "steps": [
+      "Der Vertrieb legt je Kanal den Zeitpunkt der Erstinformation fest und dokumentiert ihn.",
+      "Das Institut stellt sicher, dass nach Abschluss eine Kopie der Zusammenfassung auf dauerhaftem Datenträger zugestellt wird, und speichert den Versandnachweis.",
+      "Die Rechtsabteilung bewertet, ob die geltende Definition des dauerhaften Datenträgers für die Online-Zustellung genügt."
+     ]
+    },
+    {
+     "name": "Umstellung von KID und KIID auf die Produktzusammenfassung",
+     "change": "Ab 06.04.2026 können Hersteller zwischen Produktzusammenfassung und bisherigen Pflichten wählen. Ab 08.06.2027 gilt das neue Regime verbindlich[1].",
+     "steps": [
+      "Das Produktmanagement legt je Produkt fest, wann auf die Zusammenfassung umgestellt wird, und plant dabei Dokumentenvolumen und Ressourcen.",
+      "Das Institut erstellt einen Migrationsplan, der alte und neue Dokumente parallel führt und das Datum des Wechsels dokumentiert.",
+      "Ein Projektstatus berichtet regelmäßig an Vorstand und Aufsichtsrat bis zum Stichtag 08.06.2027."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Produktinformations- und Offenlegungsrichtlinie",
+     "change": "Die Richtlinie muss Zuständigkeiten für Zusammenfassung, Kerninformationen, Aktualisierungszyklus und Übermittlung an Vertriebe regeln. Nach dem Entwurf bleibt jede Seite für die von ihr erstellten Informationen verantwortlich[2].",
+     "steps": [
+      "Die Compliance überarbeitet die Richtlinie und benennt für jede Aufgabe eine verantwortliche Stelle.",
+      "Die Rechtsabteilung gleicht die Fassung mit dem Wortlaut von PS25/20 ab.",
+      "Der Vorstand genehmigt die Fassung vor dem 08.06.2027."
+     ]
+    },
+    {
+     "name": "Vertriebs- und Beratungsrichtlinie",
+     "change": "Vertriebe dürfen ohne verfügbare Zusammenfassung nicht beraten oder verkaufen und müssen nach dem Consumer Duty belegen, dass ihre Darstellung gute Ergebnisse liefert[2].",
+     "steps": [
+      "Der Vertrieb ergänzt die Richtlinie um das Verbot des Vertriebs ohne Zusammenfassung und die Regeln zur eigenen Zusammenfassung.",
+      "Das Institut legt fest, wann eine inhaltliche Änderung der Kerninformationen die schriftliche Zustimmung des Herstellers braucht.",
+      "Die Compliance prüft die Umsetzung stichprobenweise."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Produktmanagement / Fachbereiche",
+     "detail": "Erstellt Zusammenfassungen, Kosten-, Risiko- und Performanceberechnungen und legt den Umstellungszeitpunkt je Produkt fest.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Vertrieb / Markt",
+     "detail": "Gestaltet Kundenstrecken, stellt Informationen früh bereit und liefert die Kopie nach dem Verkauf.",
+     "workload": "hoch"
+    },
+    {
+     "name": "IT",
+     "detail": "Baut die maschinenlesbare Datei, Importroutinen und Berechnungslogik auf und archiviert Dokumente.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Passt Richtlinien an, kontrolliert Darstellung und Aktualität und überwacht Fristen.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Rechtsabteilung",
+     "detail": "Gleicht Produkte mit dem CCI-Anwendungsbereich ab und prüft Wortlaut und Übergangsregeln von PS25/20.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Vorstand / Aufsichtsrat",
+     "detail": "Entscheidet über Umstellungsplan und Ressourcen und genehmigt die Richtlinien.",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, fca.org.uk",
+    "url": "https://www.fca.org.uk/publications/policy-statements/ps25-20-supporting-informed-decision-making-final-rules-consumer-composite-investments"
+   },
+   {
+    "label": "cp24-30",
+    "url": "https://www.fca.org.uk/publication/consultation/cp24-30.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-02",
+   "model": "sonnet",
+   "source": "HTML, 2 Quelle(n), 355440 Zeichen, gekürzt auf 74472",
+   "dropped": 3,
+   "tokens": 40709
+  }
+ },
  "ukcobs-2026-11-20-ps26-23-neue-regeln-zur-einstufung-als-professioneller-kunde-cobs-3a": {
   "h1": "Professionelle Kunden und Interessenkonflikte: neue FCA-Regeln (PS26/23)",
   "seo_title": "PS26/23: FCA-Regeln für professionelle Kunden (COBS 3A)",
@@ -78612,6 +78963,412 @@
    "tokens": 54127
   }
  },
+ "ukfmi-2026-03-18-fmi-meldung-von-betriebsstoerungen-und-drittparteien-ab-maerz-2027": {
+  "h1": "FMI: Meldung von Betriebsstörungen und Drittparteien (IOREP)",
+  "seo_title": "IOREP Bank of England: Incident-Reporting für FMIs",
+  "meta_description": "Bank of England: IOREP-Regeln für FMIs zu Betriebsstörungen und Drittparteien gelten ab 18.03.2027. Felder, Phasen und Fristen im Überblick.",
+  "lead": "Die Bank of England hat am 18.03.2026 ihre IOREP-Regeln für beaufsichtigte Finanzmarktinfrastrukturen (FMIs) veröffentlicht. Regeln und Guidance gelten ab 18.03.2027.",
+  "aka": [
+   "IOREP",
+   "Operational Incident Reporting FMI",
+   "Outsourcing and Third-Party Reporting Bank of England",
+   "FSB FIRE Meldeformular",
+   "RCH 4 Aufhebung"
+  ],
+  "summary": "Die Bank of England setzt einen einheitlichen Rahmen für die Meldung von Betriebsstörungen sowie von Auslagerungen und Drittparteivereinbarungen (IOREP) für die von ihr beaufsichtigten FMIs. Regeln und Guidance gelten ab 18.03.2027[1].\n\nDie Bank folgt einem gemeinsamen Ansatz mit der Prudential Regulation Authority (PRA) und der Financial Conduct Authority (FCA). Das Meldeformular ist an die FSB-FIRE-Taxonomie angelehnt und fasst die frühere Aufteilung in Initial-, Intermediate- und Final-Formular in einem Formular mit drei Phasen zusammen[1, 2].\n\nMeldungen laufen in drei Phasen: Initial, Intermediate und Final. Ist ein Vorfall schon bei der Erstmeldung behoben, genügt die Markierung als „resolved“, eine Zwischenmeldung entfällt. Der Abschlussbericht ist innerhalb von 30 Arbeitstagen nach Behebung fällig, wenn das nicht praktikabel ist, innerhalb von 60 Arbeitstagen[2].\n\nNach der Konsultation wurden mehrere Pflichtfelder entschärft, etwa Zeitpunkt des Eintritts, Ursachentyp, Herkunft des Vorfalls und weitere informierte Stellen. Neu sind Mehrfachauswahl bei der empfangenden Behörde und Pflichtfelder für Meldungen nach den Payment Services Regulations (PSD2)[2].\n\nZusätzlich konsultiert die Bank bis 18.06.2026 die Aufhebung von Rule 4 der Recognised Clearing House Rules Instrument 2018 für zentrale Gegenparteien (CCPs), weil sie die IOREP-Meldepflichten für Vorfälle doppelt regelt[1, 3].",
+  "overview": [
+   "Die FMIs unter Aufsicht der Bank of England sind für das Funktionieren des britischen Finanzsystems wichtig, weil sie Zahlungen und Risikomanagement für Finanzinstitute und deren Kunden ermöglichen. Die IOREP-Regeln sollen die Meldung der Betriebsstörungen und Drittparteivereinbarungen mit dem größten Einfluss auf die Finanzstabilität vereinheitlichen und die Fähigkeit der Bank stärken, Risiken zu überwachen[1]. Das Policy Statement wertet die Rückmeldungen zur Konsultation aus und enthält die endgültige Policy[1].",
+   "Für Compliance-Officer bringt das vor allem ein standardisiertes, phasenbasiertes Meldeformular mit klaren Feldstatus (Required, Optional, N/A, Conditional). Das Dokument zu den Änderungen am Formular zeigt Feld für Feld, was nach der Konsultation gestrichen, entschärft oder neu aufgenommen wurde[2]. Die bisherige Vorfallmeldepflicht für CCPs in RCH 4 (Meldung eines Vorfalls mit erheblichem Einfluss auf die Kontinuität der Dienste, sobald vernünftigerweise möglich) soll wegen Überschneidung entfallen[1, 3]. Zu den Inhalten der Meldungen zu Auslagerungen und Drittparteien liegt in der verfügbaren Quelle nur der Auszug zu Drittparteifeldern der Vorfallmeldung vor."
+  ],
+  "facts": [
+   {
+    "label": "Veröffentlichung",
+    "value": "18.03.2026 (Policy Statement und Konsultation)"
+   },
+   {
+    "label": "Geltungsbeginn",
+    "value": "18.03.2027"
+   },
+   {
+    "label": "Konsultationsfrist RCH 4",
+    "value": "bis 18.06.2026"
+   },
+   {
+    "label": "Aufsicht",
+    "value": "Bank of England, gemeinsamer Ansatz mit PRA und FCA"
+   },
+   {
+    "label": "Abschlussbericht",
+    "value": "30 Arbeitstage nach Behebung, sonst 60 Arbeitstage"
+   },
+   {
+    "label": "Taxonomie",
+    "value": "FSB FIRE, drei Meldephasen"
+   }
+  ],
+  "audience": [
+   {
+    "name": "FMIs",
+    "note": "Von der Bank of England beaufsichtigt",
+    "detail": "Die IOREP-Regeln richten sich an die FMIs, die die Bank beaufsichtigt. Sie setzen Meldeprozesse für Vorfälle und Drittparteien auf.",
+    "status": "betroffen"
+   },
+   {
+    "name": "CCPs",
+    "note": "Zusätzlich RCH 4 in Konsultation",
+    "detail": "Zentrale Gegenparteien melden künftig nach IOREP. Die Aufhebung von RCH 4 ist bis 18.06.2026 konsultiert worden.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Zahlungssysteme",
+    "note": "Systemische Zahlungssysteme",
+    "detail": "Das Rahmenwerk umfasst laut Seite systemische Zahlungssysteme. Die Quelle nennt sie nicht gesondert.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Banken, Versicherer",
+    "note": "PRA/FCA-regulierte Firms im Formular",
+    "detail": "Das Formular führt PRA/FCA-Bezüge und PSD2-Felder. Die Bank folgt einem gemeinsamen Ansatz mit PRA und FCA.",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Policy Statement",
+    "title": "Geltungsbeginn 18.03.2027",
+    "text": "Die IOREP-Regeln und die zugehörige Guidance der Bank of England für FMIs treten am 18.03.2027 in Kraft. Das Policy Statement wurde am 18.03.2026 veröffentlicht, die Vorlaufzeit beträgt damit ein Jahr. Institute müssen bis dahin Meldeprozesse, Zuständigkeiten und technische Schnittstellen zum Meldeformular aufgebaut haben.",
+    "text2": ""
+   },
+   {
+    "ref": "Policy Statement",
+    "title": "Gemeinsamer Ansatz mit PRA und FCA",
+    "text": "Die Bank folgt bei IOREP einem gemeinsamen Ansatz mit der PRA und der FCA. Das Formular enthält deshalb Bezüge zu Regeln beider Behörden, etwa zu Important Business Services nach FCA-, PRA- oder Bank-of-England-Regeln, zu Auslösern wie Safety and Soundness, Consumer harm oder Market Integrity sowie zu PSD2-Meldungen. Institute sollten eine Meldung für mehrere Behörden vorbereiten.",
+    "text2": ""
+   },
+   {
+    "ref": "Spalten D, E, F",
+    "title": "Drei Meldephasen in einem Formular",
+    "text": "Die frühere Aufteilung in Initial-, Intermediate- und Final-Formular wird in einem Formular zusammengeführt. Statt der Spalte „Field Status“ gibt es je eine Spalte für Initial Phase, Intermediate Phase und Final Phase. Zusätzlich wird ein Feld „Headline“ eingeführt, eine Kurzfassung der Feldbeschreibung. Für jedes Feld muss das Institut den Status je Phase kennen.",
+    "text2": ""
+   },
+   {
+    "ref": "Felder H7, F7",
+    "title": "Vorfallstatus und Frist für den Abschlussbericht",
+    "text": "Der Status eines Vorfalls ist open, resolved oder closed, angelehnt an FSB FIRE. In der Erstmeldung darf ein Vorfall als open oder resolved gemeldet werden. Ist er schon behoben, entfällt die Zwischenmeldung. Der Abschlussbericht ist innerhalb von 30 Arbeitstagen nach Behebung einzureichen, wenn das nicht praktikabel ist, innerhalb von 60 Arbeitstagen. F7 wechselt von Not Collected zu Required.",
+    "text2": ""
+   },
+   {
+    "ref": "Felder H6, D6 bis F6, H8",
+    "title": "Mehrfachauswahl bei Behörde und Auslöser",
+    "text": "Die empfangende Behörde (Bank of England, PRA, FCA) ist nicht mehr vorbefüllt, sondern Required mit Mehrfachauswahl, weil je nach Umständen mehrere Behörden zu melden sind. Auslöser sind Safety and Soundness (PRA/FCA), Financial Stability (PRA/Bank of England), Störung eines Important Business Service (Bank of England), Policyholder protection (PRA), Consumer harm und Market Integrity (FCA). Das Institut bewertet, ob der Vorfall Ziele der Aufseher gefährdet.",
+    "text2": ""
+   },
+   {
+    "ref": "Feld H13",
+    "title": "Schweregrad Low, Medium, High",
+    "text": "Das Institut bewertet den Schweregrad nach Dringlichkeit und Auswirkung auf Basis seiner internen Einstufung und der Kriterien der Behörden (FSB FIRE, Annex E). Low: Eskalation in den Fachbereichen, operative Reaktion genügt. Medium: Eskalation bis zur Auslösung des Krisenmanagements. High: Eskalation auf die höchste Ebene der Krisenführung. Die interne Skala muss auf diese drei Stufen abbildbar sein.",
+    "text2": ""
+   },
+   {
+    "ref": "Felder D20, E20, D23 bis F23, D39, E39, D40, E29",
+    "title": "Entschärfte Pflichtfelder",
+    "text": "Mehrere Felder wechseln von Required zu Optional, um Aufwand zu senken: weitere informierte Stellen (D20, E20), Zeitpunkt des Eintritts (D23 bis F23, da nicht immer bekannt), Ursachentyp in Initial und Intermediate (D39, E39), Herkunft des Vorfalls (D40) und Anteil verbrauchter Impact Tolerance in der Zwischenmeldung (E29). Der geschätzte Behebungszeitpunkt (E17) ist bei offenen Vorfällen optional. Im Abschlussbericht ist die bestätigte Ursache Pflicht.",
+    "text2": ""
+   },
+   {
+    "ref": "Felder C9, H31 bis H35, E31 bis E35",
+    "title": "PSD2-Felder",
+    "text": "Neu ist die Frage, ob die Meldung eine Notification nach den Payment Services Regulations ist (C9). Für betroffene Kundenzahl, Anteil betroffener Nutzer und Transaktionen sowie Wert und Zahl der betroffenen Transaktionen gilt: In der Zwischenmeldung und bei resolved in der Erstmeldung sind sie für Meldungen nach PSD2 verpflichtend, sonst optional. Ohne Transaktionsstörung darf „0“ eingetragen werden.",
+    "text2": ""
+   },
+   {
+    "ref": "Felder H25 bis H30",
+    "title": "Business Services und Impact Tolerance",
+    "text": "Das Feld zum betroffenen Business Service erlaubt mehrere Services, je Service mit eigener Störungsart, Important-Business-Service-Klassifikation, Ausfallzeit in Stunden und Zahlen zu Nutzern und Transaktionen. Der verbrauchte Anteil der Impact Tolerance wird in Prozent (0 bis 100) gemeldet. Beispiel: 4 Stunden bei 24 Stunden Toleranz ergeben 16 Prozent. Im Abschlussbericht ist die insgesamt verbrauchte Toleranz anzugeben.",
+    "text2": ""
+   },
+   {
+    "ref": "Felder H40 bis H42",
+    "title": "Drittparteien als Vorfallursache",
+    "text": "Ist die Herkunft „Third Party“, muss das Institut den Namen des betroffenen Dienstleisters mit Vereinbarung angeben. Dazu kommt dessen Legal Entity Identifier (LEI). Besitzt der Dienstleister keinen LEI, ist „N/A“ einzutragen. Verbundene Unternehmen werden mit FRN, ersatzweise LEI, sonst „N/A“ benannt (H38). Das Institut braucht dafür ein Register seiner Dienstleister mit LEI.",
+    "text2": ""
+   },
+   {
+    "ref": "Entfallene Felder",
+    "title": "Gestrichene Felder",
+    "text": "Entfernt wurden unter anderem die Felder Phase of incident report, Liste geografischer Codes bei mehreren Jurisdiktionen, Estimate or actual figures for affected customers, standardisierte und kontextbezogene Reputationswirkung, Notes about the impact, Cause Strength, Notes about the incident cause sowie die internen Vorfall-IDs von Institut und Behörde, die im Begleitformular erfasst werden. Das Feld Time of the report entfiel aus technischen Gründen.",
+    "text2": ""
+   },
+   {
+    "ref": "RCH 4, Konsultation bis 18.06.2026",
+    "title": "Aufhebung von RCH 4 für CCPs",
+    "text": "Die Bank konsultiert die Aufhebung von Rule 4 der Recognised Clearing House Rules Instrument 2018, weil sie die IOREP-Vorfallmeldung doppelt regelt. RCH 4 verlangt von CCPs schriftliche Meldung eines Vorfalls mit erheblicher Wirkung auf die Dienstekontinuität, sobald vernünftigerweise möglich. Vorfall ist ein Ereignis mit tatsächlicher nachteiliger Wirkung auf die Sicherheit von IT-Systemen. Antworten gingen an FMI-IOREP-CP@bankofengland.co.uk.",
+    "text2": ""
+   }
+  ],
+  "todos": [
+   "Meldeprozess für Betriebsstörungen auf die drei Phasen (Initial, Intermediate, Final) und die Fristen von 30 beziehungsweise 60 Arbeitstagen für den Abschlussbericht ausrichten.",
+   "Interne Schweregradskala auf Low, Medium und High sowie die Auslöser nach Feld H8 abbilden und Zuständigkeit für die Auswahl der empfangenden Behörden festlegen.",
+   "Register der Dienstleister und Drittparteivereinbarungen mit LEI aufbauen, damit Herkunft „Third Party“ und LEI-Angabe meldefähig sind.",
+   "Für CCPs prüfen, wie RCH 4 und IOREP bis zur Entscheidung über die Aufhebung zusammen angewendet werden."
+  ],
+  "timeline": [
+   {
+    "date": "18.03.2026",
+    "label": "IOREP Policy Statement",
+    "kind": "kern"
+   },
+   {
+    "date": "18.06.2026",
+    "label": "Konsultationsende RCH 4",
+    "kind": "frist"
+   },
+   {
+    "date": "18.03.2027",
+    "label": "IOREP-Regeln gelten",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Anlass und Ziel",
+    "items": [
+     "Die Bank of England hat ihre IOREP-Regeln für beaufsichtigte FMIs veröffentlicht, die einen Rahmen für hochwertige und einheitliche Meldungen zu Betriebsstörungen und Drittparteivereinbarungen setzen[1].",
+     "Erfasst werden Vorfälle und Vereinbarungen mit der größten möglichen Wirkung auf die Finanzstabilität[1].",
+     "Das Policy Statement beantwortet Rückmeldungen zur Konsultation und enthält die endgültige Policy[1]."
+    ]
+   },
+   {
+    "heading": "Geltungsbeginn und Aufsichtsansatz",
+    "items": [
+     "Regeln und Guidance gelten ab 18.03.2027[1].",
+     "Die Bank folgt einem gemeinsamen Ansatz mit PRA und FCA[1]."
+    ]
+   },
+   {
+    "heading": "Meldephasen und Vorfallstatus",
+    "items": [
+     "Initial, Intermediate und Final Phase sind in einem Formular zusammengeführt[2].",
+     "Status open, resolved und closed folgen der FSB-FIRE-Taxonomie: open von Entdeckung bis Behebung, resolved von Behebung bis Abschluss, closed nach abgeschlossener Nachbetrachtung[2].",
+     "Ein bereits behobener Vorfall kann in der Erstmeldung als resolved gemeldet werden, eine Zwischenmeldung entfällt[2].",
+     "Der Abschlussbericht folgt innerhalb von 30 Arbeitstagen nach Behebung, bei Unpraktikabilität innerhalb von 60 Arbeitstagen[2]."
+    ]
+   },
+   {
+    "heading": "Behörden, Auslöser und Schweregrad",
+    "items": [
+     "Die empfangende Behörde ist per Mehrfachauswahl zu wählen, nämlich Bank of England, PRA und FCA je nach Auslöser[2].",
+     "Auslöser sind Safety and Soundness, Financial Stability, Störung eines Important Business Service, Policyholder protection, Consumer harm und Market Integrity[2].",
+     "Die Schweregrade Low, Medium und High knüpfen an Eskalationsstufen im Krisenmanagement an[2].",
+     "„Bank“ ist klargestellt als Bank of England, um Verwechslungen mit Einlagenkreditinstituten zu vermeiden[2]."
+    ]
+   },
+   {
+    "heading": "Zeitangaben, Maßnahmen und Kommunikation",
+    "items": [
+     "Zeitpunkt der Entdeckung muss in allen Phasen konsistent bleiben, Änderungen werden in der Beschreibung erläutert[2].",
+     "Zeitpunkt des Eintritts ist optional, Zeitpunkt der Behebung bei resolved Pflicht, die Dauer wird automatisch berechnet[2].",
+     "Geplante und ergriffene Maßnahmen sind je Phase zu aktualisieren, die Reaktion der Öffentlichkeit ist optional[2].",
+     "Externe Kommunikation und informierte Stellen wie ICO, NCSC oder NCA sind anzugeben, bei resolved ist die externe Kommunikation Pflicht[2]."
+    ]
+   },
+   {
+    "heading": "Auswirkungen auf Services und Nutzer",
+    "items": [
+     "Business Services sind mehrfach erfassbar, je mit Funktionskategorie, Störungsart (Verfügbarkeit, Integrität, Vertraulichkeit) und Important-Business-Service-Status[2].",
+     "Impact Tolerance wird in Prozent gemeldet, mit Beispielen für Zeit-, Beschwerde- und Transaktionsmetriken[2].",
+     "Zahlen zu Nutzern und Transaktionen sind bei PSD2-Meldungen verpflichtend, sonst optional[2].",
+     "Die geografische Ausbreitung reicht von lokal über regional, national und multi-jurisdiktional bis global[2]."
+    ]
+   },
+   {
+    "heading": "Betroffene Parteien, Ursache und Drittparteien",
+    "items": [
+     "Betroffene Parteitypen reichen von Konzerneinheiten, Geschäftspartnern und Drittanbietern bis zu Kunden, schutzbedürftigen Kunden und der Allgemeinheit[2].",
+     "Ursachenkategorien sind Gefahren, menschliche Faktoren, System- und Prozessfehler, externe Abhängigkeiten und böswillige Handlungen. Im Abschlussbericht ist die bestätigte Ursache aus der Nachbetrachtung anzugeben[2].",
+     "Bei Herkunft Third Party sind Name und LEI des Dienstleisters anzugeben, ohne LEI „N/A“[2]."
+    ]
+   },
+   {
+    "heading": "Abschluss und Folgemaßnahmen",
+    "items": [
+     "Je festgestellter Lehre ist eine Übersicht der Abhilfemaßnahmen mit geplantem Abschlussdatum anzugeben[2].",
+     "Zusätzliche Dokumente können in allen drei Phasen optional angehängt werden[2].",
+     "Technisch sind Felder als Aufzählungslisten, Ganzzahlen (Prozent 0 bis 100) oder Text definiert[2]."
+    ]
+   },
+   {
+    "heading": "Aufhebung von RCH 4",
+    "items": [
+     "Die Bank konsultiert bis 18.06.2026 die Aufhebung von Rule 4 der Recognised Clearing House Rules Instrument 2018[1].",
+     "RCH 4 verlangt von CCPs schriftliche Meldung eines Vorfalls mit erheblicher Wirkung auf die Dienstekontinuität, sobald vernünftigerweise möglich[3].",
+     "Vorfall bezeichnet ein Ereignis mit tatsächlicher nachteiliger Wirkung auf die Sicherheit von IT-Systemen[3]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Ab wann gelten die IOREP-Regeln?",
+    "a": "Die IOREP-Regeln und die Guidance der Bank of England gelten ab 18.03.2027. Veröffentlicht wurde das Policy Statement am 18.03.2026[1].",
+    "text": ""
+   },
+   {
+    "q": "Wann ist der Abschlussbericht fällig?",
+    "a": "Innerhalb von 30 Arbeitstagen nach Behebung des Vorfalls, wenn das nicht praktikabel ist, innerhalb von 60 Arbeitstagen. Bei Behebung vor der Erstmeldung entfällt die Zwischenmeldung[2].",
+    "text": ""
+   },
+   {
+    "q": "Was passiert mit RCH 4 für CCPs?",
+    "a": "Die Bank konsultierte bis 18.06.2026 die Aufhebung von Rule 4 der Recognised Clearing House Rules Instrument 2018, weil sie die IOREP-Vorfallmeldung doppelt regelt[1, 3].",
+    "text": ""
+   }
+  ],
+  "impact": "mittel",
+  "open_points": [
+   "Die verfügbare Quelle enthält nur den Beginn des Policy Statements und die Änderungsliste zum Vorfallformular. Inhalt und Schwellen der Meldungen zu Auslagerungen und Drittparteien sind nicht belegt.",
+   "Ob und wann RCH 4 nach der Konsultation (Ende 18.06.2026) aufgehoben wurde, geht aus der Quelle nicht hervor.",
+   "Der Kreis der betroffenen FMIs und Zahlungssysteme ist in der Quelle nicht namentlich aufgeführt."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Phasenbasierte Vorfallmeldung mit Fristenüberwachung",
+     "change": "Das Formular unterscheidet Initial, Intermediate und Final Phase, der Abschlussbericht ist 30 Arbeitstage nach Behebung fällig, bei Unpraktikabilität nach 60 Arbeitstagen[2].",
+     "steps": [
+      "Die Fristenlogik ab Behebungszeitpunkt (30 beziehungsweise 60 Arbeitstage) wird im Incident-Management-Tool als automatische Wiedervorlage mit Eskalation hinterlegt.",
+      "Ein Entscheidungsprotokoll hält fest, wann ein Vorfall bereits bei Erstmeldung als resolved gilt und die Zwischenmeldung entfällt.",
+      "Für jede Phase wird eine Feldliste mit Required, Optional, N/A und Conditional hinterlegt, damit Pflichtfelder vor Absendung vollständig sind.",
+      "Ein Test mit einem fiktiven Vorfall bis zum 18.03.2027 weist nach, dass alle drei Phasen fristgerecht befüllt werden können."
+     ]
+    },
+    {
+     "name": "Zuordnung von Auslösern und empfangenden Behörden",
+     "change": "Die Behörde ist Mehrfachauswahl, die Auslöser reichen von Safety and Soundness bis Market Integrity und richten sich nach Zielen der Bank, PRA und FCA[2].",
+     "steps": [
+      "Eine Entscheidungsmatrix ordnet jeden Auslöser den Behörden Bank of England, PRA und FCA zu.",
+      "Der Meldeverantwortliche wird benannt, der bewertet, ob ein Vorfall Aufseherziele gefährdet.",
+      "Jede Zuordnung wird je Vorfall dokumentiert und in der Nachbetrachtung geprüft."
+     ]
+    },
+    {
+     "name": "Schweregradbewertung und Impact-Tolerance-Messung",
+     "change": "Der Schweregrad (Low, Medium, High) knüpft an Eskalationsstufen, der Anteil verbrauchter Impact Tolerance wird in Prozent gemeldet[2].",
+     "steps": [
+      "Die interne Schweregradskala wird auf Low, Medium und High abgebildet, mit schriftlichem Mapping auf Krisenmanagement-Stufen.",
+      "Für jeden Important Business Service wird die Metrik der Impact Tolerance (Zeit, Beschwerden, fehlgeschlagene Transaktionen) mit Rechenregel festgehalten.",
+      "Das System berechnet den Prozentwert laufend und übernimmt ihn in Zwischen- und Abschlussmeldung.",
+      "Ein Review nach jedem Vorfall bestätigt, dass der Abschlusswert der insgesamt verbrauchten Toleranz entspricht."
+     ]
+    },
+    {
+     "name": "Dienstleisterregister mit LEI für Third-Party-Vorfälle",
+     "change": "Bei Herkunft Third Party sind Name und LEI des Dienstleisters Pflicht, ohne LEI ist „N/A“ einzutragen[2].",
+     "steps": [
+      "Das Dienstleisterregister wird um das Pflichtattribut LEI ergänzt, die Lücken werden mit Datum des Abgleichs vermerkt.",
+      "Eine Stammdatenverantwortung für die Pflege der LEI wird festgelegt.",
+      "Das Register wird mit dem Incident-Tool verknüpft, damit die Meldung automatisch Name und LEI vorbefüllt."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Incident-Management und Eskalation bis zur Behördenmeldung",
+     "change": "Die Meldung wird phasenweise mit festen Inhalten und Aktualisierungen geführt, etwa zu Maßnahmen, Kommunikation und Ursachen[2].",
+     "steps": [
+      "Der Prozess legt fest, wer die Erstmeldung freigibt, wer Zwischenstände pflegt und wer den Abschlussbericht abnimmt.",
+      "In der Zwischen- und Abschlussmeldung werden wesentliche Änderungen zur Vorphase als Update erfasst.",
+      "Die Nachbetrachtung liefert die bestätigte Ursache und je Lehre eine Maßnahme mit Abschlussdatum."
+     ]
+    },
+    {
+     "name": "Meldung nach PSD2 im selben Formular",
+     "change": "Für Meldungen nach den Payment Services Regulations sind Zahlen zu Nutzern und Transaktionen in der Zwischenmeldung verpflichtend[2].",
+     "steps": [
+      "Das Institut klärt je Vorfall, ob C9 mit Ja beantwortet wird.",
+      "Datenquellen für Zahl der Kunden, Anteil betroffener Nutzer, Transaktionszahl und Wert werden benannt.",
+      "Bei Vorfällen ohne Transaktionsstörung wird „0“ eingetragen."
+     ]
+    },
+    {
+     "name": "Erfassung von Business Services und Betroffenen",
+     "change": "Mehrere Business Services werden einzeln mit Funktionskategorie, Störungsart, Ausfallzeit und Betroffenenzahlen gemeldet[2].",
+     "steps": [
+      "Eine Liste interner Business-Service-Namen wird den Funktionskategorien der Annexe zugeordnet.",
+      "Ausfallzeit in Stunden vom Beginn der Nichtverfügbarkeit bis zur Wiederherstellung wird je Service gemessen.",
+      "Betroffene Parteitypen und verbundene Einheiten werden mit FRN oder LEI erfasst."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Richtlinie Vorfallmeldung und Betriebsstörungen",
+     "change": "Die Richtlinie muss Phasen, Fristen, Schweregrade und Auslöser des IOREP-Formulars abbilden[2].",
+     "steps": [
+      "Die Richtlinie nimmt Phasen, Fristen von 30 und 60 Arbeitstagen und Rollen auf.",
+      "Schweregrade Low, Medium und High werden definiert und mit Eskalationsstufen verknüpft.",
+      "Die Richtlinie wird vor dem 18.03.2027 vom Management freigegeben."
+     ]
+    },
+    {
+     "name": "Drittparteien- und Auslagerungsrichtlinie",
+     "change": "Dienstleister müssen als Vorfallursache identifizierbar sein, mit Name und LEI[2].",
+     "steps": [
+      "Die Richtlinie verlangt LEI-Erfassung für Dienstleister in Drittparteivereinbarungen.",
+      "Vertragsklauseln für Meldung und Informationsbereitstellung bei Vorfällen werden geprüft und ergänzt.",
+      "Die Richtlinie wird an die später konkretisierten Auslagerungsmeldepflichten angepasst."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Verantwortet Auslegung, Zuordnung der Auslöser zu Behörden und Überwachung der Meldefristen.",
+     "workload": "hoch"
+    },
+    {
+     "name": "IT",
+     "detail": "Baut Meldetool, Schnittstellen, automatische Berechnungen und Datenfelder für das Formular auf.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Zentrales Auslagerungsmanagement",
+     "detail": "Pflegt Dienstleisterregister mit LEI und liefert Angaben bei Third-Party-Vorfällen.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Vorstand / Aufsichtsrat",
+     "detail": "Gibt angepasste Richtlinie frei und trägt die Verantwortung für Krisenmanagement-Eskalation.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Interne Revision",
+     "detail": "Prüft die Umsetzung von Fristen, Feldstatus und Qualität der Meldungen.",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, bankofengland.co.uk",
+    "url": "https://www.bankofengland.co.uk/paper/2026/ps/operational-resilience-operational-incident-and-outsourcing-and-third-party-reporting-for-fmis"
+   },
+   {
+    "label": "changes-to-operational-incident-reporting-fields-document",
+    "url": "https://www.bankofengland.co.uk/-/media/boe/files/paper/2026/changes-to-operational-incident-reporting-fields-document.pdf"
+   },
+   {
+    "label": "recognised-clearing-house-rules-instrument-2018",
+    "url": "https://www.bankofengland.co.uk/-/media/boe/files/financial-stability/financial-market-infrastructure-supervision/recognised-clearing-house-rules-instrument-2018.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-02",
+   "model": "sonnet",
+   "source": "HTML, 3 Quelle(n), 103101 Zeichen, gekürzt auf 64757",
+   "dropped": 2,
+   "tokens": 39404
+  }
+ },
  "ukicaap-2026-11-18-o-sii-puffer-pra-will-freigabe-im-systemstress-klarstellen-cp16-26": {
   "h1": "O-SII-Puffer: PRA will Freigabe im Stress klarstellen (CP16/26)",
   "seo_title": "O-SII-Puffer Freigabe: PRA CP16/26 Konsultation",
@@ -78919,6 +79676,675 @@
    "source": "HTML, 1 Quelle(n), 25153 Zeichen, gekürzt auf 25366",
    "dropped": 0,
    "tokens": 21709
+  }
+ },
+ "ukincident-2026-03-18-fca-guidance-zur-meldung-von-betriebsvorfaellen-fg26-3": {
+  "h1": "FCA-Guidance zur Meldung von Betriebsvorfällen (FG26/3)",
+  "seo_title": "FCA Operational Incident Reporting FG26/3",
+  "meta_description": "FG26/3 der FCA erklärt Vorfallbegriff, drei Schwellen, 24-Stunden-Meldung, Standard- und Enhanced-Report. Regeln gelten ab 18.03.2027.",
+  "lead": "Die FCA erläutert in FG26/3, wie Firmen Betriebsvorfälle bewerten und melden. Die Guidance begleitet PS26/2 und SUP 15.18 und gilt für Standard- und Enhanced-Reporting-Firmen; der neue Rahmen ersetzt ab 18.03.2027 die Regime für PSPs und Rating-Agenturen.",
+  "aka": [
+   "FCA Operational Incident Reporting",
+   "FG26/3",
+   "PS26/2 Incident Reporting",
+   "SUP 15.18 Vorfallmeldung",
+   "FCA Enhanced Incident Reporting"
+  ],
+  "summary": "FG26/3 legt aus, wann ein Ereignis ein meldepflichtiger Betriebsvorfall (operational incident) ist: Ein einzelnes Ereignis oder eine Reihe verknüpfter Ereignisse, die einen Service für externe Endnutzer stört oder Verfügbarkeit, Authentizität, Integrität oder Vertraulichkeit ihrer Daten beeinträchtigt[1].\n\nGemeldet wird, wenn die Firma vernünftigerweise annimmt, dass der Vorfall ein Risiko für eines von drei Schutzgütern birgt: nicht leicht behebbarer Verbraucherschaden, Solidität der Firma oder anderer Marktteilnehmer, Marktstabilität, Marktintegrität oder Vertrauen ins britische Finanzsystem[1].\n\nEs gibt zwei Stufen: Standard-Report als einmalige Kurzmeldung ohne Update-Pflicht und Enhanced-Report in drei Phasen (initial, intermediate, final) für die in SUP 15.18.3R genannten Firmen wie Banken, Zahlungsdienstleister und Versicherer. Beide Reports laufen über Connect[1].\n\nDie Erstmeldung soll sobald praktikabel erfolgen, erwartet innerhalb von 24 Stunden nach Feststellung der Schwellenerfüllung. Zahlungsdienstleister (PSPs) melden weiter innerhalb von 4 Stunden nach erster Erkennung. Die Schlussmeldung folgt innerhalb von 30 Arbeitstagen nach Behebung, spätestens nach 60 Arbeitstagen[1].\n\nDas einheitliche Regime ersetzt ab 18.03.2027 die getrennten Meldesysteme für PSPs und registrierte Rating-Agenturen. Doppelt regulierte Firmen (FCA und PRA) reichen einen einzigen Report ein und wählen die Empfänger darin aus[1].",
+  "overview": [
+   "Betriebsvorfälle können Dienste stören, Verbrauchern schaden und das Marktvertrauen beeinträchtigen. Die FCA will deshalb zeitnah und strukturiert über erhebliche Vorfälle informiert werden. Nach eigener Aussage waren vor CP24/28 vielen Firmen unklar, wann und worüber sie berichten sollen. PS26/2 hat dazu neue Regeln mit einer Definition, Schwellen und einem standardisierten Verfahren eingeführt, FG26/3 legt sie aus[1].",
+   "Die Guidance deckt Vorfallbegriff, Schwellen, Beurteilungsfaktoren, den allgemeinen Meldeansatz sowie das Ausfüllen von Standard- und Enhanced-Reports ab. Sie ist mit PS26/2, SUP 15.18 und für doppelt regulierte Firmen mit PRA SS1/26 zu lesen. Die FCA erwartet klare Verantwortlichkeiten in der Firma für die Erfüllung der Pflichten. Die Meldungen dienen der Triage und der thematischen Auswertung[1]."
+  ],
+  "facts": [
+   {
+    "label": "Dokument",
+    "value": "FCA Finalised Guidance FG26/3, Operational Incident Reporting, März 2026"
+   },
+   {
+    "label": "Geltung des neuen Regimes",
+    "value": "ab 18.03.2027"
+   },
+   {
+    "label": "Erstmeldung",
+    "value": "sobald praktikabel, erwartet innerhalb 24 Stunden nach Feststellung der Schwelle"
+   },
+   {
+    "label": "Erstmeldung PSPs",
+    "value": "innerhalb 4 Stunden nach erster Erkennung"
+   },
+   {
+    "label": "Schlussmeldung",
+    "value": "30 Arbeitstage nach Behebung, spätestens 60 Arbeitstage"
+   },
+   {
+    "label": "Meldeweg",
+    "value": "Connect (Standard und Enhanced)"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Banken",
+    "note": "Enhanced Reporting nach SUP 15.18.3R",
+    "detail": "Banken, Building Societies und designated investment firms melden dreiphasig und bewerten Vorfälle auch gegen die PRA-Schwellen.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Zahlungsdienstleister",
+    "note": "Enhanced, Erstmeldung binnen 4 Stunden",
+    "detail": "PSPs melden nach SUP 15.18; die Erstmeldung gilt zugleich als Meldung nach Regulation 99(1) der Payment Services Regulations.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Versicherer",
+    "note": "Solvency-II-Firmen im Enhanced Reporting",
+    "detail": "Solvency-II-Firmen gehören zu den Enhanced-Firmen; bei PRA-Regulierung gilt ein gemeinsamer Report.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Marktinfrastruktur",
+    "note": "UK RIEs, Trade Repositories, Rating-Agenturen",
+    "detail": "UK RIEs, registrierte Trade Repositories und Rating-Agenturen melden im Enhanced-Verfahren; das bisherige CRA-Regime entfällt.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Übrige Firmen",
+    "note": "Part-4A-Firmen im Standard Reporting",
+    "detail": "Alle Firmen mit Part 4A permission außerhalb der Enhanced-Gruppe melden einmalig per Kurzreport, ohne Update-Pflicht.",
+    "status": "betroffen"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Kap. 3, Rn. 3.3",
+    "title": "Definition des operational incident",
+    "text": "Ein Betriebsvorfall ist ein einzelnes Ereignis oder eine Reihe verknüpfter Ereignisse, die den Betrieb so stört, dass der Service für einen externen Endnutzer gestört wird oder Verfügbarkeit, Authentizität, Integrität oder Vertraulichkeit seiner Daten betroffen ist. Gemeldet werden nur eingetretene Vorfälle, die mindestens eine Schwelle erfüllen. Institute müssen ihre Vorfalldefinition daran ausrichten."
+   },
+   {
+    "ref": "Rn. 3.4 bis 3.6",
+    "title": "Verknüpfte Ereignisse und externe Endnutzer",
+    "text": "Verknüpfte Ereignisse umfassen kumulative Wirkungen, oft mit gleicher Ursache, etwa Drittanbieterausfall mit Folgewirkungen. Beispiele: Cloud-Ausfall plus fehlgeschlagenes Failover; falsche Konfigurationsdatei, Abstimmungsfehler und falsche Settlement-Anweisungen. Endnutzer müssen identifizierbar sein und können Verbraucher, Geschäftskunden, Marktteilnehmer, Trustees, Aufsichtsbehörden oder Konzernmitglieder sein."
+   },
+   {
+    "ref": "Rn. 3.7, 3.8",
+    "title": "Unabhängig von Important Business Services",
+    "text": "Die Bewertung gilt unabhängig davon, ob ein Important Business Service (IBS) betroffen ist. Beispiele: Ransomware-Angriff auf ein Kundenportal mit Datenabfluss; Ausfall des Payment-Routings mit Folgen für nicht als IBS eingestufte Services. Wo relevant, erwartet die FCA die Meldung vor einer Verletzung der Impact Tolerance. Firmen dürfen eigene Frameworks und IBS-Überwachung nutzen."
+   },
+   {
+    "ref": "Rn. 3.9 bis 3.11",
+    "title": "Near Misses und geplante Unterbrechungen",
+    "text": "Near Misses, etwa eine abgewehrte DDoS-Attacke oder ein eingedämmter Vorfall unter den Schwellen, laufen nicht über SUP 15.18, sind aber auf Meldung nach SUP 15.3.1R und Principle 11 über den üblichen Aufsichtskanal zu prüfen. Geplante, kontrollierte Unterbrechungen sind keine Vorfälle, es sei denn, ein Update scheitert und eine Schwelle wird erreicht (Beispiel: gescheitertes IT-Upgrade der Mobile-Banking-App)."
+   },
+   {
+    "ref": "Kap. 4, Rn. 4.2 bis 4.5",
+    "title": "Drei Schwellen und Beurteilungsfaktoren",
+    "text": "Meldepflicht besteht, wenn die Firma vernünftigerweise ein Risiko annimmt für: nicht leicht behebbare, untragbare Verbraucherschäden; die Solidität der Firma oder anderer Marktteilnehmer; Marktstabilität, Marktintegrität oder Vertrauen ins britische Finanzsystem (SUP 15.18.6R(1)). Faktoren: Auswirkung auf Endnutzer und Sektor, Reputation, Erfüllung rechtlicher Pflichten, Servicefähigkeit, Datenschutzgüter, interne Klassifizierung. Keine Checkliste."
+   },
+   {
+    "ref": "Rn. 4.6, 4.7",
+    "title": "Zusatzfaktoren und Fallbeispiele für PSPs",
+    "text": "PSPs berücksichtigen zusätzlich den Anteil betroffener Transaktionen, Anteil und Art betroffener Zahlungsdienstnutzer, Ausfallzeit und Folgen für Vertriebskanäle. Beispiele meldepflichtiger Fälle: Cyber-Vorfall über 2 Stunden, über 10 % der Transaktionen, über 100.000 GBP, über 10 % bzw. über 5.000 Nutzer; Softwareänderung mit über 25 % bzw. über 5.000.000 GBP; Drittanbieterfehler mit über 25 % bzw. über 50.000 Nutzern."
+   },
+   {
+    "ref": "Kap. 5",
+    "title": "Zwei Meldestufen und Fristlogik",
+    "text": "Standard- und Enhanced-Reports laufen über Connect. Firmen im Standard Reporting dürfen freiwillig einen Enhanced-Report abgeben. Enhanced umfasst drei Phasen. Im Initial-Report sind nicht alle Fragen verpflichtend, verfügbare Informationen sind aber anzugeben. Meldung innerhalb von 24 Stunden nach Feststellung der Schwelle, ohne 24 Stunden abzuwarten; PSPs innerhalb von 4 Stunden nach erster Erkennung."
+   },
+   {
+    "ref": "Kap. 6, Table 1",
+    "title": "Standard Report: Pflichtfelder",
+    "text": "Einmaliger Report ohne Update-Pflicht. Pflicht: Status (open, resolved, closed nach FSB FIRE), Trigger, Vorfalltyp (Disruption oder Data loss), Titel, Beschreibung, Severity (low, medium, high), Erkennungszeit, geplante und ergriffene Maßnahmen; bei Behebung die Resolution-Zeit. Optional: Ursache, Herkunft, geschätzte Lösungszeit, Anhänge. Bei Drittanbieter-Herkunft Pflicht: Name; LEI oder 'N/A'."
+   },
+   {
+    "ref": "Kap. 7, Rn. 7.3 bis 7.14",
+    "title": "Enhanced Report: drei Phasen",
+    "text": "Initial: sobald praktikabel, erwartet binnen 24 Stunden (PSPs 4 Stunden nach SUP 15.14.18DD, zugleich Meldung nach Regulation 99(1) PSR). Intermediate: Update bei jeder wesentlichen Änderung, etwa Ursache identifiziert, deutlich schwerere Auswirkung, weitere Aufsichtsschwelle, BCP/DR aktiviert, Behebung. Final: binnen 30 Arbeitstagen nach Behebung, bei Ausnahmen spätestens nach 60 Arbeitstagen. Bei Behebung vor der Erstmeldung entfällt Intermediate."
+   },
+   {
+    "ref": "Rn. 7.15 bis 7.17",
+    "title": "Doppelt regulierte Firmen",
+    "text": "FCA- und PRA-Schwellen sind getrennt zu prüfen; ein Vorfall kann beide, eine oder nacheinander erreichen. Es gibt nur einen Report, die Empfänger werden darin gewählt. Erreicht der Vorfall später die Schwelle des anderen Regulators, meldet die Firma dies in der Intermediate-Phase, nicht mit einer zweiten Erstmeldung."
+   },
+   {
+    "ref": "Rn. 7.18, Table 2",
+    "title": "Enhanced Report: Felder",
+    "text": "Zusätzlich zu Standard-Feldern: Empfängerbehörde, PSR-Kennzeichen, Public reaction, External communication, andere benachrichtigte Stellen, Entdeckungsmethode, betroffene Business Services mit IBS-Einstufung, Impact-Tolerance-Verbrauch in Prozent, Downtime, betroffene Nutzer und Transaktionen (Anzahl, Prozent, Wert), geografische Ausbreitung, Betroffenentypen, bestätigte Ursache, Lessons Learned, Abhilfemaßnahmen mit Fertigstellungsdatum. Für PSD2-Meldende sind Nutzer- und Transaktionsfelder früher Pflicht."
+   }
+  ],
+  "todos": [
+   "Vorfalldefinition, die drei Schwellen und die Beurteilungsfaktoren in Incident-Management- und Eskalationsprozess übernehmen und die interne Severity-Skala auf low, medium, high nach FSB FIRE abbilden.",
+   "Meldeprozess für Connect aufbauen: Fristen (24 Stunden, PSPs 4 Stunden, Final 30 bzw. 60 Arbeitstage), Update-Trigger und Verantwortlichkeiten festlegen, bevor die Regeln am 18.03.2027 gelten.",
+   "Datenerhebung für Pflichtfelder sicherstellen, darunter Betroffenenzahlen, Transaktionswerte, Impact-Tolerance-Verbrauch und LEI von Drittanbietern.",
+   "Für doppelt regulierte Firmen den gemeinsamen FCA/PRA-Report samt Schwellenprüfung beider Behörden und Ablauf bei späterer Schwellenerfüllung dokumentieren."
+  ],
+  "timeline": [
+   {
+    "date": "18.03.2026",
+    "label": "FG26/3 veröffentlicht",
+    "kind": "kern"
+   },
+   {
+    "date": "18.03.2027",
+    "label": "Neues Melderegime gilt",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "1 Introduction",
+    "items": [
+     "Die Guidance beschreibt, wie Firmen die Pflicht zur Meldung von Betriebsvorfällen erfüllen sollen[1].",
+     "Firmen sollen klare Verantwortlichkeit für die Erfüllung der Pflichten festlegen[1].",
+     "Standard-Firmen sind alle Firmen mit Part 4A permission außer den Enhanced-Firmen[1].",
+     "Enhanced-Firmen sind etwa Banken, Building Societies, Solvency-II-Firmen, CASS large firms, PSPs, UK RIEs, Trade Repositories und Rating-Agenturen[1].",
+     "Zu lesen ist die Guidance mit PS26/2, SUP 15.18 und für doppelt regulierte Firmen mit PRA SS1/26[1]."
+    ]
+   },
+   {
+    "heading": "2 Background",
+    "items": [
+     "Vorfälle können Verbraucher schädigen, Marktvertrauen beeinträchtigen und das Finanzsystem stören; die FCA braucht zeitnahe, strukturierte Informationen[1].",
+     "PS26/2 führt Definition, Schwellen und ein standardisiertes Verfahren mit Standard- und Enhanced-Gruppe ein[1].",
+     "Ab 18.03.2027 ersetzt der Rahmen die getrennten Regime für PSPs und registrierte Rating-Agenturen[1].",
+     "Doppelt regulierte Firmen nutzen ein einziges Meldesystem und beachten die Schwellen beider Regulatoren[1]."
+    ]
+   },
+   {
+    "heading": "3 Definition of 'operational incident'",
+    "items": [
+     "Verknüpfte Ereignisse umfassen kumulative Wirkungen mit meist gleicher Ursache[1].",
+     "Externe Endnutzer müssen identifizierbar sein; auch Konzernmitglieder und Aufsichtsbehörden zählen[1].",
+     "Die Beurteilung hängt nicht von einem betroffenen IBS ab; Meldung soll vor Verletzung der Impact Tolerance erfolgen[1].",
+     "Near Misses fallen nicht unter SUP 15.18, sind aber nach SUP 15.3.1R und Principle 11 zu prüfen[1].",
+     "Geplante Unterbrechungen sind keine Vorfälle, solange sie planmäßig verlaufen[1]."
+    ]
+   },
+   {
+    "heading": "4 Thresholds and factors to consider",
+    "items": [
+     "Drei Schwellen: Verbraucherschaden, Solidität (safety and soundness), Marktstabilität[1].",
+     "Doppelt regulierte Firmen prüfen zusätzlich die PRA-Schwellen und melden mit einem Report an beide[1].",
+     "Sechs Beispielfaktoren sind keine Checkliste; eigene Frameworks sind zulässig, wenn sie zu den Schwellen passen[1].",
+     "PSPs berücksichtigen Transaktions- und Nutzeranteile, Downtime und Vertriebskanäle; drei Fallstudien nennen Größenordnungen[1]."
+    ]
+   },
+   {
+    "heading": "5 Overall approach to incident reporting",
+    "items": [
+     "Standard- und Enhanced-Reports erfolgen in Connect; freiwilliger Enhanced-Report ist möglich[1].",
+     "Standard ist ein einzelner Basisreport; die FCA kann nachfragen[1].",
+     "Enhanced läuft in den Phasen initial, intermediate und final[1].",
+     "Meldung binnen 24 Stunden nach Schwellenfeststellung, aber ohne bewusstes Abwarten; PSPs binnen 4 Stunden[1]."
+    ]
+   },
+   {
+    "heading": "6 Standard incident reporting",
+    "items": [
+     "Keine Update-Pflicht nach Einreichung[1].",
+     "Pflichtfelder: Status, Trigger, Typ, Titel, Beschreibung, Severity, Erkennungszeit, geplante und ergriffene Maßnahmen[1].",
+     "Bei Behebung ist die Resolution-Zeit Pflicht[1].",
+     "Optionale Felder: geschätzte Lösungszeit, Ursache, Herkunft, Anhänge; bei Drittanbietern Pflichtangabe des Namens, LEI oder 'N/A'[1]."
+    ]
+   },
+   {
+    "heading": "7 Enhanced incident reporting",
+    "items": [
+     "Initial: sobald praktikabel, erwartet binnen 24 Stunden; PSPs binnen 4 Stunden, zugleich Meldung nach Regulation 99(1) PSR[1].",
+     "Bei besonders dringenden Vorfällen soll vorab der FCA-Ansprechpartner informiert werden; Meldefristen bleiben bestehen[1].",
+     "Intermediate: Update bei jeder wesentlichen Änderung, auch mehrfach[1].",
+     "Final: binnen 30 Arbeitstagen, bei Ausnahmen höchstens 60 Arbeitstage, etwa bei unbekannter Ursache oder Abhängigkeit von Dritten[1].",
+     "Dual regulierte Firmen reichen nur einen Report ein und ergänzen den zweiten Regulator über die Intermediate-Phase[1].",
+     "Table 2 enthält Felder zu Impact-Tolerance-Verbrauch, betroffenen Nutzern und Transaktionen, Ausbreitung, Lessons Learned und Abhilfemaßnahmen[1]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Müssen Near Misses über SUP 15.18 gemeldet werden?",
+    "a": "Nein. Abgewehrte oder unter den Schwellen eingedämmte Vorfälle laufen nicht über SUP 15.18, sind aber nach SUP 15.3.1R und Principle 11 über den Aufsichtskanal zu prüfen[1]."
+   },
+   {
+    "q": "Welche Fristen gelten für die Meldung?",
+    "a": "Erstmeldung sobald praktikabel, erwartet binnen 24 Stunden nach Schwellenfeststellung; PSPs binnen 4 Stunden nach Erkennung. Schlussmeldung binnen 30 Arbeitstagen, höchstens 60[1]."
+   },
+   {
+    "q": "Wie melden doppelt regulierte Firmen?",
+    "a": "Sie reichen einen einzigen Report ein und wählen die Regulatoren aus. Erreicht der Vorfall später die Schwelle des anderen, folgt ein Intermediate-Update statt einer zweiten Erstmeldung[1]."
+   }
+  ],
+  "impact": "hoch",
+  "open_points": [
+   "Die Quelle nennt den Geltungsbeginn 18.03.2027 nur für das Ersetzen der PSP- und CRA-Regime; ein allgemeiner Stichtag für alle Firmen steht nicht im Text.",
+   "Der Wortlaut von SUP 15.18, PS26/2 und PRA SS1/26 liegt nicht vor; Details sind dort zu prüfen.",
+   "Das Quelldokument verweist auf eine separate Vorlage (template); deren Inhalt ist nicht Teil der Quelle."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Schwellenbewertung nach SUP 15.18.6R(1)",
+     "change": "Institute müssen bei jedem Vorfall dokumentiert beurteilen, ob vernünftigerweise ein Risiko für Verbraucherschaden, Solidität oder Marktstabilität besteht, auch ohne betroffenen Important Business Service[1].",
+     "steps": [
+      "Der Incident-Manager hält die Bewertung der drei Schwellen anhand der sechs Faktoren aus Rn. 4.4 in einem Pflichtformular je Vorfall fest.",
+      "Die Compliance dokumentiert, warum ein Vorfall als nicht meldepflichtig eingestuft wurde, damit die Entscheidung gegenüber der FCA nachvollziehbar ist.",
+      "Doppelt regulierte Firmen ergänzen die PRA-Schwellen im selben Formular und halten fest, welche Regulatoren zu adressieren sind.",
+      "Die Bewertung wird vor Verletzung der Impact Tolerance ausgelöst, wo ein IBS-Rahmen besteht."
+     ]
+    },
+    {
+     "name": "Fristüberwachung der Meldephasen",
+     "change": "Die Erstmeldung muss sobald praktikabel erfolgen, erwartet binnen 24 Stunden, bei PSPs binnen 4 Stunden; die Schlussmeldung binnen 30, höchstens 60 Arbeitstagen[1].",
+     "steps": [
+      "Das Incident-Tool startet beim Erreichen einer Schwelle einen Timer für die 24-Stunden-Erwartung, PSPs für 4 Stunden ab Erkennung.",
+      "Die Fachverantwortlichen legen fest, wer bei Fristrisiko vorab den FCA-Ansprechpartner telefonisch oder per E-Mail informiert.",
+      "Das Tool erzeugt nach Behebung eine Aufgabe mit Fälligkeit nach 30 Arbeitstagen und eine Eskalation bei Fristverlängerung bis 60 Arbeitstage."
+     ]
+    },
+    {
+     "name": "Update-Trigger für Intermediate-Reports",
+     "change": "Jede wesentliche Änderung des Vorfallstatus erfordert ein Update, etwa Ursache identifiziert, stärkere Auswirkung, neue Aufsichtsschwelle, BCP/DR-Aktivierung oder Behebung[1].",
+     "steps": [
+      "Der Incident-Prozess definiert die fünf Trigger aus Rn. 7.10 als Pflichtpunkte im Vorfall-Log.",
+      "Der Meldeverantwortliche prüft bei jeder Statusänderung, ob ein Update in Connect nötig ist, und dokumentiert das Ergebnis.",
+      "Bei zunächst einseitiger Meldung an einen Regulator wird ein späterer Schwellentreffer über die Intermediate-Phase gemeldet."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Incident-Meldung in Connect",
+     "change": "Standard- und Enhanced-Reports müssen in Connect eingereicht werden, mit festen Feldern nach FSB FIRE Taxonomy[1].",
+     "steps": [
+      "Die Incident-Verantwortlichen legen die Zuordnung zur Standard- oder Enhanced-Gruppe nach SUP 15.18.3R fest und dokumentieren sie.",
+      "Das Team richtet Connect-Zugänge und Vertretungen ein, damit Meldungen außerhalb der Bürozeiten möglich sind.",
+      "Die interne Severity-Skala wird auf low, medium, high abgebildet und im Meldeprozess verankert."
+     ]
+    },
+    {
+     "name": "Datenerhebung für Enhanced-Felder",
+     "change": "Im Final-Report sind Nutzer- und Transaktionszahlen, Impact-Tolerance-Verbrauch, Downtime, bestätigte Ursache, Lessons Learned und Abhilfemaßnahmen mit Datum Pflicht[1].",
+     "steps": [
+      "Die IT liefert aus Monitoring die Zahl und den Wert betroffener Transaktionen sowie die Downtime je Business Service.",
+      "Das Operational-Resilience-Team berechnet den Impact-Tolerance-Verbrauch in Prozent je Metrik.",
+      "Das Post-Incident-Review erfasst Lessons Learned und Abhilfemaßnahmen mit Fertigstellungsdatum."
+     ]
+    },
+    {
+     "name": "Drittanbieter-Vorfälle",
+     "change": "Bei Herkunft Third Party müssen Name und LEI des Anbieters (oder 'N/A') gemeldet werden; Abhängigkeit von Dritten kann die Schlussmeldung verzögern[1].",
+     "steps": [
+      "Das Auslagerungsmanagement pflegt LEI und Ansprechpartner aller Anbieter zentral.",
+      "Verträge werden auf Pflichten zur schnellen Lieferung von Ursacheninformationen geprüft.",
+      "Bei verzögerter Anbieter-Information begründet die Firma gegenüber der FCA den Fristbedarf bis 60 Arbeitstage."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Incident-Management-Richtlinie",
+     "change": "Vorfalldefinition, Schwellen, Near-Miss-Behandlung und Abgrenzung geplanter Unterbrechungen müssen sich an FG26/3 orientieren[1].",
+     "steps": [
+      "Die Richtlinie übernimmt die Definition samt verknüpften Ereignissen und externen Endnutzern.",
+      "Sie regelt, dass Near Misses nach SUP 15.3.1R und Principle 11 über den Aufsichtskanal geprüft werden.",
+      "Sie benennt klare Verantwortlichkeiten für Bewertung und Meldung, wie in Rn. 1.2 erwartet."
+     ]
+    },
+    {
+     "name": "Eskalations- und Krisenmanagementkonzept",
+     "change": "Die Severity-Stufen low, medium und high der Meldung knüpfen an Eskalationsebenen an[1].",
+     "steps": [
+      "Das Konzept ordnet jede interne Stufe einer Meldestufe nach FSB FIRE zu.",
+      "Es legt fest, ab welcher Stufe der Meldeverantwortliche automatisch eingebunden wird.",
+      "Es regelt die Vorabinformation des Aufsichtskontakts bei besonders dringenden Vorfällen."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Verantwortet Schwellenbewertung, Meldeentscheidung und Kontakt zur FCA, bei Dual-Regulierung auch zur PRA.",
+     "workload": "hoch"
+    },
+    {
+     "name": "IT",
+     "detail": "Liefert Vorfall-, Transaktions- und Downtime-Daten und führt das Post-Incident-Review.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Zentrales Auslagerungsmanagement",
+     "detail": "Stellt Drittanbieterdaten und LEI bereit und holt Ursacheninformationen von Dienstleistern ein.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Vorstand / Aufsichtsrat",
+     "detail": "Muss klare Verantwortlichkeit für die Meldepflichten festlegen.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Interne Revision",
+     "detail": "Prüft Meldeprozess, Fristeneinhaltung und Dokumentation der Schwellenentscheidungen.",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originaldokument (PDF)",
+    "url": "https://www.fca.org.uk/publication/finalised-guidance/fg26-3.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-02",
+   "model": "sonnet",
+   "source": "PDF, 1 Quelle(n), 57596 Zeichen, gekürzt auf 57691",
+   "dropped": 0,
+   "tokens": 34642
+  }
+ },
+ "ukincident-2026-03-18-fca-guidance-zur-meldung-wesentlicher-drittbeziehungen-fg26-4": {
+  "h1": "FCA-Guidance zu wesentlichen Drittbeziehungen (FG26/4)",
+  "seo_title": "Material Third Party Reporting: FCA FG26/4",
+  "meta_description": "FG26/4 der FCA erläutert Wesentlichkeit, Anzeige und jährliches Register für Drittbeziehungen samt Template-Feldern, 90 Tage Einreichfrist.",
+  "lead": "Die FCA hat im März 2026 die finalisierte Guidance FG26/4 zur Meldung wesentlicher Drittbeziehungen veröffentlicht. Sie richtet sich an britische Finanzunternehmen und erklärt Bewertung, Anzeige und Registerpflicht.",
+  "aka": [
+   "FG26/4",
+   "Material Third Party Reporting",
+   "Wesentliche Drittbeziehungen FCA",
+   "SUP 15.19 SUP 16.33",
+   "Material third party register"
+  ],
+  "summary": "FG26/4 legt dar, wie Unternehmen wesentliche Drittbeziehungen (Outsourcing und Nicht-Outsourcing) bewerten. Maßgeblich ist die Handbook-Definition, die Beurteilung erfolgt im Einzelfall[1].\n\nNeue oder wesentlich geänderte wesentliche Drittbeziehungen sind nach SUP 15.19 frühzeitig anzuzeigen, vor internen oder externen Bindungen. Feste Fristen gibt es nicht, die FCA genehmigt die Anzeigen nicht[1].\n\nNach SUP 16.33 ist jährlich ein Register einzureichen. Die FCA lädt dazu ein, die Unternehmen haben dann 90 Kalendertage. Die Daten gelten zum 31. Dezember des Vorjahres[1].\n\nFCA, PRA und Bank of England nutzen eine gemeinsame Vorlage und ein Portal. Anzeigen laufen über FCA Connect, das Register über FCA RegData[1].\n\nDie Guidance beschreibt alle Datenfelder der Vorlage mit Pflichtstatus, Formaten und Beispielen. Fehlerhafte Einreichungen kann die FCA zur Neueinreichung auffordern[1].",
+  "overview": [
+   "Die FCA will Sicht auf alle wesentlichen Drittbeziehungen haben, ob Outsourcing oder nicht. Grundlage ist PS26/2, das den Anzeigeumfang erweitert hat. Ziel sind das Verständnis von Einzelrisiken und systemischen Konzentrationsrisiken sowie die Identifizierung möglicher Critical Third Parties (CTPs), die die FCA dem Treasury zur Benennung empfehlen kann[1].",
+   "Die Guidance deckt Wesentlichkeitsbewertung, Definitionen, Beispiele und das Ausfüllen und Einreichen der Vorlagen ab. Sie ist im Zusammenhang mit PS26/2, SUP 15.19, SUP 16.33 und PRA SS2/21 zu lesen. Der Anwendungsbereich weicht teils von FG26/3 zur Meldung von Betriebsvorfällen ab. Individuelle Firmendaten teilt die FCA nicht[1]."
+  ],
+  "facts": [
+   {
+    "label": "Kennung",
+    "value": "FG26/4, Finalised Guidance, März 2026"
+   },
+   {
+    "label": "Herausgeber",
+    "value": "Financial Conduct Authority"
+   },
+   {
+    "label": "Rechtsgrundlage",
+    "value": "SUP 15.19 (Anzeige), SUP 16.33 (Register)"
+   },
+   {
+    "label": "Registerfrist",
+    "value": "90 Kalendertage ab Einladung der Aufsicht"
+   },
+   {
+    "label": "Stichtag Register",
+    "value": "31. Dezember des Vorjahres"
+   },
+   {
+    "label": "Meldewege",
+    "value": "FCA Connect (Anzeige), FCA RegData (Register)"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Banken",
+    "note": "Banken und Building Societies",
+    "detail": "Banken und Building Societies fallen in den Anwendungsbereich. Intragroup-Beziehungen sind nur bei externer Abhängigkeit zu melden.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Wertpapierfirmen",
+    "note": "Designated investment firms, CASS large",
+    "detail": "Designated investment firms und CASS large firms sind genannt. Auch Enhanced scope SMCR firms sind erfasst.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Versicherer",
+    "note": "Solvency II firms",
+    "detail": "Solvency II firms sind erfasst. Aggregatoren und Delegated Underwriting gelten als Beispiele für Nicht-Outsourcing.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Zahlungsinstitute",
+    "note": "E-Geld- und Zahlungsinstitute",
+    "detail": "Zugelassene E-Geld-Institute und Zahlungsinstitute sind genannt.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Infrastrukturen",
+    "note": "UK RIEs, Consolidated tape providers",
+    "detail": "UK RIEs und Consolidated tape providers sind erfasst. UK RIEs melden auch Intragroup-Beziehungen ohne externe Abhängigkeit.",
+    "status": "betroffen"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Kap. 2, Rn. 2.2",
+    "title": "Erweiterung auf Nicht-Outsourcing",
+    "text": "Anzeigepflichtig sind wesentliche Outsourcing- und Nicht-Outsourcing-Beziehungen, zusammen 'material third party arrangements'. Institute müssen ihr Inventar daher über klassisches Outsourcing hinaus auf Hardware, Software, ICT-Produkte, KI-Modelle und ähnliche Bezüge ausdehnen[1]."
+   },
+   {
+    "ref": "Rn. 3.4, 3.5",
+    "title": "Definitionen",
+    "text": "Eine wesentliche Drittbeziehung liegt vor, wenn Störung oder Ausfall untragbaren Schaden für Kunden, ein Risiko für das britische Finanzsystem oder ernste Zweifel an Threshold Conditions, Principles oder SYSC 15A auslösen könnte. Die Definition umfasst Sub-Contractor und Konzernunternehmen[1]."
+   },
+   {
+    "ref": "Rn. 3.13, 3.14",
+    "title": "Bewertungsfaktoren",
+    "text": "Zu beurteilen sind Bezug zu regulierten Tätigkeiten, Größe und Komplexität, Auswirkungen auf Kontinuität, Compliance, Audit, Datenschutz, Skalierbarkeit sowie Substituierbarkeit und Rückholung. Eskalation an Geschäftsleitung oder Board und erhöhte Due Diligence sind Indizien[1]."
+   },
+   {
+    "ref": "Rn. 3.16, 3.18",
+    "title": "Beispiele wesentlich und nicht wesentlich",
+    "text": "Normalerweise wesentlich sind Rechenzentren, Cloud, Hosting, Managed Services, DDoS-Schutz, Zahlungs- und Abwicklungsdienste, KI im Handel, Echtzeit-Marktdaten und Bargeldtransport. Regelmäßig nicht wesentlich sind Basisversorger, Beratung, Beschaffung von Waren, Datenkäufe bei Data Brokern und Analysetools[1]."
+   },
+   {
+    "ref": "Rn. 3.9 bis 3.11, 3.17",
+    "title": "Intragroup",
+    "text": "Intragroup-Beziehungen sind nach gleichem Maßstab zu bewerten. Melden müssen die meisten Institute sie nur bei externer Abhängigkeit, UK RIEs immer. Für ring-fenced bodies gelten PRA-Ausnahmen nach SUP 15.19.7R(2)[1]."
+   },
+   {
+    "ref": "Rn. 4.3, 4.5 bis 4.8",
+    "title": "Anzeige",
+    "text": "Anzuzeigen sind geplante Beziehungen und wesentliche Änderungen, etwa Leistungsumfang, Datenort, Eigentümer oder Finanzlage des Dienstleisters, Wechsel von Dienstleister oder Key Sub-Contractor. Drittlandzweigstellen sind von der Anzeige ausgenommen. Die FCA genehmigt nicht und antwortet möglicherweise nicht[1]."
+   },
+   {
+    "ref": "Rn. 5.1 bis 5.6, 7.4, 7.5",
+    "title": "Jährliches Register",
+    "text": "Das Register wird jährlich auf Einladung eingereicht, 90 Kalendertage, Stand 31. Dezember des Vorjahres. Drittlandzweigstellen müssen es einreichen. Eine Registerneueinreichung bei jeder Anzeige ist nicht nötig[1]."
+   },
+   {
+    "ref": "Rn. 6.3 bis 6.7",
+    "title": "Gemeinsame Vorlage",
+    "text": "FCA, PRA und Bank of England nutzen eine Vorlage. Einmalige Einreichung bei der FCA genügt, die Weitergabe erfolgt durch die FCA. Felder sind je nach Register oder Anzeige Required, Optional oder N/A[1]."
+   },
+   {
+    "ref": "Rn. 6.4 bis 6.6",
+    "title": "Formatvorgaben",
+    "text": "Resubmission droht bei fehlenden Pflichtfeldern, überschriebenen Dropdowns oder mehreren Werten in einer Zelle. Vor Einreichung ist der Tab 'Checks' zu nutzen[1]."
+   },
+   {
+    "ref": "Felder 2.01 bis 2.14",
+    "title": "Vertragsfelder",
+    "text": "Gefordert sind eindeutige Vertragsreferenz, Rechtsname, LEI oder 'N/A', Outsourcing-Kennzeichnung, Servicetyp, Cloud-Modell, Lieferkettenrang (0 intragroup, 1 direkter Dienstleister, 2 Vierte Partei), Daten, Kündigungsfristen in Kalendertagen und Recht. Evergreen-Verträge erhalten 9999-12-31[1]."
+   },
+   {
+    "ref": "Felder 3.01 bis 3.15",
+    "title": "Wesentlichkeit und Impact Tolerance",
+    "text": "Anzugeben sind Wesentlichkeitsgrund, Funktionskategorie, Unterstützung eines Important Business Service, Core-Element sowie Impact Tolerances in Stunden je Aufsicht, Datenspeicher- und Leistungsländer (typisch 5 bis 10) und der jährliche Vertragswert in GBP[1]."
+   },
+   {
+    "ref": "Felder 4.01 bis 5.03",
+    "title": "Risiko, Audit, Substituierbarkeit",
+    "text": "Erfasst werden Risikobewertung, Audit, Finanz- und Cyber-Due-Diligence mit Datum und Ergebnis (nicht erfolgt: 9999-01-01), Regelkonformität, SMF-Freigabe, Governance-Datum sowie Substituierbarkeit, Rückholbarkeit und Auswirkung einer Beendigung nach eigener Methodik[1]."
+   }
+  ],
+  "todos": [
+   "Inventar aller Drittbeziehungen gegen die Handbook-Definition und die Beispiele in Rn. 3.16 und 3.18 abgleichen und Wesentlichkeit je Vertrag dokumentieren.",
+   "Prozess für die Vorab-Anzeige neuer oder wesentlich geänderter Beziehungen vor Vertragsbindung einrichten.",
+   "Registerdaten gegen Felder 1.01 bis 5.03 abgleichen und Lücken, etwa Impact Tolerances, LEI und Auditdaten, schließen.",
+   "Mehrfachwerte zeilenweise aufbereiten und vor Einreichung den Tab 'Checks' nutzen."
+  ],
+  "timeline": [
+   {
+    "date": "18.03.2026",
+    "label": "FG26/4 veröffentlicht",
+    "kind": "kern"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "1 Introduction",
+    "items": [
+     "Die Guidance erläutert Wesentlichkeitsprüfung, Handbook-Definitionen, Beispiele und das Ausfüllen der Vorlagen[1].",
+     "Betroffen sind unter anderem Enhanced scope SMCR firms, Banken, Building Societies, Solvency II firms, CASS large firms, UK RIEs, E-Geld- und Zahlungsinstitute und Consolidated tape providers[1].",
+     "Der Anwendungsbereich weicht teils von FG26/3 ab[1]."
+    ]
+   },
+   {
+    "heading": "2 Background",
+    "items": [
+     "Die FCA will Sicht auf alle wesentlichen Drittbeziehungen, angelehnt an FSB-Toolkit, BCBS-Prinzipien und das DORA-Informationsregister[1].",
+     "PS26/2 erweiterte die Anzeigen auf Nicht-Outsourcing[1].",
+     "Ein einheitliches Template wird von FCA, PRA und Bank of England gemeinsam genutzt. Einzeldaten werden nicht geteilt[1]."
+    ]
+   },
+   {
+    "heading": "3 Identifying material third parties",
+    "items": [
+     "Definitionen für Third party arrangement und Material third party arrangement[1].",
+     "Intragroup-Beziehungen sind nicht automatisch weniger riskant und nur bei externer Abhängigkeit zu melden, UK RIEs ausgenommen[1].",
+     "Bewertungsfaktoren, Indikatoren, normalerweise wesentliche Beispiele und nicht meldepflichtige Beispiele[1].",
+     "Institute entwickeln eigene Bewertungsprozesse in der Third-Party-Risk-Policy[1]."
+    ]
+   },
+   {
+    "heading": "4 Material third party notifications",
+    "items": [
+     "SUP 15.19.1R-Unternehmen müssen anzeigen, Drittlandzweigstellen nicht[1].",
+     "Eine wesentliche Änderung verändert Art, Umfang oder Komplexität der Risiken[1].",
+     "Keine festen Fristen, aber Anzeige vor internen oder externen Bindungen. Keine Genehmigung[1]."
+    ]
+   },
+   {
+    "heading": "5 Material third party register",
+    "items": [
+     "Pflicht nach SUP 16.33, jährlich, im Standardformat[1].",
+     "Drittlandzweigstellen sind einbezogen[1].",
+     "Einreichung auf Einladung binnen 90 Kalendertagen[1]."
+    ]
+   },
+   {
+    "heading": "6 Filling in the notification and register templates",
+    "items": [
+     "Einmalige Einreichung, Weitergabe an PRA und Bank of England[1].",
+     "Feldtabelle mit Pflichtstatus für Register und Anzeige[1].",
+     "Mehrfachantworten in getrennten Zeilen, typische Fehler und 'Other' mit Beschreibung[1]."
+    ]
+   },
+   {
+    "heading": "7 Submitting a material third party notification and register",
+    "items": [
+     "Anzeige über FCA Connect, Register über FCA RegData[1].",
+     "Registerstand ist der 31. Dezember des Vorjahres[1]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Wer muss ein Register einreichen?",
+    "a": "Die in SUP 16.33.1R genannten Unternehmen, einschließlich Drittlandzweigstellen. Die Einreichung erfolgt auf Einladung binnen 90 Kalendertagen[1]."
+   },
+   {
+    "q": "Wann ist eine Anzeige fällig?",
+    "a": "Frühzeitig vor internen oder externen Bindungen. Feste Fristen gibt es nicht[1]."
+   },
+   {
+    "q": "Sind Intragroup-Beziehungen meldepflichtig?",
+    "a": "Meist nur bei externer Abhängigkeit. UK RIEs melden sie immer[1]."
+   }
+  ],
+  "impact": "mittel",
+  "open_points": [
+   "Der Termin der ersten Registereinladung und das Fenster stehen nicht in der Quelle. Das Datum 18.03.2027 der Seite ist dort nicht belegt.",
+   "Die Flussdiagramme (Figure 1 und 2) sind im Quelltext nicht lesbar.",
+   "Die Taxonomie der Dropdown-Werte liegt der Quelle nicht bei."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Wesentlichkeitsbewertung je Drittbeziehung",
+     "change": "Institute müssen jede Drittbeziehung im Einzelfall anhand der Handbook-Definition und der Faktoren in Rn. 3.13 bewerten und dies dokumentieren, da die Beispiele nur Orientierung bieten.",
+     "steps": [
+      "Das Third-Party-Inventar um Nicht-Outsourcing-Beziehungen wie Software, ICT-Produkte und KI-Modelle erweitern.",
+      "Je Vertrag Bewertung nach Rn. 3.13 mit Substituierbarkeit und Rückholbarkeit dokumentieren.",
+      "Ergebnis und Datum der Bewertung für Feld 3.02 vorhalten."
+     ]
+    },
+    {
+     "name": "Vorab-Anzeige wesentlicher Änderungen",
+     "change": "Anzeigen sind vor interner oder externer Bindung einzureichen, wesentliche Änderungen wie Datenortwechsel oder Subunternehmerwechsel lösen ebenfalls Anzeigen aus.",
+     "steps": [
+      "Im Vertragsgenehmigungsprozess einen Meilenstein für die FCA-Anzeige vor Unterzeichnung setzen.",
+      "Auslöser aus Rn. 4.6 als Checkliste im Change-Prozess hinterlegen.",
+      "Nachweis der Einreichung über FCA Connect ablegen."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Jährliche Registereinreichung",
+     "change": "Das Register muss in 90 Kalendertagen nach Einladung mit Stand 31. Dezember des Vorjahres im Standardformat eingereicht werden.",
+     "steps": [
+      "Datenverantwortliche je Feldgruppe 1 bis 5 benennen.",
+      "Mehrfachwerte in getrennten Zeilen aufbereiten und Dropdowns verwenden.",
+      "Tab 'Checks' ausführen und Befunde beheben, bevor FCA RegData genutzt wird."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Third-Party-Risk-Policy",
+     "change": "Die Policy muss den eigenen Wesentlichkeitsprozess, Anzeige- und Registerprozess abbilden.",
+     "steps": [
+      "Wesentlichkeitskriterien an Rn. 3.13 und 3.14 ausrichten.",
+      "Zuständigkeiten für Anzeige und Register festlegen.",
+      "Regelung zur Intragroup-Behandlung aufnehmen."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Steuert Wesentlichkeitsbewertung, Anzeigen und Registerkonformität.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Zentrales Auslagerungsmanagement",
+     "detail": "Pflegt Inventar, Vertragsdaten, Kündigungsfristen und Lieferkettenränge.",
+     "workload": "hoch"
+    },
+    {
+     "name": "IT",
+     "detail": "Liefert Daten zu Cloud-Modell, Datenspeicherorten und Servicetypen.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Vorstand / Aufsichtsrat",
+     "detail": "Freigabe durch SMF oder Gremium und Governance-Daten.",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originaldokument (PDF)",
+    "url": "https://www.fca.org.uk/publication/finalised-guidance/fg26-4.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-02",
+   "model": "sonnet",
+   "source": "PDF, 1 Quelle(n), 51414 Zeichen, gekürzt auf 51509",
+   "dropped": 0,
+   "tokens": 29577
   }
  },
  "ukincident-2026-03-18-fca-neue-meldepflichten-zu-vorfaellen-und-drittparteien-ab-18-03-2027-ps26-2": {
@@ -79234,6 +80660,339 @@
    "source": "HTML, 2 Quelle(n), 62042 Zeichen, gekürzt auf 62262",
    "dropped": 2,
    "tokens": 33594
+  }
+ },
+ "ukincident-2026-03-18-pra-vorfall-und-drittparteienmeldung-ab-18-03-2027-ps7-26": {
+  "h1": "PRA: Vorfall- und Drittparteienmeldung ab 18.03.2027 (PS7/26)",
+  "seo_title": "PRA Vorfallmeldung und MTP-Meldung (PS7/26)",
+  "meta_description": "PS7/26: PRA führt ab 18.03.2027 einen einheitlichen Vorfallbericht und Meldepflichten für wesentliche Drittbeziehungen (MTP) ein. Alle Details.",
+  "lead": "Die PRA hat am 18.03.2026 das Policy Statement PS7/26 veröffentlicht. Ab 18.03.2027 gelten ein einheitlicher dreiphasiger Vorfallbericht sowie Meldepflichten und ein jährliches Register für wesentliche Drittbeziehungen.",
+  "aka": [
+   "PS7/26",
+   "PRA2026/7",
+   "CP17/24 Final Policy",
+   "Material third-party arrangements",
+   "Operational incident reporting PRA"
+  ],
+  "summary": "Betroffene Firmen müssen Betriebsvorfälle, die Sicherheit und Solidität, die Stabilität des UK-Finanzsystems oder den Versicherungsnehmerschutz gefährden könnten, so bald wie praktikabel an die PRA melden[1, 2]. Der Bericht ist ein einziges Formular mit drei Phasen (initial, intermediate, final) über FCA Connect. Die Schlussphase ist binnen 30 Arbeitstagen nach Behebung fällig, ersatzweise binnen 60 Arbeitstagen[1, 2].\n\nWesentliche Drittbeziehungen (material third-party arrangements) müssen vor Abschluss oder wesentlicher Änderung per Form M angezeigt werden. Ausgenommen sind Credit Unions mit weniger als £50 Mio. Aktiva und non-directive firms[1, 2].\n\nZusätzlich ist ein Register der wesentlichen Drittbeziehungen zu führen und jährlich elektronisch einzureichen. Hier sind zusätzlich Drittlandfirmen ausgenommen[2].\n\nGegenüber CP17/24 reduziert die PRA die Last: ein statt drei Berichte, weniger Datenfelder, mehr optionale Felder, Trennung von Register- und Notification-Vorlage[1, 3]. Alle Regeln treten am 18.03.2027 in Kraft[2].",
+  "overview": [
+   "Anlass ist die wachsende Abhängigkeit der Institute von extern erbrachten Leistungen und steigende Bedrohungen für die operationale Resilienz. Die PRA hat im Dezember 2024 CP17/24 veröffentlicht und legt mit PS7/26 die finale Politik vor. Sie wurde gemeinsam mit der FCA und der Bank of England (als Aufseherin über Finanzmarktinfrastrukturen) entwickelt. Die Daten sollen helfen, Vorfallfolgen und Schwachstellen zu priorisieren und kritische Drittanbieter (CTPs) zu identifizieren[1].",
+   "Die Konsultationsantworten unterstützten die Standardisierung und die Angleichung an internationale Standards wie DORA und das FSB-Format FIRE. Die PRA hat daraufhin Proportionalität und Entlastung erhöht. Die Regeln stehen in der Instrument PRA2026/7 (Glossary, Insurance Operational Resilience, Notifications, Regulatory Reporting) und gelten ab 18.03.2027[1, 2]."
+  ],
+  "facts": [
+   {
+    "label": "Kennung",
+    "value": "PS7/26, PRA Rulebook Instrument 2026 (PRA2026/7)"
+   },
+   {
+    "label": "Veröffentlichung",
+    "value": "18.03.2026 (Beschluss des Prudential Regulation Committee: 24.02.2026)"
+   },
+   {
+    "label": "Inkrafttreten",
+    "value": "18.03.2027"
+   },
+   {
+    "label": "Schlussbericht Vorfall",
+    "value": "30 Arbeitstage nach Behebung, ersatzweise bis 60 Arbeitstage"
+   },
+   {
+    "label": "Schwelle Credit Unions",
+    "value": "Ausnahme unter £50 Mio. Aktiva"
+   },
+   {
+    "label": "Einreichung",
+    "value": "FCA Connect (Vorfälle, Notifications), elektronisch"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Banken",
+    "note": "CRR firms inkl. Building Societies",
+    "detail": "Kapitel 25 Regulatory Reporting gilt für CRR firms. Anzeige von MTP-Beziehungen und Register nach Notifications bzw. Kapitel 26.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Versicherer",
+    "note": "UK Solvency II firms, Lloyd's",
+    "detail": "Kapitel 25 gilt für UK Solvency II firms sowie für die Society und Managing Agents gesondert. Zusätzlicher Trigger: Versicherungsnehmerschutz.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Credit Unions",
+    "note": "Ausnahme unter £50 Mio. Aktiva",
+    "detail": "Credit Unions mit Aktiva unter £50 Mio. sind von Anzeige und Register ausgenommen.",
+    "status": "teilweise"
+   },
+   {
+    "name": "Drittlandfirmen",
+    "note": "Third country firms, Zweigstellen",
+    "detail": "Von der Registerpflicht ausgenommen; nach PS7/26 sind alle Drittlandzweigstellen vom MTP-Scope ausgenommen.",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Reg. Reporting 1.2",
+    "title": "Definition operational incident",
+    "text": "Ein operational incident ist ein einzelnes Ereignis oder eine Reihe verbundener Ereignisse, das den Betrieb stört und entweder die Erbringung einer Leistung an einen externen Endnutzer unterbricht oder Verfügbarkeit, Authentizität, Integrität oder Vertraulichkeit von Daten eines solchen Endnutzers beeinträchtigt. Institute müssen ihre Vorfallklassifikation an dieser Definition ausrichten[2]."
+   },
+   {
+    "ref": "Reg. Reporting 25.1, 25.2",
+    "title": "Meldepflicht und Schwellen",
+    "text": "Kapitel 25 gilt für CRR firms, UK Solvency II firms, die Society und Managing Agents. Zu melden ist so bald wie praktikabel jeder Vorfall, der ein Risiko darstellen könnte für die Stabilität des UK-Finanzsystems (bei O-SII oder relevanten Solvency-II-Firmen), die Sicherheit und Solidität oder bei Versicherern den Versicherungsnehmerschutz. In der Initialphase meldet die Firma die ihr bekannten Informationen laut Reporting Fields Document[2]."
+   },
+   {
+    "ref": "Reg. Reporting 25.3",
+    "title": "Zwischenbericht",
+    "text": "Die Intermediate-Phase ist so bald wie praktikabel nach jeder wesentlichen Änderung der Lage einzureichen, einschließlich der Behebung des Vorfalls. Eine Firma, die einen Vorfall schon vor der Erstmeldung behoben hat, markiert ihn als resolved und muss keinen Zwischenbericht einreichen[2, 3]."
+   },
+   {
+    "ref": "Reg. Reporting 25.4, 25.5",
+    "title": "Schlussbericht und Form",
+    "text": "Die Final-Phase ist binnen 30 Arbeitstagen nach Behebung einzureichen, wenn das nicht praktikabel ist, so bald wie praktikabel, spätestens binnen 60 Arbeitstagen. Alle Angaben sind elektronisch zu übermitteln[2]."
+   },
+   {
+    "ref": "Notifications 2.3B bis 2.3D",
+    "title": "Anzeige wesentlicher Drittbeziehungen",
+    "text": "Firmen müssen der PRA Abschluss oder wesentliche Änderung einer material third-party arrangement anzeigen, per Form M elektronisch. Ausgenommen sind Credit Unions unter £50 Mio. Aktiva und non-directive firms. Konzerninterne Leistungen ohne Unterauslagerung an Externe sind befreit, bei Ring-fenced Bodies nur bei einem permitted supplier. Die bisherige Regel 2.3(1)(e) zu wesentlichen Auslagerungen entfällt[2]."
+   },
+   {
+    "ref": "Reg. Reporting 26.1, 26.2",
+    "title": "Register wesentlicher Drittbeziehungen",
+    "text": "Firmen müssen ein Register ihrer wesentlichen Drittbeziehungen führen und die Angaben jährlich elektronisch an die PRA übermitteln. Ausgenommen sind Credit Unions unter £50 Mio., Drittlandfirmen und non-directive firms. Die Konzernausnahme gilt entsprechend. Für Lloyd's gelten die Kapitel 25 und 26 für die Society und Managing Agents getrennt[2]."
+   },
+   {
+    "ref": "Glossary",
+    "title": "Neue Definition material third-party arrangement",
+    "text": "Eine Drittbeziehung ist wesentlich, wenn Störung oder Ausfall das Risiko für Sicherheit und Solidität, Versicherungsnehmerschutz oder die Stabilität des UK-Finanzsystems (bei O-SII oder relevanten Solvency-II-Firmen) darstellen könnte oder ernsthafte Zweifel an der Erfüllung der Threshold Conditions, Fundamental Rules oder der Resilienz-Teile begründen würde. Third-party arrangement umfasst jede Vereinbarung, auch konzernintern oder über Subunternehmer[2]."
+   },
+   {
+    "ref": "Glossary",
+    "title": "Relevant Solvency II firm",
+    "text": "Als relevant gilt eine Firma mit Bruttoprämien über £15 Mrd. oder versicherungstechnischen Rückstellungen (brutto) über £75 Mrd., bemessen am Dreijahresdurchschnitt; bei kürzerem Bestehen am Durchschnitt des Bestehenszeitraums. Betroffene Versicherer müssen ihre Einstufung prüfen[2]."
+   },
+   {
+    "ref": "Feld-Änderungen",
+    "title": "Reporting Fields Document nach Konsultation",
+    "text": "Die Felder wurden entlastet. Zeit des Eintritts, Ursachentyp und Herkunft sind optional, Beteiligung anderer Behörden optional. Neu sind Mehrfachauswahl der Empfängerbehörden und PSD2-Felder (Kundenzahl, Transaktionen). Bei Status resolved sind viele Felder Pflicht, bei open optional. Mehrere Felder wurden gestrichen[3]."
+   },
+   {
+    "ref": "Feld H13",
+    "title": "Schweregrad und Impact Tolerance",
+    "text": "Der Schweregrad (Low, Medium, High) folgt der internen Klassifikation und der FSB-FIRE-Taxonomie. Der verbrauchte Anteil der Impact Tolerance ist als Prozentwert anzugeben (Beispiel: 4 von 24 Stunden entsprechen 16 Prozent), in der Schlussphase als Gesamtwert[3]."
+   }
+  ],
+  "todos": [
+   "Wesentliche Drittbeziehungen anhand der neuen Definition identifizieren und das Inventar bis 18.03.2027 abschließen.",
+   "Interne Vorfallklassifikation und Meldetrigger auf die PRA-Schwellen und Definition abstimmen.",
+   "Zugang zu FCA Connect einrichten und Meldeprozess für Initial-, Intermediate- und Final-Phase testen.",
+   "Prozess für Form M vor Vertragsabschluss und Änderungen sowie das jährliche Register aufsetzen."
+  ],
+  "timeline": [
+   {
+    "date": "18.03.2026",
+    "label": "PS7/26 veröffentlicht",
+    "kind": "kern"
+   },
+   {
+    "date": "18.03.2027",
+    "label": "Inkrafttreten der Regeln",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "1 Überblick",
+    "items": [
+     "Die PRA veröffentlichte im Dezember 2024 CP17/24 zu Vorfallmeldung sowie Auslagerungs- und Drittparteimeldung[1].",
+     "Die finale Politik reduziert die Last der Institute deutlich und stärkt die Aufsicht über Vorfälle und Drittparteien[1].",
+     "Die Konsultationsantworten unterstützten Standardisierung und Angleichung an DORA und FSB FIRE[1].",
+     "Die Politik wurde gemeinsam mit FCA und Bank of England entwickelt[1]."
+    ]
+   },
+   {
+    "heading": "Wesentliche Änderungen gegenüber CP17/24",
+    "items": [
+     "Alle wesentlichen Drittbeziehungen sind anzuzeigen, die Anzeigeregel wurde angepasst[1].",
+     "Credit Unions unter £50 Mio. Aktiva und alle Drittlandzweigstellen sind vom MTP-Scope ausgenommen[1].",
+     "Register- und Notification-Vorlagen sind getrennt, Datenfelder reduziert, Einreichung über FCA Connect[1].",
+     "Drei Vorfallberichte wurden zu einem Bericht zusammengeführt, mit weniger und mehr optionalen Feldern[1].",
+     "SS2/21 enthält zusätzliche Erwartungen und Beispiele zur Identifikation von MTP-Beziehungen[1]."
+    ]
+   },
+   {
+    "heading": "Rulebook-Instrument: Glossary und Notifications",
+    "items": [
+     "Neue Definitionen für material third-party arrangement, third-party arrangement und relevant Solvency II firm[2].",
+     "Regel 2.3B verlangt Anzeige per Form M mit Ausnahmen für Konzernleistungen[2]."
+    ]
+   },
+   {
+    "heading": "Regulatory Reporting: Kapitel 25 bis 27",
+    "items": [
+     "Kapitel 25 regelt die dreiphasige Vorfallmeldung mit Fristen von 30 und 60 Arbeitstagen[2].",
+     "Kapitel 26 regelt Register und jährliche Einreichung[2].",
+     "Kapitel 27 wendet beide Kapitel auf Lloyd's Society und Managing Agents getrennt an[2]."
+    ]
+   },
+   {
+    "heading": "Anhang: Reporting Fields Document",
+    "items": [
+     "Neue Spalten für Initial, Intermediate und Final Phase ersetzen den Feldstatus[3].",
+     "Mehrere Felder wurden von Pflicht auf optional gesetzt, etwa Zeit des Eintritts, Ursachentyp, Herkunft[3].",
+     "PSD2-Felder sind bedingt verpflichtend[3].",
+     "Entfernt wurden unter anderem Phase des Berichts, geografische Codes, reputationsbezogene Felder und Cause Strength[3]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Ab wann gelten die neuen Regeln?",
+    "a": "Das Instrument PRA2026/7 tritt am 18.03.2027 in Kraft[2]."
+   },
+   {
+    "q": "Wie viele Vorfallberichte sind nötig?",
+    "a": "Ein Bericht in drei Phasen. Bei einem vor Erstmeldung behobenen Vorfall entfällt der Zwischenbericht[2, 3]."
+   },
+   {
+    "q": "Wer ist von Anzeige und Register ausgenommen?",
+    "a": "Credit Unions unter £50 Mio. Aktiva und non-directive firms. Beim Register zusätzlich Drittlandfirmen[2]."
+   }
+  ],
+  "impact": "hoch",
+  "open_points": [
+   "Der Quelltext wurde gekürzt; Inhalt von Tabelle 1 zu Who, Zeitplänen und weitere Kapitel von PS7/26 liegen nicht vollständig vor.",
+   "Der genaue Inhalt der Vorlagen Form M, Register und Annexe zum Reporting Fields Document ist nicht in der Quelle.",
+   "Die Ergänzungen zu SS2/21 sind in der Quelle nur erwähnt, nicht ausgeführt."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Meldetrigger für Betriebsvorfälle",
+     "change": "Die Meldepflicht knüpft an die Definition des operational incident und an Risiken für Sicherheit und Solidität, Finanzstabilität oder Versicherungsnehmerschutz an (Reg. Reporting 25.2).",
+     "steps": [
+      "Die Vorfallklassifikation wird mit der Definition in Reg. Reporting 1.2 abgeglichen, Ergebnis ist eine dokumentierte Zuordnung.",
+      "Eine Entscheidungsregel für das Risiko nach Art. 25.2 wird festgelegt und im Incident-Runbook hinterlegt.",
+      "Die Einstufung als O-SII oder relevante Solvency-II-Firma wird jährlich geprüft und dokumentiert."
+     ]
+    },
+    {
+     "name": "Fristenüberwachung der Vorfallphasen",
+     "change": "Es gelten Meldung so bald wie praktikabel, Zwischenbericht bei wesentlicher Änderung und Schlussbericht binnen 30, höchstens 60 Arbeitstagen nach Behebung (25.2 bis 25.4).",
+     "steps": [
+      "Im Ticketsystem werden Fristenzähler ab dem Zeitpunkt der Behebung eingerichtet.",
+      "Gründe für eine Verlängerung auf 60 Arbeitstage werden schriftlich festgehalten.",
+      "Das Vier-Augen-Prinzip für die Freigabe jeder Phase wird festgelegt."
+     ]
+    },
+    {
+     "name": "Identifikation wesentlicher Drittbeziehungen",
+     "change": "Die neue Definition knüpft an Risiken für Sicherheit und Solidität, Stabilität und Einhaltung der Threshold Conditions an.",
+     "steps": [
+      "Alle Drittbeziehungen inklusive Konzernleistungen und Subunternehmer werden inventarisiert.",
+      "Jede Beziehung wird gegen die Kriterien der Definition bewertet und die Begründung abgelegt.",
+      "Die Bewertung wird bei Änderungen und mindestens jährlich überprüft."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Vorfallmeldung über FCA Connect",
+     "change": "Berichte sind elektronisch in einem einzigen Formular mit drei Phasen einzureichen.",
+     "steps": [
+      "Benutzerrollen für FCA Connect werden angelegt und getestet.",
+      "Die Datenfelder des Reporting Fields Documents werden aus dem Incident-System befüllbar gemacht.",
+      "Eine Übung simuliert Initial-, Intermediate- und Final-Phase, einschließlich PSD2-Feldern."
+     ]
+    },
+    {
+     "name": "Anzeige per Form M vor Vertragsabschluss",
+     "change": "Abschluss oder wesentliche Änderung einer wesentlichen Drittbeziehung ist vorab anzuzeigen (2.3B).",
+     "steps": [
+      "Der Vertragsprozess erhält ein Gate vor Unterzeichnung, das die Anzeige bestätigt.",
+      "Die Ausnahme für Konzernleistungen wird geprüft, bei Ring-fenced Bodies mit Prüfung des permitted supplier.",
+      "Die eingereichte Form M wird im Vertragsakt abgelegt."
+     ]
+    },
+    {
+     "name": "Jährliche Registereinreichung",
+     "change": "Das Register ist zu führen und jährlich elektronisch einzureichen (26.1).",
+     "steps": [
+      "Ein Stichtag und eine Verantwortliche Stelle werden festgelegt.",
+      "Datenqualität wird anhand der Registervorlage geprüft.",
+      "Die Einreichung wird vom Management freigegeben."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Auslagerungs- und Drittparteirichtlinie",
+     "change": "Die Regel zur Anzeige wesentlicher Auslagerungen entfällt zugunsten der Anzeige wesentlicher Drittbeziehungen.",
+     "steps": [
+      "Begriffe werden auf third-party arrangement und material third-party arrangement umgestellt.",
+      "Anzeige- und Registerpflichten werden mit Zuständigkeiten aufgenommen.",
+      "Die Richtlinie wird gegen die ergänzten Erwartungen in SS2/21 abgeglichen."
+     ]
+    },
+    {
+     "name": "Incident-Management-Richtlinie",
+     "change": "Meldephasen, Fristen und Trigger sind aufzunehmen.",
+     "steps": [
+      "Die drei Phasen und Fristen werden in die Richtlinie übernommen.",
+      "Die Schweregrade Low, Medium, High werden mit der internen Skala verknüpft.",
+      "Die Richtlinie wird vom Vorstand freigegeben."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Verantwortet Meldeentscheidung, Fristenkontrolle und Kontakt zur PRA.",
+     "workload": "hoch"
+    },
+    {
+     "name": "IT",
+     "detail": "Bindet FCA Connect an und liefert Vorfalldaten.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Zentrales Auslagerungsmanagement",
+     "detail": "Führt Inventar, Form M und das jährliche Register.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Rechtsabteilung",
+     "detail": "Prüft Ausnahmen und Vertragsklauseln.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Interne Revision",
+     "detail": "Prüft die Umsetzung von Meldeprozessen und Register.",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, bankofengland.co.uk",
+    "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/march/operational-incident-and-third-party-reporting-policy-statement"
+   },
+   {
+    "label": "ps726app1",
+    "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/policy-statement/2026/march/ps726app1.pdf"
+   },
+   {
+    "label": "ps726app7",
+    "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/policy-statement/2026/march/ps726app7.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-02",
+   "model": "sonnet",
+   "source": "HTML, 3 Quelle(n), 124931 Zeichen, gekürzt auf 74386",
+   "dropped": 0,
+   "tokens": 38431
   }
  },
  "ukltaf-2026-10-08-cp26-35-widerruf-von-ltaf-ruecknahmeauftraegen-waehrend-der-frist": {
