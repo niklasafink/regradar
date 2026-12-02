@@ -12,8 +12,9 @@
 // Mac ab (minütlich) und meldet seine Schritte hierher zurück, die Seite
 // zeigt sie live.
 //
-// Alarm-Zustand liegt im Redis-Hash health:alerts: pro Problem einmal Mail,
-// Erinnerung alle 24 h, "wieder OK"-Mail nach Behebung.
+// Alarm-Zustand liegt im Redis-Hash health:alerts. Mails gibt es nur als
+// Sammelbericht höchstens alle 2 Tage (Nutzerentscheidung 02.12.2026): alle
+// offenen Probleme, neu Ausgefallene und wieder Behobene in einer Mail.
 
 import { createHmac, timingSafeEqual } from "node:crypto";
 import { Resend } from "resend";
@@ -36,7 +37,9 @@ import {
 
 export * from "./healthTypes";
 
-const REMIND_MS = 24 * 60 * 60 * 1000;
+// 47 statt 48 h: der Stundentakt landet sonst durch Drift alle 49-50 h.
+const DIGEST_MS = 47 * 60 * 60 * 1000;
+const KEY_DIGEST = "health:lastDigestAt";
 const REPAIR_TTL_S = 7 * 24 * 60 * 60;
 
 const KEY_STATE = "health:state";
@@ -190,15 +193,16 @@ export async function runCheck(opts: { sendMail?: boolean } = {}): Promise<Check
   const newProblems: Problem[] = [];
   const reminders: Problem[] = [];
   for (const p of problems) {
-    const a = alerts[p.key];
-    if (!a) newProblems.push(p);
-    else if (nowMs - Date.parse(a.lastMailAt) > REMIND_MS) reminders.push(p);
+    if (!alerts[p.key]) newProblems.push(p);
+    else reminders.push(p);
   }
   const recovered = Object.entries(alerts)
     .filter(([key]) => !problems.some((p) => p.key === key))
     .map(([key, a]) => ({ key, label: a.label, since: a.since }));
 
   const result: CheckResult = { problems, newProblems, reminders, recovered, mailed: false };
+  const lastDigest = await redis().get<string>(KEY_DIGEST);
+  if (lastDigest && nowMs - Date.parse(lastDigest) < DIGEST_MS) return result;
   if (!newProblems.length && !reminders.length && !recovered.length) return result;
   if (!sendMail) return result;
 
@@ -210,6 +214,7 @@ export async function runCheck(opts: { sendMail?: boolean } = {}): Promise<Check
     return result;
   }
   const r = redis();
+  await r.set(KEY_DIGEST, nowIso);
   for (const p of [...newProblems, ...reminders]) {
     const rec: AlertRecord = { since: alerts[p.key]?.since ?? nowIso, lastMailAt: nowIso, label: p.label };
     await r.hset(KEY_ALERTS, { [p.key]: rec });
@@ -240,10 +245,10 @@ export async function sendHealthMail(input: {
   const firstTarget = problems.length ? repairTargetFor(problems[0].key) : undefined;
   const pageUrl = healthPageUrl(firstTarget);
 
-  let subject: string;
-  if (newProblems.length) subject = `⚠️ Scraper-Alarm: ${newProblems.map((p) => p.label).join(", ")}`;
-  else if (reminders.length) subject = `⚠️ Weiterhin ausgefallen: ${reminders.map((p) => p.label).join(", ")}`;
-  else subject = `✓ Scraper wieder OK: ${recovered.map((r) => r.label).join(", ")}`;
+  const bits: string[] = [];
+  if (active.length) bits.push(`${active.length} offen`);
+  if (recovered.length) bits.push(`${recovered.length} wieder OK`);
+  let subject = `${active.length ? "⚠️" : "✓"} Scraper-Bericht: ${bits.join(", ")}`;
   if (input.testMode) subject = `[TEST] ${subject}`;
 
   const problemRows = (list: Problem[]) =>
@@ -313,8 +318,8 @@ export async function sendHealthMail(input: {
         }
         ${sections.join("")}
         <p style="margin:28px 0 0;padding-top:12px;border-top:1px solid #f1f5f9;font-size:12px;color:#94a3b8;line-height:1.6">
-          Regel: Alarm, sobald eine Quelle, ein Kanzlei-Scraper oder ein Pipeline-Schritt länger als 24 Stunden nicht erfolgreich lief.
-          Erinnerung täglich, solange es offen ist; Entwarnung automatisch.
+          Regel: Gemeldet wird, sobald eine Quelle, ein Kanzlei-Scraper oder ein Pipeline-Schritt länger als 24 Stunden nicht erfolgreich lief.
+          Sammelbericht höchstens alle 2 Tage, solange etwas offen ist oder behoben wurde.
         </p>
       </div>`,
   });

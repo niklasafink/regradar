@@ -978,7 +978,7 @@ def _render_email(groups: List[dict], fw_gaps: List[dict],
     parts.append(
         '<p style="color:#64748b;font-size:13px;margin-top:24px">Streng geprüft '
         "gegen die gescrapten Dokumente der letzten {} Tage; jeder Beitrag und "
-        "jedes Rahmenwerk wird nur einmal gemeldet. Max. eine Mail pro Tag.</p>".format(
+        "jedes Rahmenwerk wird nur einmal gemeldet. Max. eine Mail alle 2 Tage.</p>".format(
             DOC_WINDOW_DAYS))
     parts.append("</div>")
     return "".join(parts)
@@ -998,6 +998,12 @@ def run(conn: sqlite3.Connection, force: bool = False) -> dict:
     if not force and conn.execute(
             "SELECT 1 FROM big4_gap_runs WHERE run_date=?", (today,)).fetchone():
         return {"status": "übersprungen (heute bereits gelaufen)", "gaps": 0}
+    # Höchstens eine Mail alle 2 Tage (Nutzerentscheidung 02.12.2026): Funde
+    # bleiben ungemeldet und kommen in der nächsten Mail gesammelt.
+    if not force and conn.execute(
+            "SELECT 1 FROM big4_gap_runs WHERE sent=1 AND run_date>=date(?, '-1 day')",
+            (today,)).fetchone():
+        return {"status": "übersprungen (Mail nur alle 2 Tage)", "gaps": 0}
 
     from .llmfilter import api_key
     if not api_key():

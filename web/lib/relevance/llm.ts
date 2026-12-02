@@ -50,11 +50,12 @@ const DOWN_TTL = 300;
 
 const DOWN_STATUS = new Set([401, 402, 403, 429, 500, 502, 503, 504]);
 
-/** Betreiber einmal am Tag benachrichtigen, wenn das Guthaben leer ist. */
+/** Betreiber höchstens alle 2 Tage benachrichtigen, wenn das Guthaben leer ist. */
 async function alertCredits(detail: string): Promise<void> {
   try {
-    const day = new Date().toISOString().slice(0, 10);
-    const fresh = await redis().set(`relalert:credits:${day}`, 1, { nx: true, ex: 60 * 60 * 30 });
+    // Höchstens alle 2 Tage (Nutzerentscheidung 02.12.2026).
+    const day = String(Math.floor(Date.now() / (2 * 86400_000)));
+    const fresh = await redis().set(`relalert:credits:${day}`, 1, { nx: true, ex: 60 * 60 * 52 });
     const apiKey = process.env.RESEND_API_KEY;
     if (fresh !== "OK" || !apiKey) return;
     const { error } = await new Resend(apiKey).emails.send({
