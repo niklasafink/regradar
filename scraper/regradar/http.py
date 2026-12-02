@@ -60,7 +60,8 @@ def _throttle(url: str) -> None:
 
 
 def get(url: str, etag: Optional[str] = None, last_modified: Optional[str] = None,
-        extra_headers: Optional[dict] = None) -> Tuple[Optional[FetchResult], Optional[str]]:
+        extra_headers: Optional[dict] = None,
+        timeout: Optional[int] = None) -> Tuple[Optional[FetchResult], Optional[str]]:
     """GET mit Conditional-Headern. Rückgabe (result, error).
     Bei HTTP 304 ist result.status == 304 und content leer."""
     headers = {"User-Agent": USER_AGENT, "Accept": "*/*"}
@@ -76,7 +77,7 @@ def get(url: str, etag: Optional[str] = None, last_modified: Optional[str] = Non
         _throttle(url)
         req = urllib.request.Request(url, headers=headers)
         try:
-            with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
+            with urllib.request.urlopen(req, timeout=timeout or TIMEOUT) as resp:
                 return FetchResult(url, resp.status, resp.read(), dict(resp.headers)), None
         except urllib.error.HTTPError as e:
             if e.code == 304:

@@ -70,6 +70,9 @@ def load(path, default):
 
 
 def due(state, slug, now):
+    wait = state.get("pending", {}).get(slug)
+    if wait and now - dt.datetime.fromisoformat(wait) < dt.timedelta(hours=RETRY_HOURS):
+        return False
     if state["attempts"].get(slug, 0) < MAX_ATTEMPTS:
         return True
     last = state.get("lastTry", {}).get(slug)
@@ -115,6 +118,17 @@ def main():
             dropped = rp.check(data, page, source)
         except Exception as e:  # noqa: BLE001
             log(f"FEHLER {slug}: {e}")
+            if "usage_limit_reached" in str(e) or "rate_limit_error" in str(e):
+                # Abo-Kontingent leer: kein Fehlversuch der Seite, kein Alarm; Lauf endet.
+                state["attempts"][slug] = max(0, state["attempts"].get(slug, 1) - 1)
+                errors.pop(slug, None)
+                break
+            if str(e) == rp.FEDLEX_PENDING:
+                # Künftige Fassung noch nicht konsolidiert: still später erneut versuchen.
+                state["attempts"][slug] = 0
+                state.setdefault("pending", {})[slug] = now.isoformat(timespec="seconds")
+                errors.pop(slug, None)
+                continue
             errors[slug] = str(e)[:300]
             continue
         state["tokens"][slug] = usage["total"]

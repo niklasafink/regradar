@@ -20,6 +20,8 @@ export type SourceState = {
   enabled: boolean;
   lastSuccessAt: string | null;
   lastDocumentAt: string | null;
+  /** Abrufintervall der Quelle; wöchentliche Quellen sind erst nach 2 Intervallen überfällig. */
+  pollMinutes?: number | null;
   lastRunAt: string | null;
   lastRunStatus: string | null;
   lastError: string | null;
@@ -87,10 +89,10 @@ export type RepairState = {
   result?: string;
 };
 
-export function isStale(iso: string | null | undefined, now = Date.now()): boolean {
+export function isStale(iso: string | null | undefined, now = Date.now(), limitMs = STALE_MS): boolean {
   if (!iso) return true;
   const t = Date.parse(iso);
-  return Number.isNaN(t) || now - t > STALE_MS;
+  return Number.isNaN(t) || now - t > limitMs;
 }
 
 /** Bewertung: Was ist länger als einen Tag nicht erfolgreich gelaufen?
@@ -124,7 +126,8 @@ export function evaluate(state: HeartbeatState | null, now = Date.now()): Proble
   }
   for (const s of state.sources ?? []) {
     if (!s.enabled) continue;
-    if (isStale(s.lastSuccessAt, now)) {
+    const limit = Math.max(STALE_MS, (s.pollMinutes ?? 0) * 2 * 60_000);
+    if (isStale(s.lastSuccessAt, now, limit)) {
       problems.push({
         key: `source:${s.id}`,
         label: s.name,

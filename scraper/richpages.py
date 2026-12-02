@@ -298,6 +298,7 @@ def _extra_blocks(url, workdir):
     return out
 
 
+FEDLEX_PENDING = "Fedlex: künftige Fassung noch nicht veröffentlicht"
 FEDLEX_PAGE = re.compile(r"fedlex\.admin\.ch/eli/cc/(.+?)/de\?version=(\d{8})")
 
 
@@ -345,8 +346,20 @@ SELECT ?app ?file WHERE {{ ?c jolux:isMemberOf <https://fedlex.data.admin.ch/eli
     for b in json.load(open(f))["results"]["bindings"]:
         if b["app"]["value"] <= date:  # Datumsfilter in SPARQL verschluckt den Stichtag selbst
             files.setdefault(b["app"]["value"], b["file"]["value"])
-    if date not in files or len(files) < 2:
-        return "", "Fedlex: Fassung oder Vorfassung nicht als HTML verfügbar"
+    if date not in files:
+        if date > __import__("datetime").date.today().isoformat():
+            # Künftige Fassung noch nicht konsolidiert: kein Fehler, später erneut versuchen.
+            return "", FEDLEX_PENDING
+        return "", "Fedlex: Fassung nicht als HTML verfügbar"
+    if len(files) < 2:
+        # Neuer Erlass ohne Vorfassung: kein Vergleich möglich, der Anfang des Wortlauts ist die Quelle.
+        p = os.path.join(workdir, "fedlex0.html")
+        if get(files[date], p) != "200":
+            return "", "Fedlex-Wortlaut nicht abrufbar"
+        lines = fedlex_lines(open(p, encoding="utf-8", errors="ignore").read())
+        de = ".".join(reversed(date.split("-")))
+        txt = "[Q1] Neuer Erlass, Fassung ab {} (Wortlaut, gekürzt) | {}\n{}".format(de, url, "\n".join(lines)[:DOC_CHARS])
+        return txt, "Fedlex-Wortlaut des neuen Erlasses (keine Vorfassung), gekürzt auf {}".format(len(txt))
     texts = []
     for i, d in enumerate([date, sorted(files, reverse=True)[1]]):
         p = os.path.join(workdir, "fedlex{}.html".format(i))
@@ -367,7 +380,7 @@ def fetch_source(url, workdir):
     """Quelltext mit nummerierten Blöcken: '[Qn] Bezeichnung | URL' leitet jeden Beleg ein."""
     if not url:
         return "", "keine Quelle"
-    if "fedlex.admin.ch" in url:
+    if FEDLEX_PAGE.search(url):  # Fassungsseite; Bundesblatt-/Filestore-Adressen laufen als normales Dokument
         return fedlex_source(url, workdir)
     try:
         sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))

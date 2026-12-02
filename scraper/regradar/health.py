@@ -122,7 +122,7 @@ def record_steps(steps: Dict[str, str], exit_code: Optional[int], started: Optio
 def collect_state(conn: sqlite3.Connection, steps_data: Optional[dict] = None) -> dict:
     names = {s["source_id"]: s["name"] for s in SOURCES}
     rows = conn.execute(
-        """SELECT s.source_id, s.enabled, s.last_success_at, s.last_document_at,
+        """SELECT s.source_id, s.enabled, s.poll_interval_minutes, s.last_success_at, s.last_document_at,
                   (SELECT COUNT(*) FROM documents d WHERE d.source_id=s.source_id) AS docs,
                   (SELECT COUNT(*) FROM crawl_runs c WHERE c.source_id=s.source_id
                       AND c.status='ERROR' AND c.started_at > datetime('now','-7 days')) AS err7d,
@@ -141,6 +141,7 @@ def collect_state(conn: sqlite3.Connection, steps_data: Optional[dict] = None) -
             "id": r["source_id"],
             "name": names.get(r["source_id"], r["source_id"]),
             "enabled": bool(r["enabled"]),
+            "pollMinutes": r["poll_interval_minutes"],
             "lastSuccessAt": r["last_success_at"],
             "lastDocumentAt": r["last_document_at"],
             "lastRunAt": r["last_run_at"],

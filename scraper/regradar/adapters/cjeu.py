@@ -67,7 +67,8 @@ class CjeuAdapter(SourceAdapter):
         start = (date.today() - timedelta(days=LOOKBACK_DAYS)).isoformat()
         url = self.source["discovery_url"] + "?" + urlencode(
             {"query": QUERY % start, "format": "application/sparql-results+json"})
-        result, err = http.get(url)
+        # Cellar braucht für 45 Tage derzeit 60-80 s (gemessen 03.12.2026); 30 s Standard reichen nicht.
+        result, err = http.get(url, timeout=170)
         if err or result is None or result.status != 200:
             raise RuntimeError("Cellar-SPARQL nicht erreichbar: {}".format(err))
         return documents(json.loads(result.content)["results"]["bindings"], self.source_id)
