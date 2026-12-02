@@ -29937,6 +29937,277 @@
    "tokens": 11815
   }
  },
+ "crr3-2026-11-30-durchfuehrungsverordnung-eu-2026-2625-der-kommission-vom-30-november-2026-mit-du": {
+  "h1": "Solvency II: Risikofreie Zinskurven und Spreads für Stichtage Q3 2026 (DVO (EU) 2026/2625)",
+  "seo_title": "Solvency II Zinskurve Q3 2026: DVO (EU) 2026/2625",
+  "meta_description": "DVO (EU) 2026/2625 legt risikofreie Zinskurven, Matching-Spreads und Volatilitätsanpassungen für Stichtage 30.09.2026 bis 30.12.2026 fest.",
+  "lead": "Die Kommission legt mit der DVO (EU) 2026/2625 die technischen Informationen für die Berechnung der versicherungstechnischen Rückstellungen und Basiseigenmittel fest. Sie gilt für Versicherer und Rückversicherer ab dem Stichtag 30.09.2026.",
+  "aka": [
+   "EIOPA Zinskurve Q3 2026",
+   "Risikofreie Zinsstrukturkurve Solvency II",
+   "Volatilitätsanpassung 30.09.2026",
+   "Matching-Anpassung grundlegende Spreads",
+   "Durchführungsverordnung 2026/2625"
+  ],
+  "summary": "Die DVO (EU) 2026/2625 schreibt Versicherungs- und Rückversicherungsunternehmen vor, versicherungstechnische Rückstellungen und Basiseigenmittel für Meldungen mit Stichtagen vom 30.09.2026 bis 30.12.2026 anhand der in der Verordnung festgelegten technischen Informationen zu berechnen[1].\n\nDie technischen Informationen umfassen die maßgeblichen risikofreien Zinskurven je Währung (Anhang I), die grundlegenden Spreads für die Matching-Anpassung (Anhang II) und die Volatilitätsanpassungen je nationalem Versicherungsmarkt (Anhang III)[1].\n\nGrundlage sind die Marktdaten von Ende September 2026, die EIOPA am 06.10.2026 an die Kommission übermittelt und am 05.10.2026 veröffentlicht hat[1].\n\nDie Verordnung tritt am Tag nach der Veröffentlichung im Amtsblatt in Kraft und gilt rückwirkend ab dem 30.09.2026. Für den ersten Stichtag gilt sie damit auch, wenn Daten erst später gemeldet werden[1].\n\nBeispielhaft liegt die Euro-Zinskurve bei 3,271 % (1 Jahr) und 3,577 % (10 Jahre); die Volatilitätsanpassung beträgt für alle Euro-Märkte 15 bps, für Schweden und die Schweiz minus 3 bps[1].",
+  "overview": [
+   "Die Verordnung ist ein Durchführungsrechtsakt zur Richtlinie 2009/138/EG, gestützt auf Art. 77e Abs. 2 Unterabs. 3. Sie sorgt dafür, dass Versicherer und Rückversicherer ihre versicherungstechnischen Rückstellungen und Basiseigenmittel unter einheitlichen Bedingungen berechnen. Dafür werden für jeden Meldestichtag technische Informationen zu risikofreien Zinskurven, grundlegenden Spreads der Matching-Anpassung und Volatilitätsanpassungen festgelegt[1].",
+   "Die Informationen beruhen auf Marktdaten von Ende September 2026. Wegen der Dringlichkeit tritt die Verordnung am Tag nach der Veröffentlichung in Kraft und gilt ab dem 30.09.2026. Sie wurde im Verfahren nach Art. 8 i. V. m. Art. 4 der Verordnung (EU) Nr. 182/2011 angenommen. Für Banken ist sie nur mittelbar relevant, etwa bei Versicherungsbeteiligungen und Bancassurance. Ein unmittelbarer Pflichtenbezug zu CRR III und CRD VI ergibt sich aus der Quelle nicht[1]."
+  ],
+  "facts": [
+   {
+    "label": "Rechtsakt",
+    "value": "Durchführungsverordnung (EU) 2026/2625 vom 30.11.2026"
+   },
+   {
+    "label": "Veröffentlichung",
+    "value": "Amtsblatt L, 01.12.2026"
+   },
+   {
+    "label": "Geltung",
+    "value": "ab 30.09.2026, Stichtage 30.09.2026 bis 30.12.2026"
+   },
+   {
+    "label": "Inkrafttreten",
+    "value": "Tag nach Veröffentlichung im Amtsblatt"
+   },
+   {
+    "label": "Rechtsgrundlage",
+    "value": "Art. 77e Abs. 2 Unterabs. 3 der Richtlinie 2009/138/EG"
+   },
+   {
+    "label": "Anhänge",
+    "value": "I Zinskurven, II Matching-Spreads, III Volatilitätsanpassung"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Versicherer",
+    "note": "Lebens-, Schaden-, Kranken",
+    "detail": "Berechnen versicherungstechnische Rückstellungen und Basiseigenmittel für die Stichtage mit den Werten der Verordnung.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Rückversicherer",
+    "note": "Solvency II",
+    "detail": "Gleiche Berechnungspflicht für Stichtage vom 30.09.2026 bis 30.12.2026.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Banken",
+    "note": "nur mittelbar",
+    "detail": "Kein unmittelbarer Pflichtenbezug in der Quelle; relevant ggf. für Versicherungstöchter oder Beteiligungen.",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Art. 1 Abs. 1",
+    "title": "Pflicht zur Berechnung mit vorgegebenen Informationen",
+    "text": "Versicherungs- und Rückversicherungsunternehmen berechnen ihre versicherungstechnischen Rückstellungen und Basiseigenmittel für Meldungen mit Stichtagen vom 30.09.2026 bis 30.12.2026 anhand der technischen Informationen aus Art. 1 Abs. 2. Eigene Kurven sind für diese Stichtage nicht vorgesehen[1]."
+   },
+   {
+    "ref": "Art. 1 Abs. 2",
+    "title": "Beste Schätzwerte, Matching- und Volatilitätsanpassung",
+    "text": "Je maßgeblicher Währung werden der beste Schätzwert nach Art. 77, die Matching-Anpassung nach Art. 77c und die Volatilitätsanpassung nach Art. 77d der Richtlinie 2009/138/EG anhand der Anhänge I bis III berechnet[1]."
+   },
+   {
+    "ref": "Anhang I",
+    "title": "Risikofreie Zinskurven",
+    "text": "Die Kurven gelten für die Berechnung des besten Schätzwerts ohne Matching- oder Volatilitätsanpassung, Laufzeiten 1 bis 150 Jahre. Währungen u. a. Euro, Tschechische Krone, Dänische Krone, Forint, Schwedische Krone, Pfund Sterling, Zloty, Schweizer Franken, US-Dollar, Yen. Euro: 3,271 % (1 Jahr), 3,488 % (5), 3,577 % (10), 3,597 % (20), 3,514 % (30), 3,348 % (150)[1]."
+   },
+   {
+    "ref": "Anhang II Nr. 1",
+    "title": "Grundlegende Spreads Staaten und Zentralbanken",
+    "text": "Die Spreads gelten für Risikopositionen in jeder Währung, in Basispunkten, ohne Erhöhung nach Art. 77c Abs. 1 Buchst. c. Für Durationen von 11 bis 30 Jahren gilt der Wert der Duration 10 Jahre. Beispiele bei 10 Jahren: Deutschland 0, Italien 32, Bulgarien 55, Ungarn 144 bps; Griechenland 301 bps bei 1 Jahr[1]."
+   },
+   {
+    "ref": "Anhang II Nr. 2",
+    "title": "Spreads Finanzinstitute",
+    "text": "Je Währung nach Bonitätsstufen 0 bis 6 und Duration 1 bis 30 Jahre. Euro, Bonitätsstufe 0: 6 bps (1 Jahr), 13 bps (10), 30 bps (30); Stufe 6: 1 229 bps (1 Jahr), 464 bps ab 7 Jahren[1]."
+   },
+   {
+    "ref": "Anhang II Nr. 3",
+    "title": "Spreads sonstige Risikopositionen",
+    "text": "Ebenfalls nach Währung, Bonitätsstufe 0 bis 6 und Duration 1 bis 30 Jahre. Euro, Stufe 0: 1 bps (1 Jahr), 7 bps (10), 12 bps (30); Stufe 6: 3 149 bps (1 Jahr), 232 bps ab 16 Jahren[1]."
+   },
+   {
+    "ref": "Anhang III",
+    "title": "Volatilitätsanpassung je Markt",
+    "text": "Euro-Märkte einheitlich 15 bps (u. a. Deutschland, Frankreich, Italien, Spanien). Weitere: Tschechien 2, Dänemark 9, Ungarn 4, Schweden minus 3, Vereinigtes Königreich 22, Rumänien 7, Polen 8, Island 29, Norwegen 23, Liechtenstein und Schweiz je minus 3, Australien 19. Der Quelltext bricht bei Kanadischer Dollar ab, übrige Werte liegen nicht vor[1]."
+   },
+   {
+    "ref": "Art. 2",
+    "title": "Inkrafttreten und rückwirkende Geltung",
+    "text": "Die Verordnung tritt am Tag nach der Veröffentlichung in Kraft und gilt ab dem 30.09.2026. Sie ist in allen Teilen verbindlich und gilt unmittelbar in jedem Mitgliedstaat. Unternehmen müssen daher auch bereits erstellte Berechnungen für den Stichtag 30.09.2026 anhand der Werte abgleichen[1]."
+   }
+  ],
+  "todos": [
+   "Zinskurven aus Anhang I je Währung in das Bewertungssystem einspielen und mit dem Stichtag 30.09.2026 abgleichen.",
+   "Matching-Spreads (Anhang II) und Volatilitätsanpassungen (Anhang III) für die eigenen Märkte übernehmen und Berechnungen für 30.09.2026 bis 30.12.2026 neu stützen.",
+   "Bereits erstellte Stichtagsberechnungen auf Abweichungen zu den Werten der Verordnung prüfen und dokumentieren."
+  ],
+  "timeline": [
+   {
+    "date": "30.09.2026",
+    "label": "Erster Meldestichtag, Geltung",
+    "kind": "frist"
+   },
+   {
+    "date": "05.10.2026",
+    "label": "EIOPA veröffentlicht Infos",
+    "kind": "schritt"
+   },
+   {
+    "date": "06.10.2026",
+    "label": "Übermittlung an Kommission",
+    "kind": "schritt"
+   },
+   {
+    "date": "30.11.2026",
+    "label": "DVO (EU) 2026/2625",
+    "kind": "kern"
+   },
+   {
+    "date": "30.12.2026",
+    "label": "Letzter Meldestichtag",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Erwägungsgründe (1) bis (5)",
+    "items": [
+     "Für jeden Meldestichtag sollen technische Informationen zu Zinskurven, grundlegenden Spreads und Volatilitätsanpassungen festgelegt werden, damit die Berechnung einheitlich erfolgt[1].",
+     "Die Informationen beruhen auf Marktdaten von Ende September 2026; EIOPA hat sie am 06.10.2026 übermittelt und am 05.10.2026 veröffentlicht[1].",
+     "Wegen der Dringlichkeit tritt die Verordnung schnellstmöglich in Kraft und gilt ab dem ersten Stichtag, unabhängig vom Zeitpunkt der Datenmeldung[1].",
+     "Die Maßnahmen werden nach Art. 8 i. V. m. Art. 4 der Verordnung (EU) Nr. 182/2011 angenommen[1]."
+    ]
+   },
+   {
+    "heading": "Artikel 1: Berechnung",
+    "items": [
+     "Versicherer und Rückversicherer berechnen Rückstellungen und Basiseigenmittel für Stichtage vom 30.09.2026 bis 30.12.2026 mit den Informationen aus Abs. 2[1].",
+     "Beste Schätzwerte, Matching-Anpassung und Volatilitätsanpassung werden je Währung anhand der Anhänge I bis III berechnet[1]."
+    ]
+   },
+   {
+    "heading": "Artikel 2: Inkrafttreten",
+    "items": [
+     "Inkrafttreten am Tag nach der Veröffentlichung, Geltung ab 30.09.2026[1].",
+     "Die Verordnung ist verbindlich und gilt unmittelbar in jedem Mitgliedstaat[1]."
+    ]
+   },
+   {
+    "heading": "Anhang I: Risikofreie Zinskurven",
+    "items": [
+     "Kurven für Laufzeiten von 1 bis 150 Jahren je Währung, gültig für den besten Schätzwert ohne Anpassungen[1].",
+     "Euro: 3,271 % bei 1 Jahr, 3,577 % bei 10 Jahren, 3,348 % bei 150 Jahren[1].",
+     "Weitere Währungen u. a. US-Dollar (4,545 % bei 1 Jahr), Pfund Sterling (4,454 %), Schweizer Franken (0,160 %), Yen (1,677 %)[1]."
+    ]
+   },
+   {
+    "heading": "Anhang II: Grundlegende Spreads Matching-Anpassung",
+    "items": [
+     "Angaben in Basispunkten, ohne Erhöhung nach Art. 77c Abs. 1 Buchst. c der Richtlinie[1].",
+     "Nr. 1 Staaten und Zentralbanken: Werte je Land für Durationen 1 bis 10 Jahre, danach konstant bis 30 Jahre[1].",
+     "Nr. 2 Finanzinstitute und Nr. 3 sonstige Risikopositionen: je Währung nach Bonitätsstufe 0 bis 6 und Duration 1 bis 30 Jahre[1]."
+    ]
+   },
+   {
+    "heading": "Anhang III: Volatilitätsanpassung",
+    "items": [
+     "Wert je Währung und nationalem Versicherungsmarkt in bps[1].",
+     "Euro-Märkte 15 bps; Schweden und Schweiz minus 3 bps; Island 29 bps[1].",
+     "Der Quelltext ist ab Kanadischer Dollar abgeschnitten[1]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Für welche Stichtage gilt die Verordnung?",
+    "a": "Für Meldungen mit Stichtagen vom 30.09.2026 bis 30.12.2026. Sie gilt ab dem 30.09.2026[1]."
+   },
+   {
+    "q": "Wie hoch ist die Volatilitätsanpassung im Euro-Raum?",
+    "a": "15 bps für alle in Anhang III genannten Euro-Märkte, etwa Deutschland, Frankreich, Italien[1]."
+   },
+   {
+    "q": "Welche Marktdaten liegen zugrunde?",
+    "a": "Marktdaten von Ende September 2026, von EIOPA am 06.10.2026 übermittelt und am 05.10.2026 veröffentlicht[1]."
+   }
+  ],
+  "impact": "mittel",
+  "open_points": [
+   "Der Quelltext ist in Anhang III ab Kanadischer Dollar abgeschnitten; Werte für übrige Währungen und Märkte fehlen.",
+   "Die Seitenzuordnung zu CRR III / CRD VI ist inhaltlich nicht belegt; die Verordnung betrifft Solvency II, nicht Bankenaufsichtsrecht.",
+   "Der Titel der Seite nennt nur die Rückstellungen; die Quelle nennt zusätzlich Basiseigenmittel und Stichtage 30.09.2026 bis 30.12.2026."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Abgleich der Zinskurven im Bewertungssystem gegen Anhang I",
+     "change": "Die Verordnung gibt für jede Währung die risikofreie Zinskurve für Laufzeiten von 1 bis 150 Jahren verbindlich vor. Abweichende Kurven führen zu falschen besten Schätzwerten.",
+     "steps": [
+      "Die Aktuarfunktion lädt die Kurven aus Anhang I je verwendeter Währung in das Bewertungssystem und stimmt Stichproben der Laufzeiten 1, 10, 20, 30 und 150 Jahre gegen den Verordnungstext ab.",
+      "Das Ergebnis des Abgleichs wird mit Datum und Verantwortlichem dokumentiert.",
+      "Abweichungen werden vor der Meldung für den Stichtag 30.09.2026 korrigiert."
+     ]
+    },
+    {
+     "name": "Prüfung der Volatilitätsanpassung je Markt",
+     "change": "Anhang III legt die Volatilitätsanpassung je Währung und nationalem Versicherungsmarkt fest, z. B. 15 bps für Euro-Märkte und minus 3 bps für Schweden und die Schweiz.",
+     "steps": [
+      "Das Institut ordnet jedem Portfolio den maßgeblichen nationalen Markt zu.",
+      "Der zugehörige Wert wird mit Anhang III abgeglichen.",
+      "Das Ergebnis wird in der Stichtagsdokumentation festgehalten."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Quartalsbewertung zum Stichtag 30.09.2026",
+     "change": "Die rückwirkende Geltung ab 30.09.2026 verlangt, dass Rückstellungen und Basiseigenmittel mit den Werten der Verordnung berechnet sind.",
+     "steps": [
+      "Das Rechnungswesen prüft, ob für den Stichtag 30.09.2026 bereits Berechnungen mit anderen Eingangsdaten vorliegen.",
+      "Bei Abweichungen wird die Berechnung mit den Anhängen I bis III wiederholt.",
+      "Die Ergebnisse gehen in die Meldung an die zuständige Behörde ein."
+     ]
+    }
+   ],
+   "policies": [],
+   "departments": [
+    {
+     "name": "Rechnungswesen / Einkauf",
+     "detail": "Neuberechnung von Rückstellungen und Basiseigenmitteln für Stichtage bis 30.12.2026.",
+     "workload": "mittel"
+    },
+    {
+     "name": "IT",
+     "detail": "Einspielen der Zinskurven, Spreads und Volatilitätsanpassungen in das Bewertungssystem.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Überwachung der Geltung und Dokumentation der Umsetzung.",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, eur-lex.europa.eu",
+    "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:32026R2625"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-02",
+   "model": "sonnet",
+   "source": "HTML, 1 Quelle(n), 70196 Zeichen, gekürzt auf 70116",
+   "dropped": 0,
+   "tokens": 57942
+  }
+ },
  "csdr-2025-10-14-verkuerzung-des-abwicklungszyklus-auf-t-1-im-amtsblatt-veroeffentlicht": {
   "h1": "T+1: Kürzerer Abwicklungszyklus für Wertpapiergeschäfte (VO (EU) 2025/2075)",
   "seo_title": "T+1 ab 11.10.2027: CSDR-Änderung (VO (EU) 2025/2075)",
@@ -39441,6 +39712,171 @@
    "source": "HTML, 1 Quelle(n), 2060 Zeichen, gekürzt auf 2228",
    "dropped": 0,
    "tokens": 14166
+  }
+ },
+ "desonstige-2026-12-01-krankenunterstuetzungskasse-hannover-vvag-i-l": {
+  "h1": "Krankenunterstützungskasse Hannover VVaG i. L.: Liquidation beendet (VA 15-I 5000/02657#00002)",
+  "seo_title": "Krankenunterstützungskasse Hannover: Liquidation beendet",
+  "meta_description": "BaFin: Die Liquidation der Krankenunterstützungskasse Hannover VVaG (Nr. 4104) ist beendet, der Verein ist erloschen. Meldung vom 01.12.2026.",
+  "lead": "Die BaFin gibt am 01.12.2026 bekannt, dass die Liquidation der Krankenunterstützungskasse Hannover VVaG beendet ist. Der Verein ist erloschen.",
+  "aka": [
+   "Krankenunterstützungskasse Hannover Liquidation",
+   "Krankenunterstützungskasse Hannover VVaG erloschen",
+   "KUK Hannover Beendigung Liquidation",
+   "Versicherungsverein Hannover Nr. 4104"
+  ],
+  "summary": "Die BaFin meldet, dass die Liquidation der Krankenunterstützungskasse Hannover VVaG beendet ist[1].\n\nDer Verein ist erloschen. Das Versicherungsunternehmen existiert damit nicht mehr[1].\n\nGenannt werden das Unternehmen mit der Nummer 4104, die Anschrift Karl-Wiechert-Allee 60b, 30625 Hannover, und das Geschäftszeichen VA 15-I 5000/02657#00002[1].\n\nDie Meldung enthält keine Angaben zu Bestandsübertragung, Rechtsfolgen oder Fristen[1].",
+  "overview": [
+   "Die BaFin hat unter Aktuelles & Presse eine Bekanntmachung zur Beendigung der Liquidation veröffentlicht. Datum der Meldung ist der 01.12.2026. Nach dem Wortlaut ist die Liquidation der Krankenunterstützungskasse Hannover VVaG beendet und der Verein erloschen[1].",
+   "Als Versicherungsunternehmen nennt die BaFin die Krankenunterstützungskasse Hannover VVaG mit der Nummer 4104, ansässig in der Karl-Wiechert-Allee 60b, 30625 Hannover. Das Geschäftszeichen lautet VA 15-I 5000/02657#00002[1]. Die Meldung ist kurz. Sie nennt weder Gründe, Verfahrensschritte noch Rechtsgrundlagen[1]."
+  ],
+  "facts": [
+   {
+    "label": "Unternehmen",
+    "value": "Krankenunterstützungskasse Hannover VVaG i. L. (Nr. 4104)"
+   },
+   {
+    "label": "Ereignis",
+    "value": "Beendigung der Liquidation, Verein erloschen"
+   },
+   {
+    "label": "Datum der Meldung",
+    "value": "01.12.2026"
+   },
+   {
+    "label": "Sitz",
+    "value": "Karl-Wiechert-Allee 60b, 30625 Hannover"
+   },
+   {
+    "label": "Geschäftszeichen",
+    "value": "VA 15-I 5000/02657#00002"
+   },
+   {
+    "label": "Veröffentlichung",
+    "value": "BaFin, Aktuelles & Presse"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Versicherer",
+    "note": "Nur Einzelfall: ein VVaG ist erloschen",
+    "detail": "Die Meldung betrifft allein die Krankenunterstützungskasse Hannover VVaG. Eine allgemeine Pflicht für andere Versicherer geht aus der Quelle nicht hervor.",
+    "status": "teilweise"
+   },
+   {
+    "name": "Banken",
+    "note": "Keine Pflicht aus der Meldung ersichtlich",
+    "detail": "Die Quelle nennt keine Pflichten für Banken. Relevanz besteht höchstens bei Geschäftsbeziehungen zum erloschenen Verein.",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "BaFin-Meldung vom 01.12.2026",
+    "title": "Liquidation beendet",
+    "text": "Die BaFin stellt fest, dass die Liquidation der Krankenunterstützungskasse Hannover VVaG beendet ist. Institute mit Geschäftsbeziehung zu dem Verein sollten den Status in ihren Stammdaten anpassen[1]."
+   },
+   {
+    "ref": "BaFin-Meldung vom 01.12.2026",
+    "title": "Verein erloschen",
+    "text": "Der Verein ist erloschen. Das Unternehmen mit der Nummer 4104 besteht nicht mehr. Offene Verträge, Konten oder Forderungen gegenüber dem Verein sind deshalb zu klären. Die Quelle enthält dazu keine Regelung[1]."
+   },
+   {
+    "ref": "",
+    "title": "Identifikation des Unternehmens",
+    "text": "Die Meldung nennt Name, Nummer 4104, Anschrift Karl-Wiechert-Allee 60b, 30625 Hannover und das Geschäftszeichen VA 15-I 5000/02657#00002. Diese Angaben dienen dem Abgleich mit eigenen Datenbeständen[1]."
+   }
+  ],
+  "todos": [
+   "Stammdaten zur Krankenunterstützungskasse Hannover VVaG (Nr. 4104) auf Status erloschen setzen.",
+   "Bestehende Geschäftsbeziehungen, Konten und Forderungen gegenüber dem Verein abgleichen und schließen oder dokumentieren.",
+   "Prüfen, ob der Verein in Gegenparteilisten, Auslagerungs- oder Dienstleisterregistern geführt wird, und diese bereinigen."
+  ],
+  "timeline": [
+   {
+    "date": "01.12.2026",
+    "label": "Beendigung der Liquidation",
+    "kind": "kern"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Beendigung der Liquidation",
+    "items": [
+     "Die Liquidation der Krankenunterstützungskasse Hannover VVaG ist beendet[1].",
+     "Der Verein ist erloschen[1]."
+    ]
+   },
+   {
+    "heading": "Angaben zum Unternehmen",
+    "items": [
+     "Versicherungsunternehmen ist die Krankenunterstützungskasse Hannover VVaG mit der Nummer 4104[1].",
+     "Anschrift: Karl-Wiechert-Allee 60b, 30625 Hannover[1].",
+     "Geschäftszeichen: VA 15-I 5000/02657#00002[1]."
+    ]
+   },
+   {
+    "heading": "Nicht enthaltene Angaben",
+    "items": [
+     "Die Meldung nennt keine Gründe, Verfahrensschritte oder Rechtsgrundlagen der Liquidation[1].",
+     "Sie enthält keine Hinweise zu Pflichten Dritter[1]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Was hat die BaFin am 01.12.2026 bekannt gegeben?",
+    "a": "Die Liquidation der Krankenunterstützungskasse Hannover VVaG ist beendet. Der Verein ist erloschen[1]."
+   },
+   {
+    "q": "Löst die Meldung Pflichten für Institute aus?",
+    "a": "Die Quelle nennt keine Pflichten. Institute mit Bezug zum Verein sollten ihre Stammdaten und offenen Positionen anpassen[1]."
+   }
+  ],
+  "impact": "gering",
+  "open_points": [
+   "Die Quelle nennt keine Gründe, Verfahrensschritte oder Rechtsgrundlagen der Liquidation.",
+   "Es fehlen Angaben zum Verbleib von Beständen oder Ansprüchen."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Stammdatenabgleich Krankenunterstützungskasse Hannover VVaG (Nr. 4104)",
+     "change": "Der Verein ist laut BaFin erloschen, sodass Datensätze mit aktivem Status veraltet sind[1].",
+     "steps": [
+      "Die zuständige Stelle sucht in Kunden-, Gegenpartei- und Lieferantenstammdaten nach dem Namen und der Nummer 4104.",
+      "Sie setzt gefundene Datensätze auf erloschen und dokumentiert die BaFin-Meldung vom 01.12.2026 als Beleg.",
+      "Sie prüft offene Positionen und hält das Ergebnis schriftlich fest."
+     ]
+    }
+   ],
+   "processes": [],
+   "policies": [],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Stammdaten und Beziehungen zum erloschenen Verein bereinigen und den Beleg ablegen.",
+     "workload": "gering"
+    },
+    {
+     "name": "Rechnungswesen / Einkauf",
+     "detail": "Offene Forderungen und Verbindlichkeiten gegenüber dem Verein klären.",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, bafin.de",
+    "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Bekanntmachungen/35_Beendigung_Liquidation/2026_12_01_krankenunterst%C3%BCtzungskasse_va.html"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-02",
+   "model": "sonnet",
+   "source": "HTML, 1 Quelle(n), 894 Zeichen, gekürzt auf 1076",
+   "dropped": 0,
+   "tokens": 9244
   }
  },
  "desonstige-2026-12-01-starke-resilienz-und-starkes-risikomanagement-das-geht-nur-gemeinsam": {
@@ -74204,6 +74640,373 @@
    "dropped": 1
   }
  },
+ "ukai-2026-11-30-personal-ai-agents-good-practice-and-areas-for-improvement": {
+  "h1": "Persönliche KI-Agenten im Finanzsektor: gute und schlechte Praxis (FCA)",
+  "seo_title": "Persönliche KI-Agenten: FCA Good Practice",
+  "meta_description": "FCA nennt Beispiele guter und schlechter Praxis zu persönlichen KI-Agenten für Verbraucher: Zulassung, Zustimmung, Zahlungen, Haftung, Cyberrisiken.",
+  "lead": "Die FCA veröffentlicht erste Beispiele guter und schlechter Praxis zu persönlichen KI-Agenten, die für Verbraucher handeln. Sie richten sich an Finanzdienstleister und Technologieanbieter im Vereinigten Königreich, schaffen aber keine neuen Pflichten[1].",
+  "aka": [
+   "FCA AI agents good practice",
+   "Agentic AI FCA",
+   "Personal AI agents FCA",
+   "KI-Agenten Verbraucher FCA",
+   "FCA AI Lab Agenten"
+  ],
+  "summary": "Die FCA zeigt Beispiele für gute und schlechte Praxis bei persönlichen KI-Agenten, die autonom für Verbraucher Produkte vergleichen, Formulare ausfüllen, Zahlungen auslösen oder Geld bewegen. Die Beispiele sind illustrativ und nicht abschließend und schaffen keine neuen Anforderungen[1].\n\nAnbieter von Agenten sollen vor einem Start im Vereinigten Königreich prüfen, ob ihre Agenten Tätigkeiten ausüben, die eine FCA-Zulassung erfordern, etwa als Zahlungsauslösedienst, Kontoinformationsdienst oder regulierte Beratung. Die FCA will einschreiten, wenn regulierte Leistungen ohne Zulassung erbracht werden[1].\n\nAls gute Praxis gelten ausdrückliche, leicht widerrufbare Zustimmung, Transaktionslimits, die Prüfung von Financial Promotions, klare und getestete Hinweise zu Haftung und Schutzsystemen sowie Nachvollziehbarkeit und Monitoring. Zahlungen setzen die Zustimmung des Verbrauchers mit Bestätigung von Betrag und Empfänger voraus[1].\n\nFinanzdienstleister bleiben für ihre Pflichten verantwortlich, auch wenn ein Agent beteiligt ist. Sie sollen Agenten identifizieren, deren Mandat prüfen, nur sichere regulierte Zugangswege wie Open Banking nutzen und Cyber-, Betrugs- und Finanzkriminalitätsrisiken steuern[1].\n\nEntwickler sollen Regulierer früh einbinden, etwa über das AI Lab und für angehende Antragsteller über PASS. Die FCA will weitere Beispiele ermitteln[1].",
+  "overview": [
+   "Persönliche KI-Agenten können im Vereinigten Königreich zunehmend Finanzaufgaben für Verbraucher erledigen, darunter Zugriff auf Finanzinformationen, Produktvergleich, Beratung, Formulare, Zahlungen, Geldtransfers und Käufe. Die FCA sieht Nutzen bei Effizienz und Ergebnissen, warnt aber vor erheblichen Risiken: Agenten tun möglicherweise nicht, was Verbraucher wollen, Verbraucher machen Anweisungsfehler und haben bei Verlusten womöglich nicht den erwarteten Schutz. Für Unternehmen bestehen Cyber-, operationelle und Betrugsrisiken, etwa durch schwache Netzwerksegmentierung oder zu weite Zugriffsrechte[1].",
+   "Die Veröffentlichung gliedert sich in Beispiele für Anbieter von Agentendiensten (Kap. 2) und für Finanzdienstleister (Kap. 3), jeweils mit guter Praxis und Verbesserungsbedarf. Sie beruht auf frühem Austausch mit Entwicklern, Technologie- und Finanzunternehmen, dem AI Lab und Erkenntnissen anderer Regulierer. Sie ergänzt die breitere FCA-Veröffentlichung zu KI im Finanzsektor[1]."
+  ],
+  "facts": [
+   {
+    "label": "Herausgeber",
+    "value": "Financial Conduct Authority (FCA), Vereinigtes Königreich"
+   },
+   {
+    "label": "Art",
+    "value": "Beispiele guter und schlechter Praxis, keine neuen Anforderungen"
+   },
+   {
+    "label": "Adressaten",
+    "value": "Finanzdienstleister und Technologieanbieter, auch Entwickler persönlicher KI-Agenten"
+   },
+   {
+    "label": "Datum der Meldung",
+    "value": "30.11.2026"
+   },
+   {
+    "label": "Bezug",
+    "value": "DRCF-Statement vom Oktober 2026 zu Erwartungen an Anbieter von Agentendiensten"
+   },
+   {
+    "label": "Kontakt",
+    "value": "AI Lab, PASS, Aufsichtskontakt oder FCA-Kontaktseite"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Banken",
+    "note": "Kontoinhaber-Institute, Agenten-Zugriff",
+    "detail": "Müssen entscheiden, welche Agenten sie zulassen, Mandat und Zustimmung prüfen und bleiben für ihre Pflichten verantwortlich.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Zahlungsinstitute",
+    "note": "Zahlungsauslösung durch Agenten",
+    "detail": "Müssen sicherstellen, dass der Verbraucher Zahlungen zustimmt, und starke Kundenauthentifizierung (SCA) anwenden.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Technologieanbieter",
+    "note": "Entwickler persönlicher KI-Agenten",
+    "detail": "Müssen vor Start prüfen, ob Zulassung nötig ist, und Zustimmung, Hinweise, Monitoring und Betrugsabwehr gestalten.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Sonstige Finanzdienstl.",
+    "note": "Beratung, Anlage, Vertrieb",
+    "detail": "Betroffen, soweit Kunden über Agenten interagieren; Consumer Duty, SM&CR und Beratungsgrenzen gelten weiter.",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Kap. 1",
+    "title": "Zweck und Rechtsnatur der Beispiele",
+    "text": "Die FCA nennt erste Beispiele aus frühem Austausch mit Entwicklern, Technologie- und Finanzunternehmen, AI Lab und anderen Regulierern. Sie sind illustrativ, nicht abschließend, schaffen keine neuen Anforderungen, schreiben kein Einheitsmodell vor und ersetzen nicht die Verantwortung für rechtliche und regulatorische Pflichten. Institute nutzen sie als Maßstab für Selbstprüfung.",
+    "kind": ""
+   },
+   {
+    "ref": "Kap. 2, Key takeaways",
+    "title": "Zulassungsprüfung vor dem Start",
+    "text": "Alle Firmen sollen vor Start eines Agenten im Vereinigten Königreich oder Angebot an dortige Verbraucher ihre Pflichten und die Zulassungspflicht prüfen und dies regelmäßig neu bewerten. Ohne Zulassung ausgeübte regulierte Tätigkeiten oder unzulässige Financial Promotions können strafbar sein und zu Ermittlung oder Verfolgung führen. Verträge können unwirksam sein, Verbraucher können Geld oder Vermögen zurückfordern oder entschädigt werden. Ein Agent oder Dritter entbindet nicht. Ein DRCF-Statement vom Oktober 2026 nennt die Erwartungen.",
+    "kind": ""
+   },
+   {
+    "ref": "Kap. 2.1",
+    "title": "Zulassung, Rollen und Partner",
+    "text": "Anbieter bewerten alle Fähigkeiten ihres Agenten nach Art des Produkts und tatsächlicher Funktion, etwa ob Kontoaktivitäten ein Zahlungsauslöse- oder Kontoinformationsdienst sind oder Interaktionen regulierte Beratung darstellen. Sie holen bei Unsicherheit Rat ein. Bei Partnerschaften mit Finanzfirmen sind Rollen klar, und integrierte Firmen sind zugelassen.",
+    "kind": ""
+   },
+   {
+    "ref": "Kap. 2.1",
+    "title": "Kontrolle und Zustimmung der Verbraucher",
+    "text": "Verbraucher sollen verstehen, auf welche Informationen oder Konten der Agent zugreift, wann er ohne weitere Freigabe handelt, wann zusätzliche Zustimmung nötig ist und welche Zeitlimits gelten. Erforderlich sind ausdrückliche, leicht widerrufbare Zustimmung, Transaktionslimits und klare Wege zum Stoppen. Verbraucher erfahren, was beim Widerruf geschieht, auch bei laufenden Vorgängen.",
+    "kind": ""
+   },
+   {
+    "ref": "Kap. 2.1",
+    "title": "Financial Promotions und Hinweise",
+    "text": "Anbieter prüfen, ob erzeugte, ausgewählte, angepasste oder weitergegebene Inhalte Financial Promotions sind und wer kommuniziert. Risiken: Shortlists, Rankings und Aufforderungen zum Fortfahren, Umschreiben fremder Werbung, spezifische oder personalisierte Empfehlungen. Hinweise zu Financial Ombudsman Service und FSCS sowie zur Haftung sollen klar sein und per Nutzertest geprüft werden. Hinweise ersetzen keine Zulassungsprüfung.",
+    "kind": ""
+   },
+   {
+    "ref": "Kap. 2.1",
+    "title": "Daten, Betrugsabwehr, Monitoring, Zahlungen",
+    "text": "Zugriff und Weitergabe sensibler Daten werden begrenzt, etwa durch Kurzzeitspeicher, und regulierte Wege wie Open Banking statt Passwortweitergabe genutzt. Anbieter können Funktionen schnell sperren. Sie testen Kontrollen gegen Betrug, Geldwäsche, Terrorismusfinanzierung und Ransomware, sorgen für Nachvollziehbarkeit, Aufzeichnungen und Echtzeit-Überwachung. Vor Zahlungen holt der Agent Zustimmung ein und bestätigt Betrag und Empfänger.",
+    "kind": ""
+   },
+   {
+    "ref": "Kap. 2.2",
+    "title": "Verbesserungsbedarf bei Anbietern",
+    "text": "Kritisch sind Start ohne Kontrollen und Regulierer-Kontakt, fehlende Tests realistischer Szenarien und isolierte Modelltests, fehlende Risikoinformationen, Handeln gegen Anweisungen, Nichtbeachtung unterschiedlicher Bedürfnisse und Vulnerabilität, Hochrisikotransaktionen ohne aktive Freigabe, Umgehen von Verbraucherschutz einschließlich verdeckter Identität sowie unklare Haftung und Streitbeilegung.",
+    "kind": ""
+   },
+   {
+    "ref": "Kap. 3, Key takeaways",
+    "title": "Verantwortung der Finanzdienstleister",
+    "text": "Firmen bleiben verantwortlich und müssen unter der Consumer Duty gute Ergebnisse liefern. Sie wissen, mit wem sie es zu tun haben, welche Erlaubnis und Zustimmungen vorliegen, welche Aktionen sie akzeptieren, teilen Informationen nur über sichere regulierte Wege, klären die Haftung und bewerten Risiken wie Finanzkriminalität, unzulässigen Systemzugriff, Cyber- und operationelle Risiken.",
+    "kind": ""
+   },
+   {
+    "ref": "Kap. 3.1",
+    "title": "Identifikation, Mandat, erlaubte Aktionen",
+    "text": "Firmen schaffen Regelungen, um direkten Kundenkontakt von Agentenkontakt zu unterscheiden, bestimmen, mit welchen Agenten sie interagieren und wann sie Zugriff verweigern. Sie prüfen Zustimmung, zeitlich begrenzte Rechte, Limits und aktive Freigaben, protokollieren Identität, Befugnis und Aktionen und erkennen Muster wie viele schnelle Aktionen. Beschränkungen müssen mit Pflichten zu Kontoinformations- und Zahlungsauslösediensten vereinbar sein. Consumer Duty, SM&CR, Beratungsgrenze, Payment Services Regulations mit SCA und Finanzkriminalitätsprävention gelten weiter.",
+    "kind": ""
+   },
+   {
+    "ref": "Kap. 3.1",
+    "title": "Verbraucherunterstützung, Management, Schutz",
+    "text": "Firmen bewerten die Customer Journey Ende-zu-Ende, kommunizieren Grenzen der Agentennutzung klar, fair und nicht irreführend und verweisen auf FCA Firm Checker und MoneyHelper. Sie dokumentieren Verantwortung der Geschäftsleitung mit Eskalation, bewerten Cyberrisiken durch manipulierte Inhalte, testen Kontrollen laufend und halten Guardrails gegen Betrug und Finanzkriminalität vor.",
+    "kind": ""
+   },
+   {
+    "ref": "Kap. 3.2",
+    "title": "Verbesserungsbedarf bei Finanzdienstleistern",
+    "text": "Kritisch sind die Annahme, ein Agent verlagere Verantwortung, Zugang ohne Zulassungs- oder Sperrkriterien und Mandatsprüfung, Zahlungen ohne Beachtung der Zustimmung, SCA nicht angewendet trotz fehlender Zustimmung, fehlende Haftungs- und Streitregeln, fehlendes Outcome-Monitoring, Umgehung von Warnungen und Frictions sowie Zugang mit vom Kunden erlangten Zugangsdaten statt über regulierte Open-Banking-Dienste.",
+    "kind": ""
+   }
+  ],
+  "todos": [
+   "Zulassungsbedarf je Agentenfunktion dokumentieren (Zahlungsauslösung, Kontoinformation, Beratung) und regelmäßig neu bewerten.",
+   "Regeln festlegen, welche Agenten zugelassen werden, wie Identität und Mandat geprüft werden und wann Zugriff verweigert wird.",
+   "Zahlungsfreigabe und SCA bei agentengestützten Zahlungen mit dokumentierter Verbraucherzustimmung sicherstellen.",
+   "Haftung, Redress und Streitbeilegung klären, Verantwortung der Geschäftsleitung dokumentieren und Cyber-, Betrugs- und Finanzkriminalitätsrisiken bewerten."
+  ],
+  "timeline": [
+   {
+    "date": "30.11.2026",
+    "label": "FCA: Beispiele zu KI-Agenten",
+    "kind": "kern"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "1. Introduction",
+    "items": [
+     "Die Veröffentlichung betrifft persönliche KI-Agenten, die autonom für Verbraucher handeln und Finanzaufgaben wie Vergleich, Formulare, Zahlungen und Käufe erledigen können[1].",
+     "Die FCA warnt vor Fehlverhalten der Agenten, Anweisungsfehlern, fehlendem erwarteten Schutz sowie Cyber-, operationellen und Betrugsrisiken[1].",
+     "Die Beispiele sind illustrativ, nicht abschließend und schaffen keine neuen Anforderungen[1]."
+    ]
+   },
+   {
+    "heading": "1.1 Who this applies to",
+    "items": [
+     "Relevant für Finanzdienstleister und Technologieanbieter, auch Entwickler persönlicher KI-Agenten[1].",
+     "Die FCA arbeitet mit DRCF und GFIN zusammen und begrüßt frühen Austausch über AI Lab und PASS[1]."
+    ]
+   },
+   {
+    "heading": "2. Agentic service providers",
+    "items": [
+     "Vor einem Start im Vereinigten Königreich sind Pflichten und Zulassungsbedarf zu prüfen, Regulierer früh einzubinden[1].",
+     "Die FCA geht gegen regulierte Leistungen ohne Zulassung vor; Verträge können nicht durchsetzbar sein[1]."
+    ]
+   },
+   {
+    "heading": "2.1 Good practice",
+    "items": [
+     "Zulassung prüfen, Rollen mit Partnern klären und Verbraucher klar informieren, mit ausdrücklicher, widerrufbarer Zustimmung und Limits[1].",
+     "Financial Promotions bewerten, klare getestete Hinweise geben, auf Firm Checker und MoneyHelper verweisen[1].",
+     "Daten begrenzen, Open Banking nutzen, Sperrmechanismen, Betrugskontrollen, Nachvollziehbarkeit und Zahlungsbestätigung sicherstellen[1]."
+    ]
+   },
+   {
+    "heading": "2.2 Areas for improvement",
+    "items": [
+     "Start ohne Kontrollen, ohne Tests und ohne Regulierer-Kontakt[1].",
+     "Fehlende Risikoinformationen, Handeln gegen Kundenanweisungen, Hochrisikotransaktionen ohne aktive Freigabe[1].",
+     "Umgehen von Schutz, verdeckte Identität, unklare Haftung[1]."
+    ]
+   },
+   {
+    "heading": "3. Financial services firms",
+    "items": [
+     "Firmen bleiben für ihre Pflichten verantwortlich, die Consumer Duty gilt fort[1].",
+     "Sie klären Identität, Mandat, Zustimmung, erlaubte Aktionen, Haftung und Risiken für ihr Geschäft[1]."
+    ]
+   },
+   {
+    "heading": "3.1 Good practice",
+    "items": [
+     "Agentenkontakt erkennen, Mandat und Zustimmung prüfen, Identität, Befugnis und Aktionen aufzeichnen und Muster überwachen[1].",
+     "Bestehende Regeln gelten weiter: Consumer Duty, SM&CR, Beratungsgrenze, Payment Services Regulations mit SCA, Finanzkriminalitätsprävention[1].",
+     "Verantwortung der Geschäftsleitung dokumentieren, Cyberrisiken und Betrugsrisiken testen und überwachen[1]."
+    ]
+   },
+   {
+    "heading": "3.2 Areas for improvement",
+    "items": [
+     "Verantwortungsverlagerung annehmen, Agenten ohne Kriterien anbinden, Zahlungen ohne Zustimmungsprüfung zulassen[1].",
+     "Fehlende Haftungs- und Redress-Regeln, fehlendes Outcome-Monitoring[1].",
+     "Zugang mit Kundenzugangsdaten statt regulierter Open-Banking-Wege[1]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Schafft die FCA neue Pflichten für KI-Agenten?",
+    "a": "Nein. Die Beispiele sind illustrativ und nicht abschließend, schaffen keine neuen Anforderungen und ersetzen nicht die Verantwortung für bestehende Pflichten[1]."
+   },
+   {
+    "q": "Wann braucht ein Agentenanbieter eine FCA-Zulassung?",
+    "a": "Wenn der Agent regulierte Tätigkeiten ausübt, etwa Zahlungsauslösung, Kontoinformation oder regulierte Beratung. Maßgeblich sind Produktart und tatsächliche Funktion[1]."
+   },
+   {
+    "q": "Entbindet der Einsatz eines Agenten von Pflichten?",
+    "a": "Nein. Ein Agent oder Dritter entbindet nicht von einschlägigen Anforderungen; Firmen bleiben unter anderem an die Consumer Duty gebunden[1]."
+   },
+   {
+    "q": "Wo können Firmen früh Kontakt aufnehmen?",
+    "a": "Über das AI Lab, für angehende Antragsteller über PASS und bei Fragen über den Aufsichtskontakt oder die FCA-Kontaktseite[1]."
+   }
+  ],
+  "impact": "mittel",
+  "open_points": [
+   "Die Quelle nennt keinen Geltungsbeginn und keine Fristen, da keine neuen Anforderungen entstehen.",
+   "Das DRCF-Statement vom Oktober 2026 ist nur erwähnt, sein Inhalt liegt nicht vor.",
+   "Die Quelle gilt für das Vereinigte Königreich; eine Bedeutung für EU-Institute ist nicht belegt."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Mandats- und Zustimmungsprüfung bei Agentenzugriff",
+     "change": "Firmen sollen prüfen, ob der Verbraucher dem Agenten Zugriff und Handlungen erlaubt hat, etwa über zeitlich begrenzte Rechte, Limits und aktive Freigaben, und Identität, Befugnis und Aktionen aufzeichnen[1].",
+     "steps": [
+      "Das Institut definiert Prüfkriterien für Agentenmandate (Zeitlimit, Aktionsumfang, Transaktionslimit) und hält sie schriftlich fest.",
+      "Die Fachabteilung richtet ein Protokoll ein, das Identität, Befugnis und Aktionen jedes Agentenzugriffs speichert.",
+      "Das Institut legt Sperr- und Eskalationsschwellen für Zugriffe fest, deren Funktionsfähigkeit es regelmäßig testet."
+     ]
+    },
+    {
+     "name": "Erkennung auffälliger Agentenaktivität",
+     "change": "Die FCA beschreibt Systeme, die Muster wie viele Aktionen in rascher Folge erkennen und Schwellen für Eingriff, Eskalation oder Zugriffsbeschränkung auslösen[1].",
+     "steps": [
+      "IT und Betrugsabwehr definieren Indikatoren für automatisierte Zugriffe und setzen Schwellenwerte.",
+      "Das Institut legt fest, wer bei Überschreitung entscheidet und wie der Zugriff beschränkt wird.",
+      "Das Institut dokumentiert, dass Beschränkungen mit Pflichten zu Kontoinformations- und Zahlungsauslösediensten vereinbar sind."
+     ]
+    },
+    {
+     "name": "SCA und Zustimmung bei agentengestützten Zahlungen",
+     "change": "Zahlungen setzen die Zustimmung des Verbrauchers voraus; SCA ist anzuwenden, wenn Hinweise auf fehlende Zustimmung bestehen[1].",
+     "steps": [
+      "Das Institut legt fest, in welchen Schritten die Zustimmung im Agentenablauf oder nach vereinbartem Verfahren erfolgt.",
+      "Der Zahlungsverkehr stellt sicher, dass Betrag und Empfänger vor Abschluss bestätigt werden.",
+      "Das Institut testet Fälle mit fehlender Zustimmung und belegt, dass SCA ausgelöst wird."
+     ]
+    },
+    {
+     "name": "Cyber- und Manipulationsschutz gegenüber Agenten",
+     "change": "Firmen sollen bewerten, wie manipulierte Inhalte oder Systeme einen Agenten zu unbeabsichtigten Aktionen bringen können, und Kontrollen laufend testen[1].",
+     "steps": [
+      "IT erstellt eine Risikobewertung zu Agenteninteraktionen mit Systemen und Kundenjournalen.",
+      "Das Institut begrenzt Berechtigungen und Netzwerkzugänge, um Ausbreitung von Sicherheitslücken zu verhindern.",
+      "Die Revision prüft regelmäßig Testnachweise zu Missbrauchs- und Manipulationsszenarien."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Anbindung und Zulassung von KI-Agenten",
+     "change": "Firmen sollen vereinbaren, welche Agenten sie akzeptieren, wie sie sie identifizieren und wann sie Zugriff verweigern[1].",
+     "steps": [
+      "Das Institut definiert Zulassungs- und Sperrkriterien für Agenten.",
+      "Die Fachabteilung dokumentiert Identifikation und Mandatsprüfung im Onboarding.",
+      "Das Institut überprüft die Kriterien periodisch."
+     ]
+    },
+    {
+     "name": "Haftung, Redress und Streitbeilegung bei Agentenfehlern",
+     "change": "Fehlende Regeln zu Haftung und Streitfällen gelten als Schwäche; Verbraucher sollen den Schutz erkennen können[1].",
+     "steps": [
+      "Das Institut legt fest, wer bei Fehlern des Agenten haftet, und kommuniziert dies klar.",
+      "Die Beschwerdebearbeitung definiert Wege für Redress bei Agentenvorfällen.",
+      "Das Institut wertet Kundenergebnisse nach Consumer Duty regelmäßig aus."
+     ]
+    },
+    {
+     "name": "Zulassungsprüfung vor Agentenstart",
+     "change": "Anbieter sollen Agentenfunktionen auf Erlaubnispflicht, Financial Promotions und Partnerrollen prüfen[1].",
+     "steps": [
+      "Die Rechtsabteilung bewertet je Funktion, ob Zahlungsauslösung, Kontoinformation oder Beratung vorliegt.",
+      "Das Institut prüft erzeugte Inhalte auf Financial-Promotion-Charakter.",
+      "Es nimmt vor dem Start Kontakt mit AI Lab oder PASS auf."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Richtlinie zu KI-Agenten und Zugangsregeln",
+     "change": "Firmen sollen einen vereinbarten Ansatz zu zulässigen Agenten, Funktionen und Zugangswegen dokumentieren, mit Open Banking statt Kundenzugangsdaten[1].",
+     "steps": [
+      "Das Institut verfasst eine Richtlinie zu Agentenzugriff und erlaubten Aktionen.",
+      "Es verbietet Zugriff mit vom Kunden erlangten Zugangsdaten, soweit regulierte Wege bestehen.",
+      "Das Institut aktualisiert die Richtlinie regelmäßig."
+     ]
+    },
+    {
+     "name": "Zuständigkeiten der Geschäftsleitung",
+     "change": "Verantwortung für Agenteninteraktion und Eskalation soll dokumentiert sein[1].",
+     "steps": [
+      "Das Institut weist Verantwortung im Verantwortungsrahmen einer Führungsperson zu.",
+      "Es legt Eskalationswege bei Regelverstoß, Resilienz- und Finanzkriminalitätsrisiken fest.",
+      "Die Geschäftsleitung erhält regelmäßige Berichte."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Bewertet Betrugs- und Finanzkriminalitätsrisiken, Consumer Duty und Financial Promotions.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Rechtsabteilung",
+     "detail": "Prüft Erlaubnispflicht, Haftung, Verträge mit Agentenanbietern und Durchsetzbarkeit.",
+     "workload": "hoch"
+    },
+    {
+     "name": "IT",
+     "detail": "Setzt Erkennung, Zugriffskontrolle, Protokollierung und Cyberschutz um.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Zahlungsverkehr / Marktservice",
+     "detail": "Stellt Zustimmung und SCA bei agentengestützten Zahlungen sicher.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Vorstand / Aufsichtsrat",
+     "detail": "Trägt Verantwortung und Eskalation für Agenteninteraktion.",
+     "workload": "mittel"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, fca.org.uk",
+    "url": "https://www.fca.org.uk/publications/good-and-poor-practice/personal-ai-agents"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-02",
+   "model": "sonnet",
+   "source": "HTML, 1 Quelle(n), 26068 Zeichen, gekürzt auf 26181",
+   "dropped": 0,
+   "tokens": 22902
+  }
+ },
  "ukbuildsoc-2026-10-21-verordnung-gleicht-building-society-recht-an-gesellschaftsrecht-an": {
   "h1": "Building Societies: Siegel, Urkunden und Funding Limit (SI 2026/1115)",
   "seo_title": "Building Societies Order 2026: Siegel und Funding Limit",
@@ -82523,6 +83326,514 @@
    "source": "HTML, 1 Quelle(n), 25153 Zeichen, gekürzt auf 25366",
    "dropped": 0,
    "tokens": 21709
+  }
+ },
+ "ukicaap-2026-11-27-2026-list-of-uk-headquartered-global-systemically-important-institutions-g-siis": {
+  "h1": "G-SII-Liste 2026 der PRA für Institute mit Sitz im Vereinigten Königreich",
+  "seo_title": "PRA G-SII-Liste 2026: Teilkategorien und Puffer",
+  "meta_description": "PRA legt G-SII-Liste 2026 offen: HSBC 2 %, Barclays 1,5 %, Standard Chartered 1 % G-SII-Puffer, anwendbar ab 01.01.2028.",
+  "lead": "Die PRA hat am 27.11.2026 die Liste der global systemrelevanten Institute (G-SIIs) mit Hauptsitz im Vereinigten Königreich für 2026 offengelegt. Die G-SII-Puffer gelten ab dem 01.01.2028.",
+  "aka": [
+   "G-SII-Liste 2026",
+   "UK G-SII buffer",
+   "Global systemrelevante Institute Großbritannien",
+   "G-SII-Puffer PRA",
+   "PRA G-SII 2026"
+  ],
+  "summary": "Die PRA hat am 27.11.2026 die Liste 2026 der global systemrelevanten Institute (G-SIIs) mit Hauptsitz im Vereinigten Königreich offengelegt, einschließlich Teilkategorien, Scores und G-SII-Puffern[1].\n\nHSBC Holdings Plc ist Teilkategorie 3 zugeordnet (Score 377, Puffer 2 %), Barclays Plc Teilkategorie 2 (Score 272, Puffer 1,5 %) und Standard Chartered Plc Teilkategorie 1 (Score 140, Puffer 1 %)[1].\n\nDie Puffer gelten ab dem 01.01.2028[1].\n\nDie Liste und die Zuordnung zu den Teilkategorien werden jährlich aktualisiert[1].",
+  "overview": [
+   "Die PRA hat am 27.11.2026 die Liste 2026 der G-SIIs mit Hauptsitz im Vereinigten Königreich offengelegt. Veröffentlicht wurden zugleich die jeweiligen Teilkategorien, die anwendbaren Scores und die G-SII-Puffer[1].",
+   "Drei Gruppen sind erfasst: HSBC Holdings Plc, Barclays Plc und Standard Chartered Plc. Die Puffer gelten ab dem 01.01.2028, die Liste wird jährlich aktualisiert[1]. Die Quelle nennt weder Methodik noch Rechtsgrundlage der Einstufung. Parallel hat die PRA O-SII-Pufferquoten 2026 veröffentlicht."
+  ],
+  "facts": [
+   {
+    "label": "Veröffentlichung",
+    "value": "27.11.2026"
+   },
+   {
+    "label": "Erfasste Institute",
+    "value": "HSBC Holdings Plc, Barclays Plc, Standard Chartered Plc"
+   },
+   {
+    "label": "Höchster Puffer",
+    "value": "2 % (HSBC, Teilkategorie 3, Score 377)"
+   },
+   {
+    "label": "Anwendbar ab",
+    "value": "01.01.2028"
+   },
+   {
+    "label": "Aktualisierung",
+    "value": "jährlich"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Banken",
+    "note": "Drei UK-Gruppen mit G-SII-Status",
+    "detail": "Betroffen sind HSBC Holdings Plc, Barclays Plc und Standard Chartered Plc mit eigenem G-SII-Puffer ab 01.01.2028.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Andere Banken",
+    "note": "Keine Einstufung als UK-G-SII",
+    "detail": "Die Liste nennt nur drei Gruppen. Für andere Institute ergibt sich aus der Quelle keine unmittelbare Pflicht.",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Liste 2026",
+    "title": "HSBC Holdings Plc: Teilkategorie 3",
+    "text": "HSBC Holdings Plc ist Teilkategorie 3 zugeordnet, Score 377. Der G-SII-Puffer beträgt 2 %. Er gilt ab dem 01.01.2028. Die Gruppe muss den Puffer in ihrer Kapitalplanung berücksichtigen[1]."
+   },
+   {
+    "ref": "Liste 2026",
+    "title": "Barclays Plc: Teilkategorie 2",
+    "text": "Barclays Plc ist Teilkategorie 2 zugeordnet, Score 272. Der G-SII-Puffer beträgt 1,5 %. Er gilt ab dem 01.01.2028[1]."
+   },
+   {
+    "ref": "Liste 2026",
+    "title": "Standard Chartered Plc: Teilkategorie 1",
+    "text": "Standard Chartered Plc ist Teilkategorie 1 zugeordnet, Score 140. Der G-SII-Puffer beträgt 1 %. Er gilt ab dem 01.01.2028[1]."
+   },
+   {
+    "ref": "Anwendung",
+    "title": "Geltungsbeginn und Aktualisierung",
+    "text": "Die Puffer gelten ab dem 01.01.2028. Liste und Teilkategorien werden jährlich aktualisiert, sodass sich Zuordnung und Puffer in Folgejahren ändern können[1]."
+   }
+  ],
+  "todos": [
+   "Betroffene Gruppen prüfen, ob der G-SII-Puffer (2 %, 1,5 % bzw. 1 %) in der Kapitalplanung ab 01.01.2028 abgebildet ist.",
+   "Scores und Teilkategorien jährlich nachverfolgen, um Pufferänderungen früh zu erkennen.",
+   "Andere Institute mit UK-Bezug: Relevanz für Konzern- oder Gegenparteirisiken einschätzen."
+  ],
+  "timeline": [
+   {
+    "date": "27.11.2026",
+    "label": "G-SII-Liste 2026",
+    "kind": "kern"
+   },
+   {
+    "date": "27.11.2026",
+    "label": "O-SII-Pufferquoten 2026",
+    "kind": "schritt",
+    "slug": "ukicaap-2026-11-27-2026-other-systemically-important-institutions-o-siis-buffer-rates"
+   },
+   {
+    "date": "01.01.2028",
+    "label": "G-SII-Puffer gelten",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Offenlegung der Liste 2026",
+    "items": [
+     "Die PRA hat am 27.11.2026 die Liste der G-SIIs mit Hauptsitz im Vereinigten Königreich offengelegt[1].",
+     "Offengelegt wurden auch Teilkategorien, Scores und G-SII-Puffer[1]."
+    ]
+   },
+   {
+    "heading": "Zuordnung der Institute",
+    "items": [
+     "HSBC Holdings Plc: Teilkategorie 3, Score 377, Puffer 2 %[1].",
+     "Barclays Plc: Teilkategorie 2, Score 272, Puffer 1,5 %[1].",
+     "Standard Chartered Plc: Teilkategorie 1, Score 140, Puffer 1 %[1]."
+    ]
+   },
+   {
+    "heading": "Anwendung und Aktualisierung",
+    "items": [
+     "Die Puffer gelten ab dem 01.01.2028[1].",
+     "Die Liste und die Zuordnung werden jährlich aktualisiert[1]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Welche Institute stehen auf der UK-G-SII-Liste 2026?",
+    "a": "HSBC Holdings Plc, Barclays Plc und Standard Chartered Plc[1]."
+   },
+   {
+    "q": "Wie hoch sind die G-SII-Puffer?",
+    "a": "HSBC 2 %, Barclays 1,5 %, Standard Chartered 1 %[1]."
+   },
+   {
+    "q": "Ab wann gelten die Puffer?",
+    "a": "Ab dem 01.01.2028. Die Liste wird jährlich aktualisiert[1]."
+   }
+  ],
+  "impact": "hoch",
+  "open_points": [
+   "Die Quelle nennt weder Rechtsgrundlage noch Methodik der Score-Berechnung.",
+   "Unklar bleibt, wie sich der Puffer zu anderen Kapitalanforderungen verhält.",
+   "Die Quelle enthält keine Angaben zu Auswirkungen auf Institute außerhalb des Vereinigten Königreichs."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Kapitalplanung mit G-SII-Puffer ab 01.01.2028",
+     "change": "Für HSBC, Barclays und Standard Chartered gelten ab 01.01.2028 G-SII-Puffer von 2 %, 1,5 % bzw. 1 %, die in Kapitalquoten und Planung einzubeziehen sind.",
+     "steps": [
+      "Das Treasury der betroffenen Gruppe ergänzt die Kapitalplanung um den Pufferssatz der eigenen Teilkategorie ab 01.01.2028.",
+      "Das Risikocontrolling rechnet aus, ob die Eigenmittelquote den Puffer zusätzlich zu den übrigen Anforderungen abdeckt, und dokumentiert das Ergebnis.",
+      "Das Management beschließt Maßnahmen, falls die Planung eine Unterdeckung zeigt."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Jährliche Beobachtung von Score und Teilkategorie",
+     "change": "Die PRA aktualisiert Liste und Teilkategorien jährlich, daher kann sich der Pufferssatz ändern.",
+     "steps": [
+      "Die Gruppe richtet einen jährlichen Termin ein, an dem Score und Teilkategorie mit der PRA-Liste abgeglichen werden.",
+      "Sie berechnet den Abstand zur nächsten Teilkategorie und hält ihn im Kapitalplan fest.",
+      "Sie informiert das Leitungsorgan über Änderungen der Pufferquote."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Kapitalmanagement-Richtlinie",
+     "change": "Die Richtlinie muss die G-SII-Pufferquote und die jährliche Aktualisierung abbilden.",
+     "steps": [
+      "Die zuständige Einheit nimmt die Pufferquote und den Geltungsbeginn 01.01.2028 in die Richtlinie auf.",
+      "Sie legt Verantwortlichkeiten für die jährliche Überprüfung fest.",
+      "Das Leitungsorgan genehmigt die geänderte Fassung."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Vorstand / Aufsichtsrat",
+     "detail": "Genehmigt Kapitalplanung und Richtlinienänderung für den Puffer ab 01.01.2028.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Beobachtet aufsichtsrechtliche Anforderungen und jährliche Listenaktualisierungen.",
+     "workload": "gering"
+    },
+    {
+     "name": "Rechnungswesen / Einkauf",
+     "detail": "Bildet Pufferquoten in Kapital- und Meldewesenplanung ab.",
+     "workload": "mittel"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, bankofengland.co.uk",
+    "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/2026-list-of-uk-headquartered-gsiis"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-02",
+   "model": "sonnet",
+   "source": "HTML, 1 Quelle(n), 2043 Zeichen, gekürzt auf 2203",
+   "dropped": 0,
+   "tokens": 10012
+  }
+ },
+ "ukicaap-2026-11-27-2026-other-systemically-important-institutions-o-siis-buffer-rates": {
+  "h1": "O-SII-Pufferquoten 2026 für RFBs und Building Societies (PRA)",
+  "seo_title": "O-SII-Pufferquoten 2026 der PRA für RFBs",
+  "meta_description": "PRA setzt O-SII-Pufferquoten 2026: Lloyds 2,0 %, NatWest 1,5 %, HSBC, Barclays, Santander UK und Nationwide je 1,0 %. Geltung ab 01.01.2028.",
+  "lead": "Die PRA hat am 27.11.2026 die O-SII-Pufferquoten für fünf Ring-fenced-Bank-Teilgruppen und die Nationwide Building Society veröffentlicht. Die Quoten gelten ab dem 01.01.2028.",
+  "aka": [
+   "O-SII buffer",
+   "Other Systemically Important Institutions Buffer",
+   "O-SII-Puffer Großbritannien",
+   "Systemic Risk Buffer UK",
+   "RFB-Kapitalpuffer"
+  ],
+  "summary": "Die PRA hat die O-SII-Pufferquoten 2026 nach dem FPC-Rahmenwerk festgelegt, das der FPC zuletzt am 29.07.2025 aktualisiert hat. Für die RFB-Teilgruppen gelten in Prozent der RWA: Lloyds Banking Group 2,0 %, NatWest 1,5 %, HSBC, Barclays und Santander UK je 1,0 %. Für die Nationwide Building Society gilt 1,0 %[1].\n\nGrundlage ist der Durchschnitt der UK leverage exposure measure (LEM) zu den Quartalsenden 2025. Bei RFBs wird er teilkonsolidiert, bei Building Societies konsolidiert bemessen[1].\n\nDie Quoten gelten für alle Risikopositionen weltweit. Sie betreffen nur einen Teil der Institute, die im Verfahren 2025 als O-SII identifiziert wurden. 2026 gab es keine neue Einstufung, weil seit Juli 2026 ein Identifizierungszyklus von mindestens einmal alle zwei Jahre gilt[1].\n\nHat die Gruppe einer RFB keinen G-SIB-Puffer oder liegt dessen Quote unter der O-SII-Quote, steigen auf Gruppenebene der PRA-Puffer und der Leverage Ratio Group Add-on. So soll im konsolidierten Konzern ausreichend und angemessen verteiltes Kapital für globale und inländische Systemrisiken vorhanden sein[1].\n\nAlle veröffentlichten Quoten gelten ab dem 01.01.2028[1].",
+  "overview": [
+   "Die PRA muss für Ring-fenced Banks, große inländische Einlageninstitute und große Building Societies O-SII-Pufferquoten festlegen. Rechtsgrundlage ist Part 3, Reg 18 der Capital Buffers and Macro-prudential Measures Regulations 2025 (No. 653). Dabei wendet sie das Rahmenwerk des Financial Policy Committee (FPC) an, das der FPC zuletzt am 29.07.2025 aktualisiert hat[1].",
+   "Die Veröffentlichung vom 27.11.2026 nennt Quoten für fünf RFB-Teilgruppen und für die Nationwide Building Society. Maßgeblich ist der Durchschnitt der Quartals-LEM 2025. Die Quoten gelten ab dem 01.01.2028. Für RFB-Gruppen ohne ausreichenden G-SIB-Puffer wirken sie zusätzlich auf den Gruppen-PRA-Puffer und den Leverage Ratio Group Add-on[1]."
+  ],
+  "facts": [
+   {
+    "label": "Veröffentlichung",
+    "value": "27.11.2026"
+   },
+   {
+    "label": "Geltungsbeginn der Quoten",
+    "value": "01.01.2028"
+   },
+   {
+    "label": "Höchste Quote",
+    "value": "2,0 % der RWA (Lloyds Banking Group RFB-Teilgruppe)"
+   },
+   {
+    "label": "Bemessungsgrundlage",
+    "value": "Durchschnitt der Quartals-LEM 2025"
+   },
+   {
+    "label": "Rechtsgrundlage",
+    "value": "Capital Buffers and Macro-prudential Measures Regulations 2025, No. 653, Part 3, Reg 18"
+   },
+   {
+    "label": "Rahmenwerk",
+    "value": "FPC-Rahmenwerk für den O-SII-Puffer, Stand 29.07.2025"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Ring-fenced Banks",
+    "note": "Fünf RFB-Teilgruppen mit Quote",
+    "detail": "Quoten von 1,0 % bis 2,0 % der RWA auf teilkonsolidierter Basis; zusätzliche Wirkung auf PRA-Puffer und Leverage Ratio Group Add-on der Gruppe.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Building Societies",
+    "note": "Nationwide mit 1,0 % konsolidiert",
+    "detail": "Die Nationwide Building Society erhält 1,0 % der RWA auf konsolidierter Basis für alle Risikopositionen.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Große Inlandsbanken",
+    "note": "Im Rahmenwerk erfasst, keine Quote genannt",
+    "detail": "Große inländische Einlageninstitute gehören zum Anwendungsbereich. Die Veröffentlichung nennt für sie keine Quote.",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Quotenliste RFB",
+    "title": "Quoten für fünf RFB-Teilgruppen",
+    "text": "Die PRA hat O-SII-Pufferquoten in Prozent der RWA festgelegt: Lloyds Banking Group RFB-Teilgruppe 2,0 %, NatWest 1,5 %, HSBC 1,0 %, Barclays 1,0 %, Santander UK 1,0 %. Sie gelten für alle Risikopositionen auf teilkonsolidierter Basis. Betroffene Institute müssen ihre Kapitalplanung auf diese Werte ausrichten[1].",
+    "}": ""
+   },
+   {
+    "ref": "Quotenliste Building Societies",
+    "title": "Quote für Nationwide Building Society",
+    "text": "Für die Nationwide Building Society gilt eine Quote von 1,0 % der RWA. Sie gilt auf konsolidierter Basis für alle Risikopositionen[1].",
+    "}": ""
+   },
+   {
+    "ref": "Bemessung",
+    "title": "Durchschnitt der Quartals-LEM 2025",
+    "text": "Die Quoten beruhen auf dem Durchschnitt der UK leverage exposure measure zu den Quartalsenden 2025. Bei RFBs wird die LEM teilkonsolidiert bemessen, bei Building Societies konsolidiert. Die LEM schließt laut FPC-Rahmenwerk Zentralbankreserven aus und bezieht zugesagte, aber nicht gezogene Kreditlinien ein[1, 2].",
+    "}": ""
+   },
+   {
+    "ref": "Geltungsbeginn",
+    "title": "Anwendung ab dem 01.01.2028",
+    "text": "Die veröffentlichten Quoten gelten ab dem 01.01.2028. Institute haben damit rund 13 Monate ab Veröffentlichung, um die Kapitalausstattung anzupassen[1].",
+    "}": ""
+   },
+   {
+    "ref": "Fußnote 3 und 4",
+    "title": "Wirkung auf PRA-Puffer und Leverage Ratio Group Add-on",
+    "text": "Hat die Gruppe einer RFB keinen G-SIB-Puffer oder eine niedrigere G-SIB-Quote als die O-SII-Quote, steigen sowohl der Gruppen-PRA-Puffer als auch der Leverage Ratio Group Add-on. Der PRA-Puffer für RFB-Gruppenrisiko richtet sich nach dem Betrag, um den der O-SII-Puffer den Anteil der RFB-Teilgruppe am G-SIB-Puffer der Gruppe übersteigt (Säule 2B, SoP 5/15). Der Add-on richtet sich nach dem Betrag, um den der teilkonsolidierte ALRB der Teilgruppe über ihrem Anteil am konsolidierten ALRB liegt (SS 44/15)[1].",
+    "}": ""
+   },
+   {
+    "ref": "Verfahren",
+    "title": "Keine neue O-SII-Einstufung 2026",
+    "text": "Die Quoten gelten für eine Teilmenge der im Verfahren 2025 als O-SII identifizierten Institute. 2026 gab es keine neue Einstufung, weil seit Juli 2026 die Identifizierung mindestens einmal alle zwei Jahre erfolgt[1].",
+    "}": ""
+   },
+   {
+    "ref": "Q2, Box 1C",
+    "title": "Schwellen des FPC-Rahmenwerks seit 2025",
+    "text": "Das FPC hat die Schwellen für die Quoten um 27 % indexiert (nominales BIP 2019 bis 2024). Die LEM-Schwellen in Mrd. £ lauten: 0 % unter 205, 1,0 % ab 205 bis unter 390, 1,5 % ab 390 bis unter 575, 2,0 % ab 575 bis unter 760, 2,5 % ab 760 bis unter 945, 3,0 % ab 945. Künftige Indexierungen gibt das FPC im FPC Record bekannt[2].",
+    "}": ""
+   }
+  ],
+  "todos": [
+   "Die eigene Quote und die erwartete Wirkung auf PRA-Puffer und Leverage Ratio Group Add-on in die Kapitalplanung bis zum 01.01.2028 einarbeiten.",
+   "Prüfen, ob die Gruppe einen G-SIB-Puffer hat und ob dessen Quote die O-SII-Quote erreicht.",
+   "Quartals-LEM-Daten 2025 und den daraus berechneten Durchschnitt mit der Einstufung der PRA abgleichen.",
+   "ICAAP-Szenarien und Ausschüttungsplanung mit den neuen Quoten ab 2028 fortschreiben."
+  ],
+  "timeline": [
+   {
+    "date": "29.07.2025",
+    "label": "FPC aktualisiert Rahmenwerk",
+    "kind": "schritt"
+   },
+   {
+    "date": "27.11.2026",
+    "label": "G-SII-Liste 2026 der PRA",
+    "kind": "schritt",
+    "slug": "ukicaap-2026-11-27-2026-list-of-uk-headquartered-global-systemically-important-institutions-g-siis"
+   },
+   {
+    "date": "27.11.2026",
+    "label": "O-SII-Pufferquoten 2026",
+    "kind": "kern"
+   },
+   {
+    "date": "01.01.2028",
+    "label": "Quoten gelten",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Rechtlicher Rahmen und Anlass",
+    "items": [
+     "Die PRA muss O-SII-Pufferquoten für RFBs, große inländische Einlageninstitute und große Building Societies festlegen (Capital Buffers and Macro-prudential Measures Regulations 2025, No. 653, Part 3, Reg 18)[1].",
+     "Sie wendet dabei das FPC-Rahmenwerk an, das der FPC zuletzt am 29.07.2025 aktualisiert hat[1]."
+    ]
+   },
+   {
+    "heading": "Bemessung und Geltung",
+    "items": [
+     "Die PRA nutzt den Durchschnitt der Quartals-LEM 2025, bei RFBs teilkonsolidiert, bei Building Societies konsolidiert[1].",
+     "Die Quoten gelten ab dem 01.01.2028 und für Risikopositionen weltweit[1].",
+     "Sie betreffen eine Teilmenge der Institute aus dem Verfahren 2025. 2026 gab es keine neue Einstufung wegen des Zyklus von mindestens einmal alle zwei Jahre seit Juli 2026[1]."
+    ]
+   },
+   {
+    "heading": "Ring-fenced Banks",
+    "items": [
+     "Lloyds Banking Group RFB-Teilgruppe 2,0 %, NatWest 1,5 %[1].",
+     "HSBC, Barclays und Santander UK je 1,0 %, jeweils in Prozent der RWA und teilkonsolidiert[1].",
+     "Die RFBs je Teilgruppe sind der PRA-Seite Which firms does the PRA regulate? zu entnehmen[1]."
+    ]
+   },
+   {
+    "heading": "Zusatzwirkung bei RFB-Gruppen",
+    "items": [
+     "Bei fehlendem oder niedrigerem G-SIB-Puffer steigen Gruppen-PRA-Puffer und Leverage Ratio Group Add-on[1].",
+     "Ziel ist ausreichendes und angemessen verteiltes Kapital im konsolidierten Konzern für globale und inländische Systemrisiken[1].",
+     "Die Höhe des PRA-Puffers richtet sich nach dem Überschuss des O-SII-Puffers über den G-SIB-Anteil der Teilgruppe. Der Add-on richtet sich nach dem Überschuss des teilkonsolidierten ALRB über den konsolidierten Anteil[1]."
+    ]
+   },
+   {
+    "heading": "Building Societies",
+    "items": [
+     "Die Nationwide Building Society erhält 1,0 % der RWA auf konsolidierter Basis für alle Risikopositionen[1]."
+    ]
+   },
+   {
+    "heading": "Hintergrund aus dem FPC-Rahmenwerk",
+    "items": [
+     "Der Puffer soll das Risiko mindern, dass ein notleidendes Institut die Kreditversorgung der Realwirtschaft stört[2].",
+     "Die Metrik wechselte von Gesamtaktiva zur LEM. Sie schließt Zentralbankreserven aus und bezieht zugesagte, nicht gezogene Kreditlinien ein[2].",
+     "Seit 2025 sind die Schwellen um 27 % indexiert. Das Rahmenwerk umfasst Quoten von 0 % bis 3,0 %[2]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Wann gelten die 2026 festgelegten O-SII-Pufferquoten?",
+    "a": "Die am 27.11.2026 veröffentlichten Quoten gelten ab dem 01.01.2028[1].",
+    "}": ""
+   },
+   {
+    "q": "Welche Quoten gelten für die einzelnen Institute?",
+    "a": "Lloyds RFB-Teilgruppe 2,0 %, NatWest 1,5 %, HSBC, Barclays und Santander UK je 1,0 % sowie Nationwide Building Society 1,0 % der RWA[1].",
+    "}": ""
+   },
+   {
+    "q": "Welche Zusatzwirkung haben die Quoten für RFB-Gruppen?",
+    "a": "Ohne G-SIB-Puffer oder bei niedrigerer G-SIB-Quote steigen der Gruppen-PRA-Puffer und der Leverage Ratio Group Add-on[1].",
+    "}": ""
+   }
+  ],
+  "impact": "hoch",
+  "open_points": [
+   "Die Quelle nennt keine Quoten für große inländische Banken außerhalb von Ring-fencing; die Seite spricht nur von RFBs und Building Societies, die Quelle zusätzlich von großen inländischen Einlageninstituten[1].",
+   "Die Schwellen, die für die Quoten 2026 galten, nennt die Veröffentlichung nicht; die Tabelle stammt aus dem FPC-Rahmenwerk (Stand 2025)[2].",
+   "Die Quelle spricht von einem Identifizierungszyklus von mindestens zwei Jahren, das FPC-Rahmenwerk von einem Review-Zyklus von mindestens drei Jahren[1, 2]."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Kapitalplanung mit O-SII-Quote ab 01.01.2028",
+     "change": "Die O-SII-Quote von 1,0 % bis 2,0 % der RWA gilt ab dem 01.01.2028 für alle Risikopositionen und erhöht die Kapitalanforderung der betroffenen Teilgruppe oder Building Society[1].",
+     "steps": [
+      "Das Kapitalmanagement rechnet die Quote der eigenen Teilgruppe (z. B. 1,5 % bei NatWest) in die Zielkapitalquoten ab 2028 ein und legt das Ergebnis der Kapitalplanung vor.",
+      "Der Vorstand erhält eine Übersicht des zusätzlichen CET1-Bedarfs in Mrd. £ gegenüber dem heutigen Stand.",
+      "Die Finanzabteilung aktualisiert die Ausschüttungs- und Wachstumsplanung bis zum 01.01.2028."
+     ]
+    },
+    {
+     "name": "Gruppen-PRA-Puffer und Leverage Ratio Group Add-on",
+     "change": "Bei fehlendem oder niedrigerem G-SIB-Puffer steigen Gruppen-PRA-Puffer und Add-on. Der Puffer richtet sich nach dem Überschuss des O-SII-Puffers über den G-SIB-Anteil der Teilgruppe, der Add-on nach dem Überschuss des teilkonsolidierten ALRB[1].",
+     "steps": [
+      "Das Risikocontrolling berechnet den Überschuss des O-SII-Puffers über den G-SIB-Anteil der Teilgruppe und dokumentiert ihn.",
+      "Es ermittelt den Überschuss des teilkonsolidierten ALRB über den konsolidierten Anteil und leitet den Add-on ab.",
+      "Die Ergebnisse werden mit der Aufsicht im SREP-Dialog abgestimmt."
+     ]
+    },
+    {
+     "name": "Überwachung der LEM-Durchschnittswerte",
+     "change": "Die Quoten beruhen auf dem Durchschnitt der Quartals-LEM, bei RFBs teilkonsolidiert, bei Building Societies konsolidiert[1].",
+     "steps": [
+      "Das Meldewesen stellt die Quartals-LEM 2025 je Teilgruppe zusammen und gleicht den Durchschnitt mit der PRA-Einstufung ab.",
+      "Es richtet eine quartalsweise Überwachung ein, die Abstände zu den Schwellen im Rahmenwerk (z. B. 390 oder 575 Mrd. £) ausweist."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "ICAAP und SREP-Kapitalprozess",
+     "change": "Die neuen Quoten sind Bestandteil der Kapitalanforderungen und müssen in interne Kapitalziele und Stresstests einfließen[1].",
+     "steps": [
+      "Das Kapitalmanagement ergänzt die ICAAP-Projektion um die Quote ab 2028 und aktualisiert das Management-Buffer-Ziel.",
+      "Die Gruppen-Treasury prüft die Verteilung des Kapitals zwischen RFB-Teilgruppe und Konzern.",
+      "Der Vorstand genehmigt die aktualisierte Kapitalplanung."
+     ]
+    },
+    {
+     "name": "Gruppenübergreifende Kapitalallokation bei RFB-Strukturen",
+     "change": "Systemische Puffer gelten auf verschiedenen Konsolidierungsebenen. Das Kapital muss im Konzern ausreichend und angemessen verteilt sein[1].",
+     "steps": [
+      "Das Treasury weist Kapital für den teilkonsolidierten O-SII-Puffer und den G-SIB-Puffer getrennt aus.",
+      "Es legt Mechanismen für Kapitaltransfers zwischen Teilgruppe und Konzern fest."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Kapitalmanagement-Richtlinie",
+     "change": "Die Richtlinie muss die O-SII-Quote ab 2028 und deren Wirkung auf Gruppen-PRA-Puffer und Add-on abbilden[1].",
+     "steps": [
+      "Die Kapitalmanagement-Richtlinie wird um die Quote und die Berechnungslogik für PRA-Puffer und Add-on ergänzt.",
+      "Interne Kapitalzielwerte und Eskalationsschwellen werden angepasst."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Vorstand / Aufsichtsrat",
+     "detail": "Entscheidet über Kapitalplanung, Ausschüttungen und Wachstumsziele ab 2028.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Rechnungswesen / Einkauf",
+     "detail": "Berechnet LEM-Durchschnitte, RWA und Kapitalquoten je Konsolidierungsebene.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Überwacht die Einhaltung der Puffer und die aufsichtliche Kommunikation.",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, bankofengland.co.uk",
+    "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/o-sii-buffer-rates-for-ring-fenced-banks-and-large-building-societies"
+   },
+   {
+    "label": "the-financial-policy-committees-framework-for-the-systemic-risk-buffer",
+    "url": "https://www.bankofengland.co.uk/-/media/boe/files/paper/2016/the-financial-policy-committees-framework-for-the-systemic-risk-buffer.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-02",
+   "model": "sonnet",
+   "source": "HTML, 2 Quelle(n), 160861 Zeichen, gekürzt auf 75746",
+   "dropped": 0,
+   "tokens": 40324
   }
  },
  "ukincident-2026-03-18-fca-guidance-zur-meldung-von-betriebsvorfaellen-fg26-3": {
