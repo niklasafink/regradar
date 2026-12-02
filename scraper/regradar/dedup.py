@@ -175,6 +175,16 @@ def run(conn: sqlite3.Connection) -> dict:
             ("document", _document_rows(conn), AUTO_WINDOW_DAYS),
             ("big4", _big4_rows(conn), BIG4_AUTO_WINDOW_DAYS)):
         for key, rows in groups.items():
+            if kind == "document":
+                # ESMA-Library führt dasselbe Dokument als Seite (/document/…) und als
+                # Datei (/sites/default/files/…): immer eine Dublette, egal wie weit
+                # die Datums auseinanderliegen (Entscheidung 03.12.2026).
+                pages = [r for r in rows if r["source"] == "esma_library" and "/document/" in r["url"]]
+                files = [r for r in rows if r["source"] == "esma_library" and "/sites/default/files/" in r["url"]]
+                if pages and files:
+                    canon = sorted(pages, key=lambda r: r["id"])[0]
+                    auto += _suppress(conn, kind, files + pages, canon, "ESMA-Library: Seite und Datei desselben Dokuments")
+                    rows = [r for r in rows if r not in files and r not in pages] + [canon]
             # Sicher: eng beieinanderliegende Cluster auf einen Vertreter
             # eindampfen (Joint Releases, Doppel-Posts unter neuem Slug).
             survivors = []
