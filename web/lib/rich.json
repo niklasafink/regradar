@@ -83328,6 +83328,291 @@
    "tokens": 21709
   }
  },
+ "ukicaap-2026-11-26-fpc-schliesst-ueberpruefung-des-bankenkapitalrahmens-ab": {
+  "h1": "FPC-Überprüfung des Bankenkapitalrahmens: Ergebnisse (FSiF November 2026)",
+  "seo_title": "FPC Bankenkapitalrahmen: Ergebnisse der Überprüfung",
+  "meta_description": "FPC schließt Kapitalüberprüfung ab: Benchmark rund 13 % RWA, Pillar-2A-Senkung, Leverage-Reform. Konsultationen 2027, Kapitalanforderungen sinken um rund 50 Bp.",
+  "lead": "Das Financial Policy Committee (FPC) der Bank of England hat am 26.11.2026 seine Überprüfung des Bankenkapitalrahmens abgeschlossen. Die PRA konsultiert niedrigere Pillar-2A-Anforderungen für das Inlandsgeschäft, Konsultationen zu Leverage Ratio und Pillar 2A folgen Anfang beziehungsweise im ersten Halbjahr 2027.",
+  "aka": [
+   "FPC Capital Review",
+   "Financial Stability in Focus November 2026",
+   "UK Bank Capital Framework Review",
+   "PRA Pillar 2A Konsultation 2027",
+   "UK CCyB 2 % neutraler Satz"
+  ],
+  "summary": "Der FPC hat im Dezember 2025 den Richtwert für systemweite Tier-1-Anforderungen von rund 14 % auf rund 13 % der RWA gesenkt. Er besteht aus einem optimalen Niveau von 11 % und rund 2 % für Lücken bei der Risikomessung (Pillar 2A nach Basel 3.1)[1, 3].\n\nDie PRA konsultiert zwei Änderungen bei inlandsbezogenen Anforderungen: eine neue Kalibrierung der Pillar-2A-Aufschläge für geografische Konzentrationsrisiken (GCoR) und eine weitere Pillar-2A-Senkung, die den neutralen UK-CCyB von 2 % voll berücksichtigt. Das senkt die systemweiten risikogewichteten Tier-1-Anforderungen um rund 30 Bp auf 12,8 %. Für inlandsorientierte systemrelevante Banken sinken sie um 60 Bp von 13,6 % auf 13,0 %[3].\n\nDie Leverage-Reform vom Juli 2026 sieht vor, den CCLB abzuschaffen, den Additional Leverage Ratio Buffer auf 50 % der risikogewichteten Systempuffer zu kalibrieren und die Tier-1-Mindest-Leverage-Ratio von 3,25 % auf 3 % zu senken. Dazu kommt ein releasable general leverage ratio buffer von 25 Bp. Das senkt die Anforderungen großer Banken im Aggregat um rund 20 Bp[3].\n\nInsgesamt sinken die bindenden Kapitalanforderungen großer UK-Banken um rund 50 Bp der RWA in normalen Zeiten, in Stressszenarien zusätzlich. Die Wirkung hängt vom Geschäftsmodell ab[1, 3].\n\nZur Pufferfreisetzung konsultiert die PRA seit 18.11.2026 zum O-SII-Puffer, Rückmeldungen sind bis 18.02.2027 möglich. Weitere Vorschläge zu Management Buffers und PRA-Puffern kommen 2027. Geltende Anforderungen ändern sich noch nicht[3].",
+  "overview": [
+   "Der FPC hat geprüft, wie viel Kapital das UK-Bankensystem braucht und wie der Rahmen es bereitstellt. Anlass war, dass seit der ersten Bewertung des Kapitalniveaus 10 Jahre und seit der letzten Überprüfung fünf Jahre vergangen sind. Die Ergebnisse erschienen in drei Financial Stability in Focus (Dezember 2025, Juli 2026, November 2026). Das dritte Dokument behandelt die letzte Prioritätsfläche, die Kapitalanforderungen für inländische Risikopositionen[3].",
+   "Der FPC sieht für UK-CCyB, O-SII-Puffer und Pillar 2A für GCoR jeweils eine eigene Rolle. Er hält aber die Summe der Anforderungen für zyklische Risiken, geografische Konzentration und Systemrelevanz bei UK-fokussierten Banken für zu hoch. Die Anpassungen sollen das Kapital gleichmäßiger auf In- und Auslandsgeschäft verteilen, ohne den Richtwert von rund 13 % zu verletzen. Weitere Absenkungen hält der FPC für ein Risiko für die Finanzstabilität[3].",
+   "Für Institute in Deutschland oder der EU gelten diese Maßnahmen nicht unmittelbar. Relevant sind sie für Banken mit UK-Geschäft und als Vergleichsmaßstab zur Positive-Neutral-CCyB-Debatte im EWR. Der gemeinsame EZB/ESRB-Bericht vom Januar 2025 nennt für 17 von 30 EWR-Staaten einen positiven neutralen CCyB, mit Zielsätzen von 0,5 % bis 2 %[2]."
+  ],
+  "facts": [
+   {
+    "label": "Veröffentlichung",
+    "value": "26.11.2026 (Financial Stability in Focus, Bank of England)"
+   },
+   {
+    "label": "Neuer FPC-Richtwert",
+    "value": "rund 13 % der RWA (vorher rund 14 %), entspricht CET1 von rund 11 %"
+   },
+   {
+    "label": "Wirkung gesamt",
+    "value": "rund 50 Bp der RWA weniger bindende Kapitalanforderungen für große UK-Banken"
+   },
+   {
+    "label": "Inlandsbezogene Anforderungen",
+    "value": "minus rund 30 Bp auf 12,8 %; inlandsorientierte D-SIBs 13,6 % auf 13,0 %"
+   },
+   {
+    "label": "Konsultation O-SII-Puffer",
+    "value": "gestartet 18.11.2026, Rückmeldung bis 18.02.2027"
+   },
+   {
+    "label": "Folgekonsultationen",
+    "value": "Leverage Ratio Anfang 2027, Pillar 2A im ersten Halbjahr 2027"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Banken (UK)",
+    "note": "Große und inlandsorientierte Banken",
+    "detail": "Direkt betroffen sind große UK-Banken, inlandsfokussierte systemrelevante Banken und Ring-fenced Banks, deren Tier-1-Anforderungen sinken sollen.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Building Societies",
+    "note": "Nicht systemrelevante Institute",
+    "detail": "Die neue GCoR-Methodik und der vollere Pillar-2A-Offset sollen auch für nicht systemrelevante Banken und Building Societies gelten.",
+    "status": "teilweise"
+   },
+   {
+    "name": "EU-Banken mit UK",
+    "note": "Nur über UK-Töchter oder Zweige",
+    "detail": "Die Quelle richtet sich an UK-Institute. Betroffenheit ergibt sich allenfalls über UK-Einheiten. Direkte EU-Pflichten entstehen nicht.",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Abschn. 1.2",
+    "title": "Richtwert auf rund 13 % gesenkt",
+    "text": "Der FPC senkte im Dezember 2025 den Richtwert für systemweite Tier-1-Anforderungen von rund 14 % auf rund 13 % der RWA. Er besteht aus 11 % optimalem Niveau und rund 2 % für Lücken bei der Risikomessung. Er entspricht einem CET1 von rund 11 % und liegt am unteren Ende der Spanne von 12 % bis 16 %. Firmenspezifische PRA-Puffer und ausländische CCyB-Komponenten sind ausgenommen.\n"
+   },
+   {
+    "ref": "Abschn. 1.4, 2",
+    "title": "Neukalibrierung Pillar 2A für GCoR",
+    "text": "Die PRA konsultiert eine überarbeitete Methode für Pillar-2A-Aufschläge zu geografischem Konzentrationsrisiko (Stand der letzten Überprüfung 2015). Modelldaten und Parameter werden aktualisiert. Die Aufschläge sinken für stark konzentrierte Institute, auch UK-fokussierte. Erwartet wird ein Rückgang der Tier-1-Anforderungen um 10 Bp für große Banken und um 27 Bp für inlandsorientierte D-SIBs. Die Konsultation für Institute außerhalb des SDDT-Regimes ist für das erste Halbjahr 2027 geplant.\n"
+   },
+   {
+    "ref": "Abschn. 2",
+    "title": "Weitere Pillar-2A-Senkung wegen neutralem CCyB von 2 %",
+    "text": "Bei der Anhebung des neutralen UK-CCyB von rund 1 % auf rund 2 % im Jahr 2019 senkte die PRA Pillar 2A um 50 % des firmenspezifischen Anstiegs. Nun soll der Offset auf 100 % steigen. Das senkt die Tier-1-Anforderungen großer Banken um weitere 17 Bp, bei inlandsorientierten großen Banken um durchschnittlich 33 Bp. Die PRA prüft, ob mehr nicht systemrelevante Institute den vollen Offset erhalten.\n"
+   },
+   {
+    "ref": "Abschn. 1.5",
+    "title": "Leverage-Ratio-Paket",
+    "text": "Vorgesehen sind die Abschaffung des CCLB, die Kalibrierung des Additional Leverage Ratio Buffer auf 50 % der risikogewichteten Systempuffer und die Senkung der Tier-1-Mindest-Leverage-Ratio von 3,25 % auf 3 %. Ein releasable general leverage ratio buffer von 25 Bp (aus CET1, bis auf null freisetzbar) kommt hinzu. Die Gesamtwirkung beträgt rund 20 Bp. Die Konsultation soll Anfang 2027 beginnen.\n"
+   },
+   {
+    "ref": "Abschn. 1.6",
+    "title": "Pufferfreisetzung und Management Buffers",
+    "text": "Die PRA stellte im Juli 2026 klar, dass sie den O-SII-Puffer in systemischem Stress freigeben kann. Seit 18.11.2026 konsultiert sie Freigabe und Wiederaufbau, mit einem indikativen Zeitraum ohne erwarteten Anstieg. Für 2027 kündigen FPC und PRA Vorschläge zu Anreizen für Überschusskapital an, auch zu PRA-Puffern außerhalb systemischen Stresses und zur Wirkung von MDA-Beschränkungen. Die Vision eines einzelnen freisetzbaren Puffers ohne automatische Ausschüttungsbeschränkung wird 2027 Q4 bewertet.\n"
+   },
+   {
+    "ref": "Abschn. 1.7",
+    "title": "Flankierende Maßnahmen",
+    "text": "Basel 3.1 und das Strong-and-Simple-Regime für Small Domestic Deposit Takers (SDDT) mit Single Capital Buffer gelten ab 01.01.2027. Der Bank Capital Stress Test läuft künftig alle zwei Jahre. Die PRA konsultiert zudem ein regelbasiertes Verfahren, das Schwellenwerte alle fünf Jahre automatisch anpasst. Der FPC prüft Folgen für die Hurdle Rate des Stresstests 2027, der in Q1 startet.\n"
+   }
+  ],
+  "todos": [
+   "UK-Töchter und Zweige: Betroffenheit durch GCoR-Neukalibrierung, Pillar-2A-Offset und Leverage-Paket schätzen und Kapitalplanung mit Szenarien rechnen.",
+   "Konsultation zum O-SII-Puffer (Frist 18.02.2027) auswerten und gegebenenfalls Stellungnahme abstimmen.",
+   "Termine für Konsultationen Leverage Ratio (Anfang 2027) und Pillar 2A (erstes Halbjahr 2027) sowie Stresstest-Hurdle-Rate (Q1 2027) im Regulatory-Kalender hinterlegen."
+  ],
+  "timeline": [
+   {
+    "date": "18.11.2026",
+    "label": "PRA-Konsultation O-SII-Puffer",
+    "kind": "schritt"
+   },
+   {
+    "date": "26.11.2026",
+    "label": "FSiF Ergebnisse Kapitalreview",
+    "kind": "kern"
+   },
+   {
+    "date": "01.01.2027",
+    "label": "Basel 3.1 und Strong and Simple",
+    "kind": "schritt"
+   },
+   {
+    "date": "18.02.2027",
+    "label": "Rückmeldefrist O-SII",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Executive summary",
+    "items": [
+     "Der FPC hat die Überprüfung abgeschlossen und erwartet niedrigere, besser zugeschnittene Kapitalanforderungen[3].",
+     "Die gesamten Änderungen senken die bindenden Tier-1-Anforderungen großer UK-Banken um rund 50 Bp der RWA[3].",
+     "Der FPC warnt, deutlich niedrigeres Kapital gefährde Finanzstabilität, Resolution-Regime und internationale Standards[3]."
+    ]
+   },
+   {
+    "heading": "1.2 und 1.3: Richtwert und internationale Vergleiche",
+    "items": [
+     "Richtwert 13 % aus 11 % Optimum plus rund 2 % Pillar 2A, bezogen auf Basel 3.1[3].",
+     "Gründe: geringere Systemrelevanz einiger Banken und bessere Risikomessung, die Mindestanforderungen um rund ½ Prozentpunkt senkt[3].",
+     "Risikobasierte Anforderungen großer UK-Banken liegen laut FSiF Dezember 2025 ähnlich wie im Euroraum und unter den USA, Leverage-Anforderungen lagen höher als anderswo[3]."
+    ]
+   },
+   {
+    "heading": "1.4 und 2: Inlandsbezogene Anforderungen",
+    "items": [
+     "UK-CCyB, O-SII-Puffer und Pillar 2A GCoR erfüllen jeweils eigene Rollen. O-SII-Sätze liegen aktuell bei 1 % bis 2 % der RWA, GCoR bei durchschnittlich rund 0,35 % der RWA[3].",
+     "Stresstests zeigen keine höhere zyklische Anfälligkeit inlandsfokussierter Banken[3].",
+     "Systemweite risikogewichtete Tier-1-Anforderungen sinken von 13,1 % auf 12,8 %, inklusive firmenspezifischer PRA-Puffer und ausländischer CCyB 13,2 %[3]."
+    ]
+   },
+   {
+    "heading": "1.5: Leverage Ratio",
+    "items": [
+     "Der CCLB hatte unbeabsichtigte Wirkungen, auch durch den neutralen CCyB von 2 % seit 2019[3].",
+     "Der FPC hat im dritten Quartal die Folgen für marktbasierte Leverage und Sterling-Märkte geprüft. Die Bank will eine Roadmap zu Gilt-Repo-Reformen im ersten Halbjahr 2027 veröffentlichen[3]."
+    ]
+   },
+   {
+    "heading": "1.6 bis 1.7: Vertrauen in Kapitalnutzung und weitere Schritte",
+    "items": [
+     "Banken halten teils mehrere Prozentpunkte RWA über den Anforderungen, auch wegen MDA-Beschränkungen und unsicherer Aufsichtsreaktion[3].",
+     "Wettbewerbsrelevante Maßnahmen: IRB-Modelle für Hypotheken (DP1/25), Schwellenanpassungen, Anpassungen bei SME- und Infrastrukturkrediten unter Basel 3.1[3]."
+    ]
+   },
+   {
+    "heading": "1.8 und 1.9: Gesamtwirkung und Umsetzung",
+    "items": [
+     "Größere Entlastung für inlandsorientierte systemrelevante Banken und Ring-fenced Subsidiaries[3].",
+     "Umsetzung so schnell wie möglich, Langfriststrategie der PRA 2027[3]."
+    ]
+   },
+   {
+    "heading": "Annex: Entwicklung seit 2016",
+    "items": [
+     "Der neutrale UK-CCyB wurde 2019 von rund 1 % auf rund 2 % angehoben, die CCyB-Policy 2023 aktualisiert. Der CCyB wurde 2016 und 2020 auf null gesenkt[3].",
+     "O-SII-Sätze in 0,5-Prozentpunkt-Schritten zwischen 1 % und 3 % möglich, Schwellen 2025 an das nominale BIP indexiert[3]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Ändern sich Kapitalanforderungen sofort?",
+    "a": "Nein. Die Änderungen sind Vorschläge. Die PRA konsultiert Leverage Anfang 2027 und Pillar 2A im ersten Halbjahr 2027. Basel 3.1 gilt ab 01.01.2027[3]."
+   },
+   {
+    "q": "Wie stark sinken die Anforderungen?",
+    "a": "Rund 50 Bp der RWA für große UK-Banken insgesamt, 30 Bp bei inlandsbezogenen Anforderungen, bei inlandsorientierten D-SIBs rund 60 Bp[3]."
+   },
+   {
+    "q": "Betrifft das EU-Institute?",
+    "a": "Nicht direkt. Betroffen sind UK-Banken. EU-Institute mit UK-Einheiten sollten die Folgen für diese prüfen[3]."
+   }
+  ],
+  "impact": "mittel",
+  "open_points": [
+   "Die QUELLE ist teilweise gekürzt: Die Darstellung der GCoR-Annexabschnitte bricht ab, Q2 (ESRB-Bericht) ist nur Hintergrund und nicht Teil der FPC-Maßnahmen.",
+   "Konkrete Konsultationstermine und Inkrafttreten der Pillar-2A- und Leverage-Änderungen sind nicht genannt.",
+   "Der Titel der Seite spricht von ICAAP und SREP, die Quelle behandelt UK-Regeln (PRA, FPC), keine EU-Vorschriften."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Kapitalplanung gegen neuen 13-%-Richtwert",
+     "change": "Der FPC-Richtwert von rund 13 % und die geplanten Senkungen von Pillar 2A verändern die erwartete Höhe der Tier-1-Anforderungen großer UK-Banken[3].",
+     "steps": [
+      "Planung: Die Kapitalplanung wird um ein Szenario mit 12,8 % systemweiten Tier-1-Anforderungen ergänzt.",
+      "Das Ergebnis ist ein Abgleich der Differenz zwischen aktuellen und angenommenen Anforderungen pro Einheit.",
+      "Governance: Annahmen werden vom Gremium freigegeben und mit Konsultationsstand dokumentiert."
+     ]
+    },
+    {
+     "name": "Leverage-Ratio-Steuerung",
+     "change": "Der CCLB entfällt, die Mindest-Leverage sinkt von 3,25 % auf 3 %, ein freisetzbarer Puffer von 25 Bp kommt hinzu[3].",
+     "steps": [
+      "Risikocontrolling: Leverage-Projektion für UK-Einheiten wird mit 3 % und 25 Bp Puffer neu gerechnet.",
+      "Limits: Interne Frühwarnschwellen werden an das Paket angepasst und nach Konsultation finalisiert."
+     ]
+    },
+    {
+     "name": "Puffernutzung und Management Buffers",
+     "change": "Die PRA konsultiert Freigabe und Wiederaufbau des O-SII-Puffers und prüft Management Buffers sowie MDA-Wirkung[3].",
+     "steps": [
+      "Treasury: Das Treasury analysiert die Höhe der Management Buffers über den Anforderungen und deren Treiber.",
+      "Ergebnis ist eine interne Bewertung der Reaktionspfade bei Freigabe."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Stellungnahme zur O-SII-Konsultation",
+     "change": "Rückmeldungen zur PRA-Konsultation sind bis 18.02.2027 möglich[3].",
+     "steps": [
+      "Compliance: Die Konsultation wird bis Jahresanfang ausgewertet.",
+      "Rechtsabteilung und Finanzen stimmen eine Stellungnahme vor Fristende ab."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Kapital- und ICAAP-Richtlinie UK-Einheiten",
+     "change": "Die Annahmen zu Pillar 2A, CCyB und Leverage müssen nach Abschluss der Konsultationen angepasst werden[3].",
+     "steps": [
+      "Richtlinie: Eine Änderungsvorlage wird nach Konsultationsende vorbereitet.",
+      "Vorstand: Genehmigung erst, wenn die Regeln endgültig sind."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Beobachtet Konsultationen und Fristen der PRA und bewertet Auswirkungen.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Vorstand / Aufsichtsrat",
+     "detail": "Entscheidet über Kapitalziele und Ausschüttungen unter geänderten Anforderungen.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Rechnungswesen / Einkauf",
+     "detail": "Rechnet Kapital- und Leverage-Kennzahlen für UK-Einheiten neu.",
+     "workload": "mittel"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, bankofengland.co.uk",
+    "url": "https://www.bankofengland.co.uk/financial-stability-in-focus/2026/fsif-outcomes-of-the-fpcs-review-of-the-bank-capital-framework"
+   },
+   {
+    "label": "esrb.jointreportecbesrb202501~cdb5974ca9.en",
+    "url": "https://www.esrb.europa.eu/pub/pdf/reports/esrb.jointreportecbesrb202501~cdb5974ca9.en.pdf?acf5e2cf1033bafaa45f89275b18a88e"
+   },
+   {
+    "label": "fsif-outcomes-of-the-fpcs-review-of-the-bank-capital-framework",
+    "url": "https://www.bankofengland.co.uk/-/media/boe/files/financial-stability-in-focus/2026/fsif-outcomes-of-the-fpcs-review-of-the-bank-capital-framework.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-02",
+   "model": "sonnet",
+   "source": "HTML, 3 Quelle(n), 396831 Zeichen, gekürzt auf 146573",
+   "dropped": 0,
+   "tokens": 61085
+  }
+ },
  "ukicaap-2026-11-27-2026-list-of-uk-headquartered-global-systemically-important-institutions-g-siis": {
   "h1": "G-SII-Liste 2026 der PRA für Institute mit Sitz im Vereinigten Königreich",
   "seo_title": "PRA G-SII-Liste 2026: Teilkategorien und Puffer",
@@ -86687,6 +86972,267 @@
    "tokens": 46041
   }
  },
+ "ukmotorfinance-2026-11-26-fca-meldet-einordnungsfehler-in-den-daten-zur-entschaedigungsberechnung": {
+  "h1": "FCA: Einordnungsfehler in den Daten zur Motor-Finance-Entschädigung (APR-Abschlag 17 %)",
+  "seo_title": "FCA Motor Finance Redress: Datenfehler APR-Abschlag",
+  "meta_description": "FCA meldet Einordnungsfehler bei Kreditverträgen im Motor-Finance-Redress. APR-Abschlag 17 %, Abweichung unter 1 Prozentpunkt, unter 10 £ je Vertrag.",
+  "lead": "Die FCA hat am 26.11.2026 mitgeteilt, dass sie bei der Kategorisierung einer kleinen Gruppe von Kreditverträgen Fehler fand, die in den APR-Abschlag der Entschädigungsberechnung eingeflossen sind. Betroffen sind Kreditgeber im Motor-Finance-Redress-Programm, die die nicht ausgesetzten Regeln weiter einhalten müssen.",
+  "aka": [
+   "FCA Motor Finance Redress Scheme",
+   "Motor finance compensation scheme calculation",
+   "FCA Car Finance Entschädigung",
+   "APR-Adjustment 17 Prozent",
+   "FCA Motor Finance Provisionen"
+  ],
+  "summary": "Die FCA hat bei der Kategorisierung einer kleinen Gruppe von Kreditverträgen Fehler festgestellt. Diese Daten flossen in den APR-Abschlag der Entschädigungsberechnung ein, der für Verträge ab dem 01.04.2014 bei 17 % liegt[1].\n\nNach erster Einschätzung läge eine mögliche Abweichung, falls es überhaupt eine gibt, unter 1 Prozentpunkt beiderseits der 17 %. Die Auswirkung auf die durchschnittliche Entschädigung beziffert die FCA mit unter 10 £ je Vertrag[1].\n\nDie FCA hat die Kläger gegen das Programm informiert. Zwei Kläger sollen am 27.11.2026 ihre Sachverständigenbeweise einreichen; die FCA will mit ihnen und dem Gericht die Folgen für diese Frist und den Zeitplan des Verfahrens klären[1].\n\nTeile des Programms sind nach Vereinbarung mit den 4 Klägern ausgesetzt. Kreditgeber müssen die übrigen Regeln weiter einhalten, auch das Versenden von Briefen an einige Verbraucher ohne Entschädigungsanspruch[1].\n\nBarclays soll seine Vergleichsangebote (full and final settlement) pausieren, bis die Datenfragen geklärt sind. Alle Firmen sollen weiter damit planen, dass es kein Programm geben könnte, und Beschwerden im regulären Verfahren und in den üblichen Fristen bearbeiten[1].",
+  "overview": [
+   "Die FCA erklärt, sie habe bei der Vorbereitung ihrer Antwort auf die rechtlichen Anfechtungen des Motor-Finance-Redress-Programms Fehler bei der Einordnung einer kleinen Gruppe von Kreditverträgen entdeckt. Die Daten bildeten die Grundlage für den APR-Abschlag in der Entschädigungsberechnung, den die FCA für Verträge ab dem 01.04.2014 auf 17 % festgesetzt hat[1]. Die erste Auswertung deutet auf eine Abweichung von höchstens 1 Prozentpunkt um die 17 % hin, im Schnitt unter 10 £ je Vertrag. Weil das laufende Verfahren berührt ist, spricht die FCA von zusätzlicher Unsicherheit für Verbraucher und Firmen und kündigt Updates zu wesentlichen Entwicklungen an[1].",
+   "Für Kreditgeber ändert sich zunächst keine Regel. Sie bleiben an die nicht ausgesetzten Programmregeln gebunden und müssen auf den Fall vorbereitet bleiben, dass es kein Programm gibt. Die FCA verweist darauf, dass Kreditgeber rund 7,5 Mrd. £ zurückgestellt haben und die Kreditvergabe in den 12 Monaten bis September um 7 % gestiegen ist[1]."
+  ],
+  "facts": [
+   {
+    "label": "Veröffentlicht",
+    "value": "26.11.2026 (FCA Statement)"
+   },
+   {
+    "label": "APR-Abschlag",
+    "value": "17 % für Verträge ab dem 01.04.2014"
+   },
+   {
+    "label": "Mögliche Abweichung",
+    "value": "unter 1 Prozentpunkt beiderseits von 17 %"
+   },
+   {
+    "label": "Effekt je Vertrag",
+    "value": "im Schnitt unter 10 £"
+   },
+   {
+    "label": "Rückstellungen",
+    "value": "rund 7,5 Mrd. £ der Kreditgeber"
+   },
+   {
+    "label": "Gerichtsfrist",
+    "value": "Sachverständigenbeweise zweier Kläger am 27.11.2026"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Kreditgeber",
+    "note": "Motor-Finance-Anbieter im Programm",
+    "detail": "Müssen die nicht ausgesetzten Programmregeln einhalten, Beschwerden vorbereiten und Rückstellungsannahmen im Blick behalten.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Banken",
+    "note": "Soweit sie Kfz-Finanzierungen anbieten",
+    "detail": "Betroffen, wenn sie als Kreditgeber unter das Programm fallen. Die Quelle nennt Barclays ausdrücklich.",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Statement, Einleitung",
+    "title": "Einordnungsfehler bei einer kleinen Vertragsgruppe",
+    "text": "Die FCA fand bei der Kategorisierung einer kleinen Gruppe von Kreditverträgen Fehler. Diese Daten flossen in den APR-Abschlag der Entschädigungsberechnung ein. Institute sollten prüfen, welche eigenen Verträge in Berechnung und Rückstellung davon berührt sein könnten."
+   },
+   {
+    "ref": "Statement, Berechnung",
+    "title": "APR-Abschlag 17 % mit möglicher Abweichung",
+    "text": "Der Abschlag liegt bei 17 % für Verträge ab dem 01.04.2014. Die erste Auswertung zeigt, falls überhaupt eine Auswirkung besteht, weniger als 1 Prozentpunkt nach oben oder unten. Die durchschnittliche Wirkung liegt unter 10 £ je Vertrag. Der Wert ist vorläufig, eine Neufestsetzung nennt die FCA nicht."
+   },
+   {
+    "ref": "Statement, Rechtsstreit",
+    "title": "Folgen für das laufende Verfahren",
+    "text": "Die FCA hat die Kläger informiert. Zwei von ihnen sollen am 27.11.2026 Sachverständigenbeweise einreichen. Die FCA bespricht mit Klägern und Gericht die Folgen für diese Frist und den Zeitplan. Das Ergebnis ist offen."
+   },
+   {
+    "ref": "Advice for firms",
+    "title": "Nicht ausgesetzte Regeln bleiben in Kraft",
+    "text": "Teile des Programms sind nach Vereinbarung mit den 4 Klägern ausgesetzt. Kreditgeber müssen die übrigen Regeln weiter einhalten. Dazu gehört das Versenden von Briefen an einige Verbraucher, denen nach dem Programm keine Entschädigung zusteht."
+   },
+   {
+    "ref": "Advice for firms",
+    "title": "Pause der Vergleichsangebote bei Barclays",
+    "text": "Barclays bot Kunden Full-and-final-Vergleiche an. Die FCA bat darum, diese Angebote zu pausieren, bis die Datenprobleme und mögliche Folgen geklärt sind. Andere Institute mit ähnlichen Angeboten sollten die Lage prüfen; eine allgemeine Anordnung nennt die Quelle nicht."
+   },
+   {
+    "ref": "Advice for firms",
+    "title": "Planung für den Fall ohne Programm",
+    "text": "Firmen sollen weiter damit planen, dass es kein Programm geben kann. Sie müssen Beschwerden im üblichen Beschwerdeverfahren und in den üblichen Fristen lösen. Bei Bedenken sollen sie sich an ihren Supervisor wenden."
+   },
+   {
+    "ref": "Marktlage",
+    "title": "Vorbereitung und Marktentwicklung",
+    "text": "Nach FCA-Angaben haben Kreditgeber rund 7,5 Mrd. £ zurückgestellt und sich auf viele Beschwerden vorbereitet. Die Kreditvergabe stieg in den 12 Monaten bis September um 7 %. Die FCA arbeitet bei der Vorbereitung eng mit dem Financial Ombudsman Service zusammen."
+   }
+  ],
+  "todos": [
+   "Betroffene Verträge ab dem 01.04.2014 identifizieren und die Annahme eines 17-%-APR-Abschlags in Berechnungen und Szenarien mit Sensitivität von plus/minus 1 Prozentpunkt testen.",
+   "Umsetzung der nicht ausgesetzten Programmregeln sicherstellen, einschließlich der Briefe an Verbraucher ohne Entschädigungsanspruch.",
+   "Beschwerdeprozess nach den üblichen Fristen für ein Szenario ohne Programm einsatzbereit halten.",
+   "Laufende Vergleichs- oder Abfindungsangebote prüfen und bei Bedarf pausieren, bis die FCA die Datenfragen geklärt hat."
+  ],
+  "timeline": [
+   {
+    "date": "01.04.2014",
+    "label": "Stichtag APR-Abschlag 17 %",
+    "kind": "schritt"
+   },
+   {
+    "date": "26.11.2026",
+    "label": "FCA-Statement zu Datenfehlern",
+    "kind": "kern"
+   },
+   {
+    "date": "27.11.2026",
+    "label": "Expert evidence zweier Kläger",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Anlass und Datenfehler",
+    "items": [
+     "Bei der Vorbereitung der Antwort auf die rechtlichen Anfechtungen fand die FCA Fehler bei der Einordnung einer kleinen Gruppe von Kreditverträgen[1].",
+     "Die Daten bestimmten den APR-Abschlag der Entschädigungsberechnung, der bei 17 % für Verträge ab dem 01.04.2014 liegt[1]."
+    ]
+   },
+   {
+    "heading": "Auswirkung",
+    "items": [
+     "Die erste Auswertung zeigt, falls überhaupt, eine Abweichung unter 1 Prozentpunkt beiderseits von 17 %[1].",
+     "Die durchschnittliche Auswirkung liegt unter 10 £ je Vertrag[1]."
+    ]
+   },
+   {
+    "heading": "Laufendes Verfahren",
+    "items": [
+     "Die FCA informierte die Kläger und bespricht mit ihnen und dem Gericht die Folgen für die Frist vom 27.11.2026 und den Zeitplan[1].",
+     "Die FCA kündigt Updates zu wesentlichen Entwicklungen an und will Entschädigung zügig, fair und geordnet sichern[1]."
+    ]
+   },
+   {
+    "heading": "Advice for firms",
+    "items": [
+     "Teile des Programms sind nach Vereinbarung mit den 4 Klägern ausgesetzt; die übrigen Regeln gelten weiter[1].",
+     "Barclays soll Full-and-final-Angebote pausieren, bis die Datenfragen geklärt sind[1].",
+     "Firmen planen weiter für ein Szenario ohne Programm und bearbeiten Beschwerden im üblichen Verfahren[1]."
+    ]
+   },
+   {
+    "heading": "Advice for consumers",
+    "items": [
+     "Verbraucher mit Bedenken sollen sich jetzt kostenlos bei ihrem Kreditgeber beschweren; die FCA stellt eine Mustervorlage und Kontaktdaten bereit[1]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Was hat die FCA festgestellt?",
+    "a": "Fehler bei der Einordnung einer kleinen Gruppe von Kreditverträgen, deren Daten in den APR-Abschlag von 17 % für Verträge ab dem 01.04.2014 einflossen[1]."
+   },
+   {
+    "q": "Wie groß ist die mögliche Abweichung?",
+    "a": "Falls es eine Auswirkung gibt, liegt sie unter 1 Prozentpunkt um 17 %. Die durchschnittliche Entschädigung ändert sich um unter 10 £ je Vertrag[1]."
+   },
+   {
+    "q": "Müssen Kreditgeber das Programm weiter umsetzen?",
+    "a": "Die nicht ausgesetzten Regeln gelten weiter, auch die Briefe an Verbraucher ohne Anspruch. Zugleich ist für ein Szenario ohne Programm zu planen[1]."
+   }
+  ],
+  "impact": "mittel",
+  "open_points": [
+   "Offen ist, ob und wie die FCA den APR-Abschlag von 17 % anpasst und welche Folgen das für den Zeitplan des Verfahrens hat.",
+   "Die Quelle nennt weder die genaue Zahl der betroffenen Verträge noch die Kategorien der Fehler.",
+   "Unklar ist, wann Barclays die Vergleichsangebote fortsetzen darf und ob andere Kreditgeber eine Pause umsetzen müssen."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Sensitivitätsprüfung des APR-Abschlags von 17 %",
+     "change": "Die FCA hält eine Abweichung von unter 1 Prozentpunkt beiderseits von 17 % für möglich. Berechnungen und Rückstellungen, die auf dem Wert beruhen, tragen daher eine neue Unsicherheit[1].",
+     "steps": [
+      "Das Institut rechnet die Entschädigung für Verträge ab dem 01.04.2014 mit 16 % und 18 % APR-Abschlag nach und dokumentiert die Differenz je Vertrag und im Gesamtbestand.",
+      "Das Controlling vergleicht das Ergebnis mit dem FCA-Richtwert von unter 10 £ je Vertrag und hält Abweichungen fest.",
+      "Die Ergebnisse gehen an das Gremium, das die Rückstellung freigibt, damit eine begründete Entscheidung vorliegt."
+     ]
+    },
+    {
+     "name": "Stopp- und Freigabekontrolle für Vergleichsangebote",
+     "change": "Die FCA bat Barclays, Full-and-final-Angebote zu pausieren, bis die Datenprobleme geklärt sind. Andere Institute mit Vergleichsangeboten sollten ihre Lage danach neu bewerten[1].",
+     "steps": [
+      "Das Institut erfasst alle laufenden und geplanten Abfindungs- oder Vergleichsangebote zu Motor Finance.",
+      "Die Rechtsabteilung bewertet je Angebot, ob die Datenlage die Höhe beeinflusst, und entscheidet über Pause oder Fortführung.",
+      "Die Entscheidung wird mit Begründung dokumentiert."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Beschwerdebearbeitung im Szenario ohne Programm",
+     "change": "Die FCA verlangt, dass Firmen Beschwerden im üblichen Beschwerdeverfahren und in den üblichen Fristen lösen können, falls es kein Programm gibt[1].",
+     "steps": [
+      "Das Institut prüft, ob Kapazität und Ablauf für hohe Beschwerdevolumina im regulären Verfahren ausreichen.",
+      "Der Fachbereich legt Bearbeitungsmuster für Motor-Finance-Beschwerden fest, die ohne Programmformel greifen.",
+      "Das Institut stimmt sich mit seinem Supervisor ab, wenn Bedenken bestehen."
+     ]
+    },
+    {
+     "name": "Versand der Briefe an Verbraucher ohne Anspruch",
+     "change": "Die nicht ausgesetzten Regeln gelten weiter, darunter das Versenden von Briefen an einige Verbraucher, denen nach dem Programm keine Entschädigung zusteht[1].",
+     "steps": [
+      "Das Institut klärt, welche Regeln ausgesetzt und welche in Kraft sind, anhand der mit den 4 Klägern vereinbarten Bedingungen.",
+      "Der Versand läuft nach dem geltenden Zeitplan weiter und wird dokumentiert."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Rückstellungs- und Szenario-Annahmen Motor Finance",
+     "change": "Kreditgeber haben rund 7,5 Mrd. £ zurückgestellt. Die Annahmen zu Programm und Abschlag stehen unter neuer Unsicherheit[1].",
+     "steps": [
+      "Das Rechnungswesen überprüft die Annahmen zum APR-Abschlag und zur Programmumsetzung.",
+      "Das Institut ergänzt ein Szenario, in dem es kein Programm gibt, und dokumentiert die Begründung."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Rechtsabteilung",
+     "detail": "Bewertet Folgen für Verfahren, Vergleichsangebote und Kommunikation mit der FCA.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Überwacht Umsetzung der gültigen Programmregeln und die Beschwerdebereitschaft.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Rechnungswesen / Einkauf",
+     "detail": "Prüft Rückstellungshöhe und Sensitivität des APR-Abschlags.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Vorstand / Aufsichtsrat",
+     "detail": "Entscheidet über Rückstellungen, Vergleichsangebote und Szenarien.",
+     "workload": "mittel"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, fca.org.uk",
+    "url": "https://www.fca.org.uk/news/statements/motor-finance-compensation-scheme-calculation"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-02",
+   "model": "sonnet",
+   "source": "HTML, 1 Quelle(n), 3494 Zeichen, gekürzt auf 3614",
+   "dropped": 0,
+   "tokens": 12429
+  }
+ },
  "ukofr-2026-11-10-si-2026-1183-uebergangsregelung-tmpr-bis-ende-2027-verlaengert": {
   "h1": "Befristete Anerkennung von EWR-Fonds im UK verlängert (SI 2026/1183)",
   "seo_title": "TMPR-Verlängerung: SI 2026/1183 für EWR-Fonds im UK",
@@ -87491,6 +88037,269 @@
    "tokens": 44016
   }
  },
+ "ukpensions-2026-11-26-tpr-launches-consultation-on-db-surplus-guidance": {
+  "h1": "TPR-Konsultation zur Guidance über Überschüsse in DB-Pensionssystemen (PN26-21)",
+  "seo_title": "DB surplus release: TPR-Konsultation zur Guidance",
+  "meta_description": "TPR konsultiert bis 22.01.2027 eine Guidance zur Freigabe von Überschüssen in DB-Systemen: Sicherheit der Leistungen hat Vorrang vor Ausschüttung.",
+  "lead": "The Pensions Regulator (TPR) konsultiert den Entwurf einer Guidance, die Trustees von DB-Pensionssystemen bei Entscheidungen über surplus release unterstützt. Die Konsultation läuft bis zum 22.01.2027[1].",
+  "aka": [
+   "DB surplus guidance",
+   "surplus release",
+   "TPR PN26-21",
+   "DB endgame Überschuss",
+   "Defined Benefit Überschussfreigabe"
+  ],
+  "summary": "TPR hat am 26.11.2026 eine Konsultation zu einer neuen Guidance gestartet, die Trustees von DB-Systemen bei der Prüfung einer Überschussfreigabe hilft. Die Guidance behandelt die Schlüsselfaktoren, die Trustees im Rahmen einer kohärenten Endgame-Strategie beachten sollen[1].\n\nOberste Priorität hat die Sicherheit der Mitgliederleistungen. Trustees sollen zuerst das langfristige Ziel des Systems und glaubwürdige Wege dorthin festlegen. Jede Verwendung von Überschüssen muss zu diesem Ziel, zur Finanzierungs- und Anlagestrategie und zum Endgame passen[1].\n\nEs gibt keinen einheitlichen Ansatz. Die richtige Entscheidung hängt von Finanzierungsstand, Anlagestrategie und Arbeitgeber-Covenant ab. Ein Überschuss bedeutet nicht, dass er freigegeben werden sollte, und Trustees müssen ihn nicht an den Arbeitgeber ausschütten[1].\n\nGute Governance soll alle Entscheidungen tragen. Trustees sollen Beratung einholen und Entscheidungen samt Gründen klar festhalten[1].\n\nRückmeldungen von Trustees, Arbeitgebern, Beratern und anderen Interessierten sind bis zum 22.01.2027 möglich. Sie sollen die finale Guidance praktikabel, verhältnismäßig und klar machen[1].",
+  "overview": [
+   "Die Finanzierungslage vieler DB-Systeme hat sich in den letzten Jahren verbessert. Heute sind 80 % auf Basis geringer Abhängigkeit (low dependency basis) voll ausfinanziert. Mit wachsender Reife prüfen viele Systeme ihr Endgame und die neuen Marktoptionen, darunter Weiterbetrieb (running on) und Überschussfreigabe[1].",
+   "TPR stellt klar, dass Trustees stets vom angestrebten Ergebnis für die Mitglieder ausgehen sollen und der Überschuss die Entscheidung nicht treiben darf. Der Entwurf legt Grundsätze fest, mit der Sicherheit der Leistungen als Priorität. Richard Knox, Executive Director of Strategy, Policy and Analysis, betont, Surplus release könne Teil der Strategie sein, die Guidance solle gut informierte, systemspezifische Entscheidungen stützen[1]."
+  ],
+  "facts": [
+   {
+    "label": "Kennung",
+    "value": "PN26-21"
+   },
+   {
+    "label": "Veröffentlichung",
+    "value": "26.11.2026"
+   },
+   {
+    "label": "Konsultationsfrist",
+    "value": "22.01.2027"
+   },
+   {
+    "label": "Stufe",
+    "value": "Entwurf der Guidance, Konsultation"
+   },
+   {
+    "label": "Ausfinanzierung",
+    "value": "80 % der DB-Systeme voll ausfinanziert (low dependency basis)"
+   },
+   {
+    "label": "Adressaten",
+    "value": "Trustees, Arbeitgeber, Berater, weitere Interessierte an DB-Finanzierung"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Pensionssysteme",
+    "note": "Trustees von DB-Systemen (UK)",
+    "detail": "Trustees leistungsorientierter Systeme entscheiden über Überschussverwendung und Endgame und sind Hauptadressaten der Guidance[1].",
+    "status": "betroffen"
+   },
+   {
+    "name": "Berater",
+    "note": "Aktuare, Rechts- und Anlageberater",
+    "detail": "Trustees sollen Beratung einholen. Berater können ihre Sicht in die Konsultation einbringen[1].",
+    "status": "teilweise"
+   },
+   {
+    "name": "Versicherer",
+    "note": "Anbieter von Endgame-Lösungen",
+    "detail": "Die Quelle nennt Marktoptionen für das Endgame, ohne Anbieter zu benennen. Mittelbare Betroffenheit ist möglich.",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Entwurf Guidance",
+    "title": "Ziel zuerst: langfristiges Systemziel festlegen",
+    "text": "Trustees sollen zuerst das langfristige Ziel des Systems vereinbaren und glaubwürdige Wege dorthin prüfen. Der Überschuss darf Entscheidungen nicht treiben. Trustees sollen vom angestrebten Mitgliederergebnis ausgehen. Zielbeschluss und Wegeprüfung sollten dokumentiert vorliegen, bevor über Freigabe entschieden wird[1]."
+   },
+   {
+    "ref": "Entwurf Guidance",
+    "title": "Konsistenz mit Strategie",
+    "text": "Jede Verwendung von Überschüssen muss zum langfristigen Ziel, zur Finanzierungs- und Anlagestrategie und zum Endgame passen. Trustees sollten einen Freigabeplan gegen alle drei Strategien abgleichen[1]."
+   },
+   {
+    "ref": "Entwurf Guidance",
+    "title": "Sicherheit der Leistungen als Priorität",
+    "text": "Die Sicherheit der Mitgliederleistungen hat Vorrang bei der Entscheidung über die Verwendung von Überschüssen. Freigabeüberlegungen müssen sich daran messen lassen[1]."
+   },
+   {
+    "ref": "Entwurf Guidance",
+    "title": "Kein Einheitsansatz",
+    "text": "Die richtige Entscheidung hängt von Finanzierungsstand, Anlagestrategie und Arbeitgeber-Covenant des Systems ab. Trustees sollten diese drei Faktoren systemspezifisch bewerten und nicht pauschal entscheiden[1]."
+   },
+   {
+    "ref": "Entwurf Guidance",
+    "title": "Überschuss heißt nicht Freigabe",
+    "text": "Ein Überschuss bedeutet nicht, dass er freigegeben werden sollte. Trustees sind nicht verpflichtet, Überschuss an den Arbeitgeber auszuschütten. Running on bleibt eine zu prüfende Option[1]."
+   },
+   {
+    "ref": "Entwurf Guidance",
+    "title": "Governance, Beratung, Dokumentation",
+    "text": "Gute Governance soll alle Entscheidungen tragen. Trustees sollen Beratung einholen und Entscheidungen samt Gründen klar aufzeichnen[1]."
+   },
+   {
+    "ref": "Konsultation",
+    "title": "Verfahren und Frist",
+    "text": "TPR bittet Trustees, Arbeitgeber, Berater und weitere Interessierte um Rückmeldung bis 22.01.2027. Das Feedback soll die finale Guidance praktikabel, verhältnismäßig und klar machen[1]."
+   }
+  ],
+  "todos": [
+   "Konsultationsentwurf lesen und prüfen, ob eigene Überschussüberlegungen den genannten Grundsätzen entsprechen.",
+   "Langfristiges Systemziel und glaubwürdige Wege dazu beschließen und protokollieren.",
+   "Rückmeldung an TPR bis 22.01.2027 abstimmen und einreichen.",
+   "Beratung zu Überschussverwendung einholen und die Gründe der Entscheidung dokumentieren."
+  ],
+  "timeline": [
+   {
+    "date": "24.11.2026",
+    "label": "DWP-Antwort Verordnungsentwurf",
+    "kind": "schritt"
+   },
+   {
+    "date": "26.11.2026",
+    "label": "TPR startet Konsultation",
+    "kind": "kern"
+   },
+   {
+    "date": "22.01.2027",
+    "label": "Ende der Konsultation",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Anlass und Hintergrund",
+    "items": [
+     "Die Finanzierung vieler DB-Systeme hat sich verbessert, 80 % sind auf low dependency basis voll ausfinanziert[1].",
+     "Mit wachsender Reife prüfen mehr Systeme das Endgame und neue Marktoptionen[1].",
+     "Zu den Optionen zählen Running on und Überschussfreigabe[1]."
+    ]
+   },
+   {
+    "heading": "Grundprinzipien des Entwurfs",
+    "items": [
+     "Trustees beginnen mit dem gewünschten Ergebnis für die Mitglieder, nicht mit dem Überschuss[1].",
+     "Sicherheit der Mitgliederleistungen ist die Priorität[1].",
+     "Zuerst wird das langfristige Ziel vereinbart und es werden glaubwürdige Wege geprüft[1].",
+     "Verwendung des Überschusses muss zu Ziel, Finanzierungs- und Anlagestrategie und Endgame passen[1]."
+    ]
+   },
+   {
+    "heading": "Entscheidungsgrundlagen",
+    "items": [
+     "Es gibt keinen Einheitsansatz[1].",
+     "Maßgeblich sind Finanzierungsstand, Anlagestrategie und Arbeitgeber-Covenant[1].",
+     "Ein Überschuss bedeutet nicht, dass er freigegeben werden sollte[1]."
+    ]
+   },
+   {
+    "heading": "Governance und Beratung",
+    "items": [
+     "Gute Governance soll alle Entscheidungen tragen[1].",
+     "Trustees halten Entscheidungen und Gründe klar fest[1].",
+     "Trustees sollen Beratung einholen und müssen keinen Überschuss an den Arbeitgeber freigeben[1]."
+    ]
+   },
+   {
+    "heading": "Konsultation",
+    "items": [
+     "TPR bittet Trustees, Arbeitgeber, Berater und weitere Interessierte um Rückmeldung[1].",
+     "Die Konsultation läuft bis 22.01.2027[1].",
+     "Die finale Guidance soll praktikabel, verhältnismäßig und klar sein[1].",
+     "Das DWP veröffentlichte am 24.11.2026 seine Antwort zu Verordnungsentwürfen über DB-Überschüsse[1]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Müssen Trustees einen Überschuss an den Arbeitgeber freigeben?",
+    "a": "Nein. Trustees sind nicht verpflichtet, Überschuss an den Arbeitgeber freizugeben. Ein Überschuss bedeutet nicht, dass er freigegeben werden sollte[1]."
+   },
+   {
+    "q": "Bis wann läuft die Konsultation?",
+    "a": "Bis zum 22.01.2027. TPR lädt Trustees, Arbeitgeber, Berater und weitere Interessierte zur Rückmeldung ein[1]."
+   },
+   {
+    "q": "Wovon hängt die Entscheidung über eine Freigabe ab?",
+    "a": "Von Finanzierungsstand, Anlagestrategie und Arbeitgeber-Covenant des Systems. Die Sicherheit der Leistungen hat Priorität[1]."
+   }
+  ],
+  "impact": "mittel",
+  "open_points": [
+   "Der Volltext der Entwurfs-Guidance liegt nicht vor, nur die Pressemitteilung. Detailkriterien, Tests und Schwellen sind unbekannt.",
+   "Geltungsbeginn der finalen Guidance ist nicht genannt.",
+   "Der Inhalt der DWP-Antwort zum Verordnungsentwurf ist in der Quelle nicht dargestellt."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Dokumentation von Überschussentscheidungen",
+     "change": "Der Entwurf verlangt, dass Trustees Entscheidungen und Gründe klar festhalten. Das betrifft insbesondere Beschlüsse über Freigabe oder Weiterbetrieb[1].",
+     "steps": [
+      "Trustees legen eine Beschlussvorlage an, die Systemziel, geprüfte Wege, Entscheidung und Gründe enthält.",
+      "Das Sekretariat archiviert Protokoll und Beratungsunterlagen je Entscheidung nachvollziehbar.",
+      "Die Trustees prüfen jährlich, ob frühere Begründungen noch zur Lage passen."
+     ]
+    },
+    {
+     "name": "Abgleich Überschussverwendung mit Strategien",
+     "change": "Jede Verwendung von Überschüssen muss zu Ziel, Finanzierungs-, Anlage- und Endgame-Strategie passen[1].",
+     "steps": [
+      "Trustees erstellen eine Konsistenzmatrix, die jede Verwendungsoption gegen die vier Elemente abgleicht.",
+      "Der Aktuar bestätigt schriftlich die Auswirkung auf Finanzierungsstand und Leistungssicherheit.",
+      "Abweichungen werden mit Begründung im Protokoll festgehalten."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Entscheidungsprozess zur Überschussfreigabe",
+     "change": "Der Prozess soll mit dem Mitgliederergebnis beginnen und nicht mit dem Überschuss. Zuerst steht das langfristige Ziel, dann folgen Wege, Beratung und Beschluss[1].",
+     "steps": [
+      "Trustees beschließen zuerst das langfristige Systemziel.",
+      "Sie bewerten glaubwürdige Wege inklusive Running on und Freigabe.",
+      "Sie holen Beratung zu Finanzierungsstand, Anlagestrategie und Covenant ein.",
+      "Sie beschließen und dokumentieren die Entscheidung mit Gründen."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Endgame- und Überschussrichtlinie des Systems",
+     "change": "Strategiedokumente sollten die Grundsätze des Entwurfs abbilden: Leistungssicherheit als Priorität, kein Automatismus der Freigabe, Konsistenz mit Zielen[1].",
+     "steps": [
+      "Trustees gleichen ihre Endgame-Strategie mit dem Entwurf ab und markieren Lücken.",
+      "Sie ergänzen Grundsätze zur Entscheidungsfolge und Dokumentation.",
+      "Sie passen die Richtlinie nach Veröffentlichung der finalen Guidance an."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Vorstand / Aufsichtsrat",
+     "detail": "Trustee-Board beschließt Ziel, Strategie und Überschussverwendung und trägt die Dokumentationspflicht.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Rechtsabteilung",
+     "detail": "Bewertet rechtliche Rahmenbedingungen der Freigabe und unterstützt bei der Konsultationsantwort.",
+     "workload": "gering"
+    },
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Überwacht Governance und Nachvollziehbarkeit der Entscheidungen.",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, thepensionsregulator.gov.uk",
+    "url": "https://www.thepensionsregulator.gov.uk/en/media-hub/press-releases/2026-press-releases/tpr-launches-consultation-on-db-surplus-guidance"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-02",
+   "model": "sonnet",
+   "source": "HTML, 1 Quelle(n), 3123 Zeichen, gekürzt auf 3312",
+   "dropped": 0,
+   "tokens": 12004
+  }
+ },
  "ukpsa2026-2026-11-03-konsultation-zu-guided-retirement-standardloesungen-fuer-die-auszahlung": {
   "h1": "Guided Retirement: Konsultation zu DC-Standardlösungen (Pension Schemes Act 2026)",
   "seo_title": "Guided Retirement: Konsultation bis 22.12.2026",
@@ -87842,6 +88651,285 @@
    "tokens": 21623
   }
  },
+ "ukpsa2026-2026-11-26-the-pension-schemes-act-2026-commencement-no-2-and-transitional-provisions-regul": {
+  "h1": "Pension Schemes Act 2026: Inkrafttreten Indexierung (SI 2026/1241)",
+  "seo_title": "Pension Schemes Act 2026 Commencement No. 2 (SI 2026/1241)",
+  "meta_description": "SI 2026/1241 setzt Sections 109 bis 111 des Pension Schemes Act 2026 zum 31.12.2026 bzw. 31.12.2027 in Kraft, mit Übergangsregeln für den PPF.",
+  "lead": "Die Commencement Regulations Nr. 2 (SI 2026/1241, C. 108) vom 24.11.2026 setzen die Sections 109 bis 111 des Pension Schemes Act 2026 in Kraft. Betroffen sind Entschädigungen des Pension Protection Fund und des Financial Assistance Scheme für Dienstzeiten vor 1997, grundsätzlich ab 31.12.2026, für Ausnahmefälle ab 31.12.2027.",
+  "aka": [
+   "Pension Schemes Act 2026 Commencement No. 2",
+   "SI 2026/1241",
+   "PPF Indexierung Dienstzeit vor 1997",
+   "GMP Indexierung Entschädigung",
+   "Financial Assistance Scheme Indexierung"
+  ],
+  "summary": "Die Regulations setzen Section 109 (Great Britain), Section 110 (Nordirland) und Section 111 (Financial Assistance Scheme) des Pension Schemes Act 2026 in Kraft, soweit noch nicht geschehen. Es geht um die Indexierung laufender Zahlungen für Dienstzeiten vor 1997[1, 2].\n\nRegelmäßiger Termin ist der 31.12.2026. Für Personen, die unter die Ausnahme fallen, gilt erst der 31.12.2027, der außerdem als Termin für alle Zwecke bestimmt ist[1, 2].\n\nDie Ausnahme greift, wenn das System eine im GMP-Indexierungszeitraum erworbene Guaranteed Minimum Pension (GMP) für die entschädigte GMP-indexierte Dienstzeit vorsah. Zusätzlich durften die maßgeblichen Regeln für die Dienstzeit vor 1997 keine jährliche Erhöhung verlangen, oder nur für die GMP oder zur Erfüllung einer GMP-Gleichstellungspflicht. Bei Unklarheiten gilt das System als so ausgestaltet, dass die Ausnahme greift[2].\n\nÜbergangsregeln für Great Britain (Regs. 5 bis 7) und Nordirland (Regs. 8 bis 10) betreffen Abwicklungen (winding up), den Wert der „corresponding PPF liability“ und die „protected liabilities“ in laufenden Assessment Periods. Entscheidungen des Board werden als reviewable matter behandelt[2].\n\nNach der Explanatory Note bleiben Pauschalbeträge unberührt, wenn der Anspruch vor dem jeweils geltenden Inkrafttretensdatum entstand[2].",
+  "overview": [
+   "Die Verordnung ist ein Commencement-Instrument. Sie wurde vom Secretary of State auf Grundlage von Section 133(9), (13)(a) und (14)(a) des Pension Schemes Act 2026 erlassen und am 24.11.2026 gemacht[2]. Sie legt Inkrafttretenstermine für die Sections 109, 110 und 111 fest und enthält Übergangsvorschriften für Great Britain und Nordirland[1, 2].",
+   "Inhaltlich geht es um die Indexierung periodischer Entschädigungen des Pension Protection Fund (PPF) für Dienstzeiten vor 1997 (Great Britain, Nordirland) und um Zahlungen des Financial Assistance Scheme (FAS). Die Termine sind gestaffelt: 31.12.2026 als Regeltermin, 31.12.2027 für Personen, bei denen die GMP-bezogene Ausnahme vorliegt, und für alle Zwecke[2]. Die Übergangsregeln regeln, wie sich die geänderten Entschädigungswerte auf Abwicklungen und auf Prüfungen der Übernahme durch den PPF auswirken[2]."
+  ],
+  "facts": [
+   {
+    "label": "Kennung",
+    "value": "SI 2026/1241 (C. 108)"
+   },
+   {
+    "label": "Erlassen",
+    "value": "24.11.2026"
+   },
+   {
+    "label": "Regeltermin",
+    "value": "31.12.2026 (Sections 109 bis 111, soweit noch nicht in Kraft)"
+   },
+   {
+    "label": "Spätester Termin",
+    "value": "31.12.2027 für Ausnahmefälle und für alle Zwecke"
+   },
+   {
+    "label": "Rechtsgrundlage",
+    "value": "Section 133(9), (13)(a), (14)(a) Pension Schemes Act 2026"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Pensionssysteme",
+    "note": "Trustees und Manager betrieblicher Systeme",
+    "detail": "Systeme, für die der PPF Verantwortung übernommen hat, oder die in Assessment Period oder Abwicklung sind, müssen Termine und Übergangsregeln anwenden.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Trägerunternehmen",
+    "note": "Arbeitgeber betroffener Systeme",
+    "detail": "Für Systeme in Abwicklung bestimmen die Regs. 5 und 8 den Wert der corresponding PPF liability nach dem Beginn der Abwicklung.",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Reg. 2 Abs. 1",
+    "title": "Inkrafttreten Section 109 (Great Britain)",
+    "text": "Section 109 des 2026 Act (Indexierung periodischer Entschädigung für Dienstzeit vor 1997) tritt, soweit noch nicht in Kraft, am 31.12.2026 in Kraft. Ausgenommen sind Personen mit Anspruch nach Schedule 7 Paras. 3, 5, 8, 11, 15 oder 22 des Pensions Act 2004 oder auf Entschädigung bei Erfüllung eines Pension Compensation Credit nach Schedule 5 des Pensions Act 2008, wenn Abs. 2 greift. Für sie und für alle Zwecke gilt der 31.12.2027[2]."
+   },
+   {
+    "ref": "Reg. 2 Abs. 2",
+    "title": "Ausnahmevoraussetzungen (GMP)",
+    "text": "Die Ausnahme verlangt kumulativ: (a) das System sah eine im GMP-Indexierungszeitraum erworbene GMP vor, (b) der Erwerb betraf die GMP-indexierte Dienstzeit, für die entschädigt wird, und (c) die admissible rules sahen keine jährliche Erhöhung des auf die Dienstzeit vor 1997 entfallenden Rentenanteils vor, oder nur für die GMP oder zur Erfüllung einer GMP equalisation obligation, oder nicht für die entschädigte Dienstzeit. Beim Pension Compensation Credit zählt der Transferor[2]."
+   },
+   {
+    "ref": "Reg. 2 Abs. 3 bis 6",
+    "title": "Zweifelsregeln",
+    "text": "Ist unklar, ob das System eine GMP im GMP-Indexierungszeitraum vorsah, gilt Abs. 2 als erfüllt. Gleiches gilt bei Unklarheit, ob der Erwerb die konkrete GMP-indexierte Dienstzeit betraf. Ist unklar, ob unmittelbar vor dem assessment date eine Erhöhungspflicht bestand, gilt sie als bestehend. Ist unklar, ob sie die konkrete Dienstzeit vor 1997 erfasste, gilt sie als erfassend. Die Zweifel wirken je zugunsten der Ausnahme[2]."
+   },
+   {
+    "ref": "Reg. 3",
+    "title": "Inkrafttreten Section 110 (Nordirland)",
+    "text": "Section 110 tritt spiegelbildlich am 31.12.2026 in Kraft, mit Ausnahme der Personen nach Schedule 6 Paras. 3, 5, 8, 11, 15 oder 22 der Pensions (Northern Ireland) Order 2005 und nach Schedule 4 des Pensions (No. 2) Act (Northern Ireland) 2008. Für sie und für alle Zwecke gilt der 31.12.2027. Voraussetzungen und Zweifelsregeln entsprechen Reg. 2[2]."
+   },
+   {
+    "ref": "Reg. 4",
+    "title": "Inkrafttreten Section 111 (FAS)",
+    "text": "Section 111 (Financial Assistance Scheme: Indexierung für Dienstzeit vor 1997) tritt am 31.12.2026 in Kraft, außer für Personen mit annual payment, initial payment oder ill health payment, bei denen Abs. 2 greift. Für sie und für alle Zwecke gilt der 31.12.2027. Maßgeblich sind die Regeln des qualifying pension scheme. Bei Zweifeln zu Erhöhungspflichten ist der Zeitpunkt unmittelbar vor Beginn der Abwicklung entscheidend[2]."
+   },
+   {
+    "ref": "Regs. 5 und 8",
+    "title": "Übergang: corresponding PPF liability",
+    "text": "Die Änderungen an Schedule 7 des Pensions Act 2004 wirken sich nicht auf den Wert der corresponding PPF liability nach Section 73(4)(b) des Pensions Act 1995 aus, wenn die Abwicklung vor dem 31.12.2026 begann. Für die ab 31.12.2027 wirksamen Änderungen gilt das bei Beginn ab 31.12.2026 und vor 31.12.2027. Nordirland: Art. 73(4)(b) der Pensions (Northern Ireland) Order 1995[2]."
+   },
+   {
+    "ref": "Regs. 6 und 9",
+    "title": "Übergang: protected liabilities",
+    "text": "Hat eine Assessment Period vor dem 31.12.2026 begonnen und ist nicht beendet, und stellt der Board danach fest, dass die Bedingung nach Section 127(2)(a) oder 128(2)(a) des Pensions Act 2004 bei Berücksichtigung der geänderten Entschädigungswerte erfüllt wäre, gilt sie als erfüllt. Sind auch (b) und (c) erfüllt, muss der Board die Verantwortung übernehmen und den Trustees die Entscheidung übermitteln. Gleiches gilt gestaffelt für den 31.12.2027. Nordirland: Art. 111(2)(a) oder 112(2)(a)[2]."
+   },
+   {
+    "ref": "Regs. 7 und 10",
+    "title": "Überprüfung und Information der Mitglieder",
+    "text": "Die Board-Entscheidung nach Reg. 6 oder 9 ist reviewable matter. Review und Ombudsman-Verfahren gelten wie bei der Genehmigung einer Bewertung. Trustees oder Manager müssen den Mitgliedern innerhalb von 28 Tagen ab Erhalt der Entscheidung eine Zusammenfassung mit Angaben zum Antrag auf Überprüfung zukommen lassen[2]."
+   },
+   {
+    "ref": "Explanatory Note",
+    "title": "Pauschalbeträge bleiben unberührt",
+    "text": "Section 109 oder 110 ändern nicht den Pauschalbetrag nach Para. 24 von Schedule 7 (2004 Act) bzw. Schedule 6 (2005 Order), wenn der Anspruch auf periodische Entschädigung vor dem geltenden Inkrafttretensdatum entstand. Section 111 ändert nicht den Betrag nach Reg. 17D der Financial Assistance Scheme Regulations 2005, wenn der Anspruch zuvor entstand[2]."
+   }
+  ],
+  "todos": [
+   "Je System festhalten, ob die drei Voraussetzungen nach Reg. 2 Abs. 2 (bzw. Reg. 3, 4) vorliegen, und danach den Termin 31.12.2026 oder 31.12.2027 zuordnen.",
+   "Laufende Abwicklungen und Assessment Periods auf Beginndaten vor dem 31.12.2026 und zwischen 31.12.2026 und 31.12.2027 prüfen und die Übergangsregeln der Regs. 5 und 6 zuordnen.",
+   "Ablauf für die 28-Tage-Information der Mitglieder nach Regs. 7 und 10 vorbereiten.",
+   "Zweifelsfälle zur GMP und zu Erhöhungsregeln dokumentieren, da die Verordnung sie zugunsten der Ausnahme auslegt."
+  ],
+  "timeline": [
+   {
+    "date": "24.11.2026",
+    "label": "SI 2026/1241 erlassen",
+    "kind": "kern"
+   },
+   {
+    "date": "31.12.2026",
+    "label": "Regeltermin Sections 109 bis 111",
+    "kind": "frist"
+   },
+   {
+    "date": "31.12.2027",
+    "label": "Ausnahmefälle und alle Zwecke",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Part 1 Preliminary (Reg. 1)",
+    "items": [
+     "Die Verordnung heißt Pension Schemes Act 2026 (Commencement No. 2 and Transitional Provisions) Regulations 2026[2].",
+     "Definiert sind der 2004 Act, die 2005 Order, der 2026 Act und der Board als Board des Pension Protection Fund[2].",
+     "„Pension scheme“ ist ein occupational pension scheme nach Section 1 der Pension Schemes Acts 1993; in den Regs. 2 und 3 das System, für das der Board Verantwortung übernommen hat[2]."
+    ]
+   },
+   {
+    "heading": "Part 2 Commencement (Regs. 2 bis 4)",
+    "items": [
+     "Section 109 (Great Britain) und Section 110 (Nordirland) treten am 31.12.2026 in Kraft, außer für die Ausnahmefälle, für die der 31.12.2027 gilt[2].",
+     "Section 111 (FAS) folgt demselben Muster für annual, initial und ill health payments[2].",
+     "Die Ausnahme setzt GMP im GMP-Indexierungszeitraum, Bezug zur entschädigten Dienstzeit und fehlende oder auf GMP beschränkte Erhöhungspflicht voraus[2].",
+     "Zweifelsregeln fingieren das Vorliegen der Voraussetzungen[2].",
+     "Begriffe wie admissible rules und assessment date verweisen auf Schedule 7 Paras. 2 und 35 des 2004 Act bzw. Schedule 6 der 2005 Order[2]."
+    ]
+   },
+   {
+    "heading": "Part 3 Transitional provisions: Great Britain (Regs. 5 bis 7)",
+    "items": [
+     "Reg. 5: Keine Wirkung der Änderungen auf die corresponding PPF liability bei Abwicklungsbeginn vor 31.12.2026; für die Änderungen nach Reg. 2 Abs. 1 Buchst. b bei Beginn zwischen 31.12.2026 und 31.12.2027[2].",
+     "Reg. 6: Laufende Assessment Periods; Bedingung gilt als erfüllt, der Board muss die Verantwortung übernehmen, wenn die übrigen Bedingungen erfüllt sind[2].",
+     "Reg. 7: Die Entscheidung ist reviewable matter; Mitgliederinformation binnen 28 Tagen[2]."
+    ]
+   },
+   {
+    "heading": "Part 4 Transitional provisions: Northern Ireland (Regs. 8 bis 10)",
+    "items": [
+     "Regs. 8 bis 10 enthalten gleichwertige Regeln für Nordirland[2].",
+     "Maßgeblich sind Art. 73(4)(b) der Pensions (Northern Ireland) Order 1995 sowie Art. 111, 112 und 116 der 2005 Order[2].",
+     "Die Überprüfung läuft nach Schedule 8 der 2005 Order und den Northern Ireland Regulations 2005[2]."
+    ]
+   },
+   {
+    "heading": "Explanatory Note und frühere Commencement Regulations",
+    "items": [
+     "Part 2 setzt die Sections 109 bis 111 am 31.12.2026 und für alle Zwecke am 31.12.2027 in Kraft[2].",
+     "Pauschalbeträge bleiben unberührt, wenn der Anspruch vor dem geltenden Datum entstand[2].",
+     "Bisher war nur Section 123 am 29.06.2026 durch SI 2026/669 in Kraft gesetzt[2]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Ab wann gilt die Indexierung für Dienstzeiten vor 1997?",
+    "a": "Grundsätzlich ab 31.12.2026. Für Personen, bei denen die GMP-Ausnahme greift, und für alle Zwecke gilt der 31.12.2027[2]."
+   },
+   {
+    "q": "Was passiert bei unklarer Rechtslage zu GMP oder Erhöhungsregeln?",
+    "a": "Die Regs. 2 bis 4 fingieren in Zweifelsfällen die Ausnahmevoraussetzungen als erfüllt. Dann gilt der spätere Termin[2]."
+   },
+   {
+    "q": "Welche Frist gilt für die Information der Mitglieder?",
+    "a": "28 Tage ab Erhalt der Board-Entscheidung nach Reg. 6 oder 9, mit Zusammenfassung und Hinweis zum Review-Antrag[2]."
+   }
+  ],
+  "impact": "gering",
+  "open_points": [
+   "Der Inhalt der Sections 109 bis 111 des Pension Schemes Act 2026 selbst liegt nicht vor; die Wirkung der Indexierung ist nicht beziffert.",
+   "Die Quelle nennt keine Adressaten im Sinn regulierter Finanzinstitute; die Betroffenheit ist aus dem Anwendungsbereich abgeleitet."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Terminzuordnung 31.12.2026 oder 31.12.2027 je Anspruchsberechtigtem",
+     "change": "Der Inkrafttretenstermin hängt von GMP-Erwerb, GMP-indexierter Dienstzeit und den admissible rules ab (Reg. 2 Abs. 2). Zweifel werden zugunsten der Ausnahme fingiert.",
+     "steps": [
+      "Trustees oder Manager erstellen je System eine Prüfliste mit den drei Voraussetzungen und dem Ergebnis für jede Anspruchsgruppe.",
+      "Sie dokumentieren Unklarheiten und die angewandte Fiktion nach Reg. 2 Abs. 3 bis 6.",
+      "Sie halten für jede Anspruchsgruppe das anwendbare Datum schriftlich fest."
+     ]
+    },
+    {
+     "name": "Fristenkontrolle Mitgliederinformation (28 Tage)",
+     "change": "Nach Regs. 7 und 10 müssen Mitglieder binnen 28 Tagen ab Erhalt der Board-Entscheidung eine Zusammenfassung mit Review-Hinweis erhalten.",
+     "steps": [
+      "Die Verantwortlichen legen für Entscheidungen des Board ein Fristenregister mit Eingangsdatum und Fälligkeit an.",
+      "Sie bereiten eine Vorlage mit den Angaben nach Schedule 2 Buchst. a bis d der Provision of Information Regulations 2005 vor.",
+      "Sie ergänzen den Hinweis zu Antrag, Prüfung und Befugnissen des Board."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Abwicklung und Bewertung der corresponding PPF liability",
+     "change": "Der Beginn der Abwicklung vor oder nach dem 31.12.2026 bestimmt, welche Änderungen den Wert der corresponding PPF liability beeinflussen (Regs. 5, 8).",
+     "steps": [
+      "Betroffene Systeme stellen das Beginndatum der Abwicklung fest und ordnen es dem Zeitraum vor 31.12.2026, bis 31.12.2027 oder danach zu.",
+      "Sie passen die Bewertung der Verbindlichkeit an die jeweils anwendbare Fassung an.",
+      "Sie dokumentieren die Zuordnung für Prüfer und Board."
+     ]
+    },
+    {
+     "name": "Assessment Period und Übernahmeprüfung durch den Board",
+     "change": "Laufende Assessment Periods werden nach Regs. 6 und 9 mit geänderten protected liabilities neu beurteilt, mit möglicher Übernahmepflicht des Board.",
+     "steps": [
+      "Trustees prüfen für jedes System in Assessment Period Beginn und Ende der Periode gegen die Stichtage.",
+      "Sie rechnen die protected liabilities mit den ab dem Stichtag geltenden Entschädigungswerten nach.",
+      "Sie bereiten sich auf eine Entscheidung des Board und deren Weitergabe vor."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Verfahrensanweisung zu GMP-Zweifelsfällen",
+     "change": "Die Fiktionen in den Regs. 2 bis 4 verlangen eine einheitliche Behandlung unklarer GMP- und Regelungsfragen.",
+     "steps": [
+      "Die Rechtsabteilung formuliert eine Anweisung, wie Unklarheiten erfasst und die Fiktion angewandt wird.",
+      "Sie legt Zuständigkeit und Freigabe für Terminzuordnungen fest.",
+      "Sie regelt die Aufbewahrung der Unterlagen zu den admissible rules."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Rechtsabteilung",
+     "detail": "Prüft Systemregeln auf GMP und jährliche Erhöhungspflichten und ordnet die Termine zu.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Überwacht Fristen, Übergangsregeln und die 28-Tage-Information der Mitglieder.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Rechnungswesen / Einkauf",
+     "detail": "Passt Bewertungen der corresponding PPF liability und der protected liabilities an.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Vorstand / Aufsichtsrat",
+     "detail": "Nimmt die Terminzuordnung und mögliche Folgen für laufende Abwicklungen zur Kenntnis.",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, legislation.gov.uk",
+    "url": "https://www.legislation.gov.uk/uksi/2026/1241/made"
+   },
+   {
+    "label": "uksi 20261241 en",
+    "url": "https://www.legislation.gov.uk/uksi/2026/1241/pdfs/uksi_20261241_en.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-02",
+   "model": "sonnet",
+   "source": "HTML, 2 Quelle(n), 62338 Zeichen, gekürzt auf 34817",
+   "dropped": 2,
+   "tokens": 27916
+  }
+ },
  "ukpsa2026-2026-11-26-tpr-konsultiert-leitlinien-zur-auszahlung-von-db-ueberschuessen": {
   "h1": "TPR-Konsultation: Leitlinien zur Auszahlung von DB-Überschüssen (Payments to Employer Regulations 2027)",
   "seo_title": "DB-Überschuss Auszahlung: TPR-Leitlinienentwurf 2027",
@@ -88105,6 +89193,325 @@
    "source": "HTML, 2 Quelle(n), 33057 Zeichen, gekürzt auf 33467",
    "dropped": 2,
    "tokens": 23812
+  }
+ },
+ "uksanctions-2026-11-26-the-libya-sanctions-eu-exit-amendment-regulations-2026": {
+  "h1": "Libya-Sanktionen: Änderungsverordnung 2026 (S.I. 2026/1236)",
+  "seo_title": "Libya Sanctions Amendment 2026: S.I. 2026/1236",
+  "meta_description": "UK-Sanktionen: Libya (Sanctions) (EU Exit) (Amendment) Regulations 2026 erweitern Designierungskriterien, neue Reg. 20A, ab 16.12.2026 in Kraft.",
+  "lead": "Das Vereinigte Königreich setzt mit der S.I. 2026/1236 die UN-Resolutionen 2769 (2025) und 2819 (2026) im Libya-Sanktionsregime um. Die Verordnung wurde am 24.11.2026 erlassen und gilt ab 16.12.2026.",
+  "aka": [
+   "Libya (Sanctions) (EU Exit) (Amendment) Regulations 2026",
+   "S.I. 2026/1236",
+   "UK Libya Sanctions Amendment",
+   "Regulation 20A Libya",
+   "Libyan Investment Authority Sanktionen"
+  ],
+  "summary": "Die Verordnung ändert die Libya (Sanctions) (EU Exit) Regulations 2020, um die UN-Resolutionen 2769 (2025) und 2819 (2026) umzusetzen. Sie wurde am 24.11.2026 erlassen und tritt am 16.12.2026 in Kraft[2].\n\nDie Designierungskriterien in Reg. 6 werden erweitert: um raffinierte Erdölprodukte, um die illegale Ausfuhr von Rohöl, Erdölprodukten oder anderen natürlichen Ressourcen zur Unterstützung bewaffneter Gruppen oder krimineller Netzwerke sowie um Exporte und zugehörige Dienstleistungen, die Libyens Wirtschaft oder Staatseinnahmen gefährden[2].\n\nDie neue Reg. 20A verbietet es, auf eigene Forderung Gelder von einer designierten Person zu erhalten, wenn diese unmittelbar aus „relevant funds“ stammen und der Empfänger davon weiß oder begründeten Verdacht hat. Verstöße sind strafbar, Part 8 (Ausnahmen und Lizenzen) bleibt anwendbar[2].\n\nDie Waffenembargo-Verbote der Reg. 23 bis 30 gelten künftig auch gegenüber und zugunsten designierter Personen. Dafür schafft Reg. 5 Abs. 1 Buchst. c eine neue Designierungsbefugnis. Finanzdienstleistungen, Mittelbereitstellung und Vermittlung (Reg. 29, 30) sind ausdrücklich erfasst[2].\n\nFür Vermögenswerte der Libyan Investment Authority (LIA) ändern sich Asset Freeze und Lizenzierung: Übertragene Gelder bleiben eingefroren, und das Treasury kann neue Lizenzzwecke für Reinvestition und Wechsel des Global Custodian nutzen[2].",
+  "overview": [
+   "Die Statutory Instrument 2026 No. 1236 ist eine Verordnung nach dem Sanctions and Anti-Money Laundering Act 2018. Sie setzt die Änderungen um, die die UN-Sicherheitsratsresolutionen 2769 (2025, angenommen am 16.01.2025) und 2819 (2026, angenommen am 14.04.2026) am UN-Libyen-Sanktionsregime vorgenommen haben. Die Erläuterung nennt als Hintergrund die mögliche Reinvestition bestimmter eingefrorener Barreserven der LIA und den Wechsel des Global Custodian für eingefrorene LIA-Vermögenswerte[2].",
+   "Für Institute sind vor allem drei Blöcke relevant: die erweiterten Designierungskriterien, das neue Empfangsverbot nach Reg. 20A und die Ausdehnung der Waffenembargo-Verbote auf designierte Personen samt Finanzdienstleistungen. Die Verordnung erstreckt sich auf England und Wales, Schottland und Nordirland. Eine vollständige Folgenabschätzung wurde nicht erstellt, da keine oder keine erheblichen Auswirkungen auf den privaten Sektor erwartet werden[2]."
+  ],
+  "facts": [
+   {
+    "label": "Kennung",
+    "value": "S.I. 2026/1236, Libya (Sanctions) (EU Exit) (Amendment) Regulations 2026"
+   },
+   {
+    "label": "Erlassen",
+    "value": "24.11.2026"
+   },
+   {
+    "label": "Inkrafttreten",
+    "value": "16.12.2026"
+   },
+   {
+    "label": "Geänderter Rechtsakt",
+    "value": "Libya (Sanctions) (EU Exit) Regulations 2020"
+   },
+   {
+    "label": "Umgesetzte UN-Resolutionen",
+    "value": "2769 (2025) und 2819 (2026)"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Banken",
+    "note": "Zahlungen, Finanzierung, Kontoführung",
+    "detail": "Reg. 20A, Reg. 29 und Reg. 30 betreffen Zahlungsempfang und Finanzdienstleistungen mit Bezug zu designierten Personen und LIA-Mitteln.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Zahlungsinstitute",
+    "note": "Zahlungsverkehr mit Sanktionsbezug",
+    "detail": "Das Empfangsverbot nach Reg. 20A und die Mittelbereitstellung nach Reg. 29 Abs. 2 betreffen auch Zahlungsabwicklung.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Wertpapierinstitute",
+    "note": "Verwahrung, Anlage, Handel",
+    "detail": "Relevant bei Vermögenswerten der LIA, Asset Freeze nach Reg. 18 und Screening designierter Personen.",
+    "status": "teilweise"
+   },
+   {
+    "name": "Versicherer",
+    "note": "Nur bei Bezug zu Libyen",
+    "detail": "Reg. 29 erfasst Finanzdienstleistungen im Zusammenhang mit Waffenembargo-Gütern; Betroffenheit hängt vom Geschäft ab.",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Reg. 2 Abs. 2",
+    "title": "Neue Definitionen Resolution 2769 und 2819",
+    "text": "In Reg. 2 werden „resolution 2769“ (Resolution 2769 (2025), angenommen am 16.01.2025) und „resolution 2819“ (Resolution 2819 (2026), angenommen am 14.04.2026) definiert. Beide Begriffe tragen die weiteren Änderungen. Für Institute ist das der Anknüpfungspunkt, um Lizenzen und Ausnahmen der LIA-Vermögen zuzuordnen[2]."
+   },
+   {
+    "ref": "Reg. 4 Abs. 3",
+    "title": "Erweiterte Zwecke der Verordnung",
+    "text": "In Reg. 4 Abs. 4 Buchst. b werden die Ziffern vii und viii ergänzt: Absätze 14 und 18 der Resolution 2769 sowie Absätze 15 und 19 der Resolution 2819 zählen nun zu den Zwecken der Regelungen. Redaktionelle Folgeänderungen (Streichung von „and“, Satzzeichen) begleiten dies[2]."
+   },
+   {
+    "ref": "Reg. 5 Abs. 1 Buchst. c",
+    "title": "Neue Designierungsbefugnis Waffenembargo",
+    "text": "Reg. 5 Abs. 1 erhält Buchst. c: Personen können für Reg. 23 bis 30 (arms embargo etc.) designiert werden. Reg. 32 definiert „designated person“ für diesen Teil entsprechend. Die Erläuterung spricht von einem gezielten Waffenembargo. Institute müssen Screening-Listen um diese Kategorie erweitern[2]."
+   },
+   {
+    "ref": "Reg. 6 Abs. 2 und 5",
+    "title": "Erweiterte Designierungskriterien",
+    "text": "In Reg. 6 Abs. 2 Buchst. a Ziff. iv Doppelbuchst. bb wird „refined petroleum products“ ergänzt. Neu sind Doppelbuchst. ee (illegale Ausfuhr von Rohöl, raffinierten Erdölprodukten oder anderen natürlichen Ressourcen aus Libyen zur Unterstützung bewaffneter Gruppen oder krimineller Netzwerke) und ff (Export von Rohöl oder Erdölprodukten oder zugehörige Dienstleistungen, die Libyens Wirtschaft oder Staatseinnahmen gefährden). „Crude oil“ und „refined petroleum products“ bestimmen sich nach Part 6[2]."
+   },
+   {
+    "ref": "Reg. 10, 17, 21, 43A, 46",
+    "title": "Folgeänderungen auf Reg. 20A",
+    "text": "In Reg. 10 Abs. 3, Reg. 17, Reg. 21 Abs. 1 Buchst. a, Reg. 43A Abs. 1 und Reg. 46 Abs. 2 Buchst. e wird „20“ durch „20A“ ersetzt. Damit gilt Reg. 20A für designierte Personen nach UN-Listung, im Umgehungsverbot, in der humanitären Ausnahme und in der Ausnahme für zulässiges Handeln in einem relevanten Land[2]."
+   },
+   {
+    "ref": "Reg. 18 Abs. 4",
+    "title": "Asset Freeze bei übertragenen Mitteln",
+    "text": "Neue Buchst. d bis f: Das partielle Asset Freeze erfasst auch Gelder nach Buchst. a bis c, die nach Absatz 14 der Resolution (im Text als „2796“ bezeichnet) übertragen wurden, Gelder oder wirtschaftliche Ressourcen, die nach Absatz 15 der Resolution 2819 übertragen wurden, sowie Zinsen und sonstige Erträge daraus. Eingefrorene Mittel bleiben bei Reinvestition oder Custodian-Wechsel eingefroren[2]."
+   },
+   {
+    "ref": "Reg. 20A",
+    "title": "Neues Verbot: Empfang von Geldern",
+    "text": "Eine Person darf keine Gelder direkt oder indirekt von einer designierten Person erhalten, wenn sie die Zahlung verlangt hat und die Gelder unmittelbar aus „relevant funds“ stammen und sie weiß oder begründeten Verdacht hat. Relevant funds sind u. a. Gelder designierter Personen außerhalb Libyens vor dem 17.09.2011, später gutgeschriebene Gelder zur Erfüllung früherer Verpflichtungen, Zinsen und übertragene Mittel nach Resolution 2769 oder 2819. Verstoß ist eine Straftat; Part 8 gilt. Eine designierte Person selbst ist miterfasst[2]."
+   },
+   {
+    "ref": "Reg. 23, 25 bis 28",
+    "title": "Verbote gegenüber designierten Personen",
+    "text": "Reg. 23 verbietet die Ausfuhr beschränkter Güter an oder zugunsten designierter Personen. Reg. 25 bis 28 erfassen Lieferung, Bereitstellung, Technologietransfer und technische Unterstützung an oder zugunsten designierter Personen. Für diese neuen Tatbestände gilt jeweils die Verteidigung, dass der Täter nicht wusste und keinen begründeten Verdacht hatte, dass der Empfänger designiert war[2]."
+   },
+   {
+    "ref": "Reg. 29 und 30",
+    "title": "Finanzdienstleistungen und Vermittlung",
+    "text": "Reg. 29 verbietet Finanzdienstleistungen und Mittelbereitstellung an Personen mit Libyen-Bezug oder an designierte Personen im Zusammenhang mit Geschäften, die Ausfuhr, Lieferung, Bereitstellung, Technologietransfer oder technische Unterstützung bezwecken. Die Verteidigung nach Abs. 5 Buchst. a erfasst fehlendes Wissen über Libyen-Bezug oder Designierung. Reg. 30 erweitert das Vermittlungsverbot für Drittstaatssachverhalte auf designierte Personen[2]."
+   },
+   {
+    "ref": "Reg. 48 und Sch. 4",
+    "title": "Lizenzen für LIA-Mittel",
+    "text": "In Reg. 48 wird der Verweis auf Reg. 20A ergänzt. Die Libyan Africa Investment Portfolio wird aus Abs. 6 gelöst; neuer Abs. 6A erlaubt Lizenzen dafür nur zu Zwecken aus Part 1 Chapter 1 oder 2 oder Part 2 von Sch. 4. Neue Zwecke 10A und 10B (Chapter 3, LIA) erlauben Lizenzen für den Transfer von LIA-Mitteln nach Resolution 2769 Abs. 14 und Resolution 2819 Abs. 15[2]."
+   }
+  ],
+  "todos": [
+   "Sanktionslisten-Screening um die neue Designierungskategorie nach Reg. 5 Abs. 1 Buchst. c und die erweiterten Kriterien in Reg. 6 erweitern, bevor die Verordnung am 16.12.2026 gilt.",
+   "Zahlungsverkehrs- und Kontoprozesse auf Konstellationen mit LIA-Bezug und das Verbot nach Reg. 20A prüfen; Eskalationsweg für Verdachtsfälle festlegen.",
+   "Lizenzanträge und Ausnahmen (Part 8, Reg. 48, Sch. 4 Chapter 3) in die Fallbearbeitung aufnehmen und Zuständigkeiten klären.",
+   "Handels- und Exportfinanzierung gegen Reg. 29 und 30 prüfen und Mitarbeiter zu den neuen Wissens- und Verdachtsmaßstäben schulen."
+  ],
+  "timeline": [
+   {
+    "date": "16.01.2025",
+    "label": "UN-Resolution 2769 angenommen",
+    "kind": "schritt"
+   },
+   {
+    "date": "14.04.2026",
+    "label": "UN-Resolution 2819 angenommen",
+    "kind": "schritt"
+   },
+   {
+    "date": "24.11.2026",
+    "label": "S.I. 2026/1236 erlassen",
+    "kind": "kern"
+   },
+   {
+    "date": "16.12.2026",
+    "label": "Inkrafttreten",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "1. Citation, commencement and extent",
+    "items": [
+     "Die Verordnung heißt Libya (Sanctions) (EU Exit) (Amendment) Regulations 2026[2].",
+     "Sie tritt am 16.12.2026 in Kraft und erstreckt sich auf England und Wales, Schottland und Nordirland[2].",
+     "Erlassen wurde sie am 24.11.2026 vom Secretary of State auf Grundlage des Sanctions and Anti-Money Laundering Act 2018; sie wurde am 25.11.2026 dem Parlament vorgelegt[2]."
+    ]
+   },
+   {
+    "heading": "2. Amendments, Abs. 2 bis 5: Definitionen, Zwecke, Designierung",
+    "items": [
+     "Reg. 2 definiert die Resolutionen 2769 und 2819 mit ihren Annahmedaten[2].",
+     "Reg. 4 nimmt Absätze 14 und 18 der Resolution 2769 sowie 15 und 19 der Resolution 2819 in die Zwecke auf[2].",
+     "Reg. 5 erhält eine Befugnis zur Designierung für Reg. 23 bis 30 (Waffenembargo)[2].",
+     "Reg. 6 ergänzt raffinierte Erdölprodukte und zwei neue Kriterien zu Ausfuhr und Exportdienstleistungen[2]."
+    ]
+   },
+   {
+    "heading": "2. Amendments, Abs. 6 bis 10: Asset Freeze und Reg. 20A",
+    "items": [
+     "Reg. 10, 17 und 21 verweisen künftig auf Reg. 20A[2].",
+     "Reg. 18 Abs. 4 erfasst übertragene Gelder und wirtschaftliche Ressourcen samt Zinsen und Erträgen[2].",
+     "Reg. 20A schafft ein strafbewehrtes Verbot des Empfangs von Geldern aus „relevant funds“ mit Wissens- oder Verdachtsmaßstab[2]."
+    ]
+   },
+   {
+    "heading": "2. Amendments, Abs. 11 bis 18: Waffenembargo (Part 5)",
+    "items": [
+     "Reg. 23, 25, 26, 27 und 28 erfassen Ausfuhr, Lieferung, Bereitstellung, Technologietransfer und technische Unterstützung gegenüber designierten Personen[2].",
+     "Für Lieferung, Bereitstellung, Transfer und Unterstützung gilt jeweils eine Unkenntnis-Verteidigung[2].",
+     "Reg. 29 und 30 erfassen Finanzdienstleistungen, Mittelbereitstellung und Vermittlung mit Bezug zu designierten Personen[2].",
+     "Reg. 32 definiert „designated person“ für diesen Teil als nach Reg. 5 Abs. 1 Buchst. c Designierte[2]."
+    ]
+   },
+   {
+    "heading": "2. Amendments, Abs. 19 bis 22: Ausnahmen, Lizenzen, Schedule 4",
+    "items": [
+     "Reg. 43A (humanitäre Ausnahme) und Reg. 46 (zulässiges Handeln) verweisen auf Reg. 20A[2].",
+     "Reg. 48 trennt die Libyan Africa Investment Portfolio vom Abs. 6 und führt Abs. 6A ein[2].",
+     "Sch. 4 erhält Chapter 3 mit Zwecken 10A und 10B zur LIA[2]."
+    ]
+   },
+   {
+    "heading": "Explanatory Note",
+    "items": [
+     "Die Änderungen sollen die UN-Verpflichtungen des Vereinigten Königreichs erfüllen[2].",
+     "Reg. 20A soll den Empfang von Mitteln der LIA und der Libyan Africa Investment Portfolio im Vereinigten Königreich oder durch britische Personen verbieten[2].",
+     "Eine Folgenabschätzung wurde nicht erstellt, weil keine oder keine erheblichen Auswirkungen auf den privaten, ehrenamtlichen oder öffentlichen Sektor erwartet werden[2]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Wann tritt die Verordnung in Kraft?",
+    "a": "Die Verordnung wurde am 24.11.2026 erlassen und tritt am 16.12.2026 in Kraft. Sie erstreckt sich auf England und Wales, Schottland und Nordirland[2]."
+   },
+   {
+    "q": "Was verbietet die neue Regulation 20A?",
+    "a": "Sie verbietet den Empfang von Geldern von einer designierten Person, wenn der Empfänger die Zahlung verlangt hat, sie unmittelbar aus „relevant funds“ stammt und er Kenntnis oder begründeten Verdacht hat. Verstöße sind strafbar[2]."
+   },
+   {
+    "q": "Gibt es Ausnahmen?",
+    "a": "Reg. 20A und Reg. 23 stehen unter Part 8 (Exceptions and licences). Für die neuen Tatbestände der Reg. 25 bis 29 gelten Verteidigungen bei fehlendem Wissen oder Verdacht[2]."
+   }
+  ],
+  "impact": "mittel",
+  "open_points": [
+   "Reg. 18 Abs. 4 Buchst. d nennt „resolution 2796“; gemeint ist wohl Resolution 2769. Die Verordnung selbst definiert nur 2769 und 2819[2].",
+   "Die Fundstelle der Libya Regulations 2020 lautet im Fußnotentext S.I. 2020/1655, in der Explanatory Note S.I. 2020/1665[2].",
+   "Die Quelle benennt keine Aufsichtsbehörde und keine Übergangsfristen; Hinweise des OFSI sind nicht Gegenstand der Quelle."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Sanktionsscreening: neue Kategorie und Kriterien",
+     "change": "Mit Reg. 5 Abs. 1 Buchst. c entsteht eine eigene Designierung für das Waffenembargo (Reg. 23 bis 30), und Reg. 6 erweitert die Kriterien um Erdölprodukte und Ressourcenexporte. Das erhöht die Zahl der Treffer, die gegen designierte Personen mit Waffenembargo-Bezug laufen.",
+     "steps": [
+      "Das Sanktionsmanagement stellt sicher, dass die Listendaten ab 16.12.2026 die neue Designierungskategorie unterscheiden und mit dem passenden Verbotsumfang verknüpfen.",
+      "Die Fachabteilung ergänzt die Trefferbearbeitung um Prüffragen zu Rohöl, raffinierten Erdölprodukten und Dienstleistungen aus Reg. 6 Abs. 2 Buchst. a Ziff. iv Doppelbuchst. ee und ff.",
+      "Compliance dokumentiert die Änderung der Kontrollbeschreibung und testet sie mit Beispielfällen vor dem Stichtag."
+     ]
+    },
+    {
+     "name": "Zahlungsfilter für Reg. 20A",
+     "change": "Reg. 20A knüpft das Verbot an die Forderung einer Zahlung, die unmittelbar aus relevant funds geleistet wird, und an Kenntnis oder begründeten Verdacht des Empfängers. Das betrifft Konten mit LIA- oder Libyan-Africa-Investment-Portfolio-Bezug.",
+     "steps": [
+      "Der Zahlungsverkehr definiert Prüfmerkmale für Zahlungen mit möglichem LIA-Bezug, etwa Auftraggeber, Verwendungszweck und Herkunft der Gelder.",
+      "Compliance legt fest, ab welchem Verdachtsmoment eine Zahlung angehalten und eskaliert wird.",
+      "Die Entscheidung über Freigabe, Lizenzantrag oder Meldung wird mit Begründung dokumentiert."
+     ]
+    },
+    {
+     "name": "Asset-Freeze-Bestandsabgleich LIA",
+     "change": "Reg. 18 Abs. 4 Buchst. d bis f stellt klar, dass übertragene Gelder und wirtschaftliche Ressourcen samt Zinsen und Erträgen eingefroren bleiben.",
+     "steps": [
+      "Das Institut gleicht Bestände mit LIA-Bezug gegen die erweiterte Definition ab und markiert Zinsen und Erträge.",
+      "Verwahr- und Kontosysteme erhalten Sperrvermerke, die auch bei Custodian-Wechsel erhalten bleiben.",
+      "Compliance dokumentiert die Zuordnung zu Reg. 18 und die Lizenzlage."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Handels- und Exportfinanzierung",
+     "change": "Reg. 29 und 30 erfassen Finanzdienstleistungen, Mittelbereitstellung und Vermittlung im Zusammenhang mit Waffenembargo-Gütern, nun auch zugunsten designierter Personen.",
+     "steps": [
+      "Das Produktmanagement ergänzt die Prüfschritte um die Frage, ob Empfänger oder Begünstigte designiert sind.",
+      "Die Fachabteilung dokumentiert, welche Informationen zu Wissen und begründetem Verdacht vorlagen, um die Verteidigung nach Reg. 29 Abs. 5 belegen zu können.",
+      "Compliance legt Abbruch- und Meldekriterien fest."
+     ]
+    },
+    {
+     "name": "Lizenzanträge und Ausnahmen",
+     "change": "Reg. 48 und Sch. 4 Chapter 3 schaffen Lizenzzwecke für LIA-Transfers, und Part 8 gilt für Reg. 20A und Reg. 23.",
+     "steps": [
+      "Die Rechtsabteilung benennt die zuständigen Ansprechpartner für Lizenzanträge.",
+      "Compliance erstellt eine Checkliste zu Zweck, Beteiligten und Mittelherkunft.",
+      "Genehmigte Lizenzen werden mit Bedingungen im Kundenakt hinterlegt."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Sanktionsrichtlinie und Arbeitsanweisungen",
+     "change": "Die Richtlinie muss die neuen Verbote, Designierungskriterien und Verteidigungsmaßstäbe abbilden.",
+     "steps": [
+      "Compliance ergänzt Reg. 20A, die erweiterten Reg. 23 bis 30 und die neuen Kriterien in der Richtlinie.",
+      "Die Arbeitsanweisungen erhalten Beispiele für Wissen und begründeten Verdacht.",
+      "Der Vorstand nimmt die geänderte Fassung vor dem 16.12.2026 zur Kenntnis."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Passt Screening, Eskalation und Dokumentation an Reg. 20A und die neuen Designierungen an.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Zahlungsverkehr / Marktservice",
+     "detail": "Setzt Filterregeln und Haltelogik für Zahlungen mit LIA-Bezug um.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Rechtsabteilung",
+     "detail": "Bewertet Lizenz- und Ausnahmefragen und die Verteidigungen nach Reg. 25 bis 29.",
+     "workload": "mittel"
+    },
+    {
+     "name": "IT",
+     "detail": "Passt Listenimport und Sperrvermerke an die neue Kategorie an.",
+     "workload": "mittel"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, legislation.gov.uk",
+    "url": "https://www.legislation.gov.uk/uksi/2026/1236/made"
+   },
+   {
+    "label": "uksi 20261236 en",
+    "url": "https://www.legislation.gov.uk/uksi/2026/1236/pdfs/uksi_20261236_en.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-02",
+   "model": "sonnet",
+   "source": "HTML, 2 Quelle(n), 41601 Zeichen, gekürzt auf 24343",
+   "dropped": 2,
+   "tokens": 25740
   }
  },
  "uksecuritisation-2026-10-26-treasury-entwurf-securitisation-repositories-entfallen-geaenderte-pruefpflicht-f": {
