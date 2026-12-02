@@ -714,6 +714,10 @@ PRAXIS_EXCLUDE = re.compile(
     r"stimmrechtsmitteilung|stimmrechte|leitet prüfung|prüfungseinleitung|"
     r"prüfung (für|des|der) (den )?(konzern|jahres)|rechnungslegung|"
     r"ad-hoc|insiderinformation|directors.? dealings|eigengeschäfte von führungskräften", re.IGNORECASE)
+# Prüfungsschwerpunkte der Bilanzkontrolle ("Bilanzkontrolle 2027: …") sind
+# Aufsichtspraxis (Nutzerentscheidung 03.12.2026), kein Update; sie umgehen
+# PRAXIS_EXCLUDE, das nur Fehlerbekanntmachungen einzelner Emittenten trifft.
+BILANZKONTROLLE_FOKUS = re.compile(r"^\s*bilanzkontrolle\s+20\d\d\b", re.IGNORECASE)
 PRAXIS_WINDOW_DAYS = 365
 # Harte Obergrenze: Die BaFin muss eigene Maßnahme-Bekanntmachungen fünf
 # Jahre nach Veröffentlichung löschen (u. a. § 125 Abs. 5 WpHG, § 60b
@@ -770,6 +774,11 @@ def _praxis_category(text: str, url: str = "") -> Optional[str]:
     # tragen die Kategorie im URL-Pfad, nicht immer im Titel.
     if "/massnahmen/" in (url or "").lower():
         return "massnahme"
+    if BILANZKONTROLLE_FOKUS.search(text):
+        return "massnahme"
+    m = BAFIN_PRAXIS_URL.search(url or "")
+    if m:
+        return "rede" if m.group(1).lower() == "reden" else "massnahme"
     return None
 
 
@@ -856,6 +865,13 @@ HYS_MAX_AGE_DAYS = 365
 # Bußgeld-/Zwangsgeld-/Verwarnung-Wörter enthält) fälschlich als allgemeines
 # CRR3-Update erscheinen.
 INDIVIDUAL_MEASURE_URL = re.compile(r"/massnahmen/", re.IGNORECASE)
+
+# BaFin-Einzelfälle und Reden (Nutzerkorrektur 03.12.2026): Bekanntmachungen
+# zu einzelnen Instituten (Widerruf der Erlaubnis, Beendigung der Liquidation),
+# Verbrauchermitteilungen zu einzelnen Anbietern und Reden sind Aufsichtspraxis
+# und gehören nie unter "Updates", auch nicht über den BaFin-Sammelbereich.
+BAFIN_PRAXIS_URL = re.compile(
+    r"bafin\.de/.*/Veroeffentlichungen/DE/(Bekanntmachungen|Verbrauchermitteilung|Reden)/", re.IGNORECASE)
 
 # Bußgeld gegen ein namentlich genanntes Unternehmen, englischsprachig: Der
 # deutsche NOISE-Filter oben greift nur bei "Bußgeld"/"Geldbuße", die Titel
@@ -1202,9 +1218,10 @@ def _classify(text: str, forced: Optional[str] = None,
               url: Optional[str] = None) -> Optional[str]:
     """title: Originaltitel für den Fachfremd-Filter (Teaser nennen bei
     Finanzgesetzen auch Asylsuchende, Krankenversicherung u. ä.)."""
-    if NOISE.search(text):
+    if NOISE.search(text) or BILANZKONTROLLE_FOKUS.search(title if title is not None else text):
         return None
-    if url and (INDIVIDUAL_MEASURE_URL.search(url) or UNLICENSED_WARNING_URL.search(url)):
+    if url and (INDIVIDUAL_MEASURE_URL.search(url) or UNLICENSED_WARNING_URL.search(url)
+                or BAFIN_PRAXIS_URL.search(url)):
         return None
     if url and EVENT_URL.search(url):
         return None
@@ -1619,7 +1636,8 @@ def export_web(conn: sqlite3.Connection, path: Optional[str] = None) -> dict:
             cat = "rede"
         else:
             cat = None
-        if not cat or PRAXIS_EXCLUDE.search(praxis_text):
+        if not cat or (PRAXIS_EXCLUDE.search(praxis_text)
+                       and not BILANZKONTROLLE_FOKUS.search(r["title"] or "")):
             continue
         iso = r["publication_date"] or (r["first_seen_at"] or "")[:10]
         date = _de_date(iso)
