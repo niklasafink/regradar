@@ -75007,6 +75007,617 @@
    "tokens": 22902
   }
  },
+ "ukbmr-2026-11-26-dp26-4-reforming-the-uk-benchmarks-regime": {
+  "h1": "FCA-Diskussionspapier zur Reform des UK-Benchmark-Regimes (DP26/4, SABR)",
+  "seo_title": "UK Benchmarks Regime Reform: FCA DP26/4 und SABR",
+  "meta_description": "FCA DP26/4: SABR ersetzt die UK BMR und erfasst nur benannte Benchmarks. Stellungnahmen bis 22.01.2027, Konsultationspapier mit Regelentwürfen im Sommer 2027.",
+  "lead": "Die FCA legt mit DP26/4 ihren Ansatz für das künftige britische Benchmark-Regime SABR dar, das die UK BMR ersetzen soll. Stellungnahmen sind bis 22.01.2027 möglich, ein Konsultationspapier mit Regelentwürfen folgt im Sommer 2027.",
+  "aka": [
+   "DP26/4",
+   "SABR",
+   "Specified Authorised Benchmarks Regime",
+   "UK BMR Reform",
+   "FCA Benchmarks Discussion Paper"
+  ],
+  "summary": "Die Regierung will die UK BMR aufheben und durch das Specified Authorised Benchmarks Regime (SABR) ersetzen. Es gilt nur für Benchmarks, die erhebliche nachteilige Risiken für die britischen Finanzmärkte bergen und die die Regierung auf Empfehlung der FCA benennt. Die meisten Benchmarks und Administratoren fallen aus der Regulierung[1, 2].\n\nAdministratoren benannter Benchmarks müssen eine FCA-Zulassung beantragen und werden beaufsichtigt. Die FCA will Kernpflichten der UK BMR (Interessenkonflikte, Governance, Transparenz und Methodik, Systeme und Kontrollen) in ihr Handbook überführen und dabei vereinfachen, etwa den Benchmark Statement in die Methodikoffenlegung integrieren[2].\n\nFür benannte Benchmarks sollen FCA-Basisstandards gelten: Threshold Conditions, Change-in-Control-Genehmigung, eine angepasste Senior Managers Regime (SMR) mit SMF 16 Compliance Oversight, SYSC-Regeln und periodisches Reporting statt Ad-hoc-Abfragen. Spezielle Regeln für Commodity- und ESG-Benchmarks sowie die PAB- und CTB-Labels entfallen im Gesetz, die FCA will prinzipienbasiert vorgehen[2].\n\nZugelassene Nutzer dürfen künftig jede Benchmark verwenden, müssen für benannte Benchmarks aber Cessation Plans und Fallbacks behalten. Die Prospektangabe zur Eintragung im FCA-Register soll entfallen. Weil die meisten Benchmarks nicht mehr beaufsichtigt werden, sollten Nutzer prüfen, ob im Risikomanagement zusätzliche Due Diligence nötig ist[1, 2].\n\nStellungnahmen sind bis 22.01.2027 möglich. Die FCA will im Sommer 2027 ein Konsultationspapier mit Regelentwürfen und Leitlinien veröffentlichen[1, 2].",
+  "overview": [
+   "Die EU Benchmarks Regulation trat 2018 in Kraft und wurde 2020 als UK Benchmarks Regulation (UK BMR) in britisches Recht übernommen. Die Regierung hält das Regime für zu weit und zu komplex und will es durch SABR ersetzen. Die Regierung legt den Anwendungsbereich fest und delegiert die Detailanforderungen an die FCA, die gesetzliche Vorgaben teilweise durch FCA-Regeln ersetzt. DP26/4 erscheint zusammen mit der Antwort der Regierung auf ihre SABR-Konsultation[1, 2].",
+   "Das Papier gliedert sich in Kapitel zu Benennungsempfehlungen (Kap. 2), Administratorpflichten (Kap. 3), FCA-Basisstandards (Kap. 4), Nutzer und Kontributoren (Kap. 5) sowie Wettbewerb und Umsetzung (Kap. 6). Es enthält 28 Fragen. Es ist ein Diskussionspapier ohne Regelentwürfe; Gebühren sollen später konsultiert werden[2]."
+  ],
+  "facts": [
+   {
+    "label": "Kennung",
+    "value": "FCA DP26/4, Reforming the UK benchmarks regime"
+   },
+   {
+    "label": "Veröffentlicht",
+    "value": "26.11.2026"
+   },
+   {
+    "label": "Frist für Stellungnahmen",
+    "value": "22.01.2027"
+   },
+   {
+    "label": "Nächster Schritt",
+    "value": "Konsultationspapier mit Regelentwürfen, Sommer 2027"
+   },
+   {
+    "label": "Neues Regime",
+    "value": "Specified Authorised Benchmarks Regime (SABR) ersetzt UK BMR"
+   },
+   {
+    "label": "Einreichung",
+    "value": "dp26-4@fca.org.uk oder Online-Formular"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Administratoren",
+    "note": "UK- und Drittland-Benchmark-Administratoren",
+    "detail": "Nur Administratoren benannter Benchmarks brauchen FCA-Zulassung und unterliegen den Regeln; für alle anderen entfällt die Regulierung.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Asset Manager",
+    "note": "Nutzer von Benchmarks",
+    "detail": "Dürfen jede Benchmark nutzen, behalten Cessation Plans für benannte Benchmarks und müssen Fondsprospekte anpassen.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Wholesale-Banken",
+    "note": "Nutzer und Kontributoren",
+    "detail": "Als Nutzer und autorisierte Kontributoren betroffen; Pflichten gelten nur noch für benannte Benchmarks.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Börsen, Unternehmen",
+    "note": "Nutzer, teils Datenlieferanten",
+    "detail": "Als Nutzer von Benchmarks und als Anbieter von Inputdaten oder Marktdaten angesprochen.",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Kap. 2, Rn. 2.2 bis 2.6",
+    "title": "Benennung durch die Regierung auf FCA-Empfehlung",
+    "text": "Die Regierung benennt Benchmarks anhand gesetzlicher Kriterien: keine oder wenige Substitute und erhebliche nachteilige Folgen für Integrität des Finanzsystems und Verbraucher oder für den gemessenen und verbundenen Markt. Die gesetzlichen Nutzungsschwellen der UK BMR entfallen, Nutzung bleibt Faktor. Nach Benennung muss der Administrator die Zulassung beantragen. Bei Entbenennung entfallen die meisten Pflichten, Aufbewahrungspflichten bleiben."
+   },
+   {
+    "ref": "Kap. 3, Rn. 3.4 bis 3.9",
+    "title": "Kernkomponenten und Interessenkonflikte",
+    "text": "Beibehalten werden Interessenkonflikte, Governance, Transparenz und Methodik sowie Systeme und Kontrollen. Es gibt keine getrennten Regelsätze je Benchmark-Typ. Bei Konflikten bleiben Governance, Trennung analytischer und kommerzieller Funktionen und Offenlegung aller bestehenden und möglichen Konflikte. UK-BMR-Aufsichtsinstrumente, die FSMA-Befugnisse doppeln, entfallen."
+   },
+   {
+    "ref": "Kap. 3, Rn. 3.13",
+    "title": "Governance und Outsourcing",
+    "text": "Die Oversight Function bleibt. UK-BMR-Outsourcingregeln werden durch allgemeine FCA-Outsourcingregeln ersetzt, zudem gelten die allgemeinen Organisationsanforderungen."
+   },
+   {
+    "ref": "Kap. 3, Rn. 3.16 bis 3.17",
+    "title": "Transparenz und Methodik",
+    "text": "Prescriptive Vorgaben entfallen. Beibehalten werden Methodik zur Sicherung der Integrität, Richtlinien zu Datenqualität und -menge, Methodikinformationen und Konsultation bei wesentlichen Änderungen. Der Benchmark Statement wird in die Methodikoffenlegung integriert. Offenlegungen nach ausländischen Regimen wie der EU BMR sollen anerkannt werden können."
+   },
+   {
+    "ref": "Kap. 3, Rn. 3.21 bis 3.23",
+    "title": "Systeme und Kontrollen",
+    "text": "Kontrollrahmen, Verhaltenskodex für Kontributoren, Beschwerdeverfahren, externer Prüfer und Meldung von Verstößen bleiben. Die interne Compliance-Funktion wird durch SMF 16 ersetzt. Erwogen werden eine Definition von Beschwerde, interne Schwellen für Fehlereskalation und Validierung aller Daten einschließlich Nicht-Preisdaten. Der Operational-Incident-Regelung ab März 2027 unterliegen Administratoren weiter."
+   },
+   {
+    "ref": "Kap. 3, Rn. 3.24 bis 3.39",
+    "title": "Commodity- und ESG-Benchmarks",
+    "text": "Die Regierung unterscheidet nicht mehr nach Typen. Commodity-Benchmarks mit Merkmalen wie nicht regulierten Kontributoren sollen Regeln ähnlich Annex II erhalten. Transaktionsbasierte unterliegen den allgemeinen Regeln. Für ESG gibt es keine Sonderregeln, kein Template nach den Delegierten Verordnungen 2020/1816 und 2020/1817 und keine PAB- und CTB-Labels."
+   },
+   {
+    "ref": "Kap. 3, Rn. 3.40 bis 3.43",
+    "title": "Drittland und Wind-down",
+    "text": "Drittland-Administratoren benötigen FCA-Zulassung oder den Endorsement-Weg. Die FCA erhält Wind-down-Befugnisse ähnlich denen für kritische Benchmarks. Verfahren für Änderung oder Einstellung werden übernommen."
+   },
+   {
+    "ref": "Kap. 4, Rn. 4.2 bis 4.18",
+    "title": "Basisstandards: SYSC, COND, Change in Control, SMR",
+    "text": "Es gelten Threshold Conditions ohne spezifische Prudentialanforderungen, die Sechs-Monats-Betriebskostenregel für kritische Benchmarks entfällt. Erwerb oder Erhöhung von Kontrolle braucht FCA-Genehmigung. SMR bleibt, Core-Einstufung mit Limited-Scope-Waiver, SMF 16 neu, keine Certification Regime."
+   },
+   {
+    "ref": "Kap. 4, Rn. 4.19 bis 4.24",
+    "title": "Market Conduct, Reporting, Gebühren",
+    "text": "UK MAR gilt weiter für alle Benchmarks. Periodisches Reporting ersetzt Ad-hoc-Abfragen, FIN073, REP008 und SUP-15-Meldungen bleiben. Gebühren werden später konsultiert und sollen nicht steigen."
+   },
+   {
+    "ref": "Kap. 5, Rn. 5.2 bis 5.12",
+    "title": "Nutzer und Kontributoren",
+    "text": "Die Nutzungsbeschränkung auf registrierte Benchmarks entfällt. Cessation Plans und Fallbacks bleiben für benannte Benchmarks. Die Prospektangabe zur Registereintragung entfällt, Fonds passen Prospekte im regulären Zyklus an. Kodex und Pflichten autorisierter Kontributoren bleiben, nicht autorisierte unterliegen keinen Anforderungen."
+   },
+   {
+    "ref": "Kap. 6, Rn. 6.3 bis 6.9",
+    "title": "Zugang, Kommunikation, Übergang",
+    "text": "Die FCA prüft die Anwendung von Lizenz- und Open-Access-Pflichten (Art. 22 UK BMR, Art. 37 UK MiFIR). Administratoren dürfen die Benennung nicht als Gütesiegel für andere Benchmarks darstellen. Bereits zugelassene Administratoren brauchen keinen neuen Antrag, aber einen SMF-16-Antrag."
+   }
+  ],
+  "todos": [
+   "Prüfen, welche eigenen Benchmarks als Kandidaten für eine Benennung in Frage kommen könnten, und Stellungnahme bis 22.01.2027 vorbereiten.",
+   "Bestehende Cessation Plans und Fallback-Klauseln erfassen und Due-Diligence-Verfahren für künftig nicht regulierte Benchmarks überprüfen.",
+   "Fondsprospekte mit Verweis auf die FCA-Registereintragung zur Anpassung im regulären Zyklus identifizieren.",
+   "Aufwandsschätzungen in FTE-Stunden (Fragen 17 bis 19) ermitteln."
+  ],
+  "timeline": [
+   {
+    "date": "26.11.2026",
+    "label": "DP26/4 veröffentlicht",
+    "kind": "kern"
+   },
+   {
+    "date": "22.01.2027",
+    "label": "Ende Stellungnahmefrist",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Kapitel 1 Summary",
+    "items": [
+     "Die FCA will mit der Regierung ein gezielteres, verhältnismäßiges Regime schaffen; die meisten Benchmarks und Administratoren fallen aus der Regulierung[2].",
+     "Die Regierung ersetzt die UK BMR durch SABR und delegiert Detailanforderungen an die FCA[2].",
+     "Die FCA legt vier Designprinzipien fest: ergebnisorientiert, kohärent mit Wholesale-Regulierung, international konsistent, evidenzbasiert[2]."
+    ]
+   },
+   {
+    "heading": "Kapitel 2 Approach to recommending designation",
+    "items": [
+     "Die Benennungskriterien betreffen Auswirkungen auf Integrität des Finanzsystems und Verbraucher sowie auf den gemessenen Markt[2].",
+     "Die FCA berücksichtigt Merkmale der Benchmark, Nutzerauswirkungen, Substitute und Marktfolgen; Nutzungsschwellen der UK BMR entfallen[2].",
+     "Entwurf der Gesetzgebung wird im Sommer 2027 veröffentlicht[2]."
+    ]
+   },
+   {
+    "heading": "Kapitel 3 Benchmark administrator requirements",
+    "items": [
+     "Kernkomponenten Konflikte, Governance, Transparenz und Systeme bleiben, vereinfacht[2].",
+     "Commodity- und ESG-Benchmarks erhalten prinzipienbasierte Behandlung ohne Sonderregime[2].",
+     "Wind-down-Befugnisse und Drittland-Zugang werden geregelt[2]."
+    ]
+   },
+   {
+    "heading": "Kapitel 4 Baseline FCA standards",
+    "items": [
+     "SYSC, Threshold Conditions, Change in Control und SMR gelten für Administratoren benannter Benchmarks[2].",
+     "Regulatorisches Reporting wird standardisiert, Gebühren sollen nicht steigen[2]."
+    ]
+   },
+   {
+    "heading": "Kapitel 5 User and contributor requirements",
+    "items": [
+     "Nutzer sind nicht mehr auf regulierte Benchmarks beschränkt, behalten aber Cessation Planning[2].",
+     "Die FCA erwägt unverbindliche Best-Practice-Leitlinien zur Due Diligence[2].",
+     "Autorisierte Kontributoren bleiben für benannte Benchmarks pflichtig[2]."
+    ]
+   },
+   {
+    "heading": "Kapitel 6 Wider considerations and implementation",
+    "items": [
+     "Zugangs- und Lizenzpflichten sollen auf das neue Regime angepasst werden[2].",
+     "Administratoren dürfen Benennung nicht als Qualitätsaussage nutzen[2].",
+     "Übergang ohne Neuantrag, aber mit SMF-16-Antrag[2]."
+    ]
+   },
+   {
+    "heading": "Kapitel 7 Conclusion und Annex 1",
+    "items": [
+     "Rückmeldungen bis 22.01.2027 an dp26-4@fca.org.uk[2].",
+     "Annex 1 listet 28 Fragen[2]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Wer muss künftig nach SABR zugelassen sein?",
+    "a": "Nur Administratoren von Benchmarks, die die Regierung auf FCA-Empfehlung benennt. Sie müssen die Zulassung beantragen und werden beaufsichtigt[1, 2]."
+   },
+   {
+    "q": "Dürfen Nutzer nicht regulierte Benchmarks verwenden?",
+    "a": "Ja, zugelassene Nutzer können jede geeignete Benchmark nutzen. Sie sollten prüfen, ob zusätzliche Due Diligence im Risikomanagement nötig ist[1, 2]."
+   },
+   {
+    "q": "Bis wann kann ich Stellung nehmen?",
+    "a": "Bis 22.01.2027 per Online-Formular, E-Mail an dp26-4@fca.org.uk oder schriftlich[1, 2]."
+   }
+  ],
+  "impact": "mittel",
+  "open_points": [
+   "Die Regierung hat noch nicht festgelegt, welche Benchmarks benannt werden; der Gesetzentwurf soll im Sommer 2027 erscheinen.",
+   "Geltungsbeginn des SABR und Gebühren sind in der Quelle nicht genannt.",
+   "Die Quelle wurde gekürzt; Annex 1 ab Frage 17 und Annexe 2 und 3 liegen nicht vollständig vor."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Cessation Plans und Fallback-Klauseln",
+     "change": "Die FCA will die Pflicht zu Cessation Plans und vertraglichen Fallbacks für zugelassene Nutzer benannter Benchmarks beibehalten und prüft, wie sie verhältnismäßiger werden kann.",
+     "steps": [
+      "Das Institut inventarisiert alle Verträge und Produkte mit Benchmark-Bezug und dokumentiert Fallback-Klauseln.",
+      "Das Institut gleicht die Cessation Plans mit der künftigen Liste benannter Benchmarks ab, sobald diese vorliegt.",
+      "Das Institut stellt für Frage 20 dar, wie Fallbacks bisher umgesetzt wurden, und nutzt dies für die Stellungnahme."
+     ]
+    },
+    {
+     "name": "Due Diligence für nicht regulierte Benchmarks",
+     "change": "Weil die meisten Benchmarks nicht mehr beaufsichtigt werden, können Nutzer sich nicht mehr auf regulatorische Aufsicht verlassen; die FCA erwartet, dass bestehende Due-Diligence-Pflichten weiter erfüllt werden.",
+     "steps": [
+      "Das Institut legt Kriterien für die Auswahl robuster Benchmarks mit tiefen, liquiden Märkten fest.",
+      "Das Institut dokumentiert die Prüfung jeder genutzten Benchmark im Risikomanagement.",
+      "Das Institut berücksichtigt das IOSCO-Statement für Nutzer als Referenz."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Anpassung von Fondsprospekten",
+     "change": "Die Angabe, dass eine Benchmark im FCA-Register steht, soll entfallen; Fonds sollen dies im regulären Update-Zyklus entfernen.",
+     "steps": [
+      "Das Fondsmanagement identifiziert Prospekte mit Registerverweis.",
+      "Das Fondsmanagement plant die Streichung im nächsten regulären Update.",
+      "Das Institut verfolgt die Gesetzgebung zu den Public Offers and Admissions to Trading Regulations 2024."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Benchmark-Auswahl- und Risikomanagementrichtlinie",
+     "change": "Die Beschränkung auf registrierte Benchmarks entfällt, daher muss die Richtlinie eigene Auswahlkriterien enthalten.",
+     "steps": [
+      "Die Richtlinie wird um Auswahl-, Due-Diligence- und Fallback-Vorgaben ergänzt.",
+      "Die Zuständigkeiten für die laufende Überwachung der Benchmarks werden benannt.",
+      "Die Änderung wird vom zuständigen Gremium nach Vorliegen der FCA-Regeln genehmigt."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Bewertet Auswirkungen, koordiniert Stellungnahme bis 22.01.2027 und überwacht die Regelentwürfe.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Produktmanagement / Fachbereiche",
+     "detail": "Inventarisiert Benchmark-Nutzung, Fallbacks und Prospekte.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Rechtsabteilung",
+     "detail": "Prüft Vertragsklauseln und Prospektänderungen.",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, fca.org.uk",
+    "url": "https://www.fca.org.uk/publications/discussion-papers/dp26-4-reforming-uk-benchmarks-regime"
+   },
+   {
+    "label": "dp26-4",
+    "url": "https://www.fca.org.uk/publication/discussion/dp26-4.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-02",
+   "model": "sonnet",
+   "source": "HTML, 2 Quelle(n), 78338 Zeichen, gekürzt auf 73348",
+   "dropped": 0,
+   "tokens": 37134
+  }
+ },
+ "ukbmr-2026-11-26-treasury-bestaetigt-neues-benchmark-regime-sabr": {
+  "h1": "UK Benchmark-Regime SABR: Treasury bestätigt Designierung von Einzel-Benchmarks",
+  "seo_title": "SABR Benchmark-Regime UK: Consultation Response",
+  "meta_description": "HM Treasury hält an SABR fest: Nur etwa 10 Benchmarks sollen reguliert werden, keine Designierung von Administratoren. Entwurfs-SI im Sommer 2027.",
+  "lead": "HM Treasury hat am 26.11.2026 die Antwort auf die Konsultation zum Specified Authorised Benchmarks Regime (SABR) veröffentlicht. SABR ersetzt die UK BMR, reguliert nur designierte Einzel-Benchmarks und soll mit einem Entwurfs-SI im Sommer 2027 konkret werden.",
+  "aka": [
+   "SABR",
+   "Specified Authorised Benchmarks Regime",
+   "UK Benchmarks Regulation Reform",
+   "UK BMR Nachfolger",
+   "Benchmark-Reform Großbritannien"
+  ],
+  "summary": "HM Treasury setzt SABR um. Es ersetzt die UK BMR durch ein Designierungsregime, in dem nur Benchmarks reguliert werden, die erhebliche Risiken für das britische Finanzsystem bergen oder für die gemessenen Märkte grundlegend wichtig sind. Erwartet werden rund 10 designierte Benchmarks statt Millionen heute, etwa 90 % der Administratoren fallen aus dem Regime[1, 3].\n\nGegenüber der Konsultation ändert sich ein Kernpunkt: Die Regierung verzichtet auf die Designierung ganzer Administratoren (Entity-Level) und designiert nur einzelne Benchmarks. Administratoren werden nur für ihre designierten Benchmarks reguliert[3].\n\nAuthorisierte Unternehmen wie Banken und Asset Manager müssen künftig nicht mehr ausschließlich Benchmarks auf dem FCA Benchmarks Register nutzen. Die allgemeine Sorgfaltspflicht zur Eignungsprüfung bleibt bestehen, die FCA erwägt unverbindliche Best-Practice-Hinweise und prüft Fallback-Pläne in ihrem Discussion Paper[3].\n\nEin Opt-in bleibt ausgeschlossen. Die Regierung will den Regulierungsstatus von der Qualitätswahrnehmung entkoppeln. Administratoren designierter Benchmarks dürfen ihren Status nicht nutzen, um nicht regulierte Benchmarks zu bewerben[3].\n\nFür Überseebenchmarks gilt: Der Zugang bleibt über 2030 hinaus gesichert. Designierte ausländische Benchmarks sollen über Endorsement (künftig nur innerhalb derselben Unternehmensgruppe) oder den FCA-Ansatz für internationale Firmen laufen, nicht über Recognition oder ORR[3].\n\nNächster Schritt: Im Sommer 2027 will die Regierung den Entwurf des Statutory Instrument veröffentlichen, die FCA parallel ein Consultation Paper mit Entwurfsregeln[3].",
+  "overview": [
+   "Die UK Benchmarks Regulation gilt seit 01.01.2018 für alle Benchmarks, Administratoren, Contributors und beaufsichtigte Nutzer. Die Regierung hält sie inzwischen für zu umfassend und unverhältnismäßig. Im Dezember 2025 schlug HM Treasury daher das Specified Authorised Benchmarks Regime (SABR) vor. Die Konsultation lief vom 17.12.2025 bis 11.03.2026 und erhielt 29 Antworten[1, 2, 3].",
+   "Die am 26.11.2026 veröffentlichte Antwort bestätigt die Grundrichtung und korrigiert einen wesentlichen Punkt: Es werden nur einzelne Benchmarks designiert, keine Administratoren auf Entity-Ebene. Das Regime gilt noch nicht. Bis zur Umsetzung durch ein Statutory Instrument bleibt die UK BMR anwendbar. Details zu Designierungsverfahren, Übergangsregeln und FCA-Regeln folgen mit dem Entwurfs-SI und dem FCA Consultation Paper im Sommer 2027[1, 3]."
+  ],
+  "facts": [
+   {
+    "label": "Rechtsakt",
+    "value": "Future regulatory regime for benchmarks and benchmark administrators, Consultation Response (HM Treasury, November 2026)"
+   },
+   {
+    "label": "Veröffentlichung der Antwort",
+    "value": "26.11.2026"
+   },
+   {
+    "label": "Konsultationszeitraum",
+    "value": "17.12.2025 bis 11.03.2026, 29 Antworten"
+   },
+   {
+    "label": "Erwartete Designierungen",
+    "value": "rund 10 Benchmarks, etwa 90 % der Administratoren außerhalb des Regimes"
+   },
+   {
+    "label": "Nächster Schritt",
+    "value": "Entwurfs-SI und FCA Consultation Paper im Sommer 2027"
+   },
+   {
+    "label": "Überseebenchmarks",
+    "value": "Übergangsregel für Nutzung bis Ende 2030, Zugang darüber hinaus zugesagt"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Banken",
+    "note": "Nutzer von Benchmarks",
+    "detail": "Die Pflicht, nur Benchmarks aus dem FCA-Register zu nutzen, entfällt. Sorgfaltspflichten zur Eignung der Benchmark bleiben.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Asset Manager",
+    "note": "Nutzer und teils Administratoren",
+    "detail": "Mehr Auswahlfreiheit bei Benchmarks, aber ggf. mehr Due Diligence. FCA erwägt Best-Practice-Hinweise und Regeln zu Fallback-Plänen.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Administratoren",
+    "note": "UK und Übersee",
+    "detail": "Regulierung nur bei Designierung einzelner Benchmarks. Bestehend autorisierte Administratoren werden übergeleitet (Grandfathering).",
+    "status": "betroffen"
+   },
+   {
+    "name": "Contributors",
+    "note": "Autorisierte und nicht autorisierte",
+    "detail": "Pflichten für autorisierte Contributors zu designierten Benchmarks bleiben, Pflichten nicht autorisierter Contributors entfallen.",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Kap. 2, Rn. 2.3, 1.13",
+    "title": "Designierungsregime statt Vollregulierung",
+    "text": "SABR reguliert nur Benchmarks, die HM Treasury anhand gesetzlicher Kriterien designiert, in der Regel auf Empfehlung der FCA. Erwartet werden rund 10 Benchmarks statt Millionen unter der UK BMR, etwa 90 % der Administratoren fallen aus dem Regime. Institute müssen prüfen, welche ihrer Benchmarks betroffen sein könnten[3]."
+   },
+   {
+    "ref": "Rn. 2.30 bis 2.37",
+    "title": "Keine Designierung von Administratoren",
+    "text": "Der Vorschlag, auch Administratoren auf Entity-Ebene zu designieren, wird nicht weiterverfolgt. Die große Mehrheit der Antworten lehnte ihn als zu breit ab. Administratoren werden nur für ihre designierten Benchmarks reguliert[3]."
+   },
+   {
+    "ref": "Rn. 2.5, 2.11, 2.12",
+    "title": "Autorisierung und Grandfathering",
+    "text": "Administratoren designierter Benchmarks werden nach Part 4A FSMA autorisiert und unterliegen den FCA Threshold Conditions. Nach UK BMR autorisierte Administratoren werden übergeleitet, ein Neuantrag entfällt. Für die Lücke zwischen Designierung und Autorisierung soll die FCA definierte Befugnisse erhalten[3]."
+   },
+   {
+    "ref": "Rn. 2.24 bis 2.29",
+    "title": "Designierungskriterien",
+    "text": "Die Kriterien bleiben asset-class-agnostisch und werden im Kern nicht wesentlich geändert, nur im Wortlaut verfeinert. Eine quantitative Nutzungsschwelle kommt nicht ins Gesetz. Eine feste Notice Period wird nicht vorgeschrieben, die FCA beurteilt 'sufficient notice' im Einzelfall. FX-Benchmarks ohne kommerzielle Basis sollen voraussichtlich nicht designiert werden[3]."
+   },
+   {
+    "ref": "Rn. 2.42, 2.43",
+    "title": "Kein Opt-in",
+    "text": "Ein freiwilliger Opt-in wird abgelehnt. Nicht regulierte Benchmarks sollen nicht als minderwertig gelten. Administratoren designierter Benchmarks dürfen ihren Status nicht für nicht regulierte Benchmarks nutzen[3]."
+   },
+   {
+    "ref": "Rn. 2.50 bis 2.54",
+    "title": "ESG-Benchmarks und PAB/CTB",
+    "text": "ESG-Benchmarks werden nur bei Designierung reguliert. Das SABR-SI behält die Ausnahme von der ESG-Ratings-Regulierung bei, und das ESG Ratings SI wird angepasst. Die Pflicht zum Bemühen um PAB und CTB entfällt, freiwillige Angebote werden unterstützt[3]."
+   },
+   {
+    "ref": "Rn. 2.55 bis 2.62",
+    "title": "Commodity-Benchmarks",
+    "text": "Es gelten dieselben Kriterien wie für andere Benchmarks. Die Anforderungen aus Annex II der UK BMR gehen an die FCA, die dazu konsultiert und IOSCO-Prinzipien für Oil Price Reporting Agencies berücksichtigt[3]."
+   },
+   {
+    "ref": "Kap. 3, Rn. 3.5, 3.6",
+    "title": "Contributors",
+    "text": "Pflichten für autorisierte Contributors zu designierten Benchmarks bleiben, die FCA konsultiert zur Kalibrierung. Pflichten für nicht autorisierte Contributors entfallen. Neue FCA-Befugnisse zu Non-Price-Daten gibt es nicht, stattdessen konsultiert die FCA einen prinzipienbasierten Ansatz zur Datenrichtigkeit[3]."
+   },
+   {
+    "ref": "Kap. 4, Rn. 4.8 bis 4.13",
+    "title": "Nutzer von Benchmarks",
+    "text": "Die Pflicht, nur regulierte Benchmarks zu nutzen, entfällt. Allgemeine Due-Diligence-Pflichten bleiben. Die FCA erwägt unverbindliche Best-Practice-Hinweise und regelt Fallback-Pläne über ihr Discussion Paper. Querverweise in MAR und MiFIR werden im SI angepasst[3]."
+   },
+   {
+    "ref": "Kap. 5, Rn. 5.9 bis 5.14",
+    "title": "Überseebenchmarks",
+    "text": "Designierung ausländischer Benchmarks bleibt möglich, wird aber selten erwartet. Zugang soll über Endorsement oder den FCA-Ansatz für internationale Firmen laufen, nicht über Recognition oder ORR. Endorsement ist nur innerhalb derselben Unternehmensgruppe zulässig[3]."
+   },
+   {
+    "ref": "Kap. 6, Rn. 6.6, 6.7",
+    "title": "Wind-down-Befugnisse",
+    "text": "Die FCA erhält für designierte Benchmarks Wind-down-Befugnisse, die denen unter der UK BMR im Wesentlichen entsprechen, einschließlich Nutzungsbeschränkung, nur für Ausnahmefälle. Details folgen im SI[3]."
+   }
+  ],
+  "todos": [
+   "Alle von Ihnen genutzten, administrierten oder bereitgestellten Benchmarks inventarisieren und prüfen, ob sie die Kriterien für eine Designierung erfüllen könnten.",
+   "Interne Vorgaben, die nur Benchmarks aus dem FCA-Register zulassen, auf Anpassungsbedarf prüfen und eine eigene Due-Diligence-Methodik für nicht regulierte Benchmarks vorbereiten.",
+   "Den Entwurf des SI und das FCA Consultation Paper im Sommer 2027 beobachten und eine Stellungnahme vorbereiten.",
+   "Bei Nutzung ausländischer Benchmarks den Zugang über 2030 hinaus und mögliche Designierungsfolgen beobachten."
+  ],
+  "timeline": [
+   {
+    "date": "17.12.2025",
+    "label": "Konsultation gestartet",
+    "kind": "schritt"
+   },
+   {
+    "date": "11.03.2026",
+    "label": "Ende der Konsultation",
+    "kind": "schritt"
+   },
+   {
+    "date": "26.11.2026",
+    "label": "Antwort HM Treasury",
+    "kind": "kern"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Kapitel 1: Executive summary",
+    "items": [
+     "Die Regierung ersetzt die UK BMR durch SABR, in dem nur systemische Benchmarks reguliert werden[3].",
+     "Die Konsultation erhielt 29 Antworten, alle unterstützten ein schlankeres Regime[3].",
+     "Erwartet werden rund 10 designierte Benchmarks, 90 % der Administratoren fallen aus dem Regime[3].",
+     "Die FCA hat parallel ein Discussion Paper zum künftigen Regelwerk veröffentlicht[3]."
+    ]
+   },
+   {
+    "heading": "Kapitel 2: Scope of regulation",
+    "items": [
+     "Designierung durch HM Treasury auf Empfehlung der FCA, mit Möglichkeit der De-Designierung[3].",
+     "Administratoren werden nach Part 4A FSMA autorisiert, bestehend autorisierte Administratoren werden übergeleitet[3].",
+     "Kriterien asset-class-agnostisch, keine quantitative Schwelle, keine feste Notice Period[3].",
+     "Keine Designierung von Administratoren und kein Opt-in[3].",
+     "ESG: PAB/CTB-Pflicht entfällt, ESG-Ratings-Ausnahme bleibt. Commodity: Annex II geht an die FCA[3]."
+    ]
+   },
+   {
+    "heading": "Kapitel 3: Benchmark contributors",
+    "items": [
+     "Pflichten für autorisierte Contributors bleiben, FCA konsultiert zur Kalibrierung[3].",
+     "Pflichten für nicht autorisierte Contributors entfallen, keine neuen Befugnisse zu Non-Price-Daten[3]."
+    ]
+   },
+   {
+    "heading": "Kapitel 4: Users of benchmarks",
+    "items": [
+     "Die Pflicht zur Nutzung nur regulierter Benchmarks entfällt[3].",
+     "Due Diligence bleibt Pflicht, die FCA erwägt unverbindliche Hinweise und regelt Fallback-Pläne[3].",
+     "Administratoren designierter Benchmarks dürfen nicht über ihren Status irreführen[3]."
+    ]
+   },
+   {
+    "heading": "Kapitel 5: Overseas benchmarks",
+    "items": [
+     "Designierung ausländischer Benchmarks bleibt möglich, aber selten erwartet[3].",
+     "Zugang über Endorsement (nur Konzerngruppe) oder FCA-Ansatz für internationale Firmen[3].",
+     "Zugang zu Überseebenchmarks über 2030 hinaus ist zugesagt[3]."
+    ]
+   },
+   {
+    "heading": "Kapitel 6 und 7: Wind-down-Befugnisse, nächste Schritte",
+    "items": [
+     "Wind-down-Befugnisse der FCA entsprechen im Wesentlichen der UK BMR, nur für Ausnahmefälle[3].",
+     "Entwurfs-SI und FCA Consultation Paper im Sommer 2027[3]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Gilt SABR bereits?",
+    "a": "Nein. Die UK BMR bleibt bis zur Umsetzung durch ein Statutory Instrument anwendbar. Der Entwurf soll im Sommer 2027 erscheinen[3]."
+   },
+   {
+    "q": "Müssen Banken künftig nur noch registrierte Benchmarks nutzen?",
+    "a": "Nein, die Pflicht entfällt. Die Sorgfaltspflicht zur Eignungsprüfung der Benchmark für Kunden bleibt bestehen[3]."
+   },
+   {
+    "q": "Werden Administratoren designiert?",
+    "a": "Nein. Die Regierung verzichtet auf Entity-Level-Designierung. Nur einzelne Benchmarks werden designiert[3]."
+   }
+  ],
+  "impact": "mittel",
+  "open_points": [
+   "Designierungskriterien, Übergangsregeln und Lücke zwischen Designierung und Autorisierung sind noch nicht ausgearbeitet und folgen im Entwurfs-SI.",
+   "Konkrete FCA-Anforderungen, Fallback-Pläne und die Benennung der rund 10 Benchmarks sind offen und folgen im FCA Consultation Paper.",
+   "Die Seite nennt als Gegenstand die Beibehaltung von Administratoren-Designierung nicht, die Quelle verwirft sie aber ausdrücklich; die Seitenzusammenfassung ist insoweit überholt."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Inventar und Designierungsprüfung der genutzten Benchmarks",
+     "change": "Unter SABR werden nur designierte Benchmarks reguliert, erwartet sind rund 10. Institute müssen wissen, ob eine von ihnen genutzte oder administrierte Benchmark darunter fallen könnte[3].",
+     "steps": [
+      "Das Institut erstellt ein Verzeichnis aller genutzten und administrierten Benchmarks mit Asset-Klasse, Verwendungskontext und Nutzungsumfang.",
+      "Compliance bewertet je Benchmark anhand der Kriterien aus Box 2.B, ob Substitute fehlen und eine Einstellung erhebliche Auswirkungen hätte.",
+      "Das Ergebnis wird dokumentiert und nach Veröffentlichung des Entwurfs-SI aktualisiert."
+     ]
+    },
+    {
+     "name": "Due-Diligence-Kontrolle für nicht regulierte Benchmarks",
+     "change": "Die Pflicht, nur FCA-registrierte Benchmarks zu nutzen, entfällt, die allgemeine Pflicht zur Eignungsprüfung bleibt. Damit rückt die eigene Prüfung in den Vordergrund[3].",
+     "steps": [
+      "Das Institut definiert Prüfkriterien für nicht regulierte Benchmarks, etwa Methodik, Datenqualität und Governance, orientiert an IOSCO.",
+      "Die Prüfung wird vor Einsatz einer Benchmark durchgeführt und in einer Freigabe dokumentiert.",
+      "Nach Veröffentlichung der FCA-Hinweise wird die Methodik abgeglichen."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Auswahl und Freigabe von Benchmarks",
+     "change": "Prozesse, die auf der Registerprüfung beruhen, reichen nicht mehr aus, weil nicht regulierte Benchmarks zulässig werden[3].",
+     "steps": [
+      "Produktmanagement passt den Freigabeprozess so an, dass auch nicht regulierte Benchmarks mit dokumentierter Eignungsprüfung zulässig sind.",
+      "Das Institut legt Verantwortliche und Eskalationswege für Benchmark-Entscheidungen fest.",
+      "Der Prozess wird nach Vorliegen des Entwurfs-SI auf Querverweise zu MAR und MiFIR geprüft."
+     ]
+    },
+    {
+     "name": "Cessation- und Fallback-Planung",
+     "change": "Die FCA prüft Anforderungen an Fallback-Pläne in ihrem Discussion Paper, die Pflichten werden in ihren Regeln finalisiert. Eine feste Notice Period gibt es nicht[3].",
+     "steps": [
+      "Das Institut erfasst für jede wesentliche Benchmark die vertraglichen Fallbacks.",
+      "Es bildet Szenarien einer Einstellung ab, in der Konsultation nannten die meisten Teilnehmer 12 Monate.",
+      "Die Pläne werden nach Veröffentlichung der FCA-Regeln angepasst."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Benchmark-Nutzungsrichtlinie",
+     "change": "Klauseln, die nur registrierte Benchmarks zulassen, werden nach Umsetzung des SI gegenstandslos[3].",
+     "steps": [
+      "Rechtsabteilung und Compliance identifizieren Klauseln mit Registerbezug.",
+      "Diese werden durch Kriterien zur Eignungsprüfung ersetzt, sobald das SI final ist.",
+      "Der Vorstand genehmigt die geänderte Richtlinie."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Bewertet Designierungsrisiko, begleitet Konsultationen von HM Treasury und FCA und passt Nutzungsregeln an.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Produktmanagement / Fachbereiche",
+     "detail": "Passt Benchmark-Auswahl und Freigabe an, besonders bei Fonds und Derivaten.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Rechtsabteilung",
+     "detail": "Prüft Vertragsklauseln, Fallbacks und Querverweise in MAR und MiFIR nach Veröffentlichung des SI.",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, gov.uk",
+    "url": "https://www.gov.uk/government/consultations/future-regulatory-regime-for-benchmarks-and-benchmark-administrators"
+   },
+   {
+    "label": "Future regulatory regime for benchmarks and benchmark administrators consultation",
+    "url": "https://assets.publishing.service.gov.uk/media/6942be28501cdd438f4cf534/Future_regulatory_regime_for_benchmarks_and_benchmark_administrators_consultation.pdf"
+   },
+   {
+    "label": "Future regulatory regime for benchmarks and benchmark administrators",
+    "url": "https://assets.publishing.service.gov.uk/media/6b0814e8c49f083f621bd741/Future_regulatory_regime_for_benchmarks_and_benchmark_administrators.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-02",
+   "model": "sonnet",
+   "source": "HTML, 3 Quelle(n), 105248 Zeichen, gekürzt auf 105864",
+   "dropped": 1,
+   "tokens": 47320
+  }
+ },
  "ukbuildsoc-2026-10-21-verordnung-gleicht-building-society-recht-an-gesellschaftsrecht-an": {
   "h1": "Building Societies: Siegel, Urkunden und Funding Limit (SI 2026/1115)",
   "seo_title": "Building Societies Order 2026: Siegel und Funding Limit",
@@ -89195,6 +89806,512 @@
    "tokens": 23812
   }
  },
+ "ukreporting-2026-11-24-ifrs-18-finrep-weiter-mit-den-bestehenden-templates-melden": {
+  "h1": "IFRS 18 und FINREP: bestehende PRA-Templates weiter nutzen",
+  "seo_title": "IFRS 18 FINREP PRA: Templates weiter verwenden",
+  "meta_description": "PRA: FINREP bleibt bei den bestehenden Templates. Im ersten IFRS-18-Jahr sind Angaben nach IAS 1 oder IFRS 18 zulässig. Stand 24.11.2026.",
+  "lead": "Die PRA weist Firmen an, FINREP auch nach Einführung von IFRS 18 mit den bestehenden Templates des PRA Rulebook zu melden. IFRS 18 gilt für Berichtsperioden ab dem 01.01.2027[1].",
+  "aka": [
+   "IFRS 18 FINREP",
+   "PRA Statement IFRS 18",
+   "FINREP Templates IFRS 18",
+   "IAS 1 Ablösung FINREP",
+   "PRA FINREP Meldewesen"
+  ],
+  "summary": "IFRS 18 ist für jährliche Berichtsperioden wirksam, die am oder nach dem 01.01.2027 beginnen. Firmen sollen FINREP trotzdem weiter mit den bestehenden Templates im PRA Rulebook melden[1].\n\nFür FINREP-Meldestichtage innerhalb der ersten jährlichen Berichtsperiode nach IFRS 18 dürfen Firmen die Templates mit Angaben nach IAS 1 oder nach IFRS 18 befüllen, je nach Umsetzungsstand[1].\n\nDie PRA erwartet nicht, dass Firmen die IFRS-18-Umsetzung allein wegen FINREP vorziehen[1].\n\nDie PRA will prüfen, ob sie FINREP-Anforderungen, Anleitungen und Taxonomie an IFRS 18 anpasst und dabei möglichst die Meldelast senkt. Das würde im regulären Verfahren konsultiert und ist Teil der breiteren Überprüfung der FINREP-Anforderungen[1].",
+  "overview": [
+   "Die PRA hat am 24.11.2026 ein Statement zu IFRS 18 und FINREP veröffentlicht. IFRS 18 (Presentation and Disclosure in Financial Statements) ersetzt IAS 1 und gilt für jährliche Berichtsperioden, die am oder nach dem 01.01.2027 beginnen. FINREP ist der standardisierte Rahmen für das aufsichtliche Finanzmeldewesen[1].",
+   "Die bestehenden FINREP-Templates im PRA Rulebook bleiben maßgeblich. Im ersten jährlichen Berichtsperiode unter IFRS 18 akzeptiert die PRA je nach Umsetzungsstand Daten nach IAS 1 oder IFRS 18. Änderungen an Anforderungen, Anleitungen und Taxonomie prüft die PRA später und würde dazu konsultieren[1]."
+  ],
+  "facts": [
+   {
+    "label": "Veröffentlicht",
+    "value": "24.11.2026"
+   },
+   {
+    "label": "Behörde",
+    "value": "Prudential Regulation Authority (PRA)"
+   },
+   {
+    "label": "IFRS 18 wirksam ab",
+    "value": "Berichtsperioden ab dem 01.01.2027"
+   },
+   {
+    "label": "Templates",
+    "value": "Bestehende FINREP-Templates im PRA Rulebook"
+   },
+   {
+    "label": "Übergang",
+    "value": "Angaben nach IAS 1 oder IFRS 18 im ersten IFRS-18-Berichtsjahr"
+   },
+   {
+    "label": "Ausblick",
+    "value": "Mögliche Anpassung von FINREP und Taxonomie, mit Konsultation"
+   }
+  ],
+  "audience": [
+   {
+    "name": "PRA-Firmen",
+    "note": "Firmen mit FINREP-Meldepflicht an die PRA",
+    "detail": "Das Statement richtet sich an Firmen, die FINREP-Templates aus dem PRA Rulebook melden. Sie wenden IFRS 18 an und müssen die Überleitung in die Templates klären.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Banken (UK)",
+    "note": "Meldende Institute unter PRA-Aufsicht",
+    "detail": "Institute mit FINREP-Meldung an die PRA nutzen weiter die bestehenden Templates. Die Quelle nennt keine einzelne Institutsgruppe ausdrücklich.",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "PRA-Statement, Absatz 1",
+    "title": "Bestehende FINREP-Templates bleiben maßgeblich",
+    "text": "Firmen sollen weiter die bestehenden FINREP-Templates des PRA Rulebook verwenden, obwohl IFRS 18 für Berichtsperioden ab dem 01.01.2027 gilt. Es gibt keine neuen Templates zum Start von IFRS 18. Institute müssen ihre Meldedaten in die vorhandene Struktur überführen[1]."
+   },
+   {
+    "ref": "PRA-Statement, Absatz 2",
+    "title": "Wahlrecht im ersten IFRS-18-Berichtsjahr",
+    "text": "Für FINREP-Meldestichtage innerhalb der ersten jährlichen Berichtsperiode unter IFRS 18 dürfen Firmen die Templates mit Informationen nach IAS 1 oder IFRS 18 befüllen. Maßgeblich ist der Umsetzungsstand der Firma. Die Quelle nennt keine Anzeige- oder Genehmigungspflicht[1]."
+   },
+   {
+    "ref": "PRA-Statement, Absatz 3",
+    "title": "Keine vorgezogene Umsetzung allein für FINREP",
+    "text": "Die PRA erwartet nicht, dass Firmen die IFRS-18-Umsetzung allein wegen der FINREP-Meldung beschleunigen. Der Zeitplan der Rechnungslegung bleibt damit führend[1]."
+   },
+   {
+    "ref": "PRA-Statement, Absatz 4",
+    "title": "Mögliche spätere Anpassung von FINREP",
+    "text": "Die PRA will prüfen, ob sie FINREP-Anforderungen, Anleitungen und die zugehörige Taxonomie an IFRS 18 anpasst und dabei möglichst die Meldelast senkt. Das ist Teil des breiteren Programms zur Überprüfung der FINREP-Anforderungen und würde im üblichen Verfahren konsultiert. Ein Zeitplan steht nicht in der Quelle[1]."
+   }
+  ],
+  "todos": [
+   "Umsetzungsstand von IFRS 18 festhalten und entscheiden, ob FINREP im ersten Berichtsjahr mit IAS-1- oder IFRS-18-Angaben befüllt wird.",
+   "Überleitung der IFRS-18-Abschlussdaten in die bestehenden FINREP-Templates dokumentieren.",
+   "Konsultationen der PRA zur Überprüfung der FINREP-Anforderungen beobachten."
+  ],
+  "timeline": [
+   {
+    "date": "24.11.2026",
+    "label": "PRA-Statement IFRS 18/FINREP",
+    "kind": "kern"
+   },
+   {
+    "date": "01.01.2027",
+    "label": "IFRS 18 wirksam",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Anwendung von IFRS 18",
+    "items": [
+     "IFRS 18 ist ein Rechnungslegungsstandard für Darstellung und Angaben im Abschluss. Er gilt für jährliche Berichtsperioden ab dem 01.01.2027[1].",
+     "IFRS 18 ersetzt IAS 1 (Presentation of Financial Statements)[1]."
+    ]
+   },
+   {
+    "heading": "Meldung mit bestehenden Templates",
+    "items": [
+     "Firmen melden weiter mit den bestehenden FINREP-Templates im PRA Rulebook[1].",
+     "FINREP ist der standardisierte Rahmen für das aufsichtliche Finanzmeldewesen[1]."
+    ]
+   },
+   {
+    "heading": "Übergang im ersten Berichtsjahr",
+    "items": [
+     "Für Meldestichtage in der ersten jährlichen Berichtsperiode unter IFRS 18 sind Angaben nach IAS 1 oder IFRS 18 zulässig[1].",
+     "Die PRA erwartet keine beschleunigte Umsetzung allein für FINREP[1]."
+    ]
+   },
+   {
+    "heading": "Ausblick",
+    "items": [
+     "Die PRA prüft Anpassungen von Anforderungen, Anleitungen und Taxonomie an IFRS 18 und eine Senkung der Meldelast[1].",
+     "Änderungen würden im normalen Verfahren konsultiert[1]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Müssen Firmen neue FINREP-Templates verwenden?",
+    "a": "Nein. Firmen melden weiter mit den bestehenden FINREP-Templates im PRA Rulebook[1]."
+   },
+   {
+    "q": "Welche Daten sind im ersten IFRS-18-Jahr zulässig?",
+    "a": "Für Meldestichtage in der ersten jährlichen Berichtsperiode unter IFRS 18 sind Angaben nach IAS 1 oder IFRS 18 zulässig, je nach Umsetzungsstand[1]."
+   },
+   {
+    "q": "Muss IFRS 18 wegen FINREP vorgezogen werden?",
+    "a": "Nein. Die PRA erwartet keine beschleunigte Umsetzung allein wegen FINREP[1]."
+   }
+  ],
+  "impact": "gering",
+  "open_points": [
+   "Die Quelle nennt keinen Zeitplan und keine Details für die geplante Überprüfung von FINREP-Anforderungen, Anleitungen und Taxonomie.",
+   "Unklar bleibt, ob ein Wechsel zwischen IAS-1- und IFRS-18-Angaben innerhalb der ersten Berichtsperiode dokumentiert oder angezeigt werden muss.",
+   "Die Quelle richtet sich an PRA-Firmen und nennt keine Institutsgruppen im Einzelnen."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Überleitung IFRS-18-Abschluss in FINREP-Templates",
+     "change": "Die PRA behält die bestehenden FINREP-Templates bei, während IFRS 18 ab Berichtsperioden ab dem 01.01.2027 gilt. Die Zuordnung der Abschlussdaten zu den Template-Positionen muss deshalb nachvollziehbar sein[1].",
+     "steps": [
+      "Das Rechnungswesen erstellt eine Mapping-Tabelle, die jede betroffene IFRS-18-Position der bestehenden FINREP-Template-Position zuordnet.",
+      "Die Meldewesen-Einheit dokumentiert, ob je Stichtag IAS-1- oder IFRS-18-Angaben verwendet werden, und hält die Entscheidung nachvollziehbar fest.",
+      "Die Interne Revision prüft stichprobenartig, ob die Zuordnung konsistent angewendet wurde."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "FINREP-Meldeprozess im ersten IFRS-18-Berichtsjahr",
+     "change": "Im ersten Berichtsjahr unter IFRS 18 dürfen Templates mit IAS-1- oder IFRS-18-Angaben befüllt werden, je nach Umsetzungsstand. Der Meldeprozess muss beide Datenquellen abdecken können[1].",
+     "steps": [
+      "Das Rechnungswesen legt vor dem ersten Meldestichtag fest, welche Datenbasis genutzt wird.",
+      "Die IT stellt sicher, dass die Datenlieferung an die bestehenden Templates für die gewählte Basis funktioniert.",
+      "Das Meldewesen vermerkt die gewählte Basis im Meldeprozess und gibt sie intern frei."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Meldewesen- und Bilanzierungsrichtlinie zu FINREP",
+     "change": "Die Richtlinien sollten die Behandlung der Übergangsphase festhalten, weil die PRA bestehende Templates und zwei zulässige Datenbasen vorsieht[1].",
+     "steps": [
+      "Das Rechnungswesen ergänzt die Richtlinie um die Regel zur Datenbasis im ersten IFRS-18-Berichtsjahr.",
+      "Compliance gibt die geänderte Richtlinie frei und archiviert die Begründung der Entscheidung."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Rechnungswesen / Einkauf",
+     "detail": "Verantwortet die Überleitung vom IFRS-18-Abschluss in die FINREP-Templates und die Wahl der Datenbasis.",
+     "workload": "mittel"
+    },
+    {
+     "name": "IT",
+     "detail": "Stellt die Datenlieferung in die bestehenden Templates sicher.",
+     "workload": "gering"
+    },
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Beobachtet künftige PRA-Konsultationen zu FINREP und IFRS 18.",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, bankofengland.co.uk",
+    "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/pra-statement-on-ifrs-18-and-finrep-reporting"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-02",
+   "model": "sonnet",
+   "source": "HTML, 1 Quelle(n), 2998 Zeichen, gekürzt auf 3168",
+   "dropped": 0,
+   "tokens": 10749
+  }
+ },
+ "uksanctions-2026-11-24-ofsi-general-licence-int-2026-11404204": {
+  "h1": "OFSI General Licence Jemen: Humanitäre und zivile Hilfe (INT/2026/11404204)",
+  "seo_title": "OFSI General Licence Jemen INT/2026/11404204",
+  "meta_description": "OFSI erteilt am 24.11.2026 die General Licence INT/2026/11404204 für humanitäre und zivile Hilfe im Jemen. Meldepflicht binnen 30 Tagen.",
+  "lead": "Das OFSI hat am 24.11.2026 die General Licence INT/2026/11404204 für humanitäre und zivile Unterstützung im Jemen erteilt. Sie gilt ab dem Ausstellungstag und nimmt bestimmte Handlungen von den Verboten der Regulations 12 bis 16 der Yemen Regulations aus.",
+  "aka": [
+   "OFSI Yemen General Licence",
+   "INT/2026/11404204",
+   "Yemen Humanitarian and Civilian Support Activities Licence",
+   "UK Jemen Sanktionen Ausnahmegenehmigung",
+   "Yemen (Sanctions) (EU Exit) (No. 2) Regulations 2020 Lizenz"
+  ],
+  "summary": "Das OFSI hat am 24.11.2026 die General Licence INT/2026/11404204 nach Regulation 33 der Yemen (Sanctions) (EU Exit) (No. 2) Regulations 2020 erteilt. Sie nimmt Handlungen von den Verboten der Regulations 12 bis 16 aus und gilt ab dem 24.11.2026[1, 2, 3].\n\nErlaubt sind humanitäre Tätigkeiten durch Relevant Humanitarian Activities Persons, die Lieferung und Verteilung wesentlicher ziviler Güter durch UK Suppliers sowie die dazugehörigen Zahlungen, soweit die Humanitarian Exception nach Regulation 30A nicht ausreicht[2, 3].\n\nEine Versicherungs- und Rückversicherungsdeckung durch UK Insurers/Reinsurers und private Rücküberweisungen (Personal Remittances) von Privatpersonen an Privatpersonen im Jemen sind ebenfalls erlaubt[2].\n\nRelevant Institutions, also unter anderem FSMA-regulierte Firmen, Zahlungs- und E-Geld-Institute, dürfen Zahlungen und Korrespondenzbankgeschäfte abwickeln, soweit dies zur Umsetzung der Erlaubnisse nötig ist. Sie unterliegen den Bedingungen der zugrunde liegenden Erlaubnis[2, 3].\n\nBedingungen: Keine Mittel oder wirtschaftlichen Ressourcen von Designated Persons, und die Lizenz gilt nicht für Verbote bei UN-designierten Personen. Wer sich auf die Lizenz stützt, muss das OFSI einmalig binnen 30 Tagen nach erster Tätigkeit schriftlich informieren[2, 3].",
+  "overview": [
+   "Die General Licence INT/2026/11404204 ist eine Ausnahmeregelung für den Jemen. Sie wurde vom OFSI am 24.11.2026 nach Regulation 33 der Yemen (Sanctions) (EU Exit) (No. 2) Regulations 2020 erteilt. Ohne sie wären bestimmte humanitäre und zivile Handlungen nach den Regulations 12 bis 16 verboten. Die Lizenz ergänzt die Humanitarian Exception nach Regulation 30A und greift nur, soweit diese Ausnahme die Handlung nicht bereits abdeckt[2, 3].",
+   "Für Finanzinstitute ist vor allem Ziffer 4.8 relevant. Sie erlaubt Relevant Institutions, Finanzdienstleistungen und Zahlungen einschließlich Korrespondenz- und Intermediärbankgeschäften zu erbringen, soweit dies zur Umsetzung der übrigen Erlaubnisse nötig ist. Die Bedingungen der jeweils zugrunde liegenden Erlaubnis bleiben maßgeblich. Das OFSI kann die Lizenz jederzeit ändern, widerrufen oder aussetzen[2]."
+  ],
+  "facts": [
+   {
+    "label": "Kennung",
+    "value": "INT/2026/11404204"
+   },
+   {
+    "label": "Rechtsgrundlage",
+    "value": "Regulation 33 der Yemen (Sanctions) (EU Exit) (No. 2) Regulations 2020"
+   },
+   {
+    "label": "Erteilt und wirksam",
+    "value": "24.11.2026"
+   },
+   {
+    "label": "Erfasste Verbote",
+    "value": "Regulations 12 bis 16 der Yemen Regulations"
+   },
+   {
+    "label": "Meldepflicht",
+    "value": "Einmalig, schriftlich, binnen 30 Tagen nach erster Tätigkeit"
+   },
+   {
+    "label": "Meldeadresse",
+    "value": "ofsi@hmtreasury.gov.uk"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Banken",
+    "note": "Relevant Institutions nach Ziff. 4.8",
+    "detail": "Banken mit Part 4A FSMA Permission dürfen Zahlungen und Korrespondenzbankgeschäfte abwickeln, soweit zur Umsetzung der Erlaubnisse nötig.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Zahlungsinstitute",
+    "note": "PSR 2017 und EMR 2011 Part 2",
+    "detail": "Nach Part 2 der Payment Services Regulations oder Electronic Money Regulations zugelassene oder registrierte Firmen sind Relevant Institutions.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Versicherer",
+    "note": "UK Insurers/Reinsurers, Ziff. 4.6",
+    "detail": "Von der FCA registrierte Firmen dürfen notwendige Versicherung und Rückversicherung bieten und müssen das OFSI binnen 30 Tagen informieren.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Wertpapierinfrastruktur",
+    "note": "Clearing, CSD, Zahlungssysteme",
+    "detail": "Anerkannte Clearinghäuser, CSDs und Betreiber anerkannter Zahlungssysteme zählen zu den Relevant Institutions.",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Ziff. 1, 2",
+    "title": "Rechtsgrundlage und Wirkung",
+    "text": "Die Lizenz ergeht nach Regulation 33 der Yemen Regulations. Jede Handlung, die sonst gegen die Verbote der Regulations 12 bis 16 verstieße, ist nach Maßgabe der Lizenz ausgenommen. Institute müssen daher prüfen, ob ein Zahlungsvorgang unter eine der Erlaubnisse fällt[2].",
+    "kind": ""
+   },
+   {
+    "ref": "Ziff. 3",
+    "title": "Definitionen",
+    "text": "Designated Person ist jede nach den Yemen Regulations designierte Person oder eine von ihr gehaltene oder kontrollierte Person. Person umfasst natürliche und juristische Personen, aber keine Designated Persons. Relevant Institution umfasst FSMA-Part-4A-Firmen, Zahlungs- und E-Geld-Institute, anerkannte Clearinghäuser und CSDs sowie Betreiber anerkannter Zahlungssysteme[2, 3].",
+    "kind": ""
+   },
+   {
+    "ref": "Ziff. 3",
+    "title": "Relevant Humanitarian Activities Person",
+    "text": "Erfasst sind Organisationen mit britischer Regierungsfinanzierung für humanitäre Hilfe aktuell oder in den letzten 5 Jahren, das Disasters Emergency Committee und registrierte Wohltätigkeitsorganisationen in England und Wales, Schottland und Nordirland. Hinzu kommen deren Mitarbeiter, Grantees, Tochterunternehmen und Durchführungspartner sowie Lieferanten von Gütern und Dienstleistungen an diese, einschließlich Zahlungsabwicklung. Der Kunde sollte seinen Status belegen können[2, 3].",
+    "kind": ""
+   },
+   {
+    "ref": "Ziff. 4.1, 4.4",
+    "title": "Humanitäre und zivile Tätigkeiten",
+    "text": "Soweit die Humanitarian Exception nach Regulation 30A nicht greift, dürfen Relevant Humanitarian Activities Persons humanitäre Tätigkeiten ausführen, wenn sie diese für notwendig halten und keinen Anlass zu gegenteiligem Verdacht haben. UK Suppliers dürfen Einfuhr, Lieferung und Verteilung wesentlicher Güter im Jemen vornehmen, etwa Lebensmittel, Kraftstoff und Medizin[2, 3].",
+    "kind": ""
+   },
+   {
+    "ref": "Ziff. 4.5, 4.6",
+    "title": "Zahlungen und Versicherung",
+    "text": "UK Suppliers dürfen notwendige Zahlungen leisten, darunter Gebühren, Zölle, Steuern, Versorgungs- und Telekommunikationszahlungen sowie Überweisungen mit Korrespondenz- oder Intermediärbanken. Humanitäre Akteure dürfen notwendige Zahlungen leisten, vorbehaltlich Ziff. 4.2 und 4.3. UK Insurers/Reinsurers dürfen notwendige Versicherung bieten[2].",
+    "kind": ""
+   },
+   {
+    "ref": "Ziff. 4.7",
+    "title": "Personal Remittances",
+    "text": "Jede Person, die keine Designated Person ist, darf Personal Remittances an Personen im Jemen überweisen. Das sind nicht kommerzielle Überweisungen aus dem Vereinigten Königreich oder von einem Konto bei einer Relevant Institution für persönlichen oder Haushaltsgebrauch[2, 3].",
+    "kind": ""
+   },
+   {
+    "ref": "Ziff. 4.8",
+    "title": "Erlaubnis für Finanzinstitute",
+    "text": "Relevant Institutions dürfen Finanzdienstleistungen erbringen und Zahlungen sowie Korrespondenz- oder Intermediärbankgeschäfte abwickeln, soweit dies zur Umsetzung der Ziff. 4.1 bis 4.7 nötig ist. Ziff. 4.2 und 4.3 gelten, wenn die zugrunde liegende Tätigkeit unter Ziff. 4.1 oder 4.5.2 fällt[2].",
+    "kind": ""
+   },
+   {
+    "ref": "Ziff. 4.2, 4.3, 4.9",
+    "title": "Bedingungen und Ausschlüsse",
+    "text": "Eingesetzte Mittel dürfen nicht Designated Persons gehören oder von ihnen gehalten oder kontrolliert werden. Wirtschaftliche Ressourcen von Designated Persons dürfen nur genutzt werden, wenn die Designated Person dafür Mittel, Waren oder Dienstleistungen von einer humanitären Person erhält. Verbote bei UN designated persons nach Regulation 30ZA(8) bleiben unberührt[2, 3].",
+    "kind": ""
+   },
+   {
+    "ref": "Ziff. 5 bis 7",
+    "title": "Meldepflicht",
+    "text": "Humanitäre Akteure, UK Suppliers und UK Insurers/Reinsurers müssen das OFSI einmalig binnen 30 Tagen nach erster Tätigkeit schriftlich mit Name, Adresse, E-Mail und Telefonnummer informieren. Eine Sammelmeldung durch einen Lead-Akteur genügt. Die Meldung ist weder Verstoßeingeständnis noch Verifizierung durch HM Treasury[2, 3].",
+    "kind": ""
+   },
+   {
+    "ref": "Ziff. 8 bis 12",
+    "title": "Allgemeine Bestimmungen",
+    "text": "Die Lizenz lässt andere Lizenzen unberührt. Sie deckt keine Handlung, bei der der Handelnde einen Verstoß kennt oder begründet vermutet. Daten werden nur nach UK GDPR und Data Protection Act 2018 offengelegt. Die Lizenz gilt ab 24.11.2026, das HM Treasury kann sie jederzeit ändern, widerrufen oder aussetzen. Handeln unter Lizenz bei Verstoß gegen Bedingungen ist strafbar[2, 3].",
+    "kind": ""
+   }
+  ],
+  "todos": [
+   "Prüfen, ob Zahlungen mit Jemen-Bezug unter Ziff. 4.8 fallen, und Screening-Regeln für Designated Persons und UN designated persons anpassen.",
+   "Bei Kundenbeziehungen zu humanitären Akteuren den Status nach Ziff. 3 dokumentieren und die Meldung an das OFSI innerhalb von 30 Tagen nachhalten.",
+   "Eigene Meldepflicht klären, falls das Institut als UK Insurer/Reinsurer oder UK Supplier handelt."
+  ],
+  "timeline": [
+   {
+    "date": "24.11.2026",
+    "label": "General Licence erteilt",
+    "kind": "kern"
+   },
+   {
+    "date": "26.11.2026",
+    "label": "Libyen-Änderungsverordnung",
+    "kind": "schritt",
+    "slug": "uksanctions-2026-11-26-the-libya-sanctions-eu-exit-amendment-regulations-2026"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Rechtsgrundlage und Wirkung (Ziff. 1, 2)",
+    "items": [
+     "Die Lizenz wird nach Regulation 33 der Yemen Regulations erteilt[2].",
+     "Sie nimmt Handlungen von den Verboten der Regulations 12 bis 16 aus[2]."
+    ]
+   },
+   {
+    "heading": "Definitionen (Ziff. 3)",
+    "items": [
+     "Designated Person und Person sind getrennt definiert, Designated Persons sind keine Personen im Sinne der Lizenz[2].",
+     "Relevant Humanitarian Activities Person umfasst staatlich finanzierte Organisationen der letzten 5 Jahre, das Disasters Emergency Committee, registrierte Charities, deren Partner und Lieferanten[2, 3].",
+     "Civilian Support Permitted Activities betreffen Einfuhr, Lieferung und Verteilung wesentlicher Güter wie Lebensmittel, Kraftstoff, Medizin und Maschinen zur Lebensmittelverarbeitung[2].",
+     "Civilian Support Permitted Payments umfassen Gebühren, Zölle, Steuern, Versorgungs- und Telekommunikationszahlungen sowie Korrespondenzbankgeschäfte[2].",
+     "UK Insurers/Reinsurers sind von der FCA registrierte Firmen mit britischer Versicherungserlaubnis[2]."
+    ]
+   },
+   {
+    "heading": "Erlaubnisse (Ziff. 4)",
+    "items": [
+     "Humanitäre Tätigkeiten sind erlaubt, soweit die Humanitarian Exception nicht greift und der Handelnde sie für notwendig hält[2].",
+     "UK Suppliers dürfen zivile Güter liefern und notwendige Zahlungen leisten[2].",
+     "UK Insurers/Reinsurers dürfen notwendige Versicherung bieten[2].",
+     "Personal Remittances an Personen im Jemen sind erlaubt[2].",
+     "Relevant Institutions dürfen die Zahlungsabwicklung übernehmen, soweit zur Umsetzung nötig[2]."
+    ]
+   },
+   {
+    "heading": "Bedingungen und Ausschlüsse (Ziff. 4.2, 4.3, 4.9)",
+    "items": [
+     "Mittel von Designated Persons sind ausgeschlossen[2].",
+     "Ressourcen von Designated Persons dürfen nur gegen Gegenleistung einer humanitären Person genutzt werden[2].",
+     "Verbote zu UN designated persons nach Regulation 30ZA(8) bleiben bestehen[2]."
+    ]
+   },
+   {
+    "heading": "Meldepflicht (Ziff. 5 bis 7)",
+    "items": [
+     "Meldung einmalig binnen 30 Tagen nach erster Tätigkeit per E-Mail an ofsi@hmtreasury.gov.uk[2].",
+     "Pflichtangaben sind Name, Adresse, E-Mail und Telefonnummer[2].",
+     "Eine Sammelmeldung durch einen Lead-Akteur genügt, sonst muss selbst gemeldet werden[3].",
+     "Die Meldung bedeutet keine Verifizierung und kein Eingeständnis eines Verstoßes[2, 3]."
+    ]
+   },
+   {
+    "heading": "Allgemeines (Ziff. 8 bis 12)",
+    "items": [
+     "Andere Lizenzen bleiben unberührt[2].",
+     "Kenntnis oder begründeter Verdacht eines Verstoßes schließt die Erlaubnis aus[2].",
+     "Die Lizenz wirkt ab 24.11.2026 und kann jederzeit geändert, widerrufen oder ausgesetzt werden[2]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Ab wann gilt die General Licence?",
+    "a": "Sie gilt ab dem 24.11.2026, dem Tag der Erteilung[2, 3]."
+   },
+   {
+    "q": "Müssen Banken das OFSI informieren?",
+    "a": "Die Meldepflicht trifft humanitäre Akteure, UK Suppliers und UK Insurers/Reinsurers. Relevant Institutions nach Ziff. 4.8 nennt Ziff. 5 nicht[2]."
+   },
+   {
+    "q": "Gilt die Lizenz auch für UN-Sanktionen?",
+    "a": "Nein. Sie gilt nicht für Verbote bei UN designated persons nach Regulation 30ZA(8)[2, 3]."
+   }
+  ],
+  "impact": "gering",
+  "open_points": [
+   "Die Quelle nennt keine Meldepflicht für Relevant Institutions nach Ziff. 4.8; ob eine Meldung nötig ist, sollte mit dem OFSI geklärt werden.",
+   "Der Zusammenhang mit der Humanitarian Exception nach Regulation 30A ist nur verwiesen, nicht erläutert."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Sanktionsscreening Jemen inkl. UN designated persons",
+     "change": "Die Lizenz erlaubt Zahlungen nur, wenn keine Mittel von Designated Persons stammen (Ziff. 4.2, 4.3) und gilt nicht für UN designated persons (Ziff. 4.9).",
+     "steps": [
+      "Die Compliance-Abteilung legt fest, wie Treffer zu Designated Persons und UN designated persons im Jemen-Kontext getrennt behandelt werden.",
+      "Sie dokumentiert für jede Freigabe auf Grundlage der Lizenz, welche Erlaubnis nach Ziff. 4 herangezogen wurde.",
+      "Sie prüft Zahlungsketten auf Beteiligung von Designated Persons und hält das Ergebnis im Fall fest."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Zahlungsabwicklung für humanitäre Akteure und UK Suppliers",
+     "change": "Relevant Institutions dürfen nach Ziff. 4.8 Zahlungen und Korrespondenzbankgeschäfte abwickeln, soweit sie zu Ziff. 4.1 bis 4.7 nötig sind.",
+     "steps": [
+      "Das Institut definiert Prüfkriterien, ob ein Auftraggeber eine Relevant Humanitarian Activities Person oder ein UK Supplier ist.",
+      "Es holt vom Kunden eine Erklärung zur Notwendigkeit der Zahlung für humanitäre oder zivile Zwecke ein.",
+      "Es dokumentiert die Entscheidung mit Verweis auf Ziff. 4.8 und die zugrunde liegende Erlaubnis."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Sanktionsrichtlinie UK",
+     "change": "Die Richtlinie muss die neue General Licence INT/2026/11404204 als Ausnahme von den Regulations 12 bis 16 abbilden.",
+     "steps": [
+      "Die Rechtsabteilung ergänzt die Richtlinie um die Lizenz, ihre Bedingungen und die Meldepflichten.",
+      "Sie legt fest, wer im Haus Entscheidungen über die Nutzung der Lizenz trifft."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Setzt Screening-Regeln, Freigabeprozess und Dokumentation der Lizenznutzung um.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Zahlungsverkehr / Marktservice",
+     "detail": "Wickelt Jemen-bezogene Zahlungen und Korrespondenzbankgeschäfte unter der Lizenz ab.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Rechtsabteilung",
+     "detail": "Bewertet Reichweite der Lizenz und aktualisiert Richtlinien.",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, gov.uk",
+    "url": "https://www.gov.uk/government/publications/ofsi-general-licence-int202611404204"
+   },
+   {
+    "label": "INT202611404204  Yemen GL",
+    "url": "https://assets.publishing.service.gov.uk/media/6b056b49dfda7d504ae3b58d/INT202611404204__Yemen_GL.pdf"
+   },
+   {
+    "label": "INT202611404204  Yemen PN",
+    "url": "https://assets.publishing.service.gov.uk/media/6b056b5799542dde48fcfa6c/INT202611404204__Yemen_PN.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-02",
+   "model": "sonnet",
+   "source": "HTML, 3 Quelle(n), 22785 Zeichen, gekürzt auf 23170",
+   "dropped": 0,
+   "tokens": 20694
+  }
+ },
  "uksanctions-2026-11-26-the-libya-sanctions-eu-exit-amendment-regulations-2026": {
   "h1": "Libya-Sanktionen: Änderungsverordnung 2026 (S.I. 2026/1236)",
   "seo_title": "Libya Sanctions Amendment 2026: S.I. 2026/1236",
@@ -90903,6 +92020,290 @@
    "source": "HTML, 2 Quelle(n), 44419 Zeichen, gekürzt auf 44631",
    "dropped": 3,
    "tokens": 43179
+  }
+ },
+ "uksecuritisation-2026-11-25-regulators-implement-growth-friendly-securitisation-reforms": {
+  "h1": "UK-Verbriefungsreform: PRA und FCA vereinfachen Regeln (CP26/6)",
+  "seo_title": "UK Verbriefungsreform PRA FCA: Neue Regeln 2026",
+  "meta_description": "PRA und FCA vereinfachen die UK-Verbriefungsregeln: weniger Templates, flexible Due Diligence, 5 % Risikoselbstbehalt, Ausnahmen beim Wiederverbriefungsverbot.",
+  "lead": "PRA und FCA haben am 25.11.2026 überarbeitete Verbriefungsregeln veröffentlicht. Die PRA-Regeln sind final, die FCA-Regeln near-final, bis HM Treasury die zugehörige Rechtsverordnung erlassen hat.",
+  "aka": [
+   "UK Securitisation Reform",
+   "FCA CP26/6",
+   "SECN Reform",
+   "UK SR 2024",
+   "PRA FCA Verbriefung Reform"
+  ],
+  "summary": "PRA und FCA haben überarbeitete Verbriefungsregeln veröffentlicht, die verhältnismäßiger und weniger detailliert vorschreibend sein sollen. Investoren und Emittenten sollen beim Verstehen und Offenlegen von Risiken denselben Standards unterliegen, ohne dass Details vorgeschrieben werden[1].\n\nBeim Risikoselbstbehalt gibt es flexiblere Optionen. Firmen müssen aber weiterhin mindestens 5 % des Werts der Verbriefung im Risiko halten[1].\n\nBestimmte einfache und umsichtige Wiederverbriefungen zur Deckung des Finanzierungs- und Liquiditätsbedarfs werden zugelassen. Das Verbot der breiteren Praxis bleibt bestehen[1].\n\nNach Schätzung sinken die Branchenkosten über die nächsten zehn Jahre um rund 168 Mio. £. Die Kostenanalyse steht im FCA Consultation Paper CP26/6[1].\n\nDie PRA hat finale Regeln veröffentlicht. Die FCA-Regeln sind near-final, weil HM Treasury die zugehörige Rechtsverordnung (statutory instrument) vorgelegt, aber noch nicht erlassen hat. Die FCA will ihre Regeln kurz nach dem Erlass final machen und erwartet keine wesentlichen Änderungen[1].",
+  "overview": [
+   "Die Bank of England meldet, dass PRA und FCA am 25.11.2026 überarbeitete Verbriefungsregeln veröffentlicht haben. Ziel ist, den Beitrag der Verbriefung zum Wirtschaftswachstum zu stützen. Die Anforderungen sollen verhältnismäßiger und weniger vorschreibend werden, damit unnötige Kosten sinken und die Finanzstabilität erhalten bleibt. Die Meldung verweist auf ein Policy Statement mit den vollständigen Regeln. Dieses liegt der Seite nicht vor[1].",
+   "Inhaltlich nennt die Meldung drei Säulen: vereinfachte Due-Diligence- und Transparenzanforderungen, flexiblere Optionen beim Risikoselbstbehalt bei mindestens 5 % und begrenzte Ausnahmen vom Wiederverbriefungsverbot. Die Detailausgestaltung lässt sich aus dem Konsultationspapier CP26/6 vom 17.02.2026 ablesen. Es zeigt den Vorschlag, der der Reform zugrunde liegt. Die finalen Regeln können davon abweichen[1, 2]."
+  ],
+  "facts": [
+   {
+    "label": "Veröffentlicht",
+    "value": "25.11.2026 durch PRA und FCA [1]"
+   },
+   {
+    "label": "Status PRA",
+    "value": "Finale Regeln [1]"
+   },
+   {
+    "label": "Status FCA",
+    "value": "Near-final, Rechtsverordnung von HM Treasury noch nicht erlassen [1]"
+   },
+   {
+    "label": "Risikoselbstbehalt",
+    "value": "Mindestens 5 % des Verbriefungswerts bleiben im Risiko [1]"
+   },
+   {
+    "label": "Geschätzte Kostenersparnis",
+    "value": "Rund 168 Mio. £ über zehn Jahre [1]"
+   },
+   {
+    "label": "Vorläufer",
+    "value": "FCA CP26/6 vom 17.02.2026, Frist bis 18.05.2026 [2]"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Banken",
+    "note": "Originatoren, Sponsoren, Investoren",
+    "detail": "Betroffen sind zugelassene Firmen, die als Investoren oder Hersteller (Originatoren, Sponsoren, ursprüngliche Kreditgeber) im Verbriefungsmarkt tätig sind[2].",
+    "status": "betroffen"
+   },
+   {
+    "name": "Asset Manager",
+    "note": "Institutionelle Investoren",
+    "detail": "Die Due-Diligence-Regeln für institutionelle Investoren werden vereinfacht. Das betrifft auch Verwalter als delegierte Vermögensverwalter[2].",
+    "status": "betroffen"
+   },
+   {
+    "name": "Nicht zugelassene SSPEs",
+    "note": "Originatoren, Kreditgeber, SSPEs",
+    "detail": "Das Konsultationspapier nennt nicht zugelassene Einheiten, die nach SECN als Originator, Kreditgeber oder SSPE handeln, als Adressaten[2].",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Meldung, Kernpunkt 1",
+    "title": "Einfachere Due Diligence und Transparenz",
+    "text": "PRA und FCA vereinfachen die Anforderungen an Due Diligence und Transparenz. Investoren und Emittenten sollen beim Verstehen und Offenlegen von Risiken denselben Standards unterliegen, ohne zu detailliert vorgeschrieben zu bekommen, wie. Institute müssen ihre bestehenden Prozesse gegen die finalen Regeln abgleichen[1]."
+   },
+   {
+    "ref": "Meldung, Kernpunkt 2",
+    "title": "Flexiblere Optionen beim Risikoselbstbehalt",
+    "text": "Es gibt flexiblere Möglichkeiten, den Selbstbehalt zu halten. Mindestens 5 % des Werts der Verbriefung müssen aber im Risiko bleiben. Hersteller prüfen, welche neue Option zu ihrer Struktur passt[1]."
+   },
+   {
+    "ref": "Meldung, Kernpunkt 3",
+    "title": "Begrenzt zugelassene Wiederverbriefungen",
+    "text": "Einige einfache und umsichtige Wiederverbriefungen sind zulässig, um Finanzierungs- und Liquiditätsbedarf zu decken. Das Verbot der breiteren Praxis besteht fort. Institute müssen prüfen, ob ihre Struktur unter die Ausnahme fällt[1]."
+   },
+   {
+    "ref": "CP26/6, Kap. 3",
+    "title": "Konsultationsvorschlag: Verifikation entfällt",
+    "text": "Im Entwurf entfällt die Pflicht, die Einhaltung von Kreditvergabe-, Transparenz- und Risikoselbstbehaltsregeln durch Hersteller zu verifizieren. Investoren sollen sich vergewissern, dass ausreichende Informationen vorliegen, und bei nicht britischen Herstellern eine angemessene Interessenangleichung prüfen. Die finalen Regeln liegen der Seite nicht vor[2]."
+   },
+   {
+    "ref": "CP26/6, Kap. 3",
+    "title": "Konsultationsvorschlag: Laufende Überwachung",
+    "text": "Der Entwurf streicht vorgeschriebene Stresstests und detaillierte interne Berichtspflichten an das Leitungsorgan. Die Überwachung soll dem Risikoprofil entsprechen. Die Kreditqualitätsmerkmale in SECN 4.4.1R(1)(a) bis (k) werden zu Guidance in SECN 4.4.1A G[2]."
+   },
+   {
+    "ref": "CP26/6, Kap. 4",
+    "title": "Konsultationsvorschlag: Weniger Templates",
+    "text": "Entfallen sollen die Templates SECN 11 und 12 Anhänge 3, 4, 7 und 9 (Gewerbeimmobilien, Unternehmen, Kreditkarten, Esoteric) sowie Anhänge 11 und 12 bis 15. Beibehalten werden Templates für Wohnimmobilien, Auto, Verbraucher, Leasing und notleidende Forderungen, angeglichen an die Bank of England. Neu ist ein Template für CLOs (Anhang 4A)[2]."
+   },
+   {
+    "ref": "CP26/6, Kap. 4",
+    "title": "Konsultationsvorschlag: Format und Einzelkredite",
+    "text": "Der XML-Zwang soll entfallen. Verlangt wird jedes elektronische, maschinenlesbare Format, SECN 12 soll ganz gestrichen werden. Verbriefungen mit nur einer Forderung sollen vom Template für zugrunde liegende Forderungen befreit werden[2]."
+   }
+  ],
+  "todos": [
+   "Policy Statement und finale PRA-Regeln beschaffen und gegen den eigenen Verbriefungsbestand abgleichen.",
+   "Due-Diligence- und Transparenzprozesse auf Anpassungsbedarf gegenüber den vereinfachten Anforderungen prüfen.",
+   "Erlass der Rechtsverordnung von HM Treasury und die finalen FCA-Regeln beobachten.",
+   "Strukturen zum Risikoselbstbehalt und zur Wiederverbriefung gegen die neuen Optionen und Ausnahmen prüfen."
+  ],
+  "timeline": [
+   {
+    "date": "17.02.2026",
+    "label": "FCA CP26/6 veröffentlicht",
+    "kind": "schritt"
+   },
+   {
+    "date": "18.05.2026",
+    "label": "Konsultationsfrist CP26/6",
+    "kind": "frist"
+   },
+   {
+    "date": "25.11.2026",
+    "label": "PRA final, FCA near-final",
+    "kind": "kern"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Meldung der Bank of England vom 25.11.2026",
+    "items": [
+     "PRA und FCA haben überarbeitete Regeln veröffentlicht, die den Beitrag der Verbriefung zum Wachstum stützen sollen[1].",
+     "Die Anforderungen werden verhältnismäßiger und weniger vorschreibend, bei gewahrter Finanzstabilität[1].",
+     "Die Reform soll die Branchenkosten über zehn Jahre um rund 168 Mio. £ senken[1]."
+    ]
+   },
+   {
+    "heading": "Kernänderungen",
+    "items": [
+     "Due Diligence und Transparenz werden vereinfacht, Investoren und Emittenten unterliegen denselben Standards[1].",
+     "Der Risikoselbstbehalt wird flexibler, mindestens 5 % bleiben im Risiko[1].",
+     "Einfache und umsichtige Wiederverbriefungen werden zugelassen, das übrige Verbot bleibt[1]."
+    ]
+   },
+   {
+    "heading": "Verfahrensstand",
+    "items": [
+     "Die PRA hat finale Regeln veröffentlicht[1].",
+     "Die FCA-Regeln sind near-final, weil die Rechtsverordnung von HM Treasury vorgelegt, aber nicht erlassen ist[1].",
+     "Die FCA will die Regeln kurz nach dem Erlass final machen und erwartet keine wesentlichen Änderungen[1]."
+    ]
+   },
+   {
+    "heading": "CP26/6 Kap. 3: Due Diligence (Entwurf)",
+    "items": [
+     "Die Verifikation von Kreditvergabe, Transparenz und Risikoselbstbehalt entfällt. Investoren müssen sich vergewissern, dass ausreichende Informationen und laufende Informationen verfügbar sind[2].",
+     "Bei nicht britischen Herstellern müssen Investoren eine ausreichende Interessenangleichung sicherstellen, sonst sollen sie nicht investieren[2].",
+     "Die Listen struktureller Merkmale und die Prüfung des STS-Status entfallen als Pflicht. Stresstests und detaillierte interne Berichtspflichten entfallen[2]."
+    ]
+   },
+   {
+    "heading": "CP26/6 Kap. 4: Transparenz (Entwurf)",
+    "items": [
+     "Templates für Gewerbeimmobilien, Unternehmen, Kreditkarten, Esoteric und ABCP sowie Investorenbericht- und Insider-Templates sollen entfallen[2].",
+     "Beibehalten werden Templates für Wohnimmobilien, Auto, Verbraucher, Leasing und notleidende Forderungen, angeglichen an die Bank of England. Die Felderzahl sinkt, etwa bei Wohnimmobilien von 107 auf 96[2].",
+     "ABCP-Forderungsdaten sollen monatlich aggregiert bereitgestellt werden[2]."
+    ]
+   },
+   {
+    "heading": "Weitere Kapitel des CP26/6",
+    "items": [
+     "Das CP enthält Kapitel zu STS-Notifications, Wiederverbriefung, Kreditvergabe, L-förmigem Risikoselbstbehalt und Umsetzung. Der Quelltext liegt der Seite nur bis Kapitel 4 vor[2]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Sind die neuen UK-Verbriefungsregeln schon in Kraft?",
+    "a": "Die PRA-Regeln sind final. Die FCA-Regeln sind near-final, bis HM Treasury die Rechtsverordnung erlässt. Ein Geltungsbeginn steht nicht in der Quelle[1]."
+   },
+   {
+    "q": "Ändert sich die 5-%-Selbstbehaltsquote?",
+    "a": "Nein. Es gibt flexiblere Optionen, aber mindestens 5 % des Verbriefungswerts müssen im Risiko bleiben[1]."
+   },
+   {
+    "q": "Ist Wiederverbriefung künftig erlaubt?",
+    "a": "Nur teilweise. Einfache und umsichtige Wiederverbriefungen für Finanzierungs- und Liquiditätsbedarf sind zugelassen, das Verbot der breiteren Praxis bleibt[1]."
+   }
+  ],
+  "impact": "hoch",
+  "open_points": [
+   "Das Policy Statement liegt nicht vor. Finale Details zu Due Diligence, Templates und Wiederverbriefung sind nicht belegt, das CP26/6 zeigt nur den Entwurfsstand.",
+   "Geltungsbeginn und Übergangsfristen sind nicht genannt.",
+   "Von CP26/6 liegen nur die Kapitel 1 bis 4 vor, Kapitel 5 bis 10 fehlen."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Due-Diligence-Kontrollen für Verbriefungsinvestments",
+     "change": "Die Reform vereinfacht die Due-Diligence-Anforderungen. Investoren und Emittenten sollen beim Verstehen und Offenlegen von Risiken denselben Standards unterliegen. Bestehende Kontrollen können daher zu detailliert sein oder anzupassen sein[1].",
+     "steps": [
+      "Das Institut gleicht seine Due-Diligence-Checkliste für Verbriefungspositionen gegen die finalen PRA-Regeln und das Policy Statement ab und hält Abweichungen in einer Lückenliste fest.",
+      "Compliance entscheidet, welche Prüfschritte entfallen oder risikoorientiert angepasst werden, und dokumentiert die Begründung.",
+      "Das Institut bestätigt, dass die Kontrolle weiterhin das Verständnis der Risiken nachweist."
+     ]
+    },
+    {
+     "name": "Nachweis des Risikoselbstbehalts von mindestens 5 %",
+     "change": "Es gibt flexiblere Optionen, die 5 % bleiben als Untergrenze bestehen. Die Kontrollen müssen die neuen Optionen abbilden, ohne die Untergrenze zu unterschreiten[1].",
+     "steps": [
+      "Hersteller prüfen anhand des Policy Statements, welche Optionen zulässig sind, und vermerken die gewählte Option je Transaktion.",
+      "Das Institut stellt sicher, dass in jeder Option mindestens 5 % des Verbriefungswerts im Risiko bleiben, und belegt dies durch eine Berechnung.",
+      "Compliance legt fest, wie die Einhaltung laufend überwacht wird."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Offenlegung und Transparenzberichterstattung von Verbriefungen",
+     "change": "Die Transparenzanforderungen werden vereinfacht. Das Konsultationspapier sah weniger Templates und kein XML-Format vor. Ob das final so gilt, steht im Policy Statement[1, 2].",
+     "steps": [
+      "Das Institut klärt anhand des Policy Statements, welche Templates im Berichtsprozess künftig noch erforderlich sind.",
+      "Die IT bewertet, ob Berichtsabläufe und Datenformate geändert werden müssen, und plant die Umstellung.",
+      "Das Institut legt fest, ab wann der neue Ablauf gelten soll, sobald die FCA-Regeln final sind."
+     ]
+    },
+    {
+     "name": "Prüfung von Wiederverbriefungsvorhaben",
+     "change": "Einfache, umsichtige Wiederverbriefungen für Finanzierungs- und Liquiditätsbedarf sind künftig zulässig, das übrige Verbot bleibt. Geplante Vorhaben müssen gegen die Ausnahmen geprüft werden[1].",
+     "steps": [
+      "Das Produktmanagement erfasst bestehende und geplante Wiederverbriefungen.",
+      "Die Rechtsabteilung prüft anhand der finalen Regeltexte, ob die Ausnahmevoraussetzungen erfüllt sind, und dokumentiert das Ergebnis.",
+      "Das Institut entscheidet, ob eine Struktur nach den neuen Regeln verfolgt wird."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Verbriefungsrichtlinie und Investmentrichtlinie",
+     "change": "Interne Regelwerke zu Due Diligence, Transparenz und Risikoselbstbehalt müssen an die vereinfachten Regeln angepasst werden. Das gilt, sobald die finalen Texte vorliegen[1].",
+     "steps": [
+      "Compliance identifiziert die Regelwerke mit Verweisen auf bisherige Detailpflichten.",
+      "Die Rechtsabteilung formuliert die Änderungen nach den finalen Regeln und legt sie dem Vorstand vor.",
+      "Das Institut schult betroffene Mitarbeiter zu den geänderten Vorgaben."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Gleicht Prozesse und Kontrollen mit den finalen Regeln ab und verfolgt den Erlass der Rechtsverordnung.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Rechtsabteilung",
+     "detail": "Wertet das Policy Statement aus und prüft Wiederverbriefungs- und Selbstbehaltsstrukturen.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Produktmanagement / Fachbereiche",
+     "detail": "Bewertet Emissions- und Investitionsstrukturen gegen die neuen Optionen.",
+     "workload": "mittel"
+    },
+    {
+     "name": "IT",
+     "detail": "Passt Berichtsabläufe und Datenformate an, falls Templates und Formate entfallen oder sich ändern.",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, bankofengland.co.uk",
+    "url": "https://www.bankofengland.co.uk/news/2026/november/regulators-implement-growth-friendly-securitisation-reforms"
+   },
+   {
+    "label": "cp26-6",
+    "url": "https://www.fca.org.uk/publication/consultation/cp26-6.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-02",
+   "model": "sonnet",
+   "source": "HTML, 2 Quelle(n), 569150 Zeichen, gekürzt auf 74554",
+   "dropped": 0,
+   "tokens": 36170
   }
  },
  "uksmcr-2026-10-22-fca-konsultiert-sm-cr-phase-2-certification-regime-soll-entfallen-cp26-37": {
