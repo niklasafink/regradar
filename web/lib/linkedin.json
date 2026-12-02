@@ -344,6 +344,36 @@
    "doppelt": [],
    "fmt": 5,
    "model": "google/gemini-2.5-flash"
+  },
+  "2026-12-03": {
+   "window": [
+    "2026-12-02"
+   ],
+   "keys": [
+    "circular-cssf-22-821-as-amended-by-circulars-cssf-23-845-cssf-24-865-cssf-25-897",
+    "helvetia-schweizerische-versicherungsgesellschaft-ag-direktion-fuer-deutschland",
+    "lohnfortzahlungskasse-aurich-vvag-i-l",
+    "vollstaendiges-aus-fuer-bait-zum-jahresende"
+   ],
+   "hook": "BAIT fällt zum Jahresende ganz weg, und ab 01.01.2027 greift DORA für weitere Institute.",
+   "folge": "Die BaFin hebt die BAIT zum Jahresende 2026 auf. Institute, die noch nach BAIT arbeiten, müssen ihr IKT-Risikomanagement auf DORA ausrichten; für weitere Institute gilt DORA ab 01.01.2027.",
+   "cover": "BaFin: BAIT wird zum Jahresende 2026 aufgehoben",
+   "zeilen": [
+    "CSSF: Rundschreiben 22/821 zum Long Form Report durch 26/918 aktualisiert",
+    "BaFin: Helvetia Deutschland verzichtet auf Erlaubnis, Widerruf erfolgt",
+    "BaFin: Liquidation der Lohnfortzahlungskasse Aurich beendet, Verein erloschen"
+   ],
+   "frage": "Welche Bereiche stellen Sie bis Jahresende von BAIT auf DORA um, und wo hakt es noch?",
+   "top": "vollstaendiges-aus-fuer-bait-zum-jahresende",
+   "kern": {
+    "vollstaendiges-aus-fuer-bait-zum-jahresende": "Die BaFin hebt die BAIT zum Jahresende 2026 auf, da DORA sie ablöst; weitere Institute fallen ab 01.01.2027 unter DORA.",
+    "circular-cssf-22-821-as-amended-by-circulars-cssf-23-845-cssf-24-865-cssf-25-897": "Die CSSF aktualisiert das Rundschreiben zu Long Form Report und Selbstbeurteilungsfragebogen; Details zu 26/918 stehen nur in den PDFs.",
+    "helvetia-schweizerische-versicherungsgesellschaft-ag-direktion-fuer-deutschland": "Die deutsche Niederlassung der Helvetia Schweiz hat den Betrieb eingestellt; die BaFin widerruft die Erlaubnis nach Verzicht des Unternehmens.",
+    "lohnfortzahlungskasse-aurich-vvag-i-l": "Die Liquidation der Lohnfortzahlungskasse Aurich VVaG ist beendet, der Verein ist erloschen."
+   },
+   "doppelt": [],
+   "fmt": 5,
+   "model": "google/gemini-2.5-flash"
   }
  }
 }
