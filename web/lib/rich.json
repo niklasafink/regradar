@@ -77348,6 +77348,298 @@
    "tokens": 16137
   }
  },
+ "ukcrypto-2026-02-04-cryptoassets-regulations-2026-neue-regulierte-taetigkeiten-ab-25-10-2027": {
+  "h1": "Cryptoassets Regulations 2026: Kryptowerte-Regime (SI 2026/102)",
+  "seo_title": "Cryptoassets Regulations 2026 (SI 2026/102) UK",
+  "meta_description": "UK-Verordnung SI 2026/102 vom 04.02.2026: Kryptowerte-Tätigkeiten, Offenlegung und Marktmissbrauch unter FSMA, voll gültig ab 25.10.2027.",
+  "lead": "Das UK Treasury hat am 04.02.2026 die Financial Services and Markets Act 2000 (Cryptoassets) Regulations 2026 erlassen. Sie gelten voll ab 25.10.2027; Zulassungsanträge und FCA-Vorbereitungsbefugnisse sind früher möglich.",
+  "aka": [
+   "SI 2026/102",
+   "UK Cryptoassets Regulations 2026",
+   "FSMA Cryptoassets Order",
+   "UK Kryptowerte-Regulierung",
+   "Qualifying cryptoassets UK"
+  ],
+  "summary": "Die Regulations treten grundsätzlich am 25.10.2027 (full commencement day) in Kraft. Für Vorbereitung gelten sie bereits 21 Tage nach dem Tag nach Erlass: Die FCA darf Regeln, Leitlinien und Weisungen erlassen, und Anträge auf Part 4A permission, Änderung, Finanzpromotion-Genehmigung (Section 55NA) und Genehmigung nach Part 5 können gestellt und entschieden werden[2].\n\nÖffentliche Angebote von qualifying cryptoassets im Vereinigten Königreich sind verboten, außer es greift eine Ausnahme in Schedule 1 Part 1. Ab einer Gegenleistung von mindestens £500.000 muss wesentliche Information auch bei Ausnahmeangeboten offengelegt werden[2].\n\nDisclosure documents müssen Pflichtinhalte enthalten (Rechte, Technologie, Governance, Risiken, Stabilisierungsmechanismen, Interessenkonflikte, Basiswerte). Verantwortliche haften für unwahre oder irreführende Angaben und fehlende Pflichtangaben[2].\n\nEin Marktmissbrauchsregime verbietet Insiderhandel, unrechtmäßige Offenlegung und Marktmanipulation bei Kryptowerten und verwandten Instrumenten. Plattformbetreiber, Principal- und Agent-Händler sowie Arrangeure müssen wirksame Systeme zur Verhinderung, Aufdeckung und Unterbindung unterhalten und Verdachtsfälle dem Plattformbetreiber melden[2].\n\nArbeitgeber mit Tätigkeiten nach Chapter 2B der Regulated Activities Order müssen einen unabhängigen internen Hinweisgeberkanal einrichten. Teil 3 ändert die Regulated Activities Order, Teil 7 enthält Spar- und Übergangsregeln[2].",
+  "overview": [
+   "Die Verordnung ist ein Statutory Instrument (2026 No. 102) auf Grundlage des Financial Services and Markets Act 2000. Sie macht Kryptowerte-Tätigkeiten zu regulierten Tätigkeiten, indem sie die Regulated Activities Order um ein neues Chapter 2B (Cryptoassets) ergänzt, und legt designated activities für öffentliche Angebote, Börsenzulassungen und Marktmissbrauch fest[2].",
+   "Die FCA erhält weitreichende Befugnisse für designated activity rules. Die Verordnung gibt Rahmen und Verbote vor, Details zu Offenlegungsdokumenten, Rücktrittsrechten, Meldungen und Insiderlisten folgen in FCA-Regeln. Der verfügbare Quelltext ist gekürzt; Teile 3 bis 8 und die Schedules sind nur teilweise wiedergegeben[1, 2]."
+  ],
+  "facts": [
+   {
+    "label": "Kennung",
+    "value": "SI 2026/102"
+   },
+   {
+    "label": "Erlassen",
+    "value": "04.02.2026"
+   },
+   {
+    "label": "Volles Inkrafttreten",
+    "value": "25.10.2027 (full commencement day)"
+   },
+   {
+    "label": "Frühere Wirkung",
+    "value": "21 Tage nach dem Tag nach Erlass, für FCA-Vorbereitung und Anträge"
+   },
+   {
+    "label": "Schwelle Offenlegung",
+    "value": "Gegenleistung ab £500.000 bei Ausnahmeangeboten"
+   },
+   {
+    "label": "Geltungsgebiet",
+    "value": "England und Wales, Schottland, Nordirland"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Kryptodienstleister",
+    "note": "Handelsplattformen, Händler, Arrangeure",
+    "detail": "Brauchen Part 4A permission für neue Tätigkeiten nach Chapter 2B und müssen Systeme gegen Marktmissbrauch betreiben.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Emittenten",
+    "note": "Anbieter von Kryptowerten, Stablecoins",
+    "detail": "Öffentliche Angebote im UK sind nur mit Ausnahme zulässig; Disclosure documents und Haftung nach Reg. 13 und 14.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Banken",
+    "note": "bei Kryptoaktivitäten im UK",
+    "detail": "Betroffen, soweit sie Tätigkeiten nach Chapter 2B ausüben oder Kryptowerte-bezogene Instrumente handeln.",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Reg. 1",
+    "title": "Zweistufiges Inkrafttreten",
+    "text": "Volles Inkrafttreten am 25.10.2027. Zur Vorbereitung gilt die Verordnung schon nach Ablauf von 21 Tagen ab dem Tag nach Erlass: FCA darf Regeln, Leitlinien und Weisungen erlassen, Anträge auf Part 4A permission, deren Änderung, Section 55NA und Part 5 können gestellt und entschieden werden[2].",
+    "kind": ""
+   },
+   {
+    "ref": "Reg. 5, 10",
+    "title": "Verbot öffentlicher Angebote",
+    "text": "Ein Angebot liegt vor, wenn eine Mitteilung genug Information über Kryptowert und Bedingungen für eine Kaufentscheidung enthält; Platzierung über Intermediäre zählt mit. Angebote an Personen im UK sind unzulässig, außer eine Ausnahme aus Schedule 1 Part 1 oder eine Kombination solcher Ausnahmen greift. Handelsmitteilungen und Staking-Kommunikation zählen nicht[2]."
+   },
+   {
+    "ref": "Reg. 7, 8",
+    "title": "Designated activities",
+    "text": "Designated activities sind Angebot, Werbung, Offenlegung zu Angeboten, Stablecoin-Information sowie Beantragen, Bewerben, Offenlegen und Vornehmen der Zulassung zum Handel auf einer qualifying cryptoasset trading platform. Die FCA kann dafür Regeln setzen, auch für bereits angebotene oder zugelassene Kryptowerte[2]."
+   },
+   {
+    "ref": "Reg. 11",
+    "title": "Offenlegung ab £500.000",
+    "text": "Bei Ausnahmeangeboten mit Gegenleistung von mindestens £500.000 muss wesentliche Information, die mündlich oder schriftlich an Interessenten gerichtet wird, in das Disclosure document oder sonst allen Adressaten offengelegt werden. Verbundene Angebote derselben Art der letzten 12 Monate werden zusammengerechnet[2]."
+   },
+   {
+    "ref": "Reg. 13, 14",
+    "title": "Inhalt und Haftung Disclosure document",
+    "text": "Pflichtinhalt: Rechte, Technologie, Governance, Schaffung und Verteilung, Interessenkonflikte, Risiken, Stabilisierungsmechanismen, Angaben zu Verantwortlichen, Emittent und Kontrolle sowie Basiswerte. Verantwortliche haften für unwahre oder irreführende Angaben und Auslassungen; Zusammenfassungen nur bei Irreführung oder fehlenden Schlüsselinformationen. Kausalität setzt Vertrauen auf das Dokument voraus[2]."
+   },
+   {
+    "ref": "Reg. 15",
+    "title": "Rücktrittsrechte",
+    "text": "Käufer können die Annahme nach FCA-Regeln widerrufen. Die Regeln können Informationspflichten vorsehen und Geschäfte bei Verstoß für nichtig oder nicht durchsetzbar erklären[2]."
+   },
+   {
+    "ref": "Reg. 18, 19, 22 bis 29",
+    "title": "Marktmissbrauch",
+    "text": "Inside information ist präzise, nicht öffentlich und geeignet, den Preis erheblich zu beeinflussen. Verboten sind Insiderhandel, Empfehlungen, unrechtmäßige Offenlegung und Marktmanipulation einschließlich Versuch. Ausnahmen gelten für legitimate cryptoasset market practice und Journalismus, nicht bei Vorteil oder Irreführungsabsicht[2]."
+   },
+   {
+    "ref": "Reg. 30 bis 32",
+    "title": "Systeme, Meldungen, Insiderlisten",
+    "text": "Plattformbetreiber, Principal- und Agent-Händler und Arrangeure müssen wirksame Systeme gegen Marktmissbrauch betreiben. Bei begründetem Verdacht ist der Plattformbetreiber unverzüglich zu informieren. Insiderlisten und Informationsaustausch regelt die FCA näher[2]."
+   },
+   {
+    "ref": "Reg. 26, 27",
+    "title": "Ad-hoc-Publizität",
+    "text": "Relevante Personen müssen Insiderinformationen, die sie unmittelbar betreffen, nach FCA-Regeln unverzüglich veröffentlichen; Aufschub ist unter FCA-Bedingungen möglich[2]."
+   },
+   {
+    "ref": "Reg. 35",
+    "title": "Hinweisgeberkanal",
+    "text": "Arbeitgeber mit Tätigkeiten nach Chapter 2B müssen interne Verfahren mit unabhängigem Kanal für Meldungen von Verstößen gegen Part 2 und FCA-Regeln haben[2]."
+   },
+   {
+    "ref": "Reg. 38",
+    "title": "FCA-Auskunftsrechte",
+    "text": "Die FCA kann von Personen ohne sonstige Pflicht schriftlich Informationen und Dokumente verlangen, mit Frist, Ort, Form und Verifizierung[2]."
+   }
+  ],
+  "todos": [
+   "Prüfen, ob eigene Tätigkeiten unter Chapter 2B der Regulated Activities Order fallen, und Part 4A permission planen.",
+   "Angebote und Zulassungen von Kryptowerten gegen Schedule 1 und die £500.000-Schwelle prüfen.",
+   "Systeme gegen Insiderhandel und Manipulation sowie Meldewege zum Plattformbetreiber aufbauen.",
+   "Interne Hinweisgeberkanäle nach Reg. 35 einrichten."
+  ],
+  "timeline": [
+   {
+    "date": "04.02.2026",
+    "label": "Erlass SI 2026/102",
+    "kind": "kern"
+   },
+   {
+    "date": "25.10.2027",
+    "label": "Volles Inkrafttreten",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Teil 1 General",
+    "items": [
+     "Reg. 1: Volles Inkrafttreten am 25.10.2027; Vorbereitungsbefugnisse und Antragstellung früher[2].",
+     "Reg. 2: Definitionen, u. a. qualifying cryptoasset und qualifying stablecoin verweisen auf die Regulated Activities Order[2]."
+    ]
+   },
+   {
+    "heading": "Teil 2 Kapitel 1 Öffentliche Angebote und Zulassungen",
+    "items": [
+     "Reg. 3 bis 6: Definitionen von Werbung, Verantwortlichem, Angebot und Disclosure document[2].",
+     "Reg. 7 bis 9: Designated activities und FCA-Regelungsbefugnis[2].",
+     "Reg. 10 und 11: Verbot mit Ausnahmen und Offenlegung ab £500.000[2].",
+     "Reg. 12 bis 16: Dokumentinhalt, Haftung, Rücktritt, Anwendung von Section 85 FSMA[2]."
+    ]
+   },
+   {
+    "heading": "Teil 2 Kapitel 2 Marktmissbrauch",
+    "items": [
+     "Reg. 17 bis 19: Definitionen, Insiderinformation, Marktmanipulation einschließlich Beispielen[2].",
+     "Reg. 22 bis 29: Verbote und Ausnahmen, Ad-hoc-Publizität und Aufschub[2].",
+     "Reg. 30 bis 34: Systeme, Insiderlisten, Informationsaustausch, Protected disclosures, legitimate market practice[2]."
+    ]
+   },
+   {
+    "heading": "Teil 2 Kapitel 3 Allgemeine Vorschriften",
+    "items": [
+     "Reg. 35 bis 39: Hinweisgeber, Befreiungen, FCA-Weisungen, Auskunftsrechte, gemeinsame Haftung[2]."
+    ]
+   },
+   {
+    "heading": "Teile 3 bis 8 und Schedules",
+    "items": [
+     "Teil 3 ändert die Regulated Activities Order; Teile 4 und 5 den Act und die Financial Promotion Order; Teil 6 weitere Rechtsakte[2].",
+     "Teil 7 enthält Spar- und Übergangsregeln, u. a. temporäre Befreiung für Altverträge; Teil 8 eine Überprüfung[2].",
+     "Schedule 1 regelt Ausnahmen vom Angebotsverbot, Schedule 2 Haftungsbefreiungen[2]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Ab wann gilt die Verordnung?",
+    "a": "Voll ab 25.10.2027. Für FCA-Regeln und Anträge auf Zulassung gilt sie früher, 21 Tage nach dem Tag nach Erlass am 04.02.2026[2]."
+   },
+   {
+    "q": "Wann sind öffentliche Angebote erlaubt?",
+    "a": "Nur bei Ausnahmen aus Schedule 1 Part 1. Ab £500.000 Gegenleistung gilt dennoch eine Offenlegungspflicht[2]."
+   },
+   {
+    "q": "Wer muss Marktmissbrauchssysteme haben?",
+    "a": "Inhaber einer Part 4A permission für Plattformbetrieb, Principal- und Agent-Handel oder Arrangieren von Kryptowerten bzw. verwandten Instrumenten[2]."
+   }
+  ],
+  "impact": "hoch",
+  "open_points": [
+   "Quelltext gekürzt: Inhalte von Teil 3 ab Art. 9M ff., Teilen 4 bis 8 und Schedules 1 und 2 liegen nicht vollständig vor.",
+   "Konkrete Ausnahmen, Fristen der Übergangsregeln und FCA-Regeln sind aus der Quelle nicht belegt."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Systeme gegen Insiderhandel und Marktmanipulation",
+     "change": "Reg. 30 verlangt wirksame Vorkehrungen zur Verhinderung, Aufdeckung und Unterbindung von Insiderhandel, Manipulation und Versuchen für Inhaber der Permissions für Plattformbetrieb, Principal- und Agent-Handel und Arrangieren.",
+     "steps": [
+      "Das Institut bestimmt, welche Permissions nach Reg. 30 Abs. 1 betroffen sind.",
+      "Die Handelsüberwachung wird auf Muster nach Reg. 19 Abs. 2 ausgerichtet, etwa Layering und Störung der Plattform.",
+      "Ein Verdachtsmeldeprozess an den Plattformbetreiber wird mit unverzüglicher Meldung (Reg. 30 Abs. 3) dokumentiert.",
+      "Ergebnis ist ein nachweisbares Kontrollkonzept, das FCA-Regeln nach Erlass nachgezogen wird."
+     ]
+    },
+    {
+     "name": "Insiderlisten und Ad-hoc-Publizität",
+     "change": "Reg. 26, 27 und 31 ermöglichen FCA-Regeln zu Veröffentlichung, Aufschub und Insiderlisten für relevante Personen.",
+     "steps": [
+      "Das Institut klärt, ob es als relevante Person (Emittent, Anbieter, Plattformbetreiber, Händler) gilt.",
+      "Ein Verfahren zur Erfassung von Insidern und Meldung an die FCA wird vorbereitet.",
+      "Ein Prozess zur Entscheidung über Aufschub der Veröffentlichung wird mit Dokumentationspflicht definiert."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Prüfung öffentlicher Angebote von Kryptowerten",
+     "change": "Angebote im UK sind nach Reg. 10 verboten, wenn keine Ausnahme aus Schedule 1 Part 1 vorliegt; ab £500.000 gelten Offenlegungspflichten nach Reg. 11.",
+     "steps": [
+      "Verantwortliche prüfen vor jedem Angebot die Anwendbarkeit der Ausnahmen und die Zusammenrechnung verbundener Angebote der letzten 12 Monate.",
+      "Offenlegungsdokumente werden nach Reg. 13 mit allen Pflichtinhalten erstellt.",
+      "Die Haftungsrisiken nach Reg. 14 werden dokumentiert und Freigaben durch Recht und Compliance eingeholt."
+     ]
+    },
+    {
+     "name": "Zulassungsantrag Part 4A permission",
+     "change": "Anträge können bereits vor 25.10.2027 gestellt werden, damit Tätigkeiten ab Stichtag erlaubt sind.",
+     "steps": [
+      "Das Institut erstellt eine Liste der Tätigkeiten nach Chapter 2B.",
+      "Ein Antragszeitplan wird mit FCA-Vorbereitungsregeln abgestimmt.",
+      "Genehmigungen nach Part 5 und Section 55NA werden mitgeplant."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Whistleblowing-Richtlinie",
+     "change": "Reg. 35 verlangt interne Verfahren mit unabhängigem Kanal für Verstöße gegen Part 2 und FCA-Regeln.",
+     "steps": [
+      "Die Richtlinie wird um Kryptowerte-Verstöße erweitert.",
+      "Ein unabhängiger Meldekanal wird benannt und kommuniziert.",
+      "Mitarbeiter und Worker nach Employment Rights Act werden geschult."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Marktmissbrauchskontrollen, Insiderlisten, Verdachtsmeldungen und Antragsvorbereitung.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Rechtsabteilung",
+     "detail": "Angebotsausnahmen, Disclosure documents, Haftung und Übergangsregeln.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Vorstand / Aufsichtsrat",
+     "detail": "Entscheidung über Markteintritt oder Anpassung des Geschäftsmodells im UK.",
+     "workload": "mittel"
+    },
+    {
+     "name": "IT",
+     "detail": "Handelsüberwachung und Meldekanäle.",
+     "workload": "mittel"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, legislation.gov.uk",
+    "url": "https://www.legislation.gov.uk/uksi/2026/102/contents/made"
+   },
+   {
+    "label": "uksi 20260102 en",
+    "url": "https://www.legislation.gov.uk/uksi/2026/102/pdfs/uksi_20260102_en.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-02",
+   "model": "sonnet",
+   "source": "HTML, 2 Quelle(n), 183797 Zeichen, gekürzt auf 76199",
+   "dropped": 0,
+   "tokens": 38554
+  }
+ },
  "ukcrypto-2026-06-30-ps26-11-regeln-fuer-handelsplaetze-handel-verwahrung-lending-und-staking": {
   "h1": "FCA Crypto-Regime: Handelsplätze, Handel, Lending, Staking (PS26/11)",
   "seo_title": "PS26/11 FCA Kryptowerte: QCATP, Best Execution, Staking",
@@ -77926,6 +78218,361 @@
    "source": "PDF, 1 Quelle(n), 468094 Zeichen, gekürzt auf 70084",
    "dropped": 0,
    "tokens": 40042
+  }
+ },
+ "ukcrypto-2026-06-30-ps26-13-anwendung-des-fca-handbook-einschliesslich-consumer-duty-und-sm-cr": {
+  "h1": "FCA Handbook für Kryptowerte-Firmen (PS26/13)",
+  "seo_title": "FCA PS26/13 Kryptowerte Handbook Consumer Duty",
+  "meta_description": "PS26/13 der FCA: Consumer Duty, SYSC, SM&CR, CASS und DIB gelten für Kryptowerte-Firmen. Ausnahmen für QCATP, Dual-regulierte Firmen und Stablecoins.",
+  "lead": "Die FCA legt in PS26/13 (Juni 2026) fest, welche übergreifenden Handbook-Regeln für regulierte Kryptowerte-Aktivitäten gelten. Betroffen sind alle Firmen, die qualifizierte Kryptowerte-Aktivitäten in Großbritannien ausüben; der SM&CR-Start ist für Oktober 2027 vorgesehen.",
+  "aka": [
+   "PS26/13",
+   "FCA Crypto Regime Handbook",
+   "Consumer Duty für Kryptowerte",
+   "SM&CR für Kryptowerte-Firmen",
+   "FG26/5 FG26/7"
+  ],
+  "summary": "Die FCA erweitert die Handbook-Definition der „designated investment business“ (DIB) auf alle qualifizierten Kryptowerte-Aktivitäten. Damit gelten SYSC, COBS, CASS, SM&CR, Dispute Resolution, ESG-Regeln und Meldepflichten grundsätzlich wie im traditionellen Finanzsektor[1].\n\nDie Consumer Duty gilt voll für Kryptowerte-Firmen. Ausgenommen sind der Handel zwischen Teilnehmern einer UK QCATP (über PRIN 3.1.1.14R) sowie Public Offers und Zulassungen zum Handel (A&D) für alle qualifizierten Kryptowerte außer in UK ausgegebenen qualifizierten Stablecoins[1].\n\nDie Leitlinie FG26/7 zu internationalen Kryptowerte-Firmen gilt nur für solo von der FCA regulierte Firmen. Dual-regulierte Firmen dürfen über eine UK-Niederlassung tätig werden, wenn die PRA zustimmt und die Threshold Conditions erfüllt sind[1].\n\nBei CASS gilt: Stablecoin-Emittenten unterliegen gar nicht mehr CASS 7. Das Opt-out für professionelle Kunden entfällt, ebenso die DvP-Ausnahme für kommerzielle Abwicklungssysteme bei Kryptowerten[1].\n\nSYSC gilt technologieneutral unverändert, das TC Sourcebook nur für bestimmte Retail-Aktivitäten ohne Qualifikationspflicht. SM&CR gilt in vollem Umfang, der Enhanced-Schwellenwert für Stablecoin-Emittenten wurde an die Bank of England angepasst[1].",
+  "overview": [
+   "PS26/13 enthält die finalen Regeln und Leitlinien dafür, wie zentrale Handbook-Pflichten zu Verhalten, Governance, Resilienz, Rechtsschutz und Meldewesen auf regulierte Kryptowerte-Aktivitäten angewendet werden. Die FCA hat den konsultierten Rahmen aus CP25/25 und CP26/4 weitgehend beibehalten und nur gezielt nachgeschärft[1].",
+   "Das Dokument bündelt mehrere Themen: Anwendung über die DIB-Definition, Consumer Duty mit Leitlinie FG26/5, den Ansatz für internationale Firmen (FG26/7), CASS-Änderungen, SYSC, SM&CR sowie Rückmeldungen zu operativer Resilienz, Finanzkriminalität, COBS, ESG, Streitbeilegung und Meldewesen. Die vorliegende Quelle ist im Umfang gekürzt; die Inhalte der Kapitel 1 bis 7 sind ausgewertet[1]."
+  ],
+  "facts": [
+   {
+    "label": "Kennung",
+    "value": "PS26/13 (Crypto Regime, Juni 2026)"
+   },
+   {
+    "label": "Bezug",
+    "value": "Konsultationen CP25/25 und CP26/4"
+   },
+   {
+    "label": "Begleitende Leitlinien",
+    "value": "FG26/5 (Consumer Duty), FG26/7 (internationale Firmen), FG26/6 (operative Resilienz)"
+   },
+   {
+    "label": "Kernmechanismus",
+    "value": "Erweiterung der DIB-Definition im Handbook-Glossar"
+   },
+   {
+    "label": "SM&CR-Start",
+    "value": "Oktober 2027"
+   },
+   {
+    "label": "Rechtsgrundlage",
+    "value": "Cryptoassets Regulations 2026, FSMA"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Kryptowerte-Firmen",
+    "note": "Alle mit qualifizierten Aktivitäten",
+    "detail": "Sie müssen SYSC, COBS, CASS, SM&CR, Consumer Duty, DISP, ESG und Meldepflichten erfüllen, soweit die jeweiligen Sourcebooks greifen.",
+    "status": "betroffen"
+   },
+   {
+    "name": "QCATP-Betreiber",
+    "note": "Teilweise Ausnahme von der Duty",
+    "detail": "Die Duty entfällt nur für den Handel zwischen Teilnehmern; bei Onboarding, Kommunikation und Kundenservice gilt sie weiter.",
+    "status": "teilweise"
+   },
+   {
+    "name": "Stablecoin-Issuer",
+    "note": "Duty voll, kein CASS 7",
+    "detail": "Die Duty gilt auch für Public Offers und Zulassungen zum Handel; CASS 7 gilt für die Emission nicht, Backing Assets unterliegen CASS 16.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Dual-regulierte",
+    "note": "Niederlassung möglich mit PRA-Zustimmung",
+    "detail": "Die Erwartung einer UK-Rechtseinheit aus FG26/7 gilt nur für solo von der FCA regulierte Firmen.",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Kap. 4, Glossar DIB",
+    "title": "DIB-Definition umfasst alle Kryptowerte-Aktivitäten",
+    "text": "Die FCA erweitert die Glossar-Definition der „designated investment business“ auf alle qualifizierten Kryptowerte-Aktivitäten, einschließlich der Emission qualifizierter Stablecoins. Dadurch gelten die meisten bestehenden Handbook-Regeln wie für traditionelle Finanzfirmen, etwa SYSC 4 bis 10, COBS und CASS. Einzelne Elemente greifen nur unter Bedingungen, etwa Teile des SM&CR; das TC Sourcebook gilt nur für eine Teilmenge der Firmen. Institute müssen ihren Regelwerkskatalog gegen diese Basis abgleichen[1]."
+   },
+   {
+    "ref": "Kap. 3, PRIN 2A, Principle 12",
+    "title": "Consumer Duty gilt voll mit begrenzten Ausnahmen",
+    "text": "Principle 12 und PRIN 2A gelten für Kryptowerte-Firmen in vollem Umfang. Nicht anwendbar ist die Duty auf den Handel zwischen Teilnehmern einer UK QCATP; die Ausnahme wird über PRIN 3.1.1.14R umgesetzt, weil CRYPTO 6 fairen, nicht diskretionären Handel regelt. Für Public Offers und Zulassungen zum Handel gilt die Duty nicht, außer bei in UK ausgegebenen qualifizierten Stablecoins. Deren Emittenten wenden zuerst die A&D-Regeln an und prüfen dann zusätzliche Duty-Pflichten[1]."
+   },
+   {
+    "ref": "FG26/5",
+    "title": "Klarstellungen in der Duty-Leitlinie",
+    "text": "Die Duty betrifft nur Retail Market Business. Komplexe Rückgabemechanismen wie mehrstufige Stablecoin-Redemptions sind zu vermeiden, GwG-Prüfungen bleiben aber Pflicht. Ein UK-QCATP-Betreiber ist nur Hersteller des Handelsplatzprodukts und Vertreiber der gehandelten Kryptowerte. Support muss nicht über alle Kanäle angeboten werden, die angebotenen Kanäle müssen aber die Kundenbedürfnisse erfüllen. Neu sind Good- und Bad-Practice-Punkte zum Arranging von Staking; Beispiele sind nur illustrativ. Die Leitlinie wird nach CP26/23 an FG22/5 angeglichen[1]."
+   },
+   {
+    "ref": "FG26/7, Abschnitt „Who this guidance applies to“",
+    "title": "Internationale Firmen: Niederlassung für Dual-regulierte",
+    "text": "Die Leitlinie zu internationalen Kryptowerte-Firmen (AICF) erwartet grundsätzlich eine UK-Rechtseinheit, nun nur für solo von der FCA regulierte Firmen. Dual-regulierte Firmen dürfen Kryptowerte-Aktivitäten über eine Niederlassung betreiben, wenn die PRA als Lead Regulator zustimmt, die Threshold Conditions am FCA-Gateway erfüllt sind und die Permission vorliegt. Die FCA prüft das im Einzelfall bei Genehmigung, Permission-Änderung und Restrukturierung[1]."
+   },
+   {
+    "ref": "Kap. 5, CASS 7 und CASS 16",
+    "title": "Stablecoin-Emittenten nicht mehr unter CASS 7",
+    "text": "Statt der konsultierten Abgrenzung gilt: Firmen, die qualifizierte Stablecoins emittieren, unterliegen für diese Tätigkeit überhaupt nicht CASS 7, weder für Backing Assets noch für sonstiges Geld aus der Emission. Betreiben sie andere CASS-pflichtige Geschäfte, dürfen sie Backing Assets nicht im selben Backing-Funds-Account halten wie Geld nach anderen CASS-Kapiteln. Regeln zu Failure und Distribution sollen separat konsultiert werden. Die Bankenausnahme in CASS 7.10.16R bleibt unverändert[1]."
+   },
+   {
+    "ref": "Kap. 5, CASS 7 Opt-out und DvP",
+    "title": "Kein Opt-out für professionelle Kunden, keine DvP-Ausnahme",
+    "text": "Das Opt-out für professionelle Kunden gilt für Geld im Zusammenhang mit qualifizierten Kryptowerte-Aktivitäten nicht, wegen erhöhter Risiken, vertikaler Integration und Marktkonzentration. Die DvP-Ausnahme für kommerzielle Abwicklungssysteme entfällt, wenn die Lieferpflicht Kryptowerte betrifft, da keine vergleichbaren Systeme bekannt sind. Wer Geld vor Lieferung erhält, etwa bei Pre-Funding, hält Client Money und muss es unter CASS 7 schützen. Wer nie Kundengeld hält, ist nicht betroffen[1]."
+   },
+   {
+    "ref": "Kap. 5, CASS 7.14.5G, CASS 6, CASS 7.16.22E",
+    "title": "Client-Money-Zuordnung bei Verwahrung und Abstimmung",
+    "text": "Geld, das bei der Verwahrung qualifizierter Kryptowerte oder von RSICs entsteht, ist Client Money, auch bei Einschaltung Dritter. RSIC-Verwahrer unterliegen vorerst CASS 6. CASS 7 greift nicht bei Erträgen in Kryptowerten (etwa Staking Rewards) oder bei direkter Gutschrift auf kundenkontrollierte Wallets ohne Geldeingang bei Firma oder Drittem. In CASS 7.16.22E schließen Verweise auf Designated Investments qualifizierte Kryptowerte ein. Die alternative Segregation darf bei erfüllten CASS-7-Bedingungen genutzt werden[1]."
+   },
+   {
+    "ref": "Kap. 5, CASS 8 und Art. 9N",
+    "title": "CASS 8 gilt nicht für Verwahrer nach Art. 9N",
+    "text": "CASS 8 findet keine Anwendung auf Firmen, die Kryptowerte im Sinne von Art. 9N verwahren; dort bedeutet Kontrolle die Fähigkeit, den Nutzen an Kundenkryptowerten zu übertragen, in CASS 8 dagegen die Weisungsbefugnis. Es gelten CASS 17 oder bei RSICs CASS 6. Ein Mandatsinhaber (etwa Vermögensverwalter mit Vollmacht) ist nicht der Verwahrer. Bei Non-Custodial-Staking hängt CASS 8 davon ab, ob die Firma Mandatsbefugnis hat und CASS 8.2.1R(1) bis (5) erfüllt sind[1]."
+   },
+   {
+    "ref": "Kap. 6, SYSC und TC",
+    "title": "SYSC unverändert, TC ohne Qualifikationspflicht",
+    "text": "SYSC 1, 4 bis 7, 9, 10 und 18 gelten ohne Anpassung, da sie technologieneutral sind. Kryptowerte-Firmen zählen als „other firms“, sofern sie nicht Common Platform Firms sind. Bei mehreren Aktivitäten gelten die SYSC-Regeln je Aktivität. TC gilt für Mitarbeiter, die für Retail-Kunden Dealing in qualifizierten Kryptowerten (inkl. Lending und Borrowing), Verwahrung oder Arranging von Staking ausüben. Qualifikationen verlangt die FCA derzeit nicht[1]."
+   },
+   {
+    "ref": "Kap. 7, SM&CR",
+    "title": "SM&CR in vollem Umfang, Enhanced-Schwelle angepasst",
+    "text": "SM&CR gilt für alle Kryptowerte-Firmen mit SMFs, Certification Functions, Prescribed Responsibilities und Conduct Rules; der Start ist für Oktober 2027 vorgesehen. Enhanced-Firmen müssen eine Management Responsibilities Map vorlegen und für 11 zusätzliche SMFs wie SMF2 und SMF7 Genehmigung einholen. Der Schwellenwert für Stablecoin-Emittenten wurde angesichts der Bank-of-England-Vorschläge angepasst. Die Prüfung der Certification-Regime-Konformität soll im Gateway per Modification by Consent aufgeschoben werden[1]."
+   }
+  ],
+  "todos": [
+   "Regelwerkskatalog gegen die über DIB erfassten Handbook-Bereiche (SYSC, COBS, CASS, SM&CR, DISP, ESG, Meldewesen) abgleichen und Lücken je Aktivität dokumentieren.",
+   "Rolle in der Vertriebskette (Hersteller oder Vertreiber) bestimmen und gegen FG26/5 sowie FG22/5 prüfen; CP26/23 beobachten.",
+   "Geschäftsmodell auf CASS-Einordnung prüfen (CASS 6, 7, 8, 16, 17), insbesondere Pre-Funding, Staking und Backing Accounts.",
+   "SM&CR-Zuständigkeiten und Enhanced-Einstufung klären und für den Start im Oktober 2027 Verantwortungsübersichten vorbereiten."
+  ],
+  "timeline": [
+   {
+    "date": "30.06.2026",
+    "label": "PS26/13 veröffentlicht",
+    "kind": "kern"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Kapitel 1: Applying the FCA Handbook",
+    "items": [
+     "Das Policy Statement legt finale Regeln und Leitlinien dafür fest, wie übergreifende Handbook-Pflichten auf regulierte Kryptowerte-Aktivitäten anwendbar sind[1].",
+     "Die meisten Firmen unterliegen Consumer Duty, COBS, DISP samt Financial Ombudsman Service, SYSC, SM&CR, ESG, CASS und Meldepflichten[1].",
+     "Gezielte Änderungen: UK-ausgegebene qualifizierte Stablecoins sind von restricted mass market investments ausgenommen, SYSC, COBS, DISP, CASS und Reporting wurden fokussiert angepasst[1].",
+     "Neu sind ein Beispiel zu SYSC 15A für Arranging Deals in qualifizierten Kryptowerten und die Anpassung der Enhanced-Schwelle bei SM&CR für Stablecoin-Emittenten[1]."
+    ]
+   },
+   {
+    "heading": "Kapitel 2: Approach to International Cryptoasset Firms (AICF)",
+    "items": [
+     "Die Leitlinie nennt Mindeststandards für internationale Firmen bei Antrag und laufendem Betrieb, einschließlich Standort der Büros, wirksamer Aufsicht, Ressourcen, Eignung und Geschäftsmodell[1].",
+     "Grundsätzlich wird eine UK-Rechtseinheit erwartet; ein Betreiber einer ausländischen QCATP kann über eine UK-Niederlassung zugelassen werden. Matched Principal Trading und Settlement Float sind dann nach CASS 17 möglich[1].",
+     "Es gab 35 Antworten, 72 Prozent unterstützend, 17 Prozent neutral, 11 Prozent ablehnend; Kritik kam von dual-regulierten Banken[1].",
+     "Die finale Leitlinie FG26/7 gilt nur für solo von der FCA regulierte Firmen. Dual-regulierte Firmen können mit PRA-Zustimmung über eine Niederlassung tätig sein[1].",
+     "Zu Strukturen von Betreibern und zur Anerkennung ausländischer Regime gibt die FCA keinen Zeitplan, da Äquivalenz meist Gesetzgebung voraussetzt[1]."
+    ]
+   },
+   {
+    "heading": "Kapitel 3: The Consumer Duty",
+    "items": [
+     "Alle 50 Antworten zu Frage 3 unterstützen die volle Anwendung der Duty; Bedenken betrafen Vertriebsketten und Nicht-UK-Retailkunden, die CP26/23 aufgreift[1].",
+     "Die Ausnahme für den Handel zwischen QCATP-Teilnehmern (91 Prozent Zustimmung) setzt PRIN 3.1.1.14R um und gilt eng; Onboarding, Kommunikation und Kundenservice bleiben erfasst[1].",
+     "Bei in UK ausgegebenen qualifizierten Stablecoins gilt die Duty auch für Public Offers und Zulassungen zum Handel (92 Prozent Zustimmung), bei anderen Kryptowerten nicht[1].",
+     "FG26/5 wurde zu Retail Market Business, Redemption und GwG-Prüfungen, QCATP-Rolle, Support-Kanälen und Staking konkretisiert; Beispiele sind nicht verbindlich[1]."
+    ]
+   },
+   {
+    "heading": "Kapitel 4: Designated Investment Business",
+    "items": [
+     "Die DIB-Definition wird erweitert, damit SYSC 6 bis 9, COBS und CASS 5 sowie CASS 7 für Kryptowerte-Firmen wie für traditionelle Firmen gelten[1].",
+     "87 Prozent der 38 Antworten unterstützen dies; 7 Prozent lehnten die Anwendung auf Stablecoin-Emission ab[1].",
+     "Die Einstufung schafft eine einheitliche Basis zu Organisation, Verantwortlichkeit, Finanzkriminalität und Resilienz[1]."
+    ]
+   },
+   {
+    "heading": "Kapitel 5: Amendments to CASS 1, 7 and 8",
+    "items": [
+     "Stablecoin-Emittenten unterliegen CASS 7 nicht; Backing Assets dürfen nicht mit Geld anderer CASS-Kapitel im selben Konto liegen[1].",
+     "Professional-Client-Opt-out und DvP-Ausnahme gelten für Kryptowerte nicht; Pre-Funding begründet Client Money[1].",
+     "Die alternative Segregation ist mit Bewertung, Dokumentation, unabhängigem Prüfervotum zu MPSA und Mitteilung an die FCA möglich; Einführung einer Kryptosparte kann bei geänderter MPSA-Methodik wesentlich sein[1].",
+     "CASS 7.14.5G und CASS 6 für RSICs, CASS 7.16.22E für Kryptowerte, CASS 8 nicht für Art.-9N-Verwahrer; CASS 1.2.11R gilt auch für Backing Assets unter CASS 16[1]."
+    ]
+   },
+   {
+    "heading": "Kapitel 6: Feedback on SYSC",
+    "items": [
+     "78 Prozent der 46 Antworten unterstützen die Anwendung von SYSC; Kryptowerte-Firmen gelten als „other firms“, sofern keine Common Platform Firms[1].",
+     "SYSC 4 (Organisation), 5 (Kenntnisse), 9 (Aufzeichnungen), 10 (Interessenkonflikte) und 18 (Whistleblowing) gelten ohne krypto-spezifische Anpassung[1].",
+     "TC gilt für bestimmte Retail-Aktivitäten, 95 Prozent der 21 Antworten stimmten zu; Qualifikationen werden derzeit nicht gefordert[1]."
+    ]
+   },
+   {
+    "heading": "Kapitel 7: Feedback on SM&CR",
+    "items": [
+     "SM&CR gilt in vollem Umfang, einschließlich SYSC 22 bis 27, SUP 10C, SUP 15.11, COCON und FIT[1].",
+     "79 Prozent der 33 Antworten stimmten zu, 10 Prozent forderten Gleichbehandlung mit E-Geld-Firmen; Fragen betrafen Verantwortung bei Permissionless DLT und globalen Strukturen[1].",
+     "Die Enhanced-Einstufung von Verwahrern und Stablecoin-Emittenten spiegelt den traditionellen Ansatz; die FCA erwartet für den Start im Oktober 2027 kaum Firmen mit ausschließlich Kryptowerte-Geschäft über der Schwelle[1].",
+     "Das Certification-Regime wird im Gateway per Modification by Consent zeitweise zurückgestellt, bis Phase 2 des SM&CR Review feststeht[1]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Gilt die Consumer Duty für den Handel auf einer UK QCATP?",
+    "a": "Nicht für den Handel zwischen Teilnehmern (PRIN 3.1.1.14R). Für Onboarding, Kommunikation und Kundenservice des Betreibers gilt sie weiter[1]."
+   },
+   {
+    "q": "Müssen internationale Firmen immer eine UK-Rechtseinheit gründen?",
+    "a": "Nur solo von der FCA regulierte Firmen müssen dies grundsätzlich erwarten. Dual-regulierte Firmen dürfen mit PRA-Zustimmung über eine Niederlassung tätig werden[1]."
+   },
+   {
+    "q": "Unterliegen Stablecoin-Emittenten CASS 7?",
+    "a": "Nein, für die Emission gilt CASS 7 nicht. Backing Assets fallen unter CASS 16; andere CASS-Geschäfte erfordern getrennte Konten[1]."
+   }
+  ],
+  "impact": "hoch",
+  "open_points": [
+   "Die Quelle ist gekürzt; Kapitel 8 bis 14 (operative Resilienz, Finanzkriminalität, COBS, ESG, DISP, Meldewesen, Kosten-Nutzen-Analyse) und der Rechtstext sind nicht ausgewertet.",
+   "Der Enhanced-Schwellenwert für Stablecoin-Emittenten ist im verfügbaren Text nicht beziffert; ein konkretes Inkrafttretensdatum der Regeln fehlt außer dem SM&CR-Start im Oktober 2027.",
+   "CP26/23 zur Duty (Nicht-UK-Kunden, Vertriebsketten) und CASS-Regeln zu Failure und Distribution stehen aus."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Client-Money-Kontrollen nach CASS 7 für Krypto-Flüsse",
+     "change": "Das Opt-out für professionelle Kunden und die DvP-Ausnahme entfallen für Kryptowerte-Aktivitäten, sodass Pre-Funding und Kundengeld bei Ausführung oder Verwahrung unter CASS 7 fallen[1].",
+     "steps": [
+      "Das Institut erfasst alle Geldflüsse mit Kryptobezug, einschließlich Pre-Funding vor Lieferung, und weist ihnen Client-Money-Status zu[1].",
+      "Der Verantwortliche prüft, ob Transaktionsmodelle Kundengeld zu keinem Zeitpunkt berühren, und dokumentiert das Ergebnis je Modell[1].",
+      "Das Institut stellt sicher, dass interne Abstimmung und individuelle Kundensalden nach CASS 7.16.22E auch qualifizierte Kryptowerte abdecken[1]."
+     ]
+    },
+    {
+     "name": "Trennung von Backing Funds und anderem Kundengeld",
+     "change": "Stablecoin-Emittenten unterliegen nicht CASS 7, dürfen Backing Assets aber nicht im Konto für Geld aus anderen CASS-Kapiteln halten[1].",
+     "steps": [
+      "Das Institut richtet separate Backing-Funds-Accounts ein und weist nach, dass kein anderes CASS-Geld dort liegt[1].",
+      "Es ordnet jede Geschäftslinie dem zutreffenden CASS-Kapitel (6, 7, 16 oder 17) zu und hält die Zuordnung in einer Matrix fest[1]."
+     ]
+    },
+    {
+     "name": "Alternative Segregation und MPSA",
+     "change": "Die alternative Segregation darf bei Kryptogeschäft genutzt werden, wenn die CASS-7-Bedingungen erfüllt sind; eine neue Kryptosparte kann eine wesentliche MPSA-Änderung sein[1].",
+     "steps": [
+      "Das Institut bewertet, ob die alternative Segregation für die Kryptosparte angemessen ist, und dokumentiert die Begründung[1].",
+      "Es klärt, ob sich die MPSA-Methodik ändert, holt bei Bedarf ein unabhängiges Prüfervotum ein und meldet der FCA die Absicht[1]."
+     ]
+    },
+    {
+     "name": "Abgrenzung CASS 8 und Art. 9N bei Staking und Verwahrung",
+     "change": "CASS 8 gilt nicht für Art.-9N-Verwahrer; bei Non-Custodial-Staking entscheidet die Mandatsbefugnis[1].",
+     "steps": [
+      "Das Institut prüft je Stakingmodell, ob Weisungsbefugnis über Kundenwerte besteht und CASS 8.2.1R(1) bis (5) erfüllt sind[1].",
+      "Es ordnet Verwahrungsfunktionen CASS 17 oder bei RSICs CASS 6 zu und dokumentiert die Kontrollabgrenzung[1].",
+      "Es hält fest, ob Erträge als Geld oder Kryptowerte anfallen und ob CASS 7 greift[1]."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Kundenreise und Support nach Consumer Duty",
+     "change": "Die Duty gilt voll für Retail Market Business; Support-Kanäle müssen die Kundenbedürfnisse treffen, komplexe Redemption-Prozesse sind zu vermeiden[1].",
+     "steps": [
+      "Das Institut bestimmt seine Rolle als Hersteller oder Vertreiber und leitet daraus seine Duty-Verantwortung ab[1].",
+      "Es überprüft Rückgabe- und Redemption-Abläufe auf unnötige Mehrstufigkeit, ohne GwG-Prüfungen zu verkürzen[1].",
+      "Es prüft Supportkanäle auf Eignung für Kunden mit Vulnerabilitätsmerkmalen[1]."
+     ]
+    },
+    {
+     "name": "Zulassungsantrag internationaler Firmen",
+     "change": "FG26/7 verlangt von solo regulierten Firmen grundsätzlich eine UK-Rechtseinheit; dual-regulierte Firmen können mit PRA-Zustimmung eine Niederlassung wählen[1].",
+     "steps": [
+      "Das Institut bestimmt, ob es solo oder dual reguliert ist, und wählt die Rechtsform für das Gateway entsprechend[1].",
+      "Es bereitet den Nachweis der Threshold Conditions für den FCA-Authorisation-Gateway vor[1]."
+     ]
+    },
+    {
+     "name": "Schulung und Kompetenz im Retail-Geschäft",
+     "change": "TC gilt für Mitarbeiter im Retail-Geschäft mit Dealing, Verwahrung und Staking-Arranging, ohne Qualifikationspflicht[1].",
+     "steps": [
+      "Das Institut identifiziert betroffene Mitarbeiter und weist ihnen TC-Anforderungen zu[1].",
+      "Es hält Kompetenznachweise bereit, da die FCA den Qualifikationsmarkt weiter beobachtet[1]."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Governance-, Verantwortlichkeits- und SM&CR-Dokumentation",
+     "change": "SM&CR gilt voll; Enhanced-Firmen benötigen eine Management Responsibilities Map und 11 zusätzliche SMFs[1].",
+     "steps": [
+      "Das Institut weist SMFs, Prescribed Responsibilities und Certification Functions zu und prüft die Enhanced-Einstufung[1].",
+      "Es vergibt Verantwortung für Risiken aus Permissionless DLT und grenzüberschreitenden Strukturen eindeutig[1]."
+     ]
+    },
+    {
+     "name": "Consumer-Duty-Richtlinie für Kryptoprodukte",
+     "change": "Die Duty gilt mit Ausnahmen für QCATP-Handel und A&D, nicht aber für UK-Stablecoin-Emissionen[1].",
+     "steps": [
+      "Das Institut passt seine Richtlinie an FG26/5 an und hält Ausnahmen fest[1].",
+      "Stablecoin-Emittenten ergänzen die A&D-Regeln um Duty-Pflichten[1]."
+     ]
+    },
+    {
+     "name": "CASS-Richtlinie und Client-Money-Handbuch",
+     "change": "CASS-Zuordnung, Opt-out-Verbot und DvP-Wegfall verändern die Regelwerke[1].",
+     "steps": [
+      "Das Institut passt Client-Money-Handbuch und Abstimmungsverfahren an Kryptowerte an[1].",
+      "Es dokumentiert die Behandlung von Staking Rewards und On-Chain-Erträgen[1]."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Ordnet Aktivitäten dem Handbook zu, begleitet Duty, SYSC und GwG-Prüfungen bei Redemption.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Rechtsabteilung",
+     "detail": "Prüft Art. 9N, CASS-Zuordnung, Rechtsform und Mandatsbefugnisse bei Staking.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Vorstand / Aufsichtsrat",
+     "detail": "Verantwortet SM&CR-Zuweisung, Enhanced-Einstufung und Entscheidung zur Rechtsform.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Rechnungswesen / Einkauf",
+     "detail": "Setzt Segregation, Backing-Funds-Konten, MPSA und Abstimmung um.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Produktmanagement / Fachbereiche",
+     "detail": "Bewertet Rolle, Fair Value und Redemption-Design nach FG26/5.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Personal",
+     "detail": "Führt TC-Zuordnung und Zertifizierung betroffener Mitarbeiter ein.",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originaldokument (PDF)",
+    "url": "https://www.fca.org.uk/publication/policy/ps26-13.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-02",
+   "model": "sonnet",
+   "source": "PDF, 1 Quelle(n), 447002 Zeichen, gekürzt auf 70084",
+   "dropped": 0,
+   "tokens": 42916
   }
  },
  "ukcrypto-2026-06-30-ps26-9-zulassung-zum-handel-offenlegung-und-marktmissbrauchsregime": {
@@ -81894,6 +82541,398 @@
    "source": "HTML, 3 Quelle(n), 124931 Zeichen, gekürzt auf 74386",
    "dropped": 0,
    "tokens": 38431
+  }
+ },
+ "uklargeexp-2026-11-10-grosskredite-teil-2-neue-regeln-ab-01-01-2028-ps20-26": {
+  "h1": "Großkredite Teil 2: PRA-Regeln ab 01.01.2028 (PS20/26)",
+  "seo_title": "PRA Großkredite Teil 2: PS20/26 ab 2028",
+  "meta_description": "PRA PS20/26: Pflicht zur Substitution, neue Handelsbuchgrenze von 85 % des Tier 1, NCLEG-Genehmigung. Geltung ab 01.01.2028.",
+  "lead": "Die PRA schließt mit PS20/26 ihre Überarbeitung des Großkreditrahmens ab und regelt Wertpapierfinanzierungsgeschäfte, Handelsbuchpositionen und Kreditrisikominderung neu. Die Änderungen gelten für PRA-regulierte Institute ab dem 01.01.2028.",
+  "aka": [
+   "PS20/26",
+   "Large Exposures Framework Part 2",
+   "PRA2026/28",
+   "Mandatory Substitution Großkredite",
+   "NCLEG Genehmigung"
+  ],
+  "summary": "Die PRA macht die Substitutionsmethode bei Kreditrisikominderung verbindlich. Wer eine Position durch anerkannte Sicherheiten oder Garantien reduziert, muss den reduzierten Teil dem Sicherheitenemittenten oder Garantiegeber zuordnen (Art. 401 Abs. 4, Art. 403 Abs. 1: „may“ wird zu „must“). Barsicherheiten sind ausgenommen, neue Ausnahmen gelten für Sicherheiten von Zentralregierungen und Zentralbanken sowie für Tri-Party-Repos[3].\n\nFür Handelsbuchpositionen gelten neue Grenzen. Überschreitungen gegenüber Dritten sind nur noch bis 85 % des Tier 1 und höchstens 10 Geschäftstage zulässig, mit Eigenmittelzuschlag über ein Risikogewicht von 100 % auf den Überschuss. Die Staffel des Art. 397 und die Gesamtgrenze von 600 % entfallen[3].\n\nFür gruppeninterne Positionen führt die PRA die NCLEG-Genehmigung (non-core large exposures group) und die Higher-NCLEG-Genehmigung ein. Das Handelsbuchkontingent beträgt 100 % beziehungsweise 350 % des Tier 1 abzüglich der Nichthandelsbuchpositionen gegenüber der NCLEG. Anträge sind ab dem 01.07.2027 möglich[3].\n\nGruppeninterne Abwicklungspositionen (resolution exposures) sind vom Limit nach Art. 395 Abs. 1 ausgenommen, wenn die Verbindlichkeiten acht Kriterien erfüllen. Der Part Large Exposures wird gestrichen, Annex IX zum Meldewesen wird angepasst[3].\n\nDie Regeln treten am 01.01.2028 in Kraft. Betroffen sind britische Banken, Building Societies, PRA-designated investment firms und Holdinggesellschaften[1, 3].",
+  "overview": [
+   "PS20/26 ist das zweite Policy Statement zur Konsultation CP14/24. Teil 1 (PS14/25) vom 17.07.2025 hatte weniger komplexe Vorschläge abgeschlossen. Die PRA brauchte für den Rest länger, weil vor allem Mandatory Substitution, gruppeninterne Positionen und die Handelsbuchüberschreitung viel Kritik auslösten[1]. Der Großkreditrahmen soll übermäßige Konzentrationen gegenüber einzelnen Kontrahenten und Gruppen verbundener Kunden begrenzen. Die Änderungen sollen ihn besser an die Basel-Standards anpassen[1].",
+   "Das Paket besteht aus der Rulebook-Änderung PRA2026/28 (Appendix 1), Änderungen an SS16/13 (Appendix 2) und dem neuen Annex IX zum Meldewesen (Appendix 3)[1]. Die Rulebook-Änderung ändert die Parts Large Exposures (CRR), Group Financial Support und Reporting (CRR) und streicht den Part Large Exposures. Sie wurde am 20.10.2026 beschlossen und gilt ab 01.01.2028[3]. Nach der Veröffentlichung am 10.11.2026 bleibt Zeit für Genehmigungsanträge, Systemumbau und Meldewesen. Die PRA erhielt 12 Antworten[1]. Der Quelltext von PS20/26 bricht im Kapitel 2 ab, die Rückmeldungen der PRA zu den einzelnen Kapiteln liegen daher nicht vor."
+  ],
+  "facts": [
+   {
+    "label": "Kennung",
+    "value": "PS20/26, Rulebook-Instrument PRA2026/28"
+   },
+   {
+    "label": "Veröffentlicht",
+    "value": "10.11.2026"
+   },
+   {
+    "label": "Beschluss des Instruments",
+    "value": "20.10.2026"
+   },
+   {
+    "label": "Inkrafttreten",
+    "value": "01.01.2028"
+   },
+   {
+    "label": "NCLEG-Anträge",
+    "value": "ab 01.07.2027"
+   },
+   {
+    "label": "Trading-Book-Grenze",
+    "value": "85 % des Tier 1, höchstens 10 Geschäftstage"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Banken (UK)",
+    "note": "PRA-authorised UK banks",
+    "detail": "Substitution, Handelsbuchgrenzen, NCLEG und Meldewesen gelten für PRA-authorised UK banks.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Building Societies",
+    "note": "PRA-regulierte Building Societies",
+    "detail": "Zum Adressatenkreis des Policy Statement gehören ausdrücklich Building Societies.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Wertpapierfirmen",
+    "note": "PRA-designated investment firms",
+    "detail": "PRA-designated investment firms fallen in den Anwendungsbereich, ebenso Handelsbuchpositionen und Sicherheitenverwertung.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Holdinggesellschaften",
+    "note": "Approved/designated holding companies",
+    "detail": "PRA-approved und PRA-designated holding companies sowie andere CRR consolidation entities sind adressiert.",
+    "status": "betroffen"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Art. 401 Abs. 1, Abs. 4; Art. 403 Abs. 1",
+    "title": "Substitution wird verpflichtend",
+    "text": "Vorher durfte ein Institut die Substitution anwenden („may“), nachher muss es („must“). Reduziert es eine Position mit anerkannter Kreditrisikominderung, ordnet es den reduzierten Teil dem Sicherheitenemittenten oder Garantiegeber zu. Barsicherheiten sind ausgenommen. Für Art. 395 Abs. 1 ist der voll angepasste Forderungswert E* nach Chapter 3 des Credit Risk Mitigation (CRR) Part zu verwenden. Die Methode nach Art. 403 Abs. 1 Buchst. b ist bei Laufzeitinkongruenz unzulässig[3]."
+   },
+   {
+    "ref": "Art. 403 Abs. 1A, Abs. 3 Buchst. e",
+    "title": "Zuordnung an Sicherheitenemittenten, Wegfall einer Bedingung",
+    "text": "Dem Sicherheitenemittenten zugeordnet wird der niedrigere von zwei Beträgen: die Reduktion der Forderung gegen den Kunden nach den CRM-, Counterparty-Credit-Risk-Regeln und Art. 390 Abs. 4 oder der Marktwert der Sicherheit. Die Bedingung in Art. 403 Abs. 3 Buchst. e (Summe aus Limit und übrigen Positionen gegenüber dem Emittenten darf das Limit nach Art. 395 Abs. 1 nicht überschreiten) ist als gestrichen gekennzeichnet[3]."
+   },
+   {
+    "ref": "Art. 400 Abs. 1 Buchst. j, l, m, n",
+    "title": "Neue und angepasste Ausnahmen für Sicherheiten",
+    "text": "Neu ausgenommen sind Teile von Positionen, die dem Sicherheitenemittenten nach Art. 403 Abs. 1 Buchst. b zugeordnet werden, wenn dieser eine Zentralregierung oder Zentralbank ist (Buchst. m). Gleiches gilt bei Sicherheiten aus einem Tri-Party-Repo über einen Tri-Party-Agenten (Buchst. n). Buchst. j und l erfassen jetzt auch Teile, die Sicherheitengebern oder Protection Providern zugeordnet werden, wenn die Sicherheit bei Clearing-Positionen anerkannt ist. Buchst. k ist gestrichen[3]."
+   },
+   {
+    "ref": "Art. 390 Abs. 4",
+    "title": "Forderungswert für Wertpapierfinanzierungsgeschäfte",
+    "text": "Statt auf Section 4 von Chapter 4 CRR verweist die Regel auf Art. 218 bis 236 des Credit Risk Mitigation (CRR) Part. Settlement-Positionen aus Art. 378 bis 380 sind nach dem Settlement Risk (CRR) Part zu berechnen, für Handelsbuchkontrakte gelten die Grundsätze der Art. 299 und 299A des Counterparty Credit Risk (CRR) Part. SDDTs und SDDT consolidation entities rechnen Derivate je Geschäft mit 1,4 × max{CMV, 0}[3]."
+   },
+   {
+    "ref": "Art. 395 Abs. 5",
+    "title": "Gruppeninterne Handelsbuchüberschreitung",
+    "text": "Für Positionen gegenüber Mutter, Schwestern, Töchtern und qualifizierten Beteiligungen im Handelsbuch gilt als Obergrenze der Handelsbuchpositionen 85 % des Tier 1 (vorher 500 %). Die Aggregatgrenze von 600 % für länger als 10 Tage bestehende Überschreitungen ist gestrichen, der Zuschlag folgt Abs. 5B statt Art. 397 und 398. Das Nichthandelsbuch darf die Grenze nach Abs. 1 nicht überschreiten, jede Überschreitung ist der PRA unverzüglich zu melden[3]."
+   },
+   {
+    "ref": "Art. 395 Abs. 5A, 5B; Art. 397; Art. 398",
+    "title": "Handelsbuchüberschreitung gegenüber Dritten",
+    "text": "Neu: Gegenüber Dritten ist eine Überschreitung im Handelsbuch zulässig, wenn das Nichthandelsbuch das Limit einhält, ein Eigenmittelzuschlag erfüllt wird, die Position höchstens 85 % des Tier 1 beträgt und die Überschreitung nicht länger als 10 Geschäftstage dauert. Der Zuschlag ergibt sich aus dem Überschuss mal 100 % Risikogewicht (Abs. 5B). Art. 397 mit der Staffel von 200 % bis 900 % entfällt. Art. 398 verbietet Umgehung durch vorübergehende Übertragung oder Scheingeschäfte und verlangt Meldesysteme[3]."
+   },
+   {
+    "ref": "Art. 400 Abs. 1B; Rule 1.2",
+    "title": "Abwicklungspositionen (resolution exposures)",
+    "text": "Institute müssen Abwicklungspositionen gegenüber Mutter, Schwestern und Töchtern vom Limit nach Art. 395 Abs. 1 ausnehmen, soweit diese der konsolidierten Aufsicht oder gleichwertigen Standards unterliegen. Resolution liabilities müssen u. a. voll eingezahlt und unbesichert sein, eine Restlaufzeit von mindestens einem Jahr haben, nicht von Derivaten abhängen, kein Set-off oder Netting unterliegen, verlustabsorbierend, nachrangig und kein Eigenkapital sein[3]."
+   },
+   {
+    "ref": "Art. 400 Abs. 2 Buchst. c, Abs. 5 bis 6C",
+    "title": "NCLEG und Higher NCLEG",
+    "text": "Mit NCLEG-Genehmigung nimmt ein Institut Nichthandelsbuchpositionen, Handelsbuchpositionen bis zum Kontingent und Beteiligungen gegenüber Gruppenmitgliedern vom Limit aus. Voraussetzung ist, dass die Nichthandelsbuchpositionen zur NCLEG 100 % des Tier 1 nicht übersteigen. Das Handelsbuchkontingent beträgt 100 % (NCLEG) oder 350 % (Higher NCLEG) des Tier 1 abzüglich der Nichthandelsbuchpositionen. Legacy-Genehmigungen gelten nach Abs. 6C fort[3]."
+   },
+   {
+    "ref": "Art. 400 Abs. 7",
+    "title": "Meldepflicht für Core UK Group",
+    "text": "Institute mit Core-UK-Group-Genehmigung und NCLEG-Genehmigung müssen der PRA schriftlich anzeigen, wenn die Positionen der Core UK Group gegenüber einem NCLEG-Mitglied 25 % des Tier 1 des Instituts mit dem größten Tier 1 überschreiten oder voraussichtlich überschreiten. Gleiches gilt für Positionen anderer Gruppenmitglieder, die keine Firmen sind. Anzugeben sind Größe, erwartete Dauer und Grund[3]."
+   },
+   {
+    "ref": "Art. 400 Abs. 8, 9; Annex B; Annex C",
+    "title": "Legacy-Sovereign, Rulebook-Straffung",
+    "text": "Genehmigungen für Pflichtreserven bei Zentralbanken und gesetzliche Liquiditätsanforderungen werden als legacy sovereign large exposures permissions fortgeführt, die Voraussetzungen müssen dauerhaft erfüllt sein. Der Part Large Exposures wird vollständig gestrichen. In der Group Financial Support Regel 4.1 Nr. 8 wird der Verweis auf die Großkreditregeln auf CRR und den Part Large Exposures (CRR) angepasst[3]."
+   },
+   {
+    "ref": "Annex IX, Part II",
+    "title": "Meldewesen: Templates C 26.00 bis C 29.00",
+    "text": "Annex IX regelt vier Templates: Limits (C 26.00), Identifikation (LE1, C 27.00), Positionen (LE2, C 28.00) und Einzelkunden in Gruppen (LE3, C 29.00). Zu melden sind Positionen ab GBP 260 Mio., aber unter 10 % des Tier 1, sowie die 20 größten Positionen. Spalte 310 (Real estate) ist gestrichen, Spalten 240 bis 290 erfassen den Substitutionseffekt, Spalte 300 sonstigen Funded-Credit-Protection-Effekt. Das Dokument ist noch nicht in Kraft[2]."
+   }
+  ],
+  "todos": [
+   "Prüfen Sie bis Mitte 2027, ob eine NCLEG- oder Higher-NCLEG-Genehmigung nötig ist, und bereiten Sie den Antrag vor, der ab 01.07.2027 möglich ist.",
+   "Stellen Sie die Großkreditberechnung bis 01.01.2028 auf verpflichtende Substitution um, einschließlich Zuordnung an Sicherheitenemittenten und Garantiegeber.",
+   "Passen Sie Handelsbuchlimits, Eigenmittelzuschlag (100 % Risikogewicht) und Meldeprozess für Überschreitungen an die 85 %-Grenze und die 10-Geschäftstage-Frist an.",
+   "Setzen Sie die neuen Spalten und Anweisungen aus Annex IX (C 26.00 bis C 29.00) in Meldewesen und Validierungen um."
+  ],
+  "timeline": [
+   {
+    "date": "17.07.2025",
+    "label": "PS14/25 Teil 1",
+    "kind": "schritt"
+   },
+   {
+    "date": "20.10.2026",
+    "label": "PRA2026/28 beschlossen",
+    "kind": "schritt"
+   },
+   {
+    "date": "10.11.2026",
+    "label": "PS20/26 veröffentlicht",
+    "kind": "kern"
+   },
+   {
+    "date": "01.07.2027",
+    "label": "NCLEG-Anträge möglich",
+    "kind": "schritt"
+   },
+   {
+    "date": "01.01.2028",
+    "label": "Inkrafttreten",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "1 Executive summary",
+    "items": [
+     "PS20/26 ist das zweite Policy Statement zu CP14/24 und schließt die verbliebenen Vorschläge ab. Teil 1 (PS14/25) erschien am 17.07.2025[1].",
+     "Mandatory Substitution, gruppeninterne Positionen und die Handelsbuchüberschreitung lösten das meiste Feedback aus[1].",
+     "Die endgültigen Maßnahmen schließen Lücken, verbessern die Angleichung an Basel und weichen in einigen Punkten von den Vorschlägen ab, um Verhältnismäßigkeit, Praktikabilität und Marktfunktion zu sichern[1].",
+     "Zudem wird die Struktur des Teils Large Exposures im PRA Rulebook vereinfacht[1]."
+    ]
+   },
+   {
+    "heading": "2 Overview",
+    "items": [
+     "Das PS behandelt die Kapitel 2 bis 4 von CP14/24: Wertpapierfinanzierungsgeschäfte, Handelsbuchpositionen und Kreditrisikominderung[1].",
+     "Enthalten sind das Rulebook-Instrument (Appendix 1), Änderungen an SS16/13 (Appendix 2) und Annex IX (Appendix 3)[1].",
+     "Adressaten sind britische Banken, Building Societies, PRA-designated investment firms, Holdinggesellschaften und andere CRR consolidation entities[1].",
+     "Die PRA erhielt 12 Antworten. Roundtables im Dezember 2024 betrafen vor allem die Mandatory Substitution, die Basel für alle durch anerkannte CRM reduzierten Positionen verlangt. Bedenken galten Marktliquidität, Finanzstabilität, Verhältnismäßigkeit für kleine Institute und Umsetzung[1]."
+    ]
+   },
+   {
+    "heading": "3 Calculation of Exposure Value: Securities Financing Transactions",
+    "items": [
+     "Art. 390 Abs. 4 verweist für SFT auf die Art. 218 bis 236 des Credit Risk Mitigation (CRR) Part[3].",
+     "Positionen aus Art. 378 bis 380 sind nach dem Settlement Risk (CRR) Part zu berechnen[3].",
+     "Handelsbuchkontrakte müssen die Grundsätze der Art. 299 und 299A des Counterparty Credit Risk (CRR) Part einhalten[3].",
+     "SDDTs und SDDT consolidation entities nutzen für Derivate die Formel α × max{CMV, 0} mit α = 1,4[3]."
+    ]
+   },
+   {
+    "heading": "4 Limits to Large Exposures: Trading book exposures",
+    "items": [
+     "Die Grenze für gruppeninterne Handelsbuchüberschreitungen sinkt von 500 % auf 85 % des Tier 1, die 600 %-Aggregatgrenze entfällt (Art. 395 Abs. 5)[3].",
+     "Art. 395 Abs. 5A erlaubt Überschreitungen gegenüber Dritten bei 85 % des Tier 1 und maximal 10 Geschäftstagen[3].",
+     "Der Eigenmittelzuschlag ergibt sich aus dem Überschuss mal 100 % (Abs. 5B), Art. 397 ist gestrichen[3].",
+     "Art. 398 verbietet Umgehungen und verlangt Meldesysteme für Übertragungen[3].",
+     "Die NCLEG-Genehmigung kennt Kontingente von 100 % und 350 % des Tier 1 abzüglich der Nichthandelsbuchpositionen[3]."
+    ]
+   },
+   {
+    "heading": "5 Calculating the effect of the use of credit risk mitigation techniques",
+    "items": [
+     "Die Substitution nach Art. 403 wird für Garantien und Sicherheiten Dritter (ohne Barsicherheiten) verpflichtend[3].",
+     "Art. 401 Abs. 4 verlangt die Zuordnung des reduzierten Teils zum Sicherheitenemittenten oder Protection Provider[3].",
+     "Art. 403 Abs. 1A bestimmt den zugeordneten Betrag als niedrigeren Wert aus Reduktion und Marktwert der Sicherheit[3].",
+     "Neue Ausnahmen nach Art. 400 Abs. 1 Buchst. m und n betreffen Sicherheiten von Zentralregierungen, Zentralbanken und Tri-Party-Repos[3]."
+    ]
+   },
+   {
+    "heading": "6 PRA Rulebook merge and Basel 3.1 consequential changes",
+    "items": [
+     "Annex B streicht den Part Large Exposures vollständig[3].",
+     "Legacy-Definitionen (legacy NCLEG permission, legacy sovereign large exposures permission) sichern bestehende Genehmigungen[3].",
+     "Annex C passt Group Financial Support Regel 4.1 Nr. 8 an die Großkreditregeln in CRR und Part Large Exposures (CRR) an[3]."
+    ]
+   },
+   {
+    "heading": "7 Reporting templates and instructions",
+    "items": [
+     "Annex IX umfasst die Templates C 26.00, C 27.00 (LE1), C 28.00 (LE2) und C 29.00 (LE3)[2].",
+     "Zu melden sind alle Großkredite, die 20 größten Positionen, die zehn größten gegenüber Instituten und Schattenbanken sowie Positionen ab GBP 260 Mio. unter 10 % des Tier 1[2].",
+     "C 26.00: Limit für Institute ist 25 % des Tier 1 oder GBP 130 Mio., je nachdem was höher ist, und G-SII untereinander 15 % des Tier 1[2].",
+     "In LE2 ist Spalte 310 (Real estate) gestrichen, Spalten 240 bis 290 zeigen den Substitutionseffekt, Spalte 300 weitere Funded Credit Protection[2].",
+     "Annex D verweist die Regel 6.249 auf den neuen Annex IX[3]."
+    ]
+   },
+   {
+    "heading": "8 Implementation timeline and permissions",
+    "items": [
+     "Das Instrument tritt am 01.01.2028 in Kraft[3].",
+     "Anträge auf die neue NCLEG-Genehmigung sind laut Seite ab 01.07.2027 möglich.",
+     "Legacy-Genehmigungen, die bis 31.12.2027 erteilt wurden, bleiben als legacy NCLEG permissions bestehen, mit den Bedingungen nach Art. 400 Abs. 6, 6A und 6B Buchst. a[3]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Ab wann gelten die neuen Großkreditregeln?",
+    "a": "Das Rulebook-Instrument PRA2026/28 tritt am 01.01.2028 in Kraft. Anträge auf die NCLEG-Genehmigung sind laut Seite ab 01.07.2027 möglich[3]."
+   },
+   {
+    "q": "Was ändert sich bei der Kreditrisikominderung?",
+    "a": "Die Substitution wird verpflichtend. Der durch Sicherheit oder Garantie reduzierte Teil wird dem Emittenten oder Garantiegeber zugeordnet. Barsicherheiten sind ausgenommen[3]."
+   },
+   {
+    "q": "Welche Grenze gilt künftig für Handelsbuchüberschreitungen?",
+    "a": "Bis 85 % des Tier 1 und höchstens 10 Geschäftstage, mit Eigenmittelzuschlag von 100 % Risikogewicht auf den Überschuss. Die 600 %-Grenze entfällt[3]."
+   },
+   {
+    "q": "Wer ist betroffen?",
+    "a": "PRA-authorised UK banks, Building Societies, PRA-designated investment firms, Holdinggesellschaften und andere CRR consolidation entities[1]."
+   }
+  ],
+  "impact": "hoch",
+  "open_points": [
+   "Der Quelltext von PS20/26 bricht in Kapitel 2 ab. Die Rückmeldungen und Begründungen der PRA zu den Kapiteln 3 bis 10 und die Änderungen gegenüber CP14/24 liegen nicht vor.",
+   "In Q3 ist die Kennzeichnung von neuem und gestrichenem Text verloren gegangen. Die Zuordnung von „vorher“ und „nachher“ ergibt sich nur aus erkennbaren Zusammensetzungen und ist vor der Umsetzung am Originalinstrument zu prüfen.",
+   "Die Änderungen an SS16/13 (Appendix 2) liegen in der Quelle nicht vor. Der Annex IX ist laut Dokument noch nicht in Kraft."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Substitutionsberechnung bei Sicherheiten und Garantien",
+     "change": "Art. 401 Abs. 4 und Art. 403 Abs. 1 machen die Substitution verpflichtend. Der durch Garantien oder Sicherheiten Dritter reduzierte Teil einer Position ist dem Emittenten oder Garantiegeber zuzuordnen, höchstens in Höhe des Marktwerts der Sicherheit. Barsicherheiten sind ausgenommen.",
+     "steps": [
+      "Die Großkreditberechnung ist so umzubauen, dass sie jede anerkannte Sicherheit und Garantie automatisch dem Emittenten oder Garantiegeber zuordnet, mit dem niedrigeren Wert aus Reduktion und Marktwert (Art. 403 Abs. 1A).",
+      "Die IT und Risikocontrolling lösen die Ausnahmen für Zentralregierungen, Zentralbanken und Tri-Party-Repos als eigene Regeln mit Prüfspur auf (Art. 400 Abs. 1 Buchst. m, n).",
+      "Ein Parallellauf vor dem 01.01.2028 vergleicht alte und neue Werte je Kontrahent und dokumentiert Limitüberschreitungen und Kapazitätsrückgang.",
+      "Laufzeitinkongruenzen werden gekennzeichnet, weil Art. 403 Abs. 1 Buchst. b dann nicht anwendbar ist."
+     ]
+    },
+    {
+     "name": "Limitüberwachung Handelsbuch (85 % des Tier 1, 10 Geschäftstage)",
+     "change": "Art. 395 Abs. 5 und 5A begrenzen Handelsbuchüberschreitungen auf 85 % des Tier 1 und 10 Geschäftstage. Der Zuschlag beträgt 100 % Risikogewicht auf den Überschuss. Die Staffel in Art. 397 und die 600 %-Grenze entfallen.",
+     "steps": [
+      "Die Limitüberwachung im Handelsbuch wird auf 85 % des Tier 1 und die Dauerzählung in Geschäftstagen umgestellt, mit Alarm vor Ablauf der 10 Geschäftstage.",
+      "Die Zuschlagsberechnung wird auf Überschuss mal 100 % umgestellt (Art. 395 Abs. 5B), die alte Staffel wird abgeschaltet.",
+      "Ein Prüfpunkt stellt sicher, dass das Nichthandelsbuch das Limit nach Abs. 1 einhält, damit die Überschreitung allein im Handelsbuch entsteht.",
+      "Der Meldeprozess an die PRA ohne Verzug je Überschreitung wird mit Betrag und Kundenname getestet."
+     ]
+    },
+    {
+     "name": "Überwachung Umgehung nach Art. 398",
+     "change": "Art. 398 verbietet es, die 10-Geschäftstage-Grenze durch Übertragung auf Dritte oder Scheingeschäfte zu umgehen, und verlangt Systeme zur unverzüglichen Meldung solcher Übertragungen an die PRA.",
+     "steps": [
+      "Das Institut definiert Auswertungen auf Rückführungen und Neuaufbau derselben Position innerhalb eines 10-Geschäftstage-Fensters.",
+      "Auffälligkeiten werden an Compliance eskaliert und bei Übertragungen unverzüglich der PRA gemeldet.",
+      "Die Funktionsweise wird jährlich durch Interne Revision geprüft und dokumentiert."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "NCLEG- und Higher-NCLEG-Genehmigung",
+     "change": "Gruppeninterne Ausnahmen laufen künftig über NCLEG oder Higher NCLEG. Das Handelsbuchkontingent beträgt 100 % beziehungsweise 350 % des Tier 1 abzüglich Nichthandelsbuchpositionen, Nichthandelsbuchpositionen dürfen 100 % des Tier 1 nicht übersteigen. Anträge sind ab 01.07.2027 möglich.",
+     "steps": [
+      "Das Institut listet alle gruppeninternen Kontrahenten und ihre Positionen im Handels- und Nichthandelsbuch und entscheidet, ob NCLEG oder Higher NCLEG beantragt wird.",
+      "Treasury und Risikocontrolling berechnen das Handelsbuchkontingent und die 100 %-Grenze für das Nichthandelsbuch.",
+      "Der Antrag wird ab 01.07.2027 vorbereitet und eingereicht, bestehende Legacy-Genehmigungen werden geprüft.",
+      "Bei Core-UK-Group-Genehmigung wird der Anzeigeprozess für die 25 %-Schwelle nach Art. 400 Abs. 7 eingerichtet."
+     ]
+    },
+    {
+     "name": "Behandlung von Abwicklungspositionen",
+     "change": "Resolution exposures gegenüber Mutter, Schwestern und Töchtern sind nach Art. 400 Abs. 1B vom Limit auszunehmen, wenn die Verbindlichkeiten alle acht Kriterien der Definition erfüllen.",
+     "steps": [
+      "Die gruppeninternen Verbindlichkeiten werden gegen die acht Kriterien geprüft, darunter Restlaufzeit von mindestens einem Jahr, Nachrang, kein Set-off und keine Derivateabhängigkeit.",
+      "Das Ergebnis je Instrument wird dokumentiert und als Flag in der Großkreditberechnung hinterlegt.",
+      "Nicht qualifizierende Instrumente werden weiter im Limit geführt."
+     ]
+    },
+    {
+     "name": "Meldewesen Annex IX (C 26.00 bis C 29.00)",
+     "change": "Annex IX regelt Limits, Identifikation, Positionen und Einzelkunden in Gruppen neu, mit Spalten für Substitutionseffekt, Funded Credit Protection und Meldeschwelle GBP 260 Mio.",
+     "steps": [
+      "Das Meldewesen bildet die Spalten 240 bis 300 und die gestrichene Spalte 310 ab.",
+      "Die Validierungsregeln, Kennungen (LEI) und die Zuordnung von Gruppenmitgliedern in LE3 werden getestet.",
+      "Die 20 größten Positionen und die Meldung ab GBP 260 Mio. werden mit Testdaten geprüft."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Großkredit- und Konzentrationsrisikorichtlinie",
+     "change": "Verpflichtende Substitution, neue Handelsbuchgrenzen, Eigenmittelzuschlag, NCLEG-Kontingente und Abwicklungspositionen verändern die Vorgaben für Limits, Ausnahmen und Eskalation.",
+     "steps": [
+      "Die Richtlinie wird um Substitution, 85 %-Grenze, 10-Geschäftstage-Frist und 100 % Risikogewicht ergänzt.",
+      "Zuständigkeiten für NCLEG-Genehmigungen und Anzeigen nach Art. 400 Abs. 7 werden festgelegt.",
+      "Der Vorstand genehmigt die Richtlinie vor dem 01.01.2028."
+     ]
+    },
+    {
+     "name": "Rulebook-Verweise in internen Regelwerken",
+     "change": "Der Part Large Exposures wird gestrichen, Verweise in Group Financial Support und CRR-Regeln ändern sich.",
+     "steps": [
+      "Interne Verweise auf den Part Large Exposures werden auf Large Exposures (CRR) und die neuen Regeln aktualisiert.",
+      "Die Richtlinie zur Gruppenfinanzierung wird auf die geänderte Regel 4.1 Nr. 8 abgestimmt."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Steuert Auslegung, NCLEG-Antrag, Anzeigen an die PRA und Überwachung nach Art. 398.",
+     "workload": "hoch"
+    },
+    {
+     "name": "IT",
+     "detail": "Baut Substitution, Limitlogik, Geschäftstagezählung und Annex-IX-Meldungen um.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Rechnungswesen / Einkauf",
+     "detail": "Berechnet Eigenmittelzuschläge und liefert Meldedaten für C 26.00 bis C 29.00.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Vorstand / Aufsichtsrat",
+     "detail": "Genehmigt Richtlinie, Limits und NCLEG-Antrag und überwacht die Umsetzung bis 01.01.2028.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Interne Revision",
+     "detail": "Prüft Substitution, Limitüberwachung, Melde- und Antragsprozess nach der Umsetzung.",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, bankofengland.co.uk",
+    "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/amendments-to-the-large-exposures-framework-part-2-policy-statement"
+   },
+   {
+    "label": "annex-ix-instructions-for-reporting-on-large-exposures-and-concentration-risk",
+    "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/regulatory-reporting/banking/2026/november/annex-ix-instructions-for-reporting-on-large-exposures-and-concentration-risk.pdf"
+   },
+   {
+    "label": "ps2026app1",
+    "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/policy-statement/2026/november/ps2026app1.pdf"
+   },
+   {
+    "label": "Rechtsakt 2013/575, zitierte Artikel (EUR-Lex)",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-02",
+   "model": "sonnet",
+   "source": "HTML, 4 Quelle(n), 154101 Zeichen, gekürzt auf 97136",
+   "dropped": 0,
+   "tokens": 53803
   }
  },
  "ukltaf-2026-10-08-cp26-35-widerruf-von-ltaf-ruecknahmeauftraegen-waehrend-der-frist": {
@@ -87666,6 +88705,326 @@
    "tokens": 64111
   }
  },
+ "ukstablecoin-2026-06-30-ps26-10-regeln-zur-ausgabe-nicht-systemischer-stablecoins": {
+  "h1": "Stablecoin-Emission: FCA-Regeln für UK-Emittenten (PS26/10)",
+  "seo_title": "PS26/10 FCA Stablecoin-Emission: Regeln im Überblick",
+  "meta_description": "FCA PS26/10: Endgültige Regeln für nicht-systemische UK-Stablecoins zu Backing Assets, Treuhand, Rücktausch (T+1) und Verwahrung. Alle Änderungen.",
+  "lead": "Die FCA hat im Juni 2026 mit PS26/10 ihre endgültigen Regeln für nicht-systemische, in UK ausgegebene Stablecoins veröffentlicht. Sie betreffen UK-Stablecoin-Emittenten und regeln Backing Assets, Statutory Trust, Verwahrung, Abstimmungen, Rücktausch, Drittparteien und Offenlegung.",
+  "aka": [
+   "PS26/10",
+   "FCA Stablecoin issuance policy statement",
+   "UK-issued qualifying stablecoins",
+   "CASS 16 Stablecoins",
+   "Backing Asset Composition Requirement"
+  ],
+  "summary": "Die FCA behält den Rahmen aus CP25/14 weitgehend bei, vereinfacht aber die Backing Asset Composition Requirement (BACR). Die geschätzten Tagesrücknahmen entfallen. Die Mindestquote an Core Backing Assets (CBAR) entspricht künftig dem höheren Wert aus 5 % des Pools und dem höchsten Tagesrücknahmeanteil der letzten 180 Rücknahmetage; die BACR ist an jedem Rücknahmetag zu berechnen[1].\n\nDer Backing-Asset-Pool liegt in einem Statutory Trust zugunsten der Tokeninhaber, je Stablecoin-Produkt in einem eigenen Trust. Alle geprägten Token müssen ab dem Zeitpunkt der Prägung voll gedeckt sein, auch vom Emittenten gehaltene. Der Pool darf nur auf die Referenzwährung lauten[1].\n\nVerwahrer aus derselben Gruppe sind zulässig, aber auf 20 % des Pools begrenzt, mit Ausnahme bei Unverhältnismäßigkeit nach vorheriger Mitteilung an die FCA. Je Verwahrer ist ein unterschriebenes Acknowledgement Letter nötig, mindestens jährlich zu überprüfen[1].\n\nTäglich sind interne und externe Abstimmungen Pflicht. Fehlbeträge sind bis Geschäftsschluss des Feststellungstags auszugleichen. Ein Überschuss von bis zu 5 % des Stablecoin-Pools darf im Pool bleiben, die Unallocated-Backing-Funds-Konten entfallen[1].\n\nDer Rücktausch zum Nennwert muss innerhalb von T+1 erfolgen. Die Frist beginnt mit dem Eingang des Tokens im Wallet des Emittenten, sodass AML/KYC-Prüfungen vorher abgeschlossen sein müssen. Der Emittent braucht einen Vertrag mit jedem Erstempfänger, dessen Rücktauschpflicht rechtswirksam auf Folgeinhaber übergeht[1].",
+  "overview": [
+   "PS26/10 enthält die endgültigen FCA-Regeln für nicht-systemische UK-Stablecoin-Emittenten, die die regulierte Tätigkeit nach Art. 9M ausüben. Grundlage sind die Rückmeldungen zu CP25/14 und CP25/41 sowie Erkenntnisse aus der Stablecoins-Kohorte der Regulatory Sandbox, in der vier Emittenten die Regeln testeten[1].",
+   "Die FCA hat den Entwurf gezielt angepasst: vereinfachte BACR, Wegfall der Unallocated-Backing-Funds-Konten, späterer Fristbeginn beim Rücktausch, begrenzte Gruppenverwahrung, 5 % Überschuss im Pool, Klarstellungen zum Sekundärmarkt und besserer Zugang zu früheren Offenlegungen. Emittenten, die später vom Treasury als systemisch eingestuft werden, wechseln zur gemeinsamen Regulierung mit der Bank of England mit strengeren Vorgaben[1]."
+  ],
+  "facts": [
+   {
+    "label": "Dokument",
+    "value": "FCA Policy Statement PS26/10, Juni 2026 (Crypto Regime, Stablecoin issuance)"
+   },
+   {
+    "label": "Bezug",
+    "value": "Konsultationen CP25/14 und CP25/41"
+   },
+   {
+    "label": "Rücktausch",
+    "value": "Zahlungsauftrag bis Ende des nächsten Geschäftstags (T+1) ab Eingang des Tokens im Wallet des Emittenten"
+   },
+   {
+    "label": "Überschuss im Pool",
+    "value": "bis zu 5 % des Werts des Stablecoin-Pools"
+   },
+   {
+    "label": "Gruppenverwahrung",
+    "value": "max. 20 % des Backing-Asset-Pools"
+   },
+   {
+    "label": "Mindestquote CBAR",
+    "value": "höherer Wert aus 5 % des Pools und höchstem Tagesrücknahmeanteil der letzten 180 Rücknahmetage"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Stablecoin-Emittenten",
+    "note": "UK-Emittenten nach Art. 9M",
+    "detail": "Betroffen sind FCA-autorisierte Emittenten von UK-issued qualifying stablecoins mit allen Pflichten zu Backing, Trust, Verwahrung, Rücktausch und Offenlegung.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Kryptoverwahrer",
+    "note": "Verwahrer von Backing Assets",
+    "detail": "Als Custodians müssen sie Acknowledgement Letters zum Trust unterzeichnen und Daten für tägliche Abstimmungen liefern.",
+    "status": "teilweise"
+   },
+   {
+    "name": "Handelsplattformen",
+    "note": "Zulassung zum Handel (CATP)",
+    "detail": "Plattformen sind berührt, wenn Stablecoins zum Handel zugelassen werden; die Offenlegung folgt CP25/41 und dem QCDD.",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Kap. 3, Frage 4",
+    "title": "Vereinfachte BACR mit CBAR",
+    "text": "Die geschätzte Tagesrücknahme über 14 Tage entfällt. Emittenten mit Expanded Backing Assets berechnen die CBAR als höheren Wert aus 5 % des Pools und dem höchsten Tagesrücknahmeanteil der letzten 180 Rücknahmetage (oder seit Anwendung von CASS 16). Die BACR umfasst ODDR und CBAR, Sichteinlagen für die ODDR zählen nicht zur CBAR. Berechnung an jedem Rücknahmetag statt alle 14 Tage.",
+    "kind": ""
+   },
+   {
+    "ref": "Kap. 3, Frage 3 und 6",
+    "title": "Zulässige Assets und Währung",
+    "text": "Der Katalog zulässiger Backing Assets bleibt unverändert; LVNAV-MMFs und Nicht-UK-UCITS-MMFs werden nicht aufgenommen. Tokenisierte Versionen zulässiger Assets sind möglich, wenn CASS 16 und die Verwahrungsvorgaben eingehalten werden. Der Pool darf nur auf die Referenzwährung lauten, Multi-Currency-Backing ist ausgeschlossen."
+   },
+   {
+    "ref": "Kap. 4",
+    "title": "Statutory Trust und volle Deckung",
+    "text": "Der Pool steht je Produkt in einem separaten Statutory Trust zugunsten der Tokeninhaber und gehört nicht zur Insolvenzmasse. Alle geprägten Token sind ab Prägung voll zu decken, auch eigene. Verbrannte Token sind ausgenommen. Regeln zum Pooling-Ereignis folgen in einer späteren Konsultation."
+   },
+   {
+    "ref": "Kap. 5, Frage 9",
+    "title": "Gruppeninterne Verwahrer",
+    "text": "Gruppeninterne Verwahrer sind zulässig, begrenzt auf 20 % des Pools. Ausnahme nach Bewertung der Unverhältnismäßigkeit (geringer Poolwert, Art und Komplexität, Sicherheit externer Verwahrer), mit vorheriger Mitteilung an die FCA und regelmäßiger Überprüfung. SYSC 10 und Diversifikationsprüfung gelten."
+   },
+   {
+    "ref": "Kap. 5, Frage 10",
+    "title": "Acknowledgement Letters",
+    "text": "Pro Verwahrer ist vor Verwahrung ein unterschriebenes Schreiben für alle Konten nötig. Elektronische Form ist zulässig (CASS 16 Anh. 2.12G) mit Pflichtwortlaut nach CASS 16 Anh. 1R. Jährliche Prüfung und Aktualisierung bei Änderungen. Die Vorlagen wurden zusammengeführt."
+   },
+   {
+    "ref": "Kap. 6, Frage 11",
+    "title": "Wegfall Unallocated Backing Funds",
+    "text": "Zahlungseingänge gehen direkt auf Backing-Funds-Konten oder in Relevant-Assets-Konten; Überschüsse werden bei der nächsten Abstimmung entnommen. Tägliche interne und externe Abstimmungen bleiben, der Emittent muss per Vertrag die Informationen der Dritten sicherstellen. Meldepflichten stehen in Kap. 12 von PS26/13."
+   },
+   {
+    "ref": "Kap. 6, Frage 12",
+    "title": "Fehlbeträge und 5 % Überschuss",
+    "text": "Fehlbeträge sind bis Geschäftsschluss des Feststellungstags auszugleichen, per Einzahlung oder Übertragung von Assets. Nach interner Abstimmung darf ein Überschuss bis 5 % des Stablecoin-Pools im Trust verbleiben und ist klar zu dokumentieren. Bei Nichtbehebung von Fehlbeträgen oder Überschüssen über 5 % ist die FCA unverzüglich zu informieren."
+   },
+   {
+    "ref": "Kap. 7, Frage 13",
+    "title": "T+1 beginnt nach Tokeneingang",
+    "text": "Die T+1-Frist läuft ab Eingang des Tokens im Wallet des Emittenten, nicht ab vollständigem Antrag. AML/KYC liegen vor Fristbeginn. Die Frist gilt nicht, wenn sie gegen Geldwäscherecht verstieße. Consumer Duty und Preis-Leistungs-Ergebnis gelten für Rücktauschgebühren; unnötige Hürden sind zu vermeiden. Reg. 39 MLRs erlaubt Verlass auf KYC Dritter."
+   },
+   {
+    "ref": "Kap. 7, Frage 14",
+    "title": "Vertrag und Übergang auf Inhaber",
+    "text": "Der Emittent braucht einen Vertrag mit jedem Erwerber, der die Rücktauschbedingungen enthält. Die Rücktauschpflicht muss rechtswirksam auf Folgeinhaber übergehen. Der Rechtsmechanismus ist frei wählbar, etwa Deed Poll, Novation, Abtretung oder Open Offer."
+   },
+   {
+    "ref": "Kap. 8, Frage 15",
+    "title": "Drittparteien",
+    "text": "Bei Auslagerung von Teilen der Emissionstätigkeit sind Due Diligence, ein Vertrag nach UK-Recht und wirksame Überwachung nötig. Pflichten gegenüber Tokeninhabern bleiben beim Emittenten. Rücktausch kann vertraglich über Börsen oder Verwahrer erfolgen. Sonst gelten SYSC 8 und SYSC 2; PS26/13 beachten."
+   },
+   {
+    "ref": "Kap. 2",
+    "title": "Übergang zur gemeinsamen Regulierung",
+    "text": "Wird ein Emittent vom Treasury als systemisch eingestuft, gelten zusätzlich Bank-of-England-Regeln: max. 70 % UK-Staatsanleihen unter 6 Monaten Restlaufzeit, min. 30 % Zentralbankeinlagen, temporäre Grenze von 40 Mrd. £ je Coin, Kapitalanforderungen und Rücktausch T+0."
+   }
+  ],
+  "todos": [
+   "Backing-Pool-Steuerung auf CBAR umstellen: Berechnung an jedem Rücknahmetag, ODDR getrennt von der CBAR.",
+   "Trust-, Verwahrer- und Acknowledgement-Letter-Dokumentation aufsetzen, 20 %-Grenze für Gruppenverwahrer überwachen.",
+   "Tägliche Abstimmungen, Fehlbetragsausgleich am selben Tag und 5 %-Überschussgrenze im Prozess abbilden.",
+   "Rücktausch-, KYC- und Vertragsmechanismus für Sekundärmarkt-Inhaber sowie Offenlegungen aufsetzen."
+  ],
+  "timeline": [
+   {
+    "date": "30.06.2026",
+    "label": "PS26/10 veröffentlicht",
+    "kind": "kern"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Zusammenfassung und Kapitel 1 Einleitung",
+    "items": [
+     "Die FCA legt Endregeln für nicht-systemische UK-Stablecoins zu Emission, Backing Assets, Rücktausch, Verwahrung und Offenlegung vor[1].",
+     "Die Rückmeldungen unterstützten das Ziel, bemängelten aber Verhältnismäßigkeit, Komplexität und Wettbewerbsfähigkeit[1].",
+     "Vier Emittenten testeten die Regeln in der Sandbox; stabile Zahlungsnutzung wird im Programm Modernising Payments Regulation behandelt[1]."
+    ]
+   },
+   {
+    "heading": "Kapitel 2 Gemeinsame Regulierung systemischer Stablecoins",
+    "items": [
+     "Das Treasury erkennt systemische Emittenten nach dem Banking Act 2009 an und konsultiert zuvor FCA, Bank, PSR und ggf. PRA[1].",
+     "Ein Emittent kann nicht-systemisch starten und später systemisch werden; dann gelten FCA- und Bank-Regeln gemeinsam[1].",
+     "FCA und Bank haben eine Konsultation zum Übergang und zum Step-up-Regime veröffentlicht[1]."
+    ]
+   },
+   {
+    "heading": "Kapitel 3 Backing assets",
+    "items": [
+     "Die Asset-Palette bleibt unverändert, LVNAV-MMFs bleiben ausgeschlossen[1].",
+     "Die BACR wird vereinfacht und täglich berechnet[1].",
+     "Dynamische emittentenspezifische Modelle lehnt die FCA zum Start ab[1].",
+     "Backing nur in der Referenzwährung[1]."
+    ]
+   },
+   {
+    "heading": "Kapitel 4 Segregation und Statutory Trust",
+    "items": [
+     "Statutory Trust je Produkt bleibt bestehend[1].",
+     "Volle Deckung ab Prägung, Burning entfernt Token aus dem Pool[1].",
+     "Alternativen wie vertragliche Trennung oder SPV genügen nicht[1]."
+    ]
+   },
+   {
+    "heading": "Kapitel 5 Unabhängiger Verwahrer",
+    "items": [
+     "20 %-Grenze für gruppeninterne Verwahrer mit Ausnahmeregelung[1].",
+     "Ein Acknowledgement Letter je Verwahrer, jährliche Prüfung[1]."
+    ]
+   },
+   {
+    "heading": "Kapitel 6 Aufzeichnungen und Abstimmungen",
+    "items": [
+     "Tägliche interne und externe Abstimmung, vollständige Dokumentation[1].",
+     "Unallocated Backing Funds entfallen[1].",
+     "Fehlbeträge am selben Tag beheben, bis 5 % Überschuss zulässig, FCA-Meldung bei Nichtbehebung[1]."
+    ]
+   },
+   {
+    "heading": "Kapitel 7 Rücktausch",
+    "items": [
+     "T+1 beginnt mit Tokeneingang beim Emittenten, AML/KYC vorher[1].",
+     "Vertrag mit Erstempfänger, Rechtsmechanismus für Folgeinhaber frei wählbar[1]."
+    ]
+   },
+   {
+    "heading": "Kapitel 8 Drittparteien",
+    "items": [
+     "Bespoke Outsourcing-Regeln bleiben, Vertrag nach UK-Recht und Due Diligence[1].",
+     "Der Emittent bleibt gegenüber Tokeninhabern voll verantwortlich[1]."
+    ]
+   },
+   {
+    "heading": "Kapitel 9 Offenlegung (im Quellenauszug)",
+    "items": [
+     "Website-Angaben zu Umlauf und Poolwert mindestens alle 3 Monate, statische Angaben bei Unrichtigkeit; jährliche unabhängige Prüfung des 1:1-Verhältnisses (Vorschlag CP25/14)[1].",
+     "Der Auszug endet bei Frequenz und Timing der Offenlegung; weitere Inhalte lagen nicht vor[1]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Ab wann läuft die T+1-Rücktauschfrist?",
+    "a": "Mit Eingang des Tokens im Wallet des Emittenten. AML/KYC müssen vorher abgeschlossen sein[1]."
+   },
+   {
+    "q": "Dürfen Backing Assets bei Gruppengesellschaften liegen?",
+    "a": "Ja, bis 20 % des Pools. Mehr nur nach Unverhältnismäßigkeitsprüfung und vorheriger Mitteilung an die FCA[1]."
+   },
+   {
+    "q": "Darf der Pool einen Überschuss enthalten?",
+    "a": "Ja, bis 5 % des Stablecoin-Pools nach interner Abstimmung. Er bleibt im Trust und ist zu dokumentieren[1]."
+   }
+  ],
+  "impact": "hoch",
+  "open_points": [
+   "Der Quellenauszug bricht in Kapitel 9 ab; Kapitel 10, 11 und der Rechtstext fehlen, ein Geltungsbeginn ist nicht belegt.",
+   "Regeln zu Pooling-Ereignissen folgen in einer späteren Konsultation, Termin unbekannt."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "BACR-Berechnung (ODDR und CBAR)",
+     "change": "Die BACR ist an jedem Rücknahmetag zu berechnen und besteht aus ODDR und CBAR, wobei Sichteinlagen der ODDR nicht auf die CBAR angerechnet werden.",
+     "steps": [
+      "Treasury setzt die Berechnung der CBAR als Maximum aus 5 % und höchstem Tagesrücknahmeanteil der letzten 180 Rücknahmetage täglich um.",
+      "Die Berechnung trennt Sichteinlagen für die ODDR von Core Backing Assets für die CBAR im Bestandsbericht.",
+      "Bei weniger als 180 Rücknahmetagen verwendet das Institut die Zeit seit Geltung von CASS 16."
+     ]
+    },
+    {
+     "name": "Tägliche Abstimmung und Fehlbetragsbehebung",
+     "change": "Interne und externe Abstimmungen laufen täglich, Fehlbeträge sind am selben Geschäftstag auszugleichen und Überschüsse über 5 % zu entnehmen.",
+     "steps": [
+      "Safeguarding legt Eskalationsschwellen fest, die bei Fehlbetrag einen Ausgleich noch am Feststellungstag auslösen.",
+      "Die interne Abstimmung weist Überschüsse bis 5 % des Stablecoin-Pools gesondert aus.",
+      "Nicht behebbare Abweichungen werden unverzüglich der FCA gemeldet."
+     ]
+    },
+    {
+     "name": "Gruppenverwahrung 20 %-Grenze",
+     "change": "Gruppeninterne Verwahrer dürfen höchstens 20 % des Pools halten, sofern keine freigegebene Ausnahme besteht.",
+     "steps": [
+      "Das Institut überwacht täglich den Anteil bei gruppeninternen Verwahrern.",
+      "Für eine Ausnahme dokumentiert es die Bewertung und informiert die FCA vor Nutzung.",
+      "Es prüft periodisch Diversifikation und Interessenkonflikte nach SYSC 10."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Rücktausch zum Nennwert innerhalb T+1",
+     "change": "Die Frist beginnt mit Tokeneingang, AML/KYC erfolgen vorher.",
+     "steps": [
+      "Zahlungsverkehr richtet die Zahlungsauftragserteilung bis Ende des nächsten Geschäftstags ein.",
+      "Compliance verlegt KYC-Prüfungen vor die Annahme des Tokens.",
+      "Das Institut prüft Gebühren gegen das Preis-Leistungs-Ergebnis der Consumer Duty."
+     ]
+    },
+    {
+     "name": "Onboarding von Verwahrern",
+     "change": "Vor jeder Verwahrung ist ein Acknowledgement Letter nötig, jährlich zu prüfen.",
+     "steps": [
+      "Auslagerungsmanagement holt je Verwahrer ein Schreiben mit Pflichtwortlaut ein.",
+      "Es plant Jahresüberprüfung und Aktualisierung bei Änderungen."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Safeguarding- und Trust-Richtlinie",
+     "change": "Die Richtlinie muss Statutory Trust je Produkt, volle Deckung ab Prägung, 5 %-Überschuss und Wegfall von Unallocated Backing Funds abbilden.",
+     "steps": [
+      "Rechtsabteilung ergänzt die Trust-Struktur je Stablecoin-Produkt.",
+      "Compliance streicht Verweise auf Unallocated Backing Funds Accounts."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "KYC vor Tokenannahme, Consumer Duty, FCA-Meldungen.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Rechtsabteilung",
+     "detail": "Trust, Verträge mit Inhabern, Rechtsmechanismus für Sekundärmarkt.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Zahlungsverkehr / Marktservice",
+     "detail": "T+1-Auszahlung und tägliche Abstimmungen.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Zentrales Auslagerungsmanagement",
+     "detail": "Due Diligence, Verträge und Acknowledgement Letters.",
+     "workload": "mittel"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originaldokument (PDF)",
+    "url": "https://www.fca.org.uk/publication/policy/ps26-10.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-02",
+   "model": "sonnet",
+   "source": "PDF, 1 Quelle(n), 298468 Zeichen, gekürzt auf 70084",
+   "dropped": 0,
+   "tokens": 36939
+  }
+ },
  "ukt1-2025-02-19-fca-erwartungen-zur-vorbereitung-auf-t-1": {
   "h1": "T+1 im Vereinigten Königreich: FCA-Erwartungen und AST-Umsetzungsplan",
   "seo_title": "T+1 Settlement UK: FCA-Erwartungen bis 11.10.2027",
@@ -88534,6 +89893,339 @@
    "source": "HTML, 3 Quelle(n), 120062 Zeichen, gekürzt auf 80221",
    "dropped": 1,
    "tokens": 49398
+  }
+ },
+ "uktxr-2026-08-03-ps26-15-neues-britisches-transaction-reporting-ab-april-2028": {
+  "h1": "FCA Transaction Reporting: neues UK-Regime ab April 2028 (PS26/15)",
+  "seo_title": "PS26/15 FCA Transaction Reporting Reform 2028",
+  "meta_description": "FCA PS26/15: 52 statt 65 Meldefelder, FX-Derivate und EU-only-Instrumente entfallen, Back Reporting 3 Jahre. Neues Regime ab 03.04.2028.",
+  "lead": "Die FCA hat am 03.08.2026 mit PS26/15 die finalen Regeln zur Vereinfachung des UK Transaction Reporting veröffentlicht. Betroffen sind Wertpapierfirmen, Handelsplatzbetreiber und ARMs; das neue Regime gilt ab 03.04.2028.",
+  "aka": [
+   "PS26/15",
+   "FCA Transaction Reporting Reform",
+   "UK MiFIR Transaction Reporting",
+   "CP25/32 Ergebnis",
+   "MAR 14 Meldewesen"
+  ],
+  "summary": "Die Zahl der Meldefelder sinkt von 65 auf 52. Die FCA erwartet dadurch Einsparungen von mehr als 100 Mio. £ pro Jahr für die Institute[1].\n\nInstrumente, die nur an EU-Handelsplätzen handelbar sind (laut PS 7 Millionen), fallen aus der Meldepflicht. FX-Derivate verlassen den Anwendungsbereich, was über 400 UK-Firmen entlastet[1].\n\nDer Standardzeitraum für Nachmeldungen (Back Reporting) sinkt von 5 auf 3 Jahre. Dadurch muss laut FCA ein Drittel weniger Transaktionsmeldungen neu eingereicht werden[1].\n\nDas neue Regime tritt am 03.04.2028 in Kraft. Von 03.08.2026 bis dahin verfolgt die FCA in einzelnen Bereichen einen flexiblen Aufsichtsansatz[1].\n\nIm Oktober 2026 will die FCA Entwurf von Schema, Validierungsregeln und Leitlinien samt Übergangsregeln und Folgeänderungen im Handbook konsultieren. Betroffene Institute sollen Meldelogik, Datenfelder und Schema jetzt prüfen und das Umsetzungsprojekt starten[1].",
+  "overview": [
+   "Die MiFIR-Meldepflichten für Transaktionen gelten im UK seit 2018. Das Treasury hat zugesagt, diese Regeln aufzuheben und durch einen verhältnismäßigeren, schlankeren und agileren Rahmen im FCA Handbook zu ersetzen. PS26/15 enthält die finalen Regeln und Leitlinien sowie die Rückmeldungen zu den Vorschlägen aus CP25/32. Der Prozess begann mit dem Discussion Paper DP24/2 (November 2024). Die Konsultation CP25/32 lief vom 21.11.2025 bis 20.02.2026[1].",
+   "Die Änderungen betreffen Umfang, Inhalt und Funktionsweise des Regimes. Sie sollen doppelte oder wenig nützliche Meldungen reduzieren und die Befüllung zentraler Felder vereinheitlichen. Die Technischen Standards RTS 22, RTS 23 und RTS 24 sollen durch Regeln im Market Conduct Sourcebook (MAR) ersetzt werden[1, 3]. Die vorliegende Quelle gibt nur die Webseite zu PS26/15 vollständig wieder. Details der finalen Regeln stammen teils aus den Vorschlägen im CP25/32 und sind als Vorschläge gekennzeichnet."
+  ],
+  "facts": [
+   {
+    "label": "Dokument",
+    "value": "FCA PS26/15, veröffentlicht am 03.08.2026"
+   },
+   {
+    "label": "Geltungsbeginn",
+    "value": "03.04.2028"
+   },
+   {
+    "label": "Flexibler Aufsichtsansatz",
+    "value": "ab 03.08.2026 bis zum Geltungsbeginn"
+   },
+   {
+    "label": "Meldefelder",
+    "value": "von 65 auf 52"
+   },
+   {
+    "label": "Kosteneffekt",
+    "value": "Einsparung über 100 Mio. £ pro Jahr"
+   },
+   {
+    "label": "Nächster Schritt",
+    "value": "Konsultation zu Schema und Leitlinien im Oktober 2026"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Wertpapierfirmen",
+    "note": "Meldepflichtige Investment Firms",
+    "detail": "Investment Firms sind als Adressaten genannt. Sie müssen Meldelogik, Umfang der Instrumente und Datenfelder anpassen[1].",
+    "status": "betroffen"
+   },
+   {
+    "name": "Handelsplatzbetreiber",
+    "note": "Meldungen, Referenz- und Orderbuchdaten",
+    "detail": "Betreiber von Handelsplätzen reichen Transaktionsmeldungen, Instrumentenreferenzdaten und Orderbuchdaten ein und müssen Schema und Validierung umstellen[1].",
+    "status": "betroffen"
+   },
+   {
+    "name": "ARMs",
+    "note": "Approved Reporting Mechanisms",
+    "detail": "ARMs sind ausdrücklich Adressaten. Sie müssen revidiertes Schema, Validierungsregeln und Leitlinien in ihren Diensten abbilden[1].",
+    "status": "betroffen"
+   },
+   {
+    "name": "Banken",
+    "note": "Kreditinstitute mit Meldepflicht",
+    "detail": "Laut CP25/32 fallen auch Kreditinstitute mit Transaktionsmeldepflichten unter das Regime. Sie sind von Feldreduktion und Scope-Änderungen betroffen[3].",
+    "status": "betroffen"
+   },
+   {
+    "name": "Fondsverwalter",
+    "note": "CPMI-Firmen laut CP-Vorschlag",
+    "detail": "Das CP25/32 schlug vor, keine Meldepflichten für AIFM- und UCITS-Verwalter (CPMI-Firmen) einzuführen. Ob dies final so gilt, belegt die Quelle nicht[3].",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "PS26/15, What we are changing",
+    "title": "Meldefelder von 65 auf 52 reduziert",
+    "text": "Die Zahl der Transaktionsmeldefelder sinkt von 65 auf 52. Ziel ist, doppelte oder wenig nützliche Meldungen zu vermeiden und die Befüllung zentraler Felder einheitlicher zu gestalten[1]. Institute müssen jedes entfallende Feld in Meldelogik, Mapping und Datenquellen identifizieren und Abhängigkeiten zu Validierungsregeln klären. Welche 13 Felder entfallen, steht nicht auf der Webseite. Die Feldliste folgt aus dem Regelwerk und dem für Oktober 2026 angekündigten Schema.",
+    "tags": []
+   },
+   {
+    "ref": "PS26/15, What we are changing",
+    "title": "EU-only-Instrumente fallen aus der Meldepflicht",
+    "text": "Die Meldepflicht für 7 Millionen Finanzinstrumente, die nur an EU-Handelsplätzen handelbar sind, entfällt[1]. Das CP25/32 nannte noch 6 Millionen. Es begründete den Schritt damit, dass 30 % der Instrumente im FIRDS nur wegen EU-Handelsplätzen enthalten sind, und schätzte die Einsparung auf rund 31,5 Mio. £ pro Jahr. Derivate, die nur an EU-Handelsplätzen handelbar sind, blieben meldepflichtig, wenn ein Basiswert an einem UK-Handelsplatz gehandelt wird. STORs unter UK MAR bleiben auch für EU-Instrumente erforderlich[3]. Die Übernahme dieser Details in die finalen Regeln ist aus der Webseite nicht belegt.",
+    "tags": []
+   },
+   {
+    "ref": "PS26/15, What we are changing",
+    "title": "FX-Derivate aus dem Anwendungsbereich genommen",
+    "text": "FX-Derivate werden aus dem Anwendungsbereich der Meldepflichten entfernt. Das senkt die Kosten für über 400 UK-Firmen[1]. Institute müssen prüfen, welche Produkte und Systeme betroffen sind, und die Reportability-Logik entsprechend anpassen. Die genaue Abgrenzung des FX-Derivate-Begriffs ergibt sich aus den finalen Regeln, die die Webseite nicht wiedergibt.",
+    "tags": []
+   },
+   {
+    "ref": "PS26/15, What we are changing",
+    "title": "Back Reporting: Standardzeitraum 3 statt 5 Jahre",
+    "text": "Der Standardzeitraum für Nachmeldungen fehlerhafter oder unvollständiger Meldungen sinkt von 5 auf 3 Jahre. Dadurch muss ein Drittel weniger Transaktionsmeldungen neu eingereicht werden[1]. Laut CP25/32 behielt die FCA die Möglichkeit, bei schweren Meldemängeln Nachmeldungen ad hoc bis zu 5 Jahre zu verlangen. Die Aufbewahrungspflichten für Transaktions- und Orderdaten von 5 Jahren (COBS 11, SYSC 9) blieben unverändert. 2024 gingen 653 Millionen Nachmeldungen ein, 215 Millionen davon mit Handelsdatum älter als 3 Jahre. Die Einsparung wurde auf 11,9 Mio. £ pro Jahr geschätzt[3].",
+    "tags": []
+   },
+   {
+    "ref": "PS26/15, Next steps",
+    "title": "Zeitplan, Konsultation und flexible Aufsicht",
+    "text": "Die FCA veröffentlicht im Oktober 2026 einen Entwurf für Schema, Validierungsregeln und neue Leitlinien zur Konsultation. Die Konsultation umfasst auch Übergangsregeln und Folgeänderungen im Handbook. Das neue Regime tritt am 03.04.2028 in Kraft. Von 03.08.2026 bis dahin wendet die FCA in einigen Bereichen einen flexiblen Aufsichtsansatz an[1]. Welche Bereiche das sind, nennt die Webseite nicht. Institute sollten dies mit der FCA oder dem Regelwerk klären, bevor sie Meldepraxis ändern.",
+    "tags": []
+   },
+   {
+    "ref": "CP25/32 Ziff. 1.6, 3.64",
+    "title": "Vorschlag: Instrumentenreferenzdaten und Handelsplätze",
+    "text": "Das CP25/32 schlug vor, die Referenzdatenfelder von 48 auf 37 zu senken und die Pflicht der Systematic Internaliser zur Einreichung von Referenzdaten zu streichen. SIs liefern derzeit über ein Drittel der Referenzdaten. Handelsplätze sollten weniger Felder in ihren Transaktionsmeldungen befüllen, was über 1.700 internationale Firmen mit Zugang zu UK-Märkten entlastet. ISO 20022 XML bleibt der Meldestandard[3]. Ob diese Vorschläge unverändert final wurden, belegt die Webseite nicht.",
+    "tags": []
+   },
+   {
+    "ref": "CP25/32 Ziff. 4.21 bis 4.36",
+    "title": "Vorschlag: Conditional single-sided reporting",
+    "text": "Der bisherige Übermittlungsmechanismus aus Art. 4 RTS 22 sollte als „conditional single-sided reporting“ (MAR 14.10) in allen Handelskapazitäten nutzbar werden. Die vom sendenden Institut zu liefernden Datenpunkte sollten von 10 auf 4 sinken: Kundenbezeichnung samt Details, Entscheider bei Vertretungsmacht, Code der sendenden Firma und Handelskapazität. Das sendende Institut haftet für Vollständigkeit und Richtigkeit seiner Angaben, das empfangende für alle übrigen Datenpunkte[3]. Der finale Stand ist aus der Webseite nicht ersichtlich.",
+    "tags": []
+   },
+   {
+    "ref": "CP25/32 Ziff. 3.51, 4.37 bis 4.41",
+    "title": "Vorschlag: Ausnahmen und Buy-side-Scope",
+    "text": "Das CP25/32 schlug erweiterte Ausnahmen in MAR 14.2.4R vor: Anteilsausgabe und Rücknahme auch über Broker, Corporate Actions generell (IPOs, Platzierungen und Schuldtitelemissionen bleiben meldepflichtig). Die Schwelle für Mitarbeiterbeteiligungspläne sollte auf 1.500 £ pro Monat in GBP steigen, die Einzelgrenze entfallen. Freiwilliges Melden bleibt erlaubt. Buy-side-Firmen sollten meldepflichtig bleiben, CPMI-Firmen keine Pflicht erhalten[3]. Ein Back-Reporting-Amend-Verfahren wurde abgelehnt[3].",
+    "tags": []
+   }
+  ],
+  "todos": [
+   "Projekt zur Umsetzung von PS26/15 aufsetzen und die Meldelogik gegen die Reduktion von 65 auf 52 Felder sowie die Scope-Änderungen prüfen.",
+   "Handelsbestand und Produktliste auf FX-Derivate und nur an EU-Handelsplätzen handelbare Instrumente prüfen, um künftig entfallende Meldungen zu identifizieren.",
+   "Konsultation zu Schema, Validierungsregeln und Leitlinien verfolgen und eine Stellungnahme oder interne Auswirkungsanalyse vorbereiten.",
+   "Prozesse für Nachmeldungen auf den Standardzeitraum von 3 Jahren ausrichten und den flexiblen Aufsichtsansatz seit 03.08.2026 mit der Aufsicht abstimmen."
+  ],
+  "timeline": [
+   {
+    "date": "20.02.2026",
+    "label": "CP25/32 Frist endet",
+    "kind": "frist"
+   },
+   {
+    "date": "03.08.2026",
+    "label": "PS26/15 mit finalen Regeln",
+    "kind": "kern"
+   },
+   {
+    "date": "03.04.2028",
+    "label": "Neues Regime gilt",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Warum die FCA ändert",
+    "items": [
+     "Die MiFIR-Transaktionsmeldungen gelten seit 2018. Das Treasury will sie aufheben und durch einen verhältnismäßigeren, schlankeren und agileren Rahmen im FCA Handbook ersetzen[1].",
+     "PS26/15 enthält die finalen Regeln und Leitlinien sowie Rückmeldungen zu CP25/32[1].",
+     "Transaktionsmeldungen dienen der FCA für Marktüberwachung, Marktmissbrauchsaufsicht und Beaufsichtigung[1]."
+    ]
+   },
+   {
+    "heading": "Was sich ändert",
+    "items": [
+     "Die Regeln ändern Umfang, Inhalt und Funktionsweise und sollen doppelte oder wenig nützliche Meldungen reduzieren[1].",
+     "Die Felder sinken von 65 auf 52, die Kosten laut FCA um mehr als 100 Mio. £ pro Jahr[1].",
+     "7 Millionen nur an EU-Handelsplätzen handelbare Instrumente entfallen. FX-Derivate verlassen den Anwendungsbereich (über 400 Firmen)[1].",
+     "Der Standard-Back-Reporting-Zeitraum sinkt von 5 auf 3 Jahre, ein Drittel weniger Neueinreichungen[1]."
+    ]
+   },
+   {
+    "heading": "Für wen",
+    "items": [
+     "Investment Firms, Betreiber von Handelsplätzen und ARMs[1].",
+     "Weitere Marktteilnehmer, die Transaktionsmeldungen, Instrumentenreferenzdaten und Orderbuchdaten einreichen[1]."
+    ]
+   },
+   {
+    "heading": "Nächste Schritte",
+    "items": [
+     "Institute sollen jetzt planen, Meldelogik prüfen, Auswirkungen auf Scope und Datenfelder bewerten und sich auf Schema, Validierungsregeln und Leitlinien vorbereiten[1].",
+     "Im Oktober 2026 folgt die Konsultation zu Entwurf von Schema, Validierungsregeln und Leitlinien samt Übergangsregeln und Handbook-Folgeänderungen[1].",
+     "Das neue Regime gilt ab 03.04.2028, flexible Aufsicht in einigen Bereichen ab 03.08.2026[1]."
+    ]
+   },
+   {
+    "heading": "CP25/32 Kap. 1 und 2: Ziele und Kontext",
+    "items": [
+     "Die FCA schätzte die jährlichen Meldekosten unter UK MiFIR auf 493 Mio. £ und die Einsparung auf über 100 Mio. £[3].",
+     "Langfristig soll die Doppelmeldung zwischen UK MiFIR, EMIR und SFTR schrittweise abgebaut werden. Ein Einheitsmodell („report once“) lehnte die FCA vorerst als unverhältnismäßig ab[3].",
+     "Für die Umsetzung erwartete die FCA im CP rund 18 Monate. Eine Arbeitsgruppe mit Bank of England und Branche war angekündigt[3]."
+    ]
+   },
+   {
+    "heading": "CP25/32 Kap. 3: Gestalt des Regimes",
+    "items": [
+     "Unregulierte Firmen dürfen keine Transaktionsmeldungen einreichen. Das darf nur eine Investment Firm, ein Handelsplatz oder ein ARM; die Qualität verantwortet die Firma[3].",
+     "Keine Änderung an ARM- und TR-Modellen. TRs können als ARM agieren, derzeit bietet das keiner im UK an[3].",
+     "Kein neues Amend-Verfahren, ISO 20022 XML bleibt Standard, ein Transaction Reporting User Pack wird 2026 konsultiert[3]."
+    ]
+   },
+   {
+    "heading": "CP25/32 Kap. 4: Scope",
+    "items": [
+     "Buy-side-Firmen bleiben meldepflichtig, weil 56 % ihrer Transaktionen sonst ohne Aufsichtsblick wären und die Daten für Gilt- und Unternehmensanleihemärkte wichtig sind[3].",
+     "CPMI-Firmen sollen nicht meldepflichtig werden[3].",
+     "Der Geltungsbereich soll auf UK-Handelsplätze begrenzt werden. Der TOTV-Ansatz für OTC-Derivate bleibt Thema[3]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Ab wann gilt das neue UK-Transaction-Reporting-Regime?",
+    "a": "Das neue Regime tritt am 03.04.2028 in Kraft. Von 03.08.2026 bis dahin verfolgt die FCA in einigen Bereichen einen flexiblen Aufsichtsansatz[1]."
+   },
+   {
+    "q": "Welche Instrumente fallen aus der Meldepflicht?",
+    "a": "Laut PS26/15 entfallen 7 Millionen Instrumente, die nur an EU-Handelsplätzen handelbar sind, sowie FX-Derivate[1]."
+   },
+   {
+    "q": "Wie lang ist der neue Standardzeitraum für Nachmeldungen?",
+    "a": "Der Standard-Back-Reporting-Zeitraum sinkt von 5 auf 3 Jahre. Laut CP25/32 kann die FCA bei schweren Mängeln ad hoc bis zu 5 Jahre verlangen[1, 3]."
+   }
+  ],
+  "impact": "hoch",
+  "open_points": [
+   "Die Quelle enthält nur die PS26/15-Webseite, nicht das PDF. Die Liste der entfallenden Felder, das finale MAR-14-Regelwerk und die Bereiche der flexiblen Aufsicht sind nicht belegt.",
+   "Das PS nennt 7 Millionen EU-only-Instrumente, das CP25/32 sprach von 6 Millionen. Die CP-Details (Referenzdaten 48 auf 37, 4 Datenpunkte, Ausnahmen) sind als Vorschläge zu lesen; die Auszugsquelle des CP endet in Kap. 4, Kap. 5 und 6 fehlen. Quelle Q2 (DP24/4 zu Krypto) betrifft einen anderen Gegenstand und wurde nicht verwendet.",
+   "Ob die für Oktober 2026 angekündigte Konsultation zu Schema und Leitlinien inzwischen veröffentlicht wurde, ist aus der Quelle nicht ersichtlich."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Meldelogik und Feldmapping für Transaktionsmeldungen",
+     "change": "Die Zahl der Meldefelder sinkt von 65 auf 52, und der Instrumentenscope verengt sich. Die bestehende Befüllungs- und Mappinglogik passt dann nicht mehr zum neuen Schema[1].",
+     "steps": [
+      "Das Meldewesen erstellt eine Feldliste mit Quellsystemen, sobald das Schema im Entwurf vorliegt, und markiert entfallende und geänderte Felder.",
+      "Die IT passt Transformationsregeln im Reporting-Gateway an und dokumentiert Abhängigkeiten zu Validierungsregeln.",
+      "Compliance gleicht das Ergebnis mit dem finalen Regelwerk ab und hält Abweichungen schriftlich fest.",
+      "Vor dem Stichtag 03.04.2028 läuft ein Test mit Echtdaten gegen die neuen Validierungsregeln."
+     ]
+    },
+    {
+     "name": "Scope-Kontrolle für Instrumente und FX-Derivate",
+     "change": "FX-Derivate und Instrumente, die nur an EU-Handelsplätzen handelbar sind, werden nicht mehr gemeldet. Die Prüfung der Meldefähigkeit muss diese Gruppen ausschließen[1].",
+     "steps": [
+      "Das Meldewesen identifiziert im Bestand die Anteile von FX-Derivaten und EU-only-Instrumenten an den heutigen Meldungen.",
+      "Die Scope-Prüfung im Instrumentenstamm wird auf UK-Handelsplätze umgestellt, sobald die Regeln final vorliegen.",
+      "Compliance legt fest, wie Derivate mit UK-Basiswert behandelt werden, und dokumentiert die Entscheidung."
+     ]
+    },
+    {
+     "name": "Fehlerkorrektur und Back Reporting",
+     "change": "Der Standardzeitraum für Nachmeldungen sinkt von 5 auf 3 Jahre. Laut FCA wird dadurch ein Drittel weniger Meldungen neu eingereicht[1].",
+     "steps": [
+      "Das Meldewesen passt die Korrekturprozesse und Fehlerkennzahlen auf den 3-Jahres-Zeitraum an.",
+      "Compliance regelt, wie mit ad hoc angeforderten Nachmeldungen bis 5 Jahre umgegangen wird, falls sich das CP-Konzept bestätigt.",
+      "Die Aufbewahrung von Transaktions- und Orderdaten bleibt unverändert bei 5 Jahren (COBS 11, SYSC 9)."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Meldeprozess zu FCA oder ARM",
+     "change": "Schema, Validierungsregeln und Leitlinien werden neu gefasst; die FCA konsultiert Entwürfe im Oktober 2026[1].",
+     "steps": [
+      "Das Meldewesen bewertet den Entwurf nach Veröffentlichung auf Aufwand und Folgen für Schnittstellen.",
+      "Es stimmt sich mit dem ARM über Zeitplan und Testfenster ab.",
+      "Es legt Verantwortliche und Meilensteine bis 03.04.2028 fest."
+     ]
+    },
+    {
+     "name": "Umgang mit Datenqualität und Fehlermeldungen",
+     "change": "Die FCA will zentrale Felder einheitlicher befüllen lassen und die Datenqualität weiter messen[1, 3].",
+     "steps": [
+      "Compliance bündelt Kennzahlen wie Akzeptanzquote und Korrekturquote für eine Baseline vor der Umstellung.",
+      "Das Meldewesen vergleicht diese nach Inbetriebnahme mit den Werten nach dem Stichtag.",
+      "Auffällige Abweichungen werden eskaliert und dokumentiert."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Richtlinie Transaktionsmeldung und Meldewesen",
+     "change": "Die Richtlinie muss auf Scope, Feldumfang, Back-Reporting-Zeitraum und neue MAR-Regeln umgestellt werden[1].",
+     "steps": [
+      "Compliance ergänzt eine Version für das ab 03.04.2028 geltende Regime und trennt sie klar vom Altstand.",
+      "Sie nimmt die Aussagen zur Verantwortung für Datenqualität und zum ARM-Einsatz auf.",
+      "Der Vorstand genehmigt die aktualisierte Richtlinie."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Verantwortet Auslegung, Scope-Entscheidungen und Kontakt zur FCA, inklusive des flexiblen Aufsichtsansatzes.",
+     "workload": "hoch"
+    },
+    {
+     "name": "IT",
+     "detail": "Passt Meldeschnittstellen, Mapping und Validierung an Schema und Felder an.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Produktmanagement / Fachbereiche",
+     "detail": "Klärt, welche Produkte (FX-Derivate, EU-only-Instrumente) künftig nicht mehr melden.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Interne Revision",
+     "detail": "Prüft nach Umstellung Meldelogik und Kontrollen auf Konformität.",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, fca.org.uk",
+    "url": "https://www.fca.org.uk/publications/policy-statements/ps26-15-improving-uk-transaction-reporting-regime"
+   },
+   {
+    "label": "dp24-4",
+    "url": "https://www.fca.org.uk/publication/discussion/dp24-4.pdf"
+   },
+   {
+    "label": "cp25-32",
+    "url": "https://www.fca.org.uk/publication/consultation/cp25-32.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-02",
+   "model": "sonnet",
+   "source": "HTML, 3 Quelle(n), 564016 Zeichen, gekürzt auf 144072",
+   "dropped": 2,
+   "tokens": 64082
   }
  },
  "ukwhistle-2026-10-12-konsultation-zur-reform-des-hinweisgeberschutzes-und-zu-sfo-praemien": {
