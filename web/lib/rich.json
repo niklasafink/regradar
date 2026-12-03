@@ -79678,6 +79678,674 @@
    "tokens": 12220
   }
  },
+ "ukcrr-2026-01-20-basel-3-1-endgueltige-regeln-der-pra-anwendung-ab-01-01-2027-ps1-26": {
+  "h1": "Basel 3.1: endgültige PRA-Regeln, Anwendung ab 01.01.2027 (PS1/26)",
+  "seo_title": "Basel 3.1 PRA PS1/26: Endgültige Regeln ab 2027",
+  "meta_description": "PRA veröffentlicht am 20.01.2026 die endgültigen Basel 3.1 Regeln (PS1/26): Anwendung ab 01.01.2027, Output Floor 72,5 % mit Übergang bis 2030.",
+  "lead": "Die PRA hat am 20.01.2026 die endgültigen Basel 3.1 Regeln als PS1/26 veröffentlicht. Sie betreffen britische Banken, Building Societies und PRA-designierte Wertpapierfirmen und gelten ab dem 01.01.2027.",
+  "aka": [
+   "PS1/26",
+   "Basel 3.1 UK",
+   "PRA Basel 3.1 final rules",
+   "UK Basel 3.1 Output Floor",
+   "PRA Rulebook CRR Firms Instrument 2026"
+  ],
+  "summary": "Die PRA legt mit PS1/26 die endgültigen Rule Instruments, Supervisory Statements, Statements of Policy sowie Melde- und Offenlegungsvorlagen zu Basel 3.1 vor. Die Rule Instruments treten am 01.01.2027 in Kraft, nachdem die Anwendung am 17.01.2025 um ein Jahr verschoben wurde[1, 2].\n\nSubstanziell geändert wurde gegenüber PS17/23, PS9/24 und PS7/25 nur der Marktrisikorahmen nach CP17/25. Dazu kommen kleinere Korrekturen und Klarstellungen sowie Rückmeldungen zu CP17/23 (Fremdwährungspositionen) und LIAC01/25 (Streichung des Benchmarking Part)[1].\n\nDer Output Floor beträgt 72,5 % der standardisierten Gesamtrisikoposition. Im Entwurf der Vergleichsfassung gilt der Übergangsfaktor 60 % für 2027, 65 % für 2028 und 70 % für 2029[2].\n\nFür Aktienpositionen gilt ein Übergang bis 31.12.2029 mit Risikogewichten von 160 %, 190 % und 220 % für Standardaktien sowie 220 %, 280 % und 340 % für Higher Risk Equity. Für IMA gilt eine Übergangsperiode vom 01.01.2027 bis 31.12.2027[2].\n\nGleichzeitig veröffentlicht die PRA PS2/26 (Pillar 2A), PS3/26 (Restatement of CRR) und PS4/26 (SDDT-Regime). HM Treasury widerruft die relevanten CRR-Artikel und sichert bestehende Genehmigungen wie IRB per Savings Provision[1, 3].",
+  "overview": [
+   "PS1/26 enthält die endgültigen PRA Rulebook Rule Instruments, Supervisory Statements, Statements of Policy sowie Melde- und Offenlegungsvorlagen zu Basel 3.1. Die Inhalte waren zuvor als near-final in PS17/23, PS9/24 und PS7/25 veröffentlicht. Die PRA verschob die Anwendung am 17.01.2025 gemeinsam mit HM Treasury um ein Jahr auf den 01.01.2027, weil unklar war, wann andere große Rechtsräume die Standards einführen[1].",
+   "Substanzielle Änderungen betreffen nur den Marktrisikorahmen nach CP17/25 vom 15.07.2025. Nach Einschätzung der PRA ändern sie die RWA auf Institutsebene nicht wesentlich. Das begleitende Vergleichsdokument stellt das endgültige Rule Instrument (Beschluss vom 13.01.2026) der near-final Fassung gegenüber. Die Quelle liegt hier nur gekürzt vor. Das Vergleichsdokument ist keine Rechtsquelle[1, 2]."
+  ],
+  "facts": [
+   {
+    "label": "Veröffentlichung",
+    "value": "20.01.2026 (PS1/26)"
+   },
+   {
+    "label": "Geltungsbeginn",
+    "value": "01.01.2027"
+   },
+   {
+    "label": "Output Floor",
+    "value": "72,5 % des S-TREA"
+   },
+   {
+    "label": "Übergangsfaktor x",
+    "value": "60 % (2027), 65 % (2028), 70 % (2029)"
+   },
+   {
+    "label": "IMA-Übergang",
+    "value": "01.01.2027 bis 31.12.2027"
+   },
+   {
+    "label": "SME-Schwelle",
+    "value": "Jahresumsatz bis GBP 44 Mio."
+   }
+  ],
+  "audience": [
+   {
+    "name": "Banken",
+    "note": "PRA-authorisierte Banken im UK",
+    "detail": "Wenden die neuen Kreditrisiko-, Marktrisiko-, CVA- und Operational-Risk-Regeln sowie den Output Floor an.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Building Societies",
+    "note": "Mutuals im Anwendungsbereich",
+    "detail": "Die PRA sieht keine abweichende Wirkung auf Mutuals gegenüber anderen Instituten.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Wertpapierfirmen",
+    "note": "PRA-designierte Investmentfirmen",
+    "detail": "Fallen als CRR-Firmen in den Anwendungsbereich von PS1/26.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Holdinggesellschaften",
+    "note": "FHC und MFHC mit PRA-Zulassung",
+    "detail": "PRA-approved oder -designated Holdings gehören zum Adressatenkreis.",
+    "status": "betroffen"
+   },
+   {
+    "name": "SDDT",
+    "note": "Kleine inländische Einlagenkreditinstitute",
+    "detail": "Für ICR-Firmen gelten die Teile nicht. Das vereinfachte SDDT-Regime folgt aus PS4/26.",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Anh. B, Art. 92 Abs. 2A",
+    "title": "Output Floor 72,5 %",
+    "text": "Die Gesamtrisikoposition ergibt sich als max {U-TREA; x, S-TREA + OF-ADJ} mit x = 72,5 %. OF-ADJ = 12,5, (IRB T2, IRB CET1, GCRA + SA T2), GCRA bis 1,25 % der RWA. S-TREA wird ohne IRB, SFT VaR, Securitisation IRBA und IMM berechnet. Institute müssen beide Berechnungen parallel führen[2]."
+   },
+   {
+    "ref": "Anh. B, Art. 92 Abs. 5",
+    "title": "Übergangsfaktor für den Output Floor",
+    "text": "Stand-alone-Institute und CRR-Konsolidierungseinheiten, die keine International Subsidiary sind, dürfen x in der Übergangszeit senken. Der Entwurf zeigt 60 % ab 01.01.2027, 65 % ab 01.01.2028 und 70 % ab 01.01.2029. Die frühere Stufe 55 % für 2026 ist gestrichen[2]."
+   },
+   {
+    "ref": "Anh. B, Art. 92 Abs. 2A Buchst. b bis d",
+    "title": "International Subsidiary Approach",
+    "text": "Mit vorheriger PRA-Erlaubnis kann der Floor auf Teilkonzernebene entfallen. Voraussetzung: Teil einer Drittstaatengruppe unter konsolidierter Aufsicht mit Output-Floor-Umsetzung, Genehmigung für interne Ansätze und öffentliche Umsetzungsvorschläge der dortigen Behörde. Ring-fenced Bodies sind ausgeschlossen[2]."
+   },
+   {
+    "ref": "Anh. C, Abschn. 4",
+    "title": "Übergang Aktien und CIU",
+    "text": "Institute ohne IRB-Erlaubnis am 31.12.2026 wenden vom 01.01.2027 bis 31.12.2029 für Standardaktien 160 %, 190 %, 220 % und für Higher Risk Equity 220 %, 280 %, 340 % an. IRB-Institute nehmen den höheren Wert aus altem IRB-Verfahren und diesen Sätzen. Alternativ gilt Art. 133 mit vorheriger PRA-Mitteilung, danach ohne Rückkehr[2]."
+   },
+   {
+    "ref": "Anh. C, Ziff. 4.11",
+    "title": "Übergang Unfunded Credit Protection",
+    "text": "Für vor dem 01.01.2027 abgeschlossene Absicherungen gelten bis 30.06.2028 die Art. 183 und Art. 213 ohne die Worte „or change“. Die Jahreszahlen wurden von 2026 auf 2027 verschoben[2]."
+   },
+   {
+    "ref": "Anh. A, Glossar",
+    "title": "IMA-Übergangsperiode",
+    "text": "Die IMA transitional period läuft vom 01.01.2027 bis 31.12.2027. IMA transitional permission wird nach Art. 363 Abs. 1 erteilt. Institute mit IMA-Plänen müssen die Genehmigung rechtzeitig beantragen[2]."
+   },
+   {
+    "ref": "Anh. D, Art. 110A",
+    "title": "Due Diligence im Standardansatz",
+    "text": "Institute müssen Risikoprofil und Bonität auf Einzel- und Portfolioebene verstehen, vor Engagement und mindestens jährlich, soweit praktikabel je Einzelrisiko, einschließlich Konzerneinfluss. Ausgenommen sind u. a. Art. 112 Abs. 1 Buchst. a bis c, Art. 117 Abs. 2 und Art. 118 Abs. 1[2]."
+   },
+   {
+    "ref": "Anh. D, Art. 111 Tab. A1",
+    "title": "Umrechnungsfaktoren",
+    "text": "Kreditsubstitute 100 %, sonstige begebene Posten 50 %, NIF/RUF und UK-Wohnbauzusagen 50 %, sonstige Zusagen 40 %, Handelsfinanzierung 20 %, jederzeit kündbare Zusagen 10 %[2]."
+   },
+   {
+    "ref": "Anh. D, Abschn. 1.2",
+    "title": "Neue Definitionen",
+    "text": "Genannt werden SME bis GBP 44 Mio. Umsatz, Transactor Exposure (12 Monate vollständig zurückgezahlt oder Überziehung nicht genutzt), Self-build Exposure (höchstens vier Einheiten, Hauptwohnsitz) sowie ADC, Currency-Hedge-Begriffe und Defaulted Exposure[2]."
+   },
+   {
+    "ref": "HMT Policy Update, Kap. 2 und 4",
+    "title": "CRR-Widerruf und Savings",
+    "text": "HM Treasury widerruft CRR-Artikel zu Standardansatz, IRB, CRM, Operational Risk, Marktrisiko, CVA, Art. 92 und 142. Genehmigungen wie IRB nach Art. 143 gelten fort, als wären sie nach PRA-Regeln erteilt. Die LFSE-Definition stützt sich auf die Schwelle von GBP 79 Mrd[3]."
+   }
+  ],
+  "todos": [
+   "RWA-Engine auf Standardansatz-Parallelrechnung und Output Floor 72,5 % mit Übergangsfaktor umstellen und Ergebnis für 2027 testen.",
+   "Aktien- und CIU-Bestände mit den Übergangsrisikogewichten bis 2029 neu bewerten und Wahl nach Ziff. 4.9 mit PRA-Mitteilung entscheiden.",
+   "Daten, Meldewesen und Offenlegungsvorlagen zu PS1/26 bis 01.01.2027 anpassen und Kreditrisikodaten (LTV, Transactor, SME) bereitstellen.",
+   "IMA-Institute klären Übergangsgenehmigung und Kapitalfolgen für 2027."
+  ],
+  "timeline": [
+   {
+    "date": "17.01.2025",
+    "label": "Verschiebung auf 2027",
+    "kind": "schritt"
+   },
+   {
+    "date": "15.07.2025",
+    "label": "CP17/25 Marktrisiko",
+    "kind": "schritt"
+   },
+   {
+    "date": "13.01.2026",
+    "label": "Beschluss Rule Instrument",
+    "kind": "schritt"
+   },
+   {
+    "date": "20.01.2026",
+    "label": "PS1/26 veröffentlicht",
+    "kind": "kern"
+   },
+   {
+    "date": "01.01.2027",
+    "label": "Anwendung Basel 3.1",
+    "kind": "frist"
+   },
+   {
+    "date": "31.12.2027",
+    "label": "Ende IMA-Übergang",
+    "kind": "frist"
+   },
+   {
+    "date": "30.06.2028",
+    "label": "Ende Unfunded-Übergang",
+    "kind": "frist"
+   },
+   {
+    "date": "31.12.2029",
+    "label": "Ende Aktienübergang",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "1: Overview",
+    "items": [
+     "PS1/26 enthält Rule Instruments, SSs, SoPs sowie Melde- und Offenlegungsvorlagen zu Basel 3.1[1].",
+     "Parallel erscheinen PS2/26, PS3/26 und PS4/26[1].",
+     "Anwendungsbereich: Banken, Building Societies, designierte Wertpapierfirmen sowie Holdings[1]."
+    ]
+   },
+   {
+    "heading": "Background und Änderungen",
+    "items": [
+     "Die Inhalte waren in PS17/23, PS9/24 und PS7/25 near-final[1].",
+     "Am 17.01.2025 wurde die Einführung auf 01.01.2027 verschoben[1].",
+     "Außer im Marktrisiko gab es nur Korrekturen und Klarstellungen[1].",
+     "CP17/23 und LIAC01/25 sind berücksichtigt[1].",
+     "Der Main-Index-Verweis auf VO (EU) 2016/1646 wird nach CP3/25 angepasst[1]."
+    ]
+   },
+   {
+    "heading": "Anh. A bis C: Glossar, Own Funds, Credit Risk General",
+    "items": [
+     "Neue Definitionen für ADC, Commitment, Transactor Exposure, SME und Higher Risk Equity[2].",
+     "Art. 92 enthält Output Floor, Kapitalquoten 4,5 %, 6 % und 8 %[2].",
+     "Übergänge für Aktien, CIU und Unfunded Credit Protection[2]."
+    ]
+   },
+   {
+    "heading": "Anh. D: Credit Risk Standardised Approach",
+    "items": [
+     "Art. 110A Due Diligence ist neu[2].",
+     "Art. 111 regelt Umrechnungsfaktoren[2].",
+     "Art. 124A bis 124L regeln Immobilienrisikogewichte[2].",
+     "Die Quelle bricht innerhalb von Art. 111 ab[2]."
+    ]
+   },
+   {
+    "heading": "HM Treasury Policy Update",
+    "items": [
+     "Revokation der CRR-Artikel in Standardansatz, IRB, CRM, OpRisk, Marktrisiko und CVA[3].",
+     "Art. 142 entfällt, LFSE nach GBP 79 Mrd[3].",
+     "Savings Provisions erhalten Genehmigungen[3]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Ab wann gelten die Regeln?",
+    "a": "Die Rule Instruments treten am 01.01.2027 in Kraft. Für IMA gibt es eine Übergangsperiode bis 31.12.2027[2]."
+   },
+   {
+    "q": "Wie hoch ist der Output Floor?",
+    "a": "72,5 % der standardisierten Gesamtrisikoposition. Nach dem Entwurf gilt ein Übergangsfaktor von 60 % in 2027, 65 % in 2028 und 70 % in 2029[2]."
+   },
+   {
+    "q": "Müssen Institute mit IRB-Genehmigung neu beantragen?",
+    "a": "Nach HM Treasury bleiben Genehmigungen wie IRB nach Art. 143 bestehen, als wären sie nach PRA-Regeln erteilt[3]."
+   }
+  ],
+  "impact": "hoch",
+  "open_points": [
+   "Die Quelle ist gekürzt und endet in Art. 111 von Anh. D. Operational Risk, CVA, Marktrisiko, IRB und Meldewesen sind nicht ausgewertet.",
+   "Das Vergleichsdokument zeigt Änderungsmarkierungen, der Übergangsfaktor 2027 bis 2029 sollte im Final-Text geprüft werden.",
+   "Das HMT Policy Update stammt von 09.2024 und nennt noch den Starttermin 01.01.2026."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Output-Floor-Berechnung U-TREA gegen S-TREA",
+     "change": "Die Gesamtrisikoposition ist künftig das Maximum aus U-TREA und x mal S-TREA plus OF-ADJ, wobei x 72,5 % beträgt und in der Übergangszeit niedriger liegen darf (Art. 92 Abs. 2A und 5).",
+     "steps": [
+      "Das Meldewesen richtet eine parallele Standardansatz-Berechnung ohne IRB, SFT VaR, IMM und IMA ein.",
+      "Das Risikocontrolling dokumentiert den gewählten Übergangsfaktor je Jahr und die Einsatzgrundlage.",
+      "Die Interne Revision prüft die OF-ADJ-Berechnung mit IRB T2, IRB CET1, GCRA und SA T2 auf Richtigkeit.",
+      "Für Konzerne wird geprüft, ob die International-Subsidiary-Erlaubnis nach Ziff. 5.1 beantragt werden soll."
+     ]
+    },
+    {
+     "name": "Übergangsrisikogewichte für Aktien und CIU",
+     "change": "Für Aktienpositionen gelten bis 31.12.2029 stufenweise Risikogewichte, wobei IRB-Institute den höheren Wert aus altem Verfahren und Übergangssatz nutzen.",
+     "steps": [
+      "Das Kreditrisikocontrolling ordnet jede Aktienposition Standard, Higher Risk Equity oder IRB-Permission zu.",
+      "Die Wahl nach Ziff. 4.9 wird mit Kapitaleffekt bewertet und der PRA vorab mitgeteilt.",
+      "Die Datenbasis für CIU Look-through wird getestet."
+     ]
+    },
+    {
+     "name": "Due-Diligence-Kontrolle nach Art. 110A",
+     "change": "Institute im Standardansatz müssen vor Engagement und jährlich die Bonität einschätzen.",
+     "steps": [
+      "Die Kreditabteilung definiert Jahresprüfung je Obligor und Portfolio.",
+      "Dokumentationsstandard und Eskalation bei Abweichungen werden festgelegt.",
+      "Ausnahmen nach Art. 110A Abs. 5 werden abgegrenzt."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Kreditrisiko-RWA-Berechnung und Datenversorgung",
+     "change": "Neue Definitionen und Umrechnungsfaktoren verlangen zusätzliche Daten wie Transactor-Status, SME-Umsatz und Immobiliendaten.",
+     "steps": [
+      "Die IT kartiert Datenfelder für Transactor, SME, ADC und Self-build.",
+      "Die Umrechnungsfaktoren aus Tab. A1 werden in der Engine hinterlegt.",
+      "Ein Probelauf zum Stichtag vor 01.01.2027 vergleicht alte und neue RWA."
+     ]
+    },
+    {
+     "name": "Meldewesen und Offenlegung",
+     "change": "PS1/26 bringt neue Melde- und Offenlegungsvorlagen samt Anweisungen.",
+     "steps": [
+      "Das Meldewesen gleicht Vorlagen mit Datenquellen ab.",
+      "Verantwortlichkeiten für Offenlegung werden zugeordnet.",
+      "Ein Testlauf wird vor Beginn durchgeführt."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Kapital- und Kreditrisikorichtlinien",
+     "change": "Richtlinien müssen auf die neuen PRA-Regeln statt auf die widerrufenen CRR-Artikel verweisen.",
+     "steps": [
+      "Die Rechtsabteilung ersetzt CRR-Verweise durch PRA-Rulebook-Verweise.",
+      "Die Kreditrisikostrategie wird auf Output Floor und Aktienübergang angepasst.",
+      "Der Vorstand genehmigt die aktualisierten Richtlinien vor 01.01.2027."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Verfolgt PS1/26, überwacht Umsetzung und Meldepflichten.",
+     "workload": "mittel"
+    },
+    {
+     "name": "IT",
+     "detail": "Passt RWA-Engine, Datenmodell und Parallelrechnung an.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Rechnungswesen / Einkauf",
+     "detail": "Liefert Daten für Meldewesen, Offenlegung und Kapitalplanung.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Vorstand / Aufsichtsrat",
+     "detail": "Entscheidet über Kapitalplanung, IMA und Konzernerlaubnis.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Interne Revision",
+     "detail": "Prüft Umsetzungsstand und Berechnungsrichtigkeit.",
+     "workload": "mittel"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, bankofengland.co.uk",
+    "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/january/implementation-of-the-basel-3-1-final-rules-policy-statement"
+   },
+   {
+    "label": "comparison-of-the-final-rules",
+    "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/policy-statement/2026/january/comparison-of-the-final-rules.pdf"
+   },
+   {
+    "label": "Applying the FSMA 2000 model of regulation to the Capital Requirements Regulation",
+    "url": "https://assets.publishing.service.gov.uk/media/66e16b6ec428f0f0a6cb24c9/Applying_the_FSMA_2000_model_of_regulation_to_the_Capital_Requirements_Regulation.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-03",
+   "model": "sonnet",
+   "source": "HTML, 3 Quelle(n), 1408022 Zeichen, gekürzt auf 111980",
+   "dropped": 0,
+   "tokens": 55955
+  }
+ },
+ "ukcrr-2026-01-20-pra-ueberfuehrt-verbleibende-crr-vorgaben-in-das-pra-rulebook-ps3-26": {
+  "h1": "PRA Restatement of CRR 2027: Final Policy PS3/26 (PRA2026/2)",
+  "seo_title": "PS3/26 PRA Restatement of CRR 2027 final",
+  "meta_description": "PRA überführt verbleibende CRR-Vorgaben ins PRA Rulebook (PS3/26, PRA2026/2). Geltung ab 01.01.2027, u. a. Groups, Securitisation, CCR, ECAI-Mapping.",
+  "lead": "Die PRA hat am 20.01.2026 mit PS3/26 die endgültige Überführung der verbleibenden relevanten CRR-Vorgaben in das PRA Rulebook und weitere PRA-Materialien veröffentlicht. Die Regeln des Instruments PRA2026/2 gelten ab dem 01.01.2027 für UK-Banken, Building Societies, PRA-designated investment firms und Holdinggesellschaften.[1, 2]",
+  "aka": [
+   "PS3/26",
+   "PRA2026/2",
+   "CRR No. 2 Instrument 2026",
+   "Restatement of CRR requirements 2027",
+   "UK CRR Restatement Rulebook"
+  ],
+  "summary": "PS3/26 enthält die finale Politik, mit der die PRA die verbleibenden relevanten CRR-Bestimmungen in das PRA Rulebook sowie in Supervisory Statements (SS) und Statements of Policy (SoP) überführt. Hinzu kommen Änderungen an der PRA-Politik zum ECAI-Mapping[1].\n\nDie Regeln stehen im Instrument „PRA Rulebook: CRR Firms: (CRR No. 2) Instrument 2026“ (PRA2026/2), das am 13.01.2026 beschlossen wurde. Alle Annexe treten am 01.01.2027 in Kraft[2].\n\nAdressaten sind PRA-zugelassene Banken, Building Societies, PRA-designated investment firms und PRA-genehmigte oder -designierte (gemischte) Finanzholdinggesellschaften. Credit Unions und Drittstaaten-Zweigstellen sind nicht betroffen. Die ECAI-Mapping-Vorgaben betreffen zusätzlich Solvency-II-Unternehmen, Lloyd's, Managing Agents und Drittstaaten-Zweigniederlassungen von Versicherern[1].\n\nGegenüber dem Near-final-Stand in PS19/25 gibt es keinen wesentlichen Unterschied. Es gibt nur kleine Anpassungen wegen der Basel-3.1-Finalisierung in PS1/26 sowie nicht substanzielle Änderungen[1].\n\nDie CRR-Definitionen von PD, LGD und conversion factor sind aufgehoben und durch Glossary-Definitionen des PRA Rulebook ersetzt. Die PRA setzt diese Begriffe im Regeltext kursiv, wo die Glossary-Definition gilt[1].",
+  "overview": [
+   "Hintergrund ist CP13/24, in dem die PRA vorschlug, die verbleibenden relevanten CRR-Bestimmungen ohne wesentliche inhaltliche Änderung in das PRA Rulebook und andere PRA-Materialien zu überführen. Ausnahme waren gezielte Änderungen an den Verbriefungsanforderungen. Teile davon wurden in PS12/25 finalisiert, der Near-final-Stand zur restlichen CRR folgte in PS19/25. PS3/26 ist die endgültige Fassung. Zu CP13/24 gingen 16 Antworten ein[1].",
+   "Das Paket besteht aus dem Regelinstrument (Appendix 1), einer Tabelle der entsprechenden Vorschriften (Appendix 2), geänderten SS15/13, SS9/13, SS10/18 und SS10/13 sowie neu eingeführten SS4/24, SS3/24, SoP6/25, SoP7/25 und SoP8/25[1]. Das Instrument ändert über 40 Teile des Rulebook, darunter Glossary, Groups, Securitisation (CRR), Counterparty Credit Risk (CRR), Settlement Risk (CRR) und Own Funds (CRR)[2]. Parallel veröffentlichte die PRA PS1/26 (Basel 3.1), PS2/26 (Pillar 2A) und PS4/26 (Strong and Simple Framework für SDDTs)[1]."
+  ],
+  "facts": [
+   {
+    "label": "Kennung",
+    "value": "PS3/26, Instrument PRA2026/2"
+   },
+   {
+    "label": "Veröffentlicht",
+    "value": "20.01.2026"
+   },
+   {
+    "label": "Beschluss des Instruments",
+    "value": "13.01.2026"
+   },
+   {
+    "label": "Geltungsbeginn",
+    "value": "01.01.2027"
+   },
+   {
+    "label": "Vorläufer",
+    "value": "CP13/24, PS12/25, PS19/25 (near-final)"
+   },
+   {
+    "label": "Antworten auf CP13/24",
+    "value": "16"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Banken",
+    "note": "PRA-zugelassene Banken",
+    "detail": "Die Banken müssen die überführten Regeln ab 01.01.2027 aus dem PRA Rulebook statt aus der CRR anwenden.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Building Societies",
+    "note": "PRA-regulierte Institute",
+    "detail": "Building Societies zählen ausdrücklich zu den adressierten Firms.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Wertpapierinstitute",
+    "note": "PRA-designated investment firms",
+    "detail": "PRA-designated investment firms fallen in den Anwendungsbereich des PS.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Holdinggesellschaften",
+    "note": "Finanz- und gemischte Holdings",
+    "detail": "PRA-genehmigte oder -designierte Finanzholdings und gemischte Finanzholdings sind adressiert.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Versicherer",
+    "note": "Nur ECAI-Mapping",
+    "detail": "Solvency-II-Unternehmen, Lloyd's, Managing Agents und Drittstaaten-Zweigniederlassungen sind nur durch die ECAI-Mapping-Politik betroffen.",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Instrument PRA2026/2, Abs. E",
+    "title": "Inkrafttreten aller Annexe am 01.01.2027",
+    "text": "Alle Annexe des Instruments treten am 01.01.2027 in Kraft. Ab diesem Datum gelten die überführten Regeln im PRA Rulebook. Institute müssen interne Verweise, Richtlinien und Systeme bis dahin auf die Rulebook-Fundstellen umstellen[2]."
+   },
+   {
+    "ref": "Annex A, Glossary",
+    "title": "Neue und geänderte Glossary-Begriffe",
+    "text": "Das Glossary erhält Definitionen wie ABCP programme, first loss tranche, margin period of risk, netting set, synthetic securitisation und traditional securitisation, jeweils mit Verweis auf den früheren CRR-Artikel. „SME“ ist ein Unternehmen mit Jahresumsatz von höchstens GBP 44 Mio. Die Definition von consolidated basis verweist nicht mehr auf Art. 4 Abs. 1 Nr. 48 CRR[2]."
+   },
+   {
+    "ref": "Annex B, Groups Part",
+    "title": "Konsolidierung: Regeln aus CRR in Groups Part",
+    "text": "Die Groups-Regeln 1.3, 2.A1, 2.1 bis 2.3 und 4.1 werden gestrichen. Stattdessen stehen Art. 9, 11, 18, 19, 23 und 24 im Part. Art. 19 Abs. 1 erlaubt den Ausschluss kleiner Unternehmen unter dem niedrigeren von GBP 8,8 Mio. und 1 % der Bilanz- und Außerbilanzsumme. Der Ausschluss ist der PRA nach Art. 19 Abs. 1A unverzüglich zu melden[2]."
+   },
+   {
+    "ref": "Annex C, Art. 244 und 245",
+    "title": "Anerkennung des Significant Risk Transfer",
+    "text": "Bei traditioneller und synthetischer Verbriefung gilt ein signifikanter Risikotransfer, wenn die RWA der gehaltenen Mezzanine-Positionen höchstens 50 % der Mezzanine-RWA betragen. Alternativ darf der Originator höchstens 20 % der First-Loss-Tranche halten, ohne Mezzanine-Positionen. Eine Clean-up-Call-Option darf erst ausgeübt werden, wenn höchstens 10 % des Ursprungswerts offen sind. Ein Rechtsgutachten ist erforderlich[2]."
+   },
+   {
+    "ref": "Annex C, Art. 245A",
+    "title": "Meldung des Risikotransfers",
+    "text": "Wer sich auf den fingierten Risikotransfer nach Art. 244 Abs. 2 oder Art. 245 Abs. 2 stützt, muss die PRA spätestens einen Monat nach dem Transferdatum informieren. Die Meldung muss der PRA erlauben zu beurteilen, ob die RWA-Reduktion durch einen angemessenen Risikotransfer gerechtfertigt ist[2]."
+   },
+   {
+    "ref": "Annex C, Art. 243",
+    "title": "STS-Kriterien",
+    "text": "Für STS-Verbriefungen gilt eine Obergrenze von 2 % je Schuldner. Risikogewichte der Pools: 40 % im Durchschnitt bei regulatorischen Wohnimmobilien, 50 % bei sonstigen Wohn- und gemischten Immobilien, 60 % bei Gewerbeimmobilien, 75 % im Retail, sonst 100 %. Der LTV darf bei Wohnimmobilien höchstens 100 % betragen[2]."
+   },
+   {
+    "ref": "Annex C, Art. 249",
+    "title": "Kreditrisikominderung bei Verbriefungen",
+    "text": "Anbieter von Sicherheiten müssen bei Erstanerkennung mindestens Credit Quality Step 2 und danach mindestens Step 3 haben. Ausnahmen gelten für qualifizierte CCPs, die UK-Regierung, die Bank of England und bestimmte Public-Sector-Stellen. Absatz 3AA erlaubt das Länderrating des Staates des Sicherungsgebers. Neue Absätze 3A bis 3H regeln Methoden und Laufzeitinkongruenz[2]."
+   },
+   {
+    "ref": "Annex C, Art. 248 Abs. 3",
+    "title": "ABCP und Liquiditätsfazilität",
+    "text": "Bei ABCP darf das Risikogewicht der Liquiditätsfazilität verwendet werden, wenn sie 100 % des ABCP deckt und pari passu eine überlappende Position bildet. Das Institut muss die PRA über die Anwendung informieren[2]."
+   },
+   {
+    "ref": "Appendix 2",
+    "title": "Corresponding-CRR-rules-Tabelle",
+    "text": "Die Tabelle nach Section 5(4) Financial Services Act 2021 ordnet aufgehobene CRR-Artikel den Rulebook-Regeln zu, z. B. Art. 244 CRR zu Art. 244 Securitisation (CRR) Part. Art. 136 und Anhang III der Durchführungsverordnung 2016/1799 entsprechen Art. 136A Credit Risk: Standardised Approach (CRR) Part. Für Art. 270e CRR gibt es keine entsprechende Regel[3]."
+   },
+   {
+    "ref": "PS3/26, Abs. 1.10",
+    "title": "PD, LGD und conversion factor",
+    "text": "Die CRR-Definitionen wurden durch die Commencement Regulations 2026 aufgehoben und durch Glossary-Definitionen ersetzt. Im Regeltext sind die Begriffe kursiv, wo die Glossary-Definition gilt[1]."
+   }
+  ],
+  "todos": [
+   "Mapping aller internen Verweise auf CRR-Artikel auf die neuen Rulebook-Fundstellen mit Appendix 2 erstellen und bis 01.01.2027 umsetzen.",
+   "Verbriefungsbestand auf Art. 244, 245, 245A und 249 prüfen und die Meldung innerhalb eines Monats nach Transfer vorbereiten.",
+   "SSs und SoPs (SS4/24, SS3/24, SoP6/25 bis SoP8/25) auf Auswirkungen auf IRB-, Default- und Waiver-Prozesse auswerten.",
+   "Versicherer: Anpassungen beim ECAI-Mapping prüfen."
+  ],
+  "timeline": [
+   {
+    "date": "13.01.2026",
+    "label": "Instrument PRA2026/2 beschlossen",
+    "kind": "schritt"
+   },
+   {
+    "date": "20.01.2026",
+    "label": "PS3/26 veröffentlicht",
+    "kind": "kern"
+   },
+   {
+    "date": "01.01.2027",
+    "label": "Inkrafttreten der Annexe",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "1 Overview",
+    "items": [
+     "PS3/26 enthält die finale Politik zur Überführung der verbleibenden relevanten CRR-Bestimmungen in Rulebook, SSs und SoPs sowie zum ECAI-Mapping[1].",
+     "Das Paket umfasst elf Appendizes, darunter das Instrument, die Entsprechungstabelle und mehrere SSs und SoPs[1].",
+     "Adressiert sind Banken, Building Societies, PRA-designated investment firms und Holdings, nicht Credit Unions und Drittstaaten-Zweigstellen[1].",
+     "Das ECAI-Mapping betrifft zusätzlich Solvency-II-Unternehmen[1]."
+    ]
+   },
+   {
+    "heading": "Background und Summary of responses",
+    "items": [
+     "CP13/24 schlug die Überführung ohne materielle Änderung vor, mit gezielten Änderungen an Verbriefungsanforderungen[1].",
+     "Teile wurden in PS12/25 finalisiert, der Rest als near-final in PS19/25[1].",
+     "Es gingen 16 Antworten auf CP13/24 ein[1]."
+    ]
+   },
+   {
+    "heading": "Changes to draft policy",
+    "items": [
+     "Es besteht kein substanzieller Unterschied zwischen Near-final- und Endfassung[1].",
+     "Kleine Anpassungen spiegeln die Basel-3.1-Finalisierung in PS1/26[1].",
+     "Die Begriffe PD, LGD und conversion factor folgen nun den Glossary-Definitionen[1]."
+    ]
+   },
+   {
+    "heading": "Appendix 1: Instrument PRA2026/2, Annexe A bis AT",
+    "items": [
+     "Das Instrument stützt sich auf s. 137G, 137T, 144H(1) und 192XA FSMA[2].",
+     "Es ändert unter anderem Glossary, Groups, Securitisation (CRR), CCR, Settlement Risk, Credit Risk, Own Funds, Disclosure, Large Exposures, Liquidity, Market Risk und Operational Risk[2].",
+     "Alle Annexe gelten ab 01.01.2027[2]."
+    ]
+   },
+   {
+    "heading": "Annex B Groups und Annex C Securitisation (CRR)",
+    "items": [
+     "Konsolidierungsregeln stehen künftig in Art. 9, 11, 18, 19, 23 und 24 des Groups Part[2].",
+     "Der Securitisation (CRR) Part umfasst Art. 242 bis 270F mit STS-Kriterien, SRT, Risikogewichtsansätzen und Maximalkapital[2].",
+     "Die Level-of-application-Regeln verlangen Einhaltung auf Einzel-, konsolidierter und teilkonsolidierter Basis[2]."
+    ]
+   },
+   {
+    "heading": "Appendix 2 Corresponding CRR rules",
+    "items": [
+     "Die Tabelle zeigt je aufgehobenem CRR-Artikel die entsprechende Rulebook-Regel oder „No corresponding CRR rules“[3].",
+     "Sie deckt Groups, Securitisation, Counterparty Credit Risk, Settlement Risk und sonstige Artikel ab[3]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Ab wann gelten die Regeln aus PS3/26?",
+    "a": "Alle Annexe des Instruments PRA2026/2 treten am 01.01.2027 in Kraft[2]."
+   },
+   {
+    "q": "Wer ist von PS3/26 betroffen?",
+    "a": "Banken, Building Societies, PRA-designated investment firms und PRA-genehmigte oder -designierte Holdings. Credit Unions und Drittstaaten-Zweigstellen nicht[1]."
+   },
+   {
+    "q": "Ändert sich inhaltlich viel gegenüber PS19/25?",
+    "a": "Nein. Die PRA sieht keinen substanziellen Unterschied, nur kleine Anpassungen wegen PS1/26[1]."
+   }
+  ],
+  "impact": "mittel",
+  "open_points": [
+   "Die QUELLE ist auf 91.495 Zeichen gekürzt; spätere Annexe (z. B. CCR, Credit Risk, Own Funds) und die SS/SoP-Appendizes 3 bis 11 sind nicht ausgewertet.",
+   "Der konkrete Inhalt der ECAI-Mapping-Änderungen ist in der verfügbaren QUELLE nicht dargestellt."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Meldung des Significant Risk Transfer nach Art. 245A",
+     "change": "Institute, die sich auf den fingierten Risikotransfer nach Art. 244 Abs. 2 oder 245 Abs. 2 stützen, müssen die PRA spätestens einen Monat nach dem Transferdatum mit ausreichenden Informationen benachrichtigen[2].",
+     "steps": [
+      "Die Verbriefungseinheit führt je Transaktion das Transferdatum und die Einmonatsfrist in einem Fristenkalender.",
+      "Das Institut erstellt eine Meldevorlage mit Angaben, die eine RWA-Reduktion durch angemessenen Risikotransfer belegen.",
+      "Die Meldung wird vor Versand von Compliance gegengezeichnet und die Ablage dokumentiert."
+     ]
+    },
+    {
+     "name": "Prüfung der SRT-Bedingungen Art. 244 und 245",
+     "change": "Die Schwellen von 50 % der Mezzanine-RWA, 20 % der First-Loss-Tranche und 10 % Clean-up-Call sowie das Rechtsgutachten sind nun Rulebook-Regeln[2].",
+     "steps": [
+      "Das Institut prüft je Verbriefung die Schwellen anhand der aktuellen Positionsdaten.",
+      "Es stellt sicher, dass für jede Transaktion ein Rechtsgutachten vorliegt.",
+      "Es dokumentiert das Ergebnis in einer SRT-Checkliste."
+     ]
+    },
+    {
+     "name": "Konsolidierungsausschluss nach Art. 19 Groups Part",
+     "change": "Ein Ausschluss kleiner Unternehmen ist nur unter dem niedrigeren von GBP 8,8 Mio. und 1 % zulässig und der PRA unverzüglich zu melden[2].",
+     "steps": [
+      "Das Rechnungswesen berechnet jährlich die Schwelle je Gruppenunternehmen und die Gesamtsumme der ausgeschlossenen Einheiten.",
+      "Das Institut meldet jeden Ausschluss der PRA und archiviert die Meldung.",
+      "Es nimmt Einheiten wieder auf, wenn die Summe die Schwelle überschreitet."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Umstellung der Regelverweise auf das PRA Rulebook",
+     "change": "Aufgehobene CRR-Artikel werden durch Rulebook-Regeln ersetzt, die Appendix 2 zuordnet[3].",
+     "steps": [
+      "Die Rechtsabteilung erstellt eine Konkordanzliste von CRR-Artikel zu Rulebook-Regel.",
+      "Fachbereiche ersetzen Verweise in Verfahrensanweisungen und Meldeprozessen.",
+      "Die Interne Revision prüft vor 01.01.2027 stichprobenartig die Umsetzung."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Interne Richtlinien zu Eigenmitteln, Konsolidierung und Verbriefung",
+     "change": "Richtlinien, die auf CRR-Artikel verweisen, müssen auf die neuen Fundstellen und die geänderten SSs und SoPs verweisen[1, 3].",
+     "steps": [
+      "Compliance identifiziert alle Richtlinien mit CRR-Verweisen.",
+      "Die Richtlinien werden mit Rulebook-Fundstellen aktualisiert.",
+      "Der Vorstand gibt die geänderten Fassungen vor dem 01.01.2027 frei."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Steuert die Regelumstellung und die Meldungen an die PRA.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Rechtsabteilung",
+     "detail": "Erstellt Konkordanz und prüft Rechtsgutachten für Verbriefungen.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Rechnungswesen / Einkauf",
+     "detail": "Berechnet Konsolidierungsschwellen und RWA.",
+     "workload": "mittel"
+    },
+    {
+     "name": "IT",
+     "detail": "Passt Systeme und Reporting-Verweise an die neuen Fundstellen an.",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, bankofengland.co.uk",
+    "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/january/restatement-of-crr-requirements-final-policy-statement"
+   },
+   {
+    "label": "ps326app1",
+    "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/policy-statement/2026/january/ps326app1.pdf"
+   },
+   {
+    "label": "ps326app2",
+    "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/policy-statement/2026/january/ps326app2.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-03",
+   "model": "sonnet",
+   "source": "HTML, 3 Quelle(n), 462554 Zeichen, gekürzt auf 91495",
+   "dropped": 0,
+   "tokens": 47693
+  }
+ },
  "ukcrr-2026-05-27-pra-ueberfuehrt-crr-definitionen-in-das-pra-rulebook-ps14-26": {
   "h1": "CRR-Definitionen im PRA Rulebook Glossary (PS14/26)",
   "seo_title": "PRA PS14/26: CRR-Definitionen im PRA Rulebook",
@@ -90673,6 +91341,567 @@
    "tokens": 12429
   }
  },
+ "ukmrel-2026-03-26-mrel-meldung-neue-vorlagen-ab-01-01-2027-ps9-26": {
+  "h1": "MREL-Meldung: geänderte Vorlagen MRL001 und MRL003 (PRA PS9/26)",
+  "seo_title": "MREL-Meldung Vorlagen MRL001 MRL003 ab 2027 (PS9/26)",
+  "meta_description": "PRA streicht MRL002 und ändert MRL001 sowie MRL003. Geltung ab 01.01.2027, erste Meldung für Q4 2026 im Februar 2027. Übergangsregeln je Strategie.",
+  "lead": "Die PRA hat mit PS9/26 am 26.03.2026 ihre Änderungen an den MREL-Meldevorlagen endgültig beschlossen. Betroffen sind UK-Banken, Building Societies und PRA-designierte Investmentfirmen mit MREL-Vorgabe oder Stabilisierungsstrategie; die neuen Vorlagen gelten ab dem 01.01.2027.",
+  "aka": [
+   "PS9/26 PRA",
+   "MREL reporting templates",
+   "MRL001 MRL002 MRL003",
+   "CP15/25 MREL Meldewesen",
+   "MREL-Vorlagen Änderung"
+  ],
+  "summary": "Die PRA ändert die Datenelemente der Vorlagen MRL001 (MREL resources) und MRL003 (MREL debt) und streicht die Prognosevorlage MRL002 vollständig. Die Endfassung entspricht dem Entwurf aus CP15/25[1].\n\nDie geänderten Vorlagen MRL001 und MRL003 gelten ab dem 01.01.2027. Die Daten für das 4. Quartal 2026 melden Institute im Februar 2027 nach der neuen Regelung[1].\n\nInstitute mit Bail-in als bevorzugter Abwicklungsstrategie nutzen bis dahin die bisherigen Vorlagen MRL001 und MRL003. In MRL002 füllen sie nur die Spalte „Current Reporting“ aus; ab dem 01.01.2027 entfällt MRL002 ganz[1].\n\nInstitute mit Transfer-Strategie müssen MRL001 seit sofort nicht mehr einreichen und können MRL002 komplett einstellen. MRL003 melden sie bis zur Umstellung in der bisherigen Fassung weiter[1].\n\nDie PRA ergänzt Meldeanleitung und SS19/13 um technische Klarstellungen, Hinweise und Beispiele und korrigiert einige Tippfehler. Eine Reporting-Taxonomie zur Endfassung will sie in Kürze veröffentlichen[1].",
+  "overview": [
+   "Die PRA hat in CP15/25 gezielte Änderungen an der MREL-Meldung vorgeschlagen: Änderungen an Datenelementen in MRL001 und MRL003, die vollständige Streichung von MRL002 sowie Folgeänderungen an der Meldeanleitung und am Supervisory Statement 19/13 (SS19/13). Die PRA sieht darin insgesamt eine Entlastung der Institute im Rahmen ihres Programms Future Banking Data[1]. PS9/26 wertet die Konsultation aus und setzt die Politik unverändert gegenüber dem Entwurf um[1].",
+   "Das Dokument betrifft UK-Banken, Building Societies, PRA-designierte Investmentfirmen und ihre qualifizierenden Mutterunternehmen, für die der Resolution Pack Part des PRA Rulebook gilt. Relevant ist es für Institute, die eine externe oder interne MREL oberhalb der Mindestkapitalanforderung haben oder voraussichtlich erhalten, oder denen die Bank of England eine Abwicklungsstrategie mit Stabilisierungsinstrumenten (Bail-in oder Transfer) mitgeteilt hat[1]. Die Übergangsregeln unterscheiden nach der bevorzugten Abwicklungsstrategie[1]."
+  ],
+  "facts": [
+   {
+    "label": "Dokument",
+    "value": "PRA Policy Statement PS9/26, veröffentlicht am 26.03.2026"
+   },
+   {
+    "label": "Gegenstand",
+    "value": "Änderung MRL001 und MRL003, Streichung MRL002"
+   },
+   {
+    "label": "Geltung neue Vorlagen",
+    "value": "01.01.2027"
+   },
+   {
+    "label": "Erste Meldung neu",
+    "value": "Q4 2026 Daten, Februar 2027"
+   },
+   {
+    "label": "Transfer-Institute",
+    "value": "MRL001 und MRL002 sofort entfallen, MRL003 alt bis Umstellung"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Banken (UK)",
+    "note": "MREL-Vorgabe oder Stabilisierungsstrategie",
+    "detail": "UK-Banken, für die der Resolution Pack Part des PRA Rulebook gilt und die eine MREL über MCR haben oder eine Bail-in- oder Transfer-Strategie.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Building Societies",
+    "note": "Gleiche Kriterien wie Banken",
+    "detail": "Building Societies mit MREL über MCR oder mitgeteilter Bail-in- oder Transfer-Strategie sind erfasst.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Investmentfirmen",
+    "note": "PRA-designierte Firmen",
+    "detail": "PRA-designierte Investmentfirmen unter dem Resolution Pack Part sind erfasst, wenn die Kriterien zu MREL oder Strategie erfüllt sind.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Qualifying Parents",
+    "note": "Qualifizierende Mutterunternehmen",
+    "detail": "Qualifizierende Mutterunternehmen der genannten Institute fallen in den Anwendungsbereich des Policy Statements.",
+    "status": "betroffen"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Kap. 1.2, 1.4, Anh. 1",
+    "title": "Datenelemente in MRL001 und MRL003 geändert",
+    "text": "Die PRA ändert Datenelemente in der MREL-resources-Vorlage MRL001 und der MREL-debt-Vorlage MRL003. Die Endfassung entspricht dem Entwurf aus CP15/25. Die einzelnen Felder stehen in Anhang 1, der im vorliegenden Quelltext nicht enthalten ist. Institute müssen ihre Datenbasis und Befüllung der Vorlagen für Meldungen ab dem 01.01.2027 an die neue Fassung anpassen[1]."
+   },
+   {
+    "ref": "Kap. 1.2, 1.4, Anh. 1",
+    "title": "MRL002 (Prognosevorlage) entfällt vollständig",
+    "text": "Die MREL resources forecast template MRL002 wird in ihrer Gesamtheit gestrichen. Für Institute mit Bail-in-Strategie gilt die Streichung ab dem 01.01.2027. Institute mit Transfer-Strategie können die Meldung schon seit der Veröffentlichung am 26.03.2026 einstellen. Interne Prognoseprozesse für MRL002 können nach dem jeweiligen Stichtag zurückgebaut werden[1]."
+   },
+   {
+    "ref": "Kap. 1.4, Anh. 2",
+    "title": "Folgeänderungen der Meldeanleitung",
+    "text": "Die Meldeanleitung (reporting instructions) wird an die geänderten Vorlagen angepasst. Die PRA hat darin technische Klarstellungen, zusätzliche Hinweise und Beispiele ergänzt und einige Tippfehler berichtigt. Institute müssen ihre internen Befüllungsregeln gegen die neue Anleitung abgleichen[1]."
+   },
+   {
+    "ref": "Kap. 1.4, Anh. 3",
+    "title": "Folgeänderungen an SS19/13",
+    "text": "Das Supervisory Statement 19/13 wird konsequent angepasst, ebenfalls mit Klarstellungen, Hinweisen und Beispielen aus der Konsultation. Der genaue Wortlaut steht in Anhang 3, der im Quelltext nicht enthalten ist[1]."
+   },
+   {
+    "ref": "Kap. 1.12",
+    "title": "Geltungsbeginn 01.01.2027",
+    "text": "Die überarbeiteten Vorlagen MRL001 und MRL003 gelten ab dem 01.01.2027. Entsprechend der Meldefrequenz reichen Institute die Daten für das 4. Quartal 2026 im Februar 2027 auf Basis der neuen Regelung ein. Die PRA will in Kürze eine Reporting-Taxonomie zur Endfassung veröffentlichen[1]."
+   },
+   {
+    "ref": "Kap. 1.13",
+    "title": "Übergang für Bail-in-Institute",
+    "text": "Bis zum Geltungsbeginn nutzen Institute mit Bail-in als bevorzugter Abwicklungsstrategie weiter die bestehenden Vorlagen MRL001 und MRL003. In MRL002 melden sie in allen Datenelementen nur die Spalte „Current Reporting“. Die übrigen Spalten bleiben leer, bis MRL002 zum 01.01.2027 ganz entfällt[1]."
+   },
+   {
+    "ref": "Kap. 1.14",
+    "title": "Sofortige Erleichterung für Transfer-Institute",
+    "text": "Institute mit Transfer als bevorzugter Strategie müssen MRL001 mit sofortiger Wirkung nicht mehr einreichen. Sie können die Meldung von MRL002 vollständig einstellen. MRL003 melden sie weiter in der bestehenden Fassung, bis die überarbeitete Version gilt[1]."
+   },
+   {
+    "ref": "Kap. 1.7 bis 1.11",
+    "title": "Konsultationsergebnis ohne Änderung der Politik",
+    "text": "Die PRA erhielt zwei Antworten, die beide die Vorschläge begrüßten. Ein Teilnehmer forderte weitere Angleichung zwischen MREL-Meldung und Offenlegung, technische Klarstellungen und zusätzliche Anleitung. Die Politik bleibt wie konsultiert; die PRA reagierte mit Klarstellungen, Hinweisen und Beispielen[1]."
+   }
+  ],
+  "todos": [
+   "Die geänderten Vorlagen MRL001 und MRL003 aus Anhang 1 des PS9/26 gegen die aktuelle Datenbeschaffung abgleichen und Lücken bis zur Meldung der Q4-2026-Daten im Februar 2027 schließen.",
+   "Die Abwicklungsstrategie laut Mitteilung der Bank of England feststellen und danach den Übergang wählen: Bail-in mit alten Vorlagen und MRL002 nur Spalte Current Reporting, Transfer ohne MRL001 und MRL002.",
+   "Meldeanleitung (Anhang 2) und SS19/13 (Anhang 3) auswerten und interne Befüllungsregeln anpassen.",
+   "Die angekündigte Reporting-Taxonomie beobachten und das Meldesystem nach Veröffentlichung darauf testen."
+  ],
+  "timeline": [
+   {
+    "date": "26.03.2026",
+    "label": "PS9/26 veröffentlicht",
+    "kind": "kern"
+   },
+   {
+    "date": "01.01.2027",
+    "label": "Neue Vorlagen gelten",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "1: Overview (Kap. 1.1 bis 1.6)",
+    "items": [
+     "PS9/26 gibt Feedback zu den Antworten auf CP15/25 und setzt die Politik endgültig fest[1].",
+     "CP15/25 schlug gezielte Änderungen der MREL-Meldung vor: Datenelemente in MRL001 und MRL003 ändern, MRL002 streichen, Meldeanleitung und SS19/13 folgerichtig anpassen[1].",
+     "Die PRA bewertete die Vorschläge als Nettoentlastung der Institute im Rahmen des Programms Future Banking Data[1].",
+     "Die Endpolitik entspricht dem Entwurf: Anhang 1 (MRL001, MRL003, Streichung MRL002), Anhang 2 (Meldeanleitung), Anhang 3 (SS19/13)[1].",
+     "Relevant ist das PS für UK-Banken, Building Societies, PRA-designierte Investmentfirmen und qualifizierende Mutterunternehmen, die unter den Resolution Pack Part fallen[1].",
+     "Es gilt für Institute mit externer oder interner MREL über MCR (oder entsprechender Ankündigung) und für Institute mit Bail-in- oder Transfer-Strategie[1]."
+    ]
+   },
+   {
+    "heading": "Summary of responses (Kap. 1.7 bis 1.9)",
+    "items": [
+     "Es gingen zwei Antworten ein; beide Absender stimmten der Veröffentlichung ihrer Namen zu (Anhang 5)[1].",
+     "Ein Teilnehmer erwartet weniger Doppelungen bei gleichbleibendem Meldezweck; der andere sieht einen Schritt zur Senkung der Regulierungslast um 25 Prozent[1].",
+     "Ein Teilnehmer wies auf fortbestehende Doppelungen hin und forderte mehr Angleichung zwischen MREL-Meldung und Offenlegung. Er bat um technische Klarstellungen und Anleitung und machte Empfehlungen ohne direkten Bezug zu CP15/25[1]."
+    ]
+   },
+   {
+    "heading": "Changes to draft policy (Kap. 1.10, 1.11)",
+    "items": [
+     "Die Bewertung der PRA-Ziele und der erheblichen Gesichtspunkte aus CP15/25 bleibt nach Auswertung der Antworten unverändert[1].",
+     "Die Endpolitik entspricht den Vorschlägen aus CP15/25[1].",
+     "Auf die Rückmeldungen reagiert die PRA mit technischen Klarstellungen, Zusatzhinweisen und Beispielen im PS, in der Meldeanleitung und/oder in SS19/13[1].",
+     "In der Meldeanleitung wurden einige Tippfehler korrigiert[1]."
+    ]
+   },
+   {
+    "heading": "Implementation (Kap. 1.12 bis 1.14)",
+    "items": [
+     "MRL001 und MRL003 in überarbeiteter Fassung gelten ab dem 01.01.2027; die Daten für 2026 Q4 werden im Februar 2027 danach gemeldet[1].",
+     "Eine Reporting-Taxonomie zur Endfassung folgt in Kürze[1].",
+     "Bail-in-Institute nutzen bis dahin die bisherigen MRL001 und MRL003 und füllen in MRL002 nur die Spalte Current Reporting aus. Die anderen Spalten bleiben leer, bis MRL002 zum 01.01.2027 vollständig gestrichen wird[1].",
+     "Transfer-Institute reichen MRL001 sofort nicht mehr ein, können MRL002 komplett einstellen und nutzen MRL003 bis zur Umstellung weiter in der bisherigen Fassung[1]."
+    ]
+   },
+   {
+    "heading": "Links with other resolution-related policy changes (Kap. 1.15)",
+    "items": [
+     "Das Kapitel beginnt mit dem Hinweis, dass die Bank of England im Juli 2025 ein überarbeitetes MREL Statement of Policy veröffentlicht hat. Der weitere Text ist im vorliegenden Quelltext abgeschnitten[1].",
+     "Ein Schreiben der Bank of England vom 02.02.2026 zur dritten RAF-Bewertung kündigt für das zweite Halbjahr 2026 eine Überprüfung der Kalibrierung des Skalars auf interne MREL für ring-fenced banks nach Ziff. 7.9 des MREL SoP an. Es ist ein eigenes Dokument mit anderem Gegenstand[2]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Ab wann gelten die geänderten MREL-Vorlagen?",
+    "a": "Die überarbeiteten MRL001 und MRL003 gelten ab dem 01.01.2027. Die Daten für das 4. Quartal 2026 werden im Februar 2027 danach gemeldet[1]."
+   },
+   {
+    "q": "Was gilt bis zum 31.12.2026 für Bail-in-Institute?",
+    "a": "Sie nutzen weiter die bisherigen MRL001 und MRL003. In MRL002 melden sie nur die Spalte Current Reporting; die anderen Spalten bleiben leer[1]."
+   },
+   {
+    "q": "Was ändert sich für Institute mit Transfer-Strategie?",
+    "a": "Sie müssen MRL001 sofort nicht mehr einreichen und können MRL002 ganz einstellen. MRL003 melden sie bis zur Umstellung in der bisherigen Fassung[1]."
+   }
+  ],
+  "impact": "mittel",
+  "open_points": [
+   "Die konkreten Feldänderungen in MRL001 und MRL003 stehen in Anhang 1 bis 3 des PS9/26 und sind im Quelltext nicht enthalten.",
+   "Der Quelltext bricht in Kap. 1.15 (Zusammenspiel mit anderen Abwicklungsänderungen) ab; Inhalt dazu fehlt.",
+   "Der Veröffentlichungstermin der Reporting-Taxonomie nennt die PRA nur mit „in Kürze“; ein Datum liegt nicht vor."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Datenabgleich MRL001 und MRL003 gegen neue Felddefinitionen",
+     "change": "Ab dem 01.01.2027 gelten geänderte Datenelemente in MRL001 und MRL003, sodass bisherige Zuordnungen von Quellsystemen zu Meldefeldern nicht mehr durchgängig passen. Die Daten für 2026 Q4 sind bereits nach neuer Regelung zu melden[1].",
+     "steps": [
+      "Das Meldewesen vergleicht die in Anhang 1 des PS9/26 geänderten Datenelemente Feld für Feld mit dem bestehenden Mapping und dokumentiert jede Abweichung in einer Gap-Liste.",
+      "Der Datenverantwortliche legt für jede Lücke eine Quelle oder Berechnungsregel fest und gibt sie fachlich frei, bevor die Q4-2026-Meldung im Februar 2027 erstellt wird.",
+      "Das Institut führt vor der Einreichung einen Probelauf mit Q4-2026-Zahlen durch und hält die Abstimmung zur bisherigen Fassung als Nachweis fest."
+     ]
+    },
+    {
+     "name": "Strategieabhängige Meldeumfänge",
+     "change": "Je nach bevorzugter Abwicklungsstrategie unterscheidet sich der Meldeumfang bis zum 01.01.2027: Bail-in-Institute melden MRL001, MRL003 und in MRL002 nur Current Reporting, Transfer-Institute nur MRL003[1].",
+     "steps": [
+      "Compliance bestätigt anhand der Mitteilung der Bank of England die Strategie des Instituts und hält sie im Meldekalender fest.",
+      "Das Meldewesen deaktiviert für Transfer-Institute MRL001 und MRL002 und für Bail-in-Institute alle MRL002-Spalten außer Current Reporting.",
+      "Die Interne Revision stichprobenartig die Befüllung nach der Umstellung gegen die Vorgaben in Kap. 1.13 und 1.14."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Quartalsweise MREL-Meldung für 2026 Q4",
+     "change": "Die erste Meldung nach der überarbeiteten Politik erfolgt im Februar 2027 für das 4. Quartal 2026, die Prognosemeldung MRL002 entfällt[1].",
+     "steps": [
+      "Das Meldewesen plant den Februar-Termin 2027 mit den neuen Datenfeldern in den Meldekalender ein und bestimmt Verantwortliche für Datenlieferung und Freigabe.",
+      "Der Prozess für die MRL002-Prognose wird nach dem 31.12.2026 abgeschaltet, soweit Daten nicht für andere Zwecke gebraucht werden.",
+      "Nach der Taxonomie-Veröffentlichung testet die IT Validierung und Einreichung der Vorlagen mit Testdaten."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Interne Meldeanleitung und Fachkonzept zu MREL-Vorlagen",
+     "change": "Die Meldeanleitung und SS19/13 enthalten neue Klarstellungen, Hinweise und Beispiele sowie korrigierte Tippfehler; interne Befüllungsregeln müssen dazu passen[1].",
+     "steps": [
+      "Das Meldewesen gleicht die interne Arbeitsanweisung mit der geänderten Meldeanleitung (Anhang 2) und SS19/13 (Anhang 3) ab und passt abweichende Auslegungen an.",
+      "Die Rechtsabteilung bestätigt die Änderung der Auslegungsregeln, und die Freigabe wird dokumentiert."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Rechnungswesen / Einkauf",
+     "detail": "Liefert und verantwortet die Daten für MRL001 und MRL003 und stellt die Q4-2026-Meldung im Februar 2027 fertig.",
+     "workload": "mittel"
+    },
+    {
+     "name": "IT",
+     "detail": "Setzt Datenmodell, Mapping und Taxonomie um und schaltet MRL002 sowie bei Transfer-Instituten MRL001 ab.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Bestätigt Strategie, Anwendungsbereich und Umsetzungsstand der Übergangsregeln.",
+     "workload": "gering"
+    },
+    {
+     "name": "Interne Revision",
+     "detail": "Prüft die Befüllung der neuen Vorlagen und die Einhaltung der Übergangsregeln.",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, bankofengland.co.uk",
+    "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/march/resolution-planning-amendments-to-mrel-reporting-templates-policy-statement"
+   },
+   {
+    "label": "letter-from-ruth-smith-on-firms-preparations-for-the-third-raf-assessment",
+    "url": "https://www.bankofengland.co.uk/-/media/boe/files/letter/2026/letter-from-ruth-smith-on-firms-preparations-for-the-third-raf-assessment.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-03",
+   "model": "sonnet",
+   "source": "HTML, 2 Quelle(n), 46623 Zeichen, gekürzt auf 24793",
+   "dropped": 1,
+   "tokens": 22584
+  }
+ },
+ "ukmrel-2026-03-26-ss19-13-abwicklungsplanung-neue-fassung-mit-mrel-meldung-ab-01-01-2027": {
+  "h1": "SS19/13 Abwicklungsplanung: Resolution Packs und MREL-Meldung",
+  "seo_title": "SS19/13 Resolution planning: MREL-Meldung ab 2027",
+  "meta_description": "PRA SS19/13: neue Fassung vom 26.03.2026 gilt ab 01.01.2027. Phase-1-Meldung ausgesetzt, MREL-Meldung MRL001 bis MRL003 und Phase 2 bleiben.",
+  "lead": "Die PRA hat am 26.03.2026 eine neue Fassung des Supervisory Statement SS19/13 zur Abwicklungsplanung veröffentlicht, die ab dem 01.01.2027 gilt. Betroffen sind britische Banken, Building Societies, PRA-designated investment firms und qualifying parent undertakings im Anwendungsbereich des Resolution Pack Part des PRA Rulebook.",
+  "aka": [
+   "SS19/13",
+   "Resolution planning Supervisory Statement",
+   "PRA Resolution Pack",
+   "MREL-Meldung PRA",
+   "MRL001 MRL002 MRL003"
+  ],
+  "summary": "Die neue Fassung von SS19/13 wurde am 26.03.2026 veröffentlicht und gilt ab dem 01.01.2027. Sie folgt auf PS9/26 zu Änderungen der MREL-Meldetemplates; die Quelle nennt den genauen Inhalt der Neufassung im vorliegenden Auszug nicht[1].\n\nDie Phase-1-Meldung der Resolution Packs ist seit der Verlängerung vom 29.03.2022 bis auf Weiteres ausgesetzt. Die Pause gilt für alle Firmen im Anwendungsbereich des Resolution Pack Part, sofern die PRA nichts anderes individuell mitteilt. Die PRA kann Phase-1-Packs im Einzelfall dennoch anfordern[1].\n\nPhase 2 bleibt unverändert, die PRA kann die Informationen weiterhin anfordern. Dazu zählen strategiespezifische Anfragen (Bail-in, Partial Transfer und Bridge Bank, Bank Insolvency Procedure), Anfragen zu kritischen Funktionen und zusätzliche Anfragen[1, 2].\n\nFirmen, die von der Bank of England über eine externe oder interne MREL oberhalb der regulatorischen Eigenmittelanforderungen informiert wurden oder voraussichtlich werden, melden MRL001 (Ressourcen), MRL002 (Prognose) und MRL003 (Instrumente) im XBRL-Format. Frequenzen und Stichtage sind an COREP C 01.00 und Capital+ gekoppelt[2].\n\nFirmen im Anwendungsbereich der Stabilisierungsbefugnisse müssen weiter COREP13 melden, und die Fundamental Rule 8 gilt unverändert[1].",
+  "overview": [
+   "SS19/13 legt fest, welche Informationen Firmen der PRA für die Abwicklungsplanung liefern sollen. Es richtet sich an britische Banken, Building Societies, PRA designated investment firms und qualifying parent undertakings, für die der Resolution Pack Part des PRA Rulebook gilt. Ziel ist, dass Firmen im Ausfall geordnet abgewickelt werden können und die Behörden Abwicklungsstrategie, Hindernisse und Abhilfemaßnahmen bestimmen können[2].",
+   "Nach der Quellenlage gelten drei Fassungen: die aktuelle Fassung vom 13.06.2018 (gültig ab 01.01.2019, mit den Anhängen MRL001 bis MRL003 nach PS11/18), die künftige Fassung vom 26.03.2026 (gültig ab 01.01.2027, nach PS9/26 zu Änderungen der MREL-Meldetemplates) und frühere Fassungen von 2013 und 2015. Für die künftige Fassung stehen zusätzlich Anleitungen und Templates der PRA bereit. Der Text der Neufassung lag nicht vor. Die folgenden Inhalte beschreiben deshalb die Fassung vom Juni 2018 und die Updates auf der Meldungsseite[1]."
+  ],
+  "facts": [
+   {
+    "label": "Kennung",
+    "value": "Supervisory Statement SS19/13 Resolution planning"
+   },
+   {
+    "label": "Neue Fassung veröffentlicht",
+    "value": "26.03.2026"
+   },
+   {
+    "label": "Geltung neue Fassung",
+    "value": "01.01.2027"
+   },
+   {
+    "label": "Aktuelle Fassung",
+    "value": "13.06.2018, gültig ab 01.01.2019"
+   },
+   {
+    "label": "Phase-1-Meldung",
+    "value": "ausgesetzt bis auf Weiteres (Stand 29.03.2022)"
+   },
+   {
+    "label": "MREL-Templates",
+    "value": "MRL001, MRL002, MRL003 im XBRL-Format"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Banken",
+    "note": "UK-Banken im Resolution Pack Part",
+    "detail": "SS19/13 richtet sich an UK-Banken, für die der Resolution Pack Part des PRA Rulebook gilt; Phase 2 und MREL-Meldung bleiben relevant.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Building Societies",
+    "note": "im Anwendungsbereich des Resolution Pack",
+    "detail": "Building Societies sind ausdrücklich Adressaten des Statements, soweit der Resolution Pack Part gilt.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Wertpapierfirmen",
+    "note": "PRA designated investment firms",
+    "detail": "PRA designated investment firms und qualifying parent undertakings fallen in den Anwendungsbereich, soweit der Resolution Pack Part gilt.",
+    "status": "betroffen"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Meldungsseite, Update 26.03.2026",
+    "title": "Neue Fassung mit Geltung ab 01.01.2027",
+    "text": "Die PRA veröffentlichte am 26.03.2026 PS9/26 zu Änderungen der MREL-Meldetemplates und eine neue Fassung von SS19/13, wirksam ab 01.01.2027. Dazu gehören neue Anleitungen und Templates für die MREL-Meldung. Der Wortlaut der Änderungen liegt nicht vor; Institute müssen die PDF-Fassung und die Templates abgleichen.",
+    "kind": "x"
+   },
+   {
+    "ref": "Update 29.03.2022",
+    "title": "Phase-1-Pause bis auf Weiteres verlängert",
+    "text": "Die Aussetzung der Phase-1-Meldung sollte Ende 2022 auslaufen und gilt nun bis auf Weiteres. Die PRA prüft mögliche Doppelungen zwischen SS19/13, COREP13 und PRA109. Die Pause gilt für alle Firmen im Resolution Pack Part, sofern nicht individuell anders mitgeteilt.",
+    "kind": "x"
+   },
+   {
+    "ref": "Update 29.03.2022",
+    "title": "Pflichten trotz Pause",
+    "text": "Fundamental Rule 8 gilt weiter: Firmen müssen den Behörden zeitnah Informationen liefern können. Die PRA kann Phase-1-Packs im Einzelfall anfordern. Phase 2 bleibt unverändert und kann angefordert werden. Firmen im Anwendungsbereich der Stabilisierungsbefugnisse melden weiter COREP13.",
+    "kind": "x"
+   },
+   {
+    "ref": "Update 07.05.2020",
+    "title": "Pause auf alle Firmen erweitert",
+    "text": "Die Verschiebung der Phase-1-Meldung, die am 31.08.2018 für die größten Firmen ohne Simplified Obligations angekündigt wurde, wurde wegen Covid-19 bis Ende 2022 verlängert und auf alle Firmen im Resolution Pack Part erweitert. Die MREL-Meldung blieb unverändert.",
+    "kind": "x"
+   },
+   {
+    "ref": "Update 10.06.2019",
+    "title": "CRR II und Rulebook-Regeln 7.1 und 7.5",
+    "text": "Verordnung (EU) 2019/876 (CRR II) wurde am 07.06.2019 veröffentlicht. Wegen der Änderung von Art. 26 Abs. 3 CRR erfüllen die Regeln 7.1 und 7.5 des Definition of Capital Part nicht mehr ihren Zweck; die PRA bietet eine Modification by Consent an. Resolution-spezifische CRR-II-Anforderungen gelten ab 27.06.2019 für UK G-SIBs und UK Material Subsidiaries von Nicht-EU-G-SIBs.",
+    "kind": "x"
+   },
+   {
+    "ref": "Abschn. A4, Rn. 2.38A bis 2.38E",
+    "title": "MREL-Meldung: Templates, Frequenz, Ebenen",
+    "text": "Betroffen sind Firmen, die von der Bank of England über externe oder interne MREL über den Eigenmittelanforderungen informiert wurden oder voraussichtlich werden. MRL001 folgt COREP C 01.00, MRL002 folgt Capital+ (bei monatlicher Capital+-Meldung quartalsweise zulässig), MRL003 quartalsweise wie C 01.00. Meldung in XBRL.",
+    "kind": "x"
+   },
+   {
+    "ref": "Rn. 2.38D",
+    "title": "Anwendungsebenen",
+    "text": "MRL001 und MRL002 gelten für UK-Konsolidierungsgruppe, UK-Resolution-Group, wesentliche Tochterunternehmen und wesentliche Teilgruppen. Für MRL003 wird ein Template für alle Einheiten der UK-Konsolidierungsgruppe eingereicht.",
+    "kind": "x"
+   },
+   {
+    "ref": "Rn. 2.38F",
+    "title": "Meldebeginn externe und interne MREL",
+    "text": "Externe MREL: Benachrichtigung vor 01.01.2017, Meldebeginn ab 01.01.2019; danach mindestens 12 Monate vor Ende der Übergangsphase. Interne MREL: Benachrichtigung vor 01.01.2020, Beginn 6 Monate nach Mitteilung, nicht vor 01.01.2019. Der Rest der Regel ist im Auszug abgeschnitten.",
+    "kind": "x"
+   }
+  ],
+  "todos": [
+   "Neue Fassung von SS19/13 (26.03.2026) und PS9/26 samt MREL-Templates beziehen und gegen die Fassung vom Juni 2018 abgleichen.",
+   "Prüfen, ob eine MREL-Meldepflicht besteht, und Meldeprozess für MRL001 bis MRL003 im XBRL-Format auf die Fassung ab 01.01.2027 umstellen.",
+   "Phase-2-Datenbereitschaft (Bail-in-Verbindlichkeiten, Verträge, Shared Services) erhalten, da die PRA sie weiter anfordern kann.",
+   "Mit dem Supervisor klären, ob die Phase-1-Pause individuell gilt."
+  ],
+  "timeline": [
+   {
+    "date": "13.06.2018",
+    "label": "Fassung Juni 2018",
+    "kind": "schritt"
+   },
+   {
+    "date": "29.03.2022",
+    "label": "Phase-1-Pause verlängert",
+    "kind": "schritt"
+   },
+   {
+    "date": "26.03.2026",
+    "label": "Neue Fassung, PS9/26",
+    "kind": "kern"
+   },
+   {
+    "date": "01.01.2027",
+    "label": "Neue Fassung gilt",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Einleitung",
+    "items": [
+     "SS19/13 beschreibt Informationen, die Firmen der PRA für die Abwicklungsplanung liefern sollen[2].",
+     "Adressaten sind UK-Banken, Building Societies, PRA designated investment firms und qualifying parent undertakings[2].",
+     "Informationen werden in Phase 1, Phase 2 und anlassbezogen (Contingent) angefordert[2].",
+     "Phase-1-Meldungen werden alle zwei Jahre oder nach wesentlichen Änderungen neu angefordert[2]."
+    ]
+   },
+   {
+    "heading": "1 Phase 1",
+    "items": [
+     "Teil A: Konzernstruktur, wesentliche Rechtseinheiten, Geschäftsmodell, Kapital und Funding; als Richtwert sollen wesentliche Einheiten 90 % der Bilanzsumme abdecken[2].",
+     "Teil B: Wirtschaftsfunktionen je Rechtseinheit mit Kennzahlen und Marktanteilen, etwa Einlagen, Kredite, Kapitalmarkt, Zahlungsverkehr und Cash Services[2].",
+     "Für Einlagen sind FSCS-Deckung bis 85.000 GBP und SCV-Fähigkeit binnen 72 Stunden darzulegen[2]."
+    ]
+   },
+   {
+    "heading": "2 Phase 2: A1 Bail-in",
+    "items": [
+     "Angefordert werden Verlustabsorptionskapazität, Instrumentendaten, Intra-Group-Exposures, Vertragsdokumentation und Shared Services[2].",
+     "Intra-Group-Exposures werden als Zwölfmonatsdurchschnitt und historische Spitzen der letzten zwölf Monate erfasst[2].",
+     "Die MREL-Meldung nach A4 ist Teil der Informationen zur Verlustabsorption[2]."
+    ]
+   },
+   {
+    "heading": "2 Phase 2: A2 Partial Transfer und Bridge Bank, A3 Bank Insolvency",
+    "items": [
+     "A2: Analyse übertragbarer Portfolios, Hindernisse, Shared Services, Kontinuität und MREL-Meldung[2].",
+     "A3: Das meiste liegt über Regelmeldungen vor; SCV-Datei für den FSCS binnen 72 Stunden[2]."
+    ]
+   },
+   {
+    "heading": "A4 MREL-Meldung",
+    "items": [
+     "MRL001: Betrag und Fälligkeitsprofil MREL-fähiger Verbindlichkeiten, Cross-Holdings[2].",
+     "MRL002: prognostizierte MREL-Ressourcen[2].",
+     "MRL003: Merkmale einzelner interner und externer MREL-Instrumente[2].",
+     "Meldung im XBRL-Format; die PRA kann häufigere Meldung verlangen[2]."
+    ]
+   },
+   {
+    "heading": "Updates und Fassungen",
+    "items": [
+     "Aktuelle Fassung: 13.06.2018, gültig ab 01.01.2019[1].",
+     "Künftige Fassung: 26.03.2026, gültig ab 01.01.2027[1].",
+     "Frühere Fassungen vom 19.12.2013 und 16.01.2015[1]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Wann gilt die neue Fassung von SS19/13?",
+    "a": "Die Fassung vom 26.03.2026 gilt ab dem 01.01.2027[1]."
+   },
+   {
+    "q": "Muss ich Phase-1-Resolution-Packs derzeit einreichen?",
+    "a": "Nein, die Meldung ist bis auf Weiteres ausgesetzt, die PRA kann sie aber im Einzelfall anfordern[1]."
+   },
+   {
+    "q": "Wer muss MREL melden?",
+    "a": "Firmen, die von der Bank of England über externe oder interne MREL oberhalb der Eigenmittelanforderungen informiert wurden oder voraussichtlich werden[2]."
+   }
+  ],
+  "impact": "mittel",
+  "open_points": [
+   "Der Text der Fassung vom 26.03.2026 und PS9/26 lag nicht vor; inhaltliche Änderungen der Templates sind nicht belegt.",
+   "Der Auszug zu Rn. 2.38F ist abgeschnitten; Phase 2 B, C und Kapitel 3 sind nicht ausgewertet.",
+   "Die Quelle ist PRA-Recht; ein Bezug zu EU-Instituten ist nicht belegt."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Datenqualität und Freigabe MREL-Meldung MRL001 bis MRL003",
+     "change": "Die Templates ändern sich mit der Fassung ab 01.01.2027 nach PS9/26, die Meldung bleibt in XBRL.",
+     "steps": [
+      "Das Regulatory Reporting vergleicht die neuen Templates und Anleitungen mit den bisherigen MRL001 bis MRL003 und dokumentiert Abweichungen je Feld.",
+      "Die Finanzabteilung richtet Abstimmungen zwischen MRL001 und COREP C 01.00 ein, damit Stichtage und Werte konsistent sind.",
+      "Das Reporting testet vor dem 01.01.2027 die XBRL-Erzeugung und hält das Ergebnis schriftlich fest."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Meldeprozess MREL und Capital+",
+     "change": "Frequenzen und Stichtage hängen an COREP C 01.00 und Capital+, MRL003 ist quartalsweise.",
+     "steps": [
+      "Das Reporting legt einen Kalender für MRL001 bis MRL003 je Ebene an (Konsolidierungsgruppe, Resolution Group, wesentliche Töchter).",
+      "Das Reporting klärt mit dem Supervisor, ob Capital+ monatlich gemeldet und MRL002 quartalsweise eingereicht wird.",
+      "Die Datenlieferanten liefern Instrumentendaten für MRL003 zum Stichtag."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Richtlinie Abwicklungsplanung und Resolution Pack",
+     "change": "Phase 1 ist ausgesetzt, Phase 2 und Fundamental Rule 8 bleiben.",
+     "steps": [
+      "Die Richtlinie hält fest, dass Phase-1-Packs im Einzelfall angefordert werden können, und benennt Verantwortliche.",
+      "Die Richtlinie beschreibt die Bereitstellungszeit für Phase-2-Informationen.",
+      "Die Richtlinie verweist auf die Fassung ab 01.01.2027."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Überwacht Aufsichtsmitteilungen und die Umsetzung der Fassung ab 01.01.2027.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Rechnungswesen / Einkauf",
+     "detail": "Liefert Kapital- und Instrumentendaten für MRL001 bis MRL003.",
+     "workload": "hoch"
+    },
+    {
+     "name": "IT",
+     "detail": "Setzt XBRL-Erzeugung und Datenversorgung nach neuen Templates um.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Vorstand / Aufsichtsrat",
+     "detail": "Verantwortet die Fähigkeit zur Abwicklungsvorbereitung nach Fundamental Rule 8.",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, bankofengland.co.uk",
+    "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2013/resolution-planning-ss"
+   },
+   {
+    "label": "ss1913-update",
+    "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2018/ss1913-update.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-03",
+   "model": "sonnet",
+   "source": "HTML, 2 Quelle(n), 114690 Zeichen, gekürzt auf 76278",
+   "dropped": 0,
+   "tokens": 37251
+  }
+ },
  "ukofr-2026-11-10-si-2026-1183-uebergangsregelung-tmpr-bis-ende-2027-verlaengert": {
   "h1": "Befristete Anerkennung von EWR-Fonds im UK verlängert (SI 2026/1183)",
   "seo_title": "TMPR-Verlängerung: SI 2026/1183 für EWR-Fonds im UK",
@@ -93714,6 +94943,297 @@
    "source": "HTML, 2 Quelle(n), 41601 Zeichen, gekürzt auf 24343",
    "dropped": 2,
    "tokens": 25740
+  }
+ },
+ "uksddt-2026-01-20-sddt-endgueltiges-vereinfachtes-kapitalregime-ab-01-01-2027-ps4-26": {
+  "h1": "SDDT: endgültiges vereinfachtes Kapitalregime (PRA PS4/26)",
+  "seo_title": "SDDT Kapitalregime PRA PS4/26: Final ab 01.01.2027",
+  "meta_description": "PRA PS4/26: Endgültiges vereinfachtes Kapitalregime für SDDTs gilt ab 01.01.2027, ICAAP- und ILAAP-Updatefrequenz bereits seit 20.01.2026.",
+  "lead": "Die PRA hat am 20.01.2026 die endgültige Politik für das vereinfachte Kapitalregime und zusätzliche Liquiditätserleichterungen für Small Domestic Deposit Takers (SDDTs) veröffentlicht. Das Regime gilt ab 01.01.2027, einzelne Teile zu ICAAP und ILAAP seit 20.01.2026.",
+  "aka": [
+   "PS4/26 PRA",
+   "Strong and Simple Framework SDDT",
+   "Simplified capital regime SDDT",
+   "SS4/25 ICAAP SDDT",
+   "SoP5/25 Pillar 2 SDDT"
+  ],
+  "summary": "Die PRA veröffentlicht mit PS4/26 die endgültige Politik für das vereinfachte Kapitalregime und zusätzliche Liquiditätserleichterungen für SDDTs und SDDT consolidation entities. Sie entspricht inhaltlich der Near-final-Fassung aus PS20/25[1].\n\nDas SDDT-Kapitalregime gilt ab 01.01.2027. Die Meldepflichten für das Regime gelten ebenfalls ab diesem Datum[1].\n\nSeit 20.01.2026 gelten vorab die Änderungen an SoP2/23 sowie die Regeln und Erwartungen zur Häufigkeit von ICAAP-Updates (einschließlich Reverse Stress-Testing) und ILAAP-Updates. Die Aufhebung der ICR-Firm-Definitionen und die Streichung von SoP3/23 gelten ebenfalls seit diesem Datum[1].\n\nDie PRA nimmt keine wesentlichen inhaltlichen Änderungen gegenüber PS20/25 vor. Es gibt nur kleinere Anpassungen an Regeln, Supervisory Statements, Statements of Policy sowie Meldebögen und Ausfüllhinweisen[1].\n\nSS31/15 und SoP5/15 gelten für SDDTs nicht mehr. Stattdessen treten SS4/25 und SoP5/25 an ihre Stelle. SS31/15 gilt für SDDTs bis 01.01.2027 weiter, soweit nicht die vorgezogenen Teile greifen[1].",
+  "overview": [
+   "PS4/26 ist die endgültige Fassung der Politik der Prudential Regulation Authority (PRA) zum vereinfachten Kapitalregime für Small Domestic Deposit Takers (SDDTs). Sie folgt auf CP7/24 und die Near-final-Fassung PS20/25. Die PRA wollte ein deutlich einfacheres Kapitalregime schaffen und dabei eine angemessene Kapitalausstattung sicherstellen[1].",
+   "Das Paket umfasst eine Regelwerksänderung (PRA Rulebook: CRR Firms: SDDT Regime Instrument 2026), geänderte und neue Supervisory Statements und Statements of Policy, aktualisierte Meldebögen samt Anleitung und entsprechende CRR-Regeln. Parallel veröffentlichte die PRA PS1/26 (Basel 3.1), PS2/26 (Ende der refined methodology für Pillar 2A) und PS3/26 (Restatement of CRR requirements, Umsetzung 2027)[1]."
+  ],
+  "facts": [
+   {
+    "label": "Dokument",
+    "value": "PRA Policy Statement PS4/26, final"
+   },
+   {
+    "label": "Veröffentlicht",
+    "value": "20.01.2026"
+   },
+   {
+    "label": "Geltungsbeginn Kapitalregime",
+    "value": "01.01.2027"
+   },
+   {
+    "label": "Vorgezogen",
+    "value": "20.01.2026 (ICAAP-/ILAAP-Updatefrequenz, SoP2/23)"
+   },
+   {
+    "label": "Konsultationsantworten",
+    "value": "18 zu CP7/24"
+   },
+   {
+    "label": "Vorläufer",
+    "value": "CP7/24, PS20/25 (near-final)"
+   }
+  ],
+  "audience": [
+   {
+    "name": "SDDTs",
+    "note": "Kernadressaten des Regimes",
+    "detail": "SDDTs und SDDT consolidation entities nach den Kriterien im Teil SDDT Regime – General Application des PRA Rulebook[1].",
+    "status": "betroffen"
+   },
+   {
+    "name": "Beitrittskandidaten",
+    "note": "Institute, die SDDT-Kriterien erfüllen",
+    "detail": "Institute, die SDDT werden wollen, sollten das Regime prüfen[1].",
+    "status": "betroffen"
+   },
+   {
+    "name": "Banken, Building Societies",
+    "note": "PRA-regulierte Institute allgemein",
+    "detail": "Von besonderem Interesse sind PRA-authorised banks, building societies, PRA-designated UK investment firms und deren qualifizierende Mutterunternehmen[1].",
+    "status": "teilweise"
+   },
+   {
+    "name": "Geschäftspartner",
+    "note": "Unternehmen mit SDDT-Geschäft",
+    "detail": "Entities, die Geschäfte mit SDDTs betreiben, gelten als besonders interessiert[1].",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Kap. 1, Rn. 1.15",
+    "title": "Zweistufiger Geltungsbeginn",
+    "text": "Das SDDT-Kapitalregime gilt ab 01.01.2027. Ausgenommen sind die Änderungen an SoP2/23 sowie Regeln und Erwartungen zur Häufigkeit von ICAAP-Updates (einschließlich Reverse Stress-Testing) und ILAAP-Updates. Diese gelten seit 20.01.2026. Institute sollten beide Stichtage getrennt in der Umsetzungsplanung führen[1]."
+   },
+   {
+    "ref": "Rn. 1.16",
+    "title": "ICAAP-Updatefrequenz sofort anwendbar",
+    "text": "Die endgültige Politik zur Häufigkeit von ICAAP-Updates und Reverse Stress-Testing entspricht PS20/25. Seit 20.01.2026 gelten für SDDTs die Änderungen im ICAA Part sowie die Ziffern 2.1, 2.3 und 4.1 von SS4/25. Ziffer 2.1 von SS31/15 gilt für SDDTs ab diesem Datum nicht mehr[1]."
+   },
+   {
+    "ref": "Rn. 1.16",
+    "title": "SS4/25 insgesamt ab 01.01.2027",
+    "text": "Die PRA setzt SS4/25 als Ganzes zum 01.01.2027 in Kraft und nimmt SDDTs ab diesem Datum aus dem Anwendungsbereich von SS31/15 heraus. Bis dahin gilt SS31/15 weiter, mit Ausnahme der vorgezogenen Teile[1]."
+   },
+   {
+    "ref": "Rn. 1.4",
+    "title": "Herausnahme aus SS31/15 und SoP5/15",
+    "text": "Die Änderungen an SS31/15 und SoP5/15 nehmen SDDTs aus diesen Dokumenten heraus. Für Pillar 2 gilt für SDDTs die neue SoP5/25. Zudem bestätigt die PRA die Streichung von SoP3/23 (Interim Capital Regime)[1]."
+   },
+   {
+    "ref": "Rn. 1.17",
+    "title": "Aufhebung ICR-Definitionen",
+    "text": "Die Aufhebung der bestehenden Regeln zu den Definitionen von ICR firm und ICR consolidation entity sowie die Streichung von SoP3/23 gelten seit 20.01.2026[1]."
+   },
+   {
+    "ref": "Rn. 1.12",
+    "title": "Nur kleinere Anpassungen",
+    "text": "Gegenüber PS20/25 gibt es keine wesentlichen Änderungen. Angepasst wurden Regeln an die CRR Instrument 2026 und CRR No.2 Instrument 2026, Texte der SSs und SoPs zur Klarheit sowie Meldebögen und Anleitungen durch kleinere Korrekturen[1]."
+   },
+   {
+    "ref": "Rn. 1.13",
+    "title": "Streichung Verweis auf SS20/15",
+    "text": "Nach PS26/25 (Dezember 2025) wurde SS20/15 gestrichen. Entsprechend entfällt in der endgültigen SS4/25 der Absatz mit dem Verweis auf SS20/15[1]."
+   },
+   {
+    "ref": "Rn. 1.3, 1.19",
+    "title": "Meldebögen und Taxonomie",
+    "text": "Die Codes der SDDT-spezifischen Meldebögen (Kennzeichen S) sind identisch mit den Near-final-Codes. Appendix 15 enthält die Zuordnung zu CP7/24. Die PRA veröffentlicht in Kürze die endgültige Reporting-Taxonomie. Die Meldepflichten gelten ab 01.01.2027[1]."
+   },
+   {
+    "ref": "Rn. 1.18",
+    "title": "Brexit-Verweise bereinigt",
+    "text": "EU-Bezüge in den betroffenen SSs und SoPs wurden an den EU-Austritt angepasst. Verbleibende Verweise auf EU- oder assimilated legislation meinen die Fassung als Teil des assimilated law[1]."
+   }
+  ],
+  "todos": [
+   "Umsetzungsplan auf die Stichtage 20.01.2026 und 01.01.2027 ausrichten und prüfen, ob die vorgezogenen ICAAP-/ILAAP-Regeln bereits umgesetzt sind.",
+   "ICAAP- und ILAAP-Prozess auf SS4/25 und SoP5/25 umstellen und SS31/15 sowie SoP5/15 für SDDTs aus den internen Regelwerken entfernen.",
+   "Meldewesen auf die finalen Templates (Appendix 13) und Code-Zuordnung (Appendix 15) vorbereiten und die finale Taxonomie abwarten.",
+   "Prüfen, ob die Institutsmerkmale die SDDT-Kriterien im PRA Rulebook erfüllen."
+  ],
+  "timeline": [
+   {
+    "date": "20.01.2026",
+    "label": "PS4/26 veröffentlicht",
+    "kind": "kern"
+   },
+   {
+    "date": "20.01.2026",
+    "label": "ICAAP/ILAAP-Teile gelten",
+    "kind": "schritt"
+   },
+   {
+    "date": "01.01.2027",
+    "label": "SDDT-Kapitalregime gilt",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "1: Overview",
+    "items": [
+     "Die PRA legt die endgültige Politik für das vereinfachte Kapitalregime und zusätzliche Liquiditätserleichterungen für SDDTs und SDDT consolidation entities vor[1].",
+     "Das Paket umfasst das SDDT Regime Instrument 2026, geänderte SS31/15, SoP5/15, SoP2/23, SS3/21, SS6/14, SS16/16, SS24/15, SS32/15 und SS34/15 sowie die neuen SoP5/25 und SS4/25[1].",
+     "Dazu kommen finale Meldebögen mit Anleitung und die entsprechenden CRR-Regeln[1].",
+     "Parallel erscheinen PS1/26, PS2/26 und PS3/26[1]."
+    ]
+   },
+   {
+    "heading": "Background und Summary of responses",
+    "items": [
+     "Die PRA wollte in CP7/24 ein deutlich einfacheres Kapitalregime für SDDTs bei angemessener Kapitalausstattung schaffen[1].",
+     "Auf CP7/24 gingen 18 Antworten ein. Die Zusammenfassung und das Feedback stehen in PS20/25[1]."
+    ]
+   },
+   {
+    "heading": "Changes to draft policy",
+    "items": [
+     "Es gibt keine wesentlichen Änderungen gegenüber PS20/25, nur kleinere Anpassungen an Regeln, SSs, SoPs und Meldebögen[1].",
+     "Der Verweis auf SS20/15 in SS4/25 entfällt nach PS26/25[1].",
+     "Die Aussagen zu PRA-Zielen, Regulierungsprinzipien und Auswirkungen auf Mutuals aus PS20/25 gelten weiter. Die Abweichungen zwischen vorgeschlagenen und finalen Regeln hält die PRA für nicht wesentlich[1]."
+    ]
+   },
+   {
+    "heading": "Implementation",
+    "items": [
+     "Das Kapitalregime gilt ab 01.01.2027, ICAAP-/ILAAP-Updatefrequenz und SoP2/23 seit 20.01.2026[1].",
+     "Die Aufhebung der ICR-Definitionen und die Streichung von SoP3/23 gelten seit 20.01.2026[1].",
+     "Die Meldepflichten gelten ab 01.01.2027, die finale Taxonomie folgt in Kürze[1].",
+     "Die vollständige SDDT-Definition steht im Teil SDDT Regime – General Application des PRA Rulebook[1]."
+    ]
+   },
+   {
+    "heading": "Appendices",
+    "items": [
+     "Anhänge 1 bis 12 enthalten Regelwerksinstrument, SSs und SoPs[1].",
+     "Anhang 13 enthält finale Meldebögen und Anleitungen, Anhang 14 die entsprechenden CRR-Regeln, Anhang 15 die Code-Zuordnung[1]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Ab wann gilt das SDDT-Kapitalregime?",
+    "a": "Ab 01.01.2027. Die Änderungen an SoP2/23 und die Regeln zur Häufigkeit von ICAAP- und ILAAP-Updates gelten seit 20.01.2026[1]."
+   },
+   {
+    "q": "Hat die PRA gegenüber PS20/25 etwas Wesentliches geändert?",
+    "a": "Nein. Es gibt nur kleinere Anpassungen an Regeln, SSs, SoPs und Meldebögen[1]."
+   },
+   {
+    "q": "Welche Dokumente ersetzen SS31/15 und SoP5/15 für SDDTs?",
+    "a": "SS4/25 für ICAAP und SREP sowie SoP5/25 für Pillar 2. SDDTs sind aus SS31/15 und SoP5/15 herausgenommen[1]."
+   }
+  ],
+  "impact": "mittel",
+  "open_points": [
+   "Die Quelle nennt die konkreten Kapitalanforderungen und Liquiditätserleichterungen nicht; sie stehen in PS20/25 und den Anhängen.",
+   "Die finale Reporting-Taxonomie war zur Veröffentlichung noch nicht erschienen.",
+   "Die SEITE nennt als Rahmenwerk Strong and Simple; die Quelle enthält keine Angaben zu den SDDT-Kriterien im Detail."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "ICAAP-Update-Frequenz und Reverse Stress-Testing",
+     "change": "Seit 20.01.2026 gelten für SDDTs die Ziffern 2.1, 2.3 und 4.1 von SS4/25 zur Häufigkeit von ICAAP-Updates und Reverse Stress-Testing; Ziffer 2.1 von SS31/15 gilt nicht mehr[1].",
+     "steps": [
+      "Das Institut vergleicht den bestehenden ICAAP-Zyklus mit Ziffer 2.1, 2.3 und 4.1 von SS4/25 und dokumentiert Abweichungen.",
+      "Die Risikosteuerung legt den Update- und Reverse-Stress-Test-Rhythmus neu fest und lässt ihn von der Geschäftsleitung freigeben.",
+      "Das Institut hält den Nachweis bereit, dass der geänderte Rhythmus seit 20.01.2026 angewendet wird."
+     ]
+    },
+    {
+     "name": "ILAAP-Updatefrequenz",
+     "change": "Die Regeln und Erwartungen zur Häufigkeit von ILAAP-Updates gelten seit 20.01.2026[1].",
+     "steps": [
+      "Das Institut gleicht den ILAAP-Kalender mit den geänderten Erwartungen ab.",
+      "Das Institut passt den Kalender an und dokumentiert die Änderung.",
+      "Die Geschäftsleitung bestätigt den neuen Rhythmus."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Aufsichtliches Meldewesen SDDT",
+     "change": "Die Meldepflichten des SDDT-Regimes gelten ab 01.01.2027 mit finalen Templates und unveränderten Codes; die Taxonomie folgt[1].",
+     "steps": [
+      "Das Meldewesen gleicht die Templates aus Appendix 13 mit den bisherigen Meldungen ab und erstellt eine Lückenliste.",
+      "Das Institut nutzt Appendix 15 zur Zuordnung der Codes aus CP7/24.",
+      "Die IT stellt die Datenlieferung nach Veröffentlichung der finalen Taxonomie bereit.",
+      "Ein Testlauf vor 01.01.2027 liefert eine geprüfte Probemeldung."
+     ]
+    },
+    {
+     "name": "SDDT-Statusprüfung",
+     "change": "Die SDDT-Definition und -Kriterien stehen im Teil SDDT Regime – General Application des PRA Rulebook[1].",
+     "steps": [
+      "Das Institut prüft anhand der Kriterien, ob es SDDT oder SDDT consolidation entity ist.",
+      "Das Ergebnis wird dokumentiert und dem Vorstand vorgelegt.",
+      "Kandidaten bewerten den Wechsel in das Regime."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "ICAAP- und Pillar-2-Regelwerk",
+     "change": "Für SDDTs gelten ab 01.01.2027 SS4/25 und SoP5/25 statt SS31/15 und SoP5/15[1].",
+     "steps": [
+      "Das Institut ersetzt die Verweise auf SS31/15 und SoP5/15 in internen Richtlinien durch SS4/25 und SoP5/25.",
+      "Die Rechtsabteilung prüft die Verweise auf die gestrichene SoP3/23 und SS20/15.",
+      "Der Vorstand gibt die überarbeitete Richtlinie frei."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Überwacht die Umsetzung beider Stichtage und die Richtlinienänderungen.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Rechnungswesen / Einkauf",
+     "detail": "Verantwortet Kapitalplanung und Meldewesen nach den neuen Templates.",
+     "workload": "hoch"
+    },
+    {
+     "name": "IT",
+     "detail": "Passt die Meldedatenlieferung an die finale Taxonomie an.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Vorstand / Aufsichtsrat",
+     "detail": "Gibt ICAAP/ILAAP-Rhythmus und Richtlinien frei.",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, bankofengland.co.uk",
+    "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/january/the-strong-and-simple-framework-final-policy-statement"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-03",
+   "model": "sonnet",
+   "source": "HTML, 1 Quelle(n), 14353 Zeichen, gekürzt auf 14531",
+   "dropped": 0,
+   "tokens": 17350
   }
  },
  "uksecuritisation-2026-10-26-treasury-entwurf-securitisation-repositories-entfallen-geaenderte-pruefpflicht-f": {
