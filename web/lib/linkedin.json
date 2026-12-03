@@ -315,6 +315,26 @@
    "doppelt": [],
    "fmt": 5,
    "model": "google/gemini-2.5-flash"
+  },
+  "2026-12-04": {
+   "window": [
+    "2026-12-03"
+   ],
+   "keys": [
+    "erstversicherer-statistik-2025-veroeffentlicht"
+   ],
+   "hook": "Die BaFin veröffentlicht Marktdaten zu Erstversicherern, aber keine neue Pflicht für Institute.",
+   "folge": "Die Erstversicherungsstatistik 2025 zeigt Stand und Entwicklung von Erstversicherern, Pensionsfonds und Drittstaaten-Niederlassungen. Pflichten oder Fristen ergeben sich daraus nicht.",
+   "cover": "BaFin: Erstversicherungsstatistik 2025 erschienen",
+   "zeilen": [],
+   "frage": "Welche Marktdaten nutzen Sie für den Vergleich Ihres Hauses mit anderen Erstversicherern?",
+   "top": "erstversicherer-statistik-2025-veroeffentlicht",
+   "kern": {
+    "erstversicherer-statistik-2025-veroeffentlicht": "Die BaFin legt Tabellen zu Stand und Entwicklung deutscher Erstversicherer, Pensionsfonds und Drittstaaten-Niederlassungen vor; Pflichten folgen daraus nicht."
+   },
+   "doppelt": [],
+   "fmt": 5,
+   "model": "google/gemini-2.5-flash"
   }
  }
 }
