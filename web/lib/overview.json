@@ -13589,6 +13589,25 @@
      "Die für den TLPT-Bericht zuständige Stelle ersetzt den Verweis in Vorlage und Checkliste und korrigiert laufende Berichtsentwürfe. Die Rechtsabteilung prüft, ob sich durch die MiFID-II-Definition die Einstufung ändert.",
      "Compliance aktualisiert Zitate in der TLPT-Richtlinie und vermerkt die Änderung in der Versionshistorie."
     ]
+   },
+   {
+    "slug": "dora-2026-12-02-vollstaendiges-aus-fuer-bait-zum-jahresende",
+    "status": "final",
+    "package": "Vereinfachter Rahmen und technische Standards zum IKT-Risikomanagement",
+    "obligations": [
+     "Ab dem 01.01.2027 fallen weitere Institute unter DORA und wenden den vereinfachten Rahmen an. Das sind Bürgschaftsbanken, Finanzdienstleistungsinstitute wie Factoring- und Leasinginstitute, Kryptowertpapierregisterführer, Wohnungsunternehmen mit Spareinrichtung und Drittstaatenzweigstellen. Bis zum 31.12.2026 gelten für sie weiter die BAIT.",
+     "Die BaFin hebt die BAIT mit Ablauf des 31.12.2026 auf, weil DORA sie vollständig ablöst. Institute, die bereits seit dem 17.01.2025 ein DORA-Risikomanagement betreiben müssen, sind schon jetzt aus der BAIT ausgenommen.",
+     "Der vereinfachte Rahmen verlangt keine IT-Strategie, keine Strategie für digitale operationale Resilienz, keine IKT-Risikokontrollfunktion und keinen Informationssicherheitsbeauftragten. Das Leitungsorgan trägt die Gesamtverantwortung, legt die Ziele der Informationssicherheit fest, weist das Budget zu und prüft es jährlich. Es genehmigt außerdem den datierten Überprüfungsbericht.",
+     "Statt Informationsverbund und Schutzbedarfsfeststellung klassifiziert die Bank ihre IKT- und Informationsassets mit Fokus auf kritische oder wichtige Funktionen. Kennzahlen zur Steuerung des IT-Betriebs und ein Datensicherungskonzept sind nicht mehr verpflichtend. Kapazitätsmanagement und Altsystemrisiken bleiben bestehen.",
+     "Beim IKT-Drittparteienrisiko gibt es keine Erleichterung, auch nicht für kleine Wertpapierinstitute. Vertragsanforderungen, Unterauftragsvergabe, Sorgfaltsprüfung, Ausstieg und Informationsregister gelten voll. Die BaFin-Aufsichtsmitteilung vom 21.08.2025 gibt dazu Umsetzungshinweise, ist aber keine verbindliche Auslegung."
+    ],
+    "steps": [
+     "Compliance klärt bis Jahresende, ob das Institut ab 01.01.2027 unter DORA fällt und welchen Rahmen es anwenden muss. Sie überwacht die Umsetzung.",
+     "IT und Informationssicherheit gleichen die bestehenden BAIT-Vorgaben mit dem vereinfachten Rahmen ab. Sie erstellen einen Maßnahmenplan mit Verantwortlichen und passen die Informationssicherheitsleitlinie an.",
+     "Die IT erfasst und klassifiziert alle IKT- und Informationsassets samt Abhängigkeiten. Sie legt den Schwerpunkt auf kritische oder wichtige Funktionen und ersetzt damit die bisherige Schutzbedarfsfeststellung.",
+     "Das Zentrale Auslagerungsmanagement prüft bestehende IKT-Verträge und Unterauftragsketten gegen DORA. Es baut das Informationsregister auf und passt die Ausstiegspläne an.",
+     "Der Vorstand genehmigt den Maßnahmenplan, weist das Budget zu und lässt sich über den Umsetzungsstand berichten. Er genehmigt künftig den datierten Überprüfungsbericht."
+    ]
    }
   ],
   "processed": [
@@ -13613,7 +13632,8 @@
    "dora-2026-09-16-dora-incident-reporting-operational-instructions",
    "dora-2026-09-23-esma-sets-new-supervisory-priority-on-digital-innovation-from-2027",
    "dora-2026-11-20-2026-7936-finrep-f-16-08-treatment-of-dora-related-ict-service-provider-costs-an",
-   "doratlpt-2026-11-26-berichtigung-der-delegierten-verordnung-eu-2025-1190-der-kommission-vom-13-febru"
+   "doratlpt-2026-11-26-berichtigung-der-delegierten-verordnung-eu-2025-1190-der-kommission-vom-13-febru",
+   "dora-2026-12-02-vollstaendiges-aus-fuer-bait-zum-jahresende"
   ]
  },
  "dsgvo": {
