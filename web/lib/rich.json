@@ -15305,6 +15305,411 @@
    "tokens": 33655
   }
  },
+ "chbankrs-2026-07-15-liqv-finma-sr-952-061-neue-fassung-gilt-ab-1-1-2027": {
+  "h1": "Liquiditätsverordnung-FINMA (LiqV-FINMA, SR 952.061)",
+  "seo_title": "LiqV-FINMA SR 952.061: Liquidität Banken ab 2027",
+  "meta_description": "LiqV-FINMA (SR 952.061) vom 24.06.2026: Anforderungen an Liquiditätsrisikomanagement und LCR für Banken und Wertpapierhäuser, Stand 01.01.2027.",
+  "lead": "Die FINMA hat die Verordnung über die Liquidität der Banken und Wertpapierhäuser (LiqV-FINMA) am 24.06.2026 erlassen. Die Fassung mit Stand 01.01.2027 regelt qualitative Anforderungen an das Liquiditätsrisikomanagement und die Berechnung der LCR.",
+  "aka": [
+   "LiqV-FINMA",
+   "FINMA-Liquiditätsverordnung",
+   "SR 952.061",
+   "Liquidity Coverage Ratio Schweiz",
+   "LCR Banken Schweiz"
+  ],
+  "summary": "Die Verordnung konkretisiert die Liquiditätsverordnung (LiqV) in zwei Teilen: qualitative Anforderungen an das Liquiditätsrisikomanagement (2. Kapitel) und quantitative Anforderungen an die LCR (3. Kapitel). Sie ist vom 24.06.2026 und liegt im Stand vom 01.01.2027 vor[1].\n\nDie qualitativen Anforderungen gelten auf Stufe Finanzgruppe und Einzelinstitut. Die Geschäftsleitung muss die Strategien zur Bewirtschaftung der Liquiditätsrisiken mindestens jährlich überprüfen, Banken brauchen eine Liquiditätskostenverrechnung, einen Dreijahresplan zur Liquiditäts- und Finanzierungsplanung, regelmässige Stresstests und ein jährlich zu prüfendes Notfallkonzept[1].\n\nBei den HQLA legt die Verordnung Eigenschaften, operative Anforderungen und Diversifizierung fest. Für Aktiva der Kategorie 2a gilt etwa eine Grenze von 10 Prozent beim Wertverlust, für Aktien von 40 Prozent[1].\n\nFür die LCR in Franken dürfen Fremdwährungs-HQLA bis 40 Prozent des Nettomittelabflusses in Franken angerechnet werden, ab 25 Prozent mit Abschlägen von 8 oder 10 Prozent. Zusätzliche Aktiva der Kategorie 2a in Franken unterliegen einem Gesamtwertabschlag von 20 Prozent und einer Obergrenze von 60 Prozent[1].\n\nDie Abflussregeln für Einlagen, Derivate und Fazilitäten sind detailliert geregelt, etwa 24 Monate Vertragsdauer für etablierte Kundenbeziehungen, Strafzahlung von mindestens 200 Basispunkten und 20 Prozent Abfluss auf gestellte Sicherheiten. Banken der Kategorien 4 und 5 erhalten in mehreren Artikeln Erleichterungen[1].",
+  "overview": [
+   "Die LiqV-FINMA stützt sich auf das Bankengesetz, die Liquiditätsverordnung vom 30.11.2012 (LiqV) und das Finanzinstitutsgesetz. Sie ist als Ausführungsverordnung aufgebaut: Fast jeder Abschnitt nennt die Artikel der LiqV, die er konkretisiert. Die Fassung mit Stand 01.01.2027 ist als neuer Erlass bei Fedlex veröffentlicht[1].",
+   "Das 1. Kapitel definiert vier Begriffe (Depotbank, Finanzinstitut, Cash-Management, Zweckgesellschaft). Das 2. Kapitel regelt in sechs Abschnitten das Liquiditätsrisikomanagement. Das 3. Kapitel regelt die LCR in zwölf Abschnitten, von Anrechnung und Eigenschaften der HQLA über die LCR in Franken und Fremdwährungen bis zu den Abflussraten für Einlagen, Derivate und Fazilitäten. Der verfügbare Quelltext bricht in Art. 69 ab[1]."
+  ],
+  "facts": [
+   {
+    "label": "Erlass",
+    "value": "Verordnung der FINMA über die Liquidität der Banken und Wertpapierhäuser (LiqV-FINMA), SR 952.061"
+   },
+   {
+    "label": "Datum des Erlasses",
+    "value": "24.06.2026"
+   },
+   {
+    "label": "Stand der Fassung",
+    "value": "01.01.2027"
+   },
+   {
+    "label": "Rechtsgrundlagen",
+    "value": "Bankengesetz, Liquiditätsverordnung (LiqV) vom 30.11.2012, Finanzinstitutsgesetz"
+   },
+   {
+    "label": "Geltungsebene",
+    "value": "Finanzgruppe und Einzelinstitut, mit Ausnahmen (Art. 2, 17)"
+   },
+   {
+    "label": "Erleichterungen",
+    "value": "Banken der Kategorien 4 und 5 nach Anhang 3 BankV"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Banken",
+    "note": "Alle Kategorien, mit Erleichterungen",
+    "detail": "Banken müssen Liquiditätsrisikomanagement, LCR-Berechnung und Liquiditätsnachweis nach der Verordnung ausgestalten. Kategorien 1 bis 3 haben strengere Vorgaben.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Wertpapierhäuser",
+    "note": "Titel nennt sie ausdrücklich",
+    "detail": "Der Titel erfasst Wertpapierhäuser. Der verfügbare Normtext spricht fast durchgehend von Banken. Wie weit er für Wertpapierhäuser gilt, ist im Original zu klären.",
+    "status": "teilweise"
+   },
+   {
+    "name": "Banken Kat. 4 und 5",
+    "note": "Erleichterungen nach Anhang 3 BankV",
+    "detail": "Sie dürfen u. a. Annahmen aus der Kapitalplanung nutzen (Art. 6), sind teils von Art. 9, 11, 13 und 14 ausgenommen und haben Erleichterungen im Liquiditätsnachweis (Art. 40).",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Art. 2 bis 4",
+    "title": "Anwendungsbereich, Strategien, Liquiditätskostenverrechnung",
+    "text": "Qualitative Anforderungen gelten auf Stufe Finanzgruppe und Einzelinstitut. Befreit sind unter Bedingungen Schweizer Gruppengesellschaften, an eine zentrale Organisation angeschlossene Banken und ausländische Zweigniederlassungen mit LCR-Befreiung. Die Geschäftsleitung überprüft die Strategien (Art. 3 Bst. a bis k) mindestens jährlich. Banken ordnen Liquiditätsrisiken über eine Liquiditätskostenverrechnung zu. Ein Verzicht ist bei Unverhältnismässigkeit möglich, muss aber dokumentiert werden. Ein von Markt und Handel unabhängiges Gremium steuert das Transferpreissystem[1]."
+   },
+   {
+    "ref": "Art. 5 und 6",
+    "title": "Liquiditäts- und Finanzierungsplanung",
+    "text": "Banken brauchen eine schriftlich dokumentierte Planung, abgestimmt mit Gesamtplanung, Ertragszielen, Budget und Kapitalplanung. Ein Dreijahresplan muss NSFR, eigene Stresstests, Finanzierungslimiten und Liquiditätsrisikotoleranz abdecken. Über 5 Prozent Fremdwährungsverbindlichkeiten sind Währungsinkongruenzen zu berücksichtigen. Annahmen umfassen Neu- und Anschlussgeschäfte, Abweichungen von Laufzeiten und Konditionen. Banken der Kategorien 4 und 5 dürfen die Annahmen der Kapitalplanung nutzen[1]."
+   },
+   {
+    "ref": "Art. 7 bis 12",
+    "title": "Risikosteuerung, untertägige Liquidität, Reserve",
+    "text": "Geschäftsfelder oder Rechtseinheiten über 5 Prozent der konsolidierten Bilanzsumme werden zentral und dezentral gesteuert. Banken müssen untertägige Stressereignisse abschätzen und steuern, ausser Kategorie 4 oder 5 begründet und dokumentiert fehlende substanzielle Risiken. Finanzierungskonzentrationen sind zu begrenzen, mit Ausnahmen (Art. 11). Aktiva mit rechtlichen, regulatorischen oder operativen Beschränkungen sind von der Liquiditätsreserve auszuschliessen[1]."
+   },
+   {
+    "ref": "Art. 13 bis 16",
+    "title": "Stresstests und Notfallkonzept",
+    "text": "Stresstests laufen regelmässig auf Stufe Finanzgruppe und Einzelinstitut und sind zu dokumentieren. Ergebnisse gehen mindestens jährlich an das Oberleitungsorgan und fliessen in Risikotoleranz, Reserve, Limiten und Zuordnung ein. Kategorien 4 und 5 sind von Art. 13 Abs. 2 und Art. 14 Abs. 2 Bst. d ausgenommen. Das Notfallkonzept enthält Frühwarnindikatoren, Auslöser, Eskalation, Transferabläufe, Zuständigkeiten und Kommunikation. Es wird jährlich geprüft. Auslösung oder Prüfung der Auslösung sind der FINMA zu melden[1]."
+   },
+   {
+    "ref": "Art. 17",
+    "title": "LCR: Geltungsbereich und Konsolidierung",
+    "text": "Die LCR gilt auf Stufe Finanzgruppe und Einzelinstitut. Befreit sind einer zentralen Organisation angeschlossene Banken, wenn die vier Bedingungen (Art. 17 Bst. a bis d) erfüllt sind. Rechnungslegung folgt sinngemäss der RelV-FINMA, ein anerkannter internationaler Standard ist beizubehalten. Nicht konsolidierte Gesellschaften sind einzubeziehen, wenn die Gruppe im Engpass wichtigster Liquiditätsanbieter ist[1]."
+   },
+   {
+    "ref": "Art. 18 bis 26",
+    "title": "Anrechnung der HQLA-Kategorien",
+    "text": "Bei SNB-Guthaben wird die Mindestreserve vom Giroguthaben abgezogen, Fehlbeträge mindern zuerst Münzen und Banknoten, dann zählen sie als Mittelabfluss. EFSF- und ESM-Anleihen gelten als EU-Forderungen. Kantonalbanken mit Staatsgarantie dürfen Anleihen des Garantiekantons nicht anrechnen. Anleihen von Städten und Gemeinden brauchen Rating 1 oder 2. Aktien der Kategorie 2b müssen börsengehandelt, zentral abgerechnet, diversifiziert, passend denominiert und im SMI oder zulässigen Index sein[1]."
+   },
+   {
+    "ref": "Art. 27 bis 29",
+    "title": "HQLA: Eigenschaften, Bewirtschaftung, Diversifizierung",
+    "text": "Aktiva der Kategorie 2a dürfen innerhalb von 30 Tagen keine Zunahme des Repo-Abschlags über 10 Prozentpunkte und keinen Wertverlust über 10 Prozent erfahren haben, Aktien keine über 40. HQLA müssen lastenfrei und jederzeit verwertbar sein und dürfen keinen Absicherungs-, Bonitäts- oder Betriebskostenzwecken dienen. Übersichten zu Standort, Währung und Depot sind aktuell zu halten. Der Bestand ist regelmässig auf Diversifizierung zu prüfen[1]."
+   },
+   {
+    "ref": "Art. 30 bis 33",
+    "title": "Glattstellung und LCR in Franken",
+    "text": "Nettomittelabflüsse in Franken sind durch Franken-HQLA zu decken. Fremdwährungs-HQLA sind auf vier Haupt- und vier Nebenwährungen begrenzt, bis 40 Prozent des Abflusses anrechenbar. Über 25 Prozent gelten Abschläge von 8 (Haupt) oder 10 Prozent (Neben), Gesamtabschläge für 2a 21,8 beziehungsweise 23,5 Prozent. Zusätzliche 2a-Aktiva in Franken haben 20 Prozent Gesamtabschlag, Obergrenze 60 Prozent, Rating mindestens AA, SNB-Repofähigkeit. Kategorie 2b ist auf 15 Prozent begrenzt[1]."
+   },
+   {
+    "ref": "Art. 34 bis 40",
+    "title": "Fremdwährungs-LCR und Liquiditätsnachweis",
+    "text": "Eine Fremdwährung ist wesentlich, wenn ihre Verbindlichkeiten über 5 Prozent der Gesamtverbindlichkeiten ausmachen. Der Nachweis ist auf Stufe Finanzgruppe und Einzelinstitut einzureichen, mit dem SNB-Formular. Erleichterung nur auf Gruppenstufe bei Bestätigung der Prüfgesellschaft, höchstens ein Jahr gültig. Unwesentliche Töchter (je unter 5 Prozent der HQLA und Nettomittelabflüsse) entfallen. Kategorien 4 und 5 nutzen Anhang 2 Ziffern 1 bis 10, Ziffer 11 bei glattgestellten Repo-Geschäften[1]."
+   },
+   {
+    "ref": "Art. 41 bis 42",
+    "title": "Gruppeninterne Liquiditätsflüsse",
+    "text": "Abweichende Abfluss- und Zuflussraten gelten nur für die LCR der Muttergesellschaft als Einzelinstitut und von ausländischen Banken. Back-to-Back-Geschäfte dürfen mit Look-Through-Ansatz behandelt werden. Ausfallgarantien dürfen mit 0 Prozent behandelt werden. Weitere Abweichungen brauchen die individuelle Bewilligung der FINMA. Bei Ring Fencing kann die FINMA gruppeninterne Zuflüsse bis auf 0 Prozent reduzieren[1]."
+   },
+   {
+    "ref": "Art. 43 bis 51",
+    "title": "Abflüsse bei Privatkundeneinlagen",
+    "text": "Eine Beziehung gilt als etabliert bei mindestens 24 Monaten, langfristiger Kreditbeziehung oder mindestens drei weiteren Produkten. Die Einlagensicherung zählt bis 1,6 Prozent der gesicherten Einlagen oder 6 Milliarden Franken. Eine Strafzahlung nach Art. 47 umfasst Zinsschaden plus mindestens 200 Basispunkte. Einlagen über 1,5 Millionen Franken: bis 100 000 Franken stabil, weitere 1,4 Millionen weniger stabil, der Rest grossvolumig. Erlaubt eine Bank den vorzeitigen Abzug vertragswidrig, wird die ganze Kategorie als Sichteinlage behandelt[1]."
+   },
+   {
+    "ref": "Art. 52 bis 69",
+    "title": "Geschäftskunden, Derivate, Fazilitäten",
+    "text": "Kleinunternehmen haben unter 1,5 Millionen Franken Kredit und Einlagen. Operative Einlagen brauchen fünf Merkmale. Kategorien 1 bis 3 benötigen ein bewilligtes internes Modell, Kategorien 4 und 5 erfassen 80, 90 oder 100 Prozent als nicht-operativ. Bei Herabstufung um bis zu drei Stufen sind zusätzliche Sicherheiten voll als Abfluss zu erfassen. Interne Modelle für Derivate: VaR mit 98 Prozent, 30 Tage, 24 Monate Historie. Gestellte Sicherheiten ausser Kategorie 1: 20 Prozent Abfluss[1]."
+   }
+  ],
+  "todos": [
+   "Gap-Analyse der internen Liquiditätsvorgaben gegen das 2. Kapitel (Strategie, Kostenverrechnung, Dreijahresplanung, Stresstests, Notfallkonzept) vor dem 01.01.2027 durchführen.",
+   "LCR-Berechnung gegen die HQLA-Kriterien (Art. 27 bis 33) und die Abflussregeln für Einlagen und Derivate (Art. 43 bis 68) abgleichen und Abweichungen dokumentieren.",
+   "Prüfen, ob Erleichterungen für Kategorien 4 und 5 oder Ausnahmen nach Art. 2, 11 und 17 genutzt werden, und die Begründungen dokumentieren.",
+   "Quelltext ab Art. 69 sowie die Anhänge im Original lesen und die Auswirkungen ergänzen."
+  ],
+  "timeline": [
+   {
+    "date": "15.05.2026",
+    "label": "LiqV neue Fassung",
+    "kind": "schritt",
+    "slug": "chbankrs-2026-05-15-liqv-sr-952-06-neue-fassung-gilt-ab-1-1-2027"
+   },
+   {
+    "date": "05.06.2026",
+    "label": "RVV-FINMA neue Fassung",
+    "kind": "schritt",
+    "slug": "chbankrs-2026-06-05-rvv-finma-sr-952-034-1-neue-fassung-gilt-ab-1-1-2027"
+   },
+   {
+    "date": "24.06.2026",
+    "label": "Erlass LiqV-FINMA",
+    "kind": "schritt"
+   },
+   {
+    "date": "15.07.2026",
+    "label": "LiqV-FINMA neue Fassung",
+    "kind": "kern"
+   },
+   {
+    "date": "01.01.2027",
+    "label": "Stand der neuen Fassung",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "1. Kapitel: Begriffe (Art. 1)",
+    "items": [
+     "Die Verordnung definiert Depotbank, Finanzinstitut (nach Anhang 1 a LiqV), Cash-Management und Zweckgesellschaft[1].",
+     "Diese Begriffe steuern u. a. die Einstufung operativer Einlagen (Art. 56) und die Behandlung von Einlagen juristischer Personen (Art. 60)[1]."
+    ]
+   },
+   {
+    "heading": "2. Kapitel, 1. und 2. Abschnitt: Anwendungsbereich, Leitungs-, Kontroll- und Steuerungsfunktionen (Art. 2 bis 4)",
+    "items": [
+     "Qualitative Anforderungen sind auf Stufe Finanzgruppe und Einzelinstitut zu erfüllen. Befreit sind unter Bedingungen Schweizer Gruppengesellschaften, angeschlossene Banken einer zentralen Organisation und ausländische Zweigniederlassungen[1].",
+     "Die Strategien werden von der Geschäftsleitung oder einem direkt unterstellten Ausschuss ausgearbeitet und mindestens jährlich überprüft[1].",
+     "Die Liquiditätskostenverrechnung berücksichtigt Haltedauer und Marktliquidität und wird durch eine von Markt und Handel unabhängige Einheit überwacht[1]."
+    ]
+   },
+   {
+    "heading": "2. Kapitel, 3. bis 6. Abschnitt: Risikomessung, Risikominderung, Stresstests, Notfallkonzept (Art. 5 bis 16)",
+    "items": [
+     "Dreijahresplanung mit NSFR, Stresstests, Finanzierungslimiten und Risikotoleranz; Annahmen zu Neugeschäft, Laufzeitabweichungen und Konditionen[1].",
+     "Untertägige Liquidität, Verfügbarkeit von Vermögenswerten und Finanzierungskonzentrationen sind zu steuern. Ausnahmen gelten für Kategorien 4 und 5[1].",
+     "Das Notfallkonzept enthält sieben Pflichtbestandteile (Art. 16 Bst. a bis g) und wird jährlich geprüft. Die FINMA ist bei Auslösung oder Prüfung zu informieren[1]."
+    ]
+   },
+   {
+    "heading": "3. Kapitel, 1. bis 3. Abschnitt: Allgemeine Anforderungen, Aktiva, Eigenschaften der HQLA (Art. 17 bis 27)",
+    "items": [
+     "Die LCR gilt auf Stufe Finanzgruppe und Einzelinstitut. Befreit sind einer zentralen Organisation angeschlossene Banken unter vier Bedingungen[1].",
+     "Zentralbankguthaben, MDB-Forderungen, Anleihen von Wohnbauträgern, Städten, Gemeinden, Nicht-Finanzinstituten, gedeckte Schuldverschreibungen und Aktien werden mit eigenen Bedingungen angerechnet[1].",
+     "Die HQLA-Eigenschaften umfassen Marktbreite, Verlässlichkeit unter Stress (10 Prozent bei 2a, 40 Prozent bei Aktien), Preisermittlung, Kotierung, Verwertbarkeit, Lastenfreiheit und keine Wrong-Way-Risiken[1]."
+    ]
+   },
+   {
+    "heading": "3. Kapitel, 4. bis 6. Abschnitt: Bewirtschaftung, Diversifizierung, Glattstellung (Art. 28 bis 30)",
+    "items": [
+     "Banken müssen HQLA innerhalb von 30 Kalendertagen verwerten können und dürfen sie nicht für Absicherung, Bonitätsverbesserung oder Betriebskosten verwenden[1].",
+     "Transferbeschränkungen bei Töchtern und Zweigniederlassungen sind zu prüfen, HQLA über dem Nettomittelabfluss zählen auf konsolidierter Stufe nicht mit[1].",
+     "Der HQLA-Bestand ist nach Vermögenswert-, Emissions- und Emittententyp sowie Laufzeiten zu diversifizieren. Banken mit hohem Hypotheken- und Pfandbriefanteil bewerten das Wrong-Way-Risiko[1].",
+     "SNB-Transaktionen mit Restlaufzeit über 30 Tagen und Kündigungsmöglichkeit unter 30 Tagen werden glattgestellt[1]."
+    ]
+   },
+   {
+    "heading": "3. Kapitel, 7. bis 9. Abschnitt: LCR in Franken und Fremdwährungen, Unterschreiten (Art. 31 bis 36)",
+    "items": [
+     "Franken-Nettoabflüsse sind durch Franken-HQLA zu decken. Fremdwährungs-HQLA sind auf acht Währungen, bis 40 Prozent, mit Abschlägen ab 25 Prozent anrechenbar[1].",
+     "Zusätzliche 2a-Aktiva in Franken: 20 Prozent Gesamtabschlag, Obergrenze 60 Prozent, Rating AA, Kategorie 2b höchstens 15 Prozent[1].",
+     "Die LCR in wesentlichen Fremdwährungen (über 5 Prozent der Verbindlichkeiten) wird auf der obersten Konsolidierungsebene ermittelt[1].",
+     "Ein Unterschreiten gilt als vorübergehend, wenn nur während der ausserordentlichen Umstände unterschritten wird. Bei ungenügendem Massnahmenplan kann die FINMA Risikoabbau, mehr HQLA und stärkere Steuerung verlangen[1]."
+    ]
+   },
+   {
+    "heading": "3. Kapitel, 10. und 11. Abschnitt: Liquiditätsnachweis, gruppeninterne Flüsse (Art. 37 bis 42)",
+    "items": [
+     "Der Nachweis enthält HQLA, Nettomittelabflüsse, Sicherheitenswaps und LCR-Berechnung und nutzt das SNB-Formular[1].",
+     "Wahlrecht zwischen Abschluss- und Erfüllungstagsprinzip, Bewertung nach RelV-FINMA, Marktwerte mit Marchzinsen oder Niederstwertprinzip[1].",
+     "Erleichterungen für Kategorien 4 und 5 nach Anhang 2 Ziffern 1 bis 11, stabile Einlagen als weniger stabil bei fehlender Unterscheidbarkeit[1].",
+     "Gruppeninterne Abweichungen nur im Rahmen von Art. 41 und 42, sonst mit FINMA-Bewilligung[1]."
+    ]
+   },
+   {
+    "heading": "3. Kapitel, 12. Abschnitt: Einlagen von Privatkundinnen und Privatkunden (Art. 43 bis 51)",
+    "items": [
+     "Unwiderruflich verpfändete oder sanktionsbedingt gesperrte Einlagen müssen nicht als Abfluss angerechnet werden[1].",
+     "Gekündigte Einlagen sind sonstige vertragliche Abflüsse. Mit Nachweis geringer Abzüge kann die Bank sie wie fällige Termineinlagen behandeln[1].",
+     "Stabile Einlagen: etablierte Beziehung nach Art. 46, Anrechnung der Einlagensicherung bis 1,6 Prozent oder 6 Milliarden Franken[1].",
+     "Die Strafzahlung nach Art. 47 beträgt Zinsschaden plus mindestens 200 Basispunkte. Edelmetallkonten und Kassenobligationen haben eigene Voraussetzungen[1]."
+    ]
+   },
+   {
+    "heading": "3. Kapitel, 13. Abschnitt: Geschäfts- und Grosskunden (Art. 52 bis 63)",
+    "items": [
+     "Art. 43 bis 49 und 51 gelten sinngemäss für Geschäfts- und Grosskunden. Kleinunternehmen haben Kredit und Einlagen unter 1,5 Millionen Franken[1].",
+     "Operative Einlagen brauchen fünf kumulative Merkmale (Art. 56 Bst. a bis e). Kategorien 1 bis 3 benötigen ein von der FINMA bewilligtes internes Modell[1].",
+     "Kategorien 4 und 5 erfassen 80, 90 oder 100 Prozent je nach Gegenpartei als nicht-operativ, ausser sie weisen ein internes Modell nach[1].",
+     "Finanzverbund-Einlagen: 25 Prozent Abfluss für bestimmte Beträge. Freizügigkeits- und Selbstvorsorgeeinlagen sind wie weniger stabile Privateinlagen behandelbar[1]."
+    ]
+   },
+   {
+    "heading": "3. Kapitel, 14. und 15. Abschnitt: Derivate und weitere Abflüsse (Art. 64 bis 69)",
+    "items": [
+     "Der Nettoabfluss aus Derivaten folgt den vertraglichen Zu- und Abflüssen, Netting ist unter drei Alternativen zulässig[1].",
+     "Bei Herabstufung um bis zu drei Ratingstufen sind zusätzliche Sicherheiten vollständig als Abfluss zu erfassen[1].",
+     "Interne Modelle brauchen FINMA-Bewilligung und: VaR-Konfidenzniveau mindestens 98 Prozent, 30 Tage Haltedauer, 24 Monate Datenhistorie[1].",
+     "Gestellte Sicherheiten ausser Kategorie 1: 20 Prozent Abfluss abzüglich erhaltener Sicherheiten. Kredit- und Liquiditätsfazilitäten werden nach Art. 69 erfasst, der Quelltext bricht dort ab[1]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Ab wann gilt die neue Fassung der LiqV-FINMA?",
+    "a": "Die Fassung hat den Stand 01.01.2027. Die Verordnung ist vom 24.06.2026 datiert[1]."
+   },
+   {
+    "q": "Welche Erleichterungen gibt es für kleinere Banken?",
+    "a": "Kategorien 4 und 5 nach Anhang 3 BankV haben Erleichterungen bei Planung, untertägiger Liquidität, Stresstests und Liquiditätsnachweis (Art. 6, 9, 11, 15, 40)[1]."
+   },
+   {
+    "q": "Wie viel Fremdwährungs-HQLA darf für die Franken-LCR angerechnet werden?",
+    "a": "Bis 40 Prozent des Nettomittelabflusses in Franken. Über 25 Prozent gelten Abschläge von 8 oder 10 Prozent[1]."
+   },
+   {
+    "q": "Was gilt als wesentliche Fremdwährung?",
+    "a": "Eine Währung, in der die Verbindlichkeiten aller Fälligkeiten über 5 Prozent der Gesamtverbindlichkeiten ausmachen (Art. 34)[1]."
+   }
+  ],
+  "impact": "hoch",
+  "open_points": [
+   "Der Quelltext ist gekürzt und bricht in Art. 69 ab. Weitere Artikel und die Anhänge (u. a. Anhang 1) sind nicht berücksichtigt.",
+   "Die Quelle enthält nur den neuen Wortlaut, keine Vorfassung. Welche Bestimmungen gegenüber der bisherigen Fassung geändert wurden, ist nicht belegt.",
+   "Ob und wie die Verordnung für Wertpapierhäuser gilt, geht aus dem verfügbaren Text nicht hervor."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Liquiditätskostenverrechnung und Transferpreissystem",
+     "change": "Banken müssen Liquiditätsrisiken über eine Liquiditätskostenverrechnung den Geschäftsaktivitäten zuordnen. Ein Verzicht ist nur bei Unverhältnismässigkeit mit Dokumentation möglich, die Steuerung liegt bei einer von Markt und Handel unabhängigen Einheit (Art. 4).",
+     "steps": [
+      "Die Treasury-Funktion legt fest, ob das Transferpreissystem Haltedauer, Marktliquidität und unsichere Zahlungsströme berücksichtigt, und dokumentiert das Ergebnis.",
+      "Ein Verzicht wird mit Verhältnismässigkeitsbegründung schriftlich festgehalten.",
+      "Das Risikocontrolling stellt sicher, dass die Transferpreise den Mitarbeitenden bereitgestellt und regelmässig auf Angemessenheit überprüft werden."
+     ]
+    },
+    {
+     "name": "Dreijahresplan Liquidität und Finanzierung",
+     "change": "Die Planung muss NSFR, Stresstests, Finanzierungslimiten und Liquiditätsrisikotoleranz über drei Jahre abdecken und Vorjahresabweichungen berücksichtigen (Art. 5 und 6).",
+     "steps": [
+      "Die Treasury-Funktion gleicht den Plan mit Budget, Ertragszielen und Kapitalplanung ab.",
+      "Bei über 5 Prozent Fremdwährungsverbindlichkeiten werden Währungsinkongruenzen ergänzt.",
+      "Ein Backtesting der Vorjahresabweichungen wird dokumentiert."
+     ]
+    },
+    {
+     "name": "Stresstests und Berichterstattung",
+     "change": "Stresstests sind auf Stufe Gruppe und Einzelinstitut durchzuführen und mindestens jährlich an das Oberleitungsorgan zu berichten. Ergebnisse müssen in Risikotoleranz, Reserve, Limiten und Zuordnung einfliessen (Art. 13 und 14).",
+     "steps": [
+      "Das Risikocontrolling prüft, ob Szenarien kurze, anhaltende und extreme Engpässe sowie untertägige Risiken abdecken.",
+      "Der Jahresbericht an das Oberleitungsorgan wird um die vier Verwendungszwecke nach Art. 14 ergänzt.",
+      "Kategorien 4 und 5 dokumentieren die Anwendung der Ausnahme nach Art. 15."
+     ]
+    },
+    {
+     "name": "Notfallkonzept Liquidität",
+     "change": "Das Notfallkonzept muss sieben Bestandteile enthalten, jährlich geprüft werden und die FINMA bei Auslösung oder Prüfung der Auslösung informieren (Art. 16).",
+     "steps": [
+      "Der Notfallplan wird auf Frühwarnindikatoren, Eskalationsstufen, Transferabläufe und Kommunikationswege abgeglichen.",
+      "Die Meldung an die FINMA wird als Pflicht mit Verantwortlichem in den Eskalationsablauf aufgenommen.",
+      "Die Jahresprüfung wird dokumentiert."
+     ]
+    },
+    {
+     "name": "HQLA-Bestandskontrolle",
+     "change": "HQLA müssen die Eigenschaften nach Art. 27 erfüllen, dürfen nicht für Absicherung, Bonitätsverbesserung oder Betriebskosten dienen und sind nach Standort, Währung und Depot zu verzeichnen (Art. 28).",
+     "steps": [
+      "Die Treasury-Funktion prüft den Bestand gegen Art. 27, soweit keine Erleichterung greift.",
+      "Eine Übersicht nach Tochter, Standort, Währung, Kategorie und Depot wird aktuell geführt.",
+      "Transferbeschränkungen bei Tochtergesellschaften werden geprüft."
+     ]
+    },
+    {
+     "name": "Abflussraten für Einlagen und Derivate",
+     "change": "Die Verordnung legt Kriterien für stabile und operative Einlagen, Strafzahlungen, Sicherheiten bei Herabstufung und 20 Prozent Abfluss auf gestellte Sicherheiten fest (Art. 43 bis 68).",
+     "steps": [
+      "Das Meldewesen gleicht die Einlagenkategorisierung mit Art. 46, 47, 50 und 56 ab.",
+      "Derivateverträge werden auf Herabstufungsklauseln bis drei Ratingstufen geprüft.",
+      "Interne Modelle werden gegen die Vorgaben nach Art. 56 und 66 validiert."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Erstellung des Liquiditätsnachweises",
+     "change": "Der Nachweis ist auf Stufe Gruppe und Einzelinstitut mit dem SNB-Formular einzureichen. Erleichterungen setzen eine Bestätigung der Prüfgesellschaft voraus (Art. 37 bis 40).",
+     "steps": [
+      "Das Meldewesen prüft Wahlrecht zwischen Abschluss- und Erfüllungstagsprinzip und Bewertung nach RelV-FINMA.",
+      "Bei Gruppenerleichterung wird die Bestätigung der Prüfgesellschaft jährlich eingeholt.",
+      "Kategorien 4 und 5 dokumentieren genutzte Erleichterungen."
+     ]
+    },
+    {
+     "name": "Berechnung der LCR in Franken und Fremdwährungen",
+     "change": "Franken-Abflüsse sind mit Franken-HQLA zu decken. Fremdwährungs-HQLA werden mit Obergrenze und Abschlägen angerechnet (Art. 31 bis 34).",
+     "steps": [
+      "Die Treasury-Funktion prüft den Anteil Fremdwährungs-HQLA gegen 25 und 40 Prozent.",
+      "Wesentliche Fremdwährungen werden mit der 5-Prozent-Schwelle identifiziert.",
+      "Interne Stressmodelle werden mit der LCR in wesentlichen Fremdwährungen verglichen."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Liquiditätsrisikostrategie und Limitenregelwerk",
+     "change": "Strategien müssen die Punkte nach Art. 3 Bst. a bis k regeln und werden von der Geschäftsleitung mindestens jährlich überprüft.",
+     "steps": [
+      "Die Strategie wird mit Art. 3 Bst. a bis k abgeglichen.",
+      "Die Jahresüberprüfung wird als Pflicht verankert.",
+      "Eskalationsverfahren bei Limitenverletzung werden ergänzt."
+     ]
+    },
+    {
+     "name": "HQLA- und Anlagerichtlinie",
+     "change": "Diversifizierung und operative Verwertbarkeit der HQLA werden verbindlich.",
+     "steps": [
+      "Zulässige HQLA werden an Art. 27 ausgerichtet.",
+      "Verbotene Zwecke nach Art. 28 werden aufgenommen.",
+      "Regelmässige Überprüfung der Diversifizierung wird festgelegt."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Gap-Analyse gegen die Verordnung, Überwachung von Fristen und Ausnahmen.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Vorstand / Aufsichtsrat",
+     "detail": "Verantwortung für Strategien, Jahresüberprüfung, Berichte und Notfallkonzept.",
+     "workload": "hoch"
+    },
+    {
+     "name": "IT",
+     "detail": "Daten für LCR-Berechnung, HQLA-Übersicht und Anpassung des Liquiditätsnachweises.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Interne Revision",
+     "detail": "Prüfung von Planung, Stresstests und LCR-Methodik gegen die Verordnung.",
+     "workload": "mittel"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Neuer Erlass, Fassung ab 01.01.2027 (Wortlaut, gekürzt)",
+    "url": "https://www.fedlex.admin.ch/eli/cc/2026/383/de?version=20270101"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-03",
+   "model": "sonnet",
+   "source": "Fedlex-Wortlaut des neuen Erlasses (keine Vorfassung), gekürzt auf 70127",
+   "dropped": 0,
+   "tokens": 55318
+  }
+ },
  "chbankrs-2026-11-04-entwurf-revision-des-finma-rundschreibens-2019-2": {
   "h1": "FINMA-Rundschreiben „Zinsrisiken, Banken“: Revisionsentwurf (FINMA-RS 19/2)",
   "seo_title": "FINMA Zinsrisiken: Entwurf zum RS 19/2 (IRRBB)",
@@ -23994,6 +24399,319 @@
    "source": "Fedlex-Fassungsvergleich, 20772 Zeichen Änderungen, gekürzt auf 27034",
    "dropped": 0,
    "tokens": 37916
+  }
+ },
+ "chsnb-2026-11-30-nbg-sr-951-11-neue-fassung-gilt-ab-1-1-2027": {
+  "h1": "Nationalbankgesetz (NBG, SR 951.11): Fassung ab 01.01.2027",
+  "seo_title": "Nationalbankgesetz NBG Änderungen ab 01.01.2027",
+  "meta_description": "Fedlex: Neue NBG-Fassung ab 01.01.2027 mit neuem Art. 50c, geändertem Art. 21 und ergänztem Art. 14. Was Institute wissen müssen.",
+  "lead": "Fedlex hat eine neue konsolidierte Fassung des Nationalbankgesetzes (SR 951.11) veröffentlicht, die ab 01.01.2027 gilt. Sie betrifft vor allem den Informationsaustausch der Nationalbank mit ausländischen Behörden und ist für Betreiber und Teilnehmer systemisch bedeutsamer Finanzmarktinfrastrukturen relevant[1].",
+  "aka": [
+   "NBG",
+   "Nationalbankgesetz Änderung 2027",
+   "SR 951.11",
+   "Bundesgesetz über die Schweizerische Nationalbank",
+   "SNB-Gesetz"
+  ],
+  "summary": "Die Fassung ab 01.01.2027 ersetzt die Fassung ab 01.09.2023; der Fassungsvergleich zeigt Änderungen in Art. 14, Art. 21 und einen neuen Art. 50c sowie neue Fußnotenhinweise bei Art. 16, 18 und 48[1].\n\nArt. 21 ändert die Bedingungen, unter denen die Nationalbank nicht öffentliche Informationen über systemisch bedeutsame Finanzmarktinfrastrukturen an ausländische Behörden übermittelt. Empfänger müssen für die direkte Beaufsichtigung oder Überwachung zuständig sein und die Informationen ausschliesslich zum Vollzug des Finanzmarktrechts verwenden oder zu diesem Zweck an andere Behörden, Gerichte oder Organe weiterleiten[1].\n\nDer neue Art. 50c erlaubt der Nationalbank, an Anerkennungs- und Prüfverfahren ausländischer Behörden zum schweizerischen Regulierungsrahmen teilzunehmen und dabei Informationen auszutauschen. Bei Verfahren von grosser Tragweite für den Schweizer Finanzplatz erfolgt die Teilnahme im Einvernehmen mit dem Departement[1].\n\nNicht öffentliche Informationen darf die Nationalbank nach Art. 50c nur übermitteln, wenn sie ausschliesslich zur Anerkennung und Prüfung des Schweizer Regulierungsrahmens verwendet werden und die Geheimhaltung gewährleistet ist. Den genauen Verwendungs- und Weiterleitungszweck vereinbart sie mit der jeweiligen ausländischen Behörde[1].\n\nArt. 14 nimmt Art. 50c in die Liste der Bestimmungen auf, die der Weitergabe von Mehrwertsteuerdaten durch die Nationalbank nicht entgegenstehen[1].",
+  "overview": [
+   "Der Fassungsvergleich von Fedlex stellt die Fassung ab 01.01.2027 der Fassung ab 01.09.2023 gegenüber. Inhaltlich ändern sich drei Stellen: Art. 14 (Erhebung statistischer Daten) erhält einen zusätzlichen Verweis auf Art. 50c, Art. 21 (Zusammenarbeit mit ausländischen Behörden) wird sprachlich und inhaltlich neu gefasst, und Art. 50c (Zusammenarbeit bei Anerkennungs- und Prüfverfahren ausländischer Behörden zum schweizerischen Regulierungsrahmen) wird neu eingefügt. Bei Art. 16, 18 und 48 zeigt der Vergleich nur Fussnotentexte zur Einfügung beziehungsweise Fassung, keinen neuen Normtext[1].",
+   "Das Gesetz vom 3. Oktober 2003 regelt die Rechtsform, Aufgaben, Unabhängigkeit, Geschäfte und Aufsichtsbefugnisse der Schweizerischen Nationalbank. Für Institute entstehen aus den Änderungen keine unmittelbaren neuen Meldepflichten, die im Vergleich erkennbar wären. Relevant sind sie, weil sich die Voraussetzungen für den Informationsfluss zwischen der Nationalbank und ausländischen Aufsichtsbehörden ändern und weil Betreiber und Teilnehmer systemisch bedeutsamer Finanzmarktinfrastrukturen davon mittelbar betroffen sein können[1, 2]."
+  ],
+  "facts": [
+   {
+    "label": "Rechtsakt",
+    "value": "Bundesgesetz über die Schweizerische Nationalbank (Nationalbankgesetz, NBG), SR 951.11, vom 3. Oktober 2003 [2]"
+   },
+   {
+    "label": "Neue Fassung",
+    "value": "Stand am 1. Januar 2027, verglichen mit der Fassung ab 01.09.2023 [1]"
+   },
+   {
+    "label": "Geänderte Artikel",
+    "value": "Art. 14, Art. 21, neu Art. 50c; Fussnotenhinweise bei Art. 16, 18 und 48 [1]"
+   },
+   {
+    "label": "Kern der Änderung",
+    "value": "Neue Voraussetzungen für den Informationsaustausch mit ausländischen Behörden [1]"
+   },
+   {
+    "label": "Quelle",
+    "value": "Fedlex, Fassungsvergleich"
+   },
+   {
+    "label": "Geltung ab",
+    "value": "01.01.2027"
+   }
+  ],
+  "audience": [
+   {
+    "name": "FMI-Betreiber",
+    "note": "Systemisch bedeutsame Finanzmarktinfrastrukturen",
+    "detail": "Art. 21 regelt, unter welchen Bedingungen die Nationalbank nicht öffentliche Informationen über sie an ausländische Behörden übermittelt.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Banken",
+    "note": "Teilnehmer von Finanzmarktinfrastrukturen",
+    "detail": "Art. 21 nennt Teilnehmer als Gegenstand ausländischer Aufsicht; Art. 50c betrifft den Schweizer Regulierungsrahmen insgesamt. Keine neuen direkten Pflichten erkennbar.",
+    "status": "teilweise"
+   },
+   {
+    "name": "Weitere Institute",
+    "note": "Ohne FMI-Bezug",
+    "detail": "Im Vergleich sind keine neuen direkten Pflichten für andere Institute erkennbar. Der Gesetzestext sollte dennoch im Rechtsregister aktualisiert werden.",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Art. 21 Einleitung",
+    "title": "Zweckbezug der Zusammenarbeit neu gefasst",
+    "text": "Vorher: Die Nationalbank kann zum Zweck der Überwachung systemisch bedeutsamer Finanzmarktinfrastrukturen zusammenarbeiten und Informationen übermitteln. Nachher: Sie kann im Rahmen der Überwachung systemisch bedeutsamer Finanzmarktinfrastrukturen handeln; der Zweckbezug steht nun in Buchst. a bei der Zusammenarbeit und dem Informationsersuchen. Folge: Die Kompetenz ist als Teil der Überwachung formuliert, der Zweckbezug bleibt für Zusammenarbeit und Ersuchen erhalten[1]."
+   },
+   {
+    "ref": "Art. 21 Buchst. b",
+    "title": "Empfängerbehörden müssen zuständig sein",
+    "text": "Vorher durfte die Nationalbank ausländischen Aufsichts- und Überwachungsbehörden Informationen übermitteln, sofern diese bestimmte Bedingungen erfüllen. Nachher ist die Übermittlung nur an Behörden zulässig, die für die direkte Beaufsichtigung oder Überwachung systemisch bedeutsamer Finanzmarktinfrastrukturen oder von deren Teilnehmern zuständig sind. Folge: Die Zuständigkeit der Empfängerbehörde ist nun ausdrückliche Voraussetzung[1]."
+   },
+   {
+    "ref": "Art. 21 Buchst. b Ziff. 1",
+    "title": "Verwendungszweck: Vollzug des Finanzmarktrechts",
+    "text": "Vorher: Die Behörden verwenden die Informationen ausschliesslich zur direkten Beaufsichtigung oder Überwachung solcher Finanzmarktinfrastrukturen oder von deren Teilnehmern. Nachher: Sie verwenden sie ausschliesslich zum Vollzug des Finanzmarktrechts oder leiten sie zu diesem Zweck an andere Behörden, Gerichte oder Organe weiter. Folge: Der zulässige Verwendungszweck ist weiter gefasst und enthält eine Weiterleitungsmöglichkeit. Das ist materiell, weil sich der Kreis möglicher Informationsempfänger erweitert[1]."
+   },
+   {
+    "ref": "Art. 21 Buchst. b Ziff. 2",
+    "title": "Amts- oder Berufsgeheimnis unverändert",
+    "text": "Die zweite Bedingung bleibt in beiden Fassungen gleich: Die empfangenden Behörden müssen an das Amts- oder Berufsgeheimnis gebunden sein. Folge: Das Geheimnisschutzniveau als Voraussetzung ändert sich nicht[1]."
+   },
+   {
+    "ref": "Art. 50c Abs. 1 und 2",
+    "title": "Teilnahme an ausländischen Anerkennungsverfahren",
+    "text": "Neu kann die Nationalbank zur Erfüllung ihrer Aufgaben nach Art. 5 an Anerkennungs- und Prüfverfahren ausländischer Behörden zum schweizerischen Regulierungsrahmen teilnehmen und dabei Informationen austauschen. Bei Verfahren von grosser Tragweite für den Schweizer Finanzplatz erfolgt die Teilnahme im Einvernehmen mit dem Departement. Folge: Es besteht eine eigene Rechtsgrundlage für diese Teilnahme[1]."
+   },
+   {
+    "ref": "Art. 50c Abs. 3",
+    "title": "Bedingungen für nicht öffentliche Informationen",
+    "text": "Bei einer Teilnahme darf die Nationalbank nicht öffentlich zugängliche Informationen nur an die zuständigen ausländischen Behörden übermitteln, sofern a. die Informationen ausschliesslich zur Anerkennung und Prüfung des Schweizer Regulierungsrahmens verwendet werden und b. die Geheimhaltung gewährleistet ist. Folge: Zweckbindung und Geheimhaltung sind kumulative Voraussetzungen[1]."
+   },
+   {
+    "ref": "Art. 50c Abs. 4",
+    "title": "Vereinbarung des genauen Verwendungszwecks",
+    "text": "Die Nationalbank vereinbart mit den zuständigen ausländischen Behörden, zu welchem genauen Zweck die übermittelten Informationen unter Einhaltung der Voraussetzungen nach Abs. 3 verwendet und weitergeleitet werden dürfen. Folge: Der Zweck wird im Einzelfall vertraglich konkretisiert[1]."
+   },
+   {
+    "ref": "Art. 14",
+    "title": "Verweisliste um Art. 50c ergänzt",
+    "text": "Vorher: Die Nationalbank darf Mehrwertsteuerdaten der Eidgenössischen Steuerverwaltung ungeachtet der Art. 16 Abs. 4, 50a und 50b sowie Art. 39 DSG nicht weitergeben. Nachher lautet die Liste: Art. 16 Abs. 4, 50a, 50b und 50c. Folge: Auch Art. 50c ändert nichts am Weitergabeverbot für diese Daten. Die Änderung ist eine Folgeanpassung zu Art. 50c[1]."
+   },
+   {
+    "ref": "Art. 16, 18, 48",
+    "title": "Neue Fussnotenhinweise",
+    "text": "Bei Art. 16 und Art. 18 zeigt der Vergleich nur Fussnotentexte zum Anhang Ziff. 8 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015 (in Kraft seit 01.01.2016). Bei Art. 48 verweist die Fussnote auf Art. 29 des Covid-19-Solidarbürgschaftsgesetzes (in Kraft vom 01.09.2023 bis 31.12.2032). Neuer Normtext ist nicht abgebildet; es handelt sich nach dem Vergleich um Hinweise[1]."
+   }
+  ],
+  "todos": [
+   "Art. 21 und Art. 50c in das Rechtsregister übernehmen und den Fassungsstand 01.01.2027 vermerken.",
+   "Interne Vorgaben zu Auskunftsersuchen ausländischer Behörden mit der neuen Fassung von Art. 21 Buchst. b Ziff. 1 und Art. 50c Abs. 3 abgleichen.",
+   "Bei FMI-Betreibern und Teilnehmern klären, ob Informationen an die Nationalbank gehen, die nach Art. 21 oder Art. 50c weitergegeben werden könnten, und die Vertraulichkeitsvorgaben anpassen.",
+   "Vor dem 01.01.2027 den vollständigen Fassungsvergleich auf Fedlex lesen, um Art. 16, 18 und 48 einzuordnen."
+  ],
+  "timeline": [
+   {
+    "date": "01.01.2016",
+    "label": "FinfraG-Änderungen in Kraft",
+    "kind": "schritt"
+   },
+   {
+    "date": "01.09.2023",
+    "label": "Bisherige NBG-Fassung",
+    "kind": "schritt"
+   },
+   {
+    "date": "30.11.2026",
+    "label": "Neue Fassung veröffentlicht",
+    "kind": "kern"
+   },
+   {
+    "date": "01.01.2027",
+    "label": "Neue NBG-Fassung gilt",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Titel und Einleitung",
+    "items": [
+     "Das Bundesgesetz über die Schweizerische Nationalbank (Nationalbankgesetz, NBG) trägt das Datum vom 3. Oktober 2003[2].",
+     "Der Stand wechselt von 1. September 2023 auf 1. Januar 2027[1].",
+     "Das Gesetz stützt sich auf die Artikel 99, 100 und 123 der Bundesverfassung[2]."
+    ]
+   },
+   {
+    "heading": "1. Kapitel: Allgemeine Bestimmungen (Art. 1 bis 8)",
+    "items": [
+     "Die Nationalbank ist eine spezialgesetzliche Aktiengesellschaft; subsidiär gelten die aktienrechtlichen Vorschriften des OR[2].",
+     "Sie hat das ausschliessliche Recht zur Ausgabe der Banknoten (Art. 4)[2].",
+     "Art. 5 verpflichtet sie auf Geld- und Währungspolitik im Gesamtinteresse des Landes und auf Preisstabilität; dazu gehören Liquiditätsversorgung des Geldmarkts, Bargeldversorgung, Sicherung bargeldloser Zahlungssysteme, Verwaltung der Währungsreserven und Beitrag zur Finanzstabilität[2].",
+     "Die Nationalbank ist bei geld- und währungspolitischen Aufgaben weisungsfrei (Art. 6) und rechenschaftspflichtig (Art. 7). Sie ist von den direkten Bundessteuern befreit (Art. 8)[2].",
+     "Der Vergleich zeigt für dieses Kapitel keine Änderungen[1]."
+    ]
+   },
+   {
+    "heading": "2. Kapitel: Geschäftskreis (Art. 9 bis 12)",
+    "items": [
+     "Art. 9 regelt Geschäfte mit Finanzmarktteilnehmern, etwa Kontoführung, Handel mit Forderungen und Effekten und Kreditgeschäfte gegen ausreichende Sicherheiten[2].",
+     "Art. 10 und 11 betreffen Geschäfte mit ausländischen Zentralbanken, internationalen Organisationen und dem Bund; Kredite an den Bund sind ausgeschlossen[2].",
+     "Der Quelltext bricht in Art. 12 ab; dieses Kapitel zeigt im Vergleich keine Änderungen[1, 2]."
+    ]
+   },
+   {
+    "heading": "Art. 14 Erhebung statistischer Daten",
+    "items": [
+     "Die Eidgenössische Steuerverwaltung liefert der Nationalbank Mehrwertsteuerstatistik und bei Bedarf Mehrwertsteuerdaten[1].",
+     "Die Nationalbank darf diese Daten ungeachtet von Art. 16 Abs. 4, 50a, 50b und neu 50c sowie Art. 39 DSG nicht weitergeben[1]."
+    ]
+   },
+   {
+    "heading": "Art. 16 Vertraulichkeit und Art. 18 Ausgestaltung",
+    "items": [
+     "Der Vergleich weist bei beiden Artikeln Fussnoten zum Finanzmarktinfrastrukturgesetz vom 19. Juni 2015 aus (in Kraft seit 01.01.2016, AS 2015 5339)[1].",
+     "Neue Normtexte werden im Vergleich nicht angezeigt."
+    ]
+   },
+   {
+    "heading": "Art. 21 Zusammenarbeit mit ausländischen Behörden",
+    "items": [
+     "Die Nationalbank kann im Rahmen der Überwachung systemisch bedeutsamer Finanzmarktinfrastrukturen mit ausländischen Behörden zusammenarbeiten und Informationen erfragen[1].",
+     "Nicht öffentliche Informationen darf sie nur an Behörden übermitteln, die für die direkte Beaufsichtigung oder Überwachung solcher Infrastrukturen oder ihrer Teilnehmer zuständig sind[1].",
+     "Die Behörden müssen die Informationen ausschliesslich zum Vollzug des Finanzmarktrechts verwenden oder zu diesem Zweck an andere Behörden, Gerichte oder Organe weiterleiten[1].",
+     "Die Bindung an das Amts- oder Berufsgeheimnis bleibt unverändert[1]."
+    ]
+   },
+   {
+    "heading": "Art. 48 Aufgaben",
+    "items": [
+     "Die Fussnote verweist auf Art. 29 des Covid-19-Solidarbürgschaftsgesetzes vom 18. Dezember 2020, in Kraft vom 01.09.2023 bis 31.12.2032[1].",
+     "Neuer Normtext ist im Vergleich nicht abgebildet."
+    ]
+   },
+   {
+    "heading": "Art. 50c Zusammenarbeit bei Anerkennungs- und Prüfverfahren ausländischer Behörden",
+    "items": [
+     "Die Nationalbank kann zur Erfüllung ihrer Aufgaben nach Art. 5 an Anerkennungs- und Prüfverfahren ausländischer Behörden zum schweizerischen Regulierungsrahmen teilnehmen und Informationen austauschen[1].",
+     "Bei Verfahren von grosser Tragweite für den Schweizer Finanzplatz ist das Einvernehmen mit dem Departement nötig[1].",
+     "Nicht öffentliche Informationen gehen nur an zuständige ausländische Behörden, wenn sie ausschliesslich der Anerkennung und Prüfung des Schweizer Regulierungsrahmens dienen und die Geheimhaltung gewährleistet ist[1].",
+     "Die Nationalbank vereinbart mit den Behörden den genauen Zweck der Verwendung und Weiterleitung[1]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Ab wann gilt die neue Fassung des Nationalbankgesetzes?",
+    "a": "Die Fassung mit Stand 1. Januar 2027 gilt ab 01.01.2027 und löst die Fassung ab 01.09.2023 ab[1]."
+   },
+   {
+    "q": "Was ändert sich bei der Weitergabe von Informationen an ausländische Behörden?",
+    "a": "Art. 21 verlangt, dass Empfänger für die Aufsicht zuständig sind und Informationen ausschliesslich zum Vollzug des Finanzmarktrechts verwenden oder dafür weiterleiten. Der neue Art. 50c regelt den Austausch bei ausländischen Anerkennungsverfahren[1]."
+   },
+   {
+    "q": "Entstehen neue Pflichten für Banken?",
+    "a": "Der Vergleich zeigt keine neuen direkten Pflichten für Banken. Die Änderungen regeln Befugnisse der Nationalbank, können aber FMI-Betreiber und Teilnehmer mittelbar betreffen[1]."
+   }
+  ],
+  "impact": "mittel",
+  "open_points": [
+   "Der Fassungsvergleich nennt keinen Änderungserlass als Rechtsgrundlage der Änderungen in Art. 21 und Art. 50c; dieser sollte auf Fedlex ergänzt werden.",
+   "Art. 14 zeigt im Vergleich die Verweisung \"Artikel 16 Absätze 4 und 4\"; die Absatzangabe wirkt unvollständig und sollte im Original geprüft werden. Bei Art. 16, 18 und 48 sind nur Fussnotentexte erkennbar, nicht der Normtext.",
+   "Die Quelle ist im Umfang gekürzt und endet in Art. 12; Kapitel nach Art. 12 sind nur über den Vergleich erfasst."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Weitergabe nicht öffentlicher Informationen an ausländische Behörden (Art. 21, Art. 50c)",
+     "change": "Art. 21 Buchst. b Ziff. 1 erlaubt die Verwendung ausschliesslich zum Vollzug des Finanzmarktrechts und die Weiterleitung an andere Behörden, Gerichte oder Organe; Art. 50c Abs. 3 bindet Informationen bei Anerkennungsverfahren ausschliesslich an die Anerkennung und Prüfung des Schweizer Regulierungsrahmens und an gewährleistete Geheimhaltung[1].",
+     "steps": [
+      "FMI-Betreiber und Teilnehmer erfassen, welche nicht öffentlichen Informationen sie der Nationalbank liefern und welche davon nach Art. 21 oder Art. 50c an ausländische Behörden gelangen können.",
+      "Das Compliance-Team dokumentiert die Voraussetzungen aus Art. 21 Buchst. b (zuständige Behörde, Verwendungszweck, Amts- oder Berufsgeheimnis) als Prüfraster für Anfragen oder Hinweise der Nationalbank.",
+      "Die Verantwortlichen halten fest, dass die Zweckbindung nach Art. 50c Abs. 3 Buchst. a eng auf die Anerkennung und Prüfung des Schweizer Regulierungsrahmens beschränkt ist, und passen vorhandene Vertraulichkeitsvermerke in Meldungen entsprechend an."
+     ]
+    },
+    {
+     "name": "Vertraulichkeit statistischer Daten (Art. 14)",
+     "change": "Art. 14 führt Art. 50c in die Verweisliste auf, sodass die Weitergabe von Mehrwertsteuerdaten durch die Nationalbank auch gegenüber Art. 50c ausgeschlossen bleibt[1].",
+     "steps": [
+      "Datenschutz und Compliance prüfen, ob Mehrwertsteuerdaten der Eidgenössischen Steuerverwaltung im Institut in Datenflüssen mit der Nationalbank vorkommen.",
+      "Die Fachverantwortlichen vermerken im Datenregister, dass die neue Verweisung auf Art. 50c nichts am Weitergabeverbot ändert.",
+      "Der Datenschutz bestätigt schriftlich, dass keine Datenweitergabe an ausländische Behörden aus diesen Beständen vorgesehen ist."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Umgang mit Anfragen der Nationalbank zu Auslandsverfahren",
+     "change": "Mit Art. 50c kann die Nationalbank an Anerkennungs- und Prüfverfahren ausländischer Behörden teilnehmen und dabei Informationen austauschen; bei grosser Tragweite im Einvernehmen mit dem Departement[1].",
+     "steps": [
+      "Compliance legt fest, wer im Institut Anfragen der Nationalbank im Zusammenhang mit ausländischen Anerkennungsverfahren entgegennimmt und beantwortet.",
+      "Die verantwortliche Stelle kennzeichnet bei der Antwort, welche Angaben nicht öffentlich sind, und vermerkt den Zweck der Anfrage.",
+      "Die Rechtsabteilung hält die Antwort und den vereinbarten Verwendungszweck im Vorgang fest, soweit er dem Institut mitgeteilt wird."
+     ]
+    },
+    {
+     "name": "Pflege des Rechtsregisters",
+     "change": "Die Fassung mit Stand 1. Januar 2027 ersetzt die Fassung ab 01.09.2023; Art. 21 und Art. 50c sind inhaltlich neu[1].",
+     "steps": [
+      "Die Rechtsabteilung ersetzt im Rechtsregister die NBG-Fassung durch den Stand 1. Januar 2027.",
+      "Sie hinterlegt eine Kurzbeschreibung der Änderungen in Art. 14, 21 und 50c und nennt die zuständige Fachstelle.",
+      "Sie plant eine Stichprobe, ob interne Vorgaben auf Art. 21 oder Art. 14 des Gesetzes verweisen."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Richtlinie zu Informationsweitergabe und Vertraulichkeit gegenüber Aufsichtsstellen",
+     "change": "Die neuen Voraussetzungen in Art. 21 Buchst. b und Art. 50c Abs. 3 und 4 betreffen die Frage, wie Informationen des Instituts bei der Nationalbank weiterverwendet werden dürfen[1].",
+     "steps": [
+      "Die Verantwortlichen gleichen die Richtlinie mit dem neuen Wortlaut von Art. 21 Buchst. b Ziff. 1 ab und streichen Formulierungen, die nur auf die direkte Beaufsichtigung abstellen.",
+      "Sie ergänzen einen Hinweis auf Art. 50c und seine Zweckbindung für Anerkennungs- und Prüfverfahren.",
+      "Compliance lässt die geänderte Richtlinie von der Rechtsabteilung freigeben."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Aktualisiert Prüfraster und Rechtsregister für Art. 21 und Art. 50c.",
+     "workload": "gering"
+    },
+    {
+     "name": "Rechtsabteilung",
+     "detail": "Wertet den Fassungsvergleich aus und beurteilt den Einfluss von Art. 21 und Art. 50c auf Vertraulichkeitsvorgaben.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Datenschutz",
+     "detail": "Prüft, ob Datenflüsse mit der Nationalbank von Art. 14 oder Art. 21 berührt sind.",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Geänderte Stellen: Fassung ab 01.01.2027 gegenüber Fassung ab 01.09.2023",
+    "url": "https://www.fedlex.admin.ch/eli/cc/2004/221/de?version=20270101"
+   },
+   {
+    "label": "Anfang der Fassung ab 01.01.2027 (Titel und Geltungsbereich)",
+    "url": "https://www.fedlex.admin.ch/eli/cc/2004/221/de?version=20270101"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-03",
+   "model": "sonnet",
+   "source": "Fedlex-Fassungsvergleich, 4659 Zeichen Änderungen, gekürzt auf 10937",
+   "dropped": 0,
+   "tokens": 22782
   }
  },
  "chtbtf-2026-04-22-eigenmittel-und-liquiditaetsverordnung-software-vorsichtige-bewertung-liquiditae": {
@@ -78635,6 +79353,435 @@
    "tokens": 12220
   }
  },
+ "ukcrr-2026-07-14-pra-passt-regeln-an-das-overseas-prudential-requirements-regime-an-ps16-26": {
+  "h1": "PRA Rulebook an Overseas Prudential Requirements Regime angepasst (PS16/26)",
+  "seo_title": "PS16/26 PRA: Overseas Prudential Requirements Regime",
+  "meta_description": "PS16/26: PRA ändert 12 Rulebook-Teile für Auslandspositionen (Kreditrisiko, Großkredite, Marktrisiko, Covered Bonds). Geltung ab 01.01.2027.",
+  "lead": "Die PRA hat am 14.07.2026 mit PS16/26 ihre Regeln an das neue Overseas Prudential Requirements Regime (OPRR) des HM Treasury angepasst. Betroffen sind UK-Banken, Building Societies und PRA-designated Investment Firms; die Änderungen gelten ab 01.01.2027[1, 2].",
+  "aka": [
+   "PS16/26",
+   "PRA2026/19",
+   "OPRR PRA",
+   "CP3/26 Feedback",
+   "Overseas Prudential Recognition Regime Instrument"
+  ],
+  "summary": "Die PRA ändert zwölf Teile des PRA Rulebook, damit die Regeln zu Kreditrisiko, Kreditrisikominderung, Verbriefung, Gegenparteirisiko, Großkrediten, Marktrisiko, Settlement Risk und Pillar 2 Reporting mit dem OPRR funktionieren. Der Instrumenttext PRA2026/19 tritt am 01.01.2027 in Kraft[1, 2].\n\nVerweise auf aufgehobene CRR-Artikel zu Drittstaatenpositionen (z. B. Art. 114 Abs. 7, Art. 115 Abs. 4, Art. 116 Abs. 5 CRR) werden durch Verweise auf OPRR-Vorschriften ersetzt, etwa regulation 6(1), 6(3), 6(4) und 9(2) OPRR. Institute dürfen OPRR-Behandlungen auch nicht anwenden; dann bleiben sie bei der Zuordnung der Forderungsklassen außer Betracht[2].\n\nNeu ist der Begriff „exposures to Article 119 institutions“. Er erfasst Forderungen gegen UK-Kreditinstitute, UK-designated Investment Firms und Wertpapierfirmen nach Part 9C. Die Risikogewichtsregeln für Institute (Art. 119 bis 121), Sicherheiten, Garantiegeber und Großkredite knüpfen an ihn an[2].\n\nBei Großkrediten fällt die Gleichstellung von Drittstaaten-Instituten weg (Regel 1.3 und Art. 395 Abs. 4 gestrichen). Die Obergrenze von 25 % des Tier 1 oder 130 Mio. GBP, je nachdem was höher ist, gilt für „relevant exposures to Article 119 institutions“[2].\n\nEligible covered bonds müssen künftig von einem Kreditinstitut mit Sitz im UK stammen. Für Reporting gilt: FSA076 ist bei Forderungen nach regulation 6(1) und 6(3) OPRR auszufüllen. Die PRA passt zudem SoP5/15, SoP5/25, SS31/15, SS4/25, SS32/15 und die FSA076-Anleitung an[1, 2].",
+  "overview": [
+   "PS16/26 enthält das Feedback zu CP3/26 und die endgültige Politik der PRA. Anlass ist das OPRR des HM Treasury. Die PRA will die bestehenden Anforderungen und ihre Aufsichtspraxis weitgehend beibehalten und die Regeln nur gezielt klarer und praxistauglicher machen. Der Schwerpunkt liegt auf der Behandlung von Auslandspositionen im Kredit- und Großkreditrahmen: Forderungen gegen ausländische Institute, geeignete Covered Bonds, Zentralstaaten, Zentralbanken, Regionalregierungen, Gebietskörperschaften, öffentliche Stellen und Einheiten in Gibraltar[1].",
+   "Zur Konsultation ging eine gemeinsame Antwort von zwei Einrichtungen ein. Sie begrüßten die Vorschläge und baten um Klarstellungen. Die PRA hat daraufhin klarstellende Änderungen am Entwurf vorgenommen. Die PRA sieht keine wesentlichen Änderungen am Entwurf und erwartet keine abweichenden Auswirkungen auf Institute[1]. Die PRA will später prüfen, wie sie Verweise auf weitere Reporting- und Offenlegungsanleitungen anpasst, sobald CRR-Vorschriften in das PRA Rulebook übernommen werden[1]."
+  ],
+  "facts": [
+   {
+    "label": "Dokument",
+    "value": "Policy Statement PS16/26, veröffentlicht am 14.07.2026 [1]"
+   },
+   {
+    "label": "Instrument",
+    "value": "PRA2026/19, beschlossen am 02.07.2026 [2]"
+   },
+   {
+    "label": "Inkrafttreten",
+    "value": "01.01.2027 [2]"
+   },
+   {
+    "label": "Betroffene Rulebook-Teile",
+    "value": "Glossary, 10 CRR-Teile und Reporting (Pillar 2) [1, 2]"
+   },
+   {
+    "label": "Adressaten",
+    "value": "UK-Banken, Building Societies, PRA-designated Investment Firms, qualifizierende Muttergesellschaften; nicht Credit Unions, nicht Drittstaatenzweigstellen [1]"
+   },
+   {
+    "label": "Konsultation",
+    "value": "CP3/26, eine gemeinsame Antwort von zwei Einrichtungen [1]"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Banken",
+    "note": "UK-Banken und Building Societies",
+    "detail": "PRA-authorised UK banks und Building Societies sind Adressaten der Rulebook-Änderungen zu Kreditrisiko, Großkrediten, Marktrisiko und Reporting[1].",
+    "status": "betroffen"
+   },
+   {
+    "name": "Wertpapierinstitute",
+    "note": "PRA-designated Investment Firms",
+    "detail": "PRA-designated UK investment firms fallen in den Anwendungsbereich; Forderungen gegen sie zählen zu den Article 119 institutions[1, 2].",
+    "status": "betroffen"
+   },
+   {
+    "name": "Holdinggesellschaften",
+    "note": "Financial und mixed financial holdings",
+    "detail": "Qualifizierende Muttergesellschaften (financial holding companies, mixed financial holding companies) gelten als „firms“ im Sinne des PS[1].",
+    "status": "betroffen"
+   },
+   {
+    "name": "Credit Unions",
+    "note": "Ausdrücklich nicht erfasst",
+    "detail": "Das PS ist für Credit Unions nicht relevant[1].",
+    "status": "nicht betroffen"
+   },
+   {
+    "name": "Drittstaatenzweigstellen",
+    "note": "Ausdrücklich nicht erfasst",
+    "detail": "Das PS ist für Third-country branches nicht relevant[1].",
+    "status": "nicht betroffen"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Anh. A, Glossary",
+    "title": "Neue und geänderte Glossarbegriffe",
+    "text": "„eligible covered bonds“ verweist künftig auf Art. 129 Abs. A1 und schließt Anleihen ein, die über das OPRR als geeignet gelten. Neu ist „exposures to Article 119 institutions“ (Art. 119 Abs. A1 einschließlich Behandlung nach regulation 4(2) oder 9(2)(a) OPRR). „OPRR“ meint die Overseas Prudential Requirements Regime (Credit Institutions and Investment Firms) Regulations 2026. „Standardised Approach“ umfasst den Standardised Approach (CRR) Part und das OPRR. Institute müssen interne Begriffsdefinitionen und Mappings darauf abstimmen[2].",
+    "kind": ""
+   },
+   {
+    "ref": "Anh. C, Art. 112 und 113",
+    "title": "Forderungsklassen und Risikogewichtung über OPRR",
+    "text": "In Table A2 werden die Klassen Zentralstaaten/Zentralbanken (11) und öffentliche Stellen (13) um Verweise auf regulation 6(1), 6(3), 9(2)(c) bzw. 6(4), 9(2)(b) OPRR ergänzt; alte Verweise auf Art. 114(7), 115(4) und 116(5) CRR entfallen. Neuer Abs. 3: Verweise auf OPRR-Behandlungen bleiben außer Betracht, wenn das Institut sie nicht anwenden will. In Art. 113 Abs. 1, 2 und 5 wird „Chapter 2 of Title II of Part Three of CRR“ durch OPRR ersetzt. Forderungen ohne Berechnungsregel erhalten weiter 100 %[2].",
+    "kind": ""
+   },
+   {
+    "ref": "Anh. C, Art. 114 bis 116",
+    "title": "Staaten, Regionalregierungen, öffentliche Stellen",
+    "text": "Art. 114 Abs. 1 verweist statt auf Art. 114(7) CRR nun auf regulation 6(1) oder 9(2)(c) OPRR; Abs. 7 bleibt leer. Art. 115 verweist auf regulation 6(3) OPRR; Abs. 4 bleibt leer. Art. 116 erhält Abs. 3A für Drittstaaten-PSEs nach regulation 6(4) OPRR (Bezug auf Zentralstaat des Drittstaats, Klausel zur Nichtzulassung der Behandlung nach Art. 116(2)). Neuer Abs. 5: Drittstaaten-PSEs erhalten 100 %, außer nach regulation 6(4) oder 9(2)(b) OPRR[2].",
+    "kind": ""
+   },
+   {
+    "ref": "Anh. C, Art. 119",
+    "title": "Neue Kategorie Article 119 institutions",
+    "text": "Art. 119 Abs. A1 ordnet Forderungen gegen UK-Kreditinstitute, UK-designated Investment Firms und Wertpapierfirmen nach Part 9C-Regeln als „exposures to Article 119 institutions“ ein, gelesen mit regulation 4(2) und 9(2)(a) OPRR. Abs. 1, 1A und 1B knüpfen daran an. Abs. 5 (Finanzinstitute nach Part 9C als Institute) bleibt leer. Institute müssen ihre Kontrahentenstammdaten so kennzeichnen, dass die Kategorie je Position feststellbar ist[2].",
+    "kind": ""
+   },
+   {
+    "ref": "Anh. C, Art. 120, 121, 140",
+    "title": "Rated und unrated Institute",
+    "text": "In Art. 120 (geratet) und Art. 121 (ungeratet) ersetzt „exposures to Article 119 institutions“ den Begriff „institutions“. Im Auszug sind die Tabellen ohne Änderungsmarkierung: Table 3 mit 20/30/50/100/100/150 %, Table 4 mit 20/20/20/50/50/150 %, Table 4A mit 20/50/100/150 %, Table 5 mit Grade A/B/C 40/75/150 % und Table 5A mit 20/50/150 %. Die 30 %-Option (Abs. 5) und der Sovereign Floor (Abs. 6) bleiben. In Art. 121 Abs. 1A Buchst. b erfolgt eine redaktionelle Anpassung. Art. 140 nutzt dieselbe Begriffsänderung[2].",
+    "kind": ""
+   },
+   {
+    "ref": "Anh. C, Art. 122B, 124L, 129",
+    "title": "Spezialfinanzierung, Immobilien, Covered Bonds",
+    "text": "Art. 122B Abs. 5A neu: Eine 0 %-Gewichtung der Hauptgegenpartei bei Projektfinanzierung nach Art. 114(4) oder regulation 6(1) OPRR zählt nur, wenn die Forderung in der Heimatwährung der Gegenpartei denominiert und finanziert ist. Art. 129 Abs. A1 definiert eligible covered bonds: Emittent ist ein Kreditinstitut mit Sitz im UK, besondere öffentliche Aufsicht, Deckung nach Abs. 1 und 3 oder Altanleihen nach Abs. 6, Anforderungen nach Abs. 7. Altanleihen sind CRR covered bonds vor dem 31.12.2007 bis Fälligkeit. Drittstaaten-PSEs und -Regionalregierungen mit CQS 1 zählen als Deckung weiter; Grenzen von 15 % (Institute) und 20 % bleiben im Auszug erkennbar[2].",
+    "kind": ""
+   },
+   {
+    "ref": "Anh. D, IRB",
+    "title": "IRB: Overseas Model Approach und Forderungsklasse",
+    "text": "Art. 143 Abs. 6 Buchst. b: Das Rating-System darf nur Positionen in Tochtergesellschaften in einer durch regulation 3(1) OPRR bezeichneten Jurisdiktion (bezogen auf regulation 6(1) OPRR) oder Gibraltar erfassen; zuvor Verweis auf Art. 114(7) CRR. Art. 147 Abs. 4 verwendet Article 119 institutions; Abs. 4 Buchst. b entfällt. Art. 162 Abs. 3 Buchst. d (M mindestens ein Tag) und Art. 152 Abs. 4 werden angepasst; Art. 181B Abs. 1 Buchst. b Ziff. vii (Finanzkreditindizes für Institute) entfällt[2].",
+    "kind": ""
+   },
+   {
+    "ref": "Anh. E, Art. 193 bis 235",
+    "title": "Kreditrisikominderung: Sicherheiten und Garantiegeber",
+    "text": "In Art. 193, 222 bis 224, 232 und 235 wird der CRR-Verweis durch OPRR ersetzt. Art. 197 Abs. 1 Buchst. c verlangt Schuldtitel von Kreditinstituten oder Wertpapierfirmen, die Article 119 institutions sind; Abs. 4 (ungeratete Schuldtitel) entfällt zugunsten von Abs. 4A und 4B mit gleichen Bedingungen (Börsennotierung, Senior, alle gerateten Emissionen CQS 3 oder besser, keine Hinweise auf schlechteres Rating, ausreichende Liquidität). Neu in Art. 222 Abs. 3B und 6A, Art. 227 Abs. 2A und Art. 235 Abs. 3: Die 0 %-Behandlung nach Art. 114(4)/regulation 6(1) OPRR gilt nur bei Heimatwährung und Finanzierung in dieser Währung[2].",
+    "kind": ""
+   },
+   {
+    "ref": "Anh. F und G",
+    "title": "Verbriefung und Gegenparteirisiko",
+    "text": "In Art. 251, 255 Abs. 6 und 10, Art. 267 Abs. 2 und Art. 268 Abs. 1B wird „Chapter 2 of Title II of Part Three of CRR“ durch OPRR ersetzt. Das betrifft KSA, Obergrenzen für Senior-Positionen und maximale Kapitalanforderungen. Art. 270 Buchst. e Ziff. i verweist auf den Zentralstaat des UK. Im CCR-Teil wird Art. 273 Abs. 8 (Long Settlement Transactions) und Art. 291 Abs. 5 Buchst. d (Specific Wrong-way Risk, Risikogewicht des unbesicherten Geschäfts) angepasst[2].",
+    "kind": ""
+   },
+   {
+    "ref": "Anh. H, Art. 390 und 395",
+    "title": "Großkredite",
+    "text": "Neue Definition „relevant exposures to Article 119 institutions“ (Article 119 institutions, ohne Börsen). Regel 1.3 (Drittstaaten-Institute mit gleichwertiger Aufsicht) und Art. 395 Abs. 4 (Drittstaaten-Wertpapierfirmen) entfallen. Art. 395 Abs. 1: Für relevant exposures to Article 119 institutions darf der Wert 25 % des Tier 1 oder 130 Mio. GBP, je nachdem was höher ist, nicht überschreiten, sofern die Summe gegenüber verbundenen Kunden, die keine Institute sind, 25 % des Tier 1 nicht übersteigt. Art. 390 Abs. 6 Buchst. d (Intraday-Positionen) nutzt den neuen Begriff[2].",
+    "kind": ""
+   },
+   {
+    "ref": "Anh. I bis L",
+    "title": "Marktrisiko, Settlement Risk, Pillar 2 Reporting",
+    "text": "Art. 325V Abs. 1 Buchst. a definiert Covered Bonds über eligible covered bonds nach Art. 129. In Art. 332 und Art. 336 Table 1 gelten die Kategorien nach dem „Standardised Approach“ (0 %: 0 %; über 0 bis 50 %: 0,25 % bis 6 Monate, 1,00 % über 6 bis 24 Monate, 1,60 % über 24 Monate; über 50 bis 100 %: 8 %; über 100 %: 12 %). Art. 379 Abs. 2 verweist auf OPRR. Reporting 2.7: FSA076 ist bei Positionen nach regulation 6(1) und 6(3) OPRR sowie bei Off-Balance-Positionen mit 10 % Konversionsfaktor auszufüllen (nicht SDDTs)[2].",
+    "kind": ""
+   }
+  ],
+  "todos": [
+   "Mappen Sie alle Gegenparteien auf die neue Kategorie Article 119 institutions und kennzeichnen Sie Drittstaaten-Institute, die bisher als Institut behandelt wurden, vor dem 01.01.2027 neu.",
+   "Stellen Sie für Positionen nach regulation 6(1), 6(3), 6(4) und 9(2) OPRR fest, ob das Institut die OPRR-Behandlung anwendet (Art. 112 Abs. 3), und passen Sie Risikogewichte, Sicherheitenanerkennung und FSA076 an.",
+   "Prüfen Sie Großkreditlimits für Drittstaaten-Institute und Drittstaaten-Wertpapierfirmen gegen die gestrichene Gleichstellung und die Grenze 25 % Tier 1 oder 130 Mio. GBP.",
+   "Prüfen Sie Covered-Bond-Bestände auf Sitz des Emittenten im UK und auf Deckungsvermögen nach Art. 129 Abs. A1 sowie ungeratete Schuldtitel als Sicherheit nach Art. 197 Abs. 4A und 4B."
+  ],
+  "timeline": [
+   {
+    "date": "02.07.2026",
+    "label": "Instrument PRA2026/19 beschlossen",
+    "kind": "schritt"
+   },
+   {
+    "date": "14.07.2026",
+    "label": "PS16/26 veröffentlicht",
+    "kind": "kern"
+   },
+   {
+    "date": "01.01.2027",
+    "label": "Inkrafttreten der Rulebook-Änderungen",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "1 Overview (Kapitel 1 des PS)",
+    "items": [
+     "Das PS gibt Feedback zu CP3/26 und enthält die endgültige Politik der PRA[1].",
+     "Geändert werden Glossary, Credit Risk General Provisions, Standardised Approach, IRB, Credit Risk Mitigation, Securitisation, Counterparty Credit Risk, Large Exposures, beide Market-Risk-Teile, Settlement Risk und Reporting (Pillar 2)[1].",
+     "Zusätzlich ändert die PRA SoP5/15, SoP5/25, SS31/15, SS4/25, SS32/15 und die Anleitung zu FSA076[1].",
+     "Das PS gilt für UK-Banken, Building Societies, PRA-designated Investment Firms und ihre qualifizierenden Muttergesellschaften, nicht für Credit Unions und Drittstaatenzweigstellen[1]."
+    ]
+   },
+   {
+    "heading": "Background, Summary of responses, Changes to draft policy",
+    "items": [
+     "CP3/26 wollte die Anforderungen und die Aufsichtspraxis weitgehend erhalten und nur Klarheit und Umsetzbarkeit gezielt verbessern[1].",
+     "Der Fokus liegt auf Auslandspositionen gegenüber Instituten, Covered Bonds, Staaten, Zentralbanken, Regionalregierungen, Gebietskörperschaften, öffentlichen Stellen und Gibraltar[1].",
+     "Es kam eine gemeinsame Antwort von zwei Einrichtungen; sie begrüßten die Vorschläge und baten um Klarstellungen[1].",
+     "Die PRA nahm klarstellende Änderungen am Entwurf vor und änderte SoP5/15 weiter geringfügig. Sie änderte SoP5/25, SS31/15, SS4/25 und FSA076 wegen OPRR und CRR-Aufhebung[1].",
+     "Die PRA sieht keine wesentlichen Änderungen am Entwurf; Verweise auf weitere Reporting- und Offenlegungsanleitungen will sie später anpassen[1]."
+    ]
+   },
+   {
+    "heading": "Anhang 1, Instrument PRA2026/19: Rechtsgrundlage und Inkrafttreten",
+    "items": [
+     "Die PRA erlässt das Instrument auf Grundlage der Abschnitte 137G, 137T, 144H(1) und 192XA FSMA 2000[2].",
+     "Der Instrumenttitel lautet „PRA Rulebook: CRR Firms: Overseas Prudential Recognition Regime Instrument 2026“[2].",
+     "Es tritt am 01.01.2027 in Kraft und wurde am 02.07.2026 durch das Prudential Regulation Committee beschlossen[2].",
+     "Die Annexe A bis L ändern die genannten Rulebook-Teile; „Notes“ sind nicht Teil des Rechtstexts[2]."
+    ]
+   },
+   {
+    "heading": "Annex A bis C: Glossary, General Provisions, Standardised Approach",
+    "items": [
+     "Neue und geänderte Begriffe: eligible covered bonds, exposures to Article 119 institutions, OPRR, Standardised Approach[2].",
+     "Art. 107 verweist für CCP-Positionen auf Article 119 institutions; Abs. 3 und 4 bleiben leer[2].",
+     "Art. 112 bis 116 ersetzen CRR-Verweise durch OPRR-Vorschriften (regulation 6 und 9). Neu ist die Möglichkeit, OPRR-Behandlungen nicht anzuwenden[2].",
+     "Art. 119 bis 121 gelten für Article 119 institutions, mit unveränderten Risikogewichten im Auszug (z. B. Grade A 40 %, B 75 %, C 150 %)[2].",
+     "Art. 122B Abs. 5A, Art. 124L und Art. 129 (eligible covered bonds, UK-Sitz des Emittenten) werden angepasst. Art. 132 und 132A nutzen OPRR als Verweis[2]."
+    ]
+   },
+   {
+    "heading": "Annex D und E: IRB und Credit Risk Mitigation",
+    "items": [
+     "Overseas Model Approach (Art. 143 Abs. 6 Buchst. b) knüpft an die durch regulation 3(1) OPRR bezeichnete Jurisdiktion oder Gibraltar an[2].",
+     "Art. 147 Abs. 4 stellt auf Article 119 institutions ab; Art. 181B Abs. 1 Buchst. b Ziff. vii wird gestrichen[2].",
+     "Art. 197, 200, 201, 224 und 227 binden Schuldtitel und Garantiegeber an Article 119 institutions; ungeratete Schuldtitel regelt Art. 197 Abs. 4A und 4B[2].",
+     "Art. 222, 227 und 235 erlauben die 0 %-Behandlung nach Art. 114(4)/regulation 6(1) OPRR nur bei Denominierung und Finanzierung in Heimatwährung[2]."
+    ]
+   },
+   {
+    "heading": "Annex F und G: Securitisation und Counterparty Credit Risk",
+    "items": [
+     "In Art. 251, 255, 267 und 268 ersetzt OPRR den Verweis auf Chapter 2 of Title II of Part Three of CRR[2].",
+     "Art. 270 Buchst. e Ziff. i verweist auf den Zentralstaat des UK, die Bank of England, MDBs, internationale Organisationen und Promotional Entities[2].",
+     "Art. 273 Abs. 8 (IRB-Institute dürfen Standardised-Gewichte für Long Settlement Transactions nutzen) und Art. 291 Abs. 5 Buchst. d werden auf OPRR umgestellt[2]."
+    ]
+   },
+   {
+    "heading": "Annex H: Large Exposures",
+    "items": [
+     "Neue Definition von „relevant exposures to Article 119 institutions“ ohne Börsenpositionen[2].",
+     "Regel 1.3 (Institut im Sinne von Drittstaaten mit gleichwertiger Aufsicht) und Art. 395 Abs. 4 entfallen[2].",
+     "Art. 395 Abs. 1: 25 % des Tier 1 oder 130 Mio. GBP, je nachdem was höher ist, für relevant exposures to Article 119 institutions[2].",
+     "Art. 390 Abs. 6 Buchst. d nimmt Intraday-Positionen gegenüber Zahlungsdienstleistern aus, soweit es relevant exposures to Article 119 institutions sind[2]."
+    ]
+   },
+   {
+    "heading": "Annex I bis L: Marktrisiko, Settlement Risk, Reporting Pillar 2",
+    "items": [
+     "Art. 325V definiert Covered Bonds im Default Risk über eligible covered bonds nach Art. 129[2].",
+     "Art. 332 und Art. 336 Table 1 verweisen für 0 %, bis 50 %, bis 100 % und über 100 % auf den Standardised Approach[2].",
+     "Art. 379 Abs. 2 erlaubt IRB-Instituten Standardised-Gewichte nach OPRR für Free Deliveries[2].",
+     "Regel 2.7 Pillar 2 Reporting: FSA076 bei regulation 6(1) und 6(3) OPRR sowie bei Off-Balance-Positionen mit 10 % Konversionsfaktor (Art. 111 Table A1)[2]."
+    ]
+   },
+   {
+    "heading": "Anhang 2: OPRR corresponding CRR rules",
+    "items": [
+     "Das Dokument legt nach section 5(4) Financial Services Act 2021 fest, wie CRR-Regeln zu aufgehobenen CRR-Vorschriften korrespondieren[3].",
+     "Art. 116 des Credit Risk: Standardised Approach (CRR) Part entspricht Art. 116 Abs. 1 bis 3 und 5 CRR[3].",
+     "Regel 1.3 Kapitel 1 des Large Exposures (CRR) Part entspricht Art. 391 Abs. 1 CRR (Definition Institut für Großkredite)[3]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Ab wann gelten die Änderungen aus PS16/26?",
+    "a": "Das Instrument PRA2026/19 tritt am 01.01.2027 in Kraft. Es wurde am 02.07.2026 beschlossen, das PS erschien am 14.07.2026[1, 2]."
+   },
+   {
+    "q": "Was sind exposures to Article 119 institutions?",
+    "a": "Forderungen gegen UK-Kreditinstitute, UK-designated Investment Firms und Wertpapierfirmen nach Part 9C, einschließlich Forderungen, die nach regulation 4(2) oder 9(2)(a) OPRR als Institutsforderung gelten[2]."
+   },
+   {
+    "q": "Was ändert sich bei Großkrediten gegenüber Instituten?",
+    "a": "Regel 1.3 und Art. 395 Abs. 4 entfallen. Für relevant exposures to Article 119 institutions gilt 25 % des Tier 1 oder 130 Mio. GBP, je nachdem was höher ist[2]."
+   },
+   {
+    "q": "Müssen Institute die OPRR-Behandlung anwenden?",
+    "a": "Nicht zwingend. Nach Art. 112 Abs. 3 bleiben Verweise auf OPRR-Behandlungen bei der Zuordnung der Forderungsklassen außer Betracht, wenn das Institut sie nicht anwenden will[2]."
+   }
+  ],
+  "impact": "mittel",
+  "open_points": [
+   "Das Feedback-Kapitel 2 des PS und die Anhänge 3 bis 8 (SoP, SS, FSA076) lagen nur gekürzt oder nicht vor; Inhalt der PRA-Antworten ist nicht belegt.",
+   "Die SEITE nennt Basel 3.1 als Geltungsrahmen; in der QUELLE ist nur das Inkrafttreten am 01.01.2027 belegt, ein Basel-3.1-Bezug nicht.",
+   "Der Instrumenttitel lautet „Overseas Prudential Recognition Regime Instrument 2026“, der PS-Titel „Overseas Prudential Requirements Regime“. Die QUELLE nennt zudem SS4/25 und SS4/26 uneinheitlich."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Kennzeichnung der Article 119 institutions im Kontrahentenstamm",
+     "change": "Art. 119 Abs. A1 definiert Article 119 institutions neu. Alle Regeln zu Rated/Unrated Instituten, Sicherheiten, Garantiegebern und Großkrediten hängen an dieser Kategorie, sodass Drittstaaten-Institute nicht mehr automatisch als Institut gelten[2].",
+     "steps": [
+      "Die Risikosteuerung ergänzt im Kontrahentenstamm ein Attribut für Article 119 institutions und füllt es für UK-Kreditinstitute, UK-designated Investment Firms und Part-9C-Wertpapierfirmen.",
+      "Das Risikocontrolling identifiziert alle Drittstaaten-Institute im Bestand, bei denen bisher die Institutsbehandlung galt, und klärt die Behandlung nach regulation 4(2) oder 9(2)(a) OPRR.",
+      "Das Rechnungswesen dokumentiert das Ergebnis je Kontrahent und stellt es vor dem 01.01.2027 für Risikogewichtung und Großkredite bereit."
+     ]
+    },
+    {
+     "name": "Entscheidung zur Anwendung der OPRR-Behandlungen (Art. 112 Abs. 3)",
+     "change": "Institute können OPRR-Behandlungen für Staaten, Regionalregierungen und PSEs nach regulation 6 und 9 anwenden oder nicht anwenden; bei Nichtanwendung bleiben die Verweise bei der Forderungsklassenzuordnung außer Betracht[2].",
+     "steps": [
+      "Das Kreditrisikocontrolling erfasst alle Positionen nach regulation 6(1), 6(3), 6(4) und 9(2) OPRR und legt je Behandlung fest, ob sie angewendet wird.",
+      "Der Vorstand oder das zuständige Risikogremium genehmigt die Entscheidung und hält sie schriftlich fest.",
+      "Das Meldewesen gleicht die Entscheidung mit der Zuordnung in Table A2 und mit FSA076 ab."
+     ]
+    },
+    {
+     "name": "Heimatwährungsprüfung bei 0 %-Risikogewicht",
+     "change": "Art. 122B Abs. 5A, Art. 222 Abs. 3B und 6A, Art. 227 Abs. 2A und Art. 235 Abs. 3 erlauben die 0 %-Behandlung nach Art. 114(4) oder regulation 6(1) OPRR nur, wenn Position oder Sicherheit in der Heimatwährung denominiert und in ihr finanziert sind[2].",
+     "steps": [
+      "Das Kreditrisikocontrolling prüft alle Sicherheiten und Garantien von Staaten und Zentralbanken auf Denominierung und Finanzierung in der Heimatwährung.",
+      "Das Risikocontrolling setzt Positionen ohne Heimatwährungsbezug auf das reguläre Risikogewicht zurück und dokumentiert die Abweichung.",
+      "Die Datenverantwortlichen ergänzen die Prüfung als Pflichtfeld im Sicherheitenverwaltungssystem."
+     ]
+    },
+    {
+     "name": "Großkreditlimit für Institute (Art. 395 Abs. 1)",
+     "change": "Art. 395 Abs. 1 begrenzt relevant exposures to Article 119 institutions auf 25 % des Tier 1 oder 130 Mio. GBP, je nachdem was höher ist. Regel 1.3 und Art. 395 Abs. 4 entfallen, sodass Drittstaaten-Institute und -Wertpapierfirmen nicht mehr gleichgestellt sind[2].",
+     "steps": [
+      "Das Großkreditmanagement berechnet die Auslastung für Drittstaaten-Institute und -Wertpapierfirmen neu nach Art. 395 Abs. 1.",
+      "Es meldet die Ergebnisse an die Risikosteuerung und klärt Limitüberschreitungen.",
+      "Die Meldeverantwortlichen passen die Large-Exposures-Zuordnung an die neue Definition an."
+     ]
+    },
+    {
+     "name": "Prüfung der Covered-Bond- und Sicherheitenbestände",
+     "change": "Art. 129 Abs. A1 verlangt einen Emittenten mit Sitz im UK; Art. 197 Abs. 4A und 4B regeln ungeratete Schuldtitel von Kreditinstituten und Wertpapierfirmen, die Article 119 institutions sind[2].",
+     "steps": [
+      "Das Treasury prüft jeden Covered-Bond-Bestand auf Emittentensitz im UK und auf Deckungsmerkmale nach Art. 129 Abs. A1 Buchst. c und d.",
+      "Das Sicherheitenmanagement prüft ungeratete Schuldtitel auf Börsennotierung, Senior-Status und CQS 3 oder besser der gerateten Emissionen.",
+      "Das Marktrisikocontrolling gleicht die Covered-Bond-Definition in Art. 325V mit den Beständen ab."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Risikogewichtsberechnung im Standardansatz",
+     "change": "Staaten, Regionalregierungen und PSEs werden nach OPRR gewichtet; Drittstaaten-PSEs erhalten 100 %, sofern keine OPRR-Ausnahme greift, und Institute werden über Article 119 institutions gesteuert[2].",
+     "steps": [
+      "Das Kreditrisikocontrolling aktualisiert die Regelwerks-Parameter für Art. 113 bis 121 und mappt Positionen auf die neuen OPRR-Verweise.",
+      "Die IT passt die Berechnungslogik für Table A2, Art. 116 Abs. 5 und die Institutskategorie an und testet mit Stichproben je Forderungsklasse.",
+      "Das Controlling vergleicht die RWA vor und nach Umstellung und dokumentiert die Abweichungen."
+     ]
+    },
+    {
+     "name": "Pillar 2 Reporting FSA076",
+     "change": "Regel 2.7 verlangt FSA076 bei Positionen nach regulation 6(1) und 6(3) OPRR und bei Off-Balance-Positionen mit 10 % Konversionsfaktor; ausgenommen sind SDDTs[2].",
+     "steps": [
+      "Das Meldewesen identifiziert Positionen nach regulation 6(1) und 6(3) OPRR und bereitet die FSA076-Befüllung vor.",
+      "Es übernimmt die geänderte FSA076-Anleitung aus Anhang 8 und bestätigt den Stichtag der ersten Meldung.",
+      "Die Interne Revision prüft Datenherkunft und Befüllung."
+     ]
+    },
+    {
+     "name": "Verbriefungs- und Gegenparteirisikoberechnung",
+     "change": "KSA, Obergrenzen für Senior-Positionen, maximale Kapitalanforderungen und Specific Wrong-way Risk verweisen jetzt auf OPRR statt CRR[2].",
+     "steps": [
+      "Das Risikocontrolling überprüft die Datenquelle der Standardised-Risikogewichte in Verbriefungsmodellen auf OPRR-Bezug.",
+      "Es testet die Berechnung von KSA und Obergrenzen mit einer Testverbriefung nach Art. 255 und 267.",
+      "Es dokumentiert die Anpassung im Modellinventar."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Kreditrisiko- und Sicherheitenrichtlinie",
+     "change": "Begriffe, Forderungsklassen und Sicherheitenkriterien (Art. 197, 200, 201) basieren auf Article 119 institutions und OPRR[2].",
+     "steps": [
+      "Die Risikosteuerung ersetzt in der Richtlinie CRR-Verweise auf aufgehobene Artikel durch OPRR-Verweise.",
+      "Sie nimmt die Entscheidung zu Art. 112 Abs. 3 und die Heimatwährungsregel in die Richtlinie auf.",
+      "Der Vorstand genehmigt die Fassung vor dem 01.01.2027."
+     ]
+    },
+    {
+     "name": "Großkreditrichtlinie",
+     "change": "Drittstaaten-Institute sind nicht mehr gleichgestellt; Art. 395 Abs. 1 regelt die Obergrenze neu[2].",
+     "steps": [
+      "Das Großkreditmanagement streicht die Gleichstellung von Drittstaaten-Instituten und -Wertpapierfirmen.",
+      "Es nimmt die Obergrenze 25 % des Tier 1 oder 130 Mio. GBP, je nachdem was höher ist, auf.",
+      "Es stimmt die Richtlinie mit dem ICAAP-Verfahren ab."
+     ]
+    },
+    {
+     "name": "ICAAP- und Pillar-2-Dokumentation",
+     "change": "Die PRA ändert SoP5/15, SoP5/25, SS31/15, SS4/25 und SS32/15 wegen OPRR und CRR-Aufhebung[1].",
+     "steps": [
+      "Die Risikosteuerung vergleicht die geänderten Texte mit der ICAAP-Dokumentation und nimmt Verweise auf CRR-Artikel neu auf.",
+      "Sie dokumentiert Abweichungen zum bisherigen Verfahren.",
+      "Die Interne Revision prüft die Aktualisierung."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Überwacht die Umsetzung der Rulebook-Änderungen zum 01.01.2027 und dokumentiert Abweichungen.",
+     "workload": "mittel"
+    },
+    {
+     "name": "IT",
+     "detail": "Passt Berechnungslogik, Kontrahentenstamm und FSA076-Befüllung an.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Rechnungswesen / Einkauf",
+     "detail": "Berechnet RWA und Großkredite neu und stellt Meldedaten bereit.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Vorstand / Aufsichtsrat",
+     "detail": "Entscheidet über die Anwendung der OPRR-Behandlungen und genehmigt angepasste Richtlinien.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Interne Revision",
+     "detail": "Prüft Zuordnung, Risikogewichte und Meldewesen nach Umstellung.",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, bankofengland.co.uk",
+    "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/july/pra-rule-changes-for-hmt-overseas-prudential-requirements-regime"
+   },
+   {
+    "label": "ps1626app1",
+    "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/policy-statement/2026/july/ps1626app1.pdf"
+   },
+   {
+    "label": "ps1626app2",
+    "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/policy-statement/2026/july/ps1626app2.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-03",
+   "model": "sonnet",
+   "source": "HTML, 3 Quelle(n), 86771 Zeichen, gekürzt auf 69902",
+   "dropped": 0,
+   "tokens": 47951
+  }
+ },
  "ukcrr-2026-10-21-overseas-prudential-requirements-regime-fuer-banken-und-wertpapierfirmen-erlasse": {
   "h1": "Overseas Prudential Requirements Regime für Banken und Wertpapierfirmen (SI 2026/1116)",
   "seo_title": "Overseas Prudential Requirements Regime: UK-Verordnung 2026",
@@ -83628,6 +84775,405 @@
    "source": "HTML, 3 Quelle(n), 103101 Zeichen, gekürzt auf 64757",
    "dropped": 2,
    "tokens": 39404
+  }
+ },
+ "ukicaap-2026-07-14-ss31-15-zu-icaap-und-srep-neue-fassung-gilt-ab-01-01-2027": {
+  "h1": "SS31/15 zu ICAAP und SREP (neue Fassung ab 01.01.2027)",
+  "seo_title": "SS31/15 ICAAP und SREP: Fassung ab 01.01.2027",
+  "meta_description": "PRA SS31/15 zu ICAAP und SREP: Die Fassung ab 01.01.2027 übernimmt PS2/26, PS15/26 und PS16/26. SDDTs wenden stattdessen SS4/25 an.",
+  "lead": "Die PRA hat SS31/15 zu ICAAP, Stresstests, Reverse Stress Testing und SREP zuletzt am 14.07.2026 aktualisiert. Die neue Fassung gilt ab 01.01.2027 für Banken, Building Societies, designierte Wertpapierfirmen und Holdinggesellschaften, bis dahin gilt die Fassung vom 28.10.2025.",
+  "aka": [
+   "SS31/15",
+   "PRA ICAAP Supervisory Statement",
+   "ICAAP und SREP Bank of England",
+   "PRA Säule 2 ICAAP Erwartungen",
+   "SS31/15 Fassung 2027"
+  ],
+  "summary": "Die Fassung von SS31/15 mit Geltung ab 01.01.2027 wurde am 14.07.2026 zuletzt aktualisiert und übernimmt die bestätigten Änderungen aus PS16/26 (14.07.2026), PS15/26 (28.05.2026) und PS2/26 (20.01.2026)[1]. Bis zum 31.12.2026 gilt die am 28.10.2025 veröffentlichte Fassung, die seit 01.07.2026 anzuwenden ist[1].\n\nDas Statement gilt für alle PRA-regulierten Banken, Building Societies, designierten Wertpapierfirmen und PRA-zugelassenen oder PRA-designierten Holdinggesellschaften. Small Domestic Deposit Takers (SDDTs) und SDDT consolidation entities sind ausgenommen und wenden SS4/25 an[1].\n\nDas Statement ersetzt SS5/13 und SS6/13 und gliedert sich in vier inhaltliche Kapitel: ICAAP-Erwartungen, Stresstests und Kapitalplanung, Reverse Stress Testing sowie SREP[1, 3]. Es ist zusammen mit SoP 5/15 zu den Pillar-2-Methoden zu lesen, bei Ring-fenced Bodies zusätzlich mit SS8/16[1].\n\nDas ICAAP muss mindestens jährlich aktualisiert werden, von der Geschäftsleitung verantwortet und genehmigt sein und in die Steuerung einfließen. Eine bloße Nachbildung der PRA-Methoden genügt nicht als eigene Beurteilung[3].\n\nKonkrete Schwellen der Fassung vom Oktober 2025 sind unter anderem die sofortige Meldung bei einem EVE-Rückgang von mehr als 15 % des Tier-1-Kapitals, die Prüfung der Kapitalunterallokation bei Gruppeneinheiten ab 5 % der RWAs und ein Pensionsstress mit höchstens 1 zu 200 Eintrittswahrscheinlichkeit[3]. Die Wortlaute von PS2/26, PS15/26 und PS16/26 liegen in der Quelle nicht vor.",
+  "overview": [
+   "SS31/15 konkretisiert die Erwartungen der PRA an den Internal Capital Adequacy Assessment Process (ICAAP) nach dem ICAA-Teil des PRA Rulebook sowie an den Supervisory Review and Evaluation Process (SREP)[1, 3]. Die Seite führt zwei Fassungen: die aktuelle vom 28.10.2025 mit Wirkung ab 01.07.2026, bestätigt durch PS18/25 zur Abschaffung der refined methodology für Pillar 2A, und eine künftige Fassung mit Wirkung ab 01.01.2027[1]. Die künftige Fassung wurde erstmals am 29.07.2015 veröffentlicht, zuletzt am 14.07.2026 aktualisiert und enthält die Änderungen aus PS16/26, PS15/26 und PS2/26. Sie erschien zuerst als near-final in PS18/25 und PS20/25 am 28.10.2025 und wurde mit PS4/26 am 20.01.2026 final bestätigt[1].",
+   "Für Institute ist der Zeitpunkt entscheidend: Bis 31.12.2026 gilt die Oktober-Fassung, ab 01.01.2027 die neue Fassung. Der Quelltext enthält für die neue Fassung nur die Einleitung und Verweise auf die Policy Statements. Die inhaltlichen Detailerwartungen stammen aus dem PDF der Oktober-Fassung, deren Kapitel 2 unter anderem IRRBB, Marktrisiko, Gruppenrisiko, Pensionsrisiko, fremdwährungsbezogene Kreditvergabe, Verbriefungen, Klimarisiken und das Risiko übermäßiger Verschuldung behandelt[3]. Diese Inhalte sind gegen die neue Fassung abzugleichen."
+  ],
+  "facts": [
+   {
+    "label": "Kennung",
+    "value": "PRA Supervisory Statement SS31/15"
+   },
+   {
+    "label": "Aktuelle Fassung",
+    "value": "Veröffentlicht 28.10.2025, gültig ab 01.07.2026 [1]"
+   },
+   {
+    "label": "Künftige Fassung",
+    "value": "Gültig ab 01.01.2027, zuletzt aktualisiert 14.07.2026 [1]"
+   },
+   {
+    "label": "Eingearbeitet",
+    "value": "PS2/26, PS15/26, PS16/26 [1]"
+   },
+   {
+    "label": "Ausnahme",
+    "value": "SDDTs und SDDT consolidation entities, dort SS4/25 [1]"
+   },
+   {
+    "label": "Ersetzt",
+    "value": "SS5/13 und SS6/13 [1]"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Banken",
+    "note": "Direkt vom Statement erfasst",
+    "detail": "Alle PRA-regulierten Banken außer SDDTs wenden SS31/15 für ICAAP und SREP an[1].",
+    "status": "betroffen"
+   },
+   {
+    "name": "Building Societies",
+    "note": "Direkt vom Statement erfasst",
+    "detail": "Building Societies fallen in den Anwendungsbereich, sofern sie keine SDDTs sind[1].",
+    "status": "betroffen"
+   },
+   {
+    "name": "Wertpapierfirmen",
+    "note": "Designated investment firms",
+    "detail": "Designierte Wertpapierfirmen sind ausdrücklich genannt[1].",
+    "status": "betroffen"
+   },
+   {
+    "name": "Holdinggesellschaften",
+    "note": "PRA-zugelassen oder PRA-designiert",
+    "detail": "PRA-approved oder PRA-designated holding companies sind erfasst, SDDT consolidation entities nicht[1].",
+    "status": "betroffen"
+   },
+   {
+    "name": "SDDTs",
+    "note": "Stattdessen SS4/25",
+    "detail": "SDDTs und SDDT consolidation entities sind ausgenommen und verweisen auf SS4/25[1].",
+    "status": "nicht betroffen"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Kap. 1 Ziff. 1.1",
+    "title": "Anwendungsbereich der Fassung ab 01.01.2027",
+    "text": "Das Statement gilt für alle PRA-regulierten Banken, Building Societies, designierten Wertpapierfirmen und PRA-approved oder PRA-designated holding companies. SDDTs und SDDT consolidation entities sind ausgenommen und wenden SS4/25 an. Die Oktober-Fassung nennt diese Ausnahme im Einleitungstext nicht. Institute müssen daher prüfen, ob sie SDDT sind, und danach das passende Statement wählen[1, 3]."
+   },
+   {
+    "ref": "Fassungen",
+    "title": "Zwei Fassungen mit Stichtag 01.01.2027",
+    "text": "Die aktuelle Fassung vom 28.10.2025 gilt seit 01.07.2026. Die künftige Fassung gilt ab 01.01.2027 und enthält die bestätigten Änderungen aus PS16/26 (14.07.2026), PS15/26 (28.05.2026) und PS2/26 (20.01.2026). Sie erschien zuerst als near-final in PS18/25 und PS20/25 und wurde mit PS4/26 am 20.01.2026 final bestätigt. Der nächste ICAAP ist gegen die Fassung zu erstellen, die am Einreichungs- oder Stichtag gilt[1]."
+   },
+   {
+    "ref": "Ziff. 2.1 bis 2.6",
+    "title": "Grundpflichten an das ICAAP",
+    "text": "Das ICAAP ist laufend auf Betrag, Art und Verteilung des Kapitals auszurichten, deckt die Hauptquellen von Risiken für die Fälligkeitserfüllung ab und enthält Stresstests und Szenarioanalysen. Es ist jährlich zu aktualisieren, bei Änderungen früher, und von der Geschäftsleitung zu verantworten und zu genehmigen. Als nicht wesentlich eingestufte Risiken sind mit Nachweis des Beurteilungsprozesses zu begründen. Eingesetzte Modelle müssen angemessen konservativ sein. Die PRA prüft Struktur, Parametrisierung und Governance[3]."
+   },
+   {
+    "ref": "Ziff. 2.6A, 2.6B",
+    "title": "Garantien als Kreditsicherheit",
+    "text": "Institute im Standardansatz für Kreditrisiko, die Garantien nach CRR Art. 235 Abs. 1 durch Risikogewichtsubstitution anerkennen, müssen prüfen, ob die volle Substitution gerechtfertigt ist. Sie müssen das Risiko berücksichtigen, dass die Sicherheit trotz erfüllter Pillar-1-Kriterien aus anderen Gründen als dem Ausfall des Garantiegebers unwirksam wird, und die Prüfung im ICAAP belegen. Ist die volle Substitution nicht vorsichtig, ist ein Pillar-2A-Aufschlag zu erwägen[3]."
+   },
+   {
+    "ref": "Ziff. 2.7B, 2.7C",
+    "title": "IRRBB: Meldepflicht bei EVE-Rückgang über 15 %",
+    "text": "Fällt der Economic Value of Equity bei den Szenarien aus ICAA 9.7 um mehr als 15 % des Tier-1-Kapitals, muss das Institut die PRA nach ICAA 9.4A sofort informieren und gilt als Outlier. Die PRA prüft dann auf übermäßiges oder unzureichend gesteuertes IRRBB. Mögliche Folgen sind Abbau der Positionen, zusätzliches Kapital, Beschränkung interner Risikoparameter oder Korrekturen an Modellen und Risikomanagement. Kleine Handelsbuchbestände sind einzubeziehen, sofern sie nicht anders erfasst sind (Ziff. 2.7A)[3]."
+   },
+   {
+    "ref": "Ziff. 2.9B bis 2.9G",
+    "title": "IRRBB: Messung und Szenarien",
+    "text": "Die EVE-Berechnung ist mindestens vierteljährlich durchzuführen. Dabei gelten unter anderem: eigenes Eigenkapital ausgeschlossen, Run-off-Bilanz, laufzeitabhängiger Zinsboden ab minus 100 Basispunkten, der pro Jahr um 5 Basispunkte steigt und bei 20 Jahren null erreicht, positive Währungsergebnisse mit 50 % gewichtet und nicht fällige Einlagen im Mittel auf höchstens 5 Jahre begrenzt. Für Währungen außerhalb von ICAA 9.11 gelten Schockparameter von 60 %, 85 % und 40 %, ein Floor von 100 Basispunkten sowie Caps von 500, 400 und 300 Basispunkten[3]."
+   },
+   {
+    "ref": "Ziff. 2.8A bis 2.10B",
+    "title": "IRRBB: Governance, Annahmen und Reporting",
+    "text": "Die Geschäftsleitung genehmigt Risikoappetit und Rahmenwerk, die Limite sind mindestens jährlich zu überprüfen. Unabhängige Funktionen, jährliche Wirksamkeitsprüfung und Prüfung durch die interne Revision sind vorgesehen. Verhaltensannahmen sind zu dokumentieren und mindestens jährlich zu überprüfen. Das Management-Reporting zu IRRBB erfolgt mindestens vierteljährlich, nach Konsolidierungsebene und Währung gegliedert, inklusive Stressergebnissen und EVE-Berechnung nach ICAA 9.4A[3]."
+   },
+   {
+    "ref": "Ziff. 2.13 bis 2.15",
+    "title": "Marktrisiko: Nachweis des Kapitalaufschlags",
+    "text": "Institute müssen im ICAAP-Dokument auditierbare Nachweise liefern, wie der Marktrisiko-Add-on berechnet wird, einschließlich Liquiditätshorizonten in Stresssituationen. Die ergänzende Methodendokumentation ist, wenn einschlägig, vierteljährlich einzureichen. Illiquide, einseitige oder konzentrierte Positionen sind über einen Haltezeitraum von mehr als zehn Tagen zu stressen. Kapitalpuffer wie RNIV, IRC und Reserven sind abzuziehen, und es ist ein Pillar-2A-Betrag vorzuschlagen[3]."
+   },
+   {
+    "ref": "Ziff. 2.16AA bis 2.16AH",
+    "title": "Gruppenrisiko und Kapitalallokation",
+    "text": "Mitglieder einer Konsolidierungsgruppe müssen im ICAAP belegen, wie sie ICAA 14.8 und 14.9 zur Allokation erfüllen. Übersteigt der RWA-Beitrag einer Finanzsektor-Einheit 5 % und liegt ihre Kapitalquote unter der Gesamtkapitalanforderung der Gruppe, sind Maßnahmen zu nennen oder fehlendes Gruppenrisiko nachzuweisen. Bei Auslandseinheiten sind Mindestanforderungen und Puffer über dem RWA-Anteil zu würdigen. Firmen, für die die PRA nicht globaler Konsolidierungsaufseher ist, sind ausgenommen. Die Verantwortung liegt beim SMF mit der Prescribed Responsibility für Kapital[3]."
+   },
+   {
+    "ref": "Ziff. 2.21 bis 2.36",
+    "title": "Pensionsrisiko",
+    "text": "Das Institut ermittelt Pillar 2A für Pensionsverpflichtungsrisiko selbst, mit Stress von höchstens 1 zu 200 in einem Jahr, und meldet bei Defined-Benefit-Plänen zusätzlich die von der PRA vorgegebenen Stresswerte. Abzüge für Offsets und Managementmaßnahmen müssen belegt, realistisch, doppelzählungsfrei und unter Stress wirksam sein. Im ICAAP ist darzustellen, wie das Institut mit dem Pensionsplan in extremen Szenarien nahe dem Abwicklungspunkt umgeht, abgestimmt mit Recovery- und Resolution-Plänen[3]."
+   },
+   {
+    "ref": "Ziff. 2.37 bis 2.50",
+    "title": "FX-Kredite, Verbriefungen, Klima, Leverage",
+    "text": "Bei Fremdwährungskrediten an nicht abgesicherte Privat- und KMU-Kunden ist die Wesentlichkeit nach EBA-SREP-Leitlinien (Titel 6 Abschn. 1 Ziff. 117) zu prüfen und bei Überschreitung die PRA zu informieren. Verbriefungen sind mit Alternativmethoden (SEC-IRBA, SEC-ERBA, SEC-SA) zu vergleichen. Klimarisiken sind mit Szenarioanalyse und Stresstests zu erfassen. Für Contingent-Leverage-Risiken wie Agency Repos, Netting-Pakete und Internalisierung ist je Handelsstruktur eine Beurteilung im ICAAP vorzulegen[2, 3]."
+   }
+  ],
+  "todos": [
+   "Stellen Sie fest, ob Ihr Institut SDDT oder SDDT consolidation entity ist, und legen Sie fest, ob SS31/15 oder SS4/25 gilt[1].",
+   "Vergleichen Sie vor dem nächsten ICAAP die Fassung vom 28.10.2025 mit der Fassung ab 01.01.2027 und leiten Sie aus PS2/26, PS15/26 und PS16/26 die Änderungen ab[1].",
+   "Gleichen Sie ICAAP-Dokument, IRRBB-Berechnung (EVE-Meldeschwelle 15 %), Gruppenrisiko-Nachweis und Pensionsstress gegen die Erwartungen aus Kap. 2 ab[3].",
+   "Dokumentieren Sie die Genehmigung durch die Geschäftsleitung und den Weg zur jährlichen Aktualisierung des ICAAP[3]."
+  ],
+  "timeline": [
+   {
+    "date": "29.07.2015",
+    "label": "Erstveröffentlichung SS31/15",
+    "kind": "schritt"
+   },
+   {
+    "date": "28.10.2025",
+    "label": "Fassung Oktober 2025",
+    "kind": "schritt"
+   },
+   {
+    "date": "20.01.2026",
+    "label": "PS2/26 und PS4/26",
+    "kind": "schritt"
+   },
+   {
+    "date": "28.05.2026",
+    "label": "PS15/26 veröffentlicht",
+    "kind": "schritt"
+   },
+   {
+    "date": "01.07.2026",
+    "label": "Oktober-Fassung gilt",
+    "kind": "frist"
+   },
+   {
+    "date": "14.07.2026",
+    "label": "Aktualisierung, PS16/26",
+    "kind": "kern"
+   },
+   {
+    "date": "01.01.2027",
+    "label": "Neue Fassung gilt",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "1: Introduction",
+    "items": [
+     "Das Statement gilt für alle PRA-regulierten Banken, Building Societies, designierten Wertpapierfirmen und PRA-approved oder PRA-designated holding companies, nicht für SDDTs und SDDT consolidation entities, die SS4/25 anwenden[1].",
+     "Es ersetzt SS5/13 und SS6/13 und konkretisiert die Erwartungen aus dem PRA-Ansatz zur Bankenaufsicht[1, 3].",
+     "Es ist zusammen mit SoP 5/15 zu den Pillar-2-Methoden zu lesen, bei Ring-fenced Bodies und Gruppen mit RFBs zusätzlich mit SS8/16[1].",
+     "Kap. 2 behandelt die ICAAP-Erwartungen nach dem ICAA-Teil, Kap. 3 Stresstests und Kapitalplanung (ICAA Kap. 12), Kap. 4 Reverse Stress Testing (ICAA Kap. 15) und Kap. 5 den SREP[1]."
+    ]
+   },
+   {
+    "heading": "2: Expectations of firms undertaking an ICAAP",
+    "items": [
+     "Das ICAAP ist nach den ICAA-Regeln durchzuführen, zu dokumentieren und jährlich oder bei Änderungen früher zu aktualisieren. Die bloße Nachbildung der PRA-Methodik reicht nicht[3].",
+     "Verantwortung, Genehmigung und Nutzung liegen bei der Geschäftsleitung. Das Reporting zur Angemessenheit der Finanzmittel erfolgt so oft wie nötig, und der Umfang richtet sich nach Art, Größe und Komplexität[3].",
+     "Liquiditätsrisiko ist einzubeziehen, Anforderungen stehen in PS11/15. Stresstests sollen die Kapitalplanung stützen[3].",
+     "Bei Garantien im Standardansatz ist die volle Risikogewichtsubstitution zu beurteilen, bei Zweifeln ein Pillar-2A-Aufschlag zu erwägen[3]."
+    ]
+   },
+   {
+    "heading": "2: IRRBB",
+    "items": [
+     "Alle Institute benötigen angemessene Systeme zur Identifikation, Bewertung und Steuerung von IRRBB, kleine Handelsbuchbestände sind einzubeziehen[3].",
+     "Bei einem EVE-Rückgang von mehr als 15 % des Tier-1-Kapitals ist die PRA sofort zu informieren, danach kann sie Maßnahmen von Risikoabbau bis zusätzlichem Kapital erwarten[3].",
+     "Die EVE-Berechnung erfolgt mindestens vierteljährlich mit festgelegten Prinzipien (Zinsboden, 50 % Gewichtung positiver Währungsergebnisse, 5 Jahre Obergrenze für nicht fällige Einlagen)[3].",
+     "Verhaltensannahmen sind zu dokumentieren, mindestens jährlich zu überprüfen und mit Sensitivitäten zu testen. Modelle sind unabhängig zu validieren, die interne Revision prüft jährlich[3].",
+     "Das Management erhält mindestens vierteljährlich Berichte zu Niveau und Trend des IRRBB, nach Konsolidierungsebene und Währung getrennt[3]."
+    ]
+   },
+   {
+    "heading": "2: Marktrisiko und Gruppenrisiko",
+    "items": [
+     "Für den Marktrisiko-Add-on sind auditierbare Nachweise im ICAAP-Dokument zu liefern, die Methodendokumentation ist vierteljährlich einzureichen[3].",
+     "Gruppenrisiko ist das Risiko, dass die Finanzlage durch Beziehungen zu anderen Gruppeneinheiten beeinträchtigt wird, einschließlich Reputationsansteckung[3].",
+     "Bei einem RWA-Beitrag über 5 % und einer Kapitalquote unter der Gruppenanforderung sind Gegenmaßnahmen zu nennen oder fehlendes Risiko zu belegen[3].",
+     "Bei RFB-Gruppen sind O-SII-Puffer, Kreditkonzentrationskapital und weitere Differenzen zwischen RFB-Subgruppe und Konsolidierung zu bewerten, mit aufgeschlüsseltem Nachweis[3]."
+    ]
+   },
+   {
+    "heading": "2: Operationelles Risiko, Pensionsrisiko, FX-Kredite",
+    "items": [
+     "Für Betriebsfortführungspläne sind Ressourcen, Wiederanlaufprioritäten, Kommunikation, Eskalation, Datenintegrität und regelmäßige Stresstests zu berücksichtigen[3].",
+     "Kleinere Institute liefern im ICAAP prognostizierte operationelle Verluste nach Conduct und Nicht-Conduct und Szenarien mit Wirkung und Wahrscheinlichkeit[3].",
+     "Pillar 2A für Pensionsrisiko beruht auf eigener Bewertung mit 1-zu-200-Stress und PRA-Stresswerten, die instantan und simultan anzuwenden sind[3].",
+     "Bei FX-Krediten an nicht abgesicherte Privat- und KMU-Kunden ist die EBA-Wesentlichkeitsschwelle zu prüfen und die PRA bei Überschreitung zu informieren[2, 3]."
+    ]
+   },
+   {
+    "heading": "2: Verbriefungen, Klima und Leverage",
+    "items": [
+     "Bei Verbriefungspositionen sind Risikomerkmale, Gewichtsunterschiede zwischen SEC-IRBA, SEC-ERBA und SEC-SA und Ursachen zu analysieren[3].",
+     "Klimabezogene Finanzrisiken sind mit Szenarioanalyse und Stresstests zu erfassen, weitere Erwartungen stehen in SS3/19[3].",
+     "Das Risiko übermäßiger Verschuldung ist zu beurteilen, einschließlich Contingent Leverage aus Agency Repos, Netting-Paketen, Collateral Swaps und internalisierten Positionen[3].",
+     "Für jede wesentliche Handelsstruktur ist die Beurteilung im ICAAP darzulegen[3]."
+    ]
+   },
+   {
+    "heading": "3 bis 5: Stresstests, Reverse Stress Testing und SREP",
+    "items": [
+     "Kap. 3 enthält die Erwartungen zu Stresstests, Szenarioanalysen und Kapitalplanung[1].",
+     "Kap. 4 regelt Reverse Stress Testing nach ICAA Kap. 15[1].",
+     "Kap. 5 beschreibt die Faktoren der ICAAP-Bewertung durch die PRA, Festlegung der Kapitalanforderungen und des PRA-Puffers, Folgen bei Verfehlen der TCR oder Nutzung des Puffers sowie Offenlegung[1].",
+     "Der Wortlaut dieser Kapitel liegt in der Quelle nicht vor[1]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Ab wann gilt die neue Fassung von SS31/15?",
+    "a": "Die künftige Fassung gilt ab 01.01.2027. Bis dahin gilt die am 28.10.2025 veröffentlichte Fassung, die seit 01.07.2026 anzuwenden ist[1]."
+   },
+   {
+    "q": "Welche Änderungen enthält die Fassung 2027?",
+    "a": "Sie übernimmt die bestätigten Änderungen aus PS16/26 vom 14.07.2026, PS15/26 vom 28.05.2026 und PS2/26 vom 20.01.2026. Die Inhalte dieser Policy Statements liegen in der Quelle nicht vor[1]."
+   },
+   {
+    "q": "Gilt SS31/15 auch für SDDTs?",
+    "a": "Nein. SDDTs und SDDT consolidation entities sind ausgenommen und wenden SS4/25 für ICAAP und SREP an[1]."
+   }
+  ],
+  "impact": "mittel",
+  "open_points": [
+   "Die Wortlaute von PS2/26, PS15/26 und PS16/26 liegen nicht vor, daher sind die konkreten Änderungen der Fassung ab 01.01.2027 nicht darstellbar.",
+   "Die Detailinhalte stammen aus dem PDF der Fassung Oktober 2025 und können in der Fassung 2027 abweichen. Die Einleitung dieser PDF nennt zudem Kreditrisiko und die SDDT-Ausnahme nicht.",
+   "Die Kapitel 3 bis 5 (Stresstests, Reverse Stress Testing, SREP) sind in der Quelle nur über die Einleitung belegt."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "IRRBB-Meldeschwelle EVE über 15 % des Tier-1-Kapitals",
+     "change": "Nach ICAA 9.4A ist die PRA sofort zu informieren, wenn der EVE bei den Szenarien aus ICAA 9.7 um mehr als 15 % des Tier-1-Kapitals fällt. Das Institut gilt dann als Outlier und muss mit Maßnahmen rechnen[3].",
+     "steps": [
+      "Die Treasury-Funktion richtet eine Berechnung der EVE-Veränderung mindestens vierteljährlich ein, mit den Prinzipien aus Ziff. 2.9B, damit der 15-%-Test belastbar ist[3].",
+      "Das Risikocontrolling hinterlegt einen Frühwarnwert unterhalb von 15 % des Tier-1-Kapitals und eine Eskalation an die Geschäftsleitung[3].",
+      "Compliance dokumentiert ein Meldeverfahren an die PRA mit Verantwortlichem, Fristlogik und Vorlage, sodass die sofortige Meldung nachweisbar ist[3].",
+      "Die Treasury-Funktion legt Maßnahmen für den Outlier-Fall fest, etwa Positionsabbau, Zusatzkapital oder Parameterbeschränkung[3]."
+     ]
+    },
+    {
+     "name": "Gruppenrisiko: Prüfung der Kapitalunterallokation ab 5 % RWA",
+     "change": "Bei Finanzsektor-Einheiten mit mehr als 5 % RWA-Beitrag und Kapitalquote unter der Gruppengesamtkapitalanforderung muss das Institut Gegenmaßnahmen nennen oder fehlendes Gruppenrisiko belegen[3].",
+     "steps": [
+      "Das Rechnungswesen berechnet je Einheit RWA-Beitrag und Kapitalquote als Eigenmittel geteilt durch Gesamt-RWA und vergleicht sie mit der Gruppenanforderung[3].",
+      "Das Konzerncontrolling dokumentiert je Einheit mit Unterdeckung die Gegenmaßnahme oder den Nachweis, dass kein praktisches oder rechtliches Transferhindernis besteht[3].",
+      "Für Auslandseinheiten wird der Anteil an Gruppenanforderungen und Puffern über den Pillar-1-RWA-Anteil nach Ziff. 2.16AD ermittelt und protokolliert[3]."
+     ]
+    },
+    {
+     "name": "Pensionsstress nach 1-zu-200 und PRA-Szenarien",
+     "change": "Das Institut führt eine eigene Beurteilung und die PRA-Stressrechnung durch. Offsets und Managementmaßnahmen müssen belegt, realistisch, doppelzählungsfrei und stresswirksam sein[3].",
+     "steps": [
+      "Das Rechnungswesen berechnet die gestressten Werte von Aktiva und Passiva instantan und simultan und trennt den IAS-19-Diskontsatz in risikofreien Anteil und Credit Spread[3].",
+      "Der Aktuar legt die eigene Methodik für 1 zu 200 fest und erläutert Abweichungen zu den PRA-Szenarien im ICAAP-Dokument[3].",
+      "Das Institut beschreibt in einem Abschnitt, wie das Pensionsrisiko nahe dem Abwicklungspunkt gehandhabt wird, abgestimmt mit der Recovery-Planung[3]."
+     ]
+    },
+    {
+     "name": "Marktrisiko-Add-on mit auditierbarem Nachweis",
+     "change": "Für den Marktrisiko-Kapitalaufschlag sind auditierbare Nachweise zu Liquiditätshorizonten und Stressszenarien erforderlich, die ergänzende Methodendokumentation ist vierteljährlich einzureichen[3].",
+     "steps": [
+      "Das Marktrisikocontrolling identifiziert illiquide, einseitige und konzentrierte Positionen und stresst sie über einen Haltezeitraum von mehr als zehn Tagen[3].",
+      "Das Controlling ordnet vorhandene Kapitalpuffer wie RNIV, IRC und Reserven zu und leitet den vorgeschlagenen Pillar-2A-Betrag ab[3].",
+      "Es richtet einen Quartalsprozess für die Einreichung der Dokumentation ein[3]."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Jährlicher ICAAP-Zyklus mit Fassungswechsel",
+     "change": "Das ICAAP ist mindestens jährlich zu aktualisieren. Ab 01.01.2027 gilt die Fassung mit den Änderungen aus PS2/26, PS15/26 und PS16/26[1, 3].",
+     "steps": [
+      "Die Verantwortlichen erstellen einen Zeitplan, aus dem hervorgeht, welcher ICAAP nach welcher Fassung zu erstellen ist[1].",
+      "Compliance erstellt eine Gap-Analyse zwischen Oktober-Fassung und Fassung 2027 anhand der Policy Statements und weist Verantwortliche zu[1].",
+      "Der Vorstand genehmigt das ICAAP und der Beschluss wird dokumentiert[3]."
+     ]
+    },
+    {
+     "name": "Bewertung von Garantien im Standardansatz",
+     "change": "Institute müssen im ICAAP belegen, ob die volle Risikogewichtsubstitution bei Garantien nach Art. 235 Abs. 1 CRR vorsichtig ist[3].",
+     "steps": [
+      "Das Kreditrisikomanagement bewertet das Risiko, dass der Garantiegeber Zahlungen verzögert oder sich löst, sowie das operationelle Risiko eigener Verstöße gegen die Garantiebedingungen[3].",
+      "Es dokumentiert die Bewertung je Garantieportfolio im ICAAP-Dokument[3].",
+      "Es stellt fest, ob ein Pillar-2A-Aufschlag zu erwägen ist, und hält die Entscheidung fest[3]."
+     ]
+    },
+    {
+     "name": "Contingent-Leverage-Analyse je Handelsstruktur",
+     "change": "Für wesentliche Strukturen wie Agency Repos, Netting-Pakete, Collateral Swaps und Internalisierung ist die Beurteilung im ICAAP je Struktur darzustellen[3].",
+     "steps": [
+      "Das Treasury erfasst die Handelsstrukturen mit niedrigerem Leverage-Exposure als wirtschaftlich ähnliche Geschäfte[3].",
+      "Es simuliert den Wegfall von Netting oder Internalisierung und die Wirkung auf die Leverage Ratio[3].",
+      "Es bewertet vertragliche Pflichten, Franchise-Risiko und Liquiditätssteuerung und legt das Ergebnis je Struktur im ICAAP offen[3]."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "ICAAP-Richtlinie und IRRBB-Rahmenwerk",
+     "change": "Das Rahmenwerk muss Risikoappetit, Limite, Genehmigungsprozess für Ausnahmen, Validierung und jährliche Wirksamkeitsprüfung abbilden[3].",
+     "steps": [
+      "Die Risikoabteilung gleicht die Richtlinie mit den Elementen aus Ziff. 2.8G ab und ergänzt fehlende Punkte[3].",
+      "Sie verankert die jährliche Überprüfung der Limite und Verhaltensannahmen sowie den quartalsweisen Bericht an die Geschäftsleitung[3].",
+      "Sie hält fest, wer das Rahmenwerk genehmigt und welche Funktion es unabhängig prüft[3]."
+     ]
+    },
+    {
+     "name": "Zuständigkeitsregelung für Kapital und ICAAP",
+     "change": "Der SMF mit der Prescribed Responsibility für Kapital, Funding und Liquidität soll die Gruppenrisiko-Beurteilung sicherstellen, und die Erwartung ist in dessen Statement of Responsibilities abzubilden[3].",
+     "steps": [
+      "Die Rechtsabteilung prüft das Statement of Responsibilities auf den ausdrücklichen Bezug zu Ziff. 2.16AA bis 2.16AG[3].",
+      "Sie lässt es bei Lücken ändern und dokumentiert Freigabe und Datum[3]."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Vorstand / Aufsichtsrat",
+     "detail": "Verantwortet und genehmigt das ICAAP und erhält das IRRBB-Reporting mindestens vierteljährlich[3].",
+     "workload": "hoch"
+    },
+    {
+     "name": "Rechnungswesen / Einkauf",
+     "detail": "Berechnet EVE, Gruppenallokation, Pensionsstress und Kapitalquoten je Einheit[3].",
+     "workload": "hoch"
+    },
+    {
+     "name": "Interne Revision",
+     "detail": "Prüft IRRBB-Rahmenwerk und Modellrisikomanagement jährlich[3].",
+     "workload": "mittel"
+    },
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Überwacht die Fassungsabgrenzung, den Abgleich mit der Fassung 2027 und die Meldung an die PRA[1, 3].",
+     "workload": "mittel"
+    },
+    {
+     "name": "Rechtsabteilung",
+     "detail": "Prüft die Zuständigkeitsregelung im Statement of Responsibilities[3].",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, bankofengland.co.uk",
+    "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2013/the-internal-capital-adequacy-assessment-process-and-supervisory-review-ss"
+   },
+   {
+    "label": "guidelines-on-common-procedures-and-methodology-for-srep",
+    "url": "https://www.bankofengland.co.uk/-/media/boe/files/paper/2020/december/guidelines-on-common-procedures-and-methodology-for-srep.pdf"
+   },
+   {
+    "label": "ss3115-october-2025-final",
+    "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2025/ss3115-october-2025-final.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-03",
+   "model": "sonnet",
+   "source": "HTML, 3 Quelle(n), 801298 Zeichen, gekürzt auf 146551",
+   "dropped": 0,
+   "tokens": 67843
   }
  },
  "ukicaap-2026-11-18-o-sii-puffer-pra-will-freigabe-im-systemstress-klarstellen-cp16-26": {
@@ -95652,6 +97198,377 @@
    "source": "HTML, 3 Quelle(n), 120062 Zeichen, gekürzt auf 80221",
    "dropped": 1,
    "tokens": 49398
+  }
+ },
+ "uktransition-2026-09-30-ps26-19-emittenten-muessen-angaben-zum-uebergangsplan-machen": {
+  "h1": "Listed Issuers: UK SRS comply or explain und Übergangspläne (PS26/19)",
+  "seo_title": "FCA PS26/19: UK SRS und Übergangspläne für Emittenten",
+  "meta_description": "FCA ersetzt TCFD-Regeln durch UK SRS (comply or explain) und fordert Angaben zum Übergangsplan. Gilt für Geschäftsjahre ab 01.01.2027.",
+  "lead": "Die FCA richtet die Nachhaltigkeitsberichterstattung börsennotierter Emittenten an den UK Sustainability Reporting Standards (UK SRS) aus und ersetzt damit die TCFD-basierten Regeln. Die Regeln gelten für Geschäftsjahre, die ab 01.01.2027 beginnen, mit erster Berichterstattung 2028.",
+  "aka": [
+   "FCA PS26/19",
+   "UK SRS Listing Rules",
+   "UK Sustainability Reporting Standards FCA",
+   "TCFD Ersatz UKLR",
+   "Klima-Übergangsplan Angabepflicht FCA"
+  ],
+  "summary": "Die FCA ersetzt die TCFD-basierten Klimaregeln für börsennotierte Emittenten durch UK SRS S2 (Klima) und UK SRS S1 (übrige Nachhaltigkeit). Beide gelten durchgehend nach dem Prinzip comply or explain; die im Konsultationspapier CP26/5 vorgesehene Pflicht für S2 entfällt[1].\n\nEmittenten geben im Jahresbericht an, ob sie einen Klima-Übergangsplan haben und wo er zu finden ist, oder erklären, warum nicht. Die FCA schreibt weder die Erstellung eines Plans noch einen Veröffentlichungsort noch einen Inhalt der Erklärung vor[1].\n\nDie Regeln gelten für Geschäftsjahre ab 01.01.2027, erste Berichte erscheinen 2028. Für Scope 3 gilt eine Erleichterung von 1 Jahr, für S1 (nicht klimabezogen) eine von 2 Jahren; die Nutzung ist im Jahresbericht anzugeben, eine Erklärung ist nicht nötig[1].\n\nZweitnotierungen (UKLR 14) und Depositary Receipts (UKLR 15) berichten jetzt ebenfalls nach UK SRS auf comply-or-explain-Basis statt nur auf Heimatregeln zu verweisen. Von der Angabe zum Übergangsplan bleiben sie ausgenommen[1].\n\nEmittenten geben im Jahresbericht an, ob eine Nachhaltigkeits-Assurance durch Dritte vorliegt, mit Anbieter, Umfang, Level, Standards und Fundstelle. Asset Manager, Lebensversicherer und Pensionsanbieter dürfen nach ESG 2.2.6R in ihrem TCFD-Entity-Report auf UK SRS verweisen. Die FCA konsultiert bis 28.10.2026 zu Technical Note (TN) 803.1[1].",
+  "overview": [
+   "Die FCA hat die TCFD-basierten Offenlegungsregeln durch Regeln zu UK SRS ersetzt, der britischen Fassung der ISSB-Standards. Die TCFD wurde 2015 gegründet und 2023 aufgelöst; die ISSB-Standards bauen auf den TCFD-Empfehlungen auf und konzentrieren sich auf finanziell wesentliche Informationen[1]. Die FCA vereinfacht gegenüber dem Konsultationspapier CP26/5 den Ansatz: UK SRS S2, UK SRS S1 und Scope 3 gelten einheitlich nach comply or explain. Zweitnotierungen und Depositary Receipts sind nicht mehr auf Hinweise auf ihre Heimatregeln beschränkt[1].",
+   "Für Compliance-Officer in betroffenen Emittenten folgen daraus drei Ebenen. Erstens die Berichterstattung nach UK SRS im Jahresbericht mit Erklärung bei Nichtanwendung. Zweitens die Pflichtangaben zu Übergangsplan und Assurance. Drittens die Nutzung der Übergangserleichterungen, die im Jahresbericht anzugeben ist[1]. Die FCA konsultiert parallel zu Hinweisen für comply or explain (TN 803.1, Änderungen TN 801.4, Streichung TN 802.3) in Primary Market Bulletin (PMB) 66; Rückmeldungen sind bis 28.10.2026 möglich[1]."
+  ],
+  "facts": [
+   {
+    "label": "Kennung",
+    "value": "FCA Policy Statement PS26/19 (zu CP26/5)"
+   },
+   {
+    "label": "Veröffentlichung",
+    "value": "30.09.2026"
+   },
+   {
+    "label": "Geltungsbeginn",
+    "value": "Geschäftsjahre ab 01.01.2027, erste Berichte 2028"
+   },
+   {
+    "label": "Ansatz",
+    "value": "Comply or explain für UK SRS S1, S2 und Scope 3"
+   },
+   {
+    "label": "Übergangserleichterung",
+    "value": "Scope 3: 1 Jahr, S1 nicht klimabezogen: 2 Jahre"
+   },
+   {
+    "label": "Frist Konsultation TN",
+    "value": "28.10.2026 (TN 803.1, TN 801.4, TN 802.3)"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Emittenten UKLR",
+    "note": "UKLR 6, 16 und 22",
+    "detail": "Commercial companies, Non-equity und Non-voting shares sowie Transition berichten nach UK SRS (comply or explain) und machen Angaben zu Übergangsplan und Assurance.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Zweitnotierungen/DR",
+    "note": "UKLR 14 und 15",
+    "detail": "Berichten nach UK SRS auf comply-or-explain-Basis und geben Assurance an. Die Angabe zum Übergangsplan gilt für sie nicht.",
+    "status": "teilweise"
+   },
+   {
+    "name": "Asset Manager etc.",
+    "note": "Asset Manager, Lebensversicherer, Pensionsanbieter",
+    "detail": "Keine Pflicht zu UK SRS aus dem ESG Sourcebook. ESG 2.2.6R erlaubt Querverweis auf UK SRS S2 im TCFD-Entity-Report.",
+    "status": "teilweise"
+   },
+   {
+    "name": "Fonds, Shells, Debt",
+    "note": "UKLR 11, 12, 13, 17, 18, 19",
+    "detail": "Geschlossene und offene Fonds, Shell Companies, Schuldtitel, verbriefte Derivate, Warrants und sonstige Wertpapiere sind laut FCA nicht erfasst.",
+    "status": "nicht betroffen"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "PS26/19 Kap. 1, 2.18",
+    "title": "Comply or explain für alle UK SRS",
+    "text": "Die FCA ersetzt die TCFD-basierten Regeln durch die Pflicht, nach UK SRS S2 einschließlich Scope 3 auf comply-or-explain-Basis zu berichten. Die im CP26/5 vorgesehene Pflicht für S2 entfällt; UK SRS S1 und Scope 3 waren bereits comply or explain. Größenschwellen lehnt die FCA ab, weil Klimarisiken vom Geschäftsmodell abhängen und Schwellen die Vergleichbarkeit senken. Wer nicht berichtet, muss erklären; bei wesentlichen Risiken gilt DTR 4.1.8R (principal risks) und ist bei der Erklärung zu berücksichtigen[1]."
+   },
+   {
+    "ref": "PS26/19 Kap. 2, 2.36 bis 2.44",
+    "title": "Angabe zum Klima-Übergangsplan",
+    "text": "Emittenten der Kategorien Commercial companies, Non-equity und Non-voting shares sowie Transition geben im Jahresbericht an, ob sie einen klimabezogenen Übergangsplan haben und wo er zu finden ist. Fehlt ein Plan, erklären sie, warum nicht. Dies ersetzt die Handbook-Guidance zu Abschnitt C des TCFD-Annex. Es gibt keine Pflicht zur Erstellung, keinen Veröffentlichungsort und keine Vorgaben zum Inhalt der Erklärung. Das IFRS Educational Material darf optional genutzt werden[1]."
+   },
+   {
+    "ref": "PS26/19 2.19 bis 2.24, 2.33 bis 2.35",
+    "title": "Ort der Angaben im Jahresbericht",
+    "text": "Angaben und Erklärungen zu UK SRS S2 (auch Scope 3) und S1 stehen im Jahresbericht (annual financial report). Der Abschnitt ist nicht vorgegeben; der Emittent benennt, wo die Angaben stehen. Querverweise sind nach UK SRS S1 Anh. B Abs. B45 bis B47 zulässig, was die Regeln jetzt ausdrücklich nennen. Eine Pflicht zur Aufnahme in den Finanzbericht lehnte die FCA ab, weil sie vom ISSB-Standard abwiche[1]."
+   },
+   {
+    "ref": "PS26/19 2.45 bis 2.51, 2.68 bis 2.72",
+    "title": "Transparenz zur Assurance",
+    "text": "Emittenten geben im Jahresbericht an, ob sie eine Nachhaltigkeits-Assurance durch Dritte eingeholt haben. Falls ja, nennen sie Namen des Prüfers, welche Angaben oder Erklärungen in welchem Level (z. B. reasonable oder limited) geprüft wurden, die angewandten Standards und die Fundstelle des Berichts (ggf. Hyperlink). Eine Erklärung bei fehlender Assurance und die Veröffentlichung privater Prüfungsurteile verlangt die FCA nicht. Das gilt auch für Zweitnotierungen und Depositary Receipts[1]."
+   },
+   {
+    "ref": "PS26/19 2.61 bis 2.67, 3.6",
+    "title": "Zweitnotierungen und Depositary Receipts",
+    "text": "Statt des Konsultationsvorschlags (Hinweis auf Heimatregeln) berichten Emittenten in UKLR 14 und 15 nach UK SRS auf comply-or-explain-Basis, wie bisher bei TCFD. Entspricht die Berichterstattung im Heimatland den Ergebnissen von UK SRS, können sie darauf zurückgreifen. Werden die UK-SRS-Anforderungen nicht vollständig erfüllt, ist zu erklären. Grund waren Bedenken zu ungleichen Wettbewerbsbedingungen und Verlagerungsanreizen[1]."
+   },
+   {
+    "ref": "PS26/19 2.85 bis 2.91, 3.12 bis 3.16",
+    "title": "Geltungsbeginn und Erleichterungen",
+    "text": "Die Regeln gelten für Rechnungslegungsperioden, die ab 01.01.2027 beginnen (erste Berichte 2028). Erleichterungen: Nichtangabe nach UK SRS S2 zu Scope 3 für 1 Jahr, Nichtangabe nach S1 zu nicht klimabezogenen Themen (climate-first) für 2 Jahre ab Erstanwendung. Zusätzlich gelten die UK-SRS-Erleichterungen zu Vergleichsinformationen und zur abweichenden Methode zur Messung von Treibhausgasemissionen (1 Jahr). Die Nutzung ist anzugeben; eine Erklärung ist nicht erforderlich[1]."
+   },
+   {
+    "ref": "PS26/19 3.18 bis 3.25",
+    "title": "Stufen der Übergangsregelung",
+    "text": "Beginn der Periode ab 01.01.2027 bis vor 01.01.2028: S1 und S2 comply or explain, außer bei Nutzung der Scope-3- und climate-first-Erleichterung. Ab 01.01.2028 bis vor 01.01.2029: Scope-3-Erleichterung abgelaufen, S1-Erleichterung noch nutzbar. Ab 01.01.2029: alle Erleichterungen abgelaufen. Vergleichsinformationen entfallen für die erste Berichtsperiode und sind ab der folgenden Periode anzugeben. Bestehende Scope-3-Angaben dürfen fortgeführt werden[1]."
+   },
+   {
+    "ref": "PS26/19 3.19, 2.91",
+    "title": "Frühanwender (early adopter)",
+    "text": "Emittenten mit Periode vor 01.01.2027 können die TCFD-basierten Regeln weiter anwenden oder UK SRS freiwillig anwenden. Die FCA hat die Sperre für Erleichterungen bei Frühanwendern gestrichen. Frühanwender dürfen die Erleichterungen nochmals für Perioden ab 01.01.2027 nutzen und danach die jeweils verbleibenden Erleichterungen für Perioden ab 01.01.2028. Das Zusammenspiel mit der UK-SRS-Konformitätserklärung regelt die TN, zu der konsultiert wird[1]."
+   },
+   {
+    "ref": "PS26/19 2.73 bis 2.76",
+    "title": "ESG 2.2.6R: Querverweis auf UK SRS",
+    "text": "Asset Manager, Lebensversicherer und FCA-regulierte Pensionsanbieter, die ESG 2.1.1R (TCFD) unterliegen, können in ihrem TCFD-Entity-Report auf ihre UK-SRS-Angaben verweisen. Eine Pflicht zur Anwendung von UK SRS besteht nicht. Die bis 01.01.2027 geltende Fassung der Regel gilt weiter, bis das Unternehmen Angaben nach den neuen UK-SRS-Regeln erstellt[1]."
+   },
+   {
+    "ref": "PS26/19 2.77 bis 2.84, 2.52 bis 2.60",
+    "title": "Digital Tagging, Assurance, Aufsicht",
+    "text": "Eine Pflicht zum digitalen Tagging führt die FCA nicht ein. Verpflichtende Assurance bleibt unter Beobachtung, auch mit Blick auf das FRC-Register. FCA und FRC überwachen die Regeln. Die FCA will in der zweiten Jahreshälfte 2027 über ihren Aufsichtsansatz informieren und konsultiert bis 28.10.2026 zu TN 803.1 (Detailtiefe, Beispiele, Verhältnis zur UK-SRS-Konformitätserklärung)[1]."
+   }
+  ],
+  "todos": [
+   "Prüfen, ob das Unternehmen unter UKLR 6, 14, 15, 16 oder 22 fällt, und das erste Geschäftsjahr ab 01.01.2027 als Erstanwendungsdatum festlegen[1].",
+   "Entscheiden, ob für S1 (2 Jahre) und Scope 3 (1 Jahr) Erleichterungen genutzt werden, und die Angabe im Jahresbericht vorbereiten[1].",
+   "Für Übergangsplan und Assurance die Pflichtangaben mit Fundstelle im Jahresbericht festlegen und bei fehlendem Plan eine Erklärung formulieren[1].",
+   "Bis 28.10.2026 prüfen, ob eine Stellungnahme zu TN 803.1, TN 801.4 und TN 802.3 (PMB 66) sinnvoll ist[1]."
+  ],
+  "timeline": [
+   {
+    "date": "30.09.2026",
+    "label": "PS26/19 veröffentlicht",
+    "kind": "kern"
+   },
+   {
+    "date": "28.10.2026",
+    "label": "Frist Feedback TN 803.1",
+    "kind": "frist"
+   },
+   {
+    "date": "01.01.2027",
+    "label": "Regeln gelten (Periodenbeginn)",
+    "kind": "schritt"
+   },
+   {
+    "date": "01.01.2028",
+    "label": "Scope-3-Erleichterung abgelaufen",
+    "kind": "schritt"
+   },
+   {
+    "date": "01.01.2029",
+    "label": "Alle Erleichterungen abgelaufen",
+    "kind": "schritt"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Kapitel 1 Summary",
+    "items": [
+     "Die FCA richtet die Offenlegung börsennotierter Emittenten an UK SRS aus, der britischen Fassung der ISSB-Standards, und wählt durchgehend comply or explain[1].",
+     "Gründe: Bedenken zur Verhältnismäßigkeit von UK SRS S2 für kleinere Unternehmen und zur Wettbewerbsfähigkeit sowie Kritik an einem Nebeneinander von Pflicht und comply or explain[1].",
+     "Vereinfachung in zwei Punkten: comply or explain für alle Kategorien sowie UK-SRS-Berichterstattung für Zweitnotierungen und Depositary Receipts statt bloßer Hinweise[1].",
+     "Die Regeln ersetzen die TCFD-basierten Angaben; Geltung ab Perioden ab 01.01.2027, erste Berichte 2028. Für Hinweise konsultiert die FCA in PMB 66 bis 28.10.2026[1]."
+    ]
+   },
+   {
+    "heading": "Kapitel 2 Background and feedback to CP26/5: Umfang",
+    "items": [
+     "Bisherige TCFD-Regeln galten für 5 Kategorien (Commercial companies, Transition, Non-equity und Non-voting shares, Zweitnotierung, Depositary Receipts). Die TCFD verlangte 11 empfohlene Angaben in 4 Säulen[1].",
+     "Nicht erfasst bleiben UKLR 11 und 12 (Fonds, Pflichten über den Asset Manager), UKLR 13 (Shell Companies) sowie UKLR 17, 18 und 19. 94 von 110 Antwortenden stützten den Umfang[1].",
+     "Schuldtitel bleiben ausgenommen, weil viele Emittenten bereits instrumentspezifische Angaben (z. B. ICMA-Leitlinien) machen und Gläubiger ihre Risiken vertraglich steuern[1]."
+    ]
+   },
+   {
+    "heading": "Kapitel 2: UK SRS S2, S1 und Ort der Angaben",
+    "items": [
+     "Über 90 % der Antwortenden zu Frage 2 stützten den Ersatz der TCFD-Regeln; die FCA wählt comply or explain auch für S2 und Scope 3[1].",
+     "Größenabhängige Schwellen lehnt die FCA ab, weil sie die Komplexität erhöhen, Vergleiche erschweren und Klimarisiken vom Geschäftsmodell abhängen[1].",
+     "Bei wesentlichen Klima- oder Nachhaltigkeitsrisiken sollen Emittenten DTR 4.1.8R beachten und bei einer Erklärung abbilden, wie diese Risiken berichtet werden[1].",
+     "S1 gilt comply or explain; 78 von 113 Antwortenden stimmten zu. Angaben stehen im Jahresbericht, Querverweise nach UK SRS S1 B45 bis B47 sind erlaubt[1]."
+    ]
+   },
+   {
+    "heading": "Kapitel 2: Übergangspläne",
+    "items": [
+     "UK SRS S2 verlangt keinen Übergangsplan, aber Angaben dazu, wenn einer existiert. Die FCA ergänzt eine Transparenzpflicht im Jahresbericht (Plan vorhanden, Fundstelle oder Begründung)[1].",
+     "Über 80 % stimmten Frage 8 zu, 77 von 82 Frage 9 (IFRS Educational Material). Die FCA sieht die Regel als ergänzend zu S2, nicht als Doppelung[1].",
+     "Zweitnotierungen und Depositary Receipts bleiben von der Angabe ausgenommen, weil Übergangspläne von nationalen Netto-Null-Zielen abhängen. Zum Inhalt der Erklärung gibt es keine Vorgaben[1].",
+     "Das IFRS Educational Material bleibt optional; andere Quellen wie das TPT Disclosure Framework sind zulässig. Die FCA bleibt mit der Regierung im Austausch[1]."
+    ]
+   },
+   {
+    "heading": "Kapitel 2: Assurance",
+    "items": [
+     "Pflichtangaben: ob Assurance eingeholt wurde, Prüfer, geprüfte Angaben und Level, Standards, Fundstelle. Über 90 % stimmten zu[1].",
+     "Keine Pflicht zur Veröffentlichung privater Prüfungsurteile und keine Erklärung bei fehlender Assurance; ISSA (UK) 5000 wird nicht vorgeschrieben[1].",
+     "Zur künftigen Pflicht-Assurance hält die FCA den Fall unter Beobachtung. Antwortende nannten Review-Zeiträume von 2 bis 5 Jahren und wünschten eher limited assurance[1]."
+    ]
+   },
+   {
+    "heading": "Kapitel 2: Zweitnotierung, Depositary Receipts und ESG Sourcebook",
+    "items": [
+     "Statt Signposting auf Heimatregeln gilt UK SRS comply or explain. Heimatberichte dürfen genutzt werden, Lücken sind zu erklären (TN 803.1)[1].",
+     "Assurance-Angaben gelten auch für diese Kategorien. Die FCA hält den Ansatz mit internationalen Regimen, auch mit Pflicht-Assurance, für vereinbar[1].",
+     "ESG 2.2.6R erlaubt Querverweise auf UK SRS im TCFD-Entity-Report; die alte Fassung gilt bis zu Angaben nach den neuen Regeln[1]."
+    ]
+   },
+   {
+    "heading": "Kapitel 2: Digital, Aufsicht, Umsetzung",
+    "items": [
+     "Kein Digital Tagging, aber weitere Gespräche mit der Regierung. FCA und FRC überwachen die Regeln; ein aktualisierter Aufsichtsansatz folgt in der zweiten Jahreshälfte 2027[1].",
+     "Geltung für Perioden ab 01.01.2027. Die zeitlichen Erleichterungen stehen nicht mehr in den UK SRS, sondern werden durch FCA-Regeln bestimmt[1].",
+     "Erleichterungen: Scope 3 1 Jahr, S1 2 Jahre. Sie sind anzugeben, aber nicht zu erklären. Die Erleichterungen zu Vergleichsinformationen und Treibhausgas-Methode (1 Jahr) gelten weiter[1]."
+    ]
+   },
+   {
+    "heading": "Kapitel 3 Our new rules",
+    "items": [
+     "Erfasst sind UKLR 6, 14, 15, 16 und 22; Regeln stehen in UKLR 6.6, 11.4, 14.3, 15.3, 16.3, 22.2 und ESG 2.2.6R, Übergangsvorschriften in UKLR TP 16 und TP1 für ESG[1].",
+     "Perioden ab 01.01.2027 bis vor 01.01.2028 unterliegen S1 und S2 comply or explain, außer bei Scope-3- oder climate-first-Erleichterung. Ab 01.01.2028 entfällt die Scope-3-Erleichterung, ab 01.01.2029 auch die S1-Erleichterung[1].",
+     "Vergleichsinformationen sind in der ersten Berichtsperiode nicht nötig und ab der folgenden Periode anzugeben[1]."
+    ]
+   },
+   {
+    "heading": "Kapitel 4 Cost benefit analysis",
+    "items": [
+     "Für die endgültigen Regeln schätzt die FCA einen positiven Nettobarwert von £174,10m, rund £60m weniger als im CP26/5[1].",
+     "Gegenüber dem Vorschlag entstehen £100,04m Kostenersparnis; die jährlichen Nettokosten sinken von £33,18m auf £27,12m[1].",
+     "Die Ausweitung auf internationale Emittenten kostet £24,45m und bringt £30,54m Nutzen für UK-Aktieninvestoren. Im CP26/5 waren £519,20m Nutzen, £285,59m Kosten und £233,61m Nettonutzen angesetzt[1]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Müssen Emittenten einen Klima-Übergangsplan erstellen?",
+    "a": "Nein. Sie geben im Jahresbericht an, ob sie einen Plan haben und wo er zu finden ist, oder erklären, warum nicht. Inhalt der Erklärung und Ort des Plans schreibt die FCA nicht vor[1].",
+    "impact_dummy": null
+   },
+   {
+    "q": "Ab wann gelten die Regeln und welche Erleichterungen gibt es?",
+    "a": "Für Geschäftsjahre, die ab 01.01.2027 beginnen. Scope 3 ist 1 Jahr, S1 (nicht klimabezogen) 2 Jahre von der Berichtspflicht ausgenommen; die Nutzung ist im Jahresbericht anzugeben[1]."
+   },
+   {
+    "q": "Gilt die Angabe zum Übergangsplan auch für Zweitnotierungen?",
+    "a": "Nein, Zweitnotierungen und Depositary Receipts sind davon ausgenommen. Sie berichten aber nach UK SRS auf comply-or-explain-Basis und geben Assurance an[1]."
+   }
+  ],
+  "impact": "hoch",
+  "open_points": [
+   "Der Quelltext ist auf 70.084 Zeichen gekürzt: Das Kapitel 4 bricht bei Frage 21 ab, Annexe und die Rechtsvorschrift (Appendix 1) fehlen. Der genaue Regelwortlaut ist daher nicht geprüft.",
+   "Die Seite nennt als Schwerpunkt den Übergangsplan, die Quelle behandelt aber das gesamte Paket zu UK SRS, Assurance und Übergangsregeln. Die Seite sollte entsprechend erweitert werden.",
+   "Die Quelle nennt UKLR 11.4 unter den geänderten Regeln, obwohl UKLR 11 vom Anwendungsbereich ausgenommen ist. Der Zweck der Änderung ist im Text nicht erklärt."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Angabe zum Klima-Übergangsplan im Jahresbericht",
+     "change": "Emittenten in UKLR 6, 16 und 22 müssen im Jahresbericht angeben, ob sie einen Klima-Übergangsplan haben und wo er zu finden ist, oder erklären, warum nicht. Die Regel ersetzt die frühere Handbook-Guidance zu Abschnitt C des TCFD-Annex[1].",
+     "steps": [
+      "Die Zuständigkeit für die Angabe wird festgelegt, mit Ergebnis, dass ein verantwortlicher Prüfer die Feststellung (Plan ja oder nein) im Berichtsprozess bestätigt[1].",
+      "Bei vorhandenem Plan wird die Fundstelle (Jahresbericht, eigenständiges Dokument oder anderer Bericht) im Jahresbericht eingetragen und bei jeder Berichtsperiode abgeglichen[1].",
+      "Bei fehlendem Plan wird eine Begründung formuliert und von Geschäftsleitung und Rechtsabteilung abgenommen, da die FCA keinen Inhalt vorschreibt[1].",
+      "Die Angabe wird mit UK SRS S2 abgestimmt, damit bei vorhandenem Plan die dort geforderten Angaben ohne Widerspruch erfolgen[1]."
+     ]
+    },
+    {
+     "name": "Kontrolle der Assurance-Angaben",
+     "change": "Emittenten geben im Jahresbericht an, ob eine Nachhaltigkeits-Assurance durch Dritte eingeholt wurde, mit Prüfer, geprüften Angaben, Level, Standards und Fundstelle. Bei fehlender Assurance ist keine Erklärung verlangt[1].",
+     "steps": [
+      "Eine Checkliste mit den vier Pflichtangaben (Prüfer, Umfang und Level, Standards, Fundstelle) wird in den Berichtsprozess aufgenommen[1].",
+      "Der Prüfer liefert eine schriftliche Bestätigung über Level und Standard, die mit der Angabe im Jahresbericht abgeglichen wird[1].",
+      "Bei privaten Prüfungsberichten wird entschieden, was offengelegt wird; die FCA verlangt nur die Angabe, nicht das Urteil[1]."
+     ]
+    },
+    {
+     "name": "Nutzung der Übergangserleichterungen Scope 3 und S1",
+     "change": "Die Nutzung der Scope-3-Erleichterung (1 Jahr) und der S1-climate-first-Erleichterung (2 Jahre) ist im Jahresbericht anzugeben. Eine Erklärung ist nicht nötig, solange die Erleichterung läuft[1].",
+     "steps": [
+      "Das Datum der Erstanwendung wird anhand des Beginns der Rechnungslegungsperiode (01.01.2027 bis vor 01.01.2028) ermittelt und dokumentiert[1].",
+      "Je Erleichterung wird entschieden, ob sie genutzt wird, und die Formulierung im Jahresbericht festgelegt[1].",
+      "Ein Kalender hält fest, dass die Scope-3-Erleichterung ab Perioden ab 01.01.2028 und die S1-Erleichterung ab 01.01.2029 abgelaufen ist, damit die Erklärung vorbereitet wird[1]."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Klimaberichterstattung nach UK SRS S2 und S1",
+     "change": "Die Berichterstattung folgt nicht mehr den TCFD-Empfehlungen, sondern UK SRS S2 und S1 auf comply-or-explain-Basis. Bei Nichtanwendung ist zu erklären, wobei bei wesentlichen Risiken DTR 4.1.8R zu berücksichtigen ist[1].",
+     "steps": [
+      "Eine Lückenanalyse stellt die bestehenden TCFD-Angaben den UK-SRS-S2-Anforderungen gegenüber, mit Ergebnis einer Liste der Angaben, die nicht erfüllt werden[1].",
+      "Für jede nicht erfüllte Angabe wird entschieden, ob erklärt wird, und die Erklärung mit Begründung dokumentiert[1].",
+      "Die Wesentlichkeitsentscheidung wird mit den Angaben zu den principal risks nach DTR 4.1.8R abgeglichen[1]."
+     ]
+    },
+    {
+     "name": "Datenbeschaffung für Scope 3 und Treibhausgas-Methode",
+     "change": "Scope-3-Angaben sind nach Ablauf der 1-jährigen Erleichterung comply or explain. Die abweichende Messmethode für Treibhausgase darf 1 Jahr genutzt werden, wenn sie unmittelbar zuvor angewandt wurde[1].",
+     "steps": [
+      "Der Datenbedarf für Scope 3 wird beschrieben und bis zum Ablauf der Erleichterung beschafft, mit Ergebnis eines Datenplans[1].",
+      "Wird die abweichende Methode genutzt, werden die Daten als Vergleichsinformation für die folgende Periode vorgehalten[1]."
+     ]
+    },
+    {
+     "name": "Umsetzung für Zweitnotierung und Depositary Receipts",
+     "change": "Emittenten in UKLR 14 und 15 berichten nach UK SRS comply or explain. Bei Übereinstimmung der Heimatberichte mit den Ergebnissen von UK SRS können sie darauf zurückgreifen; bleibende Lücken sind zu erklären[1].",
+     "steps": [
+      "Die Heimatberichte werden mit UK SRS verglichen, mit Ergebnis einer Zuordnung je Anforderung[1].",
+      "Für nicht erfüllte Anforderungen wird eine Erklärung nach TN 803.1 (Entwurf) formuliert[1]."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Richtlinie zur Nachhaltigkeitsberichterstattung",
+     "change": "Interne Berichtsrichtlinien verweisen bislang auf TCFD-basierte Regeln. Sie müssen auf UK SRS, comply or explain, Ort der Angaben im Jahresbericht und Querverweise nach B45 bis B47 umgestellt werden[1].",
+     "steps": [
+      "Die Richtlinie wird auf UK SRS S2 und S1 umgestellt und die Regel zur Erklärung bei Nichtanwendung aufgenommen[1].",
+      "Der Ort der Angaben im Jahresbericht und zulässige Querverweise werden festgelegt[1].",
+      "Die Nutzung der Erleichterungen und der Ablauf der Fristen werden in einem Abschnitt geregelt[1]."
+     ]
+    },
+    {
+     "name": "Richtlinie zu Assurance und Übergangsplan",
+     "change": "Interne Regeln müssen die Angaben zu Assurance (Prüfer, Umfang, Level, Standards, Fundstelle) und zum Übergangsplan (Existenz, Fundstelle, Begründung) regeln[1].",
+     "steps": [
+      "Zuständigkeiten und Freigaben für beide Angaben werden festgelegt[1].",
+      "Für fehlende Pläne wird ein Verfahren zur Begründung und Freigabe beschrieben[1]."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Überwacht die Einhaltung von UKLR 6.6, 14.3, 15.3, 16.3 und 22.2, die Erklärungen und die Angaben zu Erleichterungen[1].",
+     "workload": "hoch"
+    },
+    {
+     "name": "Rechnungswesen / Einkauf",
+     "detail": "Erstellt den Jahresbericht mit den UK-SRS-Angaben, Scope-3-Daten und Vergleichsinformationen[1].",
+     "workload": "hoch"
+    },
+    {
+     "name": "Vorstand / Aufsichtsrat",
+     "detail": "Entscheidet über Nutzung der Erleichterungen, Inhalt der Erklärungen und die Angabe zum Übergangsplan[1].",
+     "workload": "mittel"
+    },
+    {
+     "name": "Rechtsabteilung",
+     "detail": "Prüft Wortlaut der Erklärungen und Bezug zu DTR 4.1.8R sowie zur UK-SRS-Konformitätserklärung[1].",
+     "workload": "mittel"
+    },
+    {
+     "name": "Interne Revision",
+     "detail": "Prüft Angaben zu Assurance und Übergangsplan sowie die Vollständigkeit der Erklärungen vor Veröffentlichung[1].",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originaldokument (PDF)",
+    "url": "https://www.fca.org.uk/publication/policy/ps26-19.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-03",
+   "model": "sonnet",
+   "source": "PDF, 1 Quelle(n), 171367 Zeichen, gekürzt auf 70084",
+   "dropped": 0,
+   "tokens": 43410
   }
  },
  "uktxr-2026-08-03-ps26-15-neues-britisches-transaction-reporting-ab-april-2028": {
