@@ -78558,6 +78558,361 @@
    "tokens": 40709
   }
  },
+ "ukccp-2026-11-16-near-final-statement-of-policy-the-bank-of-england-s-approach-to-permissions-in": {
+  "h1": "BoE: Near-final SoP zu CCP-Genehmigungen (FMI Rulebook, CCP rules)",
+  "seo_title": "CCP-Genehmigungen Bank of England: near-final SoP",
+  "meta_description": "Bank of England: Near-final SoPs zu Offenlegungs-, Auslagerungs- und Interoperabilitätsgenehmigungen für UK-CCPs und systemrelevante Overseas-CCPs.",
+  "lead": "Die Bank of England hat am 16.11.2026 near-final Statements of Policy dazu veröffentlicht, wie sie Genehmigungen zu Offenlegung, Auslagerung und Interoperabilität nach den CCP rules erteilt. Sie gelten für anerkannte UK-CCPs und systemrelevante Overseas-CCPs, stehen aber unter dem Vorbehalt der finalen Rechtsvorschriften von HM Treasury.",
+  "aka": [
+   "Permissions SoP CCP",
+   "CCP rule permissions Bank of England",
+   "Disclosure permission CCP",
+   "Interoperability arrangement permission",
+   "FMI Rulebook UK CCPs Genehmigungen"
+  ],
+  "summary": "Die Bank of England legt in near-final SoPs fest, nach welchen Kriterien sie drei Arten von Genehmigungen nach den CCP rules erteilt: abgeänderte oder unterlassene Offenlegung, Auslagerung wesentlicher Risikomanagement-Tätigkeiten und neue oder wesentlich geänderte Interoperabilitätsvereinbarungen[1]. Wo relevant, regeln die SoPs auch Änderung und Widerruf; Rechtsgrundlage ist s138BA FSMA[1].\n\nDie SoPs gelten für alle anerkannten UK-CCPs und systemrelevante Overseas-CCPs[1]. Sie stehen unter dem Vorbehalt, dass HM Treasury die finalen Rechtsvorschriften zur Aufhebung der Titel III bis V der UK EMIR und zur Neufassung des CCP-Rahmens erlässt[1].\n\nFür eine Offenlegungsgenehmigung braucht die CCP einen schriftlichen Antrag mit Formular und Nachweisen. Sie muss darlegen, warum die Offenlegung Geschäftsgeheimnisse oder die Sicherheit und Solidität der CCP gefährden würde, und bei vollständiger Nichtoffenlegung, warum eine abgeänderte Offenlegung nicht genügt[1].\n\nDie Bank will über Offenlegungsanträge in der Regel innerhalb von 30 Geschäftstagen entscheiden und kann Bedingungen setzen, etwa einen Zeitplan für die spätere vollständige Offenlegung. CCPs sollen frühzeitig über ihren Aufsichtskontakt auf die Bank zugehen[1].",
+  "overview": [
+   "Die CCP rules (Bank of England FMI Rulebook: UK Central Counterparties Instrument) verlangen in bestimmten Fällen eine vorherige Genehmigung der Bank, bevor eine CCP handelt. Die near-final SoPs beschreiben, nach welchem Ansatz die Bank solche Genehmigungen gibt, ändert und widerruft. Sie ergänzen die allgemeine SoP zu Rule Permissions and Waivers, die für Anträge außerhalb der in den CCP rules vorgesehenen Fälle gilt[1].",
+   "Die vorliegende Quelle gibt den Text vollständig nur bis zum Beginn der Nachweisanforderungen der Offenlegungs-SoP wieder. Die Inhalte der SoPs zu Auslagerung und Interoperabilität sind in der Quelle nicht enthalten. Der Normtext der Regel 9.2 Management and Governance im CCP-Instrument ist dagegen belegt und zeigt, welche Veröffentlichungspflichten überhaupt freistellbar sind[1, 2]."
+  ],
+  "facts": [
+   {
+    "label": "Veröffentlichung",
+    "value": "16.11.2026, near-final Statement of Policy"
+   },
+   {
+    "label": "Rechtsgrundlage",
+    "value": "s138BA FSMA, angewandt über Schedule 17A Nr. 10"
+   },
+   {
+    "label": "Adressaten",
+    "value": "Anerkannte UK-CCPs und systemrelevante Overseas-CCPs"
+   },
+   {
+    "label": "Genehmigungsarten",
+    "value": "Offenlegung (MG 9.2), Auslagerung (OR 2.2), Interoperabilität (IA 2.1, 2.2)"
+   },
+   {
+    "label": "Vorbehalt",
+    "value": "Finale Rechtsvorschriften von HM Treasury zur Aufhebung der Titel III bis V UK EMIR"
+   },
+   {
+    "label": "Entscheidungsfrist Offenlegung",
+    "value": "In der Regel 30 Geschäftstage"
+   }
+  ],
+  "audience": [
+   {
+    "name": "UK-CCPs",
+    "note": "Anerkannte britische CCPs",
+    "detail": "Anerkannte UK-CCPs müssen die Genehmigungen vor Offenlegungsänderung, wesentlicher Auslagerung und neuen Interoperabilitätsvereinbarungen einholen.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Overseas-CCPs",
+    "note": "Systemrelevante ausländische CCPs",
+    "detail": "Die SoPs gelten ausdrücklich auch für systemrelevante Overseas-CCPs.",
+    "status": "betroffen"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "SoP Einleitung 1.1, 1.2",
+    "title": "Vorbehalt und Anwendungsbereich",
+    "text": "Die SoPs stehen unter dem Vorbehalt, dass HM Treasury die finalen Rechtsvorschriften zur Aufhebung der Titel III bis V der UK EMIR und zur Neufassung des CCP-Rahmens erlässt[1]. Sie sind relevant für alle anerkannten UK-CCPs und systemrelevante Overseas-CCPs[1]. Bei Erteilung, Änderung oder Widerruf nutzt die Bank ihre Befugnisse nach s138BA FSMA[1]. Institute sollten die SoPs bis zum Erlass der Rechtsvorschriften als nicht endgültig behandeln."
+   },
+   {
+    "ref": "SoP Einleitung 1.3, 1.4",
+    "title": "Drei Genehmigungsarten",
+    "text": "Die SoPs betreffen: erstens die abgeänderte Offenlegung oder Nichtoffenlegung vorgeschriebener Informationen nach Regel 9.2 Management and Governance; zweitens die Auslagerung wesentlicher Tätigkeiten im Zusammenhang mit dem Risikomanagement nach Regel 2.2 Operational Resilience; drittens neue oder wesentlich geänderte Interoperabilitätsvereinbarungen nach den Regeln 2.1 und 2.2 Interoperability Arrangements[1]. Für Waivers oder Modifikationen außerhalb dieser Fälle gilt das Verfahren der SoP zu Rule Permissions and Waivers[1]."
+   },
+   {
+    "ref": "SoP Einleitung 1.5",
+    "title": "Frühzeitiger Austausch",
+    "text": "Die Bank ermutigt CCPs, die einen Antrag erwägen, zu frühzeitiger Abstimmung über den üblichen Aufsichtskontakt[1]. Art und Umfang der Abstimmung hängen von Komplexität und Größe des Antrags und von der Reife der CCP für einen förmlichen Antrag ab[1]. Die CCP sollte den Kontakt vor Antragstellung planen."
+   },
+   {
+    "ref": "SoP Einleitung 1.6",
+    "title": "Veröffentlichung und Statistik",
+    "text": "Die Bank muss Details erteilter Genehmigungen veröffentlichen, außer wenn sie das für unangemessen oder unnötig hält[1]. Sie veröffentlicht zudem, wie lange Entscheidungen über Anträge dauern[1]. Nach ihrer Policy on confidentiality of data beschränkt sie die Berichterstattung, wenn nur wenige Anträge öffentlich sind[1]. Die Policy beschreibt für Statistiken, dass Reihen mit weniger als drei Beitragenden geprüft und ohne Zustimmung unterdrückt werden[3]. CCPs sollten Genehmigungen als potenziell öffentlich einplanen."
+   },
+   {
+    "ref": "Offenlegungs-SoP 2.1",
+    "title": "Form des Antrags",
+    "text": "Der Antrag auf Änderung oder Unterlassung einer Offenlegung muss schriftlich erfolgen. Er besteht aus einem ausgefüllten Antragsformular nach der SoP zu Rule Permissions and Waivers und aus Nachweisen[1]."
+   },
+   {
+    "ref": "Offenlegungs-SoP 2.2",
+    "title": "Pflichtinhalt des Antrags",
+    "text": "Antrag und Nachweise müssen enthalten: Angaben auf hoher Ebene zur Art der Information und das Datum, ab dem die Genehmigung wirken soll; den Grund, warum die Offenlegung Geschäftsgeheimnisse oder die Sicherheit und Solidität der CCP gefährden würde; bei abgeänderter Offenlegung, wie diese die Risiken adressiert; bei Nichtoffenlegung, warum die Risiken nicht durch abgeänderte Offenlegung beherrschbar sind; sowie die Bestätigung, dass keine für die Entscheidung relevanten Tatsachen ausgelassen wurden[1]."
+   },
+   {
+    "ref": "Offenlegungs-SoP 3.1",
+    "title": "Nachweise zu den Kriterien",
+    "text": "Die Nachweise müssen der Bank ausreichen, um zu beurteilen, ob die Offenlegung Geschäftsgeheimnisse oder die Sicherheit und Solidität der CCP gefährden würde. Das entspricht der Anforderung in Regel 9.2 Management and Governance[1]. Der Quelltext bricht bei Ziff. 3.2 ab; weitere Nachweisdetails liegen nicht vor."
+   },
+   {
+    "ref": "MG Regel 9.1, 9.2 (CCP-Instrument)",
+    "title": "Freistellbarer Umfang der Offenlegung",
+    "text": "Nach Regel 9.2 muss eine CCP Informationen nach Regel 9.1(2) und 9.1(3) nicht veröffentlichen, soweit sie eine s138BA-Genehmigung der Bank hat[2]. Das sind Informationen zu Betrieb, Risikomanagement, Clearingdiensten, anwendbarem Recht und Regeln sowie zu zulässigen Sicherheiten und Haircuts[2]. Governance-Informationen nach 9.1(1) und die Mitgliederliste nach 9.1(4) sind davon nicht erfasst[2]. Änderungen nach Regel 9.3 bleiben offenzulegen, die Website-Pflicht nach 9.4 gilt weiter[2]."
+   },
+   {
+    "ref": "Entscheidungspraxis (SEITE)",
+    "title": "Bedingungen, Frist, Änderung und Widerruf",
+    "text": "Die Bank will über Offenlegungsanträge in der Regel innerhalb von 30 Geschäftstagen entscheiden, außer bei außergewöhnlichen Umständen. Sie kann Genehmigungen an Bedingungen knüpfen, etwa an einen Zeitplan für die spätere vollständige Offenlegung. Wo relevant, regeln die SoPs auch Änderung und Widerruf. CCPs sollten Fristen und Bedingungen in ihre Planung aufnehmen."
+   },
+   {
+    "ref": "CCP-Instrument, Anknüpfungspunkte",
+    "title": "Auslagerung und Interoperabilität im Regelwerk",
+    "text": "Das CCP-Instrument knüpft an Auslagerung und Interoperabilität weitere Pflichten. Personal darf nicht mit Konzerngesellschaften geteilt werden, außer im Rahmen einer Auslagerung nach dem Operational Resilience Part (Management and Governance 3.2(2))[2]. Das Board überwacht Auslagerungen, und das Risk Committee berät dazu (7.4(6), 13.5)[2]. Kapital für Handelsforderungen und Default-Beiträge aus rechtskonformer Interoperabilität ist nicht vorzuhalten (Capital 2.3)[2]. Der Inhalt der zugehörigen SoPs ist in der Quelle nicht enthalten."
+   }
+  ],
+  "todos": [
+   "Bestandsaufnahme erstellen, welche Offenlegungen nach Regel 9.1(2) und 9.1(3) Management and Governance geplant oder bereits modifiziert sind und ob dafür eine Genehmigung nötig wird.",
+   "Für jeden Genehmigungsfall den Antragsinhalt nach Ziff. 2.2 der Offenlegungs-SoP vorbereiten, mit Gefährdungsbegründung, Alternativprüfung zur abgeänderten Offenlegung und Vollständigkeitsbestätigung.",
+   "Geplante Auslagerungen wesentlicher Risikomanagement-Tätigkeiten und neue oder geänderte Interoperabilitätsvereinbarungen mit dem Aufsichtskontakt der Bank frühzeitig ansprechen.",
+   "Die Gesetzgebung von HM Treasury zur Aufhebung der Titel III bis V UK EMIR beobachten und die SoPs nach Finalisierung auf Abweichungen prüfen."
+  ],
+  "timeline": [
+   {
+    "date": "16.11.2026",
+    "label": "Near-final SoP Genehmigungen",
+    "kind": "kern"
+   },
+   {
+    "date": "16.11.2026",
+    "label": "Policy Statement Mobilisation",
+    "kind": "schritt",
+    "slug": "ukccp-2026-11-16-the-bank-of-england-s-approach-to-using-its-requirements-and-permissions-powers"
+   },
+   {
+    "date": "16.11.2026",
+    "label": "Second Skin in the Game",
+    "kind": "schritt",
+    "slug": "ukccp-2026-11-16-the-impact-of-default-waterfall-positioning-on-pro-rata-second-skin-in-the-game"
+   },
+   {
+    "date": "16.11.2026",
+    "label": "SS zu CCP-Margins",
+    "kind": "schritt",
+    "slug": "ukccp-2026-11-16-near-final-supervisory-statement-on-ccp-margin"
+   },
+   {
+    "date": "16.11.2026",
+    "label": "Tiering Nicht-UK-CCPs",
+    "kind": "schritt",
+    "slug": "ukccp-2026-11-16-near-final-statement-of-policy-the-bank-of-england-s-approach-to-tiering-non-uk"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "1: Introduction (gemeinsame Einleitung der SoPs)",
+    "items": [
+     "Die SoPs stehen unter dem Vorbehalt, dass HM Treasury die finalen Rechtsvorschriften zur Aufhebung der Titel III bis V der UK EMIR und zur Neufassung des CCP-Rahmens erlässt[1].",
+     "Sie legen den Ansatz der Bank für Genehmigungen nach den CCP rules fest, im Einklang mit der SoP zu Rule Permissions and Waivers, sowie für Änderungen und Widerruf[1].",
+     "Rechtsgrundlage ist s138BA FSMA in Verbindung mit Schedule 17A Nr. 10[1].",
+     "Die SoPs gelten für alle anerkannten UK-CCPs und systemrelevante Overseas-CCPs[1].",
+     "Waivers oder Modifikationen außerhalb der in den CCP rules genannten Fälle laufen über das Verfahren der SoP zu Rule Permissions and Waivers[1].",
+     "Die Bank empfiehlt frühzeitigen Austausch über den üblichen Aufsichtskontakt[1].",
+     "Die Bank veröffentlicht erteilte Genehmigungen, sofern nicht unangemessen oder unnötig, und Daten zur Entscheidungsdauer, bei geringer Antragszahl eingeschränkt[1]."
+    ]
+   },
+   {
+    "heading": "Einleitung 1.4: Erfasste Genehmigungen",
+    "items": [
+     "Abgeänderte Offenlegung oder Nichtoffenlegung nach Regel 9.2 im Management and Governance Part[1].",
+     "Auslagerung wesentlicher Tätigkeiten im Zusammenhang mit dem Risikomanagement nach Regel 2.2 im Operational Resilience Part[1].",
+     "Neue oder wesentlich geänderte Interoperabilitätsvereinbarungen nach den Regeln 2.1 und 2.2 im Interoperability Arrangements Part[1].",
+     "Die SoPs sind zusammen mit den CCP rules zu lesen[1]."
+    ]
+   },
+   {
+    "heading": "Disclosure permissions, 1: Overview",
+    "items": [
+     "Die SoP regelt Anträge, mit denen eine CCP Informationen abgeändert oder gar nicht offenlegt, deren Veröffentlichung die CCP rules sonst vorschreiben (Regel 9.2)[1].",
+     "Die Bank nutzt ihre Befugnis nach s138BA FSMA zum Erteilen, Ändern oder Widerrufen anhand der nachfolgenden Kriterien[1]."
+    ]
+   },
+   {
+    "heading": "Disclosure permissions, 2: Initial application for permission",
+    "items": [
+     "Der Antrag ist schriftlich zu stellen und besteht aus ausgefülltem Formular und Nachweisen[1].",
+     "Anzugeben sind die Art der Information und der gewünschte Wirkungsbeginn der Genehmigung[1].",
+     "Zu begründen ist, warum die Offenlegung Geschäftsgeheimnisse oder die Sicherheit und Solidität der CCP gefährden würde[1].",
+     "Bei abgeänderter Offenlegung ist darzulegen, wie diese die Risiken adressiert[1].",
+     "Bei Nichtoffenlegung ist zu begründen, warum die Risiken nicht durch abgeänderte Offenlegung beherrscht werden können[1].",
+     "Die CCP bestätigt, dass keine entscheidungsrelevanten Tatsachen ausgelassen wurden[1]."
+    ]
+   },
+   {
+    "heading": "Disclosure permissions, 3: Supporting evidence regarding the criteria",
+    "items": [
+     "Die Nachweise müssen der Bank eine Beurteilung ermöglichen, ob die Offenlegung Geschäftsgeheimnisse oder die Sicherheit und Solidität der CCP gefährden würde[1].",
+     "Der Quelltext bricht in Ziff. 3.2 ab, weitere Anforderungen sind nicht belegt."
+    ]
+   },
+   {
+    "heading": "Entscheidung, Bedingungen und Änderung (SEITE)",
+    "items": [
+     "Die Bank will in der Regel innerhalb von 30 Geschäftstagen über Offenlegungsanträge entscheiden, außer bei außergewöhnlichen Umständen.",
+     "Genehmigungen können an Bedingungen geknüpft werden, etwa an einen Zeitplan für die spätere vollständige Offenlegung.",
+     "Die SoPs regeln, wo relevant, Änderung und Widerruf von Genehmigungen."
+    ]
+   },
+   {
+    "heading": "Auslagerungs- und Interoperabilitäts-SoP",
+    "items": [
+     "Die Quelle nennt diese beiden SoPs in der Einleitung, gibt ihren Text aber nicht wieder[1].",
+     "Die Genehmigungstatbestände sind Regel 2.2 Operational Resilience sowie die Regeln 2.1 und 2.2 Interoperability Arrangements[1]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Welche CCPs sind von den SoPs betroffen?",
+    "a": "Alle anerkannten UK-CCPs und systemrelevante Overseas-CCPs[1]."
+   },
+   {
+    "q": "Welche Offenlegungspflichten kann die Bank freistellen?",
+    "a": "Nach Regel 9.2 Management and Governance nur Informationen nach Regel 9.1(2) und 9.1(3), also Betriebs-, Risikomanagement- und Sicherheiteninformationen[2]."
+   },
+   {
+    "q": "Wie schnell entscheidet die Bank über einen Offenlegungsantrag?",
+    "a": "In der Regel innerhalb von 30 Geschäftstagen, außer bei außergewöhnlichen Umständen."
+   },
+   {
+    "q": "Sind die SoPs bereits verbindlich?",
+    "a": "Nein, sie sind near-final und stehen unter dem Vorbehalt der finalen Rechtsvorschriften von HM Treasury zur Aufhebung der Titel III bis V UK EMIR[1]."
+   }
+  ],
+  "impact": "gering",
+  "open_points": [
+   "Der Quelltext bricht in der Offenlegungs-SoP bei Ziff. 3.2 ab; die SoPs zu Auslagerung und Interoperabilität sind nicht enthalten.",
+   "Das Datum des Inkrafttretens der SoPs und des CCP-Instruments ist nicht angegeben; im Instrument steht nur der Platzhalter [DATE].",
+   "Die 30 Geschäftstage stammen aus der Seitenzusammenfassung und sind im sichtbaren Quelltext nicht belegt."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Freigabekontrolle für abgeänderte Offenlegung nach Regel 9.2",
+     "change": "Veröffentlichungen nach Regel 9.1(2) und 9.1(3) Management and Governance dürfen nur unterbleiben oder geändert werden, wenn eine s138BA-Genehmigung vorliegt[2]. Die near-final SoP legt fest, welche Angaben und Nachweise die Bank dafür verlangt[1].",
+     "steps": [
+      "Die Compliance-Funktion führt ein Register aller offenlegungspflichtigen Informationen nach Regel 9.1(2) und 9.1(3) und markiert Abweichungen von der Standardveröffentlichung.",
+      "Die CCP führt für jede Abweichung einen Genehmigungsstatus mit Antragsdatum und gewünschtem Wirkungsbeginn.",
+      "Eine Vorabkontrolle stellt sicher, dass vor Änderung der Website-Inhalte nach Regel 9.4 die Genehmigung vorliegt.",
+      "Die Interne Revision prüft jährlich die Übereinstimmung zwischen Genehmigungsregister und veröffentlichten Inhalten."
+     ]
+    },
+    {
+     "name": "Vollständigkeitsbestätigung im Genehmigungsantrag",
+     "change": "Die CCP muss bestätigen, dass keine Tatsachen ausgelassen wurden, die die Entscheidung der Bank beeinflussen könnten[1]. Das verlangt eine nachvollziehbare Vollständigkeitsprüfung vor Einreichung.",
+     "steps": [
+      "Die Rechtsabteilung erstellt eine Checkliste mit den fünf Pflichtinhalten aus Ziff. 2.2 der Offenlegungs-SoP.",
+      "Ein zweiter Prüfer außerhalb des Antragsteams bestätigt dokumentiert, dass keine relevanten Tatsachen fehlen.",
+      "Die Geschäftsleitung zeichnet die Bestätigung vor Einreichung ab."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Antragsprozess für Offenlegungsgenehmigungen",
+     "change": "Der Antrag besteht aus Formular und Nachweisen und muss Risikobegründung, Wirkung einer abgeänderten Offenlegung und bei Nichtoffenlegung die Unzulänglichkeit milderer Mittel belegen[1]. Die Bank will in der Regel binnen 30 Geschäftstagen entscheiden.",
+     "steps": [
+      "Die Compliance-Funktion definiert einen Ablauf von Bedarfsmeldung über Begründungsentwurf bis Einreichung, mit Rückrechnung vom gewünschten Wirkungsbeginn.",
+      "Die Fachbereiche liefern je Information die Gefährdungsbegründung für Geschäftsgeheimnisse oder Sicherheit und Solidität.",
+      "Für jede beantragte Nichtoffenlegung wird schriftlich geprüft und dokumentiert, warum eine abgeänderte Offenlegung nicht ausreicht.",
+      "Die CCP plant einen Entwurf für einen Zeitplan zur späteren vollständigen Offenlegung ein, falls die Bank Bedingungen setzt."
+     ]
+    },
+    {
+     "name": "Frühabstimmung mit der Aufsicht",
+     "change": "Die Bank erwartet frühzeitigen Austausch über den üblichen Aufsichtskontakt, abhängig von Komplexität und Reife des Antrags[1].",
+     "steps": [
+      "Die CCP benennt einen Verantwortlichen für den Kontakt zur Bank pro Genehmigungsart.",
+      "Bei jeder geplanten wesentlichen Auslagerung oder Interoperabilitätsänderung setzt die CCP einen Vorgesprächstermin an, bevor interne Beschlüsse fallen.",
+      "Gesprächsergebnisse werden schriftlich festgehalten und im Antrag berücksichtigt."
+     ]
+    },
+    {
+     "name": "Genehmigungsabhängige Auslagerungs- und Interoperabilitätsentscheidungen",
+     "change": "Wesentliche Auslagerungen und neue oder wesentlich geänderte Interoperabilitätsvereinbarungen benötigen eine vorherige Genehmigung[1]. Das Board überwacht Auslagerungen, und das Risk Committee berät dazu[2].",
+     "steps": [
+      "Das Zentrale Auslagerungsmanagement prüft bei jeder geplanten Auslagerung im Risikomanagement, ob sie wesentlich ist und eine Genehmigung nach Regel 2.2 Operational Resilience erfordert.",
+      "Das Risk Committee wird vor dem Board-Beschluss zur Auslagerung beraten, wie Regel 13.5 Management and Governance verlangt.",
+      "Interoperabilitätsvorhaben erhalten einen Genehmigungsmeilenstein vor Vertragsabschluss."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Offenlegungsrichtlinie der CCP",
+     "change": "Die Richtlinie muss regeln, welche Informationen veröffentlicht werden und unter welchen Voraussetzungen eine Genehmigung für abgeänderte oder unterlassene Offenlegung beantragt wird[1, 2].",
+     "steps": [
+      "Die Richtlinie nennt Zuständigkeit, Entscheidungsweg und Antragskriterien für Genehmigungen.",
+      "Sie verweist auf die Pflicht, Genehmigungsbedingungen und Zeitpläne zur Vollveröffentlichung zu überwachen.",
+      "Sie regelt, dass Änderungen nach Regel 9.3 weiterhin offengelegt werden."
+     ]
+    },
+    {
+     "name": "Auslagerungs- und Interoperabilitätsrichtlinien",
+     "change": "Interne Regelwerke müssen den Genehmigungsvorbehalt für wesentliche Auslagerungen und Interoperabilitätsvereinbarungen abbilden[1].",
+     "steps": [
+      "Die Auslagerungsrichtlinie definiert Wesentlichkeitskriterien und den Genehmigungsschritt vor Vertragsabschluss.",
+      "Die Interoperabilitätsrichtlinie enthält einen Genehmigungsmeilenstein für neue und wesentlich geänderte Vereinbarungen.",
+      "Beide Richtlinien werden nach Finalisierung der SoPs auf Abweichungen geprüft."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Steuert Genehmigungsregister, Antragsvollständigkeit und Kontakt zur Bank.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Rechtsabteilung",
+     "detail": "Prüft Gefährdungsbegründungen und Antragsformulierungen nach s138BA FSMA.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Zentrales Auslagerungsmanagement",
+     "detail": "Bewertet Wesentlichkeit geplanter Auslagerungen im Risikomanagement.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Vorstand / Aufsichtsrat",
+     "detail": "Überwacht Auslagerungen und zeichnet Anträge und Bestätigungen ab.",
+     "workload": "gering"
+    },
+    {
+     "name": "Interne Revision",
+     "detail": "Prüft Übereinstimmung von Genehmigungen und veröffentlichten Informationen.",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, bankofengland.co.uk",
+    "url": "https://www.bankofengland.co.uk/paper/2026/sop/near-final-sop-boes-approach-to-permissions-in-relation-to-ccp-rules"
+   },
+   {
+    "label": "near-final-fmi-rulebook-uk-ccps-instrument-2027",
+    "url": "https://www.bankofengland.co.uk/-/media/boe/files/paper/2026/near-final-fmi-rulebook-uk-ccps-instrument-2027.pdf"
+   },
+   {
+    "label": "conf",
+    "url": "https://www.bankofengland.co.uk/-/media/boe/files/statistics/data-collection/pl/conf.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-03",
+   "model": "sonnet",
+   "source": "HTML, 3 Quelle(n), 271303 Zeichen, gekürzt auf 89784",
+   "dropped": 0,
+   "tokens": 49109
+  }
+ },
  "ukccp-2026-11-16-near-final-statement-of-policy-the-bank-of-england-s-approach-to-tiering-non-uk": {
   "h1": "Tiering von Nicht-UK-CCPs (BoE near-final Statement of Policy)",
   "seo_title": "Tiering Nicht-UK-CCPs: BoE Statement of Policy",
