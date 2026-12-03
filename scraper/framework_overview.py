@@ -61,6 +61,12 @@ def legal_text(celex: str) -> tuple:
         headers={"Accept": "application/xhtml+xml", "Accept-Language": "deu", "User-Agent": rp.UA})
     text = rp.text_of(urllib.request.urlopen(req, timeout=120).read().decode("utf-8", "ignore"))
     start = re.search(r"HABEN FOLGENDE (VERORDNUNG|RICHTLINIE) ERLASSEN|HAT FOLGENDE (VERORDNUNG|RICHTLINIE) ERLASSEN", text)
+    if not start and celex.startswith("0") and "-" in celex:
+        # Konsolidierte Fassung: kein Erlassvermerk, der Text beginnt mit Titel/Kapitel I oder Artikel 1.
+        start = re.search(r"Artikel\s+1\s+(?=[A-ZÄÖÜ])", text)
+        if start:
+            body = re.sub(r"\s*[▼►◄][A-Z]?\d*\s*", " ", text[start.start():])
+            return body, "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:" + celex
     if not start:
         raise RuntimeError("{}: verfügender Teil nicht gefunden".format(celex))
     return text[start.start():], "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:" + celex
@@ -95,10 +101,17 @@ def load(path: str) -> dict:
         return {}
 
 
+def atomic_dump(path: str, obj) -> None:
+    """Schreibt über eine Temp-Datei, damit parallele Leser nie eine halbe Datei sehen."""
+    tmp = "{}.{}.tmp".format(path, os.getpid())
+    with io.open(tmp, "w", encoding="utf-8") as f:
+        json.dump(obj, f, ensure_ascii=False, indent=1)
+    os.replace(tmp, path)
+
+
 def save(store: dict) -> None:
     departments.apply(store)
-    with io.open(OUT, "w", encoding="utf-8") as f:
-        json.dump(dict(sorted(store.items())), f, ensure_ascii=False, indent=1)
+    atomic_dump(OUT, dict(sorted(store.items())))
 
 
 def scope_of(fw: str, data_ts: str) -> set:

@@ -32,7 +32,7 @@ export function GuidePageBody({ topic, mandates, additions, sources }: {
         <Paragraphs items={topic.intro} />
         <Sections topic={topic} level={2} />
         <Additions items={additions} />
-        <Impact impact={topic.impact} level={2} />
+        <Impact impact={topic.impact} level={2} label={topic.compareLabel ? "Umfang der Anpassung" : undefined} />
         {topic.drafts && <Drafts drafts={topic.drafts} level={2} />}
         <section id="fazit" className={SECTION}>
           <h2 className={`${H2} ${U}`}>Fazit</h2>

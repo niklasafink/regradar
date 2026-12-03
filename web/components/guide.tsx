@@ -71,7 +71,7 @@ export function Sections({ topic, level }: { topic: GuideTopic; level: 2 | 4 }) 
           <Paragraphs items={s.rule.map((p) => p.t)} />
           {s.new.map((p, n) => (
             <p key={p} className="mt-3">
-              {n === 0 && <b className="font-semibold text-slate-900">Im Vergleich zu heute: </b>}
+              {n === 0 && <b className="font-semibold text-slate-900">{topic.compareLabel ?? "Im Vergleich zu heute"}: </b>}
               {p}
             </p>
           ))}
@@ -167,13 +167,13 @@ export function Drafts({ drafts, level }: { drafts: NonNullable<GuideTopic["draf
 }
 
 /** Einordnung und Anpassungsbedarf, je Abteilung gruppiert. */
-export function Impact({ impact, level }: { impact: GuideTopic["impact"]; level: 2 | 4 }) {
+export function Impact({ impact, level, label = "Gegenüber heute" }: { impact: GuideTopic["impact"]; level: 2 | 4; label?: string }) {
   const Tag = level === 2 ? "h2" : "h4";
   return (
     <section id={level === 2 ? "impact" : undefined} className={level === 2 ? SECTION : undefined}>
       <div className={`flex flex-wrap items-center gap-x-3 gap-y-2 ${level === 4 ? "mt-6" : ""}`}>
         <Tag className={level === 2 ? `${H2} ${U}` : `${H4} !mt-0`}>Impact-Analyse</Tag>
-        <span className={`${PILL} border border-slate-300 text-slate-700`}>Gegenüber heute: {impact.verdict}</span>
+        <span className={`${PILL} border border-slate-300 text-slate-700`}>{label}: {impact.verdict}</span>
         <span className={`${PILL} ${LOAD_PILL[impact.effort]}`}>Aufwand {impact.effort}</span>
       </div>
       <p className="mt-3">{impact.text}</p>
@@ -263,7 +263,7 @@ export function GuideTopics({ guide, additions }: { guide: Guide; additions: Pla
                     <Sections topic={t} level={4} />
                     <Additions items={own} />
                     {t.drafts && <Drafts drafts={t.drafts} level={4} />}
-                    <Impact impact={t.impact} level={4} />
+                    <Impact impact={t.impact} level={4} label={t.compareLabel ? "Umfang der Anpassung" : undefined} />
                     <Paragraphs items={t.conclusion} />
                   </>
                 )}

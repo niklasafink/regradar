@@ -57,8 +57,24 @@ Antworte nur mit JSON:
 ANNEX = """
 Zusätzlich "annex": [{"kind": "Risikovariable"|"geringeres Risiko"|"erhöhtes Risiko", "area": z. B. "Kunden", "Produkte und Transaktionen", "Vertriebskanäle", "Geografie", "factors": Faktoren als ein Fließtext, vollständig, "o": [Nummern der Pflichten]}]. Die Tabelle enthält JEDEN Faktor der Anhänge; im Text darüber erklärst du nur, wie die Bank die Listen anwendet."""
 
+# Variante für Rahmenwerke ohne Vergleichstext (kein "HEUTE"): "new" sind Hinweise für die Umsetzung.
+_CMP = ("- Der Mehrwert ist der Vergleich: Je Unterkapitel sagen die Absätze \"new\", was gegenüber HEUTE neu, strenger, milder oder unverändert ist. "
+        "Vergleiche den Inhalt konkret (alte gegen neue Schwelle, Frist, Pflicht). Behaupte \"neu\" nur, wenn HEUTE die Pflicht nicht enthält; "
+        "bist du nicht sicher, dass die vorgelegten Normen den Punkt abschließend regeln, schreibe, was die AMLR ausdrücklicher oder genauer regelt, "
+        "statt \"bisher gibt es das nicht\".")
+_NB = ("- Der Mehrwert sind die Hinweise für die Umsetzung: Je Unterkapitel sagen die Absätze \"new\", worauf die Bank bei der Umsetzung achten muss, "
+       "was leicht übersehen wird und wie die Regeln zusammenspielen: Ausnahmen und Erleichterungen (etwa Proportionalität, Konzernprivilegien), "
+       "Abgrenzungen zu anderen Pflichten, Übergangs- und Anwendungsfristen, Pflichten, die erst durch Standards oder nationales Recht konkretisiert werden. "
+       "Nur aus den Artikeln ableiten. Behaupte nie, was gegenüber früherem Recht neu sei: Vergleichsquellen liegen nicht vor.")
+assert _CMP in WRITE
+WRITE_NB = (WRITE.replace(_CMP, _NB)
+            .replace("Kapitel eines Umsetzungsleitfadens im Stil", "Kapitel eines Umsetzungsleitfadens für ein Finanzinstitut im Stil")
+            .replace("HEUTE (geltendes deutsches Recht).", "HEUTE (hier nicht vorhanden).")
+            .replace("Vergleich mit heute]", "Hinweise für die Umsetzung]")
+            .replace('"neu"|"wesentlich geändert"|"überwiegend bekannt"', '"umfangreich"|"mittel"|"überschaubar"'))
+
 CHECK = """Du bist die strenge Prüfstelle eines Compliance-Leitfadens. Prüfe ENTWURF Satz für Satz gegen PFLICHTEN, ARTIKEL und HEUTE.
-Suche: (1) falsche, verschärfte oder verkürzte Aussagen, vor allem verlorene Ausnahmen, Bedingungen, "grundsätzlich", Fristen, Schwellen; (2) falsche Vergleiche mit dem geltenden Recht, insbesondere "neu", obwohl HEUTE die Pflicht schon enthält; (3) Aussagen ohne Grundlage in den Quellen; (4) Anpassungsbedarf, der aus den Quellen nicht folgt oder mehr verlangt als das Recht, ohne das als Vorschlag erkennbar zu machen; (5) fehlende Pflichten.
+Suche: (1) falsche, verschärfte oder verkürzte Aussagen, vor allem verlorene Ausnahmen, Bedingungen, "grundsätzlich", Fristen, Schwellen; (2) falsche Vergleiche mit dem geltenden Recht, insbesondere "neu", obwohl HEUTE die Pflicht schon enthält, oder ohne HEUTE jede Behauptung, etwas sei gegenüber früherem Recht neu; (3) Aussagen ohne Grundlage in den Quellen; (4) Anpassungsbedarf, der aus den Quellen nicht folgt oder mehr verlangt als das Recht, ohne das als Vorschlag erkennbar zu machen; (5) fehlende Pflichten.
 """ + STYLE + """
 Antworte nur mit JSON:
 {"fixes": [{"old": wörtlicher, im Entwurf genau so vorkommender Textausschnitt (ganzer Satz), "new": korrigierter Satz oder "" zum Streichen, "why": kurz}],
@@ -93,7 +109,7 @@ def law_paragraphs(key: str) -> dict:
 
 def today_law(topic: dict, laws: dict) -> str:
     parts = []
-    for key in ("gwg", "kwg"):
+    for key in laws:
         for n in topic.get(key, "").split():
             if n not in laws[key]:
                 raise RuntimeError("{} § {} fehlt".format(key, n))
@@ -115,7 +131,7 @@ def sources_of(topic: dict, plan: dict, base: str, acts: dict, laws: dict) -> tu
     texts = "\n\n".join(act["articles"][n] for n in nums if n in act["articles"])
     if topic.get("annex"):
         texts += "\n\n" + act["text"][act["text"].rfind("ANHANG I "):][:15000]
-    if len(texts) < 1500 or not duties:
+    if len(texts) < 300 or not duties:
         raise RuntimeError("Quelle fehlt: " + topic["id"])
     return duties, texts, today_law(topic, laws)
 
@@ -165,35 +181,48 @@ def add_paragraphs(chapter: dict, items: list) -> None:
             chapter["sections"][i]["rule"].append({"t": a["t"], "o": a.get("o", [])})
 
 
+def norm_area(area: str) -> str:
+    a = (area or "").lower()
+    for key, name in (("daten", "IT und Daten"), ("it", "IT und Daten"), ("ikt", "IT und Daten"), ("system", "IT und Daten"),
+                      ("kontroll", "Kontrolle"), ("prozess", "Prozess"), ("polic", "Policy"), ("richtlin", "Policy"),
+                      ("vertrag", "Policy"), ("organisation", "Prozess")):
+        if key in a:
+            return name
+    return area
+
+
 def clean_rows(chapter: dict) -> None:
-    """Leere Zeilen (auch nach Streichungen der Prüfstufe) entfernen."""
+    """Leere Zeilen (auch nach Streichungen der Prüfstufe) entfernen, Bereichsnamen vereinheitlichen."""
     chapter["impact"]["rows"] = [r for r in chapter["impact"]["rows"] if r.get("todo", "").strip()]
+    for r in chapter["impact"]["rows"]:
+        if r.get("area") not in AREAS:
+            r["area"] = norm_area(r.get("area", ""))
 
 
-def valid(chapter: dict, topic: dict) -> None:
+def valid(chapter: dict, topic: dict, nb: bool = False) -> None:
     if [s.get("heading") for s in chapter["sections"]] != [s[0] for s in topic["sections"]]:
         raise RuntimeError("Unterkapitel weichen ab: " + topic["id"])
     if any(not s.get("rule") or not s.get("new") for s in chapter["sections"]):
         raise RuntimeError("Unterkapitel ohne Inhalt: " + topic["id"])
     rows = chapter["impact"]["rows"]
-    if not rows or any(r.get("area") not in AREAS or not r.get("todo") or not r.get("department") for r in rows):
-        raise RuntimeError("Anpassungsbedarf unvollständig: " + topic["id"])
+    if (not rows and not nb) or any(r.get("area") not in AREAS or not r.get("todo") or not r.get("department") for r in rows):
+        raise RuntimeError("Anpassungsbedarf unvollständig: " + topic["id"] + " " + json.dumps([r for r in rows if r.get("area") not in AREAS or not r.get("todo") or not r.get("department")], ensure_ascii=False)[:600])
     if topic.get("annex") and not chapter.get("annex"):
         raise RuntimeError("Anhang-Tabelle fehlt")
 
 
-def chapter_of(fw: str, topic: dict, plan: dict, acts: dict, laws: dict) -> tuple:
+def chapter_of(fw: str, topic: dict, plan: dict, acts: dict, laws: dict, nb: bool = False) -> tuple:
     duties, texts, today = sources_of(topic, plan, fd.CONFIG[fw]["base"], acts, laws)
     source = "PFLICHTEN:\n{}\n\nARTIKEL:\n{}\n\nHEUTE:\n{}".format(
-        "\n".join("{}. {}".format(i, d) for i, d in enumerate(duties)), texts, today)
+        "\n".join("{}. {}".format(i, d) for i, d in enumerate(duties)), texts, today or "(kein Vergleichstext)")
     head = "THEMA:\n" + json.dumps({"title": topic["title"], "refs": topic["refs"],
                                     "sections": [{"heading": h, "refs": r} for h, r in topic["sections"]]}, ensure_ascii=False)
     required = ("summary", "intro", "sections", "impact", "conclusion", "short")
-    chapter = fd.cached(fw, WRITE + (ANNEX if topic.get("annex") else ""), head + "\n\n" + source, required)
+    chapter = fd.cached(fw, (WRITE_NB if nb else WRITE) + (ANNEX if topic.get("annex") else ""), head + "\n\n" + source, required)
     for s, (heading, refs) in zip(chapter["sections"], topic["sections"]):
         s.update(heading=heading if s.get("heading", "").strip() == heading else s.get("heading"), refs=refs)
     clean_rows(chapter)
-    valid(chapter, topic)
+    valid(chapter, topic, nb)
 
     check = fd.cached(fw, CHECK, source + "\n\nENTWURF:\n" + json.dumps(chapter, ensure_ascii=False), ("fixes", "add"))
     notes = []
@@ -230,6 +259,8 @@ def chapter_of(fw: str, topic: dict, plan: dict, acts: dict, laws: dict) -> tupl
         out["duties"] = len(duties)
     if topic.get("page"):
         out["page"] = topic["page"]
+    if nb:
+        out["compareLabel"] = "Hinweise zur Umsetzung"
     out.update(chapter)
     return out, notes
 
@@ -246,6 +277,10 @@ Nur Fakten aus den Kapiteln. Antworte nur mit JSON:
 """ + departments.PROMPT
 
 
+OVERALL_NB = (OVERALL.replace("was sich gegenüber dem GwG grundlegend ändert", "worauf es bei der Umsetzung insgesamt ankommt: Reihenfolge, Schnittstellen zwischen den Themen, Fristen, Schwerpunkte; nur aus den Kapiteln")
+              .replace("Einleitung der Hauptseite eines Umsetzungsleitfadens", "Einleitung der Hauptseite eines Umsetzungsleitfadens für ein Finanzinstitut"))
+
+
 def build(fw: str, only: list) -> None:
     spec = json.load(open(SPEC, encoding="utf-8"))[fw]
     plan = fo.load(fo.OUT)[fw]
@@ -254,11 +289,12 @@ def build(fw: str, only: list) -> None:
     for celex in cfg["mandate_acts"]:
         text, url = fo.legal_text(celex)
         acts[celex] = {"text": text, "url": url, "articles": fd.split_articles(text)}
-    laws = {key: law_paragraphs(key) for key in LAWS}
+    nb = spec.get("laws") == []
+    laws = {} if nb else {key: law_paragraphs(key) for key in LAWS}
     topics = [t for t in spec["topics"] if not only or t["id"] in only]
     done, log, failed = {}, {}, []
     with cf.ThreadPoolExecutor(max_workers=3) as pool:
-        futures = {pool.submit(chapter_of, fw, t, plan, acts, laws): t for t in topics}
+        futures = {pool.submit(chapter_of, fw, t, plan, acts, laws, nb): t for t in topics}
         for future in cf.as_completed(futures):
             t = futures[future]
             try:
@@ -282,7 +318,7 @@ def build(fw: str, only: list) -> None:
     ids = {c["id"] for c in ordered}
     if any(i not in by_id or by_id[i]["topic"] not in ids for i in range(len(mandates))):
         raise RuntimeError("RTS-Zuordnung unvollständig")
-    overall = fd.cached(fw, OVERALL, "KAPITEL:\n" + json.dumps(
+    overall = fd.cached(fw, OVERALL_NB if nb else OVERALL, "KAPITEL:\n" + json.dumps(
         [{"title": c["title"], "short": c["short"], "impact": c["impact"]} for c in ordered], ensure_ascii=False),
         ("summary", "changes", "departments"))
     overall["departments"] = departments.rename(
@@ -290,11 +326,11 @@ def build(fw: str, only: list) -> None:
 
     store = fo.load(OUT)
     store[fw] = {**overall, "groups": spec["groups"], "topics": ordered,
+                 **({"changesTitle": "Worauf es bei der Umsetzung ankommt", "compareLabel": "Hinweise zur Umsetzung"} if nb else {}),
                  "mandates": [{**m, "topic": by_id[i]["topic"], "subject": by_id[i]["subject"]} for i, m in enumerate(mandates)],
-                 "laws": [{"label": "{} auf gesetze-im-internet.de".format(v[2]),
+                 "laws": [] if nb else [{"label": "{} auf gesetze-im-internet.de".format(v[2]),
                            "url": "https://www.gesetze-im-internet.de/{}/".format(v[0])} for v in LAWS.values()]}
-    with open(OUT, "w", encoding="utf-8") as f:
-        json.dump(store, f, ensure_ascii=False, indent=1)
+    fo.atomic_dump(OUT, store)
     print("geschrieben: {} Themen".format(len(ordered)))
 
 

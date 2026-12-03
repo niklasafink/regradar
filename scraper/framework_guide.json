@@ -1,58 +1,4702 @@
 {
  "amla": {
-  "groups": {"A": "Organisation und Risikosteuerung", "B": "Kundensorgfaltspflichten", "C": "Besondere Risikofälle", "D": "Meldungen, Daten und eigene Pflichten", "E": "Aufsicht"},
+  "groups": {
+   "A": "Organisation und Risikosteuerung",
+   "B": "Kundensorgfaltspflichten",
+   "C": "Besondere Risikofälle",
+   "D": "Meldungen, Daten und eigene Pflichten",
+   "E": "Aufsicht"
+  },
   "topics": [
-   {"id": "governance", "group": "A", "plan": 0, "title": "Governance und Compliance-Funktionen", "refs": "Art. 11", "gwg": "4 7", "kwg": "25h",
-    "sections": [["Compliance-Manager im Leitungsorgan", "Art. 11"], ["Geldwäschebeauftragter: Aufgaben, Stellung und Ressourcen", "Art. 11"]],
-    "page": {"slug": "amlr-compliance-manager-geldwaeschebeauftragter", "title": "Compliance-Manager und Geldwäschebeauftragter nach AMLR: Was sich gegenüber § 7 GwG ändert", "teaser": "Hier steht, was Compliance-Manager und Geldwäschebeauftragter künftig im Einzelnen leisten müssen, welche Berichtswege gelten und was bei einer Abberufung zu beachten ist. Lesenswert, bevor Sie Rollenbeschreibungen, Geschäftsordnung oder Berichtskalender ändern.", "button": "Rollen und Berichtswege prüfen"}},
-   {"id": "risikoanalyse", "group": "A", "plan": 1, "title": "Risikoanalyse und internes Regelwerk", "refs": "Art. 9, 10, Anh. I bis III", "gwg": "4 5 6", "kwg": "25h",
-    "sections": [["Anforderungen an Strategien, Verfahren und Kontrollen", "Art. 9"], ["Unternehmensweite Risikobewertung", "Art. 10"], ["Neue Produkte, Technologien und Märkte", "Art. 10 Abs. 1"], ["Risikovariablen und Risikofaktoren", "Anh. I bis III"]],
+   {
+    "id": "governance",
+    "group": "A",
+    "plan": 0,
+    "title": "Governance und Compliance-Funktionen",
+    "refs": "Art. 11",
+    "gwg": "4 7",
+    "kwg": "25h",
+    "sections": [
+     [
+      "Compliance-Manager im Leitungsorgan",
+      "Art. 11"
+     ],
+     [
+      "Geldwäschebeauftragter: Aufgaben, Stellung und Ressourcen",
+      "Art. 11"
+     ]
+    ],
+    "page": {
+     "slug": "amlr-compliance-manager-geldwaeschebeauftragter",
+     "title": "Compliance-Manager und Geldwäschebeauftragter nach AMLR: Was sich gegenüber § 7 GwG ändert",
+     "teaser": "Hier steht, was Compliance-Manager und Geldwäschebeauftragter künftig im Einzelnen leisten müssen, welche Berichtswege gelten und was bei einer Abberufung zu beachten ist. Lesenswert, bevor Sie Rollenbeschreibungen, Geschäftsordnung oder Berichtskalender ändern.",
+     "button": "Rollen und Berichtswege prüfen"
+    }
+   },
+   {
+    "id": "risikoanalyse",
+    "group": "A",
+    "plan": 1,
+    "title": "Risikoanalyse und internes Regelwerk",
+    "refs": "Art. 9, 10, Anh. I bis III",
+    "gwg": "4 5 6",
+    "kwg": "25h",
+    "sections": [
+     [
+      "Anforderungen an Strategien, Verfahren und Kontrollen",
+      "Art. 9"
+     ],
+     [
+      "Unternehmensweite Risikobewertung",
+      "Art. 10"
+     ],
+     [
+      "Neue Produkte, Technologien und Märkte",
+      "Art. 10 Abs. 1"
+     ],
+     [
+      "Risikovariablen und Risikofaktoren",
+      "Anh. I bis III"
+     ]
+    ],
     "annex": true,
-    "page": {"slug": "amlr-risikoanalyse", "title": "AMLR-Risikoanalyse: Was sich gegenüber § 5 GwG ändert", "teaser": "Hier steht, was Risikobewertung und internes Regelwerk künftig enthalten müssen, wer sie billigt und wann neue Produkte vorab zu bewerten sind. Dazu eine Tabelle mit den Risikofaktoren der Anhänge, mit der Sie Ihre heutige Risikoanalyse auf Lücken prüfen können.", "button": "Risikoanalyse auf Lücken prüfen"}},
-   {"id": "personal", "group": "A", "plan": 2, "title": "Schulung, Mitarbeiterintegrität und Hinweisgeber", "refs": "Art. 12 bis 14", "gwg": "6 53", "kwg": "",
-    "sections": [["Schulung", "Art. 12"], ["Integritätsprüfung und Interessenkonflikte", "Art. 13"], ["Hinweisgeberschutz", "Art. 14"]]},
-   {"id": "gruppe", "group": "A", "plan": 3, "title": "Gruppe, Drittländer und Auslandstätigkeit", "refs": "Art. 8, 16, 17", "gwg": "5 9", "kwg": "25l",
-    "sections": [["Gruppenweite Vorgaben und Informationsaustausch", "Art. 16"], ["Standorte in Drittländern", "Art. 17"], ["Tätigkeit in anderen Mitgliedstaaten", "Art. 8"]]},
-   {"id": "auslagerung", "group": "A", "plan": 4, "title": "Auslagerung und Rückgriff auf Dritte", "refs": "Art. 18, 48 bis 50", "gwg": "6 7 17", "kwg": "25h",
-    "sections": [["Voraussetzungen und Verantwortung der Auslagerung", "Art. 18 Abs. 1 bis 5"], ["Grenzen der Auslagerung", "Art. 18 Abs. 3, 6 und 7"], ["Bleibt die Funktion des Geldwäschebeauftragten auslagerbar?", "Art. 11, 18"], ["Sorgfaltspflichten durch andere Verpflichtete", "Art. 48"], ["Informationen beschaffen und vertraglich sichern", "Art. 49"]],
+    "page": {
+     "slug": "amlr-risikoanalyse",
+     "title": "AMLR-Risikoanalyse: Was sich gegenüber § 5 GwG ändert",
+     "teaser": "Hier steht, was Risikobewertung und internes Regelwerk künftig enthalten müssen, wer sie billigt und wann neue Produkte vorab zu bewerten sind. Dazu eine Tabelle mit den Risikofaktoren der Anhänge, mit der Sie Ihre heutige Risikoanalyse auf Lücken prüfen können.",
+     "button": "Risikoanalyse auf Lücken prüfen"
+    }
+   },
+   {
+    "id": "personal",
+    "group": "A",
+    "plan": 2,
+    "title": "Schulung, Mitarbeiterintegrität und Hinweisgeber",
+    "refs": "Art. 12 bis 14",
+    "gwg": "6 53",
+    "kwg": "",
+    "sections": [
+     [
+      "Schulung",
+      "Art. 12"
+     ],
+     [
+      "Integritätsprüfung und Interessenkonflikte",
+      "Art. 13"
+     ],
+     [
+      "Hinweisgeberschutz",
+      "Art. 14"
+     ]
+    ]
+   },
+   {
+    "id": "gruppe",
+    "group": "A",
+    "plan": 3,
+    "title": "Gruppe, Drittländer und Auslandstätigkeit",
+    "refs": "Art. 8, 16, 17",
+    "gwg": "5 9",
+    "kwg": "25l",
+    "sections": [
+     [
+      "Gruppenweite Vorgaben und Informationsaustausch",
+      "Art. 16"
+     ],
+     [
+      "Standorte in Drittländern",
+      "Art. 17"
+     ],
+     [
+      "Tätigkeit in anderen Mitgliedstaaten",
+      "Art. 8"
+     ]
+    ]
+   },
+   {
+    "id": "auslagerung",
+    "group": "A",
+    "plan": 4,
+    "title": "Auslagerung und Rückgriff auf Dritte",
+    "refs": "Art. 18, 48 bis 50",
+    "gwg": "6 7 17",
+    "kwg": "25h",
+    "sections": [
+     [
+      "Voraussetzungen und Verantwortung der Auslagerung",
+      "Art. 18 Abs. 1 bis 5"
+     ],
+     [
+      "Grenzen der Auslagerung",
+      "Art. 18 Abs. 3, 6 und 7"
+     ],
+     [
+      "Bleibt die Funktion des Geldwäschebeauftragten auslagerbar?",
+      "Art. 11, 18"
+     ],
+     [
+      "Sorgfaltspflichten durch andere Verpflichtete",
+      "Art. 48"
+     ],
+     [
+      "Informationen beschaffen und vertraglich sichern",
+      "Art. 49"
+     ]
+    ],
     "extra_articles": "Art. 11",
-    "page": {"slug": "amlr-auslagerung-geldwaeschepraevention", "title": "Geldwäsche-Auslagerung nach AMLR: Was Banken nicht mehr abgeben dürfen", "teaser": "Hier steht, welche Aufgaben nicht mehr ausgelagert werden dürfen, was für den Geldwäschebeauftragten gilt und was Verträge mit Dienstleistern und Dritten regeln müssen. Lesenswert, um bestehende Auslagerungen rechtzeitig umzustellen.", "button": "Eigene Auslagerungen prüfen"}},
-   {"id": "sorgfalt", "group": "B", "plan": 5, "title": "Auslöser, Kernmaßnahmen und Abbruch der Sorgfaltsprüfung", "refs": "Art. 19 bis 21, 25", "gwg": "10 11 14 15", "kwg": "25i 25k",
-    "sections": [["Auslöser und Schwellenwerte", "Art. 19"], ["Pflichtprogramm der Sorgfalt", "Art. 20"], ["Zweck und Art der Geschäftsbeziehung", "Art. 25"], ["Ablehnung und Beendigung", "Art. 21"]],
-    "page": {"slug": "amlr-kundensorgfaltspflichten", "title": "Kundensorgfaltspflichten nach AMLR: Neue Schwellenwerte und Pflichten ab 2027", "teaser": "Hier steht, ab welchen Beträgen und Anlässen Sorgfaltspflichten greifen, was das Pflichtprogramm umfasst und wann die Bank ein Geschäft ablehnen oder beenden muss. Damit passen Sie Schwellenwerte, Onboarding und Arbeitsanweisungen an.", "button": "Neue Schwellen und Pflichten ansehen"}},
-   {"id": "identifizierung", "group": "B", "plan": 6, "title": "Identifizierung und Verifizierung", "refs": "Art. 22, 23", "gwg": "10 11 12 13", "kwg": "",
-    "sections": [["Pflichtangaben je Kundentyp", "Art. 22 Abs. 1 und 3 bis 5"], ["Wege der Überprüfung: Ausweisdokument und elektronische Identifizierung", "Art. 22 Abs. 6"], ["Was für Videoident und andere Fernverfahren gilt", "Art. 22 Abs. 6"], ["Zeitpunkt der Überprüfung", "Art. 23 Abs. 1 bis 3"]],
-    "page": {"slug": "amlr-identifizierung-videoident-eid", "title": "KYC nach AMLR: Kundendaten, Videoident und eID ab 2027", "teaser": "Hier steht, welche Angaben je Kundentyp Pflicht sind, welche Wege der Überprüfung zulässig bleiben und was für Videoident und eID gilt. Damit sehen Sie, welche Datenfelder und Onboarding-Strecken Sie ändern müssen.", "button": "Datenfelder und Verfahren prüfen"}},
-   {"id": "eigentuemer", "group": "B", "plan": 7, "title": "Wirtschaftliche Eigentümer und Register", "refs": "Art. 22, 23, 24, 51 bis 61, 67", "gwg": "3 11 19 20 21 23a", "kwg": "",
-    "sections": [["Eigentumsbeteiligung", "Art. 51, 52"], ["Kontrolle und mehrstufige Strukturen", "Art. 53 bis 55"], ["Stiftungen, Trusts und Fonds", "Art. 57 bis 61"], ["Erheben und Verifizieren", "Art. 22 Abs. 2 und 7, Art. 23 Abs. 4"], ["Registerabgleich und Unstimmigkeitsmeldung", "Art. 24, 67"]],
-    "page": {"slug": "amlr-wirtschaftlicher-eigentuemer-transparenzregister", "title": "Wirtschaftliche Eigentümer nach AMLR: 25-Prozent-Grenze, Kontrolle und Transparenzregister", "teaser": "Hier steht, wie Beteiligungsketten zu berechnen sind, wann Kontrolle zählt, was für Stiftungen, Trusts und Fonds gilt und wann eine Unstimmigkeit zu melden ist. Lesenswert, bevor Sie Ermittlungslogik und KYC-Bestand an die 25-Prozent-Grenze anpassen.", "button": "Ermittlung Schritt für Schritt ansehen"}},
-   {"id": "monitoring", "group": "B", "plan": 8, "title": "Monitoring, Aktualisierung und Sanktionsprüfung", "refs": "Art. 20, 26, 27", "gwg": "10 15", "kwg": "25h",
-    "sections": [["Laufende Überwachung", "Art. 26"], ["Aktualisierung der Kundendaten", "Art. 26"], ["Sanktionsprüfung", "Art. 20 Abs. 1 Buchst. d"], ["Aufzeichnungen bei Sanktionsbezug", "Art. 27"]],
-    "page": {"slug": "amlr-kyc-aktualisierung-monitoring", "title": "KYC-Aktualisierung nach AMLR: Neue Fristen und laufende Überwachung", "teaser": "Hier steht, bis wann Kundendaten je Risikostufe zu aktualisieren sind, welche Anlässe eine Prüfung auslösen und was für Sanktionsprüfung und Aufzeichnungen gilt. Damit planen Sie Aktualisierungsturnus und Altbestand.", "button": "Fristen für den Kundenbestand ansehen"}},
-   {"id": "sdd-edd", "group": "C", "plan": 9, "title": "Vereinfachte und verstärkte Sorgfalt, Drittländer", "refs": "Art. 29 bis 31, 33 bis 35, 41", "gwg": "14 15", "kwg": "25k",
-    "sections": [["Vereinfachte Sorgfalt", "Art. 33"], ["Verstärkte Sorgfalt", "Art. 34"], ["Hochrisikoländer und Gegenmaßnahmen", "Art. 29 bis 31, 35"], ["Aufenthaltsrechte gegen Investitionen", "Art. 41"]]},
-   {"id": "pep", "group": "C", "plan": 10, "title": "Politisch exponierte Personen", "refs": "Art. 2, 42 bis 47", "gwg": "1 15", "kwg": "",
-    "sections": [["Wer erfasst ist", "Art. 2 Abs. 1 Nr. 34 bis 36, Art. 46"], ["Maßnahmen und Nachlauf", "Art. 42, 45"], ["Versicherungsbegünstigte", "Art. 44, 47"]]},
-   {"id": "korrespondenz", "group": "C", "plan": 11, "title": "Korrespondenzbeziehungen, Krypto und Anonymität", "refs": "Art. 36 bis 40, 79", "gwg": "15", "kwg": "25i 25k 25m",
-    "sections": [["Korrespondenzbeziehungen", "Art. 36, 38, 39"], ["Krypto-Korrespondenz und selbst gehostete Adressen", "Art. 37, 40"], ["Verbot anonymer Konten und Instrumente", "Art. 79 Abs. 1 und 2"]]},
-   {"id": "verdachtsmeldung", "group": "D", "plan": 12, "title": "Verdachtsmeldungen und Bargeldgrenze", "refs": "Art. 69, 71 bis 74, 80", "gwg": "10 43 44 45 46 47 48 49", "kwg": "",
-    "sections": [["Meldepflicht und Antwortfristen", "Art. 69"], ["Transaktionsstopp", "Art. 71"], ["Haftungsschutz und Weitergabeverbot", "Art. 72, 73"], ["Schwellenmeldungen", "Art. 74"], ["Bargeldobergrenze", "Art. 80"]],
-    "page": {"slug": "amlr-verdachtsmeldung-transaktionsstopp", "title": "Verdachtsmeldung und Transaktionsstopp nach AMLR: Fristen, Pflichten, Bargeldgrenze", "teaser": "Hier steht, wann zu melden ist, welche Antwortfristen die FIU setzt, wann eine Transaktion warten muss und welche Schwellenmeldungen ohne Verdacht hinzukommen. Lesenswert, um Meldeprozess und Zahlungsstopp fristfest aufzusetzen.", "button": "Meldefristen und Stopp-Regeln ansehen"}},
-   {"id": "partnerschaften", "group": "D", "plan": 13, "title": "Informationspartnerschaften", "refs": "Art. 69, 75", "gwg": "47", "kwg": "",
-    "sections": [["Voraussetzungen und Datenaustausch", "Art. 75"], ["Verdachtsfälle aus der Partnerschaft", "Art. 69 Abs. 8 und 9"]]},
-   {"id": "datenschutz", "group": "D", "plan": 14, "title": "Datenschutz, Automatisierung und Aufbewahrung", "refs": "Art. 76 bis 78", "gwg": "6 8 11a", "kwg": "",
-    "sections": [["Sensible Daten und automatisierte Entscheidungen", "Art. 76"], ["Aufbewahrung und Löschung", "Art. 77"], ["Auskunft gegenüber Behörden", "Art. 78"]]},
-   {"id": "transparenz", "group": "D", "plan": 15, "title": "Eigene Transparenzpflichten und Inhaberaktien", "refs": "Art. 62 bis 68, 79", "gwg": "19 20 21", "kwg": "",
-    "sections": [["Angaben zum eigenen wirtschaftlichen Eigentum", "Art. 62 bis 65"], ["Nominelle Anteilseigner und ausländische Rechtsträger", "Art. 66 bis 68"], ["Inhaberaktien", "Art. 79 Abs. 3"]]},
-   {"id": "amla-aufsicht", "group": "E", "plan": 16, "celex": "32024R1620", "title": "Direkte Aufsicht durch die AMLA", "refs": "AMLA-VO Art. 5, 6, 11 bis 29, 77, 106", "gwg": "50 51", "kwg": "",
-    "sections": [["Auswahl der Institute", "AMLA-VO Art. 12 bis 14, 106"], ["Aufsichtsteams und Prüfungsbefugnisse", "AMLA-VO Art. 5, 6, 16 bis 20"], ["Maßnahmen, Geldbußen und Rechtsschutz", "AMLA-VO Art. 21 bis 29"], ["Datenerhebungen und Gebühren", "AMLA-VO Art. 11, 77"]],
-    "page": {"slug": "amla-direktaufsicht-banken", "title": "AMLA-Direktaufsicht: Welche Banken ausgewählt werden und wie sie sich vorbereiten", "teaser": "Hier steht, nach welchen Kriterien die AMLA Institute auswählt, welche Befugnisse und Geldbußen sie hat und welche Daten und Gebühren anfallen. Damit klären Sie, ob Ihr Haus betroffen sein kann und was vorzubereiten ist.", "button": "Betroffenheit prüfen"}},
-   {"id": "nationale-aufsicht", "group": "E", "plan": 17, "celex": "32024L1640", "title": "Nationale Aufsicht, Register und Sanktionen nach der 6. Geldwäscherichtlinie", "refs": "RL (EU) 2024/1640", "gwg": "20 21 23 40 51 52 53 56 57", "kwg": "",
-    "sections": [["Aufsicht", "Art. 6, 37, 39 bis 41, 46, 54"], ["Register und Registerzugang", "Art. 10 bis 13, 16"], ["Befugnisse der Meldestelle", "Art. 21, 23 bis 26, 28"], ["Bußgelder und Maßnahmen", "Art. 53, 55 bis 58"], ["Hinweisgeberkanal der Aufsicht", "Art. 60"]]},
-   {"id": "sanktionsumgehung", "group": "A", "cross": true, "title": "Umgehung gezielter finanzieller Sanktionen", "refs": "Art. 9, 10, 20, 26", "gwg": "4 5 6 10", "kwg": "25h",
-    "from": {"1": "Sanktion", "5": "Sanktion", "8": "Sanktion"}, "extra_articles": "Art. 2, 9, 10, 11, 20, 26, 27",
-    "sections": [["Was gezielte finanzielle Sanktionen sind", "Art. 2"], ["Risikobewertung", "Art. 10"], ["Interne Sicherungsmaßnahmen", "Art. 9"], ["Sorgfaltspflichten und Sanktionsprüfung", "Art. 20, 26, 27"], ["Rolle der Compliance-Funktion", "Art. 11"]],
-    "page": {"slug": "amlr-sanktionsumgehung", "title": "Sanktionsumgehung unter der AMLR: Was Banken zusätzlich zum Screening leisten müssen", "teaser": "Hier steht, wie das Umgehungsrisiko in Risikobewertung, Sicherungsmaßnahmen und Sanktionsprüfung gehört. Lesenswert, wenn Ihre Bank Sanktionen bisher vor allem über das Listenscreening abdeckt.", "button": "Lücken über das Screening hinaus finden"}}
+    "page": {
+     "slug": "amlr-auslagerung-geldwaeschepraevention",
+     "title": "Geldwäsche-Auslagerung nach AMLR: Was Banken nicht mehr abgeben dürfen",
+     "teaser": "Hier steht, welche Aufgaben nicht mehr ausgelagert werden dürfen, was für den Geldwäschebeauftragten gilt und was Verträge mit Dienstleistern und Dritten regeln müssen. Lesenswert, um bestehende Auslagerungen rechtzeitig umzustellen.",
+     "button": "Eigene Auslagerungen prüfen"
+    }
+   },
+   {
+    "id": "sorgfalt",
+    "group": "B",
+    "plan": 5,
+    "title": "Auslöser, Kernmaßnahmen und Abbruch der Sorgfaltsprüfung",
+    "refs": "Art. 19 bis 21, 25",
+    "gwg": "10 11 14 15",
+    "kwg": "25i 25k",
+    "sections": [
+     [
+      "Auslöser und Schwellenwerte",
+      "Art. 19"
+     ],
+     [
+      "Pflichtprogramm der Sorgfalt",
+      "Art. 20"
+     ],
+     [
+      "Zweck und Art der Geschäftsbeziehung",
+      "Art. 25"
+     ],
+     [
+      "Ablehnung und Beendigung",
+      "Art. 21"
+     ]
+    ],
+    "page": {
+     "slug": "amlr-kundensorgfaltspflichten",
+     "title": "Kundensorgfaltspflichten nach AMLR: Neue Schwellenwerte und Pflichten ab 2027",
+     "teaser": "Hier steht, ab welchen Beträgen und Anlässen Sorgfaltspflichten greifen, was das Pflichtprogramm umfasst und wann die Bank ein Geschäft ablehnen oder beenden muss. Damit passen Sie Schwellenwerte, Onboarding und Arbeitsanweisungen an.",
+     "button": "Neue Schwellen und Pflichten ansehen"
+    }
+   },
+   {
+    "id": "identifizierung",
+    "group": "B",
+    "plan": 6,
+    "title": "Identifizierung und Verifizierung",
+    "refs": "Art. 22, 23",
+    "gwg": "10 11 12 13",
+    "kwg": "",
+    "sections": [
+     [
+      "Pflichtangaben je Kundentyp",
+      "Art. 22 Abs. 1 und 3 bis 5"
+     ],
+     [
+      "Wege der Überprüfung: Ausweisdokument und elektronische Identifizierung",
+      "Art. 22 Abs. 6"
+     ],
+     [
+      "Was für Videoident und andere Fernverfahren gilt",
+      "Art. 22 Abs. 6"
+     ],
+     [
+      "Zeitpunkt der Überprüfung",
+      "Art. 23 Abs. 1 bis 3"
+     ]
+    ],
+    "page": {
+     "slug": "amlr-identifizierung-videoident-eid",
+     "title": "KYC nach AMLR: Kundendaten, Videoident und eID ab 2027",
+     "teaser": "Hier steht, welche Angaben je Kundentyp Pflicht sind, welche Wege der Überprüfung zulässig bleiben und was für Videoident und eID gilt. Damit sehen Sie, welche Datenfelder und Onboarding-Strecken Sie ändern müssen.",
+     "button": "Datenfelder und Verfahren prüfen"
+    }
+   },
+   {
+    "id": "eigentuemer",
+    "group": "B",
+    "plan": 7,
+    "title": "Wirtschaftliche Eigentümer und Register",
+    "refs": "Art. 22, 23, 24, 51 bis 61, 67",
+    "gwg": "3 11 19 20 21 23a",
+    "kwg": "",
+    "sections": [
+     [
+      "Eigentumsbeteiligung",
+      "Art. 51, 52"
+     ],
+     [
+      "Kontrolle und mehrstufige Strukturen",
+      "Art. 53 bis 55"
+     ],
+     [
+      "Stiftungen, Trusts und Fonds",
+      "Art. 57 bis 61"
+     ],
+     [
+      "Erheben und Verifizieren",
+      "Art. 22 Abs. 2 und 7, Art. 23 Abs. 4"
+     ],
+     [
+      "Registerabgleich und Unstimmigkeitsmeldung",
+      "Art. 24, 67"
+     ]
+    ],
+    "page": {
+     "slug": "amlr-wirtschaftlicher-eigentuemer-transparenzregister",
+     "title": "Wirtschaftliche Eigentümer nach AMLR: 25-Prozent-Grenze, Kontrolle und Transparenzregister",
+     "teaser": "Hier steht, wie Beteiligungsketten zu berechnen sind, wann Kontrolle zählt, was für Stiftungen, Trusts und Fonds gilt und wann eine Unstimmigkeit zu melden ist. Lesenswert, bevor Sie Ermittlungslogik und KYC-Bestand an die 25-Prozent-Grenze anpassen.",
+     "button": "Ermittlung Schritt für Schritt ansehen"
+    }
+   },
+   {
+    "id": "monitoring",
+    "group": "B",
+    "plan": 8,
+    "title": "Monitoring, Aktualisierung und Sanktionsprüfung",
+    "refs": "Art. 20, 26, 27",
+    "gwg": "10 15",
+    "kwg": "25h",
+    "sections": [
+     [
+      "Laufende Überwachung",
+      "Art. 26"
+     ],
+     [
+      "Aktualisierung der Kundendaten",
+      "Art. 26"
+     ],
+     [
+      "Sanktionsprüfung",
+      "Art. 20 Abs. 1 Buchst. d"
+     ],
+     [
+      "Aufzeichnungen bei Sanktionsbezug",
+      "Art. 27"
+     ]
+    ],
+    "page": {
+     "slug": "amlr-kyc-aktualisierung-monitoring",
+     "title": "KYC-Aktualisierung nach AMLR: Neue Fristen und laufende Überwachung",
+     "teaser": "Hier steht, bis wann Kundendaten je Risikostufe zu aktualisieren sind, welche Anlässe eine Prüfung auslösen und was für Sanktionsprüfung und Aufzeichnungen gilt. Damit planen Sie Aktualisierungsturnus und Altbestand.",
+     "button": "Fristen für den Kundenbestand ansehen"
+    }
+   },
+   {
+    "id": "sdd-edd",
+    "group": "C",
+    "plan": 9,
+    "title": "Vereinfachte und verstärkte Sorgfalt, Drittländer",
+    "refs": "Art. 29 bis 31, 33 bis 35, 41",
+    "gwg": "14 15",
+    "kwg": "25k",
+    "sections": [
+     [
+      "Vereinfachte Sorgfalt",
+      "Art. 33"
+     ],
+     [
+      "Verstärkte Sorgfalt",
+      "Art. 34"
+     ],
+     [
+      "Hochrisikoländer und Gegenmaßnahmen",
+      "Art. 29 bis 31, 35"
+     ],
+     [
+      "Aufenthaltsrechte gegen Investitionen",
+      "Art. 41"
+     ]
+    ]
+   },
+   {
+    "id": "pep",
+    "group": "C",
+    "plan": 10,
+    "title": "Politisch exponierte Personen",
+    "refs": "Art. 2, 42 bis 47",
+    "gwg": "1 15",
+    "kwg": "",
+    "sections": [
+     [
+      "Wer erfasst ist",
+      "Art. 2 Abs. 1 Nr. 34 bis 36, Art. 46"
+     ],
+     [
+      "Maßnahmen und Nachlauf",
+      "Art. 42, 45"
+     ],
+     [
+      "Versicherungsbegünstigte",
+      "Art. 44, 47"
+     ]
+    ]
+   },
+   {
+    "id": "korrespondenz",
+    "group": "C",
+    "plan": 11,
+    "title": "Korrespondenzbeziehungen, Krypto und Anonymität",
+    "refs": "Art. 36 bis 40, 79",
+    "gwg": "15",
+    "kwg": "25i 25k 25m",
+    "sections": [
+     [
+      "Korrespondenzbeziehungen",
+      "Art. 36, 38, 39"
+     ],
+     [
+      "Krypto-Korrespondenz und selbst gehostete Adressen",
+      "Art. 37, 40"
+     ],
+     [
+      "Verbot anonymer Konten und Instrumente",
+      "Art. 79 Abs. 1 und 2"
+     ]
+    ]
+   },
+   {
+    "id": "verdachtsmeldung",
+    "group": "D",
+    "plan": 12,
+    "title": "Verdachtsmeldungen und Bargeldgrenze",
+    "refs": "Art. 69, 71 bis 74, 80",
+    "gwg": "10 43 44 45 46 47 48 49",
+    "kwg": "",
+    "sections": [
+     [
+      "Meldepflicht und Antwortfristen",
+      "Art. 69"
+     ],
+     [
+      "Transaktionsstopp",
+      "Art. 71"
+     ],
+     [
+      "Haftungsschutz und Weitergabeverbot",
+      "Art. 72, 73"
+     ],
+     [
+      "Schwellenmeldungen",
+      "Art. 74"
+     ],
+     [
+      "Bargeldobergrenze",
+      "Art. 80"
+     ]
+    ],
+    "page": {
+     "slug": "amlr-verdachtsmeldung-transaktionsstopp",
+     "title": "Verdachtsmeldung und Transaktionsstopp nach AMLR: Fristen, Pflichten, Bargeldgrenze",
+     "teaser": "Hier steht, wann zu melden ist, welche Antwortfristen die FIU setzt, wann eine Transaktion warten muss und welche Schwellenmeldungen ohne Verdacht hinzukommen. Lesenswert, um Meldeprozess und Zahlungsstopp fristfest aufzusetzen.",
+     "button": "Meldefristen und Stopp-Regeln ansehen"
+    }
+   },
+   {
+    "id": "partnerschaften",
+    "group": "D",
+    "plan": 13,
+    "title": "Informationspartnerschaften",
+    "refs": "Art. 69, 75",
+    "gwg": "47",
+    "kwg": "",
+    "sections": [
+     [
+      "Voraussetzungen und Datenaustausch",
+      "Art. 75"
+     ],
+     [
+      "Verdachtsfälle aus der Partnerschaft",
+      "Art. 69 Abs. 8 und 9"
+     ]
+    ]
+   },
+   {
+    "id": "datenschutz",
+    "group": "D",
+    "plan": 14,
+    "title": "Datenschutz, Automatisierung und Aufbewahrung",
+    "refs": "Art. 76 bis 78",
+    "gwg": "6 8 11a",
+    "kwg": "",
+    "sections": [
+     [
+      "Sensible Daten und automatisierte Entscheidungen",
+      "Art. 76"
+     ],
+     [
+      "Aufbewahrung und Löschung",
+      "Art. 77"
+     ],
+     [
+      "Auskunft gegenüber Behörden",
+      "Art. 78"
+     ]
+    ]
+   },
+   {
+    "id": "transparenz",
+    "group": "D",
+    "plan": 15,
+    "title": "Eigene Transparenzpflichten und Inhaberaktien",
+    "refs": "Art. 62 bis 68, 79",
+    "gwg": "19 20 21",
+    "kwg": "",
+    "sections": [
+     [
+      "Angaben zum eigenen wirtschaftlichen Eigentum",
+      "Art. 62 bis 65"
+     ],
+     [
+      "Nominelle Anteilseigner und ausländische Rechtsträger",
+      "Art. 66 bis 68"
+     ],
+     [
+      "Inhaberaktien",
+      "Art. 79 Abs. 3"
+     ]
+    ]
+   },
+   {
+    "id": "amla-aufsicht",
+    "group": "E",
+    "plan": 16,
+    "celex": "32024R1620",
+    "title": "Direkte Aufsicht durch die AMLA",
+    "refs": "AMLA-VO Art. 5, 6, 11 bis 29, 77, 106",
+    "gwg": "50 51",
+    "kwg": "",
+    "sections": [
+     [
+      "Auswahl der Institute",
+      "AMLA-VO Art. 12 bis 14, 106"
+     ],
+     [
+      "Aufsichtsteams und Prüfungsbefugnisse",
+      "AMLA-VO Art. 5, 6, 16 bis 20"
+     ],
+     [
+      "Maßnahmen, Geldbußen und Rechtsschutz",
+      "AMLA-VO Art. 21 bis 29"
+     ],
+     [
+      "Datenerhebungen und Gebühren",
+      "AMLA-VO Art. 11, 77"
+     ]
+    ],
+    "page": {
+     "slug": "amla-direktaufsicht-banken",
+     "title": "AMLA-Direktaufsicht: Welche Banken ausgewählt werden und wie sie sich vorbereiten",
+     "teaser": "Hier steht, nach welchen Kriterien die AMLA Institute auswählt, welche Befugnisse und Geldbußen sie hat und welche Daten und Gebühren anfallen. Damit klären Sie, ob Ihr Haus betroffen sein kann und was vorzubereiten ist.",
+     "button": "Betroffenheit prüfen"
+    }
+   },
+   {
+    "id": "nationale-aufsicht",
+    "group": "E",
+    "plan": 17,
+    "celex": "32024L1640",
+    "title": "Nationale Aufsicht, Register und Sanktionen nach der 6. Geldwäscherichtlinie",
+    "refs": "RL (EU) 2024/1640",
+    "gwg": "20 21 23 40 51 52 53 56 57",
+    "kwg": "",
+    "sections": [
+     [
+      "Aufsicht",
+      "Art. 6, 37, 39 bis 41, 46, 54"
+     ],
+     [
+      "Register und Registerzugang",
+      "Art. 10 bis 13, 16"
+     ],
+     [
+      "Befugnisse der Meldestelle",
+      "Art. 21, 23 bis 26, 28"
+     ],
+     [
+      "Bußgelder und Maßnahmen",
+      "Art. 53, 55 bis 58"
+     ],
+     [
+      "Hinweisgeberkanal der Aufsicht",
+      "Art. 60"
+     ]
+    ]
+   },
+   {
+    "id": "sanktionsumgehung",
+    "group": "A",
+    "cross": true,
+    "title": "Umgehung gezielter finanzieller Sanktionen",
+    "refs": "Art. 9, 10, 20, 26",
+    "gwg": "4 5 6 10",
+    "kwg": "25h",
+    "from": {
+     "1": "Sanktion",
+     "5": "Sanktion",
+     "8": "Sanktion"
+    },
+    "extra_articles": "Art. 2, 9, 10, 11, 20, 26, 27",
+    "sections": [
+     [
+      "Was gezielte finanzielle Sanktionen sind",
+      "Art. 2"
+     ],
+     [
+      "Risikobewertung",
+      "Art. 10"
+     ],
+     [
+      "Interne Sicherungsmaßnahmen",
+      "Art. 9"
+     ],
+     [
+      "Sorgfaltspflichten und Sanktionsprüfung",
+      "Art. 20, 26, 27"
+     ],
+     [
+      "Rolle der Compliance-Funktion",
+      "Art. 11"
+     ]
+    ],
+    "page": {
+     "slug": "amlr-sanktionsumgehung",
+     "title": "Sanktionsumgehung unter der AMLR: Was Banken zusätzlich zum Screening leisten müssen",
+     "teaser": "Hier steht, wie das Umgehungsrisiko in Risikobewertung, Sicherungsmaßnahmen und Sanktionsprüfung gehört. Lesenswert, wenn Ihre Bank Sanktionen bisher vor allem über das Listenscreening abdeckt.",
+     "button": "Lücken über das Screening hinaus finden"
+    }
+   }
+  ]
+ },
+ "dora": {
+  "laws": [],
+  "groups": {
+   "A": "grundlagen und governance",
+   "B": "risikomanagement und resilienz",
+   "C": "vorfälle und tests",
+   "D": "drittparteien und informationsaustausch",
+   "E": "aufsicht und schlussbestimmungen"
+  },
+  "topics": [
+   {
+    "id": "geltungsbereich",
+    "group": "A",
+    "plan": 0,
+    "title": "Geltungsbereich, Begriffe und Verhältnismäßigkeit",
+    "refs": "Art. 1 bis 4",
+    "sections": [
+     [
+      "Gegenstand und Anforderungen der Verordnung",
+      "Art. 1"
+     ],
+     [
+      "Anwendbarkeit auf Finanzunternehmen",
+      "Art. 2"
+     ],
+     [
+      "Begriffsbestimmungen",
+      "Art. 3"
+     ],
+     [
+      "Grundsatz der Verhältnismäßigkeit",
+      "Art. 4"
+     ]
+    ]
+   },
+   {
+    "id": "governance",
+    "group": "A",
+    "plan": 1,
+    "title": "Governance und Verantwortung des Leitungsorgans",
+    "refs": "Art. 5",
+    "sections": [
+     [
+      "Interner Governance- und Kontrollrahmen",
+      "Art. 5"
+     ],
+     [
+      "Letztverantwortung des Leitungsorgans",
+      "Art. 5 Abs. 2 Buchst. a"
+     ],
+     [
+      "Leitlinien zu Datensicherheit und Datenqualität",
+      "Art. 5 Abs. 2"
+     ]
+    ],
+    "page": {
+     "slug": "dora-governance-leitungsorgan",
+     "title": "DORA Governance: Pflichten des Leitungsorgans beim IKT-Risikomanagement",
+     "teaser": "Die Seite zeigt, welche Aufgaben das Leitungsorgan nach DORA bei Genehmigung, Überwachung und Verantwortung für IKT-Risiken übernimmt. Der Klick lohnt sich, weil Sie die 20 Pflichten des Art. 5 gezielt für Ihr Institut abarbeiten können.",
+     "button": "Governance-Pflichten prüfen"
+    }
+   },
+   {
+    "id": "risikorahmen",
+    "group": "B",
+    "plan": 2,
+    "title": "IKT-Risikomanagementrahmen, Systeme und Tools",
+    "refs": "Art. 6 und 7",
+    "sections": [
+     [
+      "Aufbau und Dokumentation des Rahmens",
+      "Art. 6"
+     ],
+     [
+      "Strategien, Richtlinien, Verfahren und Tools",
+      "Art. 6"
+     ],
+     [
+      "Schutz physischer Komponenten und Infrastrukturen",
+      "Art. 6"
+     ],
+     [
+      "IKT-Systeme, Protokolle und Tools",
+      "Art. 7"
+     ]
+    ],
+    "page": {
+     "slug": "dora-ikt-risikomanagementrahmen",
+     "title": "DORA IKT-Risikomanagementrahmen aufbauen: Anforderungen für Banken",
+     "teaser": "Die Seite erläutert, wie Sie den IKT-Risikomanagementrahmen nach DORA aufbauen, dokumentieren und mit Systemen und Tools unterlegen. Der Klick lohnt sich, weil die 32 Pflichten der Art. 6 und 7 übersichtlich gegliedert sind.",
+     "button": "Rahmen Schritt für Schritt umsetzen"
+    }
+   },
+   {
+    "id": "identifizierung",
+    "group": "B",
+    "plan": 3,
+    "title": "Identifizierung, Schutz und Erkennung",
+    "refs": "Art. 8 bis 10",
+    "sections": [
+     [
+      "Identifizierung von Funktionen, Assets und Risikoquellen",
+      "Art. 8"
+     ],
+     [
+      "Jährliche Überprüfung von Klassifizierung und Risikoszenarien",
+      "Art. 8 Abs. 2"
+     ],
+     [
+      "Schutz und Prävention",
+      "Art. 9"
+     ],
+     [
+      "Erkennung anomaler Aktivitäten",
+      "Art. 10"
+     ]
+    ],
+    "page": {
+     "slug": "dora-identifizierung-schutz-erkennung",
+     "title": "DORA Identifizierung, Schutz und Erkennung: Was Banken umsetzen müssen",
+     "teaser": "Die Seite fasst die Anforderungen zu Asset-Klassifizierung, Schutzmaßnahmen und Erkennungsmechanismen nach DORA zusammen. Der Klick lohnt sich, weil Sie die 32 Pflichten der Art. 8 bis 10 in eine klare Umsetzungsreihenfolge bringen.",
+     "button": "Schutzmaßnahmen jetzt planen"
+    }
+   },
+   {
+    "id": "kontinuitaet",
+    "group": "B",
+    "plan": 4,
+    "title": "Geschäftsfortführung, Backup, Lernprozesse und Kommunikation",
+    "refs": "Art. 11 bis 14",
+    "sections": [
+     [
+      "IKT-Geschäftsfortführungsleitlinie und Reaktion",
+      "Art. 11"
+     ],
+     [
+      "Backup-Verfahren und Wiederherstellung",
+      "Art. 12"
+     ],
+     [
+      "Lernprozesse und Weiterentwicklung",
+      "Art. 13"
+     ],
+     [
+      "Krisenkommunikation",
+      "Art. 14"
+     ]
+    ],
+    "page": {
+     "slug": "dora-geschaeftsfortfuehrung-backup",
+     "title": "DORA Geschäftsfortführung und Backup: Anforderungen für Finanzinstitute",
+     "teaser": "Die Seite zeigt, wie Sie Geschäftsfortführungsleitlinie, Backup- und Wiederherstellungsverfahren sowie Kommunikationspläne nach DORA aufsetzen. Der Klick lohnt sich, weil mit 43 Pflichten hier der größte Arbeitsblock des Risikomanagements liegt.",
+     "button": "Kontinuitätsplanung starten"
+    }
+   },
+   {
+    "id": "technischestandards",
+    "group": "B",
+    "plan": 5,
+    "title": "Vereinfachter Rahmen und technische Standards zum IKT-Risikomanagement",
+    "refs": "Art. 15 und 16",
+    "sections": [
+     [
+      "Regulierungsstandards der ESA zu Sicherheitsrichtlinien",
+      "Art. 15"
+     ],
+     [
+      "Anforderungen an Datenübermittlung",
+      "Art. 15"
+     ],
+     [
+      "Anpassung von Zugangs- und Zugriffskontrollen",
+      "Art. 16"
+     ]
+    ]
+   },
+   {
+    "id": "vorfallbehandlung",
+    "group": "C",
+    "plan": 6,
+    "title": "Behandlung und Klassifizierung IKT-bezogener Vorfälle",
+    "refs": "Art. 17 und 18",
+    "sections": [
+     [
+      "Prozess zur Vorfallbehandlung",
+      "Art. 17"
+     ],
+     [
+      "Erfassung von Vorfällen und Cyberbedrohungen",
+      "Art. 17 Abs. 2"
+     ],
+     [
+      "Überwachung und Frühwarnindikatoren",
+      "Art. 17 Abs. 3"
+     ],
+     [
+      "Klassifizierung von Vorfällen",
+      "Art. 18"
+     ]
+    ]
+   },
+   {
+    "id": "vorfallmeldung",
+    "group": "C",
+    "plan": 7,
+    "title": "Meldung schwerwiegender IKT- und zahlungsbezogener Vorfälle",
+    "refs": "Art. 19 bis 23",
+    "sections": [
+     [
+      "Meldung an die zuständige Behörde",
+      "Art. 19"
+     ],
+     [
+      "Zuständigkeit bei mehreren Behörden und bedeutenden Kreditinstituten",
+      "Art. 19"
+     ],
+     [
+      "Erst- und Folgemeldungen erstellen",
+      "Art. 19"
+     ],
+     [
+      "Zahlungsbezogene Vorfälle",
+      "Art. 23"
+     ]
+    ],
+    "page": {
+     "slug": "dora-meldung-schwerwiegender-vorfaelle",
+     "title": "DORA Meldepflicht: Schwerwiegende IKT-Vorfälle richtig an die Behörde melden",
+     "teaser": "Die Seite erklärt, an welche Behörde Banken schwerwiegende IKT- und zahlungsbezogene Vorfälle melden und wie Erst- und Folgemeldungen aufgebaut sind. Der Klick lohnt sich, weil Sie die Meldekette vor dem Ernstfall sauber aufsetzen können.",
+     "button": "Meldeprozess vorbereiten"
+    }
+   },
+   {
+    "id": "resilienztests",
+    "group": "C",
+    "plan": 8,
+    "title": "Programm zum Testen der digitalen operationalen Resilienz",
+    "refs": "Art. 24 und 25",
+    "sections": [
+     [
+      "Einrichtung und Pflege des Testprogramms",
+      "Art. 24"
+     ],
+     [
+      "Risikobasierter Ansatz und Verhältnismäßigkeit",
+      "Art. 24"
+     ],
+     [
+      "Bewertungen, Tests und Methoden",
+      "Art. 25"
+     ]
+    ]
+   },
+   {
+    "id": "tlpt",
+    "group": "C",
+    "plan": 9,
+    "title": "Bedrohungsorientierte Penetrationstests (TLPT)",
+    "refs": "Art. 26 und 27",
+    "sections": [
+     [
+      "Häufigkeit und Teilnahme an TLPT",
+      "Art. 26"
+     ],
+     [
+      "Umfang und Durchführung an Live-Produktionssystemen",
+      "Art. 26"
+     ],
+     [
+      "Ermittlung relevanter IKT-Systeme und Prozesse",
+      "Art. 26"
+     ],
+     [
+      "Anforderungen an Tester",
+      "Art. 27"
+     ]
+    ],
+    "page": {
+     "slug": "dora-tlpt-penetrationstests",
+     "title": "DORA TLPT: Bedrohungsorientierte Penetrationstests für Banken im Überblick",
+     "teaser": "Die Seite erklärt, wann Banken TLPT durchführen müssen, was im Umfang liegt und welche Anforderungen an die Tests gelten. Der Klick lohnt sich, weil Sie den dreijährigen Testzyklus mit 26 Pflichten sicher planen können.",
+     "button": "TLPT-Anforderungen ansehen"
+    }
+   },
+   {
+    "id": "drittparteienrisiko",
+    "group": "D",
+    "plan": 10,
+    "title": "IKT-Drittparteienrisiko und Vertragsgestaltung",
+    "refs": "Art. 28 bis 30",
+    "sections": [
+     [
+      "Grundsätze des Drittparteienrisikos",
+      "Art. 28"
+     ],
+     [
+      "Verhältnismäßigkeit und Kritikalität der Abhängigkeiten",
+      "Art. 28"
+     ],
+     [
+      "Vorabbewertung des Konzentrationsrisikos",
+      "Art. 29"
+     ],
+     [
+      "Vertragliche Mindestinhalte",
+      "Art. 30"
+     ]
+    ],
+    "page": {
+     "slug": "dora-ikt-drittparteienrisiko-vertraege",
+     "title": "DORA IKT-Drittparteienrisiko: Vertragsanforderungen für Banken umsetzen",
+     "teaser": "Die Seite zeigt, wie Banken das IKT-Drittparteienrisiko steuern und ihre Verträge mit IKT-Dienstleistern DORA-konform gestalten. Der Klick lohnt sich, weil dieses Thema mit 58 Pflichten die meiste Umsetzungsarbeit verursacht.",
+     "button": "Vertragspflichten durchgehen"
+    }
+   },
+   {
+    "id": "kritischedienstleister",
+    "group": "D",
+    "plan": 11,
+    "title": "Überwachung kritischer IKT-Drittdienstleister",
+    "refs": "Art. 31 bis 44",
+    "sections": [
+     [
+      "Einstufung als kritischer Dienstleister",
+      "Art. 31"
+     ],
+     [
+      "Ausnahmen von der Einstufung",
+      "Art. 31"
+     ],
+     [
+      "Überwachungsrahmen der ESA",
+      "Art. 32 bis 44"
+     ]
+    ]
+   },
+   {
+    "id": "informationsaustausch",
+    "group": "D",
+    "plan": 12,
+    "title": "Informationsaustausch zu Cyberbedrohungen",
+    "refs": "Art. 45",
+    "sections": [
+     [
+      "Zulässigkeit und Ziele des Austauschs",
+      "Art. 45"
+     ],
+     [
+      "Vertrauenswürdige Gemeinschaften",
+      "Art. 45 Abs. 1 Buchst. b"
+     ],
+     [
+      "Vereinbarungen zum Informationsaustausch",
+      "Art. 45"
+     ]
+    ]
+   },
+   {
+    "id": "aufsicht",
+    "group": "E",
+    "plan": 13,
+    "title": "Zuständige Behörden, Aufsicht und Sanktionen",
+    "refs": "Art. 46 bis 52",
+    "sections": [
+     [
+      "Zuständige Behörden je Institutsart",
+      "Art. 46"
+     ],
+     [
+      "Befugnisse der Aufsicht",
+      "Art. 50"
+     ],
+     [
+      "Verwaltungsrechtliche Sanktionen",
+      "Art. 50 bis 52"
+     ]
+    ]
+   },
+   {
+    "id": "schlussbestimmungen",
+    "group": "E",
+    "plan": 14,
+    "title": "Schlussbestimmungen, Folgeänderungen und Geltungsbeginn",
+    "refs": "Art. 53 bis 64",
+    "sections": [
+     [
+      "Veröffentlichung von Sanktionen",
+      "Art. 54"
+     ],
+     [
+      "Inhalt der Bekanntmachung",
+      "Art. 54"
+     ],
+     [
+      "Folgeänderungen und Geltungsbeginn",
+      "Art. 64"
+     ]
+    ]
+   }
+  ]
+ },
+ "aiact": {
+  "laws": [],
+  "groups": {
+   "A": "geltungsbereich und fristen",
+   "B": "einstufung und anforderungen",
+   "C": "rollenpflichten und konformität",
+   "D": "betrieb, transparenz und modelle",
+   "E": "aufsicht und sanktionen"
+  },
+  "topics": [
+   {
+    "id": "anwendungsbereich",
+    "group": "A",
+    "plan": 0,
+    "title": "Anwendungsbereich, Begriffe und Rollenklärung",
+    "refs": "Art. 1 bis 3",
+    "sections": [
+     [
+      "Gegenstand und Zielsetzung der Verordnung",
+      "Art. 1"
+     ],
+     [
+      "Anwendungsbereich für die Bank",
+      "Art. 2"
+     ],
+     [
+      "Begriffe und Rollenbestimmung je KI-System",
+      "Art. 3"
+     ]
+    ],
+    "page": {
+     "slug": "aiact-rollenklaerung-bank",
+     "title": "KI-Verordnung: Ist Ihre Bank Anbieter oder Betreiber? Rollen nach AI Act klären",
+     "teaser": "Die Seite zeigt, wie Sie für jedes KI-System prüfen, ob Ihre Bank Anbieter, Betreiber, Einführer, Händler, Bevollmächtigter oder Produkthersteller ist. Der Klick lohnt, weil die Rolle über alle weiteren Pflichten entscheidet.",
+     "button": "Rollen jetzt klären"
+    }
+   },
+   {
+    "id": "uebergangsfristen",
+    "group": "A",
+    "plan": 1,
+    "title": "Übergangsfristen und Geltungsbeginn steuern",
+    "refs": "Art. 111, 113",
+    "sections": [
+     [
+      "Inkrafttreten der Verordnung",
+      "Art. 113"
+     ],
+     [
+      "Gestaffelte Stichtage der Anwendung",
+      "Art. 113"
+     ],
+     [
+      "Übergangsregeln für bestehende Systeme",
+      "Art. 111"
+     ]
+    ]
+   },
+   {
+    "id": "verbotenepraktiken",
+    "group": "A",
+    "plan": 2,
+    "title": "Verbotene Praktiken ausschließen",
+    "refs": "Art. 5",
+    "sections": [
+     [
+      "Manipulation und Ausnutzung von Schutzbedürftigkeit",
+      "Art. 5"
+     ],
+     [
+      "Soziale Bewertung und ungerechtfertigte Benachteiligung",
+      "Art. 5"
+     ],
+     [
+      "Weitere verbotene Anwendungen prüfen",
+      "Art. 5"
+     ]
+    ]
+   },
+   {
+    "id": "kikompetenz",
+    "group": "A",
+    "plan": 3,
+    "title": "KI-Kompetenz im Personal sicherstellen",
+    "refs": "Art. 4",
+    "sections": [
+     [
+      "Maßnahmen zur KI-Kompetenz",
+      "Art. 4"
+     ],
+     [
+      "Einbezug von Dienstleistern und beauftragten Personen",
+      "Art. 4"
+     ],
+     [
+      "Kenntnisse, Schulung und Einsatzkontext berücksichtigen",
+      "Art. 4"
+     ]
+    ]
+   },
+   {
+    "id": "hochrisikoeinstufung",
+    "group": "B",
+    "plan": 4,
+    "title": "Einstufung als Hochrisiko-KI-System",
+    "refs": "Art. 6, 7",
+    "sections": [
+     [
+      "Produktbezogene Einstufung nach Anhang I",
+      "Art. 6"
+     ],
+     [
+      "Anwendungsfälle nach Anhang III",
+      "Art. 6"
+     ],
+     [
+      "Ausnahme bei fehlendem erheblichem Risiko",
+      "Art. 6"
+     ],
+     [
+      "Änderungen des Anhangs III beobachten",
+      "Art. 7"
+     ]
+    ],
+    "page": {
+     "slug": "aiact-hochrisiko-einstufung-bank",
+     "title": "Hochrisiko-KI nach AI Act: So stuft Ihre Bank KI-Systeme richtig ein",
+     "teaser": "Die Seite erklärt die Einstufung nach Anhang I und Anhang III sowie die Ausnahme bei fehlendem erheblichem Risiko. Der Klick lohnt, weil die Einstufung den Umfang Ihrer Umsetzungsarbeit bestimmt.",
+     "button": "Einstufung prüfen"
+    }
+   },
+   {
+    "id": "hochrisikoanforderungen",
+    "group": "B",
+    "plan": 5,
+    "title": "Anforderungen an Hochrisiko-KI-Systeme erfüllen",
+    "refs": "Art. 8 bis 15",
+    "sections": [
+     [
+      "Allgemeine Anforderungen und Zweckbestimmung",
+      "Art. 8"
+     ],
+     [
+      "Risikomanagementsystem einrichten",
+      "Art. 9"
+     ],
+     [
+      "Daten und Daten-Governance",
+      "Art. 10"
+     ],
+     [
+      "Technische Dokumentation und Aufzeichnung",
+      "Art. 11, 12"
+     ],
+     [
+      "Transparenz, menschliche Aufsicht und Robustheit",
+      "Art. 13, 14, 15"
+     ]
+    ],
+    "page": {
+     "slug": "aiact-hochrisiko-anforderungen-umsetzen",
+     "title": "AI Act Anforderungen an Hochrisiko-KI-Systeme in der Bank umsetzen",
+     "teaser": "Die Seite führt durch Risikomanagement, Daten-Governance, Dokumentation, Aufsicht und Robustheit nach Art. 8 bis 15. Der Klick lohnt, weil hier mit 55 Pflichten der größte Arbeitsblock liegt.",
+     "button": "Anforderungen durcharbeiten"
+    }
+   },
+   {
+    "id": "anbieterqm",
+    "group": "C",
+    "plan": 6,
+    "title": "Anbieterpflichten und Qualitätsmanagement",
+    "refs": "Art. 16 bis 22",
+    "sections": [
+     [
+      "Allgemeine Anbieterpflichten und Kennzeichnung",
+      "Art. 16"
+     ],
+     [
+      "Qualitätsmanagementsystem aufbauen",
+      "Art. 17"
+     ],
+     [
+      "Aufbewahrung und Dokumentation",
+      "Art. 18, 19"
+     ],
+     [
+      "Korrekturmaßnahmen und Bevollmächtigte",
+      "Art. 20, 21, 22"
+     ]
+    ],
+    "page": {
+     "slug": "aiact-anbieterpflichten-qualitaetsmanagement",
+     "title": "AI Act Anbieterpflichten: Qualitätsmanagementsystem für Banken aufbauen",
+     "teaser": "Die Seite fasst die Pflichten von Anbietern von Hochrisiko-KI-Systemen und die Anforderungen an das Qualitätsmanagementsystem zusammen. Der Klick lohnt, weil Sie so Ihre Anbieterorganisation strukturiert aufsetzen.",
+     "button": "Qualitätsmanagement aufbauen"
+    }
+   },
+   {
+    "id": "einfuehrerhaendler",
+    "group": "C",
+    "plan": 7,
+    "title": "Pflichten von Einführern, Händlern und Rollenwechsel",
+    "refs": "Art. 23 bis 25",
+    "sections": [
+     [
+      "Prüfpflichten als Einführer",
+      "Art. 23"
+     ],
+     [
+      "Pflichten als Händler",
+      "Art. 24"
+     ],
+     [
+      "Rollenwechsel und Verantwortung entlang der Wertschöpfungskette",
+      "Art. 25"
+     ]
+    ]
+   },
+   {
+    "id": "betreiberfria",
+    "group": "C",
+    "plan": 8,
+    "title": "Betreiberpflichten und Grundrechte-Folgenabschätzung",
+    "refs": "Art. 26, 27, 86",
+    "sections": [
+     [
+      "Technische und organisatorische Maßnahmen als Betreiber",
+      "Art. 26"
+     ],
+     [
+      "Menschliche Aufsicht und Eingabedaten",
+      "Art. 26"
+     ],
+     [
+      "Grundrechte-Folgenabschätzung durchführen",
+      "Art. 27"
+     ],
+     [
+      "Recht auf Erläuterung der Entscheidungsfindung",
+      "Art. 86"
+     ]
+    ],
+    "page": {
+     "slug": "aiact-betreiberpflichten-grundrechte-folgenabschaetzung",
+     "title": "Betreiberpflichten nach AI Act: Grundrechte-Folgenabschätzung in der Bank",
+     "teaser": "Die Seite zeigt, welche Pflichten die Bank als Betreiber von Hochrisiko-KI-Systemen trifft und wie die Grundrechte-Folgenabschätzung abläuft. Der Klick lohnt, weil die meisten Banken KI-Systeme vor allem betreiben.",
+     "button": "Betreiberpflichten ansehen"
+    }
+   },
+   {
+    "id": "konformitaet",
+    "group": "C",
+    "plan": 9,
+    "title": "Konformitätsbewertung, Kennzeichnung und Registrierung",
+    "refs": "Art. 28 bis 49",
+    "sections": [
+     [
+      "Notifizierende Behörden und notifizierte Stellen",
+      "Art. 28 bis 39"
+     ],
+     [
+      "Konformitätsbewertungsverfahren wählen",
+      "Art. 43"
+     ],
+     [
+      "EU-Konformitätserklärung und CE-Kennzeichnung",
+      "Art. 47, 48"
+     ],
+     [
+      "Registrierung in der EU-Datenbank",
+      "Art. 49"
+     ]
+    ],
+    "page": {
+     "slug": "aiact-konformitaetsbewertung-ce-registrierung",
+     "title": "AI Act Konformitätsbewertung: Verfahren, CE-Kennzeichnung und Registrierung für Banken",
+     "teaser": "Die Seite erläutert, wann die Bank das Verfahren nach Anhang VI oder Anhang VII wählt und wie Kennzeichnung und Registrierung ablaufen. Der Klick lohnt, weil ohne Konformitätsbewertung kein Inverkehrbringen möglich ist.",
+     "button": "Verfahren auswählen"
+    }
+   },
+   {
+    "id": "transparenz",
+    "group": "D",
+    "plan": 10,
+    "title": "Transparenzpflichten für bestimmte KI-Systeme",
+    "refs": "Art. 50",
+    "sections": [
+     [
+      "Information bei direkter Interaktion mit Personen",
+      "Art. 50"
+     ],
+     [
+      "Kennzeichnung synthetischer Inhalte",
+      "Art. 50"
+     ],
+     [
+      "Ausnahmen und Informationspflichten der Betreiber",
+      "Art. 50"
+     ]
+    ]
+   },
+   {
+    "id": "gpaimodelle",
+    "group": "D",
+    "plan": 11,
+    "title": "KI-Modelle mit allgemeinem Verwendungszweck",
+    "refs": "Art. 51 bis 56",
+    "sections": [
+     [
+      "Einstufung als Modell mit systemischem Risiko",
+      "Art. 51"
+     ],
+     [
+      "Verfahren der Einstufung",
+      "Art. 52"
+     ],
+     [
+      "Pflichten der Anbieter allgemeiner KI-Modelle",
+      "Art. 53, 54"
+     ],
+     [
+      "Pflichten bei systemischem Risiko und Verhaltenskodizes",
+      "Art. 55, 56"
+     ]
+    ],
+    "page": {
+     "slug": "aiact-ki-modelle-allgemeiner-verwendungszweck",
+     "title": "AI Act: Pflichten für KI-Modelle mit allgemeinem Verwendungszweck in Banken",
+     "teaser": "Die Seite zeigt, wann ein Modell als Modell mit systemischem Risiko gilt und welche Pflichten daraus folgen. Der Klick lohnt, weil 43 Pflichten und der Schwellenwert von 10^25 Gleitkommaoperationen die Einstufung prägen.",
+     "button": "Modelle einstufen"
+    }
+   },
+   {
+    "id": "reallabore",
+    "group": "D",
+    "plan": 12,
+    "title": "Reallabore, Realtests und Erleichterungen",
+    "refs": "Art. 57 bis 63",
+    "sections": [
+     [
+      "Teilnahme am KI-Reallabor",
+      "Art. 57"
+     ],
+     [
+      "Beaufsichtigte Tests unter Realbedingungen",
+      "Art. 57"
+     ],
+     [
+      "Risikominderung und Aussetzung",
+      "Art. 57"
+     ],
+     [
+      "Erleichterungen und weitere Regeln",
+      "Art. 58 bis 63"
+     ]
+    ]
+   },
+   {
+    "id": "marktbeobachtung",
+    "group": "D",
+    "plan": 13,
+    "title": "Beobachtung nach Inverkehrbringen und Vorfallmeldung",
+    "refs": "Art. 72, 73",
+    "sections": [
+     [
+      "System zur Beobachtung nach dem Inverkehrbringen",
+      "Art. 72"
+     ],
+     [
+      "Erhebung und Analyse von Leistungsdaten",
+      "Art. 72"
+     ],
+     [
+      "Meldung schwerwiegender Vorfälle",
+      "Art. 73"
+     ]
+    ]
+   },
+   {
+    "id": "aufsichtzusammenarbeit",
+    "group": "E",
+    "plan": 14,
+    "title": "Zusammenarbeit mit Aufsicht und Marktüberwachung",
+    "refs": "Art. 64 bis 71, 74 bis 85, 87 bis 94",
+    "sections": [
+     [
+      "Governance und zuständige Behörden",
+      "Art. 64 bis 71"
+     ],
+     [
+      "Marktüberwachung bei Finanzinstituten",
+      "Art. 74"
+     ],
+     [
+      "Befugnisse und Verfahren der Behörden",
+      "Art. 75 bis 85"
+     ],
+     [
+      "Rechtsbehelfe und Durchsetzung",
+      "Art. 87 bis 94"
+     ]
+    ],
+    "page": {
+     "slug": "aiact-marktueberwachung-finanzaufsicht",
+     "title": "AI Act Marktüberwachung: Zusammenarbeit der Bank mit der Finanzaufsicht",
+     "teaser": "Die Seite erklärt, welche Behörde bei Finanzinstituten zuständig ist und wie die Bank bei Marktüberwachung und Verfahren mitwirkt. Der Klick lohnt, weil 49 Pflichten die Abstimmung mit der Aufsicht betreffen.",
+     "button": "Aufsichtskontakt vorbereiten"
+    }
+   },
+   {
+    "id": "sanktionen",
+    "group": "E",
+    "plan": 15,
+    "title": "Sanktionen, Verhaltenskodizes und Leitlinien",
+    "refs": "Art. 95 bis 101",
+    "sections": [
+     [
+      "Verhaltenskodizes und Leitlinien",
+      "Art. 95 bis 96"
+     ],
+     [
+      "Bußgelder bei verbotenen Praktiken",
+      "Art. 99"
+     ],
+     [
+      "Bußgelder für Anbieter und Betreiber",
+      "Art. 99"
+     ],
+     [
+      "Sanktionen und Durchsetzung",
+      "Art. 97 bis 101"
+     ]
+    ]
+   },
+   {
+    "id": "ueberpruefung",
+    "group": "E",
+    "plan": 16,
+    "title": "Änderungsartikel und regelmäßige Überprüfung beobachten",
+    "refs": "Art. 102 bis 110, 112",
+    "sections": [
+     [
+      "Verbandsklagen und nationale Umsetzung",
+      "Art. 102 bis 110"
+     ],
+     [
+      "Jährliche Überprüfung von Anhang III und Verboten",
+      "Art. 112"
+     ],
+     [
+      "Bewertung bis 2028 und Folgeprüfungen",
+      "Art. 112"
+     ]
+    ]
+   }
+  ]
+ },
+ "mica": {
+  "laws": [],
+  "groups": {
+   "A": "Grundlagen und Übergang",
+   "B": "Sonstige Kryptowerte",
+   "C": "Stablecoin-Token (ART und EMT)",
+   "D": "Kryptowerte-Dienstleistungen",
+   "E": "Marktmissbrauch"
+  },
+  "topics": [
+   {
+    "id": "anwendungsbereich",
+    "group": "A",
+    "plan": 0,
+    "title": "Anwendungsbereich, Begriffe und Einstufung der Kryptowerte",
+    "refs": "Art. 1 bis 3, 97",
+    "sections": [
+     [
+      "Gegenstand und Geltung der Verordnung",
+      "Art. 1"
+     ],
+     [
+      "Begriffe und Einstufung der Kryptowerte",
+      "Art. 3"
+     ],
+     [
+      "Anwendungsbereich und Pflichten der Bank",
+      "Art. 2"
+     ],
+     [
+      "Aufsichtliche Befugnisse der zuständigen Behörden",
+      "Art. 97"
+     ]
+    ]
+   },
+   {
+    "id": "uebergangsregeln",
+    "group": "A",
+    "plan": 1,
+    "title": "Geltungsbeginn, Übergangsregeln und Erlaubnisumfang",
+    "refs": "Art. 143, 146, 148, 149",
+    "sections": [
+     [
+      "Inkrafttreten und Geltungsbeginn",
+      "Art. 143"
+     ],
+     [
+      "Vorgezogene Geltung einzelner Titel und Bestimmungen",
+      "Art. 143"
+     ],
+     [
+      "Übergangsregeln für frühere Angebote",
+      "Art. 146"
+     ],
+     [
+      "Erlaubnisumfang und weitere Übergangsfragen",
+      "Art. 148, 149"
+     ]
+    ]
+   },
+   {
+    "id": "whitepaper",
+    "group": "B",
+    "plan": 2,
+    "title": "Whitepaper, Marketing und Haftung bei sonstigen Kryptowerten",
+    "refs": "Art. 6 bis 9, 12, 15",
+    "sections": [
+     [
+      "Inhalt des Kryptowerte-Whitepapers",
+      "Art. 6"
+     ],
+     [
+      "Marketingmitteilungen",
+      "Art. 7"
+     ],
+     [
+      "Übermittlung und Veröffentlichung",
+      "Art. 8, 9"
+     ],
+     [
+      "Änderung des Whitepapers",
+      "Art. 12"
+     ],
+     [
+      "Haftung für Angaben im Whitepaper",
+      "Art. 15"
+     ]
+    ],
+    "page": {
+     "slug": "mica-whitepaper-pflichten",
+     "title": "MiCA-Whitepaper erstellen: Inhalte, Marketingregeln und Haftung für Banken",
+     "teaser": "Die Seite zeigt, welche Angaben ein MiCA-Whitepaper für sonstige Kryptowerte enthalten muss und wie Marketingmitteilungen zu behandeln sind. Sie erklärt außerdem die Haftungsfragen, damit Ihr Institut Fehler vor der Veröffentlichung vermeidet.",
+     "button": "Whitepaper-Pflichten prüfen"
+    }
+   },
+   {
+    "id": "angebotzulassung",
+    "group": "B",
+    "plan": 3,
+    "title": "Angebot, Zulassung zum Handel und Pflichten bei sonstigen Kryptowerten",
+    "refs": "Art. 4, 5, 10, 11, 13, 14",
+    "sections": [
+     [
+      "Voraussetzungen des öffentlichen Angebots",
+      "Art. 4"
+     ],
+     [
+      "Zulassung zum Handel",
+      "Art. 5"
+     ],
+     [
+      "Ausnahmen von den Whitepaper-Pflichten",
+      "Art. 4"
+     ],
+     [
+      "Ergebnis des Angebots und Rücktrittsrecht",
+      "Art. 10, 13"
+     ],
+     [
+      "Pflichten der Anbieter",
+      "Art. 11, 14"
+     ]
+    ]
+   },
+   {
+    "id": "artzulassung",
+    "group": "C",
+    "plan": 4,
+    "title": "Zulassung und Aufsichtsmeldungen bei vermögenswertereferenzierten Token",
+    "refs": "Art. 16 bis 24",
+    "sections": [
+     [
+      "Zulassung und Voraussetzungen für Kreditinstitute",
+      "Art. 16, 17"
+     ],
+     [
+      "Benachrichtigung und Geschäftsplan",
+      "Art. 17"
+     ],
+     [
+      "Whitepaper des Tokens",
+      "Art. 19"
+     ],
+     [
+      "Prüfung und Entscheidung der Behörde",
+      "Art. 20 bis 24"
+     ]
+    ]
+   },
+   {
+    "id": "artwhitepaper",
+    "group": "C",
+    "plan": 5,
+    "title": "Whitepaper-Änderung, Marketing und Information bei vermögenswertereferenzierten Token",
+    "refs": "Art. 25, 26, 28 bis 30",
+    "sections": [
+     [
+      "Meldepflichtige Änderungen des Geschäftsmodells",
+      "Art. 25"
+     ],
+     [
+      "Änderung des Whitepapers",
+      "Art. 25, 26"
+     ],
+     [
+      "Marketingmitteilungen zum Token",
+      "Art. 28"
+     ],
+     [
+      "Laufende Information der Inhaber",
+      "Art. 29, 30"
+     ]
+    ]
+   },
+   {
+    "id": "artverhalten",
+    "group": "C",
+    "plan": 6,
+    "title": "Verhalten, Beschwerden, Interessenkonflikte und Führung bei vermögenswertereferenzierten Token",
+    "refs": "Art. 27, 31 bis 34",
+    "sections": [
+     [
+      "Redliches Verhalten im Interesse der Inhaber",
+      "Art. 27"
+     ],
+     [
+      "Beschwerdeverfahren",
+      "Art. 31"
+     ],
+     [
+      "Interessenkonflikte",
+      "Art. 32"
+     ],
+     [
+      "Leitungsorgan und Unternehmensführung",
+      "Art. 33, 34"
+     ]
+    ]
+   },
+   {
+    "id": "eigenmittelreserve",
+    "group": "C",
+    "plan": 7,
+    "title": "Eigenmittel, Reserve, Verwahrung, Rücktausch und Zinsverbot",
+    "refs": "Art. 35 bis 40",
+    "sections": [
+     [
+      "Eigenmittelanforderungen",
+      "Art. 35"
+     ],
+     [
+      "Reservevermögen und seine Zusammensetzung",
+      "Art. 36"
+     ],
+     [
+      "Verwahrung des Reservevermögens",
+      "Art. 37, 38"
+     ],
+     [
+      "Anlage des Reservevermögens",
+      "Art. 38"
+     ],
+     [
+      "Rücktauschrecht der Inhaber",
+      "Art. 39"
+     ],
+     [
+      "Zinsverbot",
+      "Art. 40"
+     ]
+    ],
+    "page": {
+     "slug": "mica-eigenmittel-reserve-ruecktausch",
+     "title": "MiCA-Eigenmittel und Reservevermögen bei Stablecoins richtig berechnen",
+     "refs": "",
+     "teaser": "Die Seite fasst die Eigenmittelanforderungen, die Regeln zu Reservevermögen und Verwahrung sowie Rücktausch und Zinsverbot zusammen. So erkennen Sie früh, welche Kapital- und Organisationsmaßnahmen Ihr Institut einplanen muss.",
+     "button": "Reserveanforderungen ansehen"
+    }
+   },
+   {
+    "id": "artuebernahme",
+    "group": "C",
+    "plan": 8,
+    "title": "Übernahmen, Signifikanz, Sanierung und Rücktausch bei vermögenswertereferenzierten Token",
+    "refs": "Art. 41 bis 47",
+    "sections": [
+     [
+      "Erwerb und Erhöhung qualifizierter Beteiligungen",
+      "Art. 41"
+     ],
+     [
+      "Veräußerung und Verringerung von Beteiligungen",
+      "Art. 41"
+     ],
+     [
+      "Bewertung des Erwerbs durch die Behörde",
+      "Art. 42"
+     ],
+     [
+      "Einstufung als signifikanter Token",
+      "Art. 43, 44"
+     ],
+     [
+      "Sanierungs- und Rücktauschplan",
+      "Art. 46, 47"
+     ]
+    ],
+    "page": {
+     "slug": "mica-signifikante-token-uebernahme-sanierung",
+     "title": "Signifikante vermögenswertereferenzierte Token unter MiCA: Pflichten und Sanierungsplan",
+     "teaser": "Die Seite erklärt Meldepflichten bei qualifizierten Beteiligungen, die Kriterien der Signifikanz und die Anforderungen an Sanierung und Rücktausch. Sie hilft Ihnen, Fristen und Zuständigkeiten sauber zu planen.",
+     "button": "Signifikanzkriterien prüfen"
+    }
+   },
+   {
+    "id": "emtausgabe",
+    "group": "C",
+    "plan": 9,
+    "title": "Ausgabe, Angebot und Aufsicht bei E-Geld-Token",
+    "refs": "Art. 48 bis 58",
+    "sections": [
+     [
+      "Voraussetzungen für Ausgabe und Angebot",
+      "Art. 48"
+     ],
+     [
+      "Rücktausch und Behandlung als E-Geld",
+      "Art. 48, 49"
+     ],
+     [
+      "Whitepaper und Marketing",
+      "Art. 51, 53"
+     ],
+     [
+      "Anlage der Mittel und Zinsverbot",
+      "Art. 50, 54"
+     ],
+     [
+      "Einstufung als signifikanter E-Geld-Token",
+      "Art. 56, 57, 58"
+     ]
+    ],
+    "page": {
+     "slug": "mica-e-geld-token-ausgabe",
+     "title": "E-Geld-Token ausgeben nach MiCA: Anforderungen an Kreditinstitute",
+     "teaser": "Die Seite zeigt, wer E-Geld-Token öffentlich anbieten darf und wie sich E-Geld-Recht und MiCA ergänzen. Sie erläutert Whitepaper, Anlage der Mittel und Aufsichtsfolgen bei Signifikanz.",
+     "button": "E-Geld-Token-Pflichten lesen"
+    }
+   },
+   {
+    "id": "dienstzulassung",
+    "group": "D",
+    "plan": 10,
+    "title": "Zulassung, Anzeige und grenzüberschreitende Erbringung von Kryptowerte-Dienstleistungen",
+    "refs": "Art. 59 bis 65",
+    "sections": [
+     [
+      "Zulassungspflicht und Erlaubnisvorbehalt",
+      "Art. 59"
+     ],
+     [
+      "Anzeige durch Kreditinstitute und andere Finanzunternehmen",
+      "Art. 60"
+     ],
+     [
+      "Antrag auf Zulassung",
+      "Art. 62"
+     ],
+     [
+      "Prüfung, Erteilung und Versagung",
+      "Art. 63"
+     ],
+     [
+      "Entzug und grenzüberschreitende Erbringung",
+      "Art. 64, 65"
+     ]
+    ],
+    "page": {
+     "slug": "mica-dienstleistungen-anzeige-zulassung",
+     "title": "MiCA-Zulassung für Kryptowerte-Dienstleistungen: Anzeige durch Banken richtig einreichen",
+     "teaser": "Die Seite erklärt, wann Ihre Bank eine Anzeige nach MiCA einreichen kann und wann eine Zulassung nötig ist. Sie nennt Fristen und Unterlagen für Kreditinstitute, Zentralverwahrer und Wertpapierfirmen.",
+     "button": "Anzeigepflichten prüfen"
+    }
+   },
+   {
+    "id": "dienstorganisation",
+    "group": "D",
+    "plan": 11,
+    "title": "Organisation und Kundenschutz bei Anbietern von Kryptowerte-Dienstleistungen",
+    "refs": "Art. 66 bis 74",
+    "sections": [
+     [
+      "Verhaltenspflichten gegenüber Kunden",
+      "Art. 66"
+     ],
+     [
+      "Aufsichtsrechtliche Anforderungen",
+      "Art. 67"
+     ],
+     [
+      "Unternehmensführung und Organisation",
+      "Art. 68, 69"
+     ],
+     [
+      "Verwahrung von Kundengeldern und Beschwerden",
+      "Art. 70, 71"
+     ],
+     [
+      "Interessenkonflikte und Auslagerung",
+      "Art. 72, 73, 74"
+     ]
+    ],
+    "page": {
+     "slug": "mica-organisation-kundenschutz",
+     "title": "MiCA-Organisationspflichten und Kundenschutz für Krypto-Dienstleister umsetzen",
+     "teaser": "Die Seite bündelt die Anforderungen an Verhalten, Organisation, Beschwerdemanagement und Interessenkonflikte. Sie zeigt, welche internen Vorgaben Ihr Institut anpassen muss.",
+     "button": "Organisationspflichten durchgehen"
+    }
+   },
+   {
+    "id": "dienstpflichten",
+    "group": "D",
+    "plan": 12,
+    "title": "Pflichten je Kryptowerte-Dienstleistung",
+    "refs": "Art. 75 bis 82",
+    "sections": [
+     [
+      "Verwahrung und Verwaltung für Kunden",
+      "Art. 75"
+     ],
+     [
+      "Betrieb einer Handelsplattform",
+      "Art. 76"
+     ],
+     [
+      "Tausch gegen Geld oder andere Kryptowerte",
+      "Art. 77"
+     ],
+     [
+      "Ausführung von Aufträgen und Platzierung",
+      "Art. 78, 79"
+     ],
+     [
+      "Annahme und Übermittlung, Beratung, Portfolioverwaltung und Transfer",
+      "Art. 80, 81, 82"
+     ]
+    ],
+    "page": {
+     "slug": "mica-pflichten-je-dienstleistung",
+     "title": "MiCA-Pflichten je Krypto-Dienstleistung: Verwahrung, Handelsplattform und Beratung",
+     "teaser": "Die Seite ordnet jeder Kryptowerte-Dienstleistung ihre besonderen Pflichten zu, von der Verwahrung bis zur Beratung. So erkennen Sie, welche Vorgaben für Ihr Geschäftsmodell gelten.",
+     "button": "Dienstleistungspflichten ansehen"
+    }
+   },
+   {
+    "id": "dienstuebernahme",
+    "group": "D",
+    "plan": 13,
+    "title": "Übernahmen und Signifikanz bei Anbietern von Kryptowerte-Dienstleistungen",
+    "refs": "Art. 83 bis 85",
+    "sections": [
+     [
+      "Mitteilung beim Erwerb qualifizierter Beteiligungen",
+      "Art. 83"
+     ],
+     [
+      "Erhöhung und Veräußerung von Beteiligungen",
+      "Art. 83"
+     ],
+     [
+      "Beizufügende Informationen",
+      "Art. 84"
+     ],
+     [
+      "Bewertung und Einstufung durch die Behörde",
+      "Art. 85"
+     ]
+    ]
+   },
+   {
+    "id": "marktmissbrauch",
+    "group": "E",
+    "plan": 14,
+    "title": "Insiderinformationen, Marktmanipulation und Marktmissbrauchsüberwachung",
+    "refs": "Art. 86 bis 92",
+    "sections": [
+     [
+      "Geltungsbereich der Marktmissbrauchsregeln",
+      "Art. 86"
+     ],
+     [
+      "Insiderinformationen und Offenlegung",
+      "Art. 87, 88"
+     ],
+     [
+      "Insidergeschäfte und unrechtmäßige Offenlegung",
+      "Art. 89, 90"
+     ],
+     [
+      "Marktmanipulation",
+      "Art. 91"
+     ],
+     [
+      "Vorbeugung und Aufdeckung von Marktmissbrauch",
+      "Art. 92"
+     ]
+    ]
+   },
+   {
+    "id": "ebaaufsicht",
+    "group": "C",
+    "plan": 15,
+    "title": "Aufsicht der EBA über Emittenten signifikanter Token",
+    "refs": "Art. 117, 119, 122 bis 124, 130 bis 132, 134, 135, 137",
+    "sections": [
+     [
+      "Zuständigkeit der EBA für signifikante Token",
+      "Art. 117"
+     ],
+     [
+      "Aufsichtliche Neubewertung nach Einstufung",
+      "Art. 122"
+     ],
+     [
+      "Zusammenarbeit der Behörden",
+      "Art. 119, 123, 124"
+     ],
+     [
+      "Untersuchungs- und Aufsichtsbefugnisse der EBA",
+      "Art. 130, 131, 132"
+     ],
+     [
+      "Aufsichtsmaßnahmen und Gebühren",
+      "Art. 134, 135, 137"
+     ]
+    ]
+   }
+  ]
+ },
+ "sfdr": {
+  "laws": [],
+  "groups": {
+   "A": "anwendungsbereich und rollen",
+   "B": "unternehmensweite offenlegung",
+   "C": "produktbezogene offenlegung",
+   "D": "pflege, datenübermittlung und aufsicht"
+  },
+  "topics": [
+   {
+    "id": "anwendungsbereich",
+    "group": "A",
+    "plan": 0,
+    "title": "Anwendungsbereich und Rollen klären",
+    "refs": "Art. 1, 2",
+    "sections": [
+     [
+      "Gegenstand und Transparenzvorschriften der Verordnung",
+      "Art. 1"
+     ],
+     [
+      "Einstufung als Finanzmarktteilnehmer oder Finanzberater",
+      "Art. 2"
+     ],
+     [
+      "Portfolioverwaltung bei Kreditinstituten und Wertpapierfirmen",
+      "Art. 2"
+     ]
+    ],
+    "page": {
+     "slug": "sfdr-anwendungsbereich-rollen",
+     "title": "SFDR Anwendungsbereich: Ist Ihre Bank Finanzmarktteilnehmer oder Finanzberater?",
+     "teaser": "Die Seite zeigt, wie Banken und Bankgruppen ihre Rolle nach der SFDR bestimmen, auch bei Portfolioverwaltung durch Kreditinstitute und Wertpapierfirmen. Wer die Einstufung sauber klärt, weiß, welche Pflichten tatsächlich gelten.",
+     "button": "Rolle der Bank prüfen"
+    }
+   },
+   {
+    "id": "ausnahmen",
+    "group": "A",
+    "plan": 1,
+    "title": "Ausnahmen und nationale Optionen prüfen",
+    "refs": "Art. 16, 17",
+    "sections": [
+     [
+      "Ausnahme für Wertpapierfirmen mit Anlageberatung",
+      "Art. 16"
+     ],
+     [
+      "Ausnahme für Versicherungsvermittler mit IBIP-Beratung",
+      "Art. 16"
+     ],
+     [
+      "Schwelle von weniger als drei Beschäftigten",
+      "Art. 16"
+     ],
+     [
+      "Nationale Option für Kleinstunternehmen",
+      "Art. 17"
+     ]
+    ]
+   },
+   {
+    "id": "nachhaltigkeitsrisikostrategie",
+    "group": "B",
+    "plan": 2,
+    "title": "Strategien zu Nachhaltigkeitsrisiken veröffentlichen",
+    "refs": "Art. 3",
+    "sections": [
+     [
+      "Strategie als Finanzmarktteilnehmer veröffentlichen",
+      "Art. 3 Abs. 1"
+     ],
+     [
+      "Strategie als Finanzberater veröffentlichen",
+      "Art. 3 Abs. 2"
+     ],
+     [
+      "Veröffentlichung auf der Internetseite bei Doppelrolle",
+      "Art. 3 Abs. 1, Art. 3 Abs. 2"
+     ]
+    ]
+   },
+   {
+    "id": "nachteiligeunternehmen",
+    "group": "B",
+    "plan": 3,
+    "title": "Nachteilige Auswirkungen auf Unternehmensebene offenlegen",
+    "refs": "Art. 4",
+    "sections": [
+     [
+      "Veröffentlichung auf der Internetseite",
+      "Art. 4"
+     ],
+     [
+      "Erklärung bei Berücksichtigung nachteiliger Auswirkungen",
+      "Art. 4"
+     ],
+     [
+      "Begründung bei Nichtberücksichtigung",
+      "Art. 4"
+     ],
+     [
+      "Inhalt der Erklärung zu Strategien und Gewichtung",
+      "Art. 4"
+     ]
+    ],
+    "page": {
+     "slug": "sfdr-nachteilige-auswirkungen-unternehmensebene",
+     "title": "SFDR Principal Adverse Impacts: Erklärung auf Unternehmensebene richtig veröffentlichen",
+     "teaser": "Die Seite erklärt, was Banken auf Unternehmensebene zu nachteiligen Auswirkungen offenlegen müssen, mit und ohne Berücksichtigung der Auswirkungen. So lassen sich die zahlreichen Pflichten des Art. 4 strukturiert abarbeiten.",
+     "button": "Pflichten zu Art. 4 ansehen"
+    }
+   },
+   {
+    "id": "verguetungspolitik",
+    "group": "B",
+    "plan": 4,
+    "title": "Vergütungspolitik an Nachhaltigkeitsrisiken ausrichten",
+    "refs": "Art. 5",
+    "sections": [
+     [
+      "Darlegung der Vereinbarkeit mit Nachhaltigkeitsrisiken",
+      "Art. 5 Abs. 1"
+     ],
+     [
+      "Veröffentlichung auf der Internetseite",
+      "Art. 5 Abs. 1"
+     ],
+     [
+      "Aufnahme in die sektorale Vergütungspolitik",
+      "Art. 5"
+     ]
+    ]
+   },
+   {
+    "id": "vorvertraglichrisiken",
+    "group": "C",
+    "plan": 5,
+    "title": "Vorvertragliche Informationen zu Nachhaltigkeitsrisiken ergänzen",
+    "refs": "Art. 6",
+    "sections": [
+     [
+      "Einbeziehung in Investitionsentscheidungen erläutern",
+      "Art. 6"
+     ],
+     [
+      "Bewertung der Auswirkungen auf die Rendite darstellen",
+      "Art. 6"
+     ],
+     [
+      "Begründung bei fehlender Relevanz",
+      "Art. 6"
+     ],
+     [
+      "Erläuterungen für Anlage- und Versicherungsberatung",
+      "Art. 6"
+     ]
+    ],
+    "page": {
+     "slug": "sfdr-vorvertragliche-informationen-nachhaltigkeitsrisiken",
+     "title": "SFDR vorvertragliche Informationen zu Nachhaltigkeitsrisiken: Was Banken ergänzen müssen",
+     "teaser": "Die Seite gliedert die Pflichten von Finanzmarktteilnehmern und Finanzberatern bei den vorvertraglichen Informationen. Sie hilft, Erläuterungen und Begründungen vollständig und nachvollziehbar zu formulieren.",
+     "button": "Vorvertragliche Pflichten klären"
+    }
+   },
+   {
+    "id": "nachteiligeprodukt",
+    "group": "C",
+    "plan": 6,
+    "title": "Nachteilige Auswirkungen auf Produktebene offenlegen",
+    "refs": "Art. 7",
+    "sections": [
+     [
+      "Ergänzung der Offenlegung je Finanzprodukt ab 30.12.2022",
+      "Art. 7"
+     ],
+     [
+      "Begründung der Berücksichtigung nachteiliger Auswirkungen",
+      "Art. 7"
+     ],
+     [
+      "Hinweis auf Informationen in periodischen Berichten",
+      "Art. 7"
+     ],
+     [
+      "Bezug auf quantifizierte Angaben und technische Regulierungsstandards",
+      "Art. 7"
+     ]
+    ]
+   },
+   {
+    "id": "merkmaleprodukte",
+    "group": "C",
+    "plan": 7,
+    "title": "Produkte mit ökologischen oder sozialen Merkmalen kennzeichnen",
+    "refs": "Art. 8",
+    "sections": [
+     [
+      "Angaben zu beworbenen Merkmalen in vorvertraglichen Informationen",
+      "Art. 8"
+     ],
+     [
+      "Einbindung in die Informationen nach Art. 6",
+      "Art. 8"
+     ],
+     [
+      "Vereinbarkeit eines Referenzindex mit den Merkmalen",
+      "Art. 8"
+     ],
+     [
+      "Verweis auf die Methodenbeschreibung",
+      "Art. 8"
+     ]
+    ]
+   },
+   {
+    "id": "nachhaltigeinvestitionen",
+    "group": "C",
+    "plan": 8,
+    "title": "Produkte mit nachhaltigen Investitionen kennzeichnen",
+    "refs": "Art. 9",
+    "sections": [
+     [
+      "Unmittelbare Geltung für Finanzmarktteilnehmer",
+      "Art. 9"
+     ],
+     [
+      "Ausrichtung des Referenzindex auf das Ziel",
+      "Art. 9 Abs. 1 Buchst. a"
+     ],
+     [
+      "Abgrenzung zu einem breiten Marktindex",
+      "Art. 9 Abs. 1"
+     ],
+     [
+      "Angaben bei angestrebter nachhaltiger Investition",
+      "Art. 9"
+     ]
+    ],
+    "page": {
+     "slug": "sfdr-artikel-9-produkte-kennzeichnen",
+     "title": "SFDR Artikel 9 Produkte: Vorvertragliche Angaben zu nachhaltigen Investitionen",
+     "teaser": "Die Seite zeigt, welche Angaben Banken bei Finanzprodukten mit nachhaltigem Investitionsziel machen müssen, auch bei Referenzindizes. Sie erhalten eine klare Struktur für die zahlreichen Pflichten des Art. 9.",
+     "button": "Angaben zu Art. 9 prüfen"
+    }
+   },
+   {
+    "id": "produktwebsite",
+    "group": "C",
+    "plan": 9,
+    "title": "Produktangaben auf der Internetseite veröffentlichen",
+    "refs": "Art. 10",
+    "sections": [
+     [
+      "Veröffentlichung je Produkt nach Art. 8 und Art. 9",
+      "Art. 10"
+     ],
+     [
+      "Beschreibung der Merkmale oder des Investitionsziels",
+      "Art. 10"
+     ],
+     [
+      "Methoden zur Bewertung der Merkmale und Auswirkungen",
+      "Art. 10"
+     ],
+     [
+      "Datenquellen und Bewertungskriterien",
+      "Art. 10"
+     ]
+    ]
+   },
+   {
+    "id": "periodischeberichte",
+    "group": "C",
+    "plan": 10,
+    "title": "Regelmäßige Berichte um Nachhaltigkeitsangaben erweitern",
+    "refs": "Art. 11",
+    "sections": [
+     [
+      "Berichtspflicht bei Portfolioverwaltung",
+      "Art. 11"
+     ],
+     [
+      "Erfüllung der ökologischen oder sozialen Merkmale",
+      "Art. 11"
+     ],
+     [
+      "Gesamtnachhaltigkeitswirkung bei nachhaltigen Investitionen",
+      "Art. 11"
+     ],
+     [
+      "Vergleich mit dem bestimmten Referenzindex",
+      "Art. 11"
+     ]
+    ]
+   },
+   {
+    "id": "aktualitaet",
+    "group": "D",
+    "plan": 11,
+    "title": "Aktualität sichern und Marketing abgleichen",
+    "refs": "Art. 12, 13",
+    "sections": [
+     [
+      "Veröffentlichte Informationen aktuell halten",
+      "Art. 12"
+     ],
+     [
+      "Änderungen auf der Internetseite erläutern",
+      "Art. 12"
+     ],
+     [
+      "Aktualitätspflicht für Finanzberater",
+      "Art. 12"
+     ],
+     [
+      "Marketingmitteilungen mit Offenlegungen abgleichen",
+      "Art. 13"
+     ]
+    ]
+   },
+   {
+    "id": "sonderregeln",
+    "group": "D",
+    "plan": 12,
+    "title": "Sonderregeln für Altersversorgung und Versicherungsvermittler umsetzen",
+    "refs": "Art. 15",
+    "sections": [
+     [
+      "Informationsübermittlung durch Versicherungsvermittler",
+      "Art. 15"
+     ],
+     [
+      "Unmittelbare Geltung ohne nationalen Umsetzungsakt",
+      "Art. 15"
+     ]
+    ]
+   },
+   {
+    "id": "zugangsportal",
+    "group": "D",
+    "plan": 13,
+    "title": "Daten für das zentrale europäische Zugangsportal bereitstellen",
+    "refs": "Art. 18, 18a",
+    "sections": [
+     [
+      "Übermittlung an die Sammelstelle ab 10.01.2028",
+      "Art. 18"
+     ],
+     [
+      "Gleichzeitigkeit mit der Veröffentlichung",
+      "Art. 18"
+     ],
+     [
+      "Datenextrahierbares Format",
+      "Art. 18"
+     ],
+     [
+      "Maschinenlesbares Format bei Unionsrechtsvorgabe",
+      "Art. 18a"
+     ]
+    ],
+    "page": {
+     "slug": "sfdr-daten-zugangsportal-esap",
+     "title": "SFDR Datenübermittlung an das europäische Zugangsportal ab 2028 vorbereiten",
+     "teaser": "Die Seite fasst zusammen, was Banken ab dem 10.01.2028 an die Sammelstelle übermitteln müssen und in welchem Format. So planen Sie die technische Umsetzung rechtzeitig.",
+     "button": "Übermittlung vorbereiten"
+    }
+   },
+   {
+    "id": "aufsichtfristen",
+    "group": "D",
+    "plan": 14,
+    "title": "Aufsicht, Bewertung und Geltungsbeginn im Fristenplan verankern",
+    "refs": "Art. 14, 19, 20",
+    "sections": [
+     [
+      "Unmittelbare Geltung der Verordnung",
+      "Art. 14"
+     ],
+     [
+      "Überwachung durch die zuständigen Behörden",
+      "Art. 14"
+     ],
+     [
+      "Aufsichts- und Ermittlungsbefugnisse",
+      "Art. 19"
+     ],
+     [
+      "Geltungsbeginn und Fristen",
+      "Art. 20"
+     ]
+    ],
+    "page": {
+     "slug": "sfdr-aufsicht-fristen-geltungsbeginn",
+     "title": "SFDR Aufsicht und Fristen: So verankern Banken den Geltungsbeginn im Fristenplan",
+     "teaser": "Die Seite erklärt, wie die Aufsicht die SFDR-Einhaltung überwacht und welche Befugnisse die Behörden haben. Sie bietet eine Grundlage, um Fristen und Geltungsbeginn im Compliance-Plan zu verankern.",
+     "button": "Fristenplan aufbauen"
+    }
+   }
+  ]
+ },
+ "dsgvo": {
+  "laws": [],
+  "groups": {
+   "A": "grundlagen und geltungsbereich",
+   "B": "rechtsgrundlagen und betroffene",
+   "C": "organisation und verantwortlichkeit",
+   "D": "sicherheit, risiko und drittländer",
+   "E": "aufsicht, haftung und schlussbestimmungen"
+  },
+  "topics": [
+   {
+    "id": "anwendungsbereich",
+    "group": "A",
+    "plan": 0,
+    "title": "Anwendungsbereich und Begriffe klären",
+    "refs": "Art. 1 bis 4",
+    "sections": [
+     [
+      "Gegenstand, Ziele und Schutz der Grundrechte",
+      "Art. 1"
+     ],
+     [
+      "Sachlicher Anwendungsbereich und Ausnahmen",
+      "Art. 2"
+     ],
+     [
+      "Räumlicher Anwendungsbereich",
+      "Art. 3"
+     ],
+     [
+      "Zentrale Begriffsbestimmungen",
+      "Art. 4"
+     ]
+    ]
+   },
+   {
+    "id": "verarbeitungsgrundsaetze",
+    "group": "B",
+    "plan": 1,
+    "title": "Verarbeitungsgrundsätze und Rechtsgrundlagen festlegen",
+    "refs": "Art. 5 bis 11",
+    "sections": [
+     [
+      "Grundsätze für die Verarbeitung",
+      "Art. 5"
+     ],
+     [
+      "Rechtmäßigkeit der Verarbeitung",
+      "Art. 6"
+     ],
+     [
+      "Bedingungen für die Einwilligung",
+      "Art. 7"
+     ],
+     [
+      "Einwilligung von Kindern",
+      "Art. 8"
+     ],
+     [
+      "Besondere Datenkategorien und Strafdaten",
+      "Art. 9"
+     ]
+    ],
+    "page": {
+     "slug": "dsgvo-verarbeitungsgrundsaetze-rechtsgrundlagen",
+     "title": "DSGVO Rechtsgrundlagen und Verarbeitungsgrundsätze in der Bank richtig festlegen",
+     "teaser": "Die Seite zeigt, wie Compliance-Officer die Grundsätze und Rechtsgrundlagen der DSGVO für jede Verarbeitung nachvollziehbar festlegen. Mit 48 Pflichten ist das Paket besonders arbeitsintensiv, der Klick spart Ihnen die Strukturierung.",
+     "button": "Rechtsgrundlagen jetzt prüfen"
+    }
+   },
+   {
+    "id": "transparenz",
+    "group": "B",
+    "plan": 2,
+    "title": "Transparenz und Informationspflichten umsetzen",
+    "refs": "Art. 12 bis 14",
+    "sections": [
+     [
+      "Transparente Kommunikation und Form der Mitteilungen",
+      "Art. 12"
+     ],
+     [
+      "Informationen bei Erhebung beim Betroffenen",
+      "Art. 13"
+     ],
+     [
+      "Informationen bei Erhebung aus anderen Quellen",
+      "Art. 14"
+     ]
+    ],
+    "page": {
+     "slug": "dsgvo-informationspflichten-transparenz",
+     "title": "DSGVO Informationspflichten umsetzen: Transparenzanforderungen für Banken",
+     "teaser": "Die Seite erklärt, welche Informationen Ihre Bank bei der Datenerhebung geben muss und in welcher Form. Der Klick lohnt sich, weil 43 Pflichten sauber gegliedert werden.",
+     "button": "Informationspflichten umsetzen"
+    }
+   },
+   {
+    "id": "betroffenenrechte",
+    "group": "B",
+    "plan": 3,
+    "title": "Betroffenenrechte erfüllen",
+    "refs": "Art. 15 bis 22",
+    "sections": [
+     [
+      "Auskunftsrecht",
+      "Art. 15"
+     ],
+     [
+      "Berichtigung und Löschung",
+      "Art. 16 bis 17"
+     ],
+     [
+      "Einschränkung und Datenübertragbarkeit",
+      "Art. 18 bis 20"
+     ],
+     [
+      "Widerspruch und automatisierte Entscheidungen",
+      "Art. 21 bis 22"
+     ]
+    ],
+    "page": {
+     "slug": "dsgvo-betroffenenrechte-bank",
+     "title": "DSGVO Betroffenenrechte in der Bank erfüllen: Auskunft, Löschung, Widerspruch",
+     "teaser": "Die Seite führt durch alle Betroffenenrechte von der Auskunft bis zum Widerspruch. Sie erfahren, welche Angaben und Schritte Ihre Bank je Anfrage sicherstellen muss.",
+     "button": "Betroffenenrechte umsetzen"
+    }
+   },
+   {
+    "id": "technikgestaltung",
+    "group": "C",
+    "plan": 4,
+    "title": "Verantwortlichkeit und Datenschutz durch Technikgestaltung",
+    "refs": "Art. 24, 25",
+    "sections": [
+     [
+      "Verantwortung des Verantwortlichen und Nachweispflicht",
+      "Art. 24"
+     ],
+     [
+      "Datenschutz durch Technikgestaltung und Voreinstellungen",
+      "Art. 25"
+     ]
+    ]
+   },
+   {
+    "id": "auftragsverarbeitung",
+    "group": "C",
+    "plan": 5,
+    "title": "Gemeinsame Verantwortung, Vertreter und Auftragsverarbeiter regeln",
+    "refs": "Art. 26 bis 29",
+    "sections": [
+     [
+      "Vereinbarung bei gemeinsamer Verantwortung",
+      "Art. 26"
+     ],
+     [
+      "Vertreter nicht in der Union niedergelassener Verantwortlicher",
+      "Art. 27"
+     ],
+     [
+      "Auswahl und Vertrag mit Auftragsverarbeitern",
+      "Art. 28"
+     ],
+     [
+      "Verarbeitung nur auf Weisung",
+      "Art. 29"
+     ]
+    ],
+    "page": {
+     "slug": "dsgvo-auftragsverarbeiter-gemeinsame-verantwortung",
+     "title": "DSGVO Auftragsverarbeitung und gemeinsame Verantwortung in der Bank regeln",
+     "teaser": "Die Seite zeigt, wie Sie Vereinbarungen mit gemeinsam Verantwortlichen und Verträge mit Auftragsverarbeitern aufsetzen. Der Klick lohnt sich bei 33 Pflichten für ein typisches Dienstleister-Geflecht.",
+     "button": "Verträge strukturiert regeln"
+    }
+   },
+   {
+    "id": "verarbeitungsverzeichnis",
+    "group": "C",
+    "plan": 6,
+    "title": "Verzeichnis der Verarbeitungstätigkeiten führen",
+    "refs": "Art. 30, 31",
+    "sections": [
+     [
+      "Inhalt des Verzeichnisses des Verantwortlichen",
+      "Art. 30"
+     ],
+     [
+      "Verzeichnis des Auftragsverarbeiters",
+      "Art. 30"
+     ],
+     [
+      "Zusammenarbeit mit der Aufsichtsbehörde",
+      "Art. 31"
+     ]
+    ]
+   },
+   {
+    "id": "datenschutzbeauftragter",
+    "group": "C",
+    "plan": 10,
+    "title": "Datenschutzbeauftragten benennen und einbinden",
+    "refs": "Art. 37 bis 39",
+    "sections": [
+     [
+      "Benennungspflicht prüfen",
+      "Art. 37"
+     ],
+     [
+      "Stellung und Einbindung",
+      "Art. 38"
+     ],
+     [
+      "Aufgaben des Datenschutzbeauftragten",
+      "Art. 39"
+     ]
+    ]
+   },
+   {
+    "id": "sicherheit",
+    "group": "D",
+    "plan": 7,
+    "title": "Sicherheit der Verarbeitung gewährleisten",
+    "refs": "Art. 32",
+    "sections": [
+     [
+      "Risikobewertung und Maßnahmenauswahl",
+      "Art. 32"
+     ],
+     [
+      "Pseudonymisierung, Verschlüsselung und Belastbarkeit",
+      "Art. 32"
+     ],
+     [
+      "Überprüfung und Weisungsbindung",
+      "Art. 32"
+     ]
+    ]
+   },
+   {
+    "id": "datenpannen",
+    "group": "D",
+    "plan": 8,
+    "title": "Datenpannen melden und Betroffene benachrichtigen",
+    "refs": "Art. 33, 34",
+    "sections": [
+     [
+      "Meldung an die Aufsichtsbehörde binnen 72 Stunden",
+      "Art. 33"
+     ],
+     [
+      "Pflichten der Auftragsverarbeiter und Dokumentation",
+      "Art. 33"
+     ],
+     [
+      "Benachrichtigung der betroffenen Personen",
+      "Art. 34"
+     ]
+    ]
+   },
+   {
+    "id": "folgenabschaetzung",
+    "group": "D",
+    "plan": 9,
+    "title": "Datenschutz-Folgenabschätzung und vorherige Konsultation",
+    "refs": "Art. 35, 36",
+    "sections": [
+     [
+      "Wann eine Folgenabschätzung erforderlich ist",
+      "Art. 35"
+     ],
+     [
+      "Inhalt und Durchführung der Abschätzung",
+      "Art. 35"
+     ],
+     [
+      "Vorherige Konsultation der Aufsichtsbehörde",
+      "Art. 36"
+     ]
+    ]
+   },
+   {
+    "id": "drittlaender",
+    "group": "D",
+    "plan": 12,
+    "title": "Übermittlungen in Drittländer absichern",
+    "refs": "Art. 44 bis 49",
+    "sections": [
+     [
+      "Allgemeine Grundsätze der Übermittlung",
+      "Art. 44"
+     ],
+     [
+      "Angemessenheitsbeschluss",
+      "Art. 45"
+     ],
+     [
+      "Geeignete Garantien und verbindliche Unternehmensregeln",
+      "Art. 46 bis 47"
+     ],
+     [
+      "Ausnahmen für bestimmte Fälle",
+      "Art. 48 bis 49"
+     ]
+    ],
+    "page": {
+     "slug": "dsgvo-drittland-bermittlung-absichern",
+     "title": "DSGVO Drittlandübermittlung in der Bank absichern: Angemessenheit und Garantien",
+     "teaser": "Die Seite zeigt, unter welchen Bedingungen Ihre Bank Daten in Drittländer übermitteln darf. Mit 44 Pflichten ist das Thema aufwendig, der Klick liefert den roten Faden.",
+     "button": "Drittlandtransfers prüfen"
+    }
+   },
+   {
+    "id": "zertifizierung",
+    "group": "D",
+    "plan": 11,
+    "title": "Verhaltensregeln und Zertifizierung als Nachweis nutzen",
+    "refs": "Art. 40 bis 43",
+    "sections": [
+     [
+      "Verhaltensregeln und ihre Überwachung",
+      "Art. 40 bis 41"
+     ],
+     [
+      "Zertifizierung",
+      "Art. 42"
+     ],
+     [
+      "Zertifizierungsstellen",
+      "Art. 43"
+     ]
+    ]
+   },
+   {
+    "id": "haftung",
+    "group": "E",
+    "plan": 13,
+    "title": "Haftung, Rechtsbehelfe und Geldbußen beherrschen",
+    "refs": "Art. 77 bis 83",
+    "sections": [
+     [
+      "Beschwerde und gerichtliche Rechtsbehelfe",
+      "Art. 77 bis 79"
+     ],
+     [
+      "Vertretung und Schadenersatz",
+      "Art. 80 bis 82"
+     ],
+     [
+      "Geldbußen",
+      "Art. 83"
+     ]
+    ],
+    "page": {
+     "slug": "dsgvo-haftung-geldbussen-rechtsbehelfe",
+     "title": "DSGVO Geldbußen und Haftung für Banken: Rechtsbehelfe und Risiken im Überblick",
+     "teaser": "Die Seite fasst Beschwerderechte, Schadenersatz und Geldbußen der DSGVO für Ihr Institut zusammen. Der Klick lohnt sich, um die 34 Pflichten und Risiken früh einzuordnen.",
+     "button": "Haftungsrisiken einschätzen"
+    }
+   },
+   {
+    "id": "nationalevorgaben",
+    "group": "E",
+    "plan": 14,
+    "title": "Besondere Verarbeitungssituationen und nationale Vorgaben prüfen",
+    "refs": "Art. 85 bis 91",
+    "sections": [
+     [
+      "Kennziffern und nationale Kennzeichen",
+      "Art. 87"
+     ],
+     [
+      "Beschäftigtendatenschutz",
+      "Art. 88"
+     ],
+     [
+      "Weitere nationale Regelungen und Garantien",
+      "Art. 85 bis 91"
+     ]
+    ]
+   },
+   {
+    "id": "schlussbestimmungen",
+    "group": "E",
+    "plan": 15,
+    "title": "Geltungsbeginn und Schlussbestimmungen berücksichtigen",
+    "refs": "Art. 92 bis 99",
+    "sections": [
+     [
+      "Inkrafttreten und Geltungsbeginn",
+      "Art. 92 bis 99"
+     ],
+     [
+      "Aufhebung der Richtlinie 95/46/EG und Verweise",
+      "Art. 92 bis 99"
+     ]
+    ]
+   }
+  ]
+ },
+ "emir": {
+  "laws": [],
+  "groups": {
+   "A": "Grundlagen und Anwendungsbereich",
+   "B": "Pflichten der Gegenparteien",
+   "C": "Anforderungen an CCPs",
+   "D": "Transaktionsregister",
+   "E": "Übergangs- und Schlussbestimmungen"
+  },
+  "topics": [
+   {
+    "id": "anwendungsbereich",
+    "group": "A",
+    "plan": 0,
+    "title": "Anwendungsbereich, Begriffe und gruppeninterne Geschäfte",
+    "refs": "Art. 1 bis 3",
+    "sections": [
+     [
+      "Regelungsgegenstand und Geltungsbereich",
+      "Art. 1"
+     ],
+     [
+      "Betroffene Institute und finanzielle Gegenparteien",
+      "Art. 2"
+     ],
+     [
+      "Begriffsbestimmungen",
+      "Art. 2"
+     ],
+     [
+      "Gruppeninterne Geschäfte",
+      "Art. 3"
+     ]
+    ]
+   },
+   {
+    "id": "clearingpflicht",
+    "group": "B",
+    "plan": 1,
+    "title": "Clearingpflicht für OTC-Derivate und öffentliches Register",
+    "refs": "Art. 4 bis 6 und Art. 10",
+    "sections": [
+     [
+      "Clearingpflicht für OTC-Derivatekontrakte",
+      "Art. 4"
+     ],
+     [
+      "Festlegung clearingpflichtiger Derivatekategorien",
+      "Art. 5"
+     ],
+     [
+      "Öffentliches Register der Clearingpflichten",
+      "Art. 6"
+     ],
+     [
+      "Weitere Vorgaben und Ausnahmen zur Clearingpflicht",
+      "Art. 10"
+     ]
+    ],
+    "page": {
+     "slug": "emir-clearingpflicht-otc-derivate",
+     "title": "EMIR Clearingpflicht für OTC-Derivate: Was Banken jetzt umsetzen müssen",
+     "teaser": "Der Beitrag zeigt, welche OTC-Derivatekontrakte der Clearingpflicht unterliegen und wann Ausnahmen greifen. So prüfen Sie Ihr Derivateportfolio systematisch auf Clearingpflichten.",
+     "button": "Clearingpflicht prüfen"
+    }
+   },
+   {
+    "id": "ccpzugang",
+    "group": "B",
+    "plan": 2,
+    "title": "Zugang zu CCPs und Handelsplätzen",
+    "refs": "Art. 7 und 8",
+    "sections": [
+     [
+      "Diskriminierungsfreier Zugang zum Clearing",
+      "Art. 7"
+     ],
+     [
+      "Gleichbehandlung bei Sicherheiten, Netting und Cross-Margining",
+      "Art. 7"
+     ],
+     [
+      "Operative und technische Anforderungen an Handelsplätze",
+      "Art. 8"
+     ]
+    ],
+    "page": {
+     "slug": "emir-zugang-ccp-handelsplaetze",
+     "title": "EMIR Zugang zu CCPs und Handelsplätzen: Diskriminierungsfreiheit in der Praxis",
+     "teaser": "Die Seite erklärt, wie CCPs und Handelsplätze Kontrakte nichtdiskriminierend behandeln müssen. Sie erfahren, welche Pflichten für Bank-Gruppen mit eigener CCP gelten.",
+     "button": "Zugangspflichten ansehen"
+    }
+   },
+   {
+    "id": "meldepflicht",
+    "group": "B",
+    "plan": 3,
+    "title": "Meldepflicht an Transaktionsregister",
+    "refs": "Art. 9",
+    "sections": [
+     [
+      "Meldung von Abschluss, Änderung und Beendigung",
+      "Art. 9"
+     ],
+     [
+      "Meldefrist und Datenqualität",
+      "Art. 9"
+     ],
+     [
+      "Altkontrakte und rückwirkende Meldung",
+      "Art. 9"
+     ]
+    ]
+   },
+   {
+    "id": "risikominderung",
+    "group": "B",
+    "plan": 4,
+    "title": "Risikominderung, Sanktionen und Gleichwertigkeit",
+    "refs": "Art. 11 bis 13",
+    "sections": [
+     [
+      "Risikomanagementverfahren für nicht geclearte OTC-Derivate",
+      "Art. 11"
+     ],
+     [
+      "Bestätigung und Portfolioabstimmung",
+      "Art. 11"
+     ],
+     [
+      "Sanktionen",
+      "Art. 12"
+     ],
+     [
+      "Gleichwertigkeit von Drittstaatenregeln",
+      "Art. 13"
+     ]
+    ],
+    "page": {
+     "slug": "emir-risikominderung-otc-derivate",
+     "title": "EMIR Risikominderung bei nicht geclearten OTC-Derivaten richtig umsetzen",
+     "teaser": "Der Leitfaden führt durch Bestätigung, Portfolioabstimmung und Risikomanagementverfahren für nicht geclearte Kontrakte. Er hilft Compliance-Officern, prüfbare Prozesse aufzusetzen.",
+     "button": "Risikominderung umsetzen"
+    }
+   },
+   {
+    "id": "ccpzulassung",
+    "group": "C",
+    "plan": 5,
+    "title": "Zulassung, Kapital und Anerkennung von CCPs",
+    "refs": "Art. 14 bis 25",
+    "sections": [
+     [
+      "Zulassungsantrag und Zulassungsverfahren",
+      "Art. 14"
+     ],
+     [
+      "Umfang der Zulassung",
+      "Art. 14"
+     ],
+     [
+      "Dauerhafte Erfüllung der Zulassungsvoraussetzungen",
+      "Art. 14"
+     ],
+     [
+      "Zusätzliche nationale Anforderungen",
+      "Art. 14"
+     ],
+     [
+      "Anerkennung von CCPs aus Drittstaaten",
+      "Art. 25"
+     ]
+    ],
+    "page": {
+     "slug": "emir-zulassung-anerkennung-ccp",
+     "title": "EMIR Zulassung und Anerkennung von CCPs: Anforderungen im Überblick",
+     "teaser": "Die Seite fasst Zulassungsverfahren, Kapitalvorgaben und Anerkennung von CCPs verständlich zusammen. So erkennen Sie, was für Ihr Institut bei der CCP-Auswahl relevant ist.",
+     "button": "Zulassungsregeln lesen"
+    }
+   },
+   {
+    "id": "ccpgovernance",
+    "group": "C",
+    "plan": 6,
+    "title": "Governance, Aufbewahrung und Eigentümer der CCP",
+    "refs": "Art. 26 bis 35",
+    "sections": [
+     [
+      "Verbot der Clearingmitgliedschaft der CCP",
+      "Art. 26"
+     ],
+     [
+      "Unternehmensführung und Organisationsstruktur",
+      "Art. 26"
+     ],
+     [
+      "Strategien und Verfahren zur Einhaltung der Verordnung",
+      "Art. 26"
+     ],
+     [
+      "Kontinuität und ordnungsgemäßes Funktionieren",
+      "Art. 26"
+     ],
+     [
+      "Aufbewahrung und Eigentümer der CCP",
+      "Art. 35"
+     ]
+    ],
+    "page": {
+     "slug": "emir-governance-ccp",
+     "title": "EMIR Governance-Anforderungen an CCPs: Organisation, Aufbewahrung, Eigentümer",
+     "teaser": "Hier finden Sie die Governance-Pflichten für CCPs von der Organisationsstruktur bis zur Aufbewahrung. Der Beitrag zeigt, worauf Sie bei der Bewertung Ihrer CCP achten sollten.",
+     "button": "Governance-Pflichten prüfen"
+    }
+   },
+   {
+    "id": "clearingmitglieder",
+    "group": "C",
+    "plan": 7,
+    "title": "Verhalten gegenüber Clearingmitgliedern, Teilnahme und Kontentrennung",
+    "refs": "Art. 36 bis 39",
+    "sections": [
+     [
+      "Teilnahmekriterien und dauerhafte Erfüllung",
+      "Art. 36"
+     ],
+     [
+      "Informationspflichten und jährliche Prüfung",
+      "Art. 37"
+     ],
+     [
+      "Meldung negativer Entwicklungen im Risikoprofil",
+      "Art. 37"
+     ],
+     [
+      "Kundenclearing und Kontentrennung",
+      "Art. 39"
+     ]
+    ],
+    "page": {
+     "slug": "emir-clearingmitglieder-kontentrennung",
+     "title": "EMIR Clearingmitglieder und Kontentrennung: Pflichten für Banken im Kundenclearing",
+     "teaser": "Die Seite erläutert Teilnahmekriterien, Informationspflichten und Kontentrennung für Clearingmitglieder. Sie sehen, welche zusätzlichen Mittel und Kapazitäten das Kundenclearing verlangt.",
+     "button": "Pflichten für Clearingmitglieder"
+    }
+   },
+   {
+    "id": "einschuesse",
+    "group": "C",
+    "plan": 8,
+    "title": "Risikopositionen, Einschüsse, Ausfallfonds und Liquidität der CCP",
+    "refs": "Art. 40 bis 45",
+    "sections": [
+     [
+      "Messung von Liquiditäts- und Kreditrisikopositionen",
+      "Art. 40"
+     ],
+     [
+      "Einschusszahlungen und Abdeckung",
+      "Art. 41"
+     ],
+     [
+      "Vollständige Besicherung der Risikopositionen",
+      "Art. 41"
+     ],
+     [
+      "Ausfallfonds und Liquidität",
+      "Art. 45"
+     ]
+    ]
+   },
+   {
+    "id": "sicherheiten",
+    "group": "C",
+    "plan": 9,
+    "title": "Sicherheiten, Anlagepolitik, Ausfallverfahren, Tests und Abwicklung",
+    "refs": "Art. 46 bis 50",
+    "sections": [
+     [
+      "Zulässige Sicherheiten",
+      "Art. 46"
+     ],
+     [
+      "Garantien und Besicherungsgrad",
+      "Art. 46"
+     ],
+     [
+      "Anlagepolitik der CCP",
+      "Art. 47"
+     ],
+     [
+      "Ausfallverfahren und Abwicklung",
+      "Art. 48"
+     ],
+     [
+      "Überprüfung von Modellen und Stresstests",
+      "Art. 49"
+     ]
+    ],
+    "page": {
+     "slug": "emir-sicherheiten-ausfallverfahren-ccp",
+     "title": "EMIR Sicherheiten und Ausfallverfahren bei CCPs: Was Clearingmitglieder wissen müssen",
+     "teaser": "Die Seite zeigt, welche Sicherheiten und Garantien CCPs akzeptieren und wie Ausfallverfahren, Tests und Abwicklung geregelt sind. Sie erfahren, welche Folgen das für Ihr Collateral-Management hat.",
+     "button": "Sicherheitenregeln ansehen"
+    }
+   },
+   {
+    "id": "interoperabilitaet",
+    "group": "C",
+    "plan": 10,
+    "title": "Interoperabilitätsvereinbarungen zwischen CCPs",
+    "refs": "Art. 51 bis 54",
+    "sections": [
+     [
+      "Voraussetzungen für Interoperabilitätsvereinbarungen",
+      "Art. 51"
+     ],
+     [
+      "Diskriminierungsfreier Zugang zu Datenfeed und Abwicklung",
+      "Art. 51"
+     ],
+     [
+      "Risikomanagement der Vereinbarung",
+      "Art. 52"
+     ],
+     [
+      "Genehmigung durch die Behörden",
+      "Art. 54"
+     ]
+    ]
+   },
+   {
+    "id": "trregistrierung",
+    "group": "D",
+    "plan": 11,
+    "title": "Registrierung von Transaktionsregistern",
+    "refs": "Art. 55 bis 59",
+    "sections": [
+     [
+      "Registrierung bei der ESMA",
+      "Art. 55"
+     ],
+     [
+      "Dauerhafte Erfüllung der Voraussetzungen",
+      "Art. 55"
+     ],
+     [
+      "Prüfung des Registrierungsantrags",
+      "Art. 56"
+     ]
+    ]
+   },
+   {
+    "id": "esmaaufsicht",
+    "group": "D",
+    "plan": 12,
+    "title": "Aufsicht der ESMA, Sanktionen und Drittstaatenregister",
+    "refs": "Art. 60 bis 77",
+    "sections": [
+     [
+      "Dienstleistungen von Drittstaaten-Transaktionsregistern",
+      "Art. 77"
+     ],
+     [
+      "Anerkennung und Gleichwertigkeit",
+      "Art. 77"
+     ],
+     [
+      "Anerkennungsverfahren und Fristen",
+      "Art. 77"
+     ],
+     [
+      "Verzeichnis anerkannter Transaktionsregister",
+      "Art. 60"
+     ],
+     [
+      "Aufsicht und Sanktionen der ESMA",
+      "Art. 61"
+     ]
+    ],
+    "page": {
+     "slug": "emir-esma-aufsicht-transaktionsregister",
+     "title": "EMIR ESMA-Aufsicht über Transaktionsregister: Drittstaatenregister und Sanktionen",
+     "teaser": "Der Beitrag erklärt, wann Drittstaaten-Transaktionsregister anerkannt werden und wie die ESMA aufsichtlich vorgeht. Sie sehen, wie Sie Ihre Register-Anbindungen mit dem ESMA-Verzeichnis abgleichen.",
+     "button": "Aufsichtsregeln prüfen"
+    }
+   },
+   {
+    "id": "trorganisation",
+    "group": "D",
+    "plan": 13,
+    "title": "Organisations-, Betriebs- und Datenanforderungen an Transaktionsregister",
+    "refs": "Art. 78 bis 81",
+    "sections": [
+     [
+      "Organisationsstruktur und interne Kontrollen",
+      "Art. 78"
+     ],
+     [
+      "Interessenkonflikte",
+      "Art. 78"
+     ],
+     [
+      "Betriebliche Anforderungen und Systeme",
+      "Art. 79"
+     ],
+     [
+      "Nebendienstleistungen und Datenzugang",
+      "Art. 80"
+     ]
+    ]
+   },
+   {
+    "id": "schlussbestimmungen",
+    "group": "E",
+    "plan": 14,
+    "title": "Übergangsfristen, Berichte und Schlussbestimmungen",
+    "refs": "Art. 82 bis 91",
+    "sections": [
+     [
+      "Verbindlichkeit und Inkrafttreten",
+      "Art. 91"
+     ],
+     [
+      "Übergangsregeln für Pro-forma-Modelle",
+      "Art. 85"
+     ],
+     [
+      "Validierungsanträge bei der nationalen Behörde",
+      "Art. 85"
+     ],
+     [
+      "Übergangsregeln für CCP-Mitgliedschaften",
+      "Art. 89"
+     ]
+    ]
+   }
+  ]
+ },
+ "nis2": {
+  "laws": [],
+  "groups": {
+   "A": "anwendungsbereich und zuständigkeit",
+   "B": "governance und risikomanagement",
+   "C": "meldewesen und zusammenarbeit",
+   "D": "aufsicht und sanktionen"
+  },
+  "topics": [
+   {
+    "id": "anwendungsbereich",
+    "group": "A",
+    "plan": 0,
+    "title": "Anwendungsbereich und Einstufung prüfen",
+    "refs": "Art. 1 bis 3",
+    "sections": [
+     [
+      "Ziel und Gegenstand der Richtlinie",
+      "Art. 1"
+     ],
+     [
+      "Anwendungsbereich und Größenschwelle",
+      "Art. 2"
+     ],
+     [
+      "Einstufung als wesentliche oder wichtige Einrichtung",
+      "Art. 3"
+     ]
+    ],
+    "page": {
+     "slug": "nis2-anwendungsbereich-einstufung",
+     "title": "NIS2: Ist meine Bank wesentliche oder wichtige Einrichtung? Einstufung prüfen",
+     "teaser": "Die Seite zeigt Schritt für Schritt, wie Sie Anwendungsbereich und Einstufung Ihres Instituts nach NIS2 klären. So wissen Sie, welche Pflichten über das nationale Umsetzungsrecht auf Sie zukommen.",
+     "button": "Einstufung jetzt prüfen"
+    }
+   },
+   {
+    "id": "sektorrecht",
+    "group": "A",
+    "plan": 1,
+    "title": "Sektorspezifische Rechtsakte und nationale Vorgaben abgleichen",
+    "refs": "Art. 4, 5",
+    "sections": [
+     [
+      "Vorrang sektorspezifischer Rechtsakte",
+      "Art. 4"
+     ],
+     [
+      "Reichweite der Ausnahme bei Aufsicht und Durchsetzung",
+      "Art. 4"
+     ],
+     [
+      "Einrichtungen außerhalb des sektorspezifischen Rechtsakts",
+      "Art. 4"
+     ],
+     [
+      "Nationale Vorgaben und Mindestharmonisierung",
+      "Art. 5"
+     ]
+    ]
+   },
+   {
+    "id": "begriffezustaendigkeit",
+    "group": "A",
+    "plan": 2,
+    "title": "Begriffe und zuständigen Mitgliedstaat klären",
+    "refs": "Art. 6, 26",
+    "sections": [
+     [
+      "Zentrale Begriffe: Netz- und Informationssystem, Sicherheit",
+      "Art. 6"
+     ],
+     [
+      "Sicherheitsvorfall und Cyberbedrohung abgrenzen",
+      "Art. 6"
+     ],
+     [
+      "Zuständigkeit des Mitgliedstaats bestimmen",
+      "Art. 26"
+     ]
+    ],
+    "page": {
+     "slug": "nis2-begriffe-zustaendigkeit",
+     "title": "NIS2 Zuständigkeit: Welcher Mitgliedstaat ist für meine Bank zuständig?",
+     "teaser": "Die Seite erklärt die zentralen NIS2-Begriffe und die Zuständigkeitsregeln für Institute mit grenzüberschreitender Tätigkeit. Der Klick lohnt, weil Sie so die richtigen nationalen Vorschriften zugrunde legen.",
+     " button": "Zuständigkeit klären"
+    }
+   },
+   {
+    "id": "leitungsorgan",
+    "group": "B",
+    "plan": 3,
+    "title": "Leitungsorgan: Billigung, Überwachung, Schulung",
+    "refs": "Art. 20",
+    "sections": [
+     [
+      "Billigung der Risikomanagementmaßnahmen",
+      "Art. 20"
+     ],
+     [
+      "Überwachung der Umsetzung",
+      "Art. 20"
+     ],
+     [
+      "Verantwortlichkeit des Leitungsorgans",
+      "Art. 20"
+     ],
+     [
+      "Schulungspflichten",
+      "Art. 20"
+     ]
+    ]
+   },
+   {
+    "id": "risikomanagement",
+    "group": "B",
+    "plan": 4,
+    "title": "Risikomanagementmaßnahmen im Bereich der Cybersicherheit",
+    "refs": "Art. 21",
+    "sections": [
+     [
+      "Geeignete und verhältnismäßige Maßnahmen",
+      "Art. 21"
+     ],
+     [
+      "Auswirkungen von Sicherheitsvorfällen begrenzen",
+      "Art. 21"
+     ],
+     [
+      "Angemessenes Sicherheitsniveau und Risikobewertung",
+      "Art. 21"
+     ]
+    ],
+    "page": {
+     "slug": "nis2-risikomanagementmassnahmen",
+     "title": "NIS2 Risikomanagementmaßnahmen: Was Banken nach Art. 21 umsetzen müssen",
+     "teaser": "Die Seite ordnet die Pflichten zum Cybersicherheitsrisikomanagement und zeigt, wie Sie angemessene technische, operative und organisatorische Maßnahmen planen. Der Klick lohnt für eine belastbare Umsetzungsgrundlage.",
+     "button": "Maßnahmen planen"
+    }
+   },
+   {
+    "id": "zertifizierunglieferkette",
+    "group": "B",
+    "plan": 5,
+    "title": "Zertifizierung, Normung und Lieferkettenrisiken",
+    "refs": "Art. 22, 24, 25",
+    "sections": [
+     [
+      "Koordinierte Risikobewertung der Lieferkette",
+      "Art. 22"
+     ],
+     [
+      "Pflicht zur Nutzung zertifizierter IKT-Produkte",
+      "Art. 24"
+     ],
+     [
+      "Europäische Schemata für die Cybersicherheitszertifizierung",
+      "Art. 24"
+     ],
+     [
+      "Normung und Vertrauensdienste",
+      "Art. 25"
+     ]
+    ]
+   },
+   {
+    "id": "vorfallmeldung",
+    "group": "C",
+    "plan": 6,
+    "title": "Meldung erheblicher Sicherheitsvorfälle",
+    "refs": "Art. 23",
+    "sections": [
+     [
+      "Unverzügliche Unterrichtung von CSIRT oder Behörde",
+      "Art. 23"
+     ],
+     [
+      "Information der Empfänger der Dienste",
+      "Art. 23"
+     ],
+     [
+      "Inhalt der Meldung und grenzüberschreitende Auswirkungen",
+      "Art. 23"
+     ]
+    ],
+    "page": {
+     "slug": "nis2-meldung-sicherheitsvorfaelle",
+     "title": "NIS2 Meldepflicht: Wie Banken erhebliche Sicherheitsvorfälle melden",
+     "teaser": "Die Seite zeigt, wann ein Vorfall erheblich ist, wen Sie unterrichten und welche Angaben die Meldung enthalten muss. So bauen Sie einen belastbaren Meldeprozess auf.",
+     "button": "Meldeprozess aufbauen"
+    }
+   },
+   {
+    "id": "ansprechpartner",
+    "group": "C",
+    "plan": 7,
+    "title": "Ansprechpartner: Behörden, CSIRTs und Schwachstellenkoordination",
+    "refs": "Art. 8, 10 bis 13",
+    "sections": [
+     [
+      "Zuständige Behörden und zentrale Anlaufstelle",
+      "Art. 8"
+     ],
+     [
+      "CSIRTs: Anforderungen und Aufgaben",
+      "Art. 10, Art. 11"
+     ],
+     [
+      "Koordinierte Offenlegung von Schwachstellen",
+      "Art. 12"
+     ],
+     [
+      "Zusammenarbeit auf nationaler Ebene",
+      "Art. 13"
+     ]
+    ],
+    "page": {
+     "slug": "nis2-ansprechpartner-behoerden-csirt",
+     "title": "NIS2 Ansprechpartner: Behörde, CSIRT und Schwachstellenmeldung für Banken",
+     "teaser": "Die Seite erklärt, welche Stellen für Ihr Institut zuständig sind und wie Sie Ihre Aufsichtskommunikation darauf ausrichten. Der Klick lohnt für klare Meldewege und Kontakte.",
+     "button": "Meldewege festlegen"
+    }
+   },
+   {
+    "id": "informationsaustausch",
+    "group": "C",
+    "plan": 8,
+    "title": "Freiwilliger Informationsaustausch und freiwillige Meldungen",
+    "refs": "Art. 29, 30",
+    "sections": [
+     [
+      "Freiwilliger Austausch von Cybersicherheitsinformationen",
+      "Art. 29"
+     ],
+     [
+      "Zulässige Informationen und Zweck des Austauschs",
+      "Art. 29"
+     ],
+     [
+      "Freiwillige Meldungen",
+      "Art. 30"
+     ]
+    ]
+   },
+   {
+    "id": "aufsichtpruefungen",
+    "group": "D",
+    "plan": 9,
+    "title": "Aufsicht, Prüfungen und Amtshilfe",
+    "refs": "Art. 31, 32, 33, 37",
+    "sections": [
+     [
+      "Allgemeine Aufsichtsgrundsätze",
+      "Art. 31"
+     ],
+     [
+      "Aufsichtsmaßnahmen bei wesentlichen Einrichtungen",
+      "Art. 32"
+     ],
+     [
+      "Aufsichtsmaßnahmen bei wichtigen Einrichtungen",
+      "Art. 33"
+     ],
+     [
+      "Amtshilfe zwischen Behörden",
+      "Art. 37"
+     ]
+    ],
+    "page": {
+     "slug": "nis2-aufsicht-pruefungen-amtshilfe",
+     "title": "NIS2 Aufsicht: Welche Prüfungen und Maßnahmen Banken erwarten müssen",
+     "teaser": "Die Seite fasst die Aufsichtsbefugnisse gegenüber wesentlichen und wichtigen Einrichtungen zusammen und zeigt, wie Sie sich auf Prüfungen vorbereiten. Der Klick lohnt für eine geordnete Prüfungsbereitschaft.",
+     "button": "Prüfung vorbereiten"
+    }
+   },
+   {
+    "id": "geldbussen",
+    "group": "D",
+    "plan": 10,
+    "title": "Geldbußen, Sanktionen und Datenschutzverstöße",
+    "refs": "Art. 34 bis 36",
+    "sections": [
+     [
+      "Allgemeine Bedingungen für Geldbußen",
+      "Art. 34"
+     ],
+     [
+      "Verletzung des Schutzes personenbezogener Daten",
+      "Art. 35"
+     ],
+     [
+      "Sanktionen",
+      "Art. 36"
+     ]
+    ]
+   },
+   {
+    "id": "geltungsbeginn",
+    "group": "D",
+    "plan": 11,
+    "title": "Geltungsbeginn, Aufhebung und Überprüfung",
+    "refs": "Art. 40 bis 46",
+    "sections": [
+     [
+      "Umsetzung und Veröffentlichung der nationalen Vorschriften",
+      "Art. 40, Art. 41"
+     ],
+     [
+      "Aufhebung der Richtlinie (EU) 2016/1148",
+      "Art. 44, Art. 45"
+     ],
+     [
+      "Überprüfung und Inkrafttreten",
+      "Art. 40, Art. 46"
+     ]
+    ]
+   }
+  ]
+ },
+ "psd2": {
+  "laws": [],
+  "groups": {
+   "A": "anwendungsbereich und marktzugang",
+   "B": "aufsicht, kapital und organisation",
+   "C": "kundeninformation und vertragsgestaltung",
+   "D": "zahlungsabwicklung und haftung",
+   "E": "schutz, beschwerden und übergang"
+  },
+  "topics": [
+   {
+    "id": "anwendungsbereich",
+    "group": "A",
+    "plan": 0,
+    "title": "Anwendungsbereich und Einordnung klären",
+    "refs": "Art. 1 bis 4",
+    "sections": [
+     [
+      "Wirkung der Richtlinie durch nationales Umsetzungsrecht",
+      "Art. 1 bis 4"
+     ],
+     [
+      "Einordnung als Zahlungsdienstleister",
+      "Art. 1 bis 4"
+     ],
+     [
+      "Zentralbanken und weitere Zahlungsdienstleister",
+      "Art. 1 bis 4"
+     ]
+    ]
+   },
+   {
+    "id": "zulassung",
+    "group": "A",
+    "plan": 1,
+    "title": "Zulassung, Register und Beteiligungen",
+    "refs": "Art. 5, 6, 11 bis 16",
+    "sections": [
+     [
+      "Antrag auf Zulassung als Zahlungsinstitut",
+      "Art. 5"
+     ],
+     [
+      "Ausnahmen von der Zulassungspflicht",
+      "Art. 11"
+     ],
+     [
+      "Zulassungsvoraussetzungen und Register",
+      "Art. 11 bis 14"
+     ],
+     [
+      "Qualifizierte Beteiligungen und Änderungen",
+      "Art. 6, 15, 16"
+     ]
+    ],
+    "page": {
+     "slug": "psd2-zulassung-zahlungsinstitut",
+     "title": "Zulassung als Zahlungsinstitut nach PSD2: Antrag, Voraussetzungen und Register",
+     "teaser": "Der Beitrag zeigt, welche Unterlagen und Voraussetzungen für die Zulassung nach der PSD2 gelten und wie Register und Beteiligungen zu behandeln sind. Der Klick lohnt sich, weil Sie die rund 50 Pflichten in eine umsetzbare Reihenfolge bringen.",
+     "button": "Zulassungspflichten prüfen"
+    }
+   },
+   {
+    "id": "kapital",
+    "group": "B",
+    "plan": 2,
+    "title": "Anfangskapital und Eigenmittel",
+    "refs": "Art. 7 bis 9",
+    "sections": [
+     [
+      "Höhe des Anfangskapitals",
+      "Art. 7"
+     ],
+     [
+      "Berechnung der Eigenmittel",
+      "Art. 8"
+     ],
+     [
+      "Laufende Mindestkapitalanforderungen",
+      "Art. 7, 9"
+     ]
+    ]
+   },
+   {
+    "id": "kundengelder",
+    "group": "B",
+    "plan": 3,
+    "title": "Sicherung der Kundengelder",
+    "refs": "Art. 10",
+    "sections": [
+     [
+      "Geltungsbereich der Sicherungspflicht",
+      "Art. 10"
+     ],
+     [
+      "Erfasste Geldbeträge",
+      "Art. 10"
+     ],
+     [
+      "Trennung der Gelder oder Versicherung und Garantie",
+      "Art. 10"
+     ]
+    ]
+   },
+   {
+    "id": "rechnungslegung",
+    "group": "B",
+    "plan": 4,
+    "title": "Tätigkeiten, Rechnungslegung und Aufbewahrung",
+    "refs": "Art. 17, 18, 21",
+    "sections": [
+     [
+      "Jahresabschluss und anzuwendende Vorschriften",
+      "Art. 17"
+     ],
+     [
+      "Prüfung durch Abschlussprüfer",
+      "Art. 18"
+     ],
+     [
+      "Aufbewahrung von Aufzeichnungen",
+      "Art. 21"
+     ]
+    ]
+   },
+   {
+    "id": "agenten",
+    "group": "B",
+    "plan": 5,
+    "title": "Agenten, Auslagerung und grenzüberschreitende Tätigkeit",
+    "refs": "Art. 19, 20, 28",
+    "sections": [
+     [
+      "Mitteilung zu Agenten",
+      "Art. 19"
+     ],
+     [
+      "Kontrollmechanismen und Geschäftsleiter des Agenten",
+      "Art. 19"
+     ],
+     [
+      "Auslagerung operativer Funktionen",
+      "Art. 20"
+     ],
+     [
+      "Grenzüberschreitende Tätigkeit",
+      "Art. 28"
+     ]
+    ],
+    "page": {
+     "slug": "psd2-agenten-auslagerung",
+     "title": "Agenten und Auslagerung nach PSD2: Pflichten für Zahlungsinstitute im Überblick",
+     "teaser": "Die Seite fasst zusammen, was vor dem Einsatz von Agenten mitzuteilen ist und wie Auslagerung und grenzüberschreitende Tätigkeit geregelt sind. Der Klick lohnt sich, weil Sie die Meldepflichten gegenüber der Behörde gezielt abarbeiten können.",
+     "button": "Agentenpflichten durchgehen"
+    }
+   },
+   {
+    "id": "marktzugang",
+    "group": "A",
+    "plan": 6,
+    "title": "Ausnahmen, Marktzugang und Verbot Dritter",
+    "refs": "Art. 32, 33, 35 bis 37",
+    "sections": [
+     [
+      "Ausnahmen und Sonderfälle",
+      "Art. 32, 33"
+     ],
+     [
+      "Zugang zu Zahlungssystemen",
+      "Art. 35"
+     ],
+     [
+      "Zugang zu Zahlungskontodiensten und Begründung von Ablehnungen",
+      "Art. 36"
+     ],
+     [
+      "Verbot für Dritte",
+      "Art. 37"
+     ]
+    ]
+   },
+   {
+    "id": "vorvertraglich",
+    "group": "C",
+    "plan": 7,
+    "title": "Vorvertragliche Information bei Einzelzahlungen",
+    "refs": "Art. 38 bis 49",
+    "sections": [
+     [
+      "Geltung für Einzelzahlungen und Kleinstunternehmen",
+      "Art. 38, 39"
+     ],
+     [
+      "Vorabinformation und Vertragsbedingungen",
+      "Art. 40 bis 45"
+     ],
+     [
+      "Information nach Auslösung und Ausführung",
+      "Art. 46 bis 49"
+     ]
+    ],
+    "page": {
+     "slug": "psd2-informationspflichten-einzelzahlungen",
+     "title": "Informationspflichten bei Einzelzahlungen nach PSD2: Was Banken vorab mitteilen müssen",
+     "teaser": "Die Seite ordnet die Informationspflichten bei Einzelzahlungen von der Vorabunterrichtung bis zur Information nach Ausführung. Der Klick lohnt sich, weil Sie sehen, wo Kleinstunternehmen und andere Unionsrechtsakte Einfluss haben.",
+     "button": "Informationspflichten ansehen"
+    }
+   },
+   {
+    "id": "rahmenvertraege",
+    "group": "C",
+    "plan": 8,
+    "title": "Information und Vertragsbedingungen bei Rahmenverträgen",
+    "refs": "Art. 50 bis 60",
+    "sections": [
+     [
+      "Geltungsbereich und Form der Information",
+      "Art. 50 bis 54"
+     ],
+     [
+      "Inhalt der Vorabinformation und Vertragsbedingungen",
+      "Art. 52"
+     ],
+     [
+      "Änderungen und Kündigung des Rahmenvertrags",
+      "Art. 54 bis 55"
+     ],
+     [
+      "Information zu einzelnen Zahlungsvorgängen",
+      "Art. 57 bis 60"
+     ]
+    ],
+    "page": {
+     "slug": "psd2-rahmenvertraege-informationspflichten",
+     "title": "Rahmenverträge nach PSD2: Informationen und Vertragsbedingungen richtig gestalten",
+     "teaser": "Der Beitrag führt durch Form, Inhalt und Änderung von Rahmenverträgen sowie die laufende Information zu Zahlungsvorgängen. Der Klick lohnt sich, weil das Kapitel mit über 50 Pflichten zu den arbeitsintensivsten zählt.",
+     "button": "Rahmenvertrag-Checkliste öffnen"
+    }
+   },
+   {
+    "id": "zahlungsinstrumente",
+    "group": "C",
+    "plan": 9,
+    "title": "Zahlungsinstrumente, Zustimmung und Zugang Dritter",
+    "refs": "Art. 61 bis 70",
+    "sections": [
+     [
+      "Abweichungen bei Nichtverbrauchern",
+      "Art. 61"
+     ],
+     [
+      "Entgelte und Zustimmung zu Zahlungsvorgängen",
+      "Art. 62 bis 64"
+     ],
+     [
+      "Pflichten bei Zahlungsinstrumenten",
+      "Art. 65 bis 69"
+     ],
+     [
+      "Zugang Dritter zu Zahlungskonten",
+      "Art. 66 bis 70"
+     ]
+    ],
+    "page": {
+     "slug": "psd2-zahlungsinstrumente-drittdienste",
+     "title": "PSD2 Zahlungsinstrumente und Zugang Dritter: Pflichten der kontoführenden Bank",
+     "teaser": "Die Seite erklärt Zustimmung, Pflichten bei Zahlungsinstrumenten und den Zugang von Drittdienstleistern zu Zahlungskonten. Der Klick lohnt sich, weil Sie die Pflichten der kontoführenden Bank sauber abgrenzen können.",
+     "button": "Drittzugang prüfen"
+    }
+   },
+   {
+    "id": "korrektur",
+    "group": "D",
+    "plan": 10,
+    "title": "Korrektur, Erstattung und Haftung bei Autorisierung",
+    "refs": "Art. 71 bis 77",
+    "sections": [
+     [
+      "Anzeige und Frist zur Korrektur",
+      "Art. 71"
+     ],
+     [
+      "Nachweis der Autorisierung",
+      "Art. 72"
+     ],
+     [
+      "Erstattung nicht autorisierter Zahlungsvorgänge",
+      "Art. 73 bis 76"
+     ],
+     [
+      "Haftung des Zahlers",
+      "Art. 74, 77"
+     ]
+    ],
+    "page": {
+     "slug": "psd2-erstattung-nicht-autorisierte-zahlungen",
+     "title": "Nicht autorisierte Zahlungen nach PSD2: Erstattung und Haftung für Banken",
+     "teaser": "Die Seite zeigt, wie Korrekturfristen, Erstattung und Haftung bei nicht autorisierten Zahlungsvorgängen zusammenwirken. Der Klick lohnt sich, weil Sie die Abläufe für Zahlungsauslösedienstleister und Kundenhaftung klar einordnen.",
+     "button": "Erstattungsprozess klären"
+    }
+   },
+   {
+    "id": "ausfuehrung",
+    "group": "D",
+    "plan": 11,
+    "title": "Ausführung von Zahlungsaufträgen und Fristen",
+    "refs": "Art. 78 bis 87",
+    "sections": [
+     [
+      "Eingangszeitpunkt und Geschäftstage",
+      "Art. 78, 79"
+     ],
+     [
+      "Ablehnung und Widerruf von Zahlungsaufträgen",
+      "Art. 79 bis 80"
+     ],
+     [
+      "Ausführungsfristen und Wertstellung",
+      "Art. 82 bis 87"
+     ]
+    ]
+   },
+   {
+    "id": "ausfuehrungshaftung",
+    "group": "D",
+    "plan": 12,
+    "title": "Haftung bei fehlerhafter Ausführung",
+    "refs": "Art. 88 bis 93",
+    "sections": [
+     [
+      "Kundenidentifikator und fehlerhafte Angaben",
+      "Art. 88"
+     ],
+     [
+      "Haftung für nicht erfolgte oder fehlerhafte Ausführung",
+      "Art. 89 bis 90"
+     ],
+     [
+      "Wiedererlangung von Geldbeträgen",
+      "Art. 88, 91"
+     ],
+     [
+      "Zusätzliche Entschädigung und Haftungsausschluss",
+      "Art. 92, 93"
+     ]
+    ],
+    "page": {
+     "slug": "psd2-haftung-fehlerhafte-ausfuehrung",
+     "title": "Haftung bei fehlerhafter Ausführung nach PSD2: Kundenidentifikator und Rückholung",
+     "teaser": "Die Seite erläutert, wann die Bank bei fehlerhaft ausgeführten Zahlungen haftet und wie die Wiedererlangung von Beträgen abläuft. Der Klick lohnt sich, weil Sie die Zusammenarbeit von Zahler- und Empfängerbank konkret umsetzen können.",
+     "button": "Haftungsregeln verstehen"
+    }
+   },
+   {
+    "id": "sicherheit",
+    "group": "E",
+    "plan": 13,
+    "title": "Datenschutz, Risikomanagement, Vorfälle und Authentifizierung",
+    "refs": "Art. 94 bis 98",
+    "sections": [
+     [
+      "Verarbeitung personenbezogener Daten",
+      "Art. 94"
+     ],
+     [
+      "Risikomanagement und Sicherheitsmaßnahmen",
+      "Art. 95"
+     ],
+     [
+      "Meldung schwerwiegender Vorfälle",
+      "Art. 96"
+     ],
+     [
+      "Starke Kundenauthentifizierung",
+      "Art. 97, 98"
+     ]
+    ]
+   },
+   {
+    "id": "beschwerden",
+    "group": "E",
+    "plan": 14,
+    "title": "Beschwerden, Streitbeilegung und Verbrauchermerkblatt",
+    "refs": "Art. 101, 102, 106",
+    "sections": [
+     [
+      "Beschwerdeverfahren einrichten",
+      "Art. 101"
+     ],
+     [
+      "Außergerichtliche Streitbeilegung",
+      "Art. 102"
+     ],
+     [
+      "Verbrauchermerkblatt",
+      "Art. 106"
+     ]
+    ]
+   },
+   {
+    "id": "uebergang",
+    "group": "E",
+    "plan": 15,
+    "title": "Übergang, Umsetzungsfristen und Rechtsakte der Kommission",
+    "refs": "Art. 104, 105, 107 bis 117",
+    "sections": [
+     [
+      "Umsetzungsfristen der Mitgliedstaaten",
+      "Art. 107 bis 115"
+     ],
+     [
+      "Aufhebung der Richtlinie 2007/64/EG",
+      "Art. 107 bis 115"
+     ],
+     [
+      "Anpassungen durch die Kommission",
+      "Art. 104, 105"
+     ],
+     [
+      "Schlussbestimmungen",
+      "Art. 116, 117"
+     ]
+    ]
+   }
+  ]
+ },
+ "mar": {
+  "laws": [],
+  "groups": {
+   "A": "geltungsbereich und grundbegriffe",
+   "B": "verbote und zulässige ausnahmen",
+   "C": "organisation, veröffentlichung und meldewesen",
+   "D": "empfehlungen und aufsicht"
+  },
+  "topics": [
+   {
+    "id": "geltungsbereich",
+    "group": "A",
+    "plan": 0,
+    "title": "Geltungsbereich und Begriffe klären",
+    "refs": "Art. 1 bis 3",
+    "sections": [
+     [
+      "Ziel und Rechtsrahmen der Verordnung",
+      "Art. 1"
+     ],
+     [
+      "Erfasste Finanzinstrumente und Handelsplätze",
+      "Art. 2"
+     ],
+     [
+      "Begriffsbestimmungen",
+      "Art. 3"
+     ]
+    ],
+    "page": {
+     "slug": "mar-geltungsbereich-und-begriffe",
+     "title": "MAR Geltungsbereich: Welche Finanzinstrumente und Handelsplätze erfasst sind",
+     "teaser": "Die Seite ordnet ein, für welche Finanzinstrumente und Handelsplätze die Marktmissbrauchsverordnung gilt und welche Begriffe maßgeblich sind. Der Klick lohnt sich, weil Compliance-Officer so den Anwendungsbereich im eigenen Institut sauber abgrenzen.",
+     "button": "Geltungsbereich prüfen"
+    }
+   },
+   {
+    "id": "insiderinformation",
+    "group": "A",
+    "plan": 1,
+    "title": "Insiderinformationen, Insidergeschäfte und legitime Handlungen steuern",
+    "refs": "Art. 7 bis 9",
+    "sections": [
+     [
+      "Definition der Insiderinformation",
+      "Art. 7"
+     ],
+     [
+      "Insidergeschäfte und ihre Merkmale",
+      "Art. 8"
+     ],
+     [
+      "Legitime Handlungen und Ausnahmen",
+      "Art. 9"
+     ]
+    ],
+    "page": {
+     "slug": "mar-insiderinformationen-insidergeschaefte",
+     "title": "Insiderinformationen nach MAR erkennen und Insidergeschäfte vermeiden",
+     "teaser": "Die Seite erklärt, wann eine Information als Insiderinformation gilt, auch bei Warenderivaten, Emissionszertifikaten und Kundenaufträgen. Der Klick lohnt sich, weil sie zeigt, welche Handlungen als legitim gelten.",
+     "button": "Insiderinformationen einordnen"
+    }
+   },
+   {
+    "id": "offenlegung",
+    "group": "A",
+    "plan": 2,
+    "title": "Offenlegung und Marktsondierungen regeln",
+    "refs": "Art. 10, 11",
+    "sections": [
+     [
+      "Unrechtmäßige Offenlegung und Ausnahmen",
+      "Art. 10"
+     ],
+     [
+      "Empfehlungen und Verleiten als Offenlegung",
+      "Art. 10"
+     ],
+     [
+      "Ablauf und Pflichten bei Marktsondierungen",
+      "Art. 11"
+     ]
+    ],
+    "page": {
+     "slug": "mar-marktsondierung-offenlegung",
+     "title": "Marktsondierung nach MAR: unrechtmäßige Offenlegung sicher vermeiden",
+     "teaser": "Die Seite zeigt, wann Offenlegung von Insiderinformationen unrechtmäßig ist und wie Marktsondierungen geregelt sind. Der Klick lohnt sich, weil Institute daraus Abläufe für Sondierungsgespräche ableiten können.",
+     "button": "Marktsondierung regeln"
+    }
+   },
+   {
+    "id": "marktmanipulation",
+    "group": "B",
+    "plan": 3,
+    "title": "Marktmanipulation und zulässige Marktpraxis erkennen",
+    "refs": "Art. 12, 13",
+    "sections": [
+     [
+      "Formen der Marktmanipulation",
+      "Art. 12"
+     ],
+     [
+      "Irreführende Signale und anormale Kursniveaus",
+      "Art. 12"
+     ],
+     [
+      "Nachweis legitimer Gründe",
+      "Art. 12"
+     ],
+     [
+      "Zulässige Marktpraxis",
+      "Art. 13"
+     ]
+    ],
+    "page": {
+     "slug": "mar-marktmanipulation-zulaessige-marktpraxis",
+     "title": "Marktmanipulation nach MAR erkennen und zulässige Marktpraxis nachweisen",
+     "teaser": "Die Seite fasst zusammen, welche Geschäfte und Aufträge als Marktmanipulation gelten und wann legitime Gründe nachgewiesen werden müssen. Der Klick lohnt sich, weil sie Compliance-Officern die Prüfung typischer Fälle erleichtert.",
+     "button": "Manipulation erkennen"
+    }
+   },
+   {
+    "id": "verbote",
+    "group": "B",
+    "plan": 4,
+    "title": "Verbote von Insidergeschäften und Marktmanipulation umsetzen",
+    "refs": "Art. 14, 15",
+    "sections": [
+     [
+      "Verbot von Insidergeschäften und Empfehlungen",
+      "Art. 14"
+     ],
+     [
+      "Verbot unrechtmäßiger Offenlegung",
+      "Art. 14"
+     ],
+     [
+      "Verbot der Marktmanipulation",
+      "Art. 15"
+     ]
+    ]
+   },
+   {
+    "id": "rueckkauf",
+    "group": "B",
+    "plan": 5,
+    "title": "Rückkaufprogramme und Ausnahmen prüfen",
+    "refs": "Art. 5, 6",
+    "sections": [
+     [
+      "Voraussetzungen der Ausnahme für Rückkaufprogramme",
+      "Art. 5"
+     ],
+     [
+      "Offenlegung und Meldung der Abschlüsse",
+      "Art. 5"
+     ],
+     [
+      "Grenzen bei Kurs und Volumen",
+      "Art. 5"
+     ],
+     [
+      "Weitere Ausnahmen",
+      "Art. 6"
+     ]
+    ],
+    "page": {
+     "slug": "mar-rueckkaufprogramme-ausnahmen",
+     "title": "Rückkaufprogramme nach MAR: Voraussetzungen der Ausnahme richtig prüfen",
+     "teaser": "Die Seite erläutert, unter welchen Bedingungen der Handel mit eigenen Aktien von den Verboten ausgenommen ist. Der Klick lohnt sich, weil sie Offenlegungs-, Melde- und Begrenzungspflichten übersichtlich bündelt.",
+     "button": "Ausnahme prüfen"
+    }
+   },
+   {
+    "id": "instrumentmeldung",
+    "group": "C",
+    "plan": 6,
+    "title": "Finanzinstrumente beim Handelsplatz melden",
+    "refs": "Art. 4",
+    "sections": [
+     [
+      "Meldung von Instrumenten an die Behörde",
+      "Art. 4"
+     ],
+     [
+      "Meldung bei Ende von Handel oder Zulassung",
+      "Art. 4"
+     ],
+     [
+      "Inhalt der Meldung",
+      "Art. 4"
+     ]
+    ]
+   },
+   {
+    "id": "praevention",
+    "group": "C",
+    "plan": 7,
+    "title": "Vorbeugung und Aufdeckung von Marktmissbrauch aufbauen",
+    "refs": "Art. 16",
+    "sections": [
+     [
+      "Regelungen zur Vorbeugung",
+      "Art. 16"
+     ],
+     [
+      "Systeme zur Aufdeckung",
+      "Art. 16"
+     ],
+     [
+      "Meldung verdächtiger Aufträge und Geschäfte",
+      "Art. 16"
+     ]
+    ]
+   },
+   {
+    "id": "adhoc",
+    "group": "C",
+    "plan": 8,
+    "title": "Insiderinformationen veröffentlichen",
+    "refs": "Art. 17",
+    "sections": [
+     [
+      "Unverzügliche Veröffentlichung",
+      "Art. 17"
+     ],
+     [
+      "Form und Zugang der Veröffentlichung",
+      "Art. 17"
+     ],
+     [
+      "Bereithaltung auf der Website",
+      "Art. 17"
+     ]
+    ],
+    "page": {
+     "slug": "mar-ad-hoc-veroeffentlichung",
+     "title": "Ad-hoc-Publizität nach MAR: Insiderinformationen richtig veröffentlichen",
+     "teaser": "Die Seite beschreibt, wie Emittenten Insiderinformationen unverzüglich und vollständig veröffentlichen und auf der Website vorhalten. Der Klick lohnt sich, weil sie die Anforderungen an Form und Frist greifbar macht.",
+     "button": "Veröffentlichung planen"
+    }
+   },
+   {
+    "id": "insiderlisten",
+    "group": "C",
+    "plan": 9,
+    "title": "Insiderlisten führen",
+    "refs": "Art. 18",
+    "sections": [
+     [
+      "Aufstellung der Insiderliste",
+      "Art. 18"
+     ],
+     [
+      "Aktualisierung der Liste",
+      "Art. 18"
+     ],
+     [
+      "Bereitstellung an die Behörde",
+      "Art. 18"
+     ],
+     [
+      "Belehrung der erfassten Personen",
+      "Art. 18"
+     ]
+    ],
+    "page": {
+     "slug": "mar-insiderliste-fuehren",
+     "title": "Insiderliste nach MAR führen: Pflichten für Emittenten und Banken",
+     "teaser": "Die Seite zeigt, wer in die Insiderliste gehört, wann sie zu aktualisieren ist und wie sie der Behörde bereitgestellt wird. Der Klick lohnt sich, weil Compliance-Teams daraus einen praxistauglichen Ablauf ableiten.",
+     "button": "Insiderliste aufbauen"
+    }
+   },
+   {
+    "id": "eigengeschaefte",
+    "group": "C",
+    "plan": 10,
+    "title": "Eigengeschäfte von Führungskräften melden",
+    "refs": "Art. 19",
+    "sections": [
+     [
+      "Meldepflichtige Personen und Geschäfte",
+      "Art. 19"
+     ],
+     [
+      "Meldung bei Emissionszertifikaten",
+      "Art. 19"
+     ],
+     [
+      "Meldefrist von drei Geschäftstagen",
+      "Art. 19"
+     ],
+     [
+      "Schwelle für die Meldepflicht",
+      "Art. 19"
+     ]
+    ],
+    "page": {
+     "slug": "mar-eigengeschaefte-fuehrungskraefte",
+     "title": "Eigengeschäfte von Führungskräften nach MAR melden: Fristen und Schwellen",
+     "teaser": "Die Seite erklärt, welche Geschäfte von Führungskräften und engen Bezugspersonen meldepflichtig sind und welche Frist und Schwelle gelten. Der Klick lohnt sich, weil sie die Meldepflichten klar strukturiert.",
+     "button": "Meldepflichten klären"
+    }
+   },
+   {
+    "id": "anlageempfehlungen",
+    "group": "D",
+    "plan": 11,
+    "title": "Anlageempfehlungen objektiv darstellen und Interessenkonflikte offenlegen",
+    "refs": "Art. 20, 21",
+    "sections": [
+     [
+      "Objektive Darstellung von Anlageempfehlungen",
+      "Art. 20"
+     ],
+     [
+      "Offenlegung von Interessen und Interessenkonflikten",
+      "Art. 20"
+     ],
+     [
+      "Verbreitung durch Dritte und technische Standards",
+      "Art. 21"
+     ]
+    ]
+   },
+   {
+    "id": "aufsicht",
+    "group": "D",
+    "plan": 12,
+    "title": "Zusammenarbeit mit Aufsichtsbehörden sicherstellen",
+    "refs": "Art. 22 bis 27",
+    "sections": [
+     [
+      "Zuständige Behörden und Umsetzungsfristen",
+      "Art. 22"
+     ],
+     [
+      "Zugang zu Unterlagen und Daten",
+      "Art. 23"
+     ],
+     [
+      "Auskunftsverlangen an Personen",
+      "Art. 24"
+     ],
+     [
+      "Zusammenarbeit zwischen Behörden",
+      "Art. 25"
+     ],
+     [
+      "Weitere Befugnisse der Behörden",
+      "Art. 27"
+     ]
+    ],
+    "page": {
+     "slug": "mar-zusammenarbeit-aufsichtsbehoerden",
+     "title": "MAR Aufsichtsbefugnisse: Wie Banken mit Behörden zusammenarbeiten müssen",
+     "teaser": "Die Seite fasst zusammen, welche Auskunfts- und Zugangsrechte Aufsichtsbehörden haben und was das für das Institut bedeutet. Der Klick lohnt sich, weil sie hilft, Prozesse für Behördenanfragen vorzubereiten.",
+     "button": "Behördenanfragen vorbereiten"
+    }
+   }
+  ]
+ },
+ "mifid": {
+  "laws": [],
+  "groups": {
+   "A": "grundlagen und zulassung",
+   "B": "organisation und kundenschutz",
+   "C": "grenzüberschreitende tätigkeit",
+   "D": "handelsplätze und märkte",
+   "E": "warenderivate"
+  },
+  "topics": [
+   {
+    "id": "anwendungsbereich",
+    "group": "A",
+    "plan": 0,
+    "title": "Anwendungsbereich, Ausnahmen und Begriffe",
+    "refs": "Art. 1 bis 4",
+    "sections": [
+     [
+      "Wirkung durch nationales Umsetzungsrecht",
+      "Art. 1"
+     ],
+     [
+      "Geltung für Wertpapierfirmen, Marktbetreiber und Drittlandfirmen",
+      "Art. 2"
+     ],
+     [
+      "Ausnahmen und Sonderregeln für Kreditinstitute",
+      "Art. 3"
+     ],
+     [
+      "Begriffsbestimmungen",
+      "Art. 4"
+     ]
+    ],
+    "page": {
+     "slug": "mifid-anwendungsbereich-banken",
+     "title": "MiFID Anwendungsbereich für Banken: Wer fällt unter die Richtlinie und wer nicht?",
+     "teaser": "Die Seite zeigt, wie die Richtlinie über das nationale Umsetzungsrecht auf Banken wirkt und welche Ausnahmen und Begriffe gelten. So klären Sie schnell, welche Pflichten Ihr Institut tatsächlich treffen.",
+     "button": "Anwendungsbereich prüfen"
+    }
+   },
+   {
+    "id": "zulassung",
+    "group": "A",
+    "plan": 1,
+    "title": "Zulassung, Anfangskapital und Anlegerentschädigung",
+    "refs": "Art. 5 bis 8, 14, 15",
+    "sections": [
+     [
+      "Zulassungspflicht für Wertpapierdienstleistungen",
+      "Art. 5"
+     ],
+     [
+      "Zulassungsverfahren und Voraussetzungen",
+      "Art. 6 bis 8"
+     ],
+     [
+      "Eintragung in das öffentliche Register",
+      "Art. 14"
+     ],
+     [
+      "Anlegerentschädigung",
+      "Art. 15"
+     ]
+    ]
+   },
+   {
+    "id": "leitungsorgan",
+    "group": "A",
+    "plan": 2,
+    "title": "Leitungsorgan und qualifizierte Beteiligungen",
+    "refs": "Art. 9 bis 13",
+    "sections": [
+     [
+      "Anforderungen an Mitglieder des Leitungsorgans",
+      "Art. 9"
+     ],
+     [
+      "Unternehmensführungsregelungen und Haftung",
+      "Art. 9"
+     ],
+     [
+      "Erwerb und Veräußerung qualifizierter Beteiligungen",
+      "Art. 10 bis 13"
+     ]
+    ],
+    "page": {
+     "slug": "mifid-leitungsorgan-beteiligungen",
+     "title": "MiFID Leitungsorgan und qualifizierte Beteiligungen richtig umsetzen",
+     "teaser": "Der Leitfaden erklärt, welche Pflichten das Leitungsorgan bei Unternehmensführung und Aufsichtsfunktionen trifft und was bei qualifizierten Beteiligungen gilt. Er hilft Ihnen, die Vorgaben für Ihre Geschäftsleitung strukturiert abzuarbeiten.",
+     "button": "Pflichten des Leitungsorgans ansehen"
+    }
+   },
+   {
+    "id": "organisation",
+    "group": "B",
+    "plan": 3,
+    "title": "Organisation, algorithmischer Handel und laufende Voraussetzungen",
+    "refs": "Art. 16, 17, 21, 22",
+    "sections": [
+     [
+      "Organisatorische Anforderungen und Strategien",
+      "Art. 16"
+     ],
+     [
+      "Vorkehrungen gegen Interessenkonflikte",
+      "Art. 16"
+     ],
+     [
+      "Genehmigungsverfahren für Finanzinstrumente",
+      "Art. 16"
+     ],
+     [
+      "Algorithmischer Handel",
+      "Art. 17"
+     ],
+     [
+      "Laufende Voraussetzungen für die Zulassung",
+      "Art. 21, Art. 22"
+     ]
+    ],
+    "page": {
+     "slug": "mifid-organisationspflichten-algorithmischer-handel",
+     "title": "MiFID Organisationspflichten und algorithmischer Handel in der Bank umsetzen",
+     "teaser": "Die Seite fasst die organisatorischen Vorkehrungen, das Produktgenehmigungsverfahren und die Regeln zum algorithmischen Handel zusammen. Sie sehen, welche Verfahren Ihre Bank dauerhaft einrichten muss.",
+     "button": "Organisationspflichten durchgehen"
+    }
+   },
+   {
+    "id": "kundenschutz",
+    "group": "B",
+    "plan": 4,
+    "title": "Interessenkonflikte, Kundeninformation und Eignungsprüfung",
+    "refs": "Art. 23 bis 26",
+    "sections": [
+     [
+      "Erkennen und Regeln von Interessenkonflikten",
+      "Art. 23"
+     ],
+     [
+      "Anreize Dritter und Vergütungsstruktur",
+      "Art. 23"
+     ],
+     [
+      "Information der Kunden",
+      "Art. 24"
+     ],
+     [
+      "Eignungs- und Angemessenheitsprüfung",
+      "Art. 25"
+     ],
+     [
+      "Geschäfte mit geeigneten Gegenparteien",
+      "Art. 26"
+     ]
+    ],
+    "page": {
+     "slug": "mifid-interessenkonflikte-kundeninformation-eignungspruefung",
+     "title": "MiFID Interessenkonflikte, Kundeninformation und Eignungsprüfung in der Praxis",
+     "teaser": "Hier finden Sie die Pflichten zu Konfliktvorsorge, Kundeninformation und Eignungsprüfung in einer klaren Umsetzungsreihenfolge. Der Beitrag spart Zeit bei der größten Pflichtengruppe des Rahmenwerks.",
+     "button": "Kundenschutzpflichten umsetzen"
+    }
+   },
+   {
+    "id": "ausfuehrung",
+    "group": "B",
+    "plan": 5,
+    "title": "Auftragsausführung, Vermittler und geeignete Gegenparteien",
+    "refs": "Art. 27 bis 30",
+    "sections": [
+     [
+      "Bestmögliche Ausführung für Kunden",
+      "Art. 27"
+     ],
+     [
+      "Kosten und Gesamtbewertung bei Kleinanlegern",
+      "Art. 27"
+     ],
+     [
+      "Ausführung nach Kundenweisung",
+      "Art. 27"
+     ],
+     [
+      "Vermittler und geeignete Gegenparteien",
+      "Art. 28 bis 30"
+     ]
+    ],
+    "page": {
+     "slug": "mifid-best-execution-auftragsausfuehrung",
+     "title": "MiFID Best Execution: Pflichten bei der Auftragsausführung für Banken",
+     "teaser": "Die Seite erläutert, wie die Bank das bestmögliche Ergebnis für Kunden sicherstellt und wie Kosten bei Kleinanlegern bewertet werden. Dazu kommen die Regeln zu Vermittlern und geeigneten Gegenparteien.",
+     "button": "Best Execution umsetzen"
+    }
+   },
+   {
+    "id": "grenzueberschreitend",
+    "group": "C",
+    "plan": 8,
+    "title": "Grenzüberschreitende Dienstleistungen und Zugang zu Märkten",
+    "refs": "Art. 34 bis 38",
+    "sections": [
+     [
+      "Dienstleistungen im Hoheitsgebiet eines anderen Mitgliedstaats",
+      "Art. 34"
+     ],
+     [
+      "Nebendienstleistungen nur in Verbindung mit Hauptdienstleistung",
+      "Art. 34"
+     ],
+     [
+      "Mitteilung bei erstmaliger oder geänderter Tätigkeit",
+      "Art. 34 bis 36"
+     ],
+     [
+      "Zugang zu Märkten und Marktteilnahme",
+      "Art. 37, Art. 38"
+     ]
+    ],
+    "page": {
+     "slug": "mifid-grenzueberschreitende-dienstleistungen",
+     "title": "MiFID grenzüberschreitende Dienstleistungen: Was Banken im EU-Ausland beachten müssen",
+     "teaser": "Der Beitrag zeigt, unter welchen Voraussetzungen Ihre Bank in einem anderen Mitgliedstaat Wertpapierdienstleistungen erbringen darf. Sie erfahren, welche Mitteilungen und Grenzen für Nebendienstleistungen gelten.",
+     "button": "Auslandsgeschäft prüfen"
+    }
+   },
+   {
+    "id": "drittlandfirmen",
+    "group": "C",
+    "plan": 9,
+    "title": "Drittlandfirmen und Zweigniederlassungen",
+    "refs": "Art. 39 bis 43",
+    "sections": [
+     [
+      "Zweigniederlassungspflicht gegenüber Kleinanlegern",
+      "Art. 39"
+     ],
+     [
+      "Zulassung der Zweigniederlassung",
+      "Art. 39 bis 41"
+     ],
+     [
+      "Zulassung und Aufsicht im Drittland",
+      "Art. 41"
+     ],
+     [
+      "Kooperationsvereinbarungen der Behörden",
+      "Art. 42, Art. 43"
+     ]
+    ]
+   },
+   {
+    "id": "mtfotf",
+    "group": "D",
+    "plan": 6,
+    "title": "Betrieb von MTF und OTF",
+    "refs": "Art. 18 bis 20",
+    "sections": [
+     [
+      "Transparente Regeln für fairen Handel",
+      "Art. 18"
+     ],
+     [
+      "Verwaltung der technischen Abläufe und Notfallvorkehrungen",
+      "Art. 18"
+     ],
+     [
+      "Kriterien für handelbare Finanzinstrumente",
+      "Art. 18"
+     ],
+     [
+      "Weitere Anforderungen an MTF und OTF",
+      "Art. 19, Art. 20"
+     ]
+    ]
+   },
+   {
+    "id": "ueberwachung",
+    "group": "D",
+    "plan": 7,
+    "title": "Überwachung, Handelsaussetzung und KMU-Wachstumsmärkte",
+    "refs": "Art. 31 bis 33",
+    "sections": [
+     [
+      "Wirksame Vorkehrungen zur Überwachung",
+      "Art. 31"
+     ],
+     [
+      "Überwachung von Aufträgen und Geschäften",
+      "Art. 31"
+     ],
+     [
+      "Aussetzung und Ausschluss vom Handel",
+      "Art. 32"
+     ],
+     [
+      "KMU-Wachstumsmärkte",
+      "Art. 33"
+     ]
+    ]
+   },
+   {
+    "id": "geregeltemaerkte",
+    "group": "D",
+    "plan": 10,
+    "title": "Geregelte Märkte: Zulassung, Leitung und Organisation",
+    "refs": "Art. 44 bis 47",
+    "sections": [
+     [
+      "Zulassung als geregelter Markt",
+      "Art. 44"
+     ],
+     [
+      "Angaben des Marktbetreibers gegenüber der Behörde",
+      "Art. 44"
+     ],
+     [
+      "Anforderungen an Leitung und Organisation",
+      "Art. 45 bis 47"
+     ],
+     [
+      "Aufteilung der Pflichten zwischen Markt und Betreiber",
+      "Art. 44"
+     ]
+    ],
+    "page": {
+     "slug": "mifid-geregelter-markt-zulassung-organisation",
+     "title": "MiFID geregelter Markt: Zulassung, Leitung und Organisation für Betreiber",
+     "teaser": "Die Seite zeigt, welche Angaben für die Erstzulassung nötig sind und wie Leitung und Organisation eines geregelten Marktes aufzustellen sind. Sie hilft Banken, die einen geregelten Markt betreiben, bei der Planung.",
+     "button": "Zulassung vorbereiten"
+    }
+   },
+   {
+    "id": "resilienz",
+    "group": "D",
+    "plan": 11,
+    "title": "Geregelte Märkte: Resilienz und Tick-Größen",
+    "refs": "Art. 48, 49",
+    "sections": [
+     [
+      "Operationale Resilienz nach DORA",
+      "Art. 48"
+     ],
+     [
+      "Handelssysteme unter Stressbedingungen",
+      "Art. 48"
+     ],
+     [
+      "Geschäftsfortführung und IKT-Leitlinien",
+      "Art. 48"
+     ],
+     [
+      "Tick-Größen",
+      "Art. 49"
+     ]
+    ]
+   },
+   {
+    "id": "marktzugang",
+    "group": "D",
+    "plan": 12,
+    "title": "Geregelte Märkte: Instrumente, Zugang, Überwachung und Clearing",
+    "refs": "Art. 51 bis 56",
+    "sections": [
+     [
+      "Zugangsregeln und Mitgliedschaft",
+      "Art. 53"
+     ],
+     [
+      "Zulassung von Kreditinstituten als Mitglied",
+      "Art. 53"
+     ],
+     [
+      "Pflichten gegenüber dem Markt",
+      "Art. 51 bis 56"
+     ]
+    ]
+   },
+   {
+    "id": "positionslimits",
+    "group": "E",
+    "plan": 13,
+    "title": "Positionslimits bei Warenderivaten",
+    "refs": "Art. 57",
+    "sections": [
+     [
+      "Festlegung von Limits für Nettopositionen",
+      "Art. 57"
+     ],
+     [
+      "Kritische oder signifikante Warenderivate",
+      "Art. 57"
+     ],
+     [
+      "Positionen auf Gruppenebene",
+      "Art. 57"
+     ]
+    ]
+   },
+   {
+    "id": "positionsmeldungen",
+    "group": "E",
+    "plan": 14,
+    "title": "Positionsmeldungen bei Warenderivaten und Emissionszertifikaten",
+    "refs": "Art. 58",
+    "sections": [
+     [
+      "Veröffentlichung wöchentlicher Positionsberichte",
+      "Art. 58"
+     ],
+     [
+      "Berichte für Handelsplätze ohne Optionen",
+      "Art. 58"
+     ],
+     [
+      "Inhalt der Berichte nach Personenkategorie",
+      "Art. 58"
+     ]
+    ]
+   }
   ]
  }
 }

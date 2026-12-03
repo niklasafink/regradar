@@ -19,6 +19,8 @@ export type GuideTopic = {
   page?: { slug: string; title: string; /** Was die Unterseite bietet und warum sich der Klick lohnt. */ teaser: string; button: string };
   /** Nur Hauptseite: Umfang des Anpassungsbedarfs auf der Unterseite. */
   scope?: { todos: number; departments: number };
+  /** Label vor dem Vergleichsabsatz; Standard "Im Vergleich zu heute". */
+  compareLabel?: string;
   summary: string[];
   intro: string[];
   sections: { heading: string; refs: string; rule: { t: string }[]; new: string[] }[];
@@ -40,6 +42,9 @@ export type Guide = {
   topics: GuideTopic[];
   mandates: GuideMandate[];
   laws: { label: string; url: string }[];
+  /** Überschrift des Abschnitts "Was sich ändert" und Label je Absatz; Standard AML-Fassung. */
+  changesTitle?: string;
+  compareLabel?: string;
 };
 
 export const GUIDES = GUIDE as unknown as Record<string, Guide>;

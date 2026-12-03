@@ -44,7 +44,7 @@ export function FrameworkGuide({ data, guide }: { data: OverviewData; guide: Gui
   const toc = useMemo(
     () => [
       { id: "kurz", label: "Kurz gesagt" },
-      { id: "neu", label: "Was sich ändert" },
+      { id: "neu", label: guide.changesTitle ? "Worauf es ankommt" : "Was sich ändert" },
       { id: "worum", label: "Worum es geht" },
       { id: "relevanz", label: "Für wen" },
       { id: "zeitplan", label: "Bis wann" },
@@ -53,7 +53,7 @@ export function FrameworkGuide({ data, guide }: { data: OverviewData; guide: Gui
       { id: "rechtsakte", label: "RTS, ITS und Leitlinien" },
       { id: "quellen", label: "Quellen" },
     ],
-    [guide.groups],
+    [guide.groups, guide.changesTitle],
   );
   // Ergänzungen, deren Paket keinem Thema entspricht, dürfen nicht verschwinden.
   const unmatched = data.additions.filter((a) => !guide.topics.some((t) => t.plan === a.package));
@@ -67,7 +67,7 @@ export function FrameworkGuide({ data, guide }: { data: OverviewData; guide: Gui
         </div>
 
         <section id="neu" className={SECTION}>
-          <h2 className={H2}>Was sich gegenüber dem GwG grundlegend ändert</h2>
+          <h2 className={H2}>{guide.changesTitle ?? "Was sich gegenüber dem GwG grundlegend ändert"}</h2>
           <Paragraphs items={guide.changes} />
         </section>
         <section id="worum" className={SECTION}>

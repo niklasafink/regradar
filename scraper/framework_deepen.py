@@ -99,20 +99,25 @@ def article_numbers(refs: str) -> list:
 
 
 def split_articles(text: str) -> dict:
-    """Verfügender Teil in Artikel; Überschriften sind fortlaufend, Querverweise zählen nicht."""
-    starts, pos = [], 0
+    """Verfügender Teil in Artikel; Überschriften sind fortlaufend, Querverweise zählen nicht.
+    Fehlt eine Nummer (aufgehobene Artikel in konsolidierten Fassungen), zählt die nächste."""
+    starts, pos, n = [], 0, 1
     while True:
-        m = re.compile(r"Artikel\s+%d\s+(?=[A-ZÄÖÜ])(?!Absatz|Absätze|Buchstabe|Unterabsatz|Nummer|Ziffer|Abs\.)"
-                       % (len(starts) + 1)).search(text, pos)
+        m = None
+        for k in range(n, n + 15):
+            m = re.compile(r"Artikel\s+%d\s+(?=[A-ZÄÖÜ])(?!Absatz|Absätze|Buchstabe|Unterabsatz|Nummer|Ziffer|Abs\.)" % k).search(text, pos)
+            if m:
+                n = k
+                break
         if not m:
             break
-        starts.append(m.start())
-        pos = m.end()
+        starts.append((n, m.start()))
+        pos, n = m.end(), n + 1
     if not starts:
         return {}
-    end = text.find("Geschehen zu", starts[-1])
+    end = text.find("Geschehen zu", starts[-1][1])
     end = len(text) if end < 0 else end
-    return {i + 1: text[s:(starts[i + 1] if i + 1 < len(starts) else end)] for i, s in enumerate(starts)}
+    return {num: text[s:(starts[i + 1][1] if i + 1 < len(starts) else end)] for i, (num, s) in enumerate(starts)}
 
 
 def cached(fw: str, system: str, user: str, required: tuple) -> dict:
@@ -283,8 +288,10 @@ def deepen(fw: str) -> None:
         "termine": [{"nr": i, **t} for i, t in enumerate(plan["timeline"])]}, ensure_ascii=False),
         ("departments", "summary", "timeline_keep"))
     keep = {int(i) for i in final["timeline_keep"]}
+    if not keep:  # Kein Termin mit Handlungsbedarf der Institute: alle Termine des Rechtsakts behalten.
+        keep = set(range(len(plan["timeline"])))
     if not keep:
-        raise RuntimeError("Keine Termine behalten")
+        raise RuntimeError("Keine Termine im Plan")
     plan.update(
         packages=done, mandates=mandates, summary=final["summary"], sources=sources,
         departments=[d for d in final["departments"] if d.get("workload") in ("hoch", "mittel", "gering")],
