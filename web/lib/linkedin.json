@@ -321,16 +321,26 @@
     "2026-12-03"
    ],
    "keys": [
-    "erstversicherer-statistik-2025-veroeffentlicht"
+    "bafin-billigt-prospekt-fuer-israelische-staatsanleihen",
+    "basel-committee-review-of-prudential-standard-for-banks-cryptoasset-exposures",
+    "erstversicherer-statistik-2025-veroeffentlicht",
+    "haushaltsplan-der-bafin-2027"
    ],
-   "hook": "Die BaFin veröffentlicht Marktdaten zu Erstversicherern, aber keine neue Pflicht für Institute.",
-   "folge": "Die Erstversicherungsstatistik 2025 zeigt Stand und Entwicklung von Erstversicherern, Pensionsfonds und Drittstaaten-Niederlassungen. Pflichten oder Fristen ergeben sich daraus nicht.",
-   "cover": "BaFin: Erstversicherungsstatistik 2025 erschienen",
-   "zeilen": [],
-   "frage": "Welche Marktdaten nutzen Sie für den Vergleich Ihres Hauses mit anderen Erstversicherern?",
-   "top": "erstversicherer-statistik-2025-veroeffentlicht",
+   "hook": "Basel überprüft den Krypto-Standard weiter, nennt aber noch keine Änderungen.",
+   "folge": "Der Basler Ausschuss überprüft ausgewählte Elemente der Kapitalunterlegung für Krypto-Risikopositionen; ein Zwischenstand folgt im ersten Quartal 2027. Banken mit Krypto-Positionen sollten die Umsetzung bis dahin flexibel planen.",
+   "cover": "Basler Ausschuss: Krypto-Standard bleibt in Prüfung",
+   "zeilen": [
+    "BaFin: Basisprospekt für israelische Staatsanleihen gebilligt, ein Jahr gültig",
+    "BaFin: Erstversicherungsstatistik 2025 mit Daten zu Erstversicherern und Pensionsfonds",
+    "BaFin: Gesamtüberblick zum Haushaltsplan 2027 veröffentlicht"
+   ],
+   "frage": "Wie bilden Sie Krypto-Risikopositionen heute in Ihrer Eigenkapitalplanung ab?",
+   "top": "basel-committee-review-of-prudential-standard-for-banks-cryptoasset-exposures",
    "kern": {
-    "erstversicherer-statistik-2025-veroeffentlicht": "Die BaFin legt Tabellen zu Stand und Entwicklung deutscher Erstversicherer, Pensionsfonds und Drittstaaten-Niederlassungen vor; Pflichten folgen daraus nicht."
+    "basel-committee-review-of-prudential-standard-for-banks-cryptoasset-exposures": "Der Basler Ausschuss überprüft Teile des Krypto-Standards für Banken, nennt keine Änderungen und will im ersten Quartal 2027 einen Zwischenstand vorlegen.",
+    "erstversicherer-statistik-2025-veroeffentlicht": "Neue BaFin-Tabellen zu deutschen Erstversicherern, Pensionsfonds und Drittstaaten-Niederlassungen dienen als Marktdaten; Pflichten entstehen nicht.",
+    "haushaltsplan-der-bafin-2027": "Die BaFin legt einen Gesamtüberblick über ihren Haushaltsplan 2027 vor; Angaben zu Umlagen oder Kostenpositionen enthält die Meldung nicht.",
+    "bafin-billigt-prospekt-fuer-israelische-staatsanleihen": "Die BaFin billigt Israels Basisprospekt für Staatsanleihen, ein Jahr gültig; Vertrieb im EWR ist damit möglich, Mindeststückelung 1.000 Euro."
    },
    "doppelt": [],
    "fmt": 5,
