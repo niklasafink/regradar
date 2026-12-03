@@ -15010,6 +15010,331 @@
    "tokens": 33826
   }
  },
+ "chbankrs-2026-06-05-rvv-finma-sr-952-034-1-neue-fassung-gilt-ab-1-1-2027": {
+  "h1": "Verordnung der FINMA über die Risikoverteilung (RVV-FINMA, SR 952.034.1)",
+  "seo_title": "RVV-FINMA Risikoverteilung: Neufassung ab 01.01.2027",
+  "meta_description": "RVV-FINMA (SR 952.034.1) vom 08.05.2026 tritt am 01.01.2027 in Kraft: Verbundenheit, Positionsberechnung, Risikominderung, Erleichterungen Kat. 4 und 5.",
+  "lead": "Die FINMA hat die Verordnung über die Risikoverteilung der Banken und Wertpapierhäuser (RVV-FINMA) am 08.05.2026 erlassen. Sie gilt für Banken und Wertpapierhäuser ab 01.01.2027 und konkretisiert die Klumpenrisikovorschriften der ERV.",
+  "aka": [
+   "RVV-FINMA",
+   "Risikoverteilungsverordnung FINMA",
+   "FINMA Klumpenrisiken Verordnung",
+   "SR 952.034.1",
+   "Grosse Risiken FINMA-Verordnung"
+  ],
+  "summary": "Die RVV-FINMA konkretisiert, wann Gegenparteien als verbunden gelten: bei Kontrollverhältnis (mehr als die Hälfte der Stimmen oder anderweitige Beherrschung) oder bei wirtschaftlicher Abhängigkeit, etwa wenn mindestens die Hälfte der jährlichen Bruttoeinnahmen oder -ausgaben aus Geschäften mit der anderen Gegenpartei stammt[1].\n\nFür gruppeninterne Positionen gegenüber ausländischen Gruppengesellschaften kann die FINMA die Ausnahme von der Obergrenze einschränken, sobald die Positionen 100 Prozent des korrigierten anrechenbaren harten Kernkapitals überschreiten. Für Garantien ausländischer Gruppengesellschaften gelten höhere Obergrenzen von 50 Prozent (Kategorie 3) bzw. 100 Prozent (Kategorien 4 und 5)[1].\n\nDie Verordnung regelt die Berechnung der Positionen im Handelsbuch, gegenüber zentralen Gegenparteien, bei gedeckten Schuldverschreibungen (Forderungswert 20 Prozent oder 100 Prozent) und bei Investmentstrukturen mit Look-Through-Ansatz und Schwelle von 0,25 Prozent des Kernkapitals (2 Prozent für Kategorie 3 mit unwesentlichen Positionen sowie Kategorien 4 und 5)[1].\n\nRisikomindernde Massnahmen aus der Eigenmittelberechnung gelten auch für die Gesamtposition, Modellansätze sind dafür ausgeschlossen. Eine Überschreitung der Obergrenze infolge erfasster Sicherheiten ist unter dem umfassenden Ansatz höchstens drei Monate zulässig[1].\n\nBanken der Kategorien 4 und 5 erhalten Erleichterungen bei stillen Reserven, kurzfristigen Interbankpositionen (Gewicht 50 Prozent), Wohnliegenschaftsfinanzierungen (Gewicht 0 Prozent bis 50 Prozent Belehnung) und der Erfassung von Sicherheiten. Bis 31.12.2027 gelten Übergangsregeln für externe Ratings mit impliziter Staatsgarantie und für die Handelsbuchberechnung[1].",
+  "overview": [
+   "Die RVV-FINMA vom 08.05.2026 stützt sich auf Art. 3g BankG, mehrere Artikel der ERV und Art. 46 Abs. 5 FINIG. Sie trägt die Kennung SR 952.034.1 und liegt in der Fassung vom 01.01.2027 vor. Sie regelt die Verbundenheit von Gegenparteien, die Obergrenze für Positionen gegenüber ausländischen Gruppengesellschaften, die Berechnung bestimmter Positionen, risikomindernde Massnahmen und Erleichterungen für kleinere Banken[1].",
+   "Für Compliance-Officer löst die Verordnung Prüfaufgaben bei der Gruppenbildung, bei der Positionsermittlung im Handelsbuch und bei Investmentstrukturen sowie bei der Erfassung von Sicherheiten aus. Die Übergangsfristen bis 31.12.2027 für Art. 32 und 33 geben Zeit für die Umstellung[1]. Der Vergleich mit der Vorfassung liegt in der QUELLE nicht vor."
+  ],
+  "facts": [
+   {
+    "label": "Kennung",
+    "value": "RVV-FINMA, SR 952.034.1"
+   },
+   {
+    "label": "Erlassdatum",
+    "value": "08.05.2026"
+   },
+   {
+    "label": "Inkrafttreten",
+    "value": "01.01.2027"
+   },
+   {
+    "label": "Adressaten",
+    "value": "Banken und Wertpapierhäuser"
+   },
+   {
+    "label": "Übergangsfrist",
+    "value": "bis 31.12.2027 (Art. 32 und 33)"
+   },
+   {
+    "label": "Rechtsgrundlagen",
+    "value": "Art. 3g BankG, ERV, Art. 46 Abs. 5 FINIG"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Banken",
+    "note": "Alle Kategorien, Erleichterungen für 4 und 5",
+    "detail": "Banken wenden die Regeln zu Verbundenheit, Positionsberechnung und Risikominderung an; Kategorien 4 und 5 profitieren von Kapitel 5.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Wertpapierhäuser",
+    "note": "Im Titel der Verordnung genannt",
+    "detail": "Die Verordnung trägt den Titel Risikoverteilung der Banken und Wertpapierhäuser; die Einzelartikel adressieren überwiegend Banken.",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Art. 1–3",
+    "title": "Verbundenheit von Gegenparteien",
+    "text": "Kontrollverhältnis: mehr als die Hälfte der Stimmen oder anderweitige Beherrschung. Die Bank muss mindestens Stimmrechtsvereinbarungen, Einfluss auf Ernennung oder Entlassung der Organe und Einfluss auf die Geschäftsführung prüfen. Konzernmitglieder bilden eine Gruppe. Wirtschaftliche Abhängigkeit liegt vor, wenn finanzielle Schwierigkeiten der einen Gegenpartei voraussichtlich zu solchen der anderen führen, etwa bei mindestens der Hälfte der Bruttoeinnahmen oder -ausgaben. Mehrere Konsortien sind nicht allein deshalb verbunden."
+   },
+   {
+    "ref": "Art. 4–6",
+    "title": "Obergrenze für Positionen gegenüber ausländischen Gruppengesellschaften",
+    "text": "Die Ausnahme von der Obergrenze nach Art. 111a Abs. 1 ERV gilt nicht bei Missverhältnis zum harten Kernkapital, zweifelhafter Solvenz oder komplexen Konzernstrukturen. Über 100 Prozent des korrigierten anrechenbaren harten Kernkapitals beurteilt die FINMA eine Einschränkung. Ein Missverhältnis liegt vor, wenn die Gesamtposition das Kernkapital übersteigt. Für Garantien gilt eine Obergrenze von 50 Prozent (Kategorie 3) bzw. 100 Prozent (Kategorien 4 und 5), je Drittpartei höchstens 10 Prozent."
+   },
+   {
+    "ref": "Art. 7–14",
+    "title": "Positionen im Handelsbuch",
+    "text": "Beim einfachen Marktrisiko-Standardansatz gilt der Buchwert für Schuldverschreibungen und Beteiligungsinstrumente, Derivate werden abgebildet (jump-to-zero bei nichtlinearen Derivaten). Verrechnung von Long und Short nur bei gleich- oder nachrangiger Short-Position, mindestens drei Rangkategorien. Eine Netto-Short-Position zählt als Null. Bei Standard- oder Modellansatz gelten die Ziffern 30.17–30.18 LEX. Kreditäquivalent nach SA-CCR, Kategorien 4 und 5 sowie Kategorie 3 mit unwesentlichen Derivaten auch VSA-CCR oder Marktwertansatz."
+   },
+   {
+    "ref": "Art. 15–16",
+    "title": "Zentrale Gegenparteien",
+    "text": "Margen ohne Insolvenzrisiko zählen mit Null, mit Insolvenzrisiko zum Buchwert. Vorfinanzierte Ausfallfondsbeiträge zählen zum Buchwert, nicht vorfinanzierte mit Null, Eigenkapitalbeteiligungen zum Buchwert. Refinanzierungs- und Kreditfazilitäten, Garantien und übrige nicht clearingbezogene Positionen sind einzubeziehen."
+   },
+   {
+    "ref": "Art. 17",
+    "title": "Gedeckte Schuldverschreibungen",
+    "text": "Forderungswert 20 Prozent des Nominalwerts, wenn bei Ausgabe und während der Laufzeit die Voraussetzungen nach Art. 71b Abs. 1 Buchst. a–e ERV erfüllt sind, sonst 100 Prozent. Für Belehnungsgrade gelten Ziff. 36.131 CRE."
+   },
+   {
+    "ref": "Art. 18–22",
+    "title": "Investmentstrukturen",
+    "text": "Anteile sind mittels Look-Through-Ansatz den zugrunde liegenden Gegenparteien zuzuweisen. Ab 0,25 Prozent des korrigierten Kernkapitals ist die Gegenpartei zu identifizieren. Nicht identifizierbare Strukturen ab dieser Schwelle gehen an den «unbekannten Kunden», ohne Verrechnung. Schwelle 2 Prozent für Kategorie 3 (unwesentlich) sowie Kategorien 4 und 5. Gemeinsame zusätzliche Risikofaktoren führen zur Gruppenbildung."
+   },
+   {
+    "ref": "Art. 23",
+    "title": "Nicht abgewickelte Transaktionen",
+    "text": "Der Forderungswert entspricht dem Wiederbeschaffungswert abzüglich allfälliger Wertanpassungen."
+   },
+   {
+    "ref": "Art. 24–27",
+    "title": "Risikomindernde Massnahmen",
+    "text": "Massnahmen nach Art. 61 ERV gelten auch für die Gesamtposition, ohne Modellansätze. Beim Sicherungsgeber ist eine entsprechende Position zu erfassen. Ausnahmen gelten unter 0,25 Prozent des Kernkapitals und 100 Millionen Franken, bei Überdeckung 2 Prozent. Lombardportfolio bis 25 Prozent des Kernkapitals bei Kategorie 3 ermöglicht Verzicht. Gruppeninterne Verrechnung braucht externe Rechtsgutachten. Temporäre Überschreitung höchstens drei Monate."
+   },
+   {
+    "ref": "Art. 28–31",
+    "title": "Erleichterungen Kategorien 4 und 5",
+    "text": "Stille Reserven nur aus «übrige Rückstellungen», auf besonderem Konto und als Eigenmittel gekennzeichnet. Kurzfristige Interbankpositionen mit 50 Prozent gewichtbar bei Rating 1 oder 2 oder haftendem Kanton. Wohnliegenschaften in der Schweiz mit 0 Prozent bis 50 Prozent Belehnung. Verzicht auf Sicherungsgeberposition nur mit Stresstests."
+   },
+   {
+    "ref": "Art. 32–34",
+    "title": "Übergang und Inkrafttreten",
+    "text": "Externe Ratings mit impliziter Staatsgarantie sind bis 31.12.2027 zulässig, wenn kein anderes Rating vorliegt. Bis 31.12.2027 dürfen Banken mit Standard- oder Modellansatz Art. 7 statt Art. 10 anwenden. Inkrafttreten am 01.01.2027."
+   }
+  ],
+  "todos": [
+   "Gruppenbildung nach Art. 1 und 2 gegen die Kundendaten abgleichen, insbesondere die 50-Prozent-Schwelle bei wirtschaftlicher Abhängigkeit.",
+   "Positionen gegenüber ausländischen Gruppengesellschaften gegen 100 Prozent des harten Kernkapitals messen und Garantiegrenzen nach Art. 6 prüfen.",
+   "Look-Through-Prozess für Investmentstrukturen mit den Schwellen 0,25 Prozent bzw. 2 Prozent aufsetzen.",
+   "Übergangsfristen bis 31.12.2027 in die Umsetzungsplanung aufnehmen."
+  ],
+  "timeline": [
+   {
+    "date": "08.05.2026",
+    "label": "Erlass RVV-FINMA",
+    "kind": "schritt"
+   },
+   {
+    "date": "15.05.2026",
+    "label": "ERV neue Fassung",
+    "kind": "schritt",
+    "slug": "chbankrs-2026-05-15-erv-sr-952-03-neue-fassung-gilt-ab-1-1-2027"
+   },
+   {
+    "date": "05.06.2026",
+    "label": "RVV-FINMA Meldung",
+    "kind": "kern"
+   },
+   {
+    "date": "01.01.2027",
+    "label": "Inkrafttreten",
+    "kind": "frist"
+   },
+   {
+    "date": "31.12.2027",
+    "label": "Ende Übergangsfristen",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "1. Kapitel: Verbundenheit von Gegenparteien (Art. 1–3)",
+    "items": [
+     "Kontrollverhältnis liegt vor bei mehr als der Hälfte der Stimmen oder anderweitiger Beherrschung[1].",
+     "Mindestkriterien: Stimmrechtsvereinbarungen, Einfluss auf Organe, Einfluss auf Geschäftsführung[1].",
+     "Wirtschaftliche Abhängigkeit mit fünf Regelbeispielen, darunter die Hälfte der Bruttoeinnahmen oder -ausgaben[1].",
+     "Mitgliedschaft in mehreren Konsortien begründet allein keine Verbundenheit[1]."
+    ]
+   },
+   {
+    "heading": "2. Kapitel: Obergrenze Positionen gegenüber ausländischen Gruppengesellschaften (Art. 4–6)",
+    "items": [
+     "Ausnahme entfällt bei Missverhältnis, zweifelhafter Solvenz oder komplexer Struktur[1].",
+     "Über 100 Prozent des Kernkapitals beurteilt die FINMA eine Einschränkung und setzt eine Obergrenze fest[1].",
+     "Freies hartes Kernkapital ist die Differenz zwischen korrigiertem anrechenbarem und erforderlichem harten Kernkapital[1].",
+     "Garantien: 50 Prozent (Kategorie 3), 100 Prozent (Kategorien 4 und 5), je Drittpartei höchstens 10 Prozent[1]."
+    ]
+   },
+   {
+    "heading": "3. Kapitel, 1. Abschnitt: Handelsbuch (Art. 7–14)",
+    "items": [
+     "Berechnung je nach Marktrisikoansatz; Derivate und Wertpapierfinanzierungsgeschäfte nach Art. 8[1].",
+     "Kreditäquivalent nach Art. 57 oder 58 ERV, Wertpapierfinanzierungsgeschäfte nach Risikominderung[1].",
+     "Verrechnung nur bei Rangbedingung und mit Kreditderivaten bei gleichem Emittenten[1].",
+     "N-to-Default-Swaps: keine Reduktion der Gesamtposition, N-1 kleinste Positionen entfallen[1]."
+    ]
+   },
+   {
+    "heading": "3. Kapitel, 2. bis 5. Abschnitt (Art. 15–23)",
+    "items": [
+     "Zentrale Gegenparteien: Wertansätze für Margen, Ausfallfonds und Eigenkapital[1].",
+     "Gedeckte Schuldverschreibungen: 20 oder 100 Prozent Forderungswert[1].",
+     "Investmentstrukturen: Look-Through, Pro-Rata-Anteil bzw. Tranchenberechnung, Prüfung zusätzlicher Risikofaktoren[1].",
+     "Nicht abgewickelte Transaktionen: Wiederbeschaffungswert abzüglich Wertanpassungen[1]."
+    ]
+   },
+   {
+    "heading": "4. Kapitel: Risikomindernde Massnahmen (Art. 24–27)",
+    "items": [
+     "Gleiche Massnahmen wie bei Mindesteigenmitteln, keine Modellansätze[1].",
+     "Verrechnung von Krediten und Einlagen nach Art. 65 und 66 KreV-FINMA[1].",
+     "Ausnahmen bei Sicherheiten: 0,25 Prozent und 100 Millionen Franken, Repo nach Art. 101 KreV-FINMA[1].",
+     "Zusätzliche Risiken bei Sicherheiten im Ausland sind zu erfassen, zu begrenzen und zu überwachen[1].",
+     "Temporäre Überschreitung höchstens drei Monate[1]."
+    ]
+   },
+   {
+    "heading": "5. Kapitel: Erleichterungen für Banken der Kategorien 4 und 5 (Art. 28–31)",
+    "items": [
+     "Stille Reserven aus «übrige Rückstellungen» unter Bedingungen, latente Steuern abzuziehen[1].",
+     "Interbankpositionen auf Sicht oder Overnight mit 50 Prozent gewichtbar[1].",
+     "Wohnliegenschaften: 0 Prozent unter 50 Prozent Belehnung[1].",
+     "Verzicht auf Sicherungsgeberposition mit angemessenen Stresstests[1]."
+    ]
+   },
+   {
+    "heading": "6. Kapitel: Schlussbestimmungen (Art. 32–34)",
+    "items": [
+     "Implizite Staatsgarantie bei Ratings bis 31.12.2027 zulässig[1].",
+     "Art. 7 statt Art. 10 bis 31.12.2027 anwendbar[1].",
+     "Inkrafttreten am 01.01.2027[1]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Ab wann gilt die RVV-FINMA?",
+    "a": "Sie tritt am 01.01.2027 in Kraft. Zwei Übergangsregeln laufen bis 31.12.2027[1]."
+   },
+   {
+    "q": "Wann sind Gegenparteien wirtschaftlich verbunden?",
+    "a": "Wenn finanzielle Schwierigkeiten der einen voraussichtlich zu solchen der anderen führen, z. B. bei mindestens der Hälfte der Bruttoeinnahmen oder -ausgaben aus Geschäften mit ihr[1]."
+   },
+   {
+    "q": "Welche Schwelle gilt für Investmentstrukturen?",
+    "a": "0,25 Prozent des korrigierten Kernkapitals; 2 Prozent für Kategorie 3 mit unwesentlichen Positionen sowie Kategorien 4 und 5[1]."
+   }
+  ],
+  "impact": "hoch",
+  "open_points": [
+   "Die QUELLE enthält nur den neuen Wortlaut, keinen Vergleich mit der Vorfassung; materielle Änderungen sind nicht ablesbar.",
+   "Der Quelltext ist gekürzt; Anhänge und Verweise auf KreV-FINMA und ERV wurden nicht geprüft."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Gruppenbildung verbundener Gegenparteien",
+     "change": "Art. 1 und 2 definieren Kontrollverhältnis und wirtschaftliche Abhängigkeit mit Mindestkriterien und Regelbeispielen, die das Institut nachweisbar anwenden muss.",
+     "steps": [
+      "Das Kreditrisikomanagement gleicht die Kontrollkriterien nach Art. 1 Abs. 2 gegen die Stammdaten ab und dokumentiert das Ergebnis je Gruppe.",
+      "Es wertet Bruttoeinnahmen und -ausgaben je Gegenpartei gegen die 50-Prozent-Schwelle aus und hält Treffer fest.",
+      "Es erfasst Bürgschaften, gemeinsame Rückzahlungsquellen und Finanzierungsabhängigkeiten als Indikatoren in der Kundenakte."
+     ]
+    },
+    {
+     "name": "Limit für gruppeninterne Positionen im Ausland",
+     "change": "Die Ausnahme von der Obergrenze kann bei Missverhältnis, zweifelhafter Solvenz oder komplexer Struktur entfallen; ab 100 Prozent des Kernkapitals prüft die FINMA.",
+     "steps": [
+      "Das Treasury berechnet täglich die Gesamtposition gegenüber ausländischen Gruppengesellschaften gegen das korrigierte anrechenbare harte Kernkapital.",
+      "Es weist Positionen mit Eigenmittelrückzahlungscharakter gegen das freie harte Kernkapital nach.",
+      "Es richtet einen Eskalationsprozess bei Annäherung an 100 Prozent ein."
+     ]
+    },
+    {
+     "name": "Look-Through-Kontrolle bei Investmentstrukturen",
+     "change": "Art. 19 verlangt je nach Schwelle (0,25 oder 2 Prozent) die Identifikation der zugrunde liegenden Gegenparteien oder die Zuweisung zum «unbekannten Kunden».",
+     "steps": [
+      "Das Risikocontrolling ordnet jede Investmentstruktur der jeweiligen Schwelle zu und dokumentiert die Kategorie.",
+      "Es bezieht Transparenzdaten der Fondsanbieter ein und markiert Strukturen ohne Daten als «unbekannter Kunde».",
+      "Es prüft nach Art. 22 gemeinsame zusätzliche Risikofaktoren und aggregiert betroffene Strukturen."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Positionsberechnung Handelsbuch",
+     "change": "Art. 7 bis 14 legen je nach Marktrisikoansatz Bewertung, Verrechnung und Kreditäquivalent fest; bis 31.12.2027 ist Art. 7 statt Art. 10 anwendbar.",
+     "steps": [
+      "Das Risikocontrolling bestimmt den angewandten Marktrisikoansatz und die einschlägigen Artikel.",
+      "Es setzt die Verrechnungsregeln mit mindestens drei Rangkategorien im System um.",
+      "Es plant die Umstellung auf Art. 10 vor Ablauf der Übergangsfrist am 31.12.2027."
+     ]
+    },
+    {
+     "name": "Erfassung von Sicherheiten und Sicherungsgebern",
+     "change": "Art. 24 bis 27 verlangen Positionen beim Sicherungsgeber, mit Ausnahmen und einer Dreimonatsfrist bei Überschreitung.",
+     "steps": [
+      "Das Kreditrisikomanagement weist Sicherungsgeberpositionen im Limitsystem aus.",
+      "Es wendet die Ausnahmeschwellen 0,25 Prozent und 100 Millionen Franken kumulativ an.",
+      "Es überwacht die Dreimonatsfrist bei temporärer Überschreitung."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Richtlinie Risikoverteilung und Klumpenrisiken",
+     "change": "Die Richtlinie muss Definitionen, Schwellen und Ausnahmen der RVV-FINMA abbilden.",
+     "steps": [
+      "Die Rechtsabteilung übernimmt die Definitionen von Art. 1 und 2 in die Richtlinie.",
+      "Sie dokumentiert genutzte Wahlrechte wie die 2-Prozent-Schwelle und Erleichterungen für Kategorien 4 und 5.",
+      "Sie legt fest, wer die Entscheidung zu Wahlrechten verantwortet."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Überwacht die Einhaltung der Risikoverteilungsvorgaben und die Dokumentation der Gruppenbildung.",
+     "workload": "mittel"
+    },
+    {
+     "name": "IT",
+     "detail": "Passt Limitsysteme, Look-Through-Daten und Verrechnungslogik an.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Rechtsabteilung",
+     "detail": "Aktualisiert Richtlinien und holt Rechtsgutachten für gruppeninterne Verrechnung ein.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Vorstand / Aufsichtsrat",
+     "detail": "Genehmigt Wahlrechte und nimmt Limitberichte entgegen.",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Neuer Erlass, Fassung ab 01.01.2027 (Wortlaut, gekürzt)",
+    "url": "https://www.fedlex.admin.ch/eli/cc/2026/247/de?version=20270101"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-03",
+   "model": "sonnet",
+   "source": "Fedlex-Wortlaut des neuen Erlasses (keine Vorfassung), gekürzt auf 30807",
+   "dropped": 0,
+   "tokens": 29785
+  }
+ },
  "chbankrs-2026-07-07-finma-liquiditaetsverordnung-ersetzt-rundschreiben-2015-2-liquiditaetsrisiken-ba": {
   "h1": "Neue FINMA-Liquiditätsverordnung (LiqV-FINMA) ersetzt Rundschreiben 2015/2",
   "seo_title": "LiqV-FINMA: Neue Liquiditätsverordnung ab 01.01.2027",
@@ -79353,6 +79678,630 @@
    "tokens": 12220
   }
  },
+ "ukcrr-2026-05-27-pra-ueberfuehrt-crr-definitionen-in-das-pra-rulebook-ps14-26": {
+  "h1": "CRR-Definitionen im PRA Rulebook Glossary (PS14/26)",
+  "seo_title": "PRA PS14/26: CRR-Definitionen im PRA Rulebook",
+  "meta_description": "PRA überführt CRR-Definitionen ins Glossary des PRA Rulebook (PS14/26, PRA2026/16). Geltung ab 01.01.2027, Entsprechungstabelle und SS15/13 geändert.",
+  "lead": "Die PRA überführt die Begriffsbestimmungen aus Art. 4, 4A, 4B und 5 UK CRR in das Glossary des PRA Rulebook und passt weitere Teile des Regelwerks an. Die Änderungen gelten für PRA-regulierte UK-Banken, Building Societies und designierte Wertpapierfirmen ab dem 01.01.2027.",
+  "aka": [
+   "PS14/26",
+   "PRA2026/16",
+   "CP19/25 Final Policy",
+   "UK CRR Definitions Restatement",
+   "PRA Rulebook Definitions and Interpretation (CRR) Instrument 2026"
+  ],
+  "summary": "Die PRA ersetzt die Definitionen in Art. 4, 4A, 4B und 5 UK CRR durch Definitionen im PRA Rulebook Glossary und ergänzt Begriffe, die bisher nur implizit in der CRR definiert waren. Die meisten Definitionen bleiben inhaltlich unverändert, einzelne werden zur Klarheit gezielt verbessert, ohne materielle Politikänderung[1].\n\nDas Instrument PRA2026/16 tritt am 01.01.2027 in Kraft. Es ändert neben dem Glossary rund 50 weitere Teile des Rulebook, etwa Groups, Large Exposures (CRR), Own Funds (CRR), Securitisation und Reporting[3].\n\nViele Begriffe werden nach dem Kontext aufgespalten: Eine Variante gilt für kursiv geschriebene Verwendung im Glossary, eine für CRR rules und Regeln nach section 192XA FSMA, eine für übrige Bereiche. Die übernommenen Regeln tragen Hinweise auf den ersetzten CRR-Artikel[3].\n\nHM Treasury hebt Art. 4 bis 5 UK CRR zum 01.01.2027 auf und stellt die für den Regulierungsrahmen nötigen Definitionen gesetzlich neu auf, darunter die Definition von securitisation passend zu Basel 3.1[1, 2].\n\nDie PRA hat in diesem PS drei Antworten ausgewertet. Sie ändert gegenüber dem Entwurf die Kursivsetzung eingebetteter CRR-Begriffe und die Definition von branch, ergänzt Wortlaut in Art. 229 Abs. 3 und liefert eine Entsprechungstabelle sowie Änderungen an SS15/13 zu Gruppen[1].",
+  "overview": [
+   "Hintergrund ist die Umstellung der UK CRR auf das FSMA-Modell. HM Treasury will nur Definitionen gesetzlich neu fassen, die für den Regulierungsperimeter, Anerkennungsregime für Drittstaaten oder andere Gesetze wie den Banking Act nötig sind. Die PRA verschiebt die übrigen Definitionen in ihr Glossary. Das Februar-2026-Update von HM Treasury bestätigte diesen Ansatz weitgehend, mit einer geänderten gesetzlichen Definition von securitisation. Die Commencement-SI zur Aufhebung von Art. 4 bis 5 CRR zum 01.01.2027 wurde im Februar 2026 gemacht, die Definitions-SI im April 2026[1, 2].",
+   "Für Institute bedeutet das: Wer in Richtlinien, Meldelogik, Datenmodellen oder Kontrollen auf CRR-Artikel verweist, muss ab 01.01.2027 auf das Glossary verweisen. Die Entsprechungstabelle in Anhang 2 hilft bei der Zuordnung. Die vorliegende Quelle wurde gekürzt. Der Text der Kapitel 2 bis 4 des PS sowie Anhänge 2 und 3 liegen nicht vollständig vor[1]."
+  ],
+  "facts": [
+   {
+    "label": "Dokument",
+    "value": "PS14/26, Final Policy zu CP19/25, veröffentlicht am 27.05.2026"
+   },
+   {
+    "label": "Rechtsinstrument",
+    "value": "PRA2026/16, PRA Rulebook: Definitions and Interpretation (CRR) Instrument 2026, beschlossen am 19.05.2026"
+   },
+   {
+    "label": "Inkrafttreten",
+    "value": "01.01.2027"
+   },
+   {
+    "label": "Konsultation",
+    "value": "CP19/25, Juli 2025, drei Antworten"
+   },
+   {
+    "label": "Anhänge",
+    "value": "Instrument, Entsprechungstabelle, SS15/13-Änderungen, Respondentenliste"
+   },
+   {
+    "label": "Gesetzlicher Rahmen",
+    "value": "Aufhebung Art. 4 bis 5 UK CRR zum 01.01.2027, Definitions-SI April 2026"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Banken",
+    "note": "PRA-regulierte UK-Banken",
+    "detail": "Betroffen als CRR firm. Verweise auf Art. 4 und 5 CRR sind auf das Glossary umzustellen.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Building Societies",
+    "note": "CRR firm im Sinne des Glossary",
+    "detail": "Wie Banken betroffen. Die Definition von CRR firm umfasst UK-Banken, Building Societies und UK designated investment firms.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Investment Firms",
+    "note": "PRA-designierte Wertpapierfirmen",
+    "detail": "Betroffen. Definition von designated investment firm und investment firm wird neu gefasst, mit Kontextvarianten.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Finanzholdings",
+    "note": "Qualifizierende Mutterunternehmen",
+    "detail": "Financial holding company und mixed financial holding company werden auf section 417 FSMA bzw. die Financial Conglomerates Regulations verwiesen.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Übrige PRA-Firmen",
+    "note": "Teile mit Folgeänderungen",
+    "detail": "Wegen des Umfangs der Folgeänderungen kann das PS für alle PRA-regulierten Personen und deren Gegenparteien relevant sein.",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "PS14/26 Tz. 1.4",
+    "title": "Ersatz der Art. 4, 4A, 4B, 5 CRR durch Glossary",
+    "text": "Die PRA definiert im Glossary Begriffe neu, die bisher in Art. 4, 4A, 4B und 5 CRR standen. Zusätzlich definiert sie Begriffe ausdrücklich, die die CRR nur implizit in anderen Vorschriften definierte. Die große Mehrheit bleibt inhaltlich gleich, einzelne Definitionen werden zur Klarheit verbessert. Institute müssen ihre Begriffsverweise auf das Glossary umstellen.",
+    "_": ""
+   },
+   {
+    "ref": "PS14/26 Tz. 1.9",
+    "title": "Änderungen gegenüber CP19/25",
+    "text": "Gegenüber dem Entwurf ändern sich: konsequente Kursivsetzung eingebetteter CRR-Begriffe in Glossary-Definitionen (Tz. 2.5), Anpassung der Definition von branch zur besseren Angleichung an den CRR-Wortlaut (Tz. 2.9) und zusätzlicher Wortlaut in Art. 229 Abs. 3 des Credit Risk Mitigation (CRR) Part. Weitere Änderungen nennt die gekürzte Quelle nicht."
+   },
+   {
+    "ref": "Instrument PRA2026/16, Abschn. F",
+    "title": "Inkrafttreten und Reichweite",
+    "text": "Das Instrument gilt ab 01.01.2027. Es enthält Anlagen für über 50 Teile, darunter CRR Terms List, Glossary, Interpretation, Capital Buffers, Groups, Own Funds (CRR), Large Exposures (CRR), Securitisation (CRR), Liquidity Coverage Ratio (CRR), Reporting (CRR) und Trading Book (CRR). Die Rechtsgrundlagen sind u. a. section 137G, 144H(1), 192XA FSMA[3]."
+   },
+   {
+    "ref": "Annex A",
+    "title": "Neue CRR Terms List",
+    "text": "Annex A führt als neuen Teil eine Liste der CRR terms ein, etwa Common Equity Tier 1 capital, credit institution, CRR firm, institution, large institution, securitisation und trading book. Das Glossary definiert CRR terms als die in dieser Liste enthaltenen Begriffe. Institute müssen prüfen, welche Begriffe sie in Regeln und Meldelogik verwenden[3]."
+   },
+   {
+    "ref": "Annex B: investment firm",
+    "title": "Kontextabhängige Begriffsvarianten",
+    "text": "Viele Begriffe erhalten Varianten: Limb (1) gilt bei kursiver Verwendung in bestimmten Glossary-Definitionen sowie ohne Kursivierung in CRR rules und Regeln nach section 192XA FSMA, Limb (2) übrige Bereiche. So bedeutet investment firm in Limb (1) Part 4A investment firm nach section 417 FSMA, andernfalls gilt die bisherige Beschreibung. Ähnlich gestaltet sind insurance undertaking, operational risk, market value und initial margin[3]."
+   },
+   {
+    "ref": "Annex B: institution, credit institution",
+    "title": "Zentrale Basisdefinitionen",
+    "text": "Institution bedeutet nun credit institution oder designated investment firm statt eines Verweises auf Art. 4 Abs. 1 Nr. 3 CRR. Credit institution ist ein Unternehmen, das Einlagen oder rückzahlbare Gelder vom Publikum annimmt und Kredite auf eigene Rechnung gewährt. CRR firm ist UK-Bank, Building Society oder UK designated investment firm[3]."
+   },
+   {
+    "ref": "Annex B: financial holding company u. a.",
+    "title": "Verweis auf FSMA und Financial Conglomerates Regulations",
+    "text": "Financial holding company und financial institution verweisen auf section 417 FSMA. Mixed financial holding company verweist auf regulation 1(2) der Financial Conglomerates Regulations. Common management relationship verweist in CRR-Sektoren und im Financial Conglomerates Part dorthin. Original lender und originator verweisen auf regulation 3 der Securitisation Regulations 2024 (SI 2024/102)[3]."
+   },
+   {
+    "ref": "Annex B: large institution, material subsidiary",
+    "title": "Schwellenwerte werden übernommen",
+    "text": "Large institution ist ein G-SII, ein O-SII oder ein Institut mit Bilanzsumme von mindestens GBP 26 Mrd. auf Einzel- oder Konsolidierungsebene. Material subsidiary ist eine Tochter mit über 5 % der konsolidierten RWA, über 5 % des operativen Ertrags oder über 5 % des konsolidierten Gesamtengagements der Mutter. Close links setzt eine Beteiligung von mindestens 20 % der Stimmrechte oder des Kapitals voraus[3]."
+   },
+   {
+    "ref": "Annex B: competent authority, G-SII",
+    "title": "Inhaltliche Anpassungen einzelner Begriffe",
+    "text": "Competent authority ist die PRA für PRA-authorised persons, sonst die FCA, oder eine zuständige Behörde im In- oder Ausland; der Verweis auf MiFID-Wertpapierfirmen entfällt. G-SII ist, wer auf der letzten PRA-Liste der G-SII steht. Non-UK G-SII verweist auf die FSB-Liste der G-SIBs. Der Verweis auf Annex 1 CRD wird durch Annex 1 activities ersetzt[3]."
+   },
+   {
+    "ref": "PS14/26 Tz. 1.5; Q2 Tz. 4.18 f.",
+    "title": "Gesetzliche Neufassung durch HM Treasury",
+    "text": "Die Commencement-SI hebt Art. 4 bis 5 CRR zum 01.01.2027 auf. Die Definitions-SI vom April 2026 fasst Schlüsseldefinitionen im FSMA und anderen Gesetzen neu. Die Definition von securitisation wird an die Basel-3.1-Regeln der PRA angepasst. Die Änderung der Definition von IFPR financial institution folgt in einer gesonderten SI später im Jahr 2026[1, 2]."
+   },
+   {
+    "ref": "PS14/26 Anhänge 2 und 3",
+    "title": "Entsprechungstabelle und SS15/13",
+    "text": "Die PRA veröffentlicht eine Entsprechungstabelle als Anhang 2 und ändert das Supervisory Statement SS15/13 zu Groups in Anhang 3. Details beider Anhänge sind in der gekürzten Quelle nicht enthalten[1]."
+   }
+  ],
+  "todos": [
+   "Alle internen Dokumente, Datenmodelle und Meldelogik auf Verweise auf Art. 4 bis 5 CRR durchsuchen und anhand der Entsprechungstabelle (Anhang 2) auf Glossary-Begriffe umstellen, bis 01.01.2027.",
+   "Prüfen, ob die Definitionen von group, institution und financial institution für Konsolidierungs- und Gruppenkreise unverändert bleiben, und SS15/13-Änderungen (Anhang 3) mit der Gruppenpolitik abgleichen.",
+   "Schwellenwerte für large institution (GBP 26 Mrd.) und material subsidiary (5 %) sowie Einstufungen gegen die Neufassung validieren und dokumentieren.",
+   "Kontextvarianten (kursiv oder nicht kursiv, CRR rules gegenüber übrigen Teilen) in Richtlinien und Kontrollbeschreibungen berücksichtigen und Anwendungsbereiche klar benennen."
+  ],
+  "timeline": [
+   {
+    "date": "19.05.2026",
+    "label": "PRA2026/16 beschlossen",
+    "kind": "schritt"
+   },
+   {
+    "date": "27.05.2026",
+    "label": "PS14/26 veröffentlicht",
+    "kind": "kern"
+   },
+   {
+    "date": "01.01.2027",
+    "label": "Inkrafttreten, Aufhebung Art. 4-5 CRR",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "1 Overview",
+    "items": [
+     "Das PS gibt Feedback zu CP19/25 und enthält die finale Politik: Glossary-Änderungen samt Folgeänderungen, Entsprechungstabelle und geänderte SS15/13[1].",
+     "Es richtet sich vor allem an PRA-regulierte UK-Banken, Building Societies, designierte Wertpapierfirmen und qualifizierende Mutterunternehmen[1].",
+     "Wegen der Breite der Folgeänderungen ist es potenziell für alle PRA-regulierten Personen und deren Gegenparteien relevant[1]."
+    ]
+   },
+   {
+    "heading": "Hintergrund (Tz. 1.3 bis 1.5)",
+    "items": [
+     "HM Treasury will nur Definitionen gesetzlich neu fassen, die für den Regulierungsperimeter, Anerkennungsregime oder andere Gesetze nötig sind[1].",
+     "CP19/25 schlug Glossary-Definitionen für Art. 4, 4A, 4B und 5 CRR vor. Das Update vom Februar 2026 bestätigte dies, ergänzt um eine geänderte Definition von securitisation[1].",
+     "Die Commencement-SI wurde im Februar 2026 gemacht, die Definitions-SI im April 2026[1]."
+    ]
+   },
+   {
+    "heading": "Summary of responses (Tz. 1.8)",
+    "items": [
+     "Die PRA erhielt drei Antworten, alle mit Zustimmung zur Veröffentlichung der Namen[1].",
+     "Die Respondenten unterstützten die Überführung und Vereinfachung. Eine Antwort sah darin eine zeitnahere Aktualisierung über Rulebook-Änderungen als über Gesetzesänderungen[1].",
+     "Einige wünschten eine bessere Navigation, etwa durch mehr kursive Definitionen[1]."
+    ]
+   },
+   {
+    "heading": "Changes to draft policy (Tz. 1.9)",
+    "items": [
+     "Die Politik entspricht CP19/25 mit drei genannten Änderungen: Kursivierung eingebetteter CRR-Begriffe, angepasste Definition von branch, zusätzlicher Wortlaut in Art. 229 Abs. 3[1]."
+    ]
+   },
+   {
+    "heading": "Appendix 1: Instrument PRA2026/16",
+    "items": [
+     "Das Instrument wird nach mehreren Vorschriften des FSMA erlassen und tritt am 01.01.2027 in Kraft. Die Beschlussfassung erfolgte am 19.05.2026[3].",
+     "Annex A enthält die neue CRR Terms List, Annex B das Glossary, Annex C Interpretation, danach folgen die Folgeänderungen in weiteren Teilen[3].",
+     "Notes in den Annexen sind nur zur Lesehilfe und kein Rechtstext[3]."
+    ]
+   },
+   {
+    "heading": "Annex B: Glossary-Definitionen im Detail",
+    "items": [
+     "Kontextaufspaltung: Eigenständige Limbs für kursive und CRR-rules-Verwendung, daneben Varianten für Solvency-II-Sektoren. Beispiele: close links, control, group, parent undertaking[3].",
+     "Bilanzbegriffe wie accumulated other comprehensive income, deferred tax assets, goodwill und intangible assets verweisen auf den applicable accounting framework[3].",
+     "Neue Eigenmittelbegriffe verweisen auf den Own Funds (CRR) Part, etwa Common Equity Tier 1 capital auf Art. 50, Additional Tier 1 capital auf Art. 61[3].",
+     "Der Begriff alternative investment fund erhält eine eigene Beschreibung statt eines Verweises auf SI 2013/1773[3]."
+    ]
+   },
+   {
+    "heading": "Weitere Rahmenbedingungen von HM Treasury",
+    "items": [
+     "Überseeische Anerkennungsregime (OPRR): Entwurf zur technischen Kommentierung bis 02.04.2026, Aufhebung u. a. von Art. 81 Abs. 1 und Art. 82 CRR gemeinsam mit dem OPRR[2].",
+     "Basel 3.1: Übergangsregelung für Marktrisiko-Modelle bis 31.12.2027, Einführung von Basel 3.1 am 01.01.2027[2].",
+     "Definition von overseas investment firm wird gestrafft, Limb (iv) entfällt[2].",
+     "Das befristete Regime für EU-STS-Verbriefungen läuft am 30.06.2026 aus[2]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Ab wann gelten die neuen Glossary-Definitionen?",
+    "a": "Das Instrument PRA2026/16 tritt am 01.01.2027 in Kraft. Zugleich werden Art. 4 bis 5 CRR aufgehoben[1, 3]."
+   },
+   {
+    "q": "Ändern sich die Definitionen inhaltlich?",
+    "a": "Die Mehrheit bleibt ohne inhaltliche Änderung. Einzelne Begriffe werden zur Klarheit angepasst, ohne materielle Politikänderung[1]."
+   },
+   {
+    "q": "Wo finde ich die Zuordnung alter CRR-Artikel zu den neuen Regeln?",
+    "a": "In der Entsprechungstabelle (Anhang 2) und in den Notes zu den Glossary-Regeln, die den ersetzten CRR-Artikel nennen[1, 3]."
+   }
+  ],
+  "impact": "mittel",
+  "open_points": [
+   "Die Quelle ist gekürzt: Kapitel 2 bis 4 des PS, Anhang 2 und 3 sowie die Annexe C bis AAE des Instruments liegen nicht vollständig vor.",
+   "Der genaue Wortlaut der Änderung in Art. 229 Abs. 3 und der angepassten branch-Definition ist nicht belegt, ebenso der Inhalt der SS15/13-Änderungen.",
+   "Das Datum der Veröffentlichung von CP19/25 ist nur als Juli 2025 belegt."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Verweislogik auf Art. 4 bis 5 CRR in Kontrollen",
+     "change": "Ab 01.01.2027 gelten die CRR-Artikel nicht mehr, Definitionen stehen im PRA Rulebook Glossary. Kontrollen, die auf Art. 4 Abs. 1 CRR verweisen, laufen ins Leere.",
+     "steps": [
+      "Die Compliance listet alle Kontrollbeschreibungen mit Verweis auf Art. 4, 4A, 4B oder 5 CRR auf und weist jeder das Glossary-Pendant aus der Entsprechungstabelle zu.",
+      "Der Kontrollverantwortliche passt die Kontrollbeschreibung an und dokumentiert den Stichtag 01.01.2027.",
+      "Die Interne Revision prüft Stichproben der aktualisierten Kontrollen auf korrekte Zuordnung."
+     ]
+    },
+    {
+     "name": "Einstufung als large institution und material subsidiary",
+     "change": "Die Schwellenwerte bleiben (GBP 26 Mrd. bzw. 5 %), sind aber nun Glossary-Regeln. Einstufungen müssen auf dieser Grundlage belegt werden.",
+     "steps": [
+      "Das Rechnungswesen berechnet Bilanzsumme sowie die drei 5-%-Kriterien je Tochter mit den Zahlen der Meldestichtage.",
+      "Die Compliance dokumentiert die Einstufung mit Verweis auf die Glossary-Definition.",
+      "Abweichungen zur bisherigen Einstufung werden an die Geschäftsleitung berichtet."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Aufsichtliche Meldung und Datenmodell",
+     "change": "Meldeschemata, Datenmodelle und Feldbeschreibungen, die auf CRR-Begriffe verweisen, brauchen Glossary-Verweise, denn die CRR-Definitionen entfallen.",
+     "steps": [
+      "Die IT inventarisiert alle Felder und Regelwerke mit CRR-Begriffsbezug.",
+      "Der Fachbereich gleicht die Begriffe mit der Entsprechungstabelle ab und erfasst Änderungen.",
+      "Nach Umstellung prüft das Meldewesen Testmeldungen auf gleichbleibende Werte."
+     ]
+    },
+    {
+     "name": "Gruppenabgrenzung und Konsolidierung",
+     "change": "Begriffe wie group, parent undertaking, financial institution und consolidated situation werden neu gefasst, ebenso SS15/13 zu Groups.",
+     "steps": [
+      "Der Konzernbereich vergleicht den Konsolidierungskreis mit den neuen Definitionen.",
+      "Die Compliance wertet die SS15/13-Änderungen aus und passt die Konsolidierungsdokumentation an.",
+      "Ergebnisse werden im Gruppenrisikoausschuss festgehalten."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Interne Richtlinien mit CRR-Verweisen",
+     "change": "Richtlinien zitieren oft Art. 4 CRR. Ab 01.01.2027 müssen sie auf die PRA-Rulebook-Begriffe verweisen.",
+     "steps": [
+      "Die Rechtsabteilung erfasst alle Richtlinien mit CRR-Artikelverweisen.",
+      "Sie ersetzt Verweise durch Glossary-Begriffe mit Kontextvariante.",
+      "Der Vorstand genehmigt die Fassung vor dem 01.01.2027."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Steuert die Umstellung der Verweise, wertet SS15/13 und Entsprechungstabelle aus.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Rechtsabteilung",
+     "detail": "Passt Richtlinien und Verträge an die neuen Begriffe und die Kontextvarianten an.",
+     "workload": "mittel"
+    },
+    {
+     "name": "IT",
+     "detail": "Aktualisiert Datenmodelle, Meldelogik und Feldbeschreibungen mit CRR-Verweisen.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Rechnungswesen / Einkauf",
+     "detail": "Berechnet Schwellenwerte wie GBP 26 Mrd. und 5-%-Kriterien für die Einstufung.",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, bankofengland.co.uk",
+    "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/may/crr-definitions-restatement-in-pra-rulebook-policy-statement"
+   },
+   {
+    "label": "Applying the FSMA 2000 model of regulation to the CRR 2025 - Policy Update Response",
+    "url": "https://assets.publishing.service.gov.uk/media/69947796c0aa8279cb9c77c6/Applying_the_FSMA_2000_model_of_regulation_to_the_CRR_2025_-_Policy_Update_Response.pdf"
+   },
+   {
+    "label": "ps1426app1",
+    "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/policy-statement/2026/may/ps1426app1.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-03",
+   "model": "sonnet",
+   "source": "HTML, 3 Quelle(n), 244688 Zeichen, gekürzt auf 103922",
+   "dropped": 0,
+   "tokens": 52515
+  }
+ },
+ "ukcrr-2026-06-24-commencement-no-15-weitere-uk-crr-artikel-entfallen-zum-01-01-2027": {
+  "h1": "Commencement No. 15: UK-CRR-Artikel entfallen (SI 2026/682)",
+  "seo_title": "UK CRR Art. 497 QCCP: Commencement No. 15 ab 2027",
+  "meta_description": "Zum 01.01.2027 entfallen Art. 81, 82, 497 u. a. der UK CRR. Übergangsregeln erhalten den QCCP-Status von CCPs (SI 2026/682, C. 56).",
+  "lead": "Das HM Treasury setzt mit SI 2026/682 die Aufhebung weiterer Artikel der UK CRR zum 01.01.2027 in Kraft. Betroffen sind UK-Kreditinstitute und Investment Firms, die zentrale Gegenparteien über Art. 497 als QCCP behandeln.",
+  "aka": [
+   "SI 2026/682",
+   "FSMA 2023 Commencement No. 15",
+   "UK CRR Art. 497 Aufhebung",
+   "QCCP Übergangsregel UK",
+   "C. 56 Commencement Regulations 2026"
+  ],
+  "summary": "Zum 01.01.2027 treten Aufhebungen von neun Artikeln bzw. Absätzen der UK CRR in Kraft: Art. 81, 82, 107 Abs. 3 und 4, 114 Abs. 7, 115 Abs. 4, 116 Abs. 5, 382 Abs. 4 Buchst. b, 391 und 497[2].\n\nZusätzlich entfallen zum selben Tag Reg. 11 Abs. 5 Buchst. e der Gibraltar (Miscellaneous Amendments) (EU Exit) Regulations 2019 und der Durchführungsbeschluss der Kommission vom 12.12.2014 zur Gleichwertigkeit von Drittstaaten[2].\n\nReg. 3 nimmt die Capital Requirements Regulation Equivalence Directions 2020 aus der Fortgeltung nach Reg. 5 der Commencement No. 10 Regulations 2025 heraus, und zwar ebenfalls ab 01.01.2027[2].\n\nEine CCP, die unmittelbar vor dem 01.01.2027 nach Art. 497 als QCCP behandelt wird, bleibt es für die bisher nach Art. 497 geltende Frist, einschließlich Verlängerungen durch Treasury-Regulations nach Art. 497 Abs. 3[2].\n\nBeantragt eine CCP erst am oder nach dem 01.01.2027 die Anerkennung nach Art. 25 EMIR, darf das Institut sie ab dem Antragstag als QCCP behandeln. Die Frist beträgt zwei Jahre, bei fehlenden EMIR regulations höchstens sechs Jahre ab Antragstag[2].\n\nArt. 497 Abs. 2 UK CRR gilt für diese CCPs mit Anpassungen weiter, die Verweisung auf Art. 308 Abs. 2 zeigt künftig auf das Counterparty Credit Risk (CRR) Part des PRA Rulebook[2].",
+  "overview": [
+   "SI 2026/682 ist die 15. Commencement-Verordnung zum Financial Services and Markets Act 2023 (FSMA 2023). Sie bringt die Aufhebung weiterer Teile der Capital Requirements Regulation (Verordnung (EU) Nr. 575/2013, in der Verordnung als „the Capital Requirements Regulation“ definiert) zum 01.01.2027 in Kraft und regelt, wie zentrale Gegenparteien nach der Aufhebung von Art. 497 weiter als QCCP behandelt werden dürfen[1, 2].",
+   "Die Verordnung wurde am 24.06.2026 erlassen und trat grundsätzlich am Folgetag in Kraft. Nur Reg. 3 gilt erst ab 01.01.2027[2]. Eine Folgenabschätzung wurde nicht erstellt, da das Treasury keine oder keine erheblichen Auswirkungen auf den privaten, ehrenamtlichen oder öffentlichen Sektor erwartet[2]. Für Institute liegt der Handlungsbedarf bei Rechtsverweisen in Regelwerken und bei der Einstufung von CCP-Risikopositionen als QCCP nach der Übergangslogik der Reg. 4 bis 6[2]."
+  ],
+  "facts": [
+   {
+    "label": "Kennung",
+    "value": "SI 2026/682 (C. 56), Commencement No. 15 and Saving and Transitional Provisions Regulations 2026"
+   },
+   {
+    "label": "Erlassen",
+    "value": "24.06.2026, Inkrafttreten grundsätzlich am Folgetag"
+   },
+   {
+    "label": "Wirkungsdatum Aufhebungen",
+    "value": "01.01.2027 (Reg. 2 und Reg. 3)"
+   },
+   {
+    "label": "Ermächtigung",
+    "value": "Section 86 Abs. 3, 5 und 6 FSMA 2023"
+   },
+   {
+    "label": "QCCP-Frist Neuanträge",
+    "value": "2 Jahre ab Antragstag, ohne EMIR regulations höchstens 6 Jahre"
+   },
+   {
+    "label": "Betroffene Institute",
+    "value": "Kreditinstitute und Investment Firms im UK"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Banken",
+    "note": "UK-Kreditinstitute mit CCP-Risikopositionen",
+    "detail": "Kreditinstitute im Sinn von Section 417 Abs. 1 FSMA 2000 dürfen CCPs nach Reg. 4 und 5 weiter als QCCP behandeln. Sie müssen die Fristen je CCP nachhalten[2].",
+    "status": "betroffen"
+   },
+   {
+    "name": "Wertpapierinstitute",
+    "note": "Investment Firms nach Banking Act 2009",
+    "detail": "Investment Firms nach Section 258A Banking Act 2009 gelten als Institut im Sinn der Reg. 5 und dürfen CCPs mit laufendem Anerkennungsantrag befristet als QCCP behandeln[2].",
+    "status": "betroffen"
+   },
+   {
+    "name": "Gibraltar-Bezug",
+    "note": "Aufhebung einer Gibraltar-Verordnung",
+    "detail": "Reg. 11 Abs. 5 Buchst. e der Gibraltar (Miscellaneous Amendments) (EU Exit) Regulations 2019 wird zum 01.01.2027 aufgehoben. Weitere Folgen nennt die Quelle nicht[2].",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Reg. 2 Buchst. b Ziff. i, ii",
+    "title": "Aufhebung von Art. 81 und 82 UK CRR",
+    "text": "Art. 81 (Minderheitsanteile, die für das konsolidierte harte Kernkapital anrechenbar sind) und Art. 82 (anrechenbares AT1, Kernkapital, Ergänzungskapital und anrechenbare Eigenmittel) werden zum 01.01.2027 aufgehoben, soweit sie nicht bereits aufgehoben sind. Die Erläuterung nennt Art. 81 Abs. 1 Buchst. a Ziff. iii und Art. 82 Buchst. a Ziff. iii. Institute müssen Verweise auf diese Artikel in Eigenmittelprozessen und Meldewesen prüfen[2]."
+   },
+   {
+    "ref": "Reg. 2 Buchst. b Ziff. iii bis vi",
+    "title": "Aufhebung von Art. 107, 114, 115, 116 (Teilabsätze)",
+    "text": "Aufgehoben werden Art. 107 Abs. 3 und 4 (Ansätze für Kreditrisiko), Art. 114 Abs. 7 (Risikopositionen gegenüber Zentralregierungen oder Zentralbanken), Art. 115 Abs. 4 (regionale Gebietskörperschaften) und Art. 116 Abs. 5 (öffentliche Stellen). Das Datum ist der 01.01.2027. Institute müssen die Einstufung der betroffenen Risikopositionsklassen in Methodik und Dokumentation auf diese Absätze hin abgleichen[2]."
+   },
+   {
+    "ref": "Reg. 2 Buchst. b Ziff. vii, viii",
+    "title": "Aufhebung von Art. 382 Abs. 4 Buchst. b und Art. 391",
+    "text": "Art. 382 Abs. 4 Buchst. b (Anwendungsbereich) und Art. 391 (Definition des Instituts für Zwecke der Großkredite) werden zum 01.01.2027 aufgehoben. Wer in Richtlinien oder Berechnungen auf diese Fundstellen verweist, muss die Verweise anpassen. Die Quelle nennt keinen Ersatz[2]."
+   },
+   {
+    "ref": "Reg. 2 Buchst. b Ziff. ix",
+    "title": "Aufhebung von Art. 497 UK CRR",
+    "text": "Art. 497 (Eigenmittelanforderungen für Risikopositionen gegenüber CCPs) wird zum 01.01.2027 aufgehoben. Nach Art. 497 durfte ein Institut eine CCP als QCCP behandeln, wenn sie bei der Bank of England die Anerkennung nach Art. 25 EMIR beantragt hatte. Der Artikel legte die Zeiträume dafür fest. Künftig gelten Reg. 4 bis 6[2]."
+   },
+   {
+    "ref": "Reg. 2 Buchst. c, d",
+    "title": "Gibraltar-Regelung und Durchführungsbeschluss 2014",
+    "text": "Aufgehoben werden zum 01.01.2027 Reg. 11 Abs. 5 Buchst. e der Gibraltar (Miscellaneous Amendments) (EU Exit) Regulations 2019 (S.I. 2019/680) und der Durchführungsbeschluss der Kommission vom 12.12.2014 zur Gleichwertigkeit der Aufsichts- und Regulierungsanforderungen bestimmter Drittstaaten für die Behandlung von Risikopositionen nach der Verordnung (EU) Nr. 575/2013. Institute sollten prüfen, ob sie sich intern auf diesen Beschluss stützen[2]."
+   },
+   {
+    "ref": "Reg. 3",
+    "title": "Equivalence Directions 2020 nicht mehr gesichert",
+    "text": "In Reg. 5 Abs. 2 Buchst. a der Commencement No. 10 Regulations 2025 (S.I. 2025/873) wird am Ende eingefügt „except for the Capital Requirements Regulation Equivalence Directions 2020“. Diese Directions vom 09.11.2020 waren bisher nach S.I. 2025/873 fortgeltend gesichert. Die Änderung gilt ab 01.01.2027. Institute dürfen sich ab diesem Tag nicht mehr auf diese Directions stützen[2]."
+   },
+   {
+    "ref": "Reg. 4",
+    "title": "Bestandsschutz für bisherige QCCP",
+    "text": "Eine CCP, die unmittelbar vor dem 01.01.2027 aufgrund von Art. 497 als QCCP behandelt wird, bleibt ab 01.01.2027 QCCP. Sie bleibt es für den Zeitraum, der nach Art. 497 in der Fassung unmittelbar vor diesem Tag galt. Dazu zählen Verlängerungen durch Treasury-Regulations nach Art. 497 Abs. 3. Die Frist in Art. 497 Abs. 1 Buchst. b Ziff. ii wurde zuvor durch vier Statutory Instruments verlängert[2]."
+   },
+   {
+    "ref": "Reg. 5",
+    "title": "Neuanträge auf EMIR-Anerkennung ab 01.01.2027",
+    "text": "Stellt eine CCP am oder nach dem 01.01.2027 einen Antrag nach Art. 25 EMIR, darf ein Institut sie ab dem Antragstag als QCCP behandeln. Gelten am Antragstag EMIR regulations, endet die Frist zwei Jahre nach dem Antragstag. Gelten keine, endet sie zum früheren von zwei Jahren nach Inkrafttreten der EMIR regulations oder sechs Jahren nach dem Antragstag. Der Antragstag bzw. der Tag des Inkrafttretens zählt mit[2]."
+   },
+   {
+    "ref": "Reg. 6",
+    "title": "Art. 497 Abs. 2 gilt mit Anpassungen weiter",
+    "text": "Trotz der Aufhebung gilt Art. 497 Abs. 2 UK CRR ab 01.01.2027 für CCPs nach Reg. 4 oder 5 weiter. Das Ende der Frist in Art. 497 Abs. 1 ist als Ende der Frist nach Reg. 4 Abs. 2 bzw. Reg. 5 Abs. 3 zu lesen. Die CCP nach Art. 497 Abs. 1 ist als CCP nach Reg. 4 oder 5 zu lesen. Die Verweisung auf Art. 308 Abs. 2 zeigt auf das Counterparty Credit Risk (CRR) Part des PRA Rulebook[2]."
+   }
+  ],
+  "todos": [
+   "Alle Verweise auf Art. 81, 82, 107, 114, 115, 116, 382, 391 und 497 UK CRR in Richtlinien, Berechnungsdokumentation und Meldewesen auflisten und zum 01.01.2027 auf die Rechtslage nach SI 2026/682 abgleichen.",
+   "Je CCP mit QCCP-Status prüfen, ob Reg. 4 (Bestand vor 01.01.2027) oder Reg. 5 (Antrag ab 01.01.2027) gilt, und die jeweilige Endfrist in einem Register festhalten.",
+   "Nutzung der Capital Requirements Regulation Equivalence Directions 2020 und des Kommissionsbeschlusses vom 12.12.2014 in Methoden abfragen und Alternativen bis 01.01.2027 festlegen.",
+   "Auslegung der Verweisung auf Art. 308 Abs. 2 im Counterparty Credit Risk (CRR) Part des PRA Rulebook rechtlich bestätigen lassen."
+  ],
+  "timeline": [
+   {
+    "date": "24.06.2026",
+    "label": "SI 2026/682 erlassen",
+    "kind": "kern"
+   },
+   {
+    "date": "01.01.2027",
+    "label": "Aufhebungen und Reg. 3 wirksam",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Reg. 1 Citation, commencement and interpretation",
+    "items": [
+     "Die Verordnung trägt den Kurztitel Financial Services and Markets Act 2023 (Commencement No. 15 and Saving and Transitional Provisions) Regulations 2026[2].",
+     "Sie tritt am Tag nach ihrem Erlass (24.06.2026) in Kraft, Reg. 3 jedoch erst am 01.01.2027[2].",
+     "„QCCP“ ist eine CCP, die nach Art. 14 EMIR zugelassen oder nach Art. 25 EMIR anerkannt ist. „CCP“ folgt Section 313 Abs. 1 FSMA 2000[2]."
+    ]
+   },
+   {
+    "heading": "Reg. 2 Provisions coming into force on 1st January 2027",
+    "items": [
+     "Section 1 Abs. 1 FSMA 2023 tritt am 01.01.2027 in Kraft, soweit es die unter Buchst. b bis d genannten Aufhebungen betrifft[2].",
+     "In Schedule 1 Part 1 werden Art. 81, 82 (soweit nicht schon aufgehoben), 107 Abs. 3 und 4, 114 Abs. 7, 115 Abs. 4, 116 Abs. 5, 382 Abs. 4 Buchst. b, 391 und 497 der CRR aufgehoben[2].",
+     "In Schedule 1 Part 2 wird Reg. 11 Abs. 5 Buchst. e der Gibraltar (Miscellaneous Amendments) (EU Exit) Regulations 2019 aufgehoben[2].",
+     "In Schedule 1 Part 3 wird der Durchführungsbeschluss der Kommission vom 12.12.2014 zur Gleichwertigkeit von Drittstaaten und Gebieten aufgehoben[2]."
+    ]
+   },
+   {
+    "heading": "Reg. 3 Amendment to the Commencement No. 10 Regulations 2025",
+    "items": [
+     "Reg. 5 Abs. 2 Buchst. a der Commencement No. 10 and Saving Provisions Regulations 2025 (Fortgeltung von Equivalence Directions, Regulatory Decisions und Anträgen) erhält den Zusatz „except for the Capital Requirements Regulation Equivalence Directions 2020“[2].",
+     "Die Directions wurden am 09.11.2020 nach S.I. 2019/541 erlassen. Diese Verordnung wurde am 28.11.2025 durch S.I. 2025/873 aufgehoben, die Directions blieben gesichert[2]."
+    ]
+   },
+   {
+    "heading": "Reg. 4 Saving provision for CCPs treated as QCCPs before 1st January 2027",
+    "items": [
+     "Die Regel gilt für CCPs, die unmittelbar vor dem 01.01.2027 aufgrund von Art. 497 als QCCP behandelt werden[2].",
+     "Diese CCPs bleiben ab 01.01.2027 für den nach Art. 497 geltenden Zeitraum QCCP, einschließlich einer Verlängerung durch Treasury-Regulations nach Art. 497 Abs. 3[2]."
+    ]
+   },
+   {
+    "heading": "Reg. 5 Transitional provision for CCPs applying for EMIR recognition from 01.01.2027",
+    "items": [
+     "Die Regel gilt für CCPs, die am oder nach dem 01.01.2027 einen Antrag auf Anerkennung nach Art. 25 EMIR stellen[2].",
+     "Ein Institut darf die CCP vom Antragstag an als QCCP behandeln. Institut ist ein Kreditinstitut oder eine Investment Firm[2].",
+     "Gelten am Antragstag EMIR regulations, endet die Frist zwei Jahre nach dem Antragstag[2].",
+     "Gelten keine, endet sie am früheren Tag von zwei Jahren nach Inkrafttreten der EMIR regulations oder sechs Jahren nach dem Antragstag, jeweils einschließlich des Starttags[2].",
+     "EMIR regulations sind Regulations des Treasury nach Art. 25 Abs. 6 EMIR, die das Land betreffen, in dem die antragstellende CCP niedergelassen ist[2]."
+    ]
+   },
+   {
+    "heading": "Reg. 6 Saving provision relating to Article 497(2) CRR",
+    "items": [
+     "Art. 497 Abs. 2 CRR gilt ab 01.01.2027 trotz Aufhebung für CCPs weiter, die nach Reg. 4 oder 5 als QCCP behandelt werden[2].",
+     "Die Frist in Art. 497 Abs. 1 ist als Ende des Zeitraums nach Reg. 4 Abs. 2 oder Reg. 5 Abs. 3 zu lesen[2].",
+     "Die Verweisung auf Art. 308 Abs. 2 gilt als Verweisung auf Art. 308 Abs. 2 des Counterparty Credit Risk (CRR) Part des PRA Rulebook in der Fassung am 24.06.2026[2]."
+    ]
+   },
+   {
+    "heading": "Explanatory Note",
+    "items": [
+     "Das Dokument ist die 15. Commencement-Verordnung zum FSMA 2023. Die Aufhebung von EMIR nach Section 1 Abs. 1 FSMA 2023 steht unter dem Vorbehalt einer Commencement-Verordnung[2].",
+     "Das Treasury verweist auf eine Policy Note vom Juli 2025 zur Aktualisierung des UK-Rahmens für CCPs[2].",
+     "Eine vollständige Folgenabschätzung wurde nicht erstellt, weil keine oder keine erheblichen Auswirkungen erwartet werden[2].",
+     "Eine Tabelle listet die früheren Commencement-Verordnungen und Inkrafttretensdaten zu FSMA 2023 auf[2]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Was passiert mit Art. 497 UK CRR zum 01.01.2027?",
+    "a": "Art. 497 wird aufgehoben. Reg. 4 bis 6 erhalten den QCCP-Status bestehender CCPs und regeln Neuanträge befristet. Art. 497 Abs. 2 gilt dafür mit Anpassungen weiter[2]."
+   },
+   {
+    "q": "Wie lange darf eine CCP mit neuem Antrag als QCCP gelten?",
+    "a": "Zwei Jahre ab Antragstag, wenn EMIR regulations gelten. Sonst endet die Frist zum früheren von zwei Jahren nach deren Inkrafttreten oder sechs Jahren nach Antragstag[2]."
+   },
+   {
+    "q": "Was ändert sich bei den Equivalence Directions 2020?",
+    "a": "Reg. 3 nimmt sie ab 01.01.2027 aus der Fortgeltung nach Commencement No. 10 heraus. Sie sind dann nicht mehr gesichert[2]."
+   }
+  ],
+  "impact": "mittel",
+  "open_points": [
+   "Die Quelle nennt nur die Überschriften der aufgehobenen Artikel. Ob Art. 107, 114 bis 116 inhaltlich Gleichwertigkeitsentscheidungen betreffen und welche Regeln sie ersetzen, ist nicht belegt.",
+   "Die Verordnung nennt Art. 81 und 82 ganz, die Erläuterung nur Art. 81 Abs. 1 Buchst. a Ziff. iii und Art. 82 Buchst. a Ziff. iii. Der genaue Umfang ist am Rechtstext zu bestätigen.",
+   "Die konkreten Endtermine der Art.-497-Fristen für bestehende QCCP und das Datum von EMIR regulations nennt die Quelle nicht."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Einstufung von CCP-Risikopositionen als QCCP",
+     "change": "Ab 01.01.2027 entfällt Art. 497 UK CRR als Grundlage. Der QCCP-Status folgt dann aus Reg. 4 bis 6 mit jeweils eigenen Endfristen[2].",
+     "steps": [
+      "Die Risikomanagement-Einheit erstellt eine Liste aller CCPs, die vor dem 01.01.2027 nach Art. 497 als QCCP behandelt werden, und ordnet sie Reg. 4 zu.",
+      "Zu jeder CCP wird die nach Art. 497 bisher geltende Frist samt Verlängerungen durch Treasury-Regulations nach Art. 497 Abs. 3 dokumentiert.",
+      "Für CCPs mit Antrag ab 01.01.2027 wird der Antragstag erfasst, damit der Fristablauf nach Reg. 5 Abs. 3 berechnet werden kann.",
+      "Ein Frühwarnhinweis wird sechs Monate vor Fristende ausgelöst, damit die Behandlung von Positionen rechtzeitig umgestellt wird."
+     ]
+    },
+    {
+     "name": "Verweis- und Rechtsgrundlagenabgleich zu aufgehobenen Artikeln",
+     "change": "Neun Artikel bzw. Absätze der UK CRR fallen zum 01.01.2027 weg. Methoden, Handbücher und Meldeprozesse dürfen nicht mehr auf sie verweisen[2].",
+     "steps": [
+      "Die Rechtsabteilung durchsucht Regelwerke und Berechnungsdokumentation nach Verweisen auf Art. 81, 82, 107 Abs. 3 und 4, 114 Abs. 7, 115 Abs. 4, 116 Abs. 5, 382 Abs. 4 Buchst. b, 391 und 497.",
+      "Jede Fundstelle wird mit der Rechtslage ab 01.01.2027 verglichen und bei Wegfall mit dem Ersatz im PRA Rulebook ersetzt.",
+      "Das Ergebnis wird in einer Änderungsliste dokumentiert und von der Interne Revision stichprobenartig geprüft."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Eigenkapitalunterlegung für CCP-Risikopositionen",
+     "change": "Die Behandlung als QCCP bestimmt die Kapitalanforderung. Sie hängt ab 01.01.2027 von den Fristen nach Reg. 4 und 5 ab[2].",
+     "steps": [
+      "Das Rechnungswesen übernimmt die QCCP-Fristen in die Berechnungslogik und setzt Schalter für den Fristablauf.",
+      "Für den Fall des Fristablaufs ohne Anerkennung wird die Berechnung für nicht qualifizierte CCPs vorbereitet.",
+      "Die Auswirkung auf die Kapitalquote wird je CCP quantifiziert und dem Vorstand vorgelegt."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Interne Rechtsverweise auf UK CRR und PRA Rulebook",
+     "change": "Interne Richtlinien zu Eigenmitteln, Großkrediten und Kreditrisiko enthalten Verweise auf aufgehobene Artikel[2].",
+     "steps": [
+      "Compliance aktualisiert Richtlinien, sodass Art.-Verweise der Rechtslage ab 01.01.2027 entsprechen.",
+      "Die Richtlinie zu CCP-Risikopositionen erhält Regeln zur QCCP-Einstufung nach Reg. 4 bis 6 samt Fristenführung.",
+      "Der Genehmigungsvorgang wird vor dem 01.01.2027 abgeschlossen und protokolliert."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Prüft Richtlinien auf Verweise auf aufgehobene Artikel und überwacht die QCCP-Fristen.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Rechtsabteilung",
+     "detail": "Beurteilt Reg. 4 bis 6 und die Folgen aus dem Wegfall der Equivalence Directions 2020.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Rechnungswesen / Einkauf",
+     "detail": "Passt Eigenmittelberechnung und Meldewesen für CCP-Risikopositionen an.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Interne Revision",
+     "detail": "Prüft die korrekte Umsetzung der Verweisänderungen und der Fristenführung.",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, legislation.gov.uk",
+    "url": "https://www.legislation.gov.uk/uksi/2026/682/made"
+   },
+   {
+    "label": "uksi 20260682 en",
+    "url": "https://www.legislation.gov.uk/uksi/2026/682/pdfs/uksi_20260682_en.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-03",
+   "model": "sonnet",
+   "source": "HTML, 2 Quelle(n), 61708 Zeichen, gekürzt auf 34532",
+   "dropped": 0,
+   "tokens": 32426
+  }
+ },
  "ukcrr-2026-07-14-pra-passt-regeln-an-das-overseas-prudential-requirements-regime-an-ps16-26": {
   "h1": "PRA Rulebook an Overseas Prudential Requirements Regime angepasst (PS16/26)",
   "seo_title": "PS16/26 PRA: Overseas Prudential Requirements Regime",
@@ -84775,6 +85724,340 @@
    "source": "HTML, 3 Quelle(n), 103101 Zeichen, gekürzt auf 64757",
    "dropped": 2,
    "tokens": 39404
+  }
+ },
+ "ukicaap-2026-05-28-pillar-2a-phase-1-neue-methoden-gelten-ab-01-01-2027-ps15-26": {
+  "h1": "Pillar 2A Review Phase 1: PRA-Methoden ab 01.01.2027 (PS15/26)",
+  "seo_title": "Pillar 2A Review Phase 1: PS15/26 der PRA",
+  "meta_description": "PRA PS15/26 ändert Pillar-2A-Methoden, ICAAP/SREP-Leitlinien und das Pillar-2-Meldewesen für Banken und SDDTs. Geltung ab 01.01.2027.",
+  "lead": "Die PRA veröffentlicht mit PS15/26 die endgültige Politik der ersten Phase ihrer Pillar-2A-Überprüfung. Sie betrifft PRA-regulierte Banken, Building Societies, Designated Investment Firms und Holdinggesellschaften, laut Detailseite gelten die Änderungen ab 01.01.2027.",
+  "aka": [
+   "PS15/26",
+   "CP12/25 Feedback",
+   "Pillar 2A review Phase 1",
+   "SoP5/15 Update",
+   "SS31/15 ICAAP SREP Update"
+  ],
+  "summary": "Die PRA schließt Phase 1 der Pillar-2A-Überprüfung ab und legt ihre endgültige Politik zu CP12/25 vor. Sie aktualisiert dafür Methoden, Aufsichtsleitlinien und das Pillar-2-Meldewesen, auch für Small Domestic Deposit Takers (SDDTs)[1].\n\nBei Kreditrisiko will die PRA verbleibende Unterkapitalisierung im Standardised Approach beseitigen und den Ansatz zum idiosynkratischen Risiko an die bessere Risikoerfassung unter Basel 3.1 anpassen. Weitere Kapitel betreffen operationelles Risiko, Pensionsrisiko sowie Markt- und Gegenparteirisiko[1].\n\nDie Änderungen umfassen die Statements of Policy SoP5/15 und SoP5/25, die Supervisory Statements SS31/15, SS4/25 und SS32/15, das Meldeschema sowie die Datenposten FSA072 bis FSA076 und FSA081. Sie sollen Transparenz und Proportionalität erhöhen und den Meldeaufwand senken[1].\n\nDie Änderungen gelten laut Detailseite ab 01.01.2027. Eine weitere Konsultation zu einzelnen Methoden folgt 2027[1].",
+  "overview": [
+   "Mit CP12/25 hatte die PRA die erste Phase einer zweistufigen Überprüfung von Pillar 2A vorgeschlagen. Pillar 2A deckt Risiken ab, die Pillar 1 nicht oder nicht ausreichend erfasst. Das Programm soll Information, Leitlinien und Transparenz bei der Festsetzung der Pillar-2A-Kapitalanforderung verbessern und die Folgen der PRA-Regeln zur Umsetzung von Basel 3.1 adressieren[1].",
+   "PS15/26 gibt Feedback auf die 20 Antworten zu CP12/25 und enthält die endgültigen Texte in neun Anhängen. Die meisten Rückmeldungen betrafen das Kreditrisiko, etwa die Beibehaltung des Benchmarking, Kalibrierung und Umfang zweier systematischer Methoden sowie Detailgrad und Proportionalität der Bewertung idiosynkratischer Kreditrisiken[1]. Der Quelltext liegt nur gekürzt vor. Die Detailkapitel 2 bis 6 mit den einzelnen Methoden sind darin nicht enthalten[1]."
+  ],
+  "facts": [
+   {
+    "label": "Veröffentlichung",
+    "value": "28.05.2026 [1]"
+   },
+   {
+    "label": "Kennung",
+    "value": "PS15/26, Feedback zu CP12/25 [1]"
+   },
+   {
+    "label": "Geltungsbeginn",
+    "value": "01.01.2027 laut Detailseite"
+   },
+   {
+    "label": "Rückmeldungen",
+    "value": "20 Antworten, davon 3 ohne Namensfreigabe [1]"
+   },
+   {
+    "label": "Nicht betroffen",
+    "value": "Credit Unions [1]"
+   },
+   {
+    "label": "Folgeschritt",
+    "value": "Weitere Konsultation 2027 zu einzelnen Methoden [1]"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Banken",
+    "note": "PRA-regulierte Banken inkl. SDDTs",
+    "detail": "PS15/26 gilt für alle PRA-regulierten Banken, auch für SDDTs. Für SDDTs gelten eigene Texte (SoP5/25, SS4/25).",
+    "status": "betroffen"
+   },
+   {
+    "name": "Building Societies",
+    "note": "PRA-regulierte Building Societies",
+    "detail": "Building Societies zählen zu den Firmen im Anwendungsbereich von PS15/26, soweit sie PRA-reguliert sind.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Investmentfirmen",
+    "note": "Designated Investment Firms",
+    "detail": "Designated Investment Firms gehören zum Adressatenkreis. Die Anwendbarkeit einzelner Kapitel ist in den jeweiligen Kapiteln geregelt.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Holdinggesellsch.",
+    "note": "PRA-approved oder -designated Holdings",
+    "detail": "Alle von der PRA zugelassenen oder bestimmten Holdinggesellschaften sind erfasst, auch solche, die SDDTs sind.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Credit Unions",
+    "note": "Ausdrücklich ausgenommen",
+    "detail": "Das Policy Statement ist laut Quelle für Credit Unions nicht relevant.",
+    "status": "nicht betroffen"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "PS15/26 Abschn. 1.3, Anh. 2",
+    "title": "Reporting Pillar 2 Part des PRA Rulebook geändert",
+    "text": "Die PRA ändert den Reporting Pillar 2 Part des PRA Rulebook (Anhang 2). Der genaue Wortlaut der Änderungen liegt im verwendeten Quellauszug nicht vor. Institute müssen den Anhang mit ihren bestehenden Meldepflichten abgleichen und Abweichungen für die Umsetzung zum 01.01.2027 erfassen[1]."
+   },
+   {
+    "ref": "PS15/26 Abschn. 1.3, Anh. 3 und 4",
+    "title": "SoP5/15 und SoP5/25 zu Pillar-2-Methoden aktualisiert",
+    "text": "SoP5/15 beschreibt die Methoden der PRA zur Festsetzung von Pillar-2-Kapital (Anhang 3). SoP5/25 enthält dieselben Methoden für Small Domestic Deposit Takers (Anhang 4). Beide Texte werden aktualisiert. Institute müssen ihre interne Ableitung von Pillar-2A-Erwartungen mit den neuen Methodentexten vergleichen[1]."
+   },
+   {
+    "ref": "PS15/26 Abschn. 1.3, Anh. 5 und 6",
+    "title": "SS31/15 und SS4/25 zu ICAAP und SREP aktualisiert",
+    "text": "SS31/15 regelt ICAAP und SREP (Anhang 5), SS4/25 die entsprechenden Erwartungen für SDDTs (Anhang 6). Beide Supervisory Statements werden aktualisiert. Institute müssen ICAAP-Dokumentation und Kapitalplanung an die neuen Erwartungen anpassen[1]."
+   },
+   {
+    "ref": "PS15/26 Abschn. 1.3, Anh. 7 bis 9",
+    "title": "SS32/15, Meldeschema und Datenposten FSA072 bis FSA076, FSA081",
+    "text": "Aktualisiert werden SS32/15 zum Pillar-2-Reporting (Anhang 7), das Pillar-2-Reporting-Schedule (Anhang 8) sowie die Pillar-2-Datenposten und Anleitungen FSA072 bis FSA076 und FSA081 (Anhang 9). Institute müssen Meldeprozesse, Datenquellen und Validierungen auf diese Datenposten ausrichten[1]."
+   },
+   {
+    "ref": "PS15/26 Abschn. 1.2, Kap. 2",
+    "title": "Kreditrisiko: Standardised Approach und idiosynkratisches Risiko",
+    "text": "Die Pillar-2A-Vorschläge zum Kreditrisiko sollten verbleibende Unterkapitalisierung im Standardised Approach (SA) beseitigen und den Ansatz zum idiosynkratischen Risiko angesichts der besseren Risikoerfassung unter Basel 3.1 aktualisieren. Rückmeldungen betrafen Benchmarking, Kalibrierung und Umfang zweier systematischer Methoden sowie Prescription und Proportionalität der idiosynkratischen Bewertung[1]."
+   },
+   {
+    "ref": "PS15/26 Abschn. 1.2",
+    "title": "Mehr Transparenz, Proportionalität, weniger Meldeaufwand",
+    "text": "Die PRA will Information, Leitlinien und Transparenz zu den Methoden verbessern, mit denen sie Pillar 2A festsetzt. Sie änderte zudem Teile der Politik, um die Proportionalität zu verbessern und den Meldeaufwand zu reduzieren. Konkrete Meldeentlastungen müssen Institute den Anhängen entnehmen[1]."
+   },
+   {
+    "ref": "PS15/26 Abschn. 1.5",
+    "title": "Kapitelstruktur nach Risikoarten",
+    "text": "Das Policy Statement gliedert sich in Kreditrisiko (Kap. 2), operationelles Risiko (Kap. 3), Pensionsrisiko (Kap. 4), Markt- und Gegenparteirisiko (Kap. 5) und allgemeine Rückmeldungen (Kap. 6). Einzelne Themen wurden gegenüber CP12/25 umgestellt, um zusammengehörige Rückmeldungen zu bündeln[1]."
+   },
+   {
+    "ref": "PS15/26 Abschn. 1.11",
+    "title": "Änderungen am Entwurf",
+    "text": "Nach Auswertung der Antworten hat die PRA die Entwurfstexte präzisiert und detaillierter gefasst. Hinzu kommen kleinere redaktionelle Änderungen. Wer Entwürfe aus CP12/25 bereits umgesetzt hat, muss die Endfassung nochmals abgleichen[1]."
+   },
+   {
+    "ref": "PS15/26 Abschn. 1.10",
+    "title": "Abgrenzung zu verwandten Policy Statements",
+    "text": "Rückmeldungen zu Phase 2, zur Retiring-the-refined-methodology-Politik und zum Strong and Simple Framework behandelt PS15/26 nicht. Die PRA verweist dafür auf PS7/25, PS2/26 und PS4/26. Institute müssen diese Dokumente parallel beachten[1]."
+   },
+   {
+    "ref": "PS15/26 Abschn. 1.6",
+    "title": "Phase 2: weitere Konsultation 2027",
+    "text": "Nach Abschluss von Phase 1 prüft die PRA einzelne Methoden von Pillar 2A vertieft. Sie wird dazu 2027 ein weiteres Consultation Paper veröffentlichen. Institute sollten die Kapitalplanung für spätere Methodenänderungen offenhalten[1]."
+   }
+  ],
+  "todos": [
+   "Alle neun Anhänge von PS15/26 und die Kapitel 2 bis 6 im Original lesen und eine Differenzliste gegen die bisherigen SoP5/15, SS31/15 und SS32/15 erstellen.",
+   "ICAAP-Methodik und Kapitalplanung auf die neuen Pillar-2A-Methoden und Erwartungen ausrichten, Stichtag laut Detailseite 01.01.2027.",
+   "Meldeprozesse und Datenquellen für FSA072 bis FSA076 und FSA081 sowie das aktualisierte Pillar-2-Reporting-Schedule anpassen.",
+   "Beobachten, wie sich PS7/25, PS2/26 und PS4/26 sowie die für 2027 angekündigte Konsultation auf Kapitalbedarf und Planung auswirken."
+  ],
+  "timeline": [
+   {
+    "date": "28.05.2026",
+    "label": "PS15/26 veröffentlicht",
+    "kind": "kern"
+   },
+   {
+    "date": "01.01.2027",
+    "label": "Geltungsbeginn laut Detailseite",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "1 Overview (Abschn. 1.1 bis 1.6)",
+    "items": [
+     "CP12/25 schlug Aktualisierungen der Pillar-2A-Methoden und Leitlinien als erste Phase einer zweistufigen Überprüfung vor. Pillar 2A adressiert Risiken, die Pillar 1 nicht oder nicht ausreichend erfasst[1].",
+     "Das Programm soll Information, Leitlinien und Transparenz zur Festsetzung von Pillar 2A verbessern und die Folgen der Basel-3.1-Regeln der PRA auffangen[1].",
+     "Das PS enthält Feedback und endgültige Politik in den Anhängen 2 bis 9: Rulebook, SoP5/15, SoP5/25, SS31/15, SS4/25, SS32/15, Meldeschema und Datenposten FSA072 bis FSA076 und FSA081[1].",
+     "Das PS gilt für PRA-regulierte Banken, Building Societies, Designated Investment Firms und PRA-zugelassene oder -bestimmte Holdinggesellschaften, einschließlich SDDTs, nicht für Credit Unions[1].",
+     "Nach Phase 1 folgt eine vertiefte Prüfung einzelner Methoden, dazu veröffentlicht die PRA 2027 ein weiteres CP[1]."
+    ]
+   },
+   {
+    "heading": "Summary of responses (Abschn. 1.7 bis 1.10)",
+    "items": [
+     "Die PRA erhielt 20 Antworten, darunter drei von Absendern, die der Namensnennung nicht zustimmten[1].",
+     "Die Befragten begrüßten das Vorhaben, Basel-3.1-Folgen zu adressieren sowie Transparenz und Proportionalität zu erhöhen, und baten in vielen Bereichen um weniger Komplexität und mehr Klarheit[1].",
+     "Die meisten Antworten betrafen Kreditrisiko: Beibehaltung des Benchmarking, Kalibrierung und Umfang der zwei systematischen Methoden, Prescription und Proportionalität bei idiosynkratischem Kreditrisiko[1].",
+     "Antworten zu Phase 2, zur refined methodology und zum Strong and Simple Framework werden nicht beantwortet. Die PRA verweist auf PS7/25, PS2/26 und PS4/26[1]."
+    ]
+   },
+   {
+    "heading": "Changes to draft policy (Abschn. 1.11)",
+    "items": [
+     "Die PRA hat die Entwurfstexte detaillierter und klarer gefasst, wo sie das für angemessen hielt[1].",
+     "Außerdem nahm sie kleinere redaktionelle Änderungen vor[1]."
+    ]
+   },
+   {
+    "heading": "2 Credit risk",
+    "items": [
+     "Die Vorschläge sollten Bereiche verbleibender Unterkapitalisierung im Standardised Approach adressieren[1].",
+     "Der Ansatz zum idiosynkratischen Risiko wird angesichts der besseren Risikoerfassung unter Basel 3.1 aktualisiert[1].",
+     "Die Details der Kreditrisiko-Methoden sind im gekürzten Quellauszug nicht enthalten[1]."
+    ]
+   },
+   {
+    "heading": "3 bis 5 Operational risk, Pension obligation risk, Market risk and counterparty credit risk",
+    "items": [
+     "Das PS enthält eigene Kapitel zu operationellem Risiko (Kap. 3), Pensionsrisiko (Kap. 4) sowie Markt- und Gegenparteirisiko (Kap. 5)[1].",
+     "Der Inhalt dieser Kapitel liegt im Quellauszug nicht vor und muss im Original nachgelesen werden[1]."
+    ]
+   },
+   {
+    "heading": "6 General responses",
+    "items": [
+     "Kapitel 6 fasst allgemeine Rückmeldungen zusammen, etwa zu Transparenz, Proportionalität und Meldeaufwand[1].",
+     "Die Pillar-2-Meldeänderungen betreffen Reporting Pillar 2 Part, SS32/15, das Meldeschema und die Datenposten FSA072 bis FSA076 und FSA081[1]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Wer ist von PS15/26 betroffen?",
+    "a": "PRA-regulierte Banken, Building Societies, Designated Investment Firms und PRA-zugelassene oder -bestimmte Holdinggesellschaften, einschließlich SDDTs. Credit Unions sind nicht betroffen[1]."
+   },
+   {
+    "q": "Ab wann gelten die Änderungen?",
+    "a": "Laut Detailseite gelten alle Änderungen ab 01.01.2027. Der gekürzte Quellauszug nennt das Datum nicht, es ist im Original zu verifizieren."
+   },
+   {
+    "q": "Welche Dokumente werden geändert?",
+    "a": "Reporting Pillar 2 Part, SoP5/15, SoP5/25, SS31/15, SS4/25, SS32/15, das Meldeschema sowie die Datenposten FSA072 bis FSA076 und FSA081[1]."
+   },
+   {
+    "q": "Gibt es weitere Änderungen an Pillar 2A?",
+    "a": "Ja. Die PRA prüft einzelne Methoden vertieft und veröffentlicht dazu 2027 ein weiteres Consultation Paper[1]."
+   }
+  ],
+  "impact": "hoch",
+  "open_points": [
+   "Der Quellauszug von PS15/26 endet in Kapitel 1. Die Inhalte der Kapitel 2 bis 6 und der Anhänge, etwa Kalibrierungen, Schwellen und Datenpostenänderungen, sind nicht belegt.",
+   "Der Geltungsbeginn 01.01.2027 stammt aus der Detailseite, nicht aus dem Quellauszug. Er ist im Original zu verifizieren, einschließlich möglicher Übergangsregeln.",
+   "Quelle Q2 ist ein separater Entwurf des HM Treasury (Overseas Prudential Requirements Regime, Inkrafttreten 01.01.2027) und kein Bestandteil von PS15/26. Ein inhaltlicher Zusammenhang ist nicht belegt[2]."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "ICAAP-Kapitalangemessenheit gegen neue Pillar-2A-Methoden",
+     "change": "SoP5/15, SoP5/25, SS31/15 und SS4/25 werden aktualisiert. Die interne Kapitalbedarfsermittlung muss zu den Methoden passen, mit denen die PRA Pillar 2A festsetzt[1].",
+     "steps": [
+      "Das Risikocontrolling vergleicht die aktuelle ICAAP-Methodik Risikoart für Risikoart mit den neuen Texten in den Anhängen 3 bis 6 und dokumentiert Abweichungen.",
+      "Das Institut berechnet den Pillar-2A-Bedarf nach alter und neuer Methode für Kredit-, operationelles, Markt-, Gegenpartei- und Pensionsrisiko und legt den Unterschied dem Vorstand vor.",
+      "Die Kapitalplanung wird mit dem neuen Pillar-2A-Bedarf zum Stichtag 01.01.2027 fortgeschrieben und von der Internen Revision auf Nachvollziehbarkeit geprüft."
+     ]
+    },
+    {
+     "name": "Bewertung idiosynkratischer Kreditrisiken im Standardised Approach",
+     "change": "Die PRA aktualisiert den Pillar-2A-Ansatz zu Kreditrisiko, um verbleibende Unterkapitalisierung im SA zu beseitigen und idiosynkratisches Risiko unter Basel 3.1 neu zu bewerten[1].",
+     "steps": [
+      "Das Kreditrisikocontrolling stellt fest, welche SA-Portfolios von den neuen Methoden erfasst werden, und bewertet, ob ein höherer Pillar-2A-Aufschlag möglich ist.",
+      "Das Institut prüft, ob seine Konzentrationsmessung den neuen Anforderungen an idiosynkratisches Risiko entspricht, und passt Datenfelder und Berechnungslogik an.",
+      "Die Ergebnisse werden im ICAAP-Bericht begründet dokumentiert."
+     ]
+    },
+    {
+     "name": "Datenvalidierung für Pillar-2-Meldeposten FSA072 bis FSA076 und FSA081",
+     "change": "Die Datenposten und Anleitungen werden aktualisiert und das Pillar-2-Reporting-Schedule angepasst. Meldungen müssen den neuen Anleitungen entsprechen[1].",
+     "steps": [
+      "Das Meldewesen gleicht Felder und Anleitungen von FSA072 bis FSA076 und FSA081 mit den bisherigen Meldungen ab und listet geänderte Datenfelder.",
+      "Die IT ergänzt Extraktionsregeln und Plausibilitätsprüfungen für neue oder geänderte Felder und testet sie vor der ersten Meldung.",
+      "Das Rechnungswesen bestätigt vor Einreichung Abstimmung und Freigabe der Meldedaten schriftlich."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Pillar-2-Meldeprozess",
+     "change": "Reporting Pillar 2 Part, SS32/15 und das Meldeschema werden geändert, zudem sollen Meldelast und Proportionalität verbessert werden[1].",
+     "steps": [
+      "Das Meldewesen aktualisiert den Meldekalender anhand des neuen Reporting Schedule und weist Verantwortliche zu.",
+      "Die Prozessverantwortlichen entfernen oder verändern Meldeschritte, die durch die Anhänge 2, 7 und 8 entfallen oder abweichen.",
+      "Eine Probemeldung nach neuem Format wird vor dem Echtlauf intern abgenommen."
+     ]
+    },
+    {
+     "name": "Kapitalplanung und Stresstest-Verzahnung",
+     "change": "Neue Pillar-2A-Methoden können den Kapitalbedarf verschieben. Die PRA kündigt für 2027 eine weitere Konsultation an, die zu weiteren Änderungen führen kann[1].",
+     "steps": [
+      "Die Kapitalplanung bildet zwei Szenarien ab, eines mit den Methoden von PS15/26 und eines mit möglichen Änderungen aus der Phase 2.",
+      "Das Institut dokumentiert die Annahmen zum Pillar-2A-Bedarf, damit Vorstand und Aufsicht sie nachvollziehen können.",
+      "Der Vorstand erhält nach der Differenzanalyse einen Beschlussvorschlag zu Kapitalzielen."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "ICAAP-Rahmenwerk und Kapitaladäquanz-Richtlinie",
+     "change": "SS31/15 beziehungsweise SS4/25 ändern die Erwartungen an ICAAP und SREP. Interne Regelwerke müssen mit den neuen Erwartungen übereinstimmen[1].",
+     "steps": [
+      "Die Risikofunktion überarbeitet das ICAAP-Handbuch an allen Stellen, an denen die Pillar-2A-Ableitung beschrieben ist.",
+      "Die Rechtsabteilung prüft die Textänderungen gegen die Anhänge 5 und 6 und gibt sie frei.",
+      "Der Vorstand genehmigt die neue Fassung vor dem 01.01.2027."
+     ]
+    },
+    {
+     "name": "Meldewesen-Richtlinie Pillar 2",
+     "change": "SS32/15 und die Anleitungen zu den Datenposten werden geändert. Die interne Richtlinie muss Zuständigkeiten, Fristen und Datenquellen daran anpassen[1].",
+     "steps": [
+      "Das Meldewesen aktualisiert Zuständigkeiten und Prüfpunkte für die geänderten Datenposten.",
+      "Die Interne Revision plant eine Prüfung der ersten Meldung nach neuem Schema."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Vorstand / Aufsichtsrat",
+     "detail": "Genehmigt ICAAP-Anpassungen und nimmt die Auswirkungen auf Pillar-2A-Kapital und Kapitalplanung zur Kenntnis.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Verfolgt Änderungen der PRA-Regeln und überwacht die Umsetzung bis zum 01.01.2027.",
+     "workload": "mittel"
+    },
+    {
+     "name": "IT",
+     "detail": "Passt Datenextraktion, Validierung und Meldeformate für FSA072 bis FSA076 und FSA081 an.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Rechnungswesen / Einkauf",
+     "detail": "Liefert und bestätigt die Daten für die Pillar-2-Meldungen und die Kapitalplanung.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Interne Revision",
+     "detail": "Prüft Methodenumstellung, ICAAP-Dokumentation und erste Meldungen nach neuem Schema.",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, bankofengland.co.uk",
+    "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/may/pillar-2a-review-phase-1-policy-statement"
+   },
+   {
+    "label": "The Overseas Prudential Requirements Regime - draft regulations",
+    "url": "https://assets.publishing.service.gov.uk/media/6994777dc0aa8279cb9c77c5/The_Overseas_Prudential_Requirements_Regime_-_draft_regulations.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-03",
+   "model": "sonnet",
+   "source": "HTML, 2 Quelle(n), 124881 Zeichen, gekürzt auf 33153",
+   "dropped": 0,
+   "tokens": 28799
   }
  },
  "ukicaap-2026-07-14-ss31-15-zu-icaap-und-srep-neue-fassung-gilt-ab-01-01-2027": {
@@ -91561,6 +92844,262 @@
    "source": "HTML, 1 Quelle(n), 2998 Zeichen, gekürzt auf 3168",
    "dropped": 0,
    "tokens": 10749
+  }
+ },
+ "ukresolution-2026-03-26-neue-pillar-3-vorgaben-zu-abwicklungsressourcen-ab-2027-ps11-26": {
+  "h1": "Pillar 3: MREL-Templates, CDC-Narrativ und Offenlegungsbasis (PRA PS11/26)",
+  "seo_title": "PRA PS11/26 Pillar 3 MREL-Offenlegung und CDC",
+  "meta_description": "PRA PS11/26 finalisiert CP16/25: standardisierte MREL-Templates, CDC-Narrativ in UK CC1 und Angabe der Pillar-3-Basis. Erster Stichtag 31.12.2026.",
+  "lead": "Die PRA hat am 26.03.2026 mit PS11/26 ihre Pillar-3-Politik zu MREL-Ressourcen, Capital Distribution Constraints (CDCs) und zur Offenlegungsbasis finalisiert. Sie gilt für PRA-regulierte Banken, Building Societies, designierte Wertpapierfirmen und CRR-Konsolidierungseinheiten; laut Seite gelten die Anforderungen ab 01.01.2027.",
+  "aka": [
+   "PS11/26",
+   "CP16/25 Final Policy",
+   "MREL Disclosure Templates PRA",
+   "UK CC1 CDC Narrative",
+   "Pillar 3 Offenlegungsbasis PRA"
+  ],
+  "summary": "Die PRA ersetzt freie MREL-Offenlegungen durch standardisierte Templates, die sich an den TLAC-Formaten des Basler Ausschusses (BCBS) orientieren und für das Vereinigte Königreich angepasst sind. Der Kreis der offenlegungspflichtigen Institute wird erweitert[1].\n\nInstitute, die Capital Distribution Constraints unterliegen, müssen in UK CC1 eine qualitative Beschreibung ergänzen, damit Marktteilnehmer die voraussichtliche Wirkung der Ausschüttungsbeschränkungen besser einschätzen können[1].\n\nInstitute müssen künftig angeben, auf welcher Basis sie ihre Pillar-3-Offenlegungen erstellen. Damit wird für Nutzer klar, welches Offenlegungsregime gilt, welche Offenlegungen sie erwarten können und in welcher Frequenz[1].\n\nDie Offenlegungspflicht zum Systemic Risk Buffer (SRB) entfällt, weil der SRB im Vereinigten Königreich seit Dezember 2020 durch den O-SII-Puffer ersetzt ist. Kleinere Anpassungen in Offenlegung und Meldewesen folgen aus der beabsichtigten Aufhebung von Art. 92a des onshored CRR durch HM Treasury[1, 2].\n\nLaut Seite gelten die Anforderungen ab 01.01.2027, erster Stichtag ist der 31.12.2026. Vorlagen und Datenprozesse sind rechtzeitig vorzubereiten.",
+  "overview": [
+   "PS11/26 ist die finale Politik zu CP16/25. Die PRA sieht Verbesserungsbedarf bei drei Punkten: konsistente Informationen zur Angemessenheit der MREL-Ressourcen, aussagekräftigere Angaben zur voraussichtlichen Wirkung von Capital Distribution Constraints und mehr Klarheit darüber, welches Pillar-3-Regime für ein Institut gilt[1].",
+   "Das Papier richtet sich an PRA-authorised banks, building societies, PRA-designated UK investment firms und CRR consolidation entities. Es enthält die finale Politik und das Feedback zu zwei Konsultationsantworten. Die Regeln gelten verhältnismäßig für verschiedene Institutstypen. Die Quelltextauszug bricht nach der Zusammenfassung der Antworten ab, daher fehlen Details zu den Templates und zu Änderungen gegenüber dem Entwurf[1]."
+  ],
+  "facts": [
+   {
+    "label": "Kennung",
+    "value": "PRA Policy Statement 11/26 (zu CP16/25)"
+   },
+   {
+    "label": "Veröffentlicht",
+    "value": "26.03.2026"
+   },
+   {
+    "label": "Geltungsbeginn",
+    "value": "01.01.2027 (laut Seite)"
+   },
+   {
+    "label": "Erster Stichtag",
+    "value": "31.12.2026 (laut Seite)"
+   },
+   {
+    "label": "Rückmeldungen zur Konsultation",
+    "value": "2 Antworten [1]"
+   },
+   {
+    "label": "Adressaten",
+    "value": "Banken, Building Societies, designierte Wertpapierfirmen, CRR-Konsolidierungseinheiten [1]"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Banken",
+    "note": "PRA-authorised banks",
+    "detail": "Müssen MREL-Templates, CDC-Narrativ in UK CC1 und die Angabe der Offenlegungsbasis umsetzen.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Building Societies",
+    "note": "PRA-authorised building societies",
+    "detail": "Zählen ausdrücklich zu den Adressaten von PS11/26.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Wertpapierfirmen",
+    "note": "PRA-designated UK investment firms",
+    "detail": "Ausdrücklich Adressaten; die Regeln gelten verhältnismäßig je nach Institutstyp.",
+    "status": "betroffen"
+   },
+   {
+    "name": "CRR-Konsolidierung",
+    "note": "CRR consolidation entities",
+    "detail": "Adressaten von PS11/26, insbesondere für die Angabe der Offenlegungsbasis.",
+    "status": "betroffen"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Kap. 1, Rn. 1.3",
+    "title": "Standardisierte MREL-Templates",
+    "text": "Die PRA führt standardisierte MREL-Offenlegungstemplates ein, die an die BCBS-TLAC-Formate angelehnt und für das Vereinigte Königreich angepasst sind. Sie ersetzen bisherige freie Offenlegungen und erweitern den Kreis der offenlegungspflichtigen Institute. Institute müssen prüfen, ob sie neu erfasst sind, und Daten für die Templates bereitstellen."
+   },
+   {
+    "ref": "Kap. 1, Rn. 1.3",
+    "title": "CDC-Narrativ in UK CC1",
+    "text": "Institute, die Capital Distribution Constraints unterliegen, müssen eine neue qualitative Offenlegung in UK CC1 abgeben. Sie soll Marktteilnehmern erlauben, die voraussichtliche Wirkung der Ausschüttungsbeschränkungen besser zu beurteilen. Der konkrete Inhalt ist im Quellauszug nicht enthalten."
+   },
+   {
+    "ref": "Kap. 1, Rn. 1.3",
+    "title": "Wegfall der SRB-Offenlegung",
+    "text": "Die Offenlegungspflicht zum Systemic Risk Buffer wird gestrichen. Hintergrund ist, dass der SRB im Vereinigten Königreich seit Dezember 2020 durch den O-SII-Puffer ersetzt ist. Der O-SII-Puffer gilt nur für Banking Groups mit Ring-fenced Bodies und große Building Societies mit mehr als 25 Mrd. GBP Einlagen und Anteilen[2]."
+   },
+   {
+    "ref": "Kap. 1, Rn. 1.3",
+    "title": "Angabe der Offenlegungsbasis",
+    "text": "Institute müssen offenlegen, auf welcher Basis sie ihre Pillar-3-Offenlegungen erstellen. Nutzer erkennen so, welches Regime gilt, welche Offenlegungen zu erwarten sind und in welcher Frequenz."
+   },
+   {
+    "ref": "Kap. 1, Rn. 1.3",
+    "title": "Folgeanpassungen zu Art. 92a CRR",
+    "text": "Kleinere Änderungen an Offenlegung und Meldewesen spiegeln die Absicht von HM Treasury, Art. 92a des onshored CRR aufzuheben. Welche Felder oder Templates betroffen sind, nennt der Auszug nicht."
+   }
+  ],
+  "todos": [
+   "Prüfen Sie, ob Ihr Institut unter die erweiterte MREL-Offenlegung fällt, und bauen Sie die Datenbasis für die neuen Templates zum Stichtag 31.12.2026 auf.",
+   "Entwerfen Sie das qualitative CDC-Narrativ für UK CC1, sofern Ihr Institut CDCs unterliegt, und stimmen Sie es mit Finanzen und Risikocontrolling ab.",
+   "Dokumentieren Sie die Basis Ihrer Pillar-3-Offenlegung und nehmen Sie die SRB-Zeilen aus Vorlagen. Lesen Sie PS11/26 im Original für Template-Details."
+  ],
+  "timeline": [
+   {
+    "date": "26.03.2026",
+    "label": "PS11/26 veröffentlicht",
+    "kind": "kern"
+   },
+   {
+    "date": "31.12.2026",
+    "label": "Erster Stichtag",
+    "kind": "frist"
+   },
+   {
+    "date": "01.01.2027",
+    "label": "Anforderungen gelten",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "1: Overview",
+    "items": [
+     "Die PRA will klarere und konsistentere Pillar-3-Informationen zu Resolvability-Ressourcen und zur Anwendung von Ausschüttungsbeschränkungen[1].",
+     "Drei Lücken: Angemessenheit der MREL-Ressourcen, Wirkung der CDCs und Klarheit über das anwendbare Offenlegungsregime[1].",
+     "PS11/26 finalisiert CP16/25 und richtet sich an Banken, Building Societies, designierte Wertpapierfirmen und CRR-Konsolidierungseinheiten[1]."
+    ]
+   },
+   {
+    "heading": "Background (Rn. 1.3)",
+    "items": [
+     "Standardisierte MREL-Templates nach BCBS-TLAC-Formaten, angepasst für das Vereinigte Königreich, ersetzen freie Offenlegungen[1].",
+     "Neues qualitatives CDC-Narrativ in UK CC1[1].",
+     "Streichung der SRB-Offenlegung, da der O-SII-Puffer den SRB seit Dezember 2020 ersetzt[1].",
+     "Neue Pflicht zur Angabe der Offenlegungsbasis sowie kleinere Anpassungen wegen der geplanten Aufhebung von Art. 92a CRR[1]."
+    ]
+   },
+   {
+    "heading": "Rn. 1.4 und 1.5: Verfahren und Abwägung",
+    "items": [
+     "Die PRA veröffentlicht Feedback zu Konsultationsantworten und wesentliche Änderungen[1].",
+     "Die PRA hält die Politik für verhältnismäßig, ressourcenschonend durch Standardtemplates, transparent und wettbewerbsfördernd[1].",
+     "Einheitliche Templates sollen gleiche Bedingungen zwischen großen und mittleren MREL-Instituten schaffen[1]."
+    ]
+   },
+   {
+    "heading": "Summary of responses (Rn. 1.6)",
+    "items": [
+     "Die PRA erhielt zwei Antworten auf CP16/25. Die Antwortenden werden in Appendix 7 genannt, soweit sie zustimmten[1].",
+     "Der weitere Text, auch das Feedback der PRA, liegt im Quellauszug nicht vor."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Wer ist von PS11/26 betroffen?",
+    "a": "PRA-authorised banks und building societies, PRA-designated UK investment firms und CRR consolidation entities[1]."
+   },
+   {
+    "q": "Was ändert sich bei der MREL-Offenlegung?",
+    "a": "Standardisierte Templates nach BCBS-TLAC-Formaten ersetzen freie Offenlegungen, der Kreis der Offenlegenden wächst[1]."
+   },
+   {
+    "q": "Warum entfällt die SRB-Offenlegung?",
+    "a": "Der SRB wurde im Vereinigten Königreich seit Dezember 2020 durch den O-SII-Puffer ersetzt[1, 2]."
+   }
+  ],
+  "impact": "mittel",
+  "open_points": [
+   "Der Quellauszug endet in der Zusammenfassung der Antworten. Template-Inhalte, Feedback der PRA, Änderungen gegenüber CP16/25 und Übergangsregeln fehlen.",
+   "Geltungsbeginn 01.01.2027 und Stichtag 31.12.2026 stammen nur von der Seite, nicht aus dem Quellauszug.",
+   "Der Kreis der neu offenlegungspflichtigen Institute und die Proportionalitätsregeln sind nicht belegt."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Datenabgleich für MREL-Templates",
+     "change": "Standardisierte MREL-Templates ersetzen freie Offenlegungen und erweitern den Kreis der Offenlegenden. Daten müssen aus Meldewesen und Offenlegung konsistent abgeleitet werden.",
+     "steps": [
+      "Das Meldewesen ordnet jede Template-Position nach Vorliegen der Vorlagen einer Datenquelle zu und dokumentiert die Zuordnung.",
+      "Finanzen und Risikocontrolling richten einen Abstimmungslauf zwischen MREL-Meldedaten und Offenlegungswerten ein.",
+      "Die Interne Revision prüft vor dem ersten Stichtag 31.12.2026 die Vollständigkeit der Zuordnung."
+     ]
+    },
+    {
+     "name": "Freigabe des CDC-Narrativs in UK CC1",
+     "change": "Betroffene Institute müssen eine qualitative Beschreibung der voraussichtlichen CDC-Wirkung offenlegen. Der Text muss zur internen Kapitalplanung passen.",
+     "steps": [
+      "Das Kapitalmanagement entwirft das Narrativ auf Basis der Kapitalplanung und der Pufferlage.",
+      "Compliance und Rechtsabteilung prüfen den Text auf Konsistenz mit anderen Offenlegungen.",
+      "Der Vorstand gibt den Text im Offenlegungsprozess frei."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Pillar-3-Offenlegungsprozess",
+     "change": "Der Prozess muss neue Templates, das CDC-Narrativ und die Angabe der Offenlegungsbasis aufnehmen und die SRB-Offenlegung entfernen.",
+     "steps": [
+      "Das Offenlegungsteam ergänzt den Prozessablauf um die neuen Templates und die Angabe der Basis.",
+      "Es entfernt die SRB-Offenlegung aus Vorlagen und Checklisten.",
+      "Es legt Verantwortliche und Fristen für den Stichtag 31.12.2026 fest."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Offenlegungsrichtlinie",
+     "change": "Die Richtlinie muss die Basis der Pillar-3-Offenlegung, den Umfang der MREL-Offenlegung und das CDC-Narrativ regeln.",
+     "steps": [
+      "Die Rechtsabteilung ergänzt die Richtlinie um die Festlegung der Offenlegungsbasis.",
+      "Compliance nimmt die Zuständigkeit für MREL-Templates und CDC-Narrativ auf.",
+      "Der Vorstand genehmigt die überarbeitete Richtlinie vor dem ersten Stichtag."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Stimmt Offenlegungsbasis und Narrativ ab und überwacht die Umsetzung.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Rechnungswesen / Einkauf",
+     "detail": "Liefert Kapital- und MREL-Daten für die Templates.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Vorstand / Aufsichtsrat",
+     "detail": "Gibt Offenlegungsrichtlinie und CDC-Narrativ frei.",
+     "workload": "gering"
+    },
+    {
+     "name": "Interne Revision",
+     "detail": "Prüft Datenherleitung und Prozessumsetzung vor dem ersten Stichtag.",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, bankofengland.co.uk",
+    "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/march/disclosure-policy-statement"
+   },
+   {
+    "label": "the-pras-approach-implementation-o-sii-buffer",
+    "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/statement-of-policy/2023/the-pras-approach-implementation-o-sii-buffer.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-03",
+   "model": "sonnet",
+   "source": "HTML, 2 Quelle(n), 42011 Zeichen, gekürzt auf 19804",
+   "dropped": 0,
+   "tokens": 17486
   }
  },
  "uksanctions-2026-11-24-ofsi-general-licence-int-2026-11404204": {
