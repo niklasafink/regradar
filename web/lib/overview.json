@@ -13625,6 +13625,37 @@
      "Das Zentrale Auslagerungsmanagement prüft bestehende IKT-Verträge und Unterauftragsketten gegen DORA. Es baut das Informationsregister auf und passt die Ausstiegspläne an.",
      "Der Vorstand genehmigt den Maßnahmenplan, weist das Budget zu und lässt sich über den Umsetzungsstand berichten. Er genehmigt künftig den datierten Überprüfungsbericht."
     ]
+   },
+   {
+    "slug": "dora-2026-12-07-bafin-veroeffentlicht-aufsichtsmitteilung-zu-quantencomputing",
+    "status": "final",
+    "package": "IKT-Risikomanagementrahmen, Systeme und Tools",
+    "obligations": [
+     "Die Bafin erwartet bis 30.06.2027 eine erste, vom Leitungsorgan genehmigte Roadmap zur Vorbereitung auf Quantencomputer, mit Prioritäten, Verantwortlichkeiten und überprüfbaren Meilensteinen. Eine vollständige Inventur oder Kostenkalkulation ist dafür nicht nötig. Bis Ende 2027 sind Zuständigkeiten, Ressourcen und die Integration in DOR-Strategie und IKT-Risikomanagementrahmen zu regeln.",
+     "Bis Ende 2028 muss eine vollständige kryptografische Inventur vorliegen. Sie ordnet Verfahren Geschäftsprozessen, Daten und IKT-Systemen zu und erfasst Algorithmen, Parameter, Versionen, Zertifikate und Schlüsselverwaltung, auch bei Drittanbietern. Quantenanfällige Verfahren werden gekennzeichnet.",
+     "Bis Ende 2029 sind eine dokumentierte Bewertung der Quantenrisiken und eine detaillierte, priorisierte Migrationsplanung nötig. Die Bewertung unterscheidet etwa „Harvest now, decrypt later“ von Signaturfälschung und bewertet Schutzdauer und Migrationsvorlauf gemeinsam, unabhängig von gesetzlichen Aufbewahrungsfristen.",
+     "Besonders kritische Systeme und langfristig schützenswerte Daten sind vorrangig bis Ende 2030 zu migrieren, alle übrigen Systeme bis spätestens Ende 2035. Die Bank etabliert Krypto-Agilität: keine fest einprogrammierten Algorithmen, Notfallpläne für kryptografisches Versagen und Prüfung hybrider Ansätze.",
+     "Kryptografische Änderungen werden vor der Produktivsetzung auf Sicherheit, Interoperabilität, Leistung und Wiederherstellbarkeit getestet, auch bei hybriden Verfahren und Drittanbieter-Schnittstellen. Unternehmen mit TLPT-Pflicht berücksichtigen ein Szenario zum Ausfall klassischer Kryptografie."
+    ],
+    "steps": [
+     "Vorstand bzw. Leitungsorgan genehmigt bis 30.06.2027 die Roadmap, legt Zuständigkeiten und Ressourcen fest und lässt sich regelmäßig berichten. Die Strategieverantwortlichen ergänzen DOR-Strategie und Risikomanagementrahmen um Ziele und Termine der Migration.",
+     "Die IT baut bis Ende 2028 das kryptografische Inventar auf und setzt die Migration um. Sie ergänzt die Testkataloge um Leistungs-, Interoperabilitäts- und Wiederherstellungstests und führt Krypto-Agilität ein.",
+     "Das Risikomanagement erstellt bis Ende 2029 die Quantenrisikobewertung als Teil des IKT-Risikomanagementrahmens. Es richtet eine koordinierende Funktion mit Eskalationswegen ein und legt Restrisiken bei Systemen ohne Migrationspfad zur Genehmigung vor.",
+     "Die Interne Revision prüft Roadmap, Inventar und Migrationsplanung, und Compliance überwacht Umsetzung und Dokumentation für aufsichtliche Prüfungen."
+    ]
+   },
+   {
+    "slug": "dora-2026-12-07-bafin-veroeffentlicht-aufsichtsmitteilung-zu-quantencomputing",
+    "status": "final",
+    "package": "IKT-Drittparteienrisiko und Vertragsgestaltung",
+    "obligations": [
+     "Bis Ende 2028 holt die Bank von IKT-Drittdienstleistern, die kritische oder wichtige Funktionen unterstützen, belastbare Angaben zu deren Migrationsplänen auf Post-Quanten-Kryptografie ein. Die rechtzeitige Umstellung sichert sie vertraglich ab, mit besonderem Blick auf langfristig schützenswerte Daten.",
+     "Fehlen Angaben der Dienstleister, bewertet die Bank Restrisiken, Alternativen und Zwischenmaßnahmen."
+    ],
+    "steps": [
+     "Das zentrale Auslagerungsmanagement fordert bis Ende 2028 von betroffenen Dienstleistern schriftlich Migrationsplan, Krypto-Agilität und Unterstützungsumfang an.",
+     "Das Auslagerungsmanagement ergänzt mit Recht und Einkauf die Verträge um Mindestinhalte zu Verfügbarkeit, Integrität, Vertraulichkeit und Dienstleistungsgüte und dokumentiert Restrisiken bei fehlenden Angaben."
+    ]
    }
   ],
   "processed": [
@@ -13650,7 +13681,8 @@
    "dora-2026-09-23-esma-sets-new-supervisory-priority-on-digital-innovation-from-2027",
    "dora-2026-11-20-2026-7936-finrep-f-16-08-treatment-of-dora-related-ict-service-provider-costs-an",
    "doratlpt-2026-11-26-berichtigung-der-delegierten-verordnung-eu-2025-1190-der-kommission-vom-13-febru",
-   "dora-2026-12-02-vollstaendiges-aus-fuer-bait-zum-jahresende"
+   "dora-2026-12-02-vollstaendiges-aus-fuer-bait-zum-jahresende",
+   "dora-2026-12-07-bafin-veroeffentlicht-aufsichtsmitteilung-zu-quantencomputing"
   ]
  },
  "dsgvo": {
