@@ -368,7 +368,8 @@ FRAMEWORK_RULES = [
     ("vubericht", r"nationale[snm]? berichtswesen|\bberversv\b|\bberpensv\b|versicherungsberichterstattung|va[-_ ]nb[-_ ]xbrl"),
     ("mago", r"\bmago\b|mindestanforderungen an die geschäftsorganisation"),
     ("solvency", r"solvency|solvabilität|versicherungsaufsicht|\bvag\b|\biorp\b|occupational retirement|insurance stress test|reinsurance|"
-                r"solvency ii|solvency 2|solvabilität ii|\borsa\b|\bscr\b|solvenzkapital|versicherungsunternehmen|insurance undertaking|rückversicher"),
+                r"solvency ii|solvency 2|solvabilität ii|\borsa\b|\bscr\b|solvenzkapital|versicherungsunternehmen|insurance undertaking|rückversicher|"
+                r"2009/138|versicherungstechnische"),
     ("idd", r"versicherungsvertrieb|insurance distribution|"
            r"white-label[\s\S]{0,80}versicher|versicher[\s\S]{0,80}white-label|"
            r"versicherungsvermittl|insurance intermediar|\bibips?\b|versicherungsanlageprodukt|insurance-based investment|versicherungsmakler"),
