@@ -1,39 +1,5 @@
 {
  "posts": {
-  "2026-11-20": {
-   "window": [
-    "2026-11-19"
-   ],
-   "keys": [
-    "ecb-keeps-capital-requirements-broadly-stable-for-2027-focuses-its-priorities-on",
-    "eugh-c-239-25-fincontinuo-spa-gegen-svethia-srls-und-ibl-banca-spa-gegen-qj",
-    "eugh-c-274-25-alternative-payments-uab-gegen-lietuvos-bankas",
-    "eugh-c-29-25-kooperativa-poistovna-a-s-vienna-insurance-group-gegen-o-a",
-    "rundschreiben-15-2026-wa",
-    "rundschreiben-16-2026-wa"
-   ],
-   "hook": "Kredit-AIF-KVGs: Die BaFin regelt das Risikomanagement abschließend, MaRisk (BA) entfällt.",
-   "folge": "Das Rundschreiben 16/2026 (WA) ersetzt das Rundschreiben 07/2017. Abschnitt 5 ist nach sechs Monaten umzusetzen, alle anderen Abschnitte gelten ab sofort. Eine Gap-Analyse zum Risikomanagement sollte jetzt starten.",
-   "cover": "BaFin: KAMaRisk ersetzt Rundschreiben 07/2017",
-   "zeilen": [
-    "BaFin: Verwahrstellen und KVGs bei Kryptowerten, ab sofort gültig (15/2026)",
-    "EZB: CET1-Anforderung 2027 im Schnitt 11,3 % (2026: 11,2 %)",
-    "EuGH: C-239/25 zur Kostenermäßigung bei vorzeitiger Kreditrückzahlung"
-   ],
-   "frage": "Wie weit ist Ihre Gap-Analyse zu KAMaRisk, vor allem bei den Anforderungen aus Abschnitt 5?",
-   "top": "rundschreiben-16-2026-wa",
-   "kern": {
-    "ecb-keeps-capital-requirements-broadly-stable-for-2027-focuses-its-priorities-on": "Die EZB hält die CET1-Anforderungen für 2027 bei durchschnittlich 11,3 % stabil und setzt 2027-29 auf geopolitische und technologiebedingte Risiken.",
-    "rundschreiben-16-2026-wa": "KAMaRisk ersetzt für Kapitalverwaltungsgesellschaften das Rundschreiben 07/2017; Abschnitt 5 gilt nach sechs Monaten, alle anderen Abschnitte sofort.",
-    "rundschreiben-15-2026-wa": "Gilt ab Veröffentlichung für Verwahrstellen und KVGs mit Kryptowerten; Geschäftsleiter haben sechs Monate, um praktische Erfahrung aufzubauen.",
-    "eugh-c-29-25-kooperativa-poistovna-a-s-vienna-insurance-group-gegen-o-a": "Der EuGH erklärt sich im Streit um die Herabsetzung einer Kfz-Regressforderung gegen einen Fahrer unter Drogeneinfluss für unzuständig.",
-    "eugh-c-239-25-fincontinuo-spa-gegen-svethia-srls-und-ibl-banca-spa-gegen-qj": "Verfahren zur Kostenermäßigung bei vorzeitiger Rückzahlung eines Verbraucherkredits, u. a. zu Drittleistungen und Abgaben; eine Antwort des EuGH liegt nicht vor.",
-    "eugh-c-274-25-alternative-payments-uab-gegen-lietuvos-bankas": "Das Verfahren klärt, ob ein Dienstleister des Zahlungsempfängers, der nur Lastschriftaufträge übermittelt, Lastschriften ausführt; eine Antwort liegt nicht vor."
-   },
-   "doppelt": [],
-   "fmt": 5,
-   "model": "google/gemini-2.5-flash"
-  },
   "2026-11-23": {
    "window": [
     "2026-11-20",
@@ -296,28 +262,52 @@
     "2026-12-03"
    ],
    "keys": [
-    "bafin-billigt-prospekt-fuer-israelische-staatsanleihen",
     "basel-committee-review-of-prudential-standard-for-banks-cryptoasset-exposures",
-    "erstversicherer-statistik-2025-veroeffentlicht",
-    "eugh-c-17-25-ls-u-a-gegen-societa-cattolica-di-assicurazione-spa",
-    "haushaltsplan-der-bafin-2027"
+    "eugh-c-17-25-ls-u-a-gegen-societa-cattolica-di-assicurazione-spa"
    ],
-   "hook": "Krypto-Eigenkapital: Basel überprüft den Standard, nennt aber noch keine konkreten Änderungen.",
-   "folge": "Der Basler Ausschuss überprüft ausgewählte Elemente des Standards zur Eigenkapitalunterlegung von Krypto-Risikopositionen. Ein Zwischenstand soll im ersten Quartal 2027 erscheinen.",
-   "cover": "Basler Ausschuss: Krypto-Standard wird überprüft",
+   "hook": "Ausschlussklauseln gelten nicht gegenüber Geschädigten, nur im Verhältnis zum Versicherten",
+   "folge": "Der EuGH hat zum Regress nach Ausschlussklauseln in der Kfz-Haftpflicht entschieden (vorläufige Fassung). Schadenabteilungen prüfen Regressfälle auf Einwände zur Unwirksamkeit der Klausel.",
+   "cover": "EuGH: Ausschlussklauseln in der Kfz-Haftpflicht",
    "zeilen": [
-    "EuGH: Urteil C-17/25 zu Ausschlussklauseln in der Kfz-Haftpflicht",
-    "BaFin: Prospekt für israelische Staatsanleihen gebilligt, ein Jahr gültig",
-    "BaFin: Erstversicherungsstatistik 2025 zu Erstversicherern veröffentlicht"
+    "Basler Ausschuss: Zwischenstand zum Krypto-Standard im ersten Quartal 2027"
    ],
-   "frage": "Wie bewerten Sie in Ihrem Institut Krypto-Risikopositionen aktuell für die Eigenkapitalunterlegung?",
-   "top": "basel-committee-review-of-prudential-standard-for-banks-cryptoasset-exposures",
+   "frage": "Wie prüfen Sie bei Regressforderungen, ob eine Ausschlussklausel gegenüber Geschädigten wirkt?",
+   "top": "eugh-c-17-25-ls-u-a-gegen-societa-cattolica-di-assicurazione-spa",
    "kern": {
-    "basel-committee-review-of-prudential-standard-for-banks-cryptoasset-exposures": "Der Basler Ausschuss überprüft ausgewählte Elemente des Krypto-Standards für Banken; ein Zwischenstand soll im ersten Quartal 2027 erscheinen.",
-    "erstversicherer-statistik-2025-veroeffentlicht": "Die BaFin-Tabellen zeigen Stand und Entwicklung deutscher Erstversicherer und Pensionsfonds sowie von Drittstaaten-Niederlassungen; keine neuen Pflichten.",
-    "haushaltsplan-der-bafin-2027": "Die BaFin legt einen Gesamtüberblick über ihren Haushaltsplan 2027 vor; Angaben zu Umlagen oder Kostenpositionen liegen nicht vor.",
-    "eugh-c-17-25-ls-u-a-gegen-societa-cattolica-di-assicurazione-spa": "Der EuGH äußert sich in C-17/25 zu Ausschlussklauseln in der Kfz-Haftpflicht und zum Regress des Versicherers gegen die Erben eines Unfallopfers.",
-    "bafin-billigt-prospekt-fuer-israelische-staatsanleihen": "Die BaFin billigt Israels Basisprospekt für Staatsanleihen; Vertrieb im EWR ist ein Jahr lang möglich, Mindeststückelung 1.000 Euro."
+    "basel-committee-review-of-prudential-standard-for-banks-cryptoasset-exposures": "Der Basler Ausschuss überprüft Teile seines Krypto-Standards für Banken, nennt keine Änderungen und will im ersten Quartal 2027 einen Zwischenstand vorlegen.",
+    "eugh-c-17-25-ls-u-a-gegen-societa-cattolica-di-assicurazione-spa": "Der EuGH hat am 03.12.2026 zum Regress eines Kfz-Haftpflichtversicherers nach einer Ausschlussklausel entschieden; Klauseln wirken gegenüber Geschädigten nicht."
+   },
+   "doppelt": [],
+   "fmt": 5,
+   "model": "google/gemini-2.5-flash"
+  },
+  "2026-12-08": {
+   "window": [
+    "2026-12-07"
+   ],
+   "keys": [
+    "aenderung-der-versicherungsunternehmen-hoechstzinssatzverordnung-bgbl-ii-nr-361",
+    "bafin-veroeffentlicht-aufsichtsmitteilung-zu-quantencomputing",
+    "commission-updates-list-of-high-risk-third-countries-in-support-of-international",
+    "the-eba-publishes-roadmap-for-the-delivery-of-its-mandates-under-the-revised-ban",
+    "verbraucherdarlehen-bafin-verkuendet-aenderungsverordnung-zur-sachkunde"
+   ],
+   "hook": "Sachkunde gilt jetzt auch für Allgemein-Verbraucherdarlehen, nicht mehr nur für Immobiliardarlehen.",
+   "folge": "Seit dem 24.11.2026 müssen Kreditinstitute die Sachkunde interner und externer Mitarbeitender auch für Allgemein-Verbraucherdarlehen nachweisen. Schulungs- und Nachweisprozesse sind darauf auszurichten.",
+   "cover": "BaFin: Sachkunde auch für Allgemein-Verbraucherdarlehen",
+   "zeilen": [
+    "EU-Kommission: Irak, Kuwait, Papua-Neuguinea auf Geldwäsche-Liste, fünf gestrichen",
+    "BaFin: Erste PQC-Roadmap vom Leitungsorgan genehmigt bis 30.06.2027 erwartet",
+    "EBA: BRRD3-Fahrplan, erstes RTS zur Kapitalpuffer-Schätzung bis 11.05.2027"
+   ],
+   "frage": "Wie dokumentieren Sie heute die Sachkunde Ihrer Mitarbeitenden bei Allgemein-Verbraucherdarlehen?",
+   "top": "verbraucherdarlehen-bafin-verkuendet-aenderungsverordnung-zur-sachkunde",
+   "kern": {
+    "verbraucherdarlehen-bafin-verkuendet-aenderungsverordnung-zur-sachkunde": "Kreditinstitute müssen seit dem 24.11.2026 die Sachkunde ihrer Mitarbeitenden auch für Allgemein-Verbraucherdarlehen nachweisen.",
+    "bafin-veroeffentlicht-aufsichtsmitteilung-zu-quantencomputing": "DORA-Unternehmen sollen bis 30.06.2027 eine vom Leitungsorgan genehmigte erste PQC-Roadmap vorlegen; eine vollständige Inventur ist dafür nicht nötig.",
+    "the-eba-publishes-roadmap-for-the-delivery-of-its-mandates-under-the-revised-ban": "Die EBA liefert ihre sieben BRRD3-Mandate in vier Stapeln, beginnend mit einem RTS am 11.05.2027; Umsetzungsfrist für BRRD3 ist der 11.05.2028.",
+    "commission-updates-list-of-high-risk-third-countries-in-support-of-international": "Irak, Kuwait, Papua-Neuguinea werden gelistet, fünf Staaten gestrichen; gilt 20 Tage nach Amtsblatt-Veröffentlichung, nach Prüfung durch Parlament und Rat.",
+    "aenderung-der-versicherungsunternehmen-hoechstzinssatzverordnung-bgbl-ii-nr-361": "Die FMA ändert die Vorgabe zur Mindesthöhe der Zinszusatzrückstellung in der VU-HZV; die neue Fassung tritt am 15.12.2026 in Kraft."
    },
    "doppelt": [],
    "fmt": 5,
