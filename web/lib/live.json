@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T22:37:04Z",
+  "generated_at": "2026-12-07T23:27:21Z",
   "updates": {
     "amla": [
       {
@@ -1609,7 +1609,7 @@
         "refnum": "C-744/24"
       }
     ],
-    "desonstige": [
+    "dora": [
       {
         "d": "07.12.2026",
         "t": {
@@ -1630,165 +1630,255 @@
         "imp": "high"
       },
       {
-        "d": "11.11.2026",
+        "d": "02.12.2026",
         "t": {
-          "de": "Urteil",
-          "en": "Court decision"
+          "de": "Meldung",
+          "en": "News"
         },
-        "src": "rechtsprechung-im-internet.de",
+        "src": "bafin.de",
         "ti": {
-          "de": "Wohngebäudeversicherung: Erdrutsch bei unauffälligen Bodenbewegungen (IV ZR 41/26)",
-          "en": "BGH: No \"landslide\" cover for non-apparent ground movements in residential building insurance (IV ZR 41/26)"
+          "de": "Vollständiges Aus für BAIT zum Jahresende",
+          "en": "Vollständiges Aus für BAIT zum Jahresende"
         },
-        "sl": "bgh-4-zivilsenat-iv-zr-41-26-vom-2026-11-11",
+        "sl": "vollstaendiges-aus-fuer-bait-zum-jahresende",
         "s": {
-          "de": "Der BGH hat entschieden, dass der Begriff „Erdrutsch“ in der Wohngebäudeversicherung (Teil A Ziff. 2.5.6 VGB 2014: „naturbedingtes Abrutschen oder Abstürzen von Erd- oder Gesteinsmassen“) keine Schäden erfasst, die durch für einen Beobachter nicht augenscheinliche, naturbedingte Bewegungen von Erd- oder Gesteinsmassen entstehen. Der Senat beantwortet damit eine in der Literatur umstrittene Frage, die er im Urteil vom 9.11.2022 (IV ZR 62/22) bei abweichender Klauselfassung noch offengelassen hatte. Die Auslegung folgt dem Verständnis eines durchschnittlichen Versicherungsnehmers; „Abrutschen“ versteht er nach dem Auszug als Vorgang, bei dem Erd- oder Gesteinsmassen unter Überwindung einer größeren Reibung gleitend über eine Fläche hinweg bewegt werden.\n\nIm Fall ging es um Rissbildungen an Stufen, Außentreppe, Garagenbodenplatte und Zuwegung eines Hanggrundstücks, die nach einer Baugrunduntersuchung auf die Konsolidierung und Umlagerung nicht tragfähiger Auffüllungen zurückgehen sollten. Das Berufungsgericht hatte angenommen, die Klausel verlange in beiden Varianten einen sensorisch erfassbaren Vorgang. Dass die Risse als Folge mit bloßem Auge sichtbar sind, genügt danach nicht. Die Revision der Klägerin wurde zurückgewiesen; der Streitwert wurde auf bis 95.000 € festgesetzt.\n\nRelevant ist das Urteil für Wohngebäudeversicherer und Schadenabteilungen mit Elementarschadendeckung auf Basis vergleichbarer Klauseln: Schäden durch allmähliche, nicht augenscheinliche Bodenbewegungen fallen bei einer Fassung wie in den VGB 2014 nicht unter „Erdrutsch“. Der Senat grenzt ausdrücklich zum Urteil vom 9.11.2022 ab, das eine andere Klauselfassung betraf; bei abweichendem Wortlaut kann die Beurteilung daher anders ausfallen.",
-          "en": "The Federal Court of Justice (BGH) held that the term \"Erdrutsch\" (landslide) in residential building insurance (Part A No. 2.5.6 VGB 2014: \"naturally caused sliding or falling of earth or rock masses\") does not cover damage caused by natural movements of earth or rock masses that are not apparent to an observer. The Senate thereby answers a question disputed in the literature, which it had left open in its judgment of 9 November 2022 (IV ZR 62/22) on a differently worded clause. The interpretation follows the understanding of an average policyholder; according to the excerpt, such a person understands \"Abrutschen\" (sliding off) as a process in which earth or rock masses glide over a surface while overcoming greater friction.\n\nThe case concerned cracks in steps, an outside staircase, the garage floor slab and the access driveway of a hillside property, which a soil investigation attributed to consolidation and relocation of non-load-bearing fill. The appellate court had held that the clause requires a process perceivable by the senses in both variants. That the resulting cracks are visible to the naked eye is not sufficient. The plaintiff's appeal on points of law was dismissed; the amount in dispute was set at up to €95,000.\n\nThe judgment is relevant for residential building insurers and claims departments offering natural hazard cover on comparable clauses: damage from gradual, non-apparent ground movements does not fall under \"Erdrutsch\" where the wording is like VGB 2014. The Senate expressly distinguishes the judgment of 9 November 2022, which concerned a different clause wording; the assessment may therefore differ where the wording deviates."
+          "de": "Die BaFin hebt die Bankaufsichtlichen Anforderungen an die IT (BAIT) zum Jahresende 2026 endgültig auf, weil die Verordnung über die digitale operationale Resilienz im Finanzsektor (DORA) die BAIT vollständig ablöst. Darüber hat die BaFin die Verbände in einem Anschreiben informiert. Bereits zum 17.01.2025 hatte sie den BAIT-Anwenderkreis reduziert: Institute, die ab diesem Tag ein IKT-Risikomanagement nach Artikel 5 bis 15 oder Artikel 16 DORA betreiben müssen, wurden ausgenommen, um Doppelregulierung zu vermeiden.\n\nHintergrund der Aufhebung ist § 1a Abs. 2a KWG: Zum 01.01.2027 fallen dadurch weitere Institute unter DORA. Für Institute, die ein vereinfachtes IKT-Risikomanagement nach Artikel 16 DORA umsetzen müssen, hat die BaFin am 21.08.2025 eine Aufsichtsmitteilung mit Hinweisen zur Umsetzung von DORA mit vereinfachtem IKT-Risikomanagementrahmen und zum IKT-Drittparteienrisikomanagement veröffentlicht. Sie behandelt unter anderem Governance, Informationsrisiko- und Informationssicherheitsmanagement, IT-Betrieb, (IKT-)Geschäftsfortführung, IKT-Projektmanagement, Drittparteienrisikomanagement sowie Identitäts- und Rechtemanagement. Nach den Angaben in der Aufsichtsmitteilung stellt sie keine verbindliche Auslegung der BaFin dar.\n\nBetroffene Institute, die bisher noch nach BAIT arbeiten, sollten ihr IKT-Risikomanagement bis zum Jahresende auf DORA ausrichten. Die BAIT wird zum Jahresende 2026 aufgehoben, DORA-Pflichten für die zusätzlich erfassten Institute greifen nach dem Text zum 01.01.2027.",
+          "en": "BaFin is definitively repealing the Banking Supervisory Requirements for IT (BAIT) at the end of 2026, as the Digital Operational Resilience Act (DORA) fully replaces BAIT. BaFin informed the industry associations in a letter. Already on 17.01.2025, BaFin had narrowed the scope of BAIT: institutions required from that date to operate ICT risk management under Articles 5 to 15 or Article 16 DORA were exempted in order to avoid dual regulation.\n\nThe repeal is linked to § 1a (2a) KWG, under which further institutions fall under DORA as of 01.01.2027. For institutions that must implement the simplified ICT risk management framework under Article 16 DORA, BaFin published a supervisory notice on 21.08.2025 with guidance on implementing DORA with the simplified ICT risk management framework and on ICT third-party risk management. It covers, among other things, governance, information risk and information security management, IT operations, (ICT) business continuity, ICT project management, third-party risk management, and identity and access management. According to the notice itself, it does not constitute a binding interpretation by BaFin.\n\nInstitutions still working under BAIT should align their ICT risk management with DORA by year-end. BAIT will be repealed at the end of 2026; according to the text, DORA obligations for the additionally covered institutions apply from 01.01.2027."
         },
-        "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KORE301062026&psml=bsjrsprod.psml",
-        "imp": "medium",
-        "refnum": "ECLI:DE:BGH:2026:111126UIVZR41.26.0"
+        "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Meldung/2026/meldung_2026_12_02_vollstaendiges_aus_fuer_bait_zum_jahresende.html",
+        "imp": "high"
       },
       {
-        "d": "11.11.2026",
+        "d": "25.11.2026",
         "t": {
-          "de": "Urteil",
-          "en": "Court decision"
+          "de": "Meldung",
+          "en": "News"
         },
-        "src": "rechtsprechung-im-internet.de",
+        "src": "digital-strategy.ec.europa.eu",
         "ti": {
-          "de": "Rechtsschutz: Deckungsablehnung mangels Erfolgsaussicht bei Impfschaden (IV ZR 214/25)",
-          "en": "BGH: Legal expenses cover for claim against vaccine manufacturer (Comirnaty), IV ZR 214/25"
+          "de": "Kommission schlägt Quantum Act und Sovereign Tech Equity Fund vor",
+          "en": "Commission proposes Quantum Act and new Sovereign Tech Equity Fund to strengthen Europe's industrial capacity and security"
         },
-        "sl": "bgh-4-zivilsenat-iv-zr-214-25-vom-2026-11-11",
+        "sl": "commission-proposes-quantum-act-and-new-sovereign-tech-equity-fund-to-strengthen",
         "s": {
-          "de": "Der BGH (4. Zivilsenat) hat mit Urteil vom 11.11.2026 entschieden, dass ein Rechtsschutzversicherer im Juni 2023 den Deckungsschutz für eine Klage gegen die Herstellerin des COVID-19-Impfstoffs „Comirnaty“ nicht mit der Begründung ablehnen durfte, es fehle wegen eines positiven Nutzen-Risiko-Verhältnisses an den Haftungsvoraussetzungen des § 84 Abs. 1 Satz 1, Satz 2 Nr. 1 AMG und damit an hinreichender Erfolgsaussicht. Das Urteil des OLG Düsseldorf vom 9.9.2025 wurde auf die Revision des Klägers aufgehoben und die Sache zur neuen Verhandlung und Entscheidung an das Berufungsgericht zurückverwiesen. Der Streitwert für das Revisionsverfahren wurde auf bis 22.000 € festgesetzt.\n\nHintergrund: Der Kläger verlangt Deckungsschutz für die außergerichtliche und erstinstanzliche Geltendmachung von Schadensersatz in Höhe von 240.000 € wegen eines behaupteten Impfschadens. Der Versicherer hatte die Deckung nach den Rechtsschutzbedingungen (Teil D, § 4 Nr. 1.1 ARB) wegen mangelnder Erfolgsaussichten abgelehnt. Die Vorinstanzen hatten die Klage abgewiesen; das Berufungsgericht hatte die Erfolgsaussicht verneint, weil das Nutzen-Risiko-Verhältnis positiv sei und dies bereits bei der Deckungsablehnung ohne Schwierigkeiten erkennbar gewesen sei. Der BGH hielt die Revision für zulässig, soweit sie sich gegen die Verneinung der Erfolgsaussicht eines Anspruchs aus § 84 AMG richtet; die Zulassung sei wirksam darauf beschränkt worden. Die weitere Begründung des BGH ist im vorliegenden Auszug nicht enthalten.\n\nRelevanz: Die Entscheidung betrifft Rechtsschutzversicherer und deren Prüfung der Erfolgsaussichten bei der Deckungsablehnung in Fällen von Arzneimittelhaftung nach § 84 AMG. Für eine Einschätzung der tragenden Gründe ist die vollständige Entscheidung heranzuziehen.\n\nNächste Schritte: Das Berufungsgericht (OLG Düsseldorf) muss neu verhandeln und entscheiden, auch über die Kosten des Revisionsverfahrens.",
-          "en": "The Federal Court of Justice (BGH, 4th Civil Senate) ruled on 11.11.2026 that in June 2023 a legal expenses insurer was not entitled to refuse cover for a claim against the manufacturer of the COVID-19 vaccine \"Comirnaty\" on the grounds that a positive benefit-risk balance meant the liability requirements of § 84(1) sentence 1, sentence 2 no. 1 AMG were not met and the claim therefore lacked reasonable prospects of success. On the claimant's appeal on points of law, the judgment of the Higher Regional Court (OLG) Düsseldorf of 9.9.2025 was set aside and the case remitted to the court of appeal for a new hearing and decision. The amount in dispute for the appeal proceedings was set at up to €22,000.\n\nBackground: The claimant seeks cover for the out-of-court and first-instance pursuit of damages of €240,000 for an alleged vaccine injury. The insurer had refused cover for lack of prospects of success under the legal expenses terms (Part D, § 4 no. 1.1 ARB). The lower courts dismissed the claim; the court of appeal had denied prospects of success because the benefit-risk balance was positive and this had been readily apparent when cover was refused. The BGH held the appeal admissible insofar as it challenges the denial of prospects of success of a claim under § 84 AMG; the admission of the appeal was validly limited to this. The BGH's further reasoning is not included in the available excerpt.\n\nRelevance: The decision concerns legal expenses insurers and their assessment of prospects of success when refusing cover in pharmaceutical liability cases under § 84 AMG. The full decision should be consulted to assess the tragenden reasons.\n\nNext steps: The court of appeal (OLG Düsseldorf) must rehear the case and decide, including on the costs of the appeal proceedings."
+          "de": "Die Europäische Kommission hat den Quantum Act vorgeschlagen, einen neuen Rahmen, um Europas Quantenforschung in Produkte und Dienstleistungen zu überführen, Lieferketten zu stärken und digitale Systeme auf Post-Quanten-Kryptografie vorzubereiten. Der Vorschlag beruht auf drei Säulen: Forschungsexzellenz, Überführung von Quantentechnologie in die Anwendung sowie Sicherheit von Systemen und Lieferungen. Umgesetzt werden soll dies über die Quantum Europe Framework Initiative, die EU- und nationale Programme um gemeinsame Prioritäten bündelt. Zudem legt der Vorschlag die Grundlagen für den Sovereign Tech Equity Fund (STEF).\n\nFür Finanzunternehmen ist vor allem der Aspekt der Vorbereitung digitaler Systeme auf Post-Quanten-Kryptografie und der Cyberrisiken durch Quantencomputing von Interesse. Konkrete Pflichten für bestimmte Institute oder Unternehmensgruppen nennt der vorliegende Auszug nicht; der Vorschlag ist ein Kommissionsentwurf, kein geltendes Recht.\n\nDer Quantum Act wurde in der Quantum Europe Strategy vom Juli 2025 angekündigt und soll Europa bis 2030 zu einer weltweit führenden Rolle bei Quantentechnologien verhelfen. Fristen oder der weitere Verfahrensverlauf sind im Text nicht genannt.",
+          "en": "The European Commission has proposed the Quantum Act, a new framework to turn Europe's quantum research into products and services, strengthen supply chains and prepare digital systems for post-quantum cryptography. The proposal rests on three pillars: research excellence, bringing quantum technology into use, and keeping systems and supplies secure. These are to be delivered through the Quantum Europe Framework Initiative, which brings together EU and national programmes around shared priorities. The proposal also lays the groundwork for the Sovereign Tech Equity Fund (STEF).\n\nFor financial firms, the most relevant aspect is the preparation of digital systems for post-quantum cryptography and the cyber risks linked to quantum computing. The extract does not name concrete obligations for specific institutions or groups of firms; the proposal is a Commission draft, not applicable law.\n\nThe Quantum Act was announced in the Quantum Europe Strategy of July 2025 and aims to help Europe become a global leader in quantum technologies by 2030. The text does not state any deadlines or the further procedure."
         },
-        "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KORE301072026&psml=bsjrsprod.psml",
-        "imp": "medium",
-        "refnum": "ECLI:DE:BGH:2026:111126UIVZR214.25.0"
+        "url": "https://digital-strategy.ec.europa.eu/en/news/commission-proposes-quantum-act-and-new-sovereign-tech-equity-fund-strengthen-europes-industrial",
+        "imp": "medium"
       },
       {
-        "d": "03.11.2026",
+        "d": "20.11.2026",
         "t": {
-          "de": "Urteil",
-          "en": "Court decision"
+          "de": "Q&A",
+          "en": "Q&A"
         },
-        "src": "rechtsprechung-im-internet.de",
+        "src": "eba.europa.eu",
         "ti": {
-          "de": "Prospekthaftung: Charterratenprognosen in Fondsprospekt (XI ZB 8/25)",
-          "en": "BGH on forecasts in the sales prospectus of a ship fund (KapMuG, XI ZB 8/25)"
+          "de": "FINREP: Behandlung von DORA-bezogenen IKT-Kosten und -Verlusten (Q&A 2026_7936)",
+          "en": "FINREP: Treatment of DORA-related ICT costs and losses (Q&A 2026_7936)"
         },
-        "sl": "bgh-11-zivilsenat-xi-zb-8-25-vom-2026-11-03",
+        "sl": "2026-7936-finrep-f-16-08-treatment-of-dora-related-ict-service-provider-costs-an",
         "s": {
-          "de": "Der BGH (11. Zivilsenat) hat mit Beschluss vom 03.11.2026 (XI ZB 8/25) die Rechtsbeschwerde der Musterrechtsbeschwerdeführer gegen den Musterentscheid des Hanseatischen Oberlandesgerichts Hamburg vom 08.10.2025 (13 Kap 2/20) zurückgewiesen. Gegenstand ist ein KapMuG-Verfahren zur Fehlerhaftigkeit des Verkaufsprospekts vom 23.07.2010 und des Nachtrags vom 22.10.2010 zu einem Schiffsfonds, der den Erwerb und Betrieb eines Massengutfrachters der Supramaxklasse zum Gegenstand hatte. Es geht um die Vertretbarkeit von Prognosen zur Entwicklung des Marktumfelds und der Charterraten (§ 8g Abs. 1 S. 1 VerkaufsprospektG, § 2 Abs. 1 S. 1 VermVerkProspV). Der Vorlagebeschluss des LG Hamburg vom 04.05.2020 wird hinsichtlich des Feststellungsziels II. bezüglich der Musterbeklagten zu 4 für gegenstandslos erklärt.\n\nDer Auszug dokumentiert vor allem den Prospektinhalt: eine fünfjährige Festcharter zu 23.600 USD brutto pro Tag, Hinweise auf Risiken nach Ablauf der Charter (Angebotsüberhang, sinkende Raten, Poolbeitritt ohne konkrete Vereinbarungen), das Totalverlustrisiko sowie eine Leistungsbilanz mit Verweis auf die negative Marktentwicklung seit 2008. Die rechtliche Begründung des BGH ist im Auszug nicht enthalten.\n\nFür Anbieter und Emittenten von Vermögensanlagen sowie Prospektverantwortliche ist die Entscheidung als Maßstab für die Prospektprognose und Risikodarstellung bei Beteiligungen einschlägig; Aussagen zum Ergebnis der Prognoseprüfung lassen sich dem Auszug nicht entnehmen. Die Kosten der Rechtsbeschwerdeverfahren tragen die Musterrechtsbeschwerdeführer und die Beigetretenen zu 1 bis 10 anteilig; der Streitwert beträgt 164.640 €.",
-          "en": "The Federal Court of Justice (BGH, 11th Civil Senate) dismissed, by order of 03.11.2026 (XI ZB 8/25), the appeal on points of law against the model ruling of the Hamburg Higher Regional Court of 08.10.2025 (13 Kap 2/20). The case is a KapMuG model proceeding on whether the sales prospectus of 23.07.2010 and its supplement of 22.10.2010 were defective for a ship fund covering the acquisition and operation of a Supramax bulk carrier. It concerns the justifiability of forecasts on the market environment and charter rates (§ 8g (1) sentence 1 VerkaufsprospektG, § 2 (1) sentence 1 VermVerkProspV). The Hamburg Regional Court's referral order of 04.05.2020 is declared moot with regard to declaratory objective II. as concerns model defendant no. 4.\n\nThe excerpt mainly reproduces the prospectus content: a five-year fixed charter at USD 23,600 gross per day, risk disclosures on the period after the charter ends (oversupply, falling rates, pool entry without concrete agreements), the risk of total loss, and a track record referring to negative market developments since 2008. The BGH's legal reasoning is not contained in the excerpt.\n\nThe decision is relevant as a benchmark for prospectus forecasts and risk disclosure for providers and issuers of investment products and parties responsible for prospectuses; the excerpt does not state how the forecasts were assessed. The costs of the appeal proceedings are borne proportionately by the model appellants and interveners 1 to 10; the amount in dispute is €164,640."
+          "de": "Die EBA hat eine Q&A zur Behandlung von DORA-bezogenen Kosten und Verlusten aus IKT-Dienstleistungen in FINREP-Meldungen veröffentlicht. Konkret geht es um die Frage, ob solche Aufwendungen in der FINREP-Vorlage F 16.08 unter der Position „IT-Outsourcing“ zu melden sind, insbesondere wenn sie auf ausgelagerte IKT-Dienste zurückzuführen sind, die in den Anwendungsbereich von DORA fallen.\n\nDie EBA stellt klar, dass diese Kosten und Verluste in den entsprechenden Positionen der Gewinn- und Verlustrechnung gemäß ihrer Art und der Klassifizierung in den öffentlichen Abschlüssen des Instituts zu melden sind. Ausgaben an IKT-Drittanbieter sind demnach unter „Sonstige Verwaltungsaufwendungen – IT-Outsourcing“ in der Vorlage F 16.08 auszuweisen. Andere Aufwendungen und Verluste sind je nach ihrer spezifischen Natur (z. B. Wertminderungen von Software-Anlagen, Rückstellungen, sonstige betriebliche Aufwendungen) und konsistent mit der Rechnungslegungsklassifizierung in den öffentlichen Abschlüssen zu behandeln.\n\nDiese Klarstellung ist relevant für Kreditinstitute, die von DORA betroffen sind und IKT-Dienstleistungen auslagern. Sie präzisiert die Meldepflichten für Kosten und Verluste, die im Zusammenhang mit IKT-Drittanbietern entstehen, und stellt sicher, dass diese konsistent in den FINREP-Berichten erfasst werden, unabhängig davon, ob das Verlustereignis aus den eigenen IKT-Systemen des Instituts oder von einem IKT-Drittanbieter stammt.",
+          "en": "The EBA has published a Q&A on the treatment of DORA-related costs and losses from ICT services in FINREP reports. Specifically, it addresses whether such expenses should be reported in FINREP template F 16.08 under the 'IT outsourcing' line item, particularly when attributable to outsourced ICT services falling within the scope of DORA.\n\nThe EBA clarifies that these costs and losses should be reported in the appropriate items of the income statement according to their nature and the classification used in the institution's public financial statements. Expenses paid to ICT third-party providers are to be reported under 'Other administrative expenses – IT outsourcing' in template F 16.08. Other expenses and losses are to be treated according to their specific nature (e.g., impairment on software assets, provisions, other operating expenses) and consistently with the accounting classification used in the public financial statements.\n\nThis clarification is relevant for credit institutions affected by DORA and outsourcing ICT services. It specifies the reporting obligations for costs and losses arising in connection with ICT third-party providers, ensuring consistent recording in FINREP reports, regardless of whether the loss event originates from the institution's own ICT systems or from an ICT third-party service provider."
         },
-        "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KORE307522026&psml=bsjrsprod.psml",
+        "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2026_7936",
+        "imp": "low"
+      },
+      {
+        "d": "12.10.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "bsi.bund.de",
+        "ti": {
+          "de": "Umstellung auf Post-Quanten-Kryptografie: Leitlinie zur nationalen Umsetzung der EU-Roadmap veröffentlicht",
+          "en": "Umstellung auf Post-Quanten-Kryptografie: Leitlinie zur nationalen Umsetzung der EU-Roadmap veröffentlicht"
+        },
+        "sl": "umstellung-auf-post-quanten-kryptografie-leitlinie-zur-nationalen-umsetzung-der",
+        "s": {
+          "de": "BMI, BMDS und BSI haben gemeinsam eine Leitlinie zur nationalen Umsetzung der EU-Roadmap für die Umstellung auf Post-Quanten-Kryptografie (PQC) veröffentlicht. Sie enthält einen Zeitplan, der mit der EU-Roadmap vom Juni 2025 im Einklang steht: Anwendungsfälle mit hohem Risiko sollen so früh wie möglich umgestellt werden, die Migration dieser Systeme soll spätestens Ende 2030 abgeschlossen sein. Bis 2035 soll die Umstellung für möglichst viele Systeme weitgehend abgeschlossen sein.\n\nEmpfohlen werden unter anderem verbindliche Fristen und klare Verantwortlichkeiten (u. a. Koordinierungsgremien bzw. verantwortliche Stellen), die Inventarisierung kryptografischer Verfahren und Schlüssel, die Berücksichtigung von PQC als Stand der Technik, die Bewertung des Quantenrisikos mit Verankerung im Risikomanagement sowie die frühzeitige Einbindung von Herstellern und Lieferketten. Systemarchitekturen, Beschaffung und Risikomanagement sollen zudem so gestaltet werden, dass kryptografische Verfahren und Einstellungen wie Schlüssellängen zügig und kontrolliert ausgetauscht werden können („Kryptoagilität“).\n\nDie Leitlinie richtet sich an Bundes-, Landes- und Kommunalverwaltungen sowie an Organisationen und Unternehmen, insbesondere Betreiber kritischer Infrastrukturen. Als Beispiele für auf Kryptografie angewiesene Bereiche nennt sie u. a. das Bankensystem. Die Leitlinie enthält Empfehlungen und bildet einen Orientierungsrahmen für öffentliche wie private Akteure.\n\nNach dem Auszug der Leitlinie sollte die initiale Vorbereitungs- und Planungsphase (PQC-Readiness) bis Ende 2026 abgeschlossen sein und es sollten erste Umstellungsschritte begonnen werden; bis 2030 sollen sämtliche Hochrisiko-Anwendungen umgestellt sein.",
+          "en": "BMI, BMDS and BSI have jointly published a guideline on the national implementation of the EU roadmap for the transition to post-quantum cryptography (PQC). It sets out a timeline consistent with the EU roadmap of June 2025: high-risk use cases should be migrated as early as possible, with migration of these systems completed by the end of 2030 at the latest. By 2035, the transition should be largely completed for as many systems as possible.\n\nThe recommendations include binding deadlines and clear responsibilities (including coordination bodies or responsible units), an inventory of cryptographic methods and keys, treating PQC as state of the art, assessing quantum risk and embedding it in risk management, and involving manufacturers and supply chains early. System architectures, procurement and risk management should also be designed so that cryptographic methods and settings such as key lengths can be replaced quickly and in a controlled manner (\"crypto-agility\").\n\nThe guideline is addressed to federal, state and municipal administrations as well as organisations and companies, in particular operators of critical infrastructure. It cites the banking system, among others, as an area that relies on cryptography. The guideline contains recommendations and provides an orientation framework for public and private actors.\n\nAccording to the guideline excerpt, the initial preparation and planning phase (PQC readiness) should be completed by the end of 2026 and first migration steps should begin; all high-risk applications are to be migrated by 2030."
+        },
+        "url": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261012_Leitlinie-PQC.html",
+        "imp": "medium"
+      },
+      {
+        "d": "23.09.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "esma.europa.eu",
+        "ti": {
+          "de": "ESMA legt neue Aufsichtspriorität für digitale Innovationen ab 2027 fest",
+          "en": "ESMA sets new supervisory priority on digital innovation from 2027"
+        },
+        "sl": "esma-sets-new-supervisory-priority-on-digital-innovation-from-2027",
+        "s": {
+          "de": "Die Europäische Wertpapier- und Marktaufsichtsbehörde (ESMA) führt ab 2027 eine neue strategische EU-weite Aufsichtspriorität (USSP) für digitale Innovationen ein. Ziel ist es, Innovationen zu fördern und gleichzeitig den Anlegerschutz sowie robuste Sicherheitsvorkehrungen zu gewährleisten. Die ESMA will sicherstellen, dass die Aufsichtsbehörden über das nötige Fachwissen und die Kapazitäten verfügen, um neue Technologien zu überwachen.\n\nDer anfängliche Fokus der Zusammenarbeit mit den nationalen zuständigen Behörden liegt auf der Nutzung von künstlicher Intelligenz und Tokenisierung durch beaufsichtigte Unternehmen. Die ESMA wird flexibel bleiben, um auf zukünftige technologische Entwicklungen reagieren zu können. Diese neue Priorität ergänzt die bereits seit 2025 bestehende USSP zur Cyber- und operationellen Resilienz.\n\nDie ESMA schließt in diesem Jahr die 2023 gestartete USSP zu ESG-Offenlegungen ab. USSPs sind Konvergenzinstrumente der ESMA, die auf Hochrisikobereiche von strategischer Bedeutung in der gesamten EU abzielen, um Aufsichtsressourcen auf die wichtigsten Risiken für Anlegerschutz, Finanzstabilität und das ordnungsgemäße Funktionieren der EU-Finanzmärkte zu lenken.",
+          "en": "The European Securities and Markets Authority (ESMA) is introducing a new Union Strategic Supervisory Priority (USSP) on digital innovation from 2027. The aim is to embrace innovation while protecting investors and maintaining strong safeguards. ESMA seeks to ensure that supervisors have the expertise and capacity to oversee the use of new technologies.\n\nInitially, in collaboration with National Competent Authorities, the focus will be on how supervised entities use artificial intelligence and tokenisation. ESMA will remain flexible to address future technological developments as they emerge. This new priority will run alongside the USSP on cyber and operational resilience, which has been in place since 2025.\n\nESMA is concluding the USSP on ESG disclosures, launched in 2023, this year. USSPs are ESMA’s convergence tools that address high-risk areas of strategic importance across the EU, helping to direct supervisory resources towards the most critical risks for investor protection, financial stability, and the orderly functioning of EU financial markets."
+        },
+        "url": "https://www.esma.europa.eu/press-news/esma-news/esma-sets-new-supervisory-priority-digital-innovation-2027",
+        "imp": "medium"
+      },
+      {
+        "d": "16.09.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "esma.europa.eu",
+        "ti": {
+          "de": "DORA: Operationelle Anweisungen zur Meldung von IKT-Vorfällen",
+          "en": "DORA incident reporting - operational instructions"
+        },
+        "sl": "dora-incident-reporting-operational-instructions",
+        "s": {
+          "de": "Dieses Dokument der ESMA enthält operationelle Anweisungen für die zuständigen Behörden zur Meldung schwerwiegender IKT-bezogener Vorfälle gemäß der DORA-Verordnung. Ziel ist es, die Datenqualität zu verbessern und die Konsistenz der Meldungen über verschiedene Jurisdiktionen hinweg zu fördern. Die Anweisungen basieren auf den Implementing Technical Standards (ITS) 2025/302 und den Regulatory Technical Standards (RTS) 2025/301 und 2024/1772, die die Meldeformulare, Verfahren, Inhalte, Fristen und Klassifizierungskriterien für IKT-Vorfälle festlegen.\n\nDie Anweisungen behandeln spezifische Aspekte wie die Verwendung der englischen Sprache für Meldungen an die ESAs, die einheitliche Angabe monetärer Felder in Tausendereinheiten und die korrekte Nutzung von Freitextfeldern. Weiterhin wird die Notwendigkeit der Einreichung von Abschlussberichten, die Vorgehensweise bei Korrekturmeldungen und die konsistente Verwendung eindeutiger Identifikatoren für Vorfälle betont. Auch die Kriterien für die Klassifizierung von Vorfällen als schwerwiegend und die geografische Verbreitung werden präzisiert.\n\nFinanzunternehmen, die unter DORA fallen, müssen nach der Erkennung eines als schwerwiegend eingestuften IKT-Vorfalls Informationen über den Vorfall an ihre zuständige Behörde melden. Diese Behörden wiederum benachrichtigen die ESAs unter Verwendung vordefinierter englischer Vorlagen. Die Anweisungen sollen regelmäßig aktualisiert werden, um Erfahrungen aus der Praxis zu berücksichtigen.",
+          "en": "This ESMA document provides operational instructions for competent authorities regarding the reporting of major ICT-related incidents under the DORA Regulation. The aim is to enhance data quality and promote greater consistency in reporting across jurisdictions. The instructions are based on Implementing Technical Standards (ITS) 2025/302 and Regulatory Technical Standards (RTS) 2025/301 and 2024/1772, which define reporting forms, procedures, content, timelines, and classification criteria for ICT incidents.\n\nThe instructions cover specific aspects such as the use of the English language for reports to the ESAs, the consistent reporting of monetary fields in thousands of units, and the correct use of free-text fields. Furthermore, the document emphasizes the necessity of submitting final reports, the procedure for correction reports, and the consistent use of unique identifiers for incidents. Criteria for classifying incidents as major and their geographical spread are also clarified.\n\nFinancial entities falling under DORA must report information on ICT-related incidents classified as major to their competent authority. These authorities, in turn, notify the ESAs using predefined English templates. The instructions will be updated regularly to incorporate practical experience."
+        },
+        "url": "https://www.esma.europa.eu/document/dora-incident-reporting-operational-instructions",
+        "imp": "medium"
+      },
+      {
+        "d": "10.09.2026",
+        "t": {
+          "de": "Gesetz",
+          "en": "Law"
+        },
+        "src": "recht.bund.de",
+        "ti": {
+          "de": "Verordnung zur Anpassung von Prüfungsberichtsverordnungen an DORA",
+          "en": "Regulation amending audit report regulations to incorporate DORA requirements"
+        },
+        "sl": "verordnung-zur-aenderung-der-wertpapierinstituts-pruefungsberichtsverordnung-und",
+        "s": {
+          "de": "Diese Verordnung ändert die Wertpapierinstituts-Prüfungsberichtsverordnung und die Schwarmfinanzierungsdienstleister-Prüfungsverordnung. Ziel ist es, die Vorgaben der Verordnung (EU) 2022/2554 (DORA) im Rahmen von Prüfungen zu berücksichtigen.\n\nDie Änderungen betreffen Wertpapierinstitute und Schwarmfinanzierungsdienstleister. Für diese Unternehmen bedeutet dies, dass ihre Prüfungen künftig die Anforderungen der DORA-Verordnung an die digitale operationale Resilienz einbeziehen müssen. Dies wird voraussichtlich Anpassungen in den Prüfprozessen und den zugehörigen Berichten erfordern.\n\nDie Verordnung wurde am 10.09.2026 im Bundesgesetzblatt veröffentlicht und trat am 26.08.2026 in Kraft.",
+          "en": "This regulation amends the Investment Firm Audit Report Regulation and the Crowdfunding Service Provider Audit Regulation. The aim is to incorporate the requirements of Regulation (EU) 2022/2554 (DORA) into audits.\n\nThe amendments affect investment firms and crowdfunding service providers. For these entities, this means that their audits will in future have to include the DORA regulation's requirements for digital operational resilience. This will likely necessitate adjustments to audit processes and related reports.\n\nThe regulation was published in the Federal Law Gazette on 10.09.2026 and entered into force on 26.08.2026."
+        },
+        "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/256",
+        "imp": "high"
+      },
+      {
+        "d": "25.08.2026",
+        "t": {
+          "de": "Leitlinien",
+          "en": "Guidelines"
+        },
+        "src": "esma.europa.eu",
+        "ti": {
+          "de": "Compliance-Tabelle zu den gemeinsamen DORA-Leitlinien für IKT-Kosten und -Verluste (ESMA75-1012365701-566)",
+          "en": "Compliance Table on Joint DORA Guidelines for ICT Costs and Losses (ESMA75-1012365701-566)"
+        },
+        "sl": "compliance-table-on-the-joint-guidelines-on-costs-and-losses-under-dora",
+        "s": {
+          "de": "Dieses Dokument ist eine Compliance-Tabelle zu den gemeinsamen Leitlinien der Europäischen Aufsichtsbehörden (ESAs) zur Schätzung der aggregierten jährlichen Kosten und Verluste, die durch schwerwiegende IKT-bezogene Vorfälle gemäß der DORA-Verordnung (EU) 2022/2554 (JC/GL/2024/34) verursacht werden.\n\nDie Tabelle listet auf, welche nationalen zuständigen Behörden (z.B. FMA Österreich, BaFin Deutschland, AMF Frankreich) diese Leitlinien einhalten oder beabsichtigen, sie einzuhalten. Einige Behörden geben zusätzliche Informationen zu ihrer Umsetzung an, wie die Veröffentlichung auf ihren Websites, die Integration in Aufsichtsverfahren oder die Entwicklung spezifischer nationaler Anweisungen und Formulare zur Berichterstattung.\n\nDie Leitlinien sind ab dem 19. Mai 2025 anwendbar. Mehrere nationale Behörden haben bereits Maßnahmen zur Umsetzung ergriffen oder planen diese, um die Anforderungen der DORA-Verordnung bezüglich der Meldung von Kosten und Verlusten aus IKT-Vorfällen zu erfüllen.",
+          "en": "This document is a compliance table for the Joint Guidelines of the European Supervisory Authorities (ESAs) on the estimation of aggregated annual costs and losses caused by major ICT-related incidents under the DORA Regulation (EU) 2022/2554 (JC/GL/2024/34).\n\nThe table lists which national competent authorities (e.g., FMA Austria, BaFin Germany, AMF France) comply or intend to comply with these guidelines. Some authorities provide additional information on their implementation, such as publication on their websites, integration into supervisory procedures, or the development of specific national instructions and forms for reporting.\n\nThe guidelines are applicable from May 19, 2025. Several national authorities have already taken or plan to take measures for implementation to meet the DORA Regulation's requirements regarding the reporting of costs and losses from ICT incidents."
+        },
+        "url": "https://www.esma.europa.eu/document/compliance-table-joint-guidelines-costs-and-losses-under-dora",
         "imp": "low",
-        "refnum": "ECLI:DE:BGH:2026:031126BXIZB8.25.0"
+        "eff": "27.08.2026",
+        "refnum": "ESMA75-1012365701-566"
       },
       {
-        "d": "30.09.2026",
+        "d": "31.07.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "esma.europa.eu",
+        "ti": {
+          "de": "EBA, EIOPA und ESMA fordern verbesserte Governance und konsistente Aufsicht zur Minderung von IKT-Risiken durch KI-Modelle im EU-Finanzsektor",
+          "en": "EBA, EIOPA and ESMA call for enhanced governance and consistent supervision to mitigate ICT risks from frontier AI models in the EU financial sector"
+        },
+        "sl": "eba-eiopa-and-esma-call-for-enhanced-governance-and-consistent-supervision-to-mi",
+        "s": {
+          "de": "Die Europäischen Aufsichtsbehörden (EBA, EIOPA und ESMA – ESAs) fordern einen sektorübergreifenden, risikobasierten und konsistenten Aufsichtsansatz zur Minderung von IKT-Risiken, die von „Frontier AI“-Modellen ausgehen. Die Erklärung berücksichtigt bestehende regulatorische Anforderungen sowie Veröffentlichungen anderer Behörden wie der Europäischen Kommission, des ESRB und der ENISA.\n\nDie ESAs skizzieren Maßnahmen, die Finanzunternehmen dabei helfen sollen, ihre operationelle Resilienz gegenüber Cyberrisiken im Zusammenhang mit „Frontier AI“-Modellen zu stärken. Besonderes Augenmerk liegt auf der Prävention, Erkennung und dem Management dieser Risiken. Finanzunternehmen sollen robuste Governance- und Risikomanagementrahmen implementieren.\n\nDie ESAs ermutigen Finanzunternehmen und zuständige Behörden, die Erklärung als Grundlage für den Aufsichtsdialog zu nutzen. Dies soll dazu beitragen, die Widerstandsfähigkeit des EU-Finanzsystems gegenüber Risiken durch „Frontier AI“-Technologien zu gewährleisten. Die Erklärung informiert auch über laufende und geplante DORA-Aufsichtsaktivitäten für kritische IKT-Drittanbieter (CTPPs).",
+          "en": "The European Supervisory Authorities (EBA, EIOPA, and ESMA – ESAs) are calling for a cross-sectoral, risk-based, and consistent supervisory approach to mitigate ICT risks stemming from frontier AI models. The statement considers existing regulatory requirements and publications from other authorities such as the European Commission, ESRB, and ENISA.\n\nThe ESAs outline measures to help financial entities strengthen their operational resilience against cyber risks linked to frontier AI models. Particular emphasis is placed on the prevention, detection, and management of these risks. Financial entities should implement robust governance and risk management frameworks.\n\nThe ESAs encourage both financial entities and competent authorities to use the statement as a basis for supervisory dialogue. This approach aims to ensure the EU financial system remains resilient against risks driven by frontier AI technologies. The statement also provides updates on ongoing and planned DORA oversight activities for critical ICT third-party providers (CTPPs)."
+        },
+        "url": "https://www.esma.europa.eu/press-news/esma-news/eba-eiopa-and-esma-call-enhanced-governance-and-consistent-supervision",
+        "imp": "medium"
+      },
+      {
+        "d": "31.07.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "esma.europa.eu",
+        "ti": {
+          "de": "ESAs-Stellungnahme zu IKT-Risiken durch Frontier AI-Modelle (JC 2026 25)",
+          "en": "ESAs' Statement on ICT Risks from Frontier AI Models (JC 2026 25)"
+        },
+        "sl": "esas-statement-toward-a-consistent-and-risk-based-approach-for-ict-risks-from-fr",
+        "s": {
+          "de": "Die Europäischen Aufsichtsbehörden (ESAs) haben eine Stellungnahme zu einem konsistenten und risikobasierten Ansatz für IKT-Risiken durch „Frontier AI“-Modelle veröffentlicht. Diese Modelle, die an der Spitze der KI-Entwicklung stehen, bergen neue Herausforderungen für die operationelle Resilienz von Finanzunternehmen. Die Stellungnahme betont die Notwendigkeit, bestehende IKT-Risikomanagementrahmen anzupassen, um diesen neuen Bedrohungen zu begegnen.\n\nFinanzinstitute müssen ihre Präventions-, Detektions- und Managementstrategien für Cyberrisiken überdenken. Dazu gehören die kontinuierliche Aktualisierung von IT-Inventaren, die Implementierung von „Secure-by-Design“-Prinzipien, verbesserte Überwachungsprozesse und die Anpassung von Risikomanagement-Frameworks an KI-gestützte Bedrohungen. Auch die Schulung des Managements und der Mitarbeiter im Bereich Cybersicherheit muss weiterentwickelt werden, um eine proaktivere Haltung zu fördern.\n\nDie Stellungnahme fordert eine Weiterentwicklung der Cybersicherheitsstrategien, um auf KI-gestützte Angriffe reagieren zu können. Dies beinhaltet die Integration automatisierter Sicherheitskontrollen in Entwicklungsprozesse und die Berücksichtigung neuer oder verstärkter Risiken durch KI-Modelle, einschließlich der Abhängigkeiten von Drittanbietern und Open-Source-Gemeinschaften.",
+          "en": "The European Supervisory Authorities (ESAs) have issued a statement on a consistent and risk-based approach to ICT risks arising from frontier AI models. These cutting-edge AI models pose new challenges to the operational resilience of financial entities. The statement emphasizes the need to adapt existing ICT risk management frameworks to address these emerging threats.\n\nFinancial institutions must re-evaluate their cyber risk prevention, detection, and management strategies. This includes continuously updating IT inventories, implementing secure-by-design principles, enhancing monitoring processes, and adapting risk management frameworks to AI-assisted threats. Cybersecurity awareness training for management and staff also needs to evolve to foster a more proactive mindset.\n\nThe statement calls for the evolution of cybersecurity strategies to respond to AI-enhanced attacks. This involves integrating automated security controls into development processes and considering new or heightened risks from AI models, including dependencies on third-party providers and open-source communities."
+        },
+        "url": "https://www.esma.europa.eu/document/esas-statement-toward-consistent-and-risk-based-approach-ict-risks-frontier-ai-models",
+        "imp": "medium"
+      },
+      {
+        "d": "23.07.2025",
+        "t": {
+          "de": "Konsultation",
+          "en": "Consultation"
+        },
+        "src": "bafin.de",
+        "ti": {
+          "de": "Konsultation zur Anpassung der PrüfV wegen DORA, Taxonomie und Offenlegungsverordnung (Konsultation 14/2025)",
+          "en": "Consultation on the amendment of the PrüfV due to DORA, Taxonomy, and Disclosure Regulations (Consultation 14/2025)"
+        },
+        "sl": "konsultation-14-2025-entwurf-einer-aenderungsverordnung-zur-anpassung-der-pruefv",
+        "s": {
+          "de": "Die BaFin konsultiert einen Entwurf zur Änderung der Prüfungsberichteverordnung (PrüfV). Ziel ist die Konkretisierung der Berichtspflichten für Abschlussprüfer im Zusammenhang mit der EU-Offenlegungsverordnung, der EU-Taxonomieverordnung und der DORA-Verordnung.\n\nDie Anpassung der PrüfV soll sicherstellen, dass die BaFin ausreichend detaillierte Informationen über die Prüfungsergebnisse erhält, um ihren Aufsichtspflichten nachkommen zu können. Hierfür werden die §§ 40a und 40b PrüfV neu eingeführt, die spezifische Anforderungen an die Prüfungsberichterstattung zu diesen neuen Regelwerken festlegen.\n\nDie neuen Vorgaben sollen erstmals auf den Prüfungsbericht für Geschäftsjahre angewendet werden, die nach dem 31. Dezember 2024 beginnen. Stellungnahmen zum Entwurf können bis zum 12. August 2025 eingereicht werden.",
+          "en": "BaFin is consulting on a draft amendment to the German Audit Report Regulation (PrüfV). The aim is to specify the reporting obligations for auditors in connection with the EU Disclosure Regulation, the EU Taxonomy Regulation, and the DORA Regulation.\n\nThe amendment to the PrüfV is intended to ensure that BaFin receives sufficiently detailed information on audit results to fulfill its supervisory duties. For this purpose, new sections 40a and 40b PrüfV are introduced, which set specific requirements for audit reporting on these new regulatory frameworks.\n\nThe new provisions are to be applied for the first time to audit reports for financial years beginning after December 31, 2024. Comments on the draft can be submitted until August 12, 2025."
+        },
+        "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Konsultation/2025/kon_14_2025_entwurf_aenderungsverordnung_zur_pruefv_va.html",
+        "imp": "high",
+        "refnum": "Konsultation 14/2025"
+      },
+      {
+        "d": "17.01.2025",
         "t": {
           "de": "Rundschreiben",
           "en": "Circular"
         },
         "src": "bafin.de",
         "ti": {
-          "de": "Pensionskassen/-fonds: Mitteilung des Sicherungsfalls beim Arbeitgeber (RS 13/2026 VA)",
-          "en": "Pensionskassen/pension funds: reporting employer insolvency events (Circular 13/2026 VA)"
+          "de": "Bankaufsichtliche Anforderungen an die IT (BAIT) – Aktualisierung (Rundschreiben 10/2017)",
+          "en": "Banking Supervisory Requirements for IT (BAIT) – Update (Circular 10/2017)"
         },
-        "sl": "rundschreiben-13-2026-va",
+        "sl": "rundschreiben-10-2017-ba-bankaufsichtliche-anforderungen-an-die-it-bait",
         "s": {
-          "de": "Das BaFin-Rundschreiben 13/2026 (VA) beschreibt, was die Aufsicht erwartet, wenn eine Pensionskasse den Sicherungsfall bei einem Arbeitgeber mitteilt, dessen Versorgungszusage sie durchführt. Nach § 9 Abs. 3a Satz 1 BetrAVG ist die verantwortliche Aufsichtsbehörde und der PSVaG unverzüglich zu informieren und die Auswirkung auf die Pensionskasse zu beschreiben. Die BaFin erwartet, ohne schuldhaftes Zögern zunächst den Sicherungsfall und die bereits vorliegenden Informationen zu den Auswirkungen zu erhalten. Das Rundschreiben ersetzt die bisherige gleichnamige Aufsichtsmitteilung.\n\nEs richtet sich an Pensionskassen und, bei versicherungsförmigen Pensionsplänen, entsprechend an Pensionsfonds. Sind bei einem Pensionsfonds nicht versicherungsförmige Pläne betroffen, ist keine Mitteilung erforderlich, weil Vermögen und Verbindlichkeiten kraft Gesetzes auf den PSVaG übergehen. Zu verwenden ist das Formular „Meldung des Sicherungsfalls bei einem Arbeitgeber“, das an das zuständige Aufsichtsreferat geht. Der PSVaG bittet um eine Kopie des ausgefüllten Dokuments, und die BaFin kann weitere Informationen anfordern.\n\nDas Rundschreiben gilt ab dem 30.09.2026. Fehlende Angaben sollen schnellstmöglich nachgeliefert werden. Das Anschreiben zur Mitteilung soll dann den Zeithorizont der Nachlieferung und eine Begründung für die Verzögerung enthalten.",
-          "en": "BaFin Circular 13/2026 (VA) sets out the supervisor's expectations for a Pensionskasse reporting an insolvency insurance event (Sicherungsfall) at an employer whose pension commitment it administers. Under section 9(3a) sentence 1 BetrAVG, it must immediately notify the competent supervisory authority and the PSVaG, the insolvency insurance institution, and describe the impact on the Pensionskasse. BaFin expects to be told without culpable delay about the event and to receive the information on its effects that is already available. The circular replaces the previous supervisory notice of the same name.\n\nIt applies to Pensionskassen and, correspondingly, to Pensionsfonds with insurance-type pension plans. No notification is required where a Pensionsfonds' non-insurance-type plans are affected, because the assets and liabilities pass to the PSVaG by operation of law. The form “Meldung des Sicherungsfalls bei einem Arbeitgeber” must be used and sent to the responsible BaFin supervisory section. The PSVaG asks for a copy of the completed document, and BaFin may request further information.\n\nThe circular applies from 30 September 2026. Any missing information should be submitted as soon as possible. In that case, the cover letter should state the timeframe for the follow-up submission and the reason for the delay."
+          "de": "Das Rundschreiben 10/2017 (BA) der BaFin, bekannt als BAIT, legt einen flexiblen und praxisnahen Rahmen für die technisch-organisatorische Ausstattung von Instituten fest. Es konzentriert sich dabei auf das Management von IT-Ressourcen, das Informationsrisikomanagement und das Informationssicherheitsmanagement. Zudem präzisiert es die Anforderungen des § 25b KWG bezüglich der Auslagerung von Aktivitäten und Prozessen.\n\nDie BAIT konkretisiert die Anforderungen der MaRisk im Bereich der IT und gilt für alle Kredit- und Finanzdienstleistungsinstitute in Deutschland. Ab dem 17. Januar 2025 sind Institute, die ein IKT-Risikomanagement nach Art. 5-15 oder Art. 16 der DORA-Verordnung betreiben müssen, von diesem Rundschreiben ausgenommen. Die Geschäftsleitung ist für die Festlegung und Anpassung einer konsistenten IT-Strategie und IT-Governance verantwortlich, die auch die Informationssicherheit und das IT-Notfallmanagement umfasst.\n\nDie aktualisierte Fassung des Rundschreibens tritt am 17. Januar 2025 in Kraft. Institute sollten ihre IT-Strategien und -Prozesse entsprechend den präzisierten Anforderungen überprüfen und anpassen, insbesondere im Hinblick auf die IT-Governance, das Informationsrisikomanagement und die operative Informationssicherheit.",
+          "en": "BaFin's Circular 10/2017 (BA), known as BAIT, establishes a flexible and practical framework for the technical and organizational setup of institutions. It focuses on IT resource management, information risk management, and information security management. Furthermore, it clarifies the requirements of Section 25b KWG regarding the outsourcing of activities and processes.\n\nBAIT specifies the IT-related requirements of MaRisk and applies to all credit institutions and financial service institutions in Germany. As of January 17, 2025, institutions that are required to implement ICT risk management according to Articles 5-15 or Article 16 of the DORA Regulation are exempt from this circular. The management board is responsible for defining and adapting a consistent IT strategy and IT governance, which also includes information security and IT emergency management.\n\nThe updated version of the circular comes into effect on January 17, 2025. Institutions should review and adjust their IT strategies and processes in accordance with the clarified requirements, particularly concerning IT governance, information risk management, and operational information security."
         },
-        "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Rundschreiben/2026/rs_13_2026_mitteilung_sicherungsfall_va.html",
+        "url": "https://www.bafin.de/SharedDocs/Downloads/DE/Rundschreiben/dl_rs_1710_ba_BAIT.html",
         "imp": "high",
-        "refnum": "13/2026"
+        "refnum": "Rundschreiben 10/2017"
       },
       {
-        "d": "11.04.2025",
+        "d": "09.10.2024",
         "t": {
           "de": "Mitteilung",
           "en": "Statement"
         },
         "src": "bafin.de",
         "ti": {
-          "de": "Leistungsanträge in der Versicherungsbranche: BaFin erwartet grundsätzlich eine Bearbeitung innerhalb eines Monats",
-          "en": "Leistungsanträge in der Versicherungsbranche: BaFin erwartet grundsätzlich eine Bearbeitung innerhalb eines Monats"
+          "de": "BaFin-Umsetzungshinweise zu DORA für IKT-Risikomanagement",
+          "en": "BaFin Implementation Guidance on DORA for ICT Risk Management"
         },
-        "sl": "leistungsantraege-in-der-versicherungsbranche-bafin-erwartet-grundsaetzlich-eine",
+        "sl": "bafin-veroeffentlicht-umsetzungshinweise-zu-dora",
         "s": {
-          "de": "Die BaFin erwartet von Versicherungsunternehmen, dass Leistungsanträge von Verbrauchern grundsätzlich innerhalb eines Monats abschließend bearbeitet werden. Dies basiert auf § 14 Abs. 1 VVG, wonach Geldleistungen fällig werden, sobald die notwendigen Erhebungen zur Feststellung des Versicherungsfalles und des Leistungsumfangs abgeschlossen sind.\n\nDie BaFin betont, dass eine ordnungsgemäße Geschäftsorganisation gemäß § 23 Abs. 1 Satz 1 VAG die fristgerechte Erfüllung von Ansprüchen beinhaltet. Mangelnde Personalressourcen oder erhöhtes Schadenaufkommen sind keine Gründe für dauerhaft verzögerte Bearbeitung. In komplexeren Fällen, wie bei Personenschäden, können längere Bearbeitungszeiten angemessen sein, etwa wenn Sachverständigengutachten oder medizinische Untersuchungen erforderlich sind.\n\nSollten Leistungsverzögerungen Missstände begründen, kann die BaFin gemäß § 298 Abs. 1 VAG aufsichtsrechtliche Maßnahmen ergreifen, um diese zu vermeiden oder zu beseitigen. Ein Missstand liegt vor, wenn das Verhalten den Aufsichtszielen des § 294 Abs. 2 VAG widerspricht.",
-          "en": "The BaFin expects insurance companies to generally process consumer benefit claims within one month. This is based on Section 14 (1) of the German Insurance Contract Act (VVG), which states that monetary benefits become due once the necessary investigations to determine the insured event and the scope of the benefit have been completed.\n\nThe BaFin emphasizes that proper business organization, in accordance with Section 23 (1) sentence 1 of the German Insurance Supervision Act (VAG), includes the timely fulfillment of claims. Insufficient personnel resources or an increased claims volume are not valid reasons for persistently delayed processing. In more complex cases, such as personal injury claims, longer processing times may be appropriate, for example, if expert opinions or medical examinations are required.\n\nShould delays in benefit payments constitute grievances, the BaFin may take supervisory measures under Section 298 (1) VAG to prevent or remedy them. A grievance exists if the conduct contradicts the supervisory objectives of Section 294 (2) VAG."
+          "de": "Die BaFin hat Umsetzungshinweise zum Digital Operational Resilience Act (DORA) veröffentlicht. Diese nicht-verpflichtende Aufsichtsmitteilung soll Banken und Versicherer bei der Implementierung der DORA-Anforderungen an das IKT-Risikomanagement und das IKT-Drittparteienrisikomanagement unterstützen.\n\nDie Hinweise vergleichen die DORA-Anforderungen mit den bestehenden bank- und versicherungsaufsichtlichen Anforderungen an die IT (BAIT und VAIT) und identifizieren Handlungsbedarfe. Sie enthalten auch eine Übersicht der Mindestvertragsinhalte für Vereinbarungen mit IKT-Drittdienstleistern. Die Ergebnisse sind in der Regel auch auf Kapitalverwaltungsgesellschaften (KAIT) sowie Zahlungs- und E-Geld-Institute (ZAIT) übertragbar.\n\nAb dem 17. Januar 2025 müssen die meisten beaufsichtigten Unternehmen DORA anwenden. Die BaFin beabsichtigt, die Rundschreiben BAIT, VAIT, ZAIT und KAIT aufzuheben, da sich viele Anforderungen mit DORA decken.",
+          "en": "The BaFin has published implementation guidance on the Digital Operational Resilience Act (DORA). This non-binding supervisory statement aims to support banks and insurers in implementing DORA's requirements for ICT risk management and ICT third-party risk management.\n\nThe guidance compares DORA's requirements with the existing banking and insurance supervisory requirements for IT (BAIT and VAIT) and identifies areas for action. It also includes an overview of minimum contractual contents for agreements with ICT third-party service providers. The findings are generally transferable to capital management companies (KAIT) and payment and e-money institutions (ZAIT).\n\nFrom January 17, 2025, most supervised entities must apply DORA. The BaFin intends to repeal the circulars BAIT, VAIT, ZAIT, and KAIT, as many of their requirements overlap with DORA."
         },
-        "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Aufsichtsmitteilung/2025/aufsichtsmitteilung_250411_Leistungsantraege_va.html",
-        "imp": "medium"
-      }
-    ],
-    "sonstige": [
-      {
-        "d": "03.12.2026",
-        "t": {
-          "de": "Urteil",
-          "en": "Court decision"
-        },
-        "src": "eur-lex.europa.eu",
-        "ti": {
-          "de": "Ausschlussklauseln in der Kfz-Haftpflicht gegenüber Geschädigten (C-17/25)",
-          "en": "CJEU judgment on motor liability insurance: insurer's recourse and exclusion clauses (C-17/25)"
-        },
-        "sl": "eugh-c-17-25-ls-u-a-gegen-societa-cattolica-di-assicurazione-spa",
-        "s": {
-          "de": "Der EuGH (Vierte Kammer) hat über ein Vorabentscheidungsersuchen der Corte suprema di cassazione (Italien) zur Auslegung von Art. 2 Abs. 1 der Zweiten Kraftfahrzeug-Haftpflichtrichtlinie 84/5/EWG entschieden. Hintergrund ist eine Regressklage eines Kraftfahrzeug-Haftpflichtversicherers (Società Cattolica di Assicurazione SpA) gegen die Erben einer bei einem Verkehrsunfall verstorbenen Person. Der Versicherer verlangt Erstattung der gezahlten und noch zu zahlenden Entschädigung. Im Kern geht es um eine Ausschlussklausel in der Versicherungspolice und darum, ob sich der Regressgegner erst im Stadium der Kassationsbeschwerde auf deren relative Unwirksamkeit berufen kann, was das nationale Recht als unzulässig ansieht (Grundsatz der Rechtskraft, Grundsatz der Effektivität). Der vorliegende Auszug enthält nur Rahmen und Verfahrensgang; die Antwort des Gerichtshofs auf die Vorlagefragen ist darin nicht enthalten.\n\nRelevant ist die Entscheidung für Kraftfahrzeug-Haftpflichtversicherer und für Versicherte bei Regressforderungen aufgrund von Ausschlussklauseln. Art. 2 Abs. 1 der Zweiten Richtlinie bestimmt, dass bestimmte Ausschlussklauseln (etwa bei nicht ermächtigten Fahrern, fehlendem Führerschein oder mangelhaftem Fahrzeugzustand) gegenüber geschädigten Dritten als wirkungslos gelten. Nach dem siebten Erwägungsgrund sollen sich die Wirkungen solcher Klauseln auf das Verhältnis zwischen Versicherer und Verantwortlichem beschränken. Das italienische Recht (Art. 18 Abs. 2 des Gesetzes Nr. 990/1969) räumt dem Versicherer ein Rückgriffsrecht gegen den Versicherten ein, soweit er aus dem Vertrag zur Leistungsverweigerung oder -kürzung berechtigt gewesen wäre. Die Richtlinien 72/166/EWG und 84/5/EWG bleiben nach dem Urteil für den maßgeblichen Zeitpunkt des Ausgangsrechtsstreits anwendbar, obwohl sie durch die Richtlinie 2009/103/EG aufgehoben wurden.\n\nDas Urteil trägt das Datum 03.12.2026 und liegt in vorläufiger Fassung vor.",
-          "en": "The Court of Justice (Fourth Chamber) ruled on a request for a preliminary ruling from the Corte suprema di cassazione (Italy) concerning the interpretation of Art. 2(1) of the Second Motor Insurance Directive 84/5/EEC. The background is a recourse action by a motor liability insurer (Società Cattolica di Assicurazione SpA) against the heirs of a person killed in a road accident. The insurer seeks reimbursement of compensation already paid and still to be paid. At its core, the case concerns an exclusion clause in the insurance policy and whether the defendant in the recourse action may invoke its relative invalidity only at the stage of the appeal on points of law, which national law treats as inadmissible (principle of res judicata, principle of effectiveness). The excerpt available contains only the legal framework and procedural history; the Court's answer to the questions referred is not included.\n\nThe decision is relevant for motor liability insurers and for policyholders facing recourse claims based on exclusion clauses. Art. 2(1) of the Second Directive provides that certain exclusion clauses (e.g. unauthorised drivers, no driving licence, failure to meet legal obligations on vehicle condition and safety) are deemed void as against injured third parties. According to the seventh recital, the effects of such clauses are to be limited to the relationship between the insurer and the person responsible. Italian law (Art. 18(2) of Law No. 990/1969) gives the insurer a right of recourse against the insured to the extent that the insurer would have been entitled under the contract to refuse or reduce its performance. According to the judgment, Directives 72/166/EEC and 84/5/EEC remain applicable at the relevant time of the main proceedings, even though they were repealed by Directive 2009/103/EC.\n\nThe judgment is dated 03.12.2026 and is available in a provisional version."
-        },
-        "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:62025CJ0017",
-        "imp": "medium",
-        "refnum": "C-17/25"
-      },
-      {
-        "d": "19.11.2026",
-        "t": {
-          "de": "Urteil",
-          "en": "Court decision"
-        },
-        "src": "eur-lex.europa.eu",
-        "ti": {
-          "de": "Herabsetzung der Regressforderung eines Kfz-Versicherers gegen Fahrer unter Drogeneinfluss (C-29/25)",
-          "en": "CJEU lacks jurisdiction: motor insurer's recourse after drug-impaired driving (C-29/25)"
-        },
-        "sl": "eugh-c-29-25-kooperativa-poistovna-a-s-vienna-insurance-group-gegen-o-a",
-        "s": {
-          "de": "Das Vorabentscheidungsersuchen des Krajský súd v Prešove betrifft die obligatorische Kraftfahrzeug-Haftpflichtversicherung und die Richtlinie 2009/103/EG. Im Ausgangsfall geht es um die Regressklage eines Versicherers gegen den Versicherungsnehmer, der unter dem Einfluss eines Betäubungsmittels gefahren war und einen Verkehrsunfall verursacht hatte. Nach nationaler Regelung und Rechtsprechung darf das Gericht den vom Versicherer geforderten Betrag nicht herabsetzen. Als unionsrechtliche Bezugspunkte nennt der Teaser zudem Art. 17 und 47 der Charta der Grundrechte der Europäischen Union sowie den Äquivalenzgrundsatz.\n\nDer Teaser weist als Ergebnis die Unzuständigkeit des Gerichtshofs aus. Eine inhaltliche Vorgabe des EuGH dazu, ob ein solcher Regressbetrag gerichtlich herabgesetzt werden können muss, lässt sich daraus nicht ableiten. Thematisch relevant ist die Rechtssache vor allem für Kfz-Haftpflichtversicherer im Zusammenhang mit Regressforderungen gegen Versicherungsnehmer. Die Gründe für die Unzuständigkeit werden im vorliegenden Text nicht erläutert.",
-          "en": "The request for a preliminary ruling from the Krajský súd v Prešove concerns compulsory motor vehicle liability insurance and Directive 2009/103/EC. The main proceedings involve an insurer's recourse action against a policyholder who caused a road accident while driving under the influence of a narcotic drug. Under national legislation and case law, the court may not reduce the amount claimed by the insurer. The teaser also cites Articles 17 and 47 of the Charter of Fundamental Rights of the European Union and the principle of equivalence.\n\nThe outcome stated in the teaser is that the Court of Justice lacks jurisdiction. It therefore provides no basis for concluding that the CJEU requires courts to be able to reduce such a recourse amount, or that it does not. In terms of subject matter, the case is mainly relevant to motor liability insurers in connection with recourse claims against policyholders. The text provided does not explain why the Court lacks jurisdiction."
-        },
-        "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:62025CJ0029",
-        "imp": "low",
-        "refnum": "C-29/25"
-      },
-      {
-        "d": "05.11.2026",
-        "t": {
-          "de": "Urteil",
-          "en": "Court decision"
-        },
-        "src": "eur-lex.europa.eu",
-        "ti": {
-          "de": "Pflicht zur Kontoinformation bei europäischem Kontenpfändungsbeschluss (C-716/24)",
-          "en": "CJEU: Account preservation – third-country insolvency and account information (C-716/24)"
-        },
-        "sl": "eugh-c-716-24-vorlage-zur-vorabentscheidung-justizielle-zusammenarbeit-in-zivils",
-        "s": {
-          "de": "Der EuGH (Vierte Kammer) hat am 05.11.2026 in der Rechtssache C-716/24 über ein Vorabentscheidungsersuchen des OLG Frankfurt am Main zur Verordnung (EU) Nr. 655/2014 (Europäischer Beschluss zur vorläufigen Kontenpfändung) geurteilt. Es geht zum einen um den Ausschluss nach Art. 2 Abs. 2 Buchst. c für Forderungen gegen Schuldner in Insolvenz- oder ähnlichen Verfahren, hier mit Blick auf ein in einem Drittstaat eröffnetes Insolvenzverfahren. Zum anderen geht es darum, wie Gläubiger einen Antrag auf Einholung von Kontoinformationen nach Art. 14 begründen müssen und welche Gesichtspunkte dabei relevant sind, auch im Hinblick auf starke wirtschaftliche Verbindungen des Schuldners zum betreffenden Mitgliedstaat. Der vorliegende Auszug enthält die Antworten des Gerichtshofs nicht.\n\nIm Ausgangsfall will eine in Deutschland wohnende Gläubigerin Verluste aus Online-Glücksspielen vollstrecken, zu deren Erstattung die DX NV, eine Gesellschaft nach dem Recht von Curaçao, verurteilt wurde. Sie beantragt Informationen über vermutete Konten der Gesellschaft in Zypern und deren vorläufige Pfändung. Das Urteil betrifft ein Instrument, mit dem Gelder auf in Mitgliedstaaten geführten Bankkonten gesichert werden können, und ist damit vor allem für kontoführende Institute sowie für Unternehmen von Interesse, die Forderungen grenzüberschreitend durchsetzen.",
-          "en": "On 05.11.2026, the CJEU (Fourth Chamber) ruled in Case C-716/24 on a request for a preliminary ruling from the Higher Regional Court of Frankfurt am Main concerning Regulation (EU) No 655/2014 (European Account Preservation Order). One issue is the exclusion under Art. 2(2)(c) of claims against debtors subject to insolvency or similar proceedings, here with regard to insolvency proceedings opened in a third country. The other is how creditors must substantiate a request for account information under Art. 14 and which factors are relevant, including with regard to strong economic links between the debtor and the Member State concerned. The available excerpt does not contain the Court's answers.\n\nIn the main proceedings, a creditor resident in Germany seeks to enforce a decision ordering DX NV, a company incorporated under the law of Curaçao, to reimburse losses from online gambling. She requests information on accounts the company is presumed to hold in Cyprus and a preservation order covering them. The judgment concerns an instrument for preserving funds in bank accounts held in Member States. It is therefore mainly of interest to account-holding institutions and to companies enforcing claims across borders."
-        },
-        "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:62024CJ0716",
-        "imp": "medium",
-        "refnum": "C-716/24"
+        "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Aufsichtsmitteilung/2024/Aufsichtsmitteilung_Umsetzungshinweise_DORA.html",
+        "imp": "high"
       }
     ],
     "brrd": [
@@ -2518,6 +2608,169 @@
         "imp": "low"
       }
     ],
+    "sonstige": [
+      {
+        "d": "03.12.2026",
+        "t": {
+          "de": "Urteil",
+          "en": "Court decision"
+        },
+        "src": "eur-lex.europa.eu",
+        "ti": {
+          "de": "Ausschlussklauseln in der Kfz-Haftpflicht gegenüber Geschädigten (C-17/25)",
+          "en": "CJEU judgment on motor liability insurance: insurer's recourse and exclusion clauses (C-17/25)"
+        },
+        "sl": "eugh-c-17-25-ls-u-a-gegen-societa-cattolica-di-assicurazione-spa",
+        "s": {
+          "de": "Der EuGH (Vierte Kammer) hat über ein Vorabentscheidungsersuchen der Corte suprema di cassazione (Italien) zur Auslegung von Art. 2 Abs. 1 der Zweiten Kraftfahrzeug-Haftpflichtrichtlinie 84/5/EWG entschieden. Hintergrund ist eine Regressklage eines Kraftfahrzeug-Haftpflichtversicherers (Società Cattolica di Assicurazione SpA) gegen die Erben einer bei einem Verkehrsunfall verstorbenen Person. Der Versicherer verlangt Erstattung der gezahlten und noch zu zahlenden Entschädigung. Im Kern geht es um eine Ausschlussklausel in der Versicherungspolice und darum, ob sich der Regressgegner erst im Stadium der Kassationsbeschwerde auf deren relative Unwirksamkeit berufen kann, was das nationale Recht als unzulässig ansieht (Grundsatz der Rechtskraft, Grundsatz der Effektivität). Der vorliegende Auszug enthält nur Rahmen und Verfahrensgang; die Antwort des Gerichtshofs auf die Vorlagefragen ist darin nicht enthalten.\n\nRelevant ist die Entscheidung für Kraftfahrzeug-Haftpflichtversicherer und für Versicherte bei Regressforderungen aufgrund von Ausschlussklauseln. Art. 2 Abs. 1 der Zweiten Richtlinie bestimmt, dass bestimmte Ausschlussklauseln (etwa bei nicht ermächtigten Fahrern, fehlendem Führerschein oder mangelhaftem Fahrzeugzustand) gegenüber geschädigten Dritten als wirkungslos gelten. Nach dem siebten Erwägungsgrund sollen sich die Wirkungen solcher Klauseln auf das Verhältnis zwischen Versicherer und Verantwortlichem beschränken. Das italienische Recht (Art. 18 Abs. 2 des Gesetzes Nr. 990/1969) räumt dem Versicherer ein Rückgriffsrecht gegen den Versicherten ein, soweit er aus dem Vertrag zur Leistungsverweigerung oder -kürzung berechtigt gewesen wäre. Die Richtlinien 72/166/EWG und 84/5/EWG bleiben nach dem Urteil für den maßgeblichen Zeitpunkt des Ausgangsrechtsstreits anwendbar, obwohl sie durch die Richtlinie 2009/103/EG aufgehoben wurden.\n\nDas Urteil trägt das Datum 03.12.2026 und liegt in vorläufiger Fassung vor.",
+          "en": "The Court of Justice (Fourth Chamber) ruled on a request for a preliminary ruling from the Corte suprema di cassazione (Italy) concerning the interpretation of Art. 2(1) of the Second Motor Insurance Directive 84/5/EEC. The background is a recourse action by a motor liability insurer (Società Cattolica di Assicurazione SpA) against the heirs of a person killed in a road accident. The insurer seeks reimbursement of compensation already paid and still to be paid. At its core, the case concerns an exclusion clause in the insurance policy and whether the defendant in the recourse action may invoke its relative invalidity only at the stage of the appeal on points of law, which national law treats as inadmissible (principle of res judicata, principle of effectiveness). The excerpt available contains only the legal framework and procedural history; the Court's answer to the questions referred is not included.\n\nThe decision is relevant for motor liability insurers and for policyholders facing recourse claims based on exclusion clauses. Art. 2(1) of the Second Directive provides that certain exclusion clauses (e.g. unauthorised drivers, no driving licence, failure to meet legal obligations on vehicle condition and safety) are deemed void as against injured third parties. According to the seventh recital, the effects of such clauses are to be limited to the relationship between the insurer and the person responsible. Italian law (Art. 18(2) of Law No. 990/1969) gives the insurer a right of recourse against the insured to the extent that the insurer would have been entitled under the contract to refuse or reduce its performance. According to the judgment, Directives 72/166/EEC and 84/5/EEC remain applicable at the relevant time of the main proceedings, even though they were repealed by Directive 2009/103/EC.\n\nThe judgment is dated 03.12.2026 and is available in a provisional version."
+        },
+        "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:62025CJ0017",
+        "imp": "medium",
+        "refnum": "C-17/25"
+      },
+      {
+        "d": "19.11.2026",
+        "t": {
+          "de": "Urteil",
+          "en": "Court decision"
+        },
+        "src": "eur-lex.europa.eu",
+        "ti": {
+          "de": "Herabsetzung der Regressforderung eines Kfz-Versicherers gegen Fahrer unter Drogeneinfluss (C-29/25)",
+          "en": "CJEU lacks jurisdiction: motor insurer's recourse after drug-impaired driving (C-29/25)"
+        },
+        "sl": "eugh-c-29-25-kooperativa-poistovna-a-s-vienna-insurance-group-gegen-o-a",
+        "s": {
+          "de": "Das Vorabentscheidungsersuchen des Krajský súd v Prešove betrifft die obligatorische Kraftfahrzeug-Haftpflichtversicherung und die Richtlinie 2009/103/EG. Im Ausgangsfall geht es um die Regressklage eines Versicherers gegen den Versicherungsnehmer, der unter dem Einfluss eines Betäubungsmittels gefahren war und einen Verkehrsunfall verursacht hatte. Nach nationaler Regelung und Rechtsprechung darf das Gericht den vom Versicherer geforderten Betrag nicht herabsetzen. Als unionsrechtliche Bezugspunkte nennt der Teaser zudem Art. 17 und 47 der Charta der Grundrechte der Europäischen Union sowie den Äquivalenzgrundsatz.\n\nDer Teaser weist als Ergebnis die Unzuständigkeit des Gerichtshofs aus. Eine inhaltliche Vorgabe des EuGH dazu, ob ein solcher Regressbetrag gerichtlich herabgesetzt werden können muss, lässt sich daraus nicht ableiten. Thematisch relevant ist die Rechtssache vor allem für Kfz-Haftpflichtversicherer im Zusammenhang mit Regressforderungen gegen Versicherungsnehmer. Die Gründe für die Unzuständigkeit werden im vorliegenden Text nicht erläutert.",
+          "en": "The request for a preliminary ruling from the Krajský súd v Prešove concerns compulsory motor vehicle liability insurance and Directive 2009/103/EC. The main proceedings involve an insurer's recourse action against a policyholder who caused a road accident while driving under the influence of a narcotic drug. Under national legislation and case law, the court may not reduce the amount claimed by the insurer. The teaser also cites Articles 17 and 47 of the Charter of Fundamental Rights of the European Union and the principle of equivalence.\n\nThe outcome stated in the teaser is that the Court of Justice lacks jurisdiction. It therefore provides no basis for concluding that the CJEU requires courts to be able to reduce such a recourse amount, or that it does not. In terms of subject matter, the case is mainly relevant to motor liability insurers in connection with recourse claims against policyholders. The text provided does not explain why the Court lacks jurisdiction."
+        },
+        "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:62025CJ0029",
+        "imp": "low",
+        "refnum": "C-29/25"
+      },
+      {
+        "d": "05.11.2026",
+        "t": {
+          "de": "Urteil",
+          "en": "Court decision"
+        },
+        "src": "eur-lex.europa.eu",
+        "ti": {
+          "de": "Pflicht zur Kontoinformation bei europäischem Kontenpfändungsbeschluss (C-716/24)",
+          "en": "CJEU: Account preservation – third-country insolvency and account information (C-716/24)"
+        },
+        "sl": "eugh-c-716-24-vorlage-zur-vorabentscheidung-justizielle-zusammenarbeit-in-zivils",
+        "s": {
+          "de": "Der EuGH (Vierte Kammer) hat am 05.11.2026 in der Rechtssache C-716/24 über ein Vorabentscheidungsersuchen des OLG Frankfurt am Main zur Verordnung (EU) Nr. 655/2014 (Europäischer Beschluss zur vorläufigen Kontenpfändung) geurteilt. Es geht zum einen um den Ausschluss nach Art. 2 Abs. 2 Buchst. c für Forderungen gegen Schuldner in Insolvenz- oder ähnlichen Verfahren, hier mit Blick auf ein in einem Drittstaat eröffnetes Insolvenzverfahren. Zum anderen geht es darum, wie Gläubiger einen Antrag auf Einholung von Kontoinformationen nach Art. 14 begründen müssen und welche Gesichtspunkte dabei relevant sind, auch im Hinblick auf starke wirtschaftliche Verbindungen des Schuldners zum betreffenden Mitgliedstaat. Der vorliegende Auszug enthält die Antworten des Gerichtshofs nicht.\n\nIm Ausgangsfall will eine in Deutschland wohnende Gläubigerin Verluste aus Online-Glücksspielen vollstrecken, zu deren Erstattung die DX NV, eine Gesellschaft nach dem Recht von Curaçao, verurteilt wurde. Sie beantragt Informationen über vermutete Konten der Gesellschaft in Zypern und deren vorläufige Pfändung. Das Urteil betrifft ein Instrument, mit dem Gelder auf in Mitgliedstaaten geführten Bankkonten gesichert werden können, und ist damit vor allem für kontoführende Institute sowie für Unternehmen von Interesse, die Forderungen grenzüberschreitend durchsetzen.",
+          "en": "On 05.11.2026, the CJEU (Fourth Chamber) ruled in Case C-716/24 on a request for a preliminary ruling from the Higher Regional Court of Frankfurt am Main concerning Regulation (EU) No 655/2014 (European Account Preservation Order). One issue is the exclusion under Art. 2(2)(c) of claims against debtors subject to insolvency or similar proceedings, here with regard to insolvency proceedings opened in a third country. The other is how creditors must substantiate a request for account information under Art. 14 and which factors are relevant, including with regard to strong economic links between the debtor and the Member State concerned. The available excerpt does not contain the Court's answers.\n\nIn the main proceedings, a creditor resident in Germany seeks to enforce a decision ordering DX NV, a company incorporated under the law of Curaçao, to reimburse losses from online gambling. She requests information on accounts the company is presumed to hold in Cyprus and a preservation order covering them. The judgment concerns an instrument for preserving funds in bank accounts held in Member States. It is therefore mainly of interest to account-holding institutions and to companies enforcing claims across borders."
+        },
+        "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:62024CJ0716",
+        "imp": "medium",
+        "refnum": "C-716/24"
+      }
+    ],
+    "desonstige": [
+      {
+        "d": "11.11.2026",
+        "t": {
+          "de": "Urteil",
+          "en": "Court decision"
+        },
+        "src": "rechtsprechung-im-internet.de",
+        "ti": {
+          "de": "Wohngebäudeversicherung: Erdrutsch bei unauffälligen Bodenbewegungen (IV ZR 41/26)",
+          "en": "BGH: No \"landslide\" cover for non-apparent ground movements in residential building insurance (IV ZR 41/26)"
+        },
+        "sl": "bgh-4-zivilsenat-iv-zr-41-26-vom-2026-11-11",
+        "s": {
+          "de": "Der BGH hat entschieden, dass der Begriff „Erdrutsch“ in der Wohngebäudeversicherung (Teil A Ziff. 2.5.6 VGB 2014: „naturbedingtes Abrutschen oder Abstürzen von Erd- oder Gesteinsmassen“) keine Schäden erfasst, die durch für einen Beobachter nicht augenscheinliche, naturbedingte Bewegungen von Erd- oder Gesteinsmassen entstehen. Der Senat beantwortet damit eine in der Literatur umstrittene Frage, die er im Urteil vom 9.11.2022 (IV ZR 62/22) bei abweichender Klauselfassung noch offengelassen hatte. Die Auslegung folgt dem Verständnis eines durchschnittlichen Versicherungsnehmers; „Abrutschen“ versteht er nach dem Auszug als Vorgang, bei dem Erd- oder Gesteinsmassen unter Überwindung einer größeren Reibung gleitend über eine Fläche hinweg bewegt werden.\n\nIm Fall ging es um Rissbildungen an Stufen, Außentreppe, Garagenbodenplatte und Zuwegung eines Hanggrundstücks, die nach einer Baugrunduntersuchung auf die Konsolidierung und Umlagerung nicht tragfähiger Auffüllungen zurückgehen sollten. Das Berufungsgericht hatte angenommen, die Klausel verlange in beiden Varianten einen sensorisch erfassbaren Vorgang. Dass die Risse als Folge mit bloßem Auge sichtbar sind, genügt danach nicht. Die Revision der Klägerin wurde zurückgewiesen; der Streitwert wurde auf bis 95.000 € festgesetzt.\n\nRelevant ist das Urteil für Wohngebäudeversicherer und Schadenabteilungen mit Elementarschadendeckung auf Basis vergleichbarer Klauseln: Schäden durch allmähliche, nicht augenscheinliche Bodenbewegungen fallen bei einer Fassung wie in den VGB 2014 nicht unter „Erdrutsch“. Der Senat grenzt ausdrücklich zum Urteil vom 9.11.2022 ab, das eine andere Klauselfassung betraf; bei abweichendem Wortlaut kann die Beurteilung daher anders ausfallen.",
+          "en": "The Federal Court of Justice (BGH) held that the term \"Erdrutsch\" (landslide) in residential building insurance (Part A No. 2.5.6 VGB 2014: \"naturally caused sliding or falling of earth or rock masses\") does not cover damage caused by natural movements of earth or rock masses that are not apparent to an observer. The Senate thereby answers a question disputed in the literature, which it had left open in its judgment of 9 November 2022 (IV ZR 62/22) on a differently worded clause. The interpretation follows the understanding of an average policyholder; according to the excerpt, such a person understands \"Abrutschen\" (sliding off) as a process in which earth or rock masses glide over a surface while overcoming greater friction.\n\nThe case concerned cracks in steps, an outside staircase, the garage floor slab and the access driveway of a hillside property, which a soil investigation attributed to consolidation and relocation of non-load-bearing fill. The appellate court had held that the clause requires a process perceivable by the senses in both variants. That the resulting cracks are visible to the naked eye is not sufficient. The plaintiff's appeal on points of law was dismissed; the amount in dispute was set at up to €95,000.\n\nThe judgment is relevant for residential building insurers and claims departments offering natural hazard cover on comparable clauses: damage from gradual, non-apparent ground movements does not fall under \"Erdrutsch\" where the wording is like VGB 2014. The Senate expressly distinguishes the judgment of 9 November 2022, which concerned a different clause wording; the assessment may therefore differ where the wording deviates."
+        },
+        "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KORE301062026&psml=bsjrsprod.psml",
+        "imp": "medium",
+        "refnum": "ECLI:DE:BGH:2026:111126UIVZR41.26.0"
+      },
+      {
+        "d": "11.11.2026",
+        "t": {
+          "de": "Urteil",
+          "en": "Court decision"
+        },
+        "src": "rechtsprechung-im-internet.de",
+        "ti": {
+          "de": "Rechtsschutz: Deckungsablehnung mangels Erfolgsaussicht bei Impfschaden (IV ZR 214/25)",
+          "en": "BGH: Legal expenses cover for claim against vaccine manufacturer (Comirnaty), IV ZR 214/25"
+        },
+        "sl": "bgh-4-zivilsenat-iv-zr-214-25-vom-2026-11-11",
+        "s": {
+          "de": "Der BGH (4. Zivilsenat) hat mit Urteil vom 11.11.2026 entschieden, dass ein Rechtsschutzversicherer im Juni 2023 den Deckungsschutz für eine Klage gegen die Herstellerin des COVID-19-Impfstoffs „Comirnaty“ nicht mit der Begründung ablehnen durfte, es fehle wegen eines positiven Nutzen-Risiko-Verhältnisses an den Haftungsvoraussetzungen des § 84 Abs. 1 Satz 1, Satz 2 Nr. 1 AMG und damit an hinreichender Erfolgsaussicht. Das Urteil des OLG Düsseldorf vom 9.9.2025 wurde auf die Revision des Klägers aufgehoben und die Sache zur neuen Verhandlung und Entscheidung an das Berufungsgericht zurückverwiesen. Der Streitwert für das Revisionsverfahren wurde auf bis 22.000 € festgesetzt.\n\nHintergrund: Der Kläger verlangt Deckungsschutz für die außergerichtliche und erstinstanzliche Geltendmachung von Schadensersatz in Höhe von 240.000 € wegen eines behaupteten Impfschadens. Der Versicherer hatte die Deckung nach den Rechtsschutzbedingungen (Teil D, § 4 Nr. 1.1 ARB) wegen mangelnder Erfolgsaussichten abgelehnt. Die Vorinstanzen hatten die Klage abgewiesen; das Berufungsgericht hatte die Erfolgsaussicht verneint, weil das Nutzen-Risiko-Verhältnis positiv sei und dies bereits bei der Deckungsablehnung ohne Schwierigkeiten erkennbar gewesen sei. Der BGH hielt die Revision für zulässig, soweit sie sich gegen die Verneinung der Erfolgsaussicht eines Anspruchs aus § 84 AMG richtet; die Zulassung sei wirksam darauf beschränkt worden. Die weitere Begründung des BGH ist im vorliegenden Auszug nicht enthalten.\n\nRelevanz: Die Entscheidung betrifft Rechtsschutzversicherer und deren Prüfung der Erfolgsaussichten bei der Deckungsablehnung in Fällen von Arzneimittelhaftung nach § 84 AMG. Für eine Einschätzung der tragenden Gründe ist die vollständige Entscheidung heranzuziehen.\n\nNächste Schritte: Das Berufungsgericht (OLG Düsseldorf) muss neu verhandeln und entscheiden, auch über die Kosten des Revisionsverfahrens.",
+          "en": "The Federal Court of Justice (BGH, 4th Civil Senate) ruled on 11.11.2026 that in June 2023 a legal expenses insurer was not entitled to refuse cover for a claim against the manufacturer of the COVID-19 vaccine \"Comirnaty\" on the grounds that a positive benefit-risk balance meant the liability requirements of § 84(1) sentence 1, sentence 2 no. 1 AMG were not met and the claim therefore lacked reasonable prospects of success. On the claimant's appeal on points of law, the judgment of the Higher Regional Court (OLG) Düsseldorf of 9.9.2025 was set aside and the case remitted to the court of appeal for a new hearing and decision. The amount in dispute for the appeal proceedings was set at up to €22,000.\n\nBackground: The claimant seeks cover for the out-of-court and first-instance pursuit of damages of €240,000 for an alleged vaccine injury. The insurer had refused cover for lack of prospects of success under the legal expenses terms (Part D, § 4 no. 1.1 ARB). The lower courts dismissed the claim; the court of appeal had denied prospects of success because the benefit-risk balance was positive and this had been readily apparent when cover was refused. The BGH held the appeal admissible insofar as it challenges the denial of prospects of success of a claim under § 84 AMG; the admission of the appeal was validly limited to this. The BGH's further reasoning is not included in the available excerpt.\n\nRelevance: The decision concerns legal expenses insurers and their assessment of prospects of success when refusing cover in pharmaceutical liability cases under § 84 AMG. The full decision should be consulted to assess the tragenden reasons.\n\nNext steps: The court of appeal (OLG Düsseldorf) must rehear the case and decide, including on the costs of the appeal proceedings."
+        },
+        "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KORE301072026&psml=bsjrsprod.psml",
+        "imp": "medium",
+        "refnum": "ECLI:DE:BGH:2026:111126UIVZR214.25.0"
+      },
+      {
+        "d": "03.11.2026",
+        "t": {
+          "de": "Urteil",
+          "en": "Court decision"
+        },
+        "src": "rechtsprechung-im-internet.de",
+        "ti": {
+          "de": "Prospekthaftung: Charterratenprognosen in Fondsprospekt (XI ZB 8/25)",
+          "en": "BGH on forecasts in the sales prospectus of a ship fund (KapMuG, XI ZB 8/25)"
+        },
+        "sl": "bgh-11-zivilsenat-xi-zb-8-25-vom-2026-11-03",
+        "s": {
+          "de": "Der BGH (11. Zivilsenat) hat mit Beschluss vom 03.11.2026 (XI ZB 8/25) die Rechtsbeschwerde der Musterrechtsbeschwerdeführer gegen den Musterentscheid des Hanseatischen Oberlandesgerichts Hamburg vom 08.10.2025 (13 Kap 2/20) zurückgewiesen. Gegenstand ist ein KapMuG-Verfahren zur Fehlerhaftigkeit des Verkaufsprospekts vom 23.07.2010 und des Nachtrags vom 22.10.2010 zu einem Schiffsfonds, der den Erwerb und Betrieb eines Massengutfrachters der Supramaxklasse zum Gegenstand hatte. Es geht um die Vertretbarkeit von Prognosen zur Entwicklung des Marktumfelds und der Charterraten (§ 8g Abs. 1 S. 1 VerkaufsprospektG, § 2 Abs. 1 S. 1 VermVerkProspV). Der Vorlagebeschluss des LG Hamburg vom 04.05.2020 wird hinsichtlich des Feststellungsziels II. bezüglich der Musterbeklagten zu 4 für gegenstandslos erklärt.\n\nDer Auszug dokumentiert vor allem den Prospektinhalt: eine fünfjährige Festcharter zu 23.600 USD brutto pro Tag, Hinweise auf Risiken nach Ablauf der Charter (Angebotsüberhang, sinkende Raten, Poolbeitritt ohne konkrete Vereinbarungen), das Totalverlustrisiko sowie eine Leistungsbilanz mit Verweis auf die negative Marktentwicklung seit 2008. Die rechtliche Begründung des BGH ist im Auszug nicht enthalten.\n\nFür Anbieter und Emittenten von Vermögensanlagen sowie Prospektverantwortliche ist die Entscheidung als Maßstab für die Prospektprognose und Risikodarstellung bei Beteiligungen einschlägig; Aussagen zum Ergebnis der Prognoseprüfung lassen sich dem Auszug nicht entnehmen. Die Kosten der Rechtsbeschwerdeverfahren tragen die Musterrechtsbeschwerdeführer und die Beigetretenen zu 1 bis 10 anteilig; der Streitwert beträgt 164.640 €.",
+          "en": "The Federal Court of Justice (BGH, 11th Civil Senate) dismissed, by order of 03.11.2026 (XI ZB 8/25), the appeal on points of law against the model ruling of the Hamburg Higher Regional Court of 08.10.2025 (13 Kap 2/20). The case is a KapMuG model proceeding on whether the sales prospectus of 23.07.2010 and its supplement of 22.10.2010 were defective for a ship fund covering the acquisition and operation of a Supramax bulk carrier. It concerns the justifiability of forecasts on the market environment and charter rates (§ 8g (1) sentence 1 VerkaufsprospektG, § 2 (1) sentence 1 VermVerkProspV). The Hamburg Regional Court's referral order of 04.05.2020 is declared moot with regard to declaratory objective II. as concerns model defendant no. 4.\n\nThe excerpt mainly reproduces the prospectus content: a five-year fixed charter at USD 23,600 gross per day, risk disclosures on the period after the charter ends (oversupply, falling rates, pool entry without concrete agreements), the risk of total loss, and a track record referring to negative market developments since 2008. The BGH's legal reasoning is not contained in the excerpt.\n\nThe decision is relevant as a benchmark for prospectus forecasts and risk disclosure for providers and issuers of investment products and parties responsible for prospectuses; the excerpt does not state how the forecasts were assessed. The costs of the appeal proceedings are borne proportionately by the model appellants and interveners 1 to 10; the amount in dispute is €164,640."
+        },
+        "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KORE307522026&psml=bsjrsprod.psml",
+        "imp": "low",
+        "refnum": "ECLI:DE:BGH:2026:031126BXIZB8.25.0"
+      },
+      {
+        "d": "30.09.2026",
+        "t": {
+          "de": "Rundschreiben",
+          "en": "Circular"
+        },
+        "src": "bafin.de",
+        "ti": {
+          "de": "Pensionskassen/-fonds: Mitteilung des Sicherungsfalls beim Arbeitgeber (RS 13/2026 VA)",
+          "en": "Pensionskassen/pension funds: reporting employer insolvency events (Circular 13/2026 VA)"
+        },
+        "sl": "rundschreiben-13-2026-va",
+        "s": {
+          "de": "Das BaFin-Rundschreiben 13/2026 (VA) beschreibt, was die Aufsicht erwartet, wenn eine Pensionskasse den Sicherungsfall bei einem Arbeitgeber mitteilt, dessen Versorgungszusage sie durchführt. Nach § 9 Abs. 3a Satz 1 BetrAVG ist die verantwortliche Aufsichtsbehörde und der PSVaG unverzüglich zu informieren und die Auswirkung auf die Pensionskasse zu beschreiben. Die BaFin erwartet, ohne schuldhaftes Zögern zunächst den Sicherungsfall und die bereits vorliegenden Informationen zu den Auswirkungen zu erhalten. Das Rundschreiben ersetzt die bisherige gleichnamige Aufsichtsmitteilung.\n\nEs richtet sich an Pensionskassen und, bei versicherungsförmigen Pensionsplänen, entsprechend an Pensionsfonds. Sind bei einem Pensionsfonds nicht versicherungsförmige Pläne betroffen, ist keine Mitteilung erforderlich, weil Vermögen und Verbindlichkeiten kraft Gesetzes auf den PSVaG übergehen. Zu verwenden ist das Formular „Meldung des Sicherungsfalls bei einem Arbeitgeber“, das an das zuständige Aufsichtsreferat geht. Der PSVaG bittet um eine Kopie des ausgefüllten Dokuments, und die BaFin kann weitere Informationen anfordern.\n\nDas Rundschreiben gilt ab dem 30.09.2026. Fehlende Angaben sollen schnellstmöglich nachgeliefert werden. Das Anschreiben zur Mitteilung soll dann den Zeithorizont der Nachlieferung und eine Begründung für die Verzögerung enthalten.",
+          "en": "BaFin Circular 13/2026 (VA) sets out the supervisor's expectations for a Pensionskasse reporting an insolvency insurance event (Sicherungsfall) at an employer whose pension commitment it administers. Under section 9(3a) sentence 1 BetrAVG, it must immediately notify the competent supervisory authority and the PSVaG, the insolvency insurance institution, and describe the impact on the Pensionskasse. BaFin expects to be told without culpable delay about the event and to receive the information on its effects that is already available. The circular replaces the previous supervisory notice of the same name.\n\nIt applies to Pensionskassen and, correspondingly, to Pensionsfonds with insurance-type pension plans. No notification is required where a Pensionsfonds' non-insurance-type plans are affected, because the assets and liabilities pass to the PSVaG by operation of law. The form “Meldung des Sicherungsfalls bei einem Arbeitgeber” must be used and sent to the responsible BaFin supervisory section. The PSVaG asks for a copy of the completed document, and BaFin may request further information.\n\nThe circular applies from 30 September 2026. Any missing information should be submitted as soon as possible. In that case, the cover letter should state the timeframe for the follow-up submission and the reason for the delay."
+        },
+        "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Rundschreiben/2026/rs_13_2026_mitteilung_sicherungsfall_va.html",
+        "imp": "high",
+        "refnum": "13/2026"
+      },
+      {
+        "d": "11.04.2025",
+        "t": {
+          "de": "Mitteilung",
+          "en": "Statement"
+        },
+        "src": "bafin.de",
+        "ti": {
+          "de": "Leistungsanträge in der Versicherungsbranche: BaFin erwartet grundsätzlich eine Bearbeitung innerhalb eines Monats",
+          "en": "Leistungsanträge in der Versicherungsbranche: BaFin erwartet grundsätzlich eine Bearbeitung innerhalb eines Monats"
+        },
+        "sl": "leistungsantraege-in-der-versicherungsbranche-bafin-erwartet-grundsaetzlich-eine",
+        "s": {
+          "de": "Die BaFin erwartet von Versicherungsunternehmen, dass Leistungsanträge von Verbrauchern grundsätzlich innerhalb eines Monats abschließend bearbeitet werden. Dies basiert auf § 14 Abs. 1 VVG, wonach Geldleistungen fällig werden, sobald die notwendigen Erhebungen zur Feststellung des Versicherungsfalles und des Leistungsumfangs abgeschlossen sind.\n\nDie BaFin betont, dass eine ordnungsgemäße Geschäftsorganisation gemäß § 23 Abs. 1 Satz 1 VAG die fristgerechte Erfüllung von Ansprüchen beinhaltet. Mangelnde Personalressourcen oder erhöhtes Schadenaufkommen sind keine Gründe für dauerhaft verzögerte Bearbeitung. In komplexeren Fällen, wie bei Personenschäden, können längere Bearbeitungszeiten angemessen sein, etwa wenn Sachverständigengutachten oder medizinische Untersuchungen erforderlich sind.\n\nSollten Leistungsverzögerungen Missstände begründen, kann die BaFin gemäß § 298 Abs. 1 VAG aufsichtsrechtliche Maßnahmen ergreifen, um diese zu vermeiden oder zu beseitigen. Ein Missstand liegt vor, wenn das Verhalten den Aufsichtszielen des § 294 Abs. 2 VAG widerspricht.",
+          "en": "The BaFin expects insurance companies to generally process consumer benefit claims within one month. This is based on Section 14 (1) of the German Insurance Contract Act (VVG), which states that monetary benefits become due once the necessary investigations to determine the insured event and the scope of the benefit have been completed.\n\nThe BaFin emphasizes that proper business organization, in accordance with Section 23 (1) sentence 1 of the German Insurance Supervision Act (VAG), includes the timely fulfillment of claims. Insufficient personnel resources or an increased claims volume are not valid reasons for persistently delayed processing. In more complex cases, such as personal injury claims, longer processing times may be appropriate, for example, if expert opinions or medical examinations are required.\n\nShould delays in benefit payments constitute grievances, the BaFin may take supervisory measures under Section 298 (1) VAG to prevent or remedy them. A grievance exists if the conduct contradicts the supervisory objectives of Section 294 (2) VAG."
+        },
+        "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Aufsichtsmitteilung/2025/aufsichtsmitteilung_250411_Leistungsantraege_va.html",
+        "imp": "medium"
+      }
+    ],
     "ukpensions": [
       {
         "d": "03.12.2026",
@@ -2556,221 +2809,6 @@
         },
         "url": "https://www.thepensionsregulator.gov.uk/en/media-hub/press-releases/2026-press-releases/tpr-launches-consultation-on-db-surplus-guidance",
         "imp": "medium"
-      }
-    ],
-    "dora": [
-      {
-        "d": "02.12.2026",
-        "t": {
-          "de": "Meldung",
-          "en": "News"
-        },
-        "src": "bafin.de",
-        "ti": {
-          "de": "Vollständiges Aus für BAIT zum Jahresende",
-          "en": "Vollständiges Aus für BAIT zum Jahresende"
-        },
-        "sl": "vollstaendiges-aus-fuer-bait-zum-jahresende",
-        "s": {
-          "de": "Die BaFin hebt die Bankaufsichtlichen Anforderungen an die IT (BAIT) zum Jahresende 2026 endgültig auf, weil die Verordnung über die digitale operationale Resilienz im Finanzsektor (DORA) die BAIT vollständig ablöst. Darüber hat die BaFin die Verbände in einem Anschreiben informiert. Bereits zum 17.01.2025 hatte sie den BAIT-Anwenderkreis reduziert: Institute, die ab diesem Tag ein IKT-Risikomanagement nach Artikel 5 bis 15 oder Artikel 16 DORA betreiben müssen, wurden ausgenommen, um Doppelregulierung zu vermeiden.\n\nHintergrund der Aufhebung ist § 1a Abs. 2a KWG: Zum 01.01.2027 fallen dadurch weitere Institute unter DORA. Für Institute, die ein vereinfachtes IKT-Risikomanagement nach Artikel 16 DORA umsetzen müssen, hat die BaFin am 21.08.2025 eine Aufsichtsmitteilung mit Hinweisen zur Umsetzung von DORA mit vereinfachtem IKT-Risikomanagementrahmen und zum IKT-Drittparteienrisikomanagement veröffentlicht. Sie behandelt unter anderem Governance, Informationsrisiko- und Informationssicherheitsmanagement, IT-Betrieb, (IKT-)Geschäftsfortführung, IKT-Projektmanagement, Drittparteienrisikomanagement sowie Identitäts- und Rechtemanagement. Nach den Angaben in der Aufsichtsmitteilung stellt sie keine verbindliche Auslegung der BaFin dar.\n\nBetroffene Institute, die bisher noch nach BAIT arbeiten, sollten ihr IKT-Risikomanagement bis zum Jahresende auf DORA ausrichten. Die BAIT wird zum Jahresende 2026 aufgehoben, DORA-Pflichten für die zusätzlich erfassten Institute greifen nach dem Text zum 01.01.2027.",
-          "en": "BaFin is definitively repealing the Banking Supervisory Requirements for IT (BAIT) at the end of 2026, as the Digital Operational Resilience Act (DORA) fully replaces BAIT. BaFin informed the industry associations in a letter. Already on 17.01.2025, BaFin had narrowed the scope of BAIT: institutions required from that date to operate ICT risk management under Articles 5 to 15 or Article 16 DORA were exempted in order to avoid dual regulation.\n\nThe repeal is linked to § 1a (2a) KWG, under which further institutions fall under DORA as of 01.01.2027. For institutions that must implement the simplified ICT risk management framework under Article 16 DORA, BaFin published a supervisory notice on 21.08.2025 with guidance on implementing DORA with the simplified ICT risk management framework and on ICT third-party risk management. It covers, among other things, governance, information risk and information security management, IT operations, (ICT) business continuity, ICT project management, third-party risk management, and identity and access management. According to the notice itself, it does not constitute a binding interpretation by BaFin.\n\nInstitutions still working under BAIT should align their ICT risk management with DORA by year-end. BAIT will be repealed at the end of 2026; according to the text, DORA obligations for the additionally covered institutions apply from 01.01.2027."
-        },
-        "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Meldung/2026/meldung_2026_12_02_vollstaendiges_aus_fuer_bait_zum_jahresende.html",
-        "imp": "high"
-      },
-      {
-        "d": "20.11.2026",
-        "t": {
-          "de": "Q&A",
-          "en": "Q&A"
-        },
-        "src": "eba.europa.eu",
-        "ti": {
-          "de": "FINREP: Behandlung von DORA-bezogenen IKT-Kosten und -Verlusten (Q&A 2026_7936)",
-          "en": "FINREP: Treatment of DORA-related ICT costs and losses (Q&A 2026_7936)"
-        },
-        "sl": "2026-7936-finrep-f-16-08-treatment-of-dora-related-ict-service-provider-costs-an",
-        "s": {
-          "de": "Die EBA hat eine Q&A zur Behandlung von DORA-bezogenen Kosten und Verlusten aus IKT-Dienstleistungen in FINREP-Meldungen veröffentlicht. Konkret geht es um die Frage, ob solche Aufwendungen in der FINREP-Vorlage F 16.08 unter der Position „IT-Outsourcing“ zu melden sind, insbesondere wenn sie auf ausgelagerte IKT-Dienste zurückzuführen sind, die in den Anwendungsbereich von DORA fallen.\n\nDie EBA stellt klar, dass diese Kosten und Verluste in den entsprechenden Positionen der Gewinn- und Verlustrechnung gemäß ihrer Art und der Klassifizierung in den öffentlichen Abschlüssen des Instituts zu melden sind. Ausgaben an IKT-Drittanbieter sind demnach unter „Sonstige Verwaltungsaufwendungen – IT-Outsourcing“ in der Vorlage F 16.08 auszuweisen. Andere Aufwendungen und Verluste sind je nach ihrer spezifischen Natur (z. B. Wertminderungen von Software-Anlagen, Rückstellungen, sonstige betriebliche Aufwendungen) und konsistent mit der Rechnungslegungsklassifizierung in den öffentlichen Abschlüssen zu behandeln.\n\nDiese Klarstellung ist relevant für Kreditinstitute, die von DORA betroffen sind und IKT-Dienstleistungen auslagern. Sie präzisiert die Meldepflichten für Kosten und Verluste, die im Zusammenhang mit IKT-Drittanbietern entstehen, und stellt sicher, dass diese konsistent in den FINREP-Berichten erfasst werden, unabhängig davon, ob das Verlustereignis aus den eigenen IKT-Systemen des Instituts oder von einem IKT-Drittanbieter stammt.",
-          "en": "The EBA has published a Q&A on the treatment of DORA-related costs and losses from ICT services in FINREP reports. Specifically, it addresses whether such expenses should be reported in FINREP template F 16.08 under the 'IT outsourcing' line item, particularly when attributable to outsourced ICT services falling within the scope of DORA.\n\nThe EBA clarifies that these costs and losses should be reported in the appropriate items of the income statement according to their nature and the classification used in the institution's public financial statements. Expenses paid to ICT third-party providers are to be reported under 'Other administrative expenses – IT outsourcing' in template F 16.08. Other expenses and losses are to be treated according to their specific nature (e.g., impairment on software assets, provisions, other operating expenses) and consistently with the accounting classification used in the public financial statements.\n\nThis clarification is relevant for credit institutions affected by DORA and outsourcing ICT services. It specifies the reporting obligations for costs and losses arising in connection with ICT third-party providers, ensuring consistent recording in FINREP reports, regardless of whether the loss event originates from the institution's own ICT systems or from an ICT third-party service provider."
-        },
-        "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2026_7936",
-        "imp": "low"
-      },
-      {
-        "d": "23.09.2026",
-        "t": {
-          "de": "Meldung",
-          "en": "News"
-        },
-        "src": "esma.europa.eu",
-        "ti": {
-          "de": "ESMA legt neue Aufsichtspriorität für digitale Innovationen ab 2027 fest",
-          "en": "ESMA sets new supervisory priority on digital innovation from 2027"
-        },
-        "sl": "esma-sets-new-supervisory-priority-on-digital-innovation-from-2027",
-        "s": {
-          "de": "Die Europäische Wertpapier- und Marktaufsichtsbehörde (ESMA) führt ab 2027 eine neue strategische EU-weite Aufsichtspriorität (USSP) für digitale Innovationen ein. Ziel ist es, Innovationen zu fördern und gleichzeitig den Anlegerschutz sowie robuste Sicherheitsvorkehrungen zu gewährleisten. Die ESMA will sicherstellen, dass die Aufsichtsbehörden über das nötige Fachwissen und die Kapazitäten verfügen, um neue Technologien zu überwachen.\n\nDer anfängliche Fokus der Zusammenarbeit mit den nationalen zuständigen Behörden liegt auf der Nutzung von künstlicher Intelligenz und Tokenisierung durch beaufsichtigte Unternehmen. Die ESMA wird flexibel bleiben, um auf zukünftige technologische Entwicklungen reagieren zu können. Diese neue Priorität ergänzt die bereits seit 2025 bestehende USSP zur Cyber- und operationellen Resilienz.\n\nDie ESMA schließt in diesem Jahr die 2023 gestartete USSP zu ESG-Offenlegungen ab. USSPs sind Konvergenzinstrumente der ESMA, die auf Hochrisikobereiche von strategischer Bedeutung in der gesamten EU abzielen, um Aufsichtsressourcen auf die wichtigsten Risiken für Anlegerschutz, Finanzstabilität und das ordnungsgemäße Funktionieren der EU-Finanzmärkte zu lenken.",
-          "en": "The European Securities and Markets Authority (ESMA) is introducing a new Union Strategic Supervisory Priority (USSP) on digital innovation from 2027. The aim is to embrace innovation while protecting investors and maintaining strong safeguards. ESMA seeks to ensure that supervisors have the expertise and capacity to oversee the use of new technologies.\n\nInitially, in collaboration with National Competent Authorities, the focus will be on how supervised entities use artificial intelligence and tokenisation. ESMA will remain flexible to address future technological developments as they emerge. This new priority will run alongside the USSP on cyber and operational resilience, which has been in place since 2025.\n\nESMA is concluding the USSP on ESG disclosures, launched in 2023, this year. USSPs are ESMA’s convergence tools that address high-risk areas of strategic importance across the EU, helping to direct supervisory resources towards the most critical risks for investor protection, financial stability, and the orderly functioning of EU financial markets."
-        },
-        "url": "https://www.esma.europa.eu/press-news/esma-news/esma-sets-new-supervisory-priority-digital-innovation-2027",
-        "imp": "medium"
-      },
-      {
-        "d": "16.09.2026",
-        "t": {
-          "de": "Meldung",
-          "en": "News"
-        },
-        "src": "esma.europa.eu",
-        "ti": {
-          "de": "DORA: Operationelle Anweisungen zur Meldung von IKT-Vorfällen",
-          "en": "DORA incident reporting - operational instructions"
-        },
-        "sl": "dora-incident-reporting-operational-instructions",
-        "s": {
-          "de": "Dieses Dokument der ESMA enthält operationelle Anweisungen für die zuständigen Behörden zur Meldung schwerwiegender IKT-bezogener Vorfälle gemäß der DORA-Verordnung. Ziel ist es, die Datenqualität zu verbessern und die Konsistenz der Meldungen über verschiedene Jurisdiktionen hinweg zu fördern. Die Anweisungen basieren auf den Implementing Technical Standards (ITS) 2025/302 und den Regulatory Technical Standards (RTS) 2025/301 und 2024/1772, die die Meldeformulare, Verfahren, Inhalte, Fristen und Klassifizierungskriterien für IKT-Vorfälle festlegen.\n\nDie Anweisungen behandeln spezifische Aspekte wie die Verwendung der englischen Sprache für Meldungen an die ESAs, die einheitliche Angabe monetärer Felder in Tausendereinheiten und die korrekte Nutzung von Freitextfeldern. Weiterhin wird die Notwendigkeit der Einreichung von Abschlussberichten, die Vorgehensweise bei Korrekturmeldungen und die konsistente Verwendung eindeutiger Identifikatoren für Vorfälle betont. Auch die Kriterien für die Klassifizierung von Vorfällen als schwerwiegend und die geografische Verbreitung werden präzisiert.\n\nFinanzunternehmen, die unter DORA fallen, müssen nach der Erkennung eines als schwerwiegend eingestuften IKT-Vorfalls Informationen über den Vorfall an ihre zuständige Behörde melden. Diese Behörden wiederum benachrichtigen die ESAs unter Verwendung vordefinierter englischer Vorlagen. Die Anweisungen sollen regelmäßig aktualisiert werden, um Erfahrungen aus der Praxis zu berücksichtigen.",
-          "en": "This ESMA document provides operational instructions for competent authorities regarding the reporting of major ICT-related incidents under the DORA Regulation. The aim is to enhance data quality and promote greater consistency in reporting across jurisdictions. The instructions are based on Implementing Technical Standards (ITS) 2025/302 and Regulatory Technical Standards (RTS) 2025/301 and 2024/1772, which define reporting forms, procedures, content, timelines, and classification criteria for ICT incidents.\n\nThe instructions cover specific aspects such as the use of the English language for reports to the ESAs, the consistent reporting of monetary fields in thousands of units, and the correct use of free-text fields. Furthermore, the document emphasizes the necessity of submitting final reports, the procedure for correction reports, and the consistent use of unique identifiers for incidents. Criteria for classifying incidents as major and their geographical spread are also clarified.\n\nFinancial entities falling under DORA must report information on ICT-related incidents classified as major to their competent authority. These authorities, in turn, notify the ESAs using predefined English templates. The instructions will be updated regularly to incorporate practical experience."
-        },
-        "url": "https://www.esma.europa.eu/document/dora-incident-reporting-operational-instructions",
-        "imp": "medium"
-      },
-      {
-        "d": "10.09.2026",
-        "t": {
-          "de": "Gesetz",
-          "en": "Law"
-        },
-        "src": "recht.bund.de",
-        "ti": {
-          "de": "Verordnung zur Anpassung von Prüfungsberichtsverordnungen an DORA",
-          "en": "Regulation amending audit report regulations to incorporate DORA requirements"
-        },
-        "sl": "verordnung-zur-aenderung-der-wertpapierinstituts-pruefungsberichtsverordnung-und",
-        "s": {
-          "de": "Diese Verordnung ändert die Wertpapierinstituts-Prüfungsberichtsverordnung und die Schwarmfinanzierungsdienstleister-Prüfungsverordnung. Ziel ist es, die Vorgaben der Verordnung (EU) 2022/2554 (DORA) im Rahmen von Prüfungen zu berücksichtigen.\n\nDie Änderungen betreffen Wertpapierinstitute und Schwarmfinanzierungsdienstleister. Für diese Unternehmen bedeutet dies, dass ihre Prüfungen künftig die Anforderungen der DORA-Verordnung an die digitale operationale Resilienz einbeziehen müssen. Dies wird voraussichtlich Anpassungen in den Prüfprozessen und den zugehörigen Berichten erfordern.\n\nDie Verordnung wurde am 10.09.2026 im Bundesgesetzblatt veröffentlicht und trat am 26.08.2026 in Kraft.",
-          "en": "This regulation amends the Investment Firm Audit Report Regulation and the Crowdfunding Service Provider Audit Regulation. The aim is to incorporate the requirements of Regulation (EU) 2022/2554 (DORA) into audits.\n\nThe amendments affect investment firms and crowdfunding service providers. For these entities, this means that their audits will in future have to include the DORA regulation's requirements for digital operational resilience. This will likely necessitate adjustments to audit processes and related reports.\n\nThe regulation was published in the Federal Law Gazette on 10.09.2026 and entered into force on 26.08.2026."
-        },
-        "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/256",
-        "imp": "high"
-      },
-      {
-        "d": "25.08.2026",
-        "t": {
-          "de": "Leitlinien",
-          "en": "Guidelines"
-        },
-        "src": "esma.europa.eu",
-        "ti": {
-          "de": "Compliance-Tabelle zu den gemeinsamen DORA-Leitlinien für IKT-Kosten und -Verluste (ESMA75-1012365701-566)",
-          "en": "Compliance Table on Joint DORA Guidelines for ICT Costs and Losses (ESMA75-1012365701-566)"
-        },
-        "sl": "compliance-table-on-the-joint-guidelines-on-costs-and-losses-under-dora",
-        "s": {
-          "de": "Dieses Dokument ist eine Compliance-Tabelle zu den gemeinsamen Leitlinien der Europäischen Aufsichtsbehörden (ESAs) zur Schätzung der aggregierten jährlichen Kosten und Verluste, die durch schwerwiegende IKT-bezogene Vorfälle gemäß der DORA-Verordnung (EU) 2022/2554 (JC/GL/2024/34) verursacht werden.\n\nDie Tabelle listet auf, welche nationalen zuständigen Behörden (z.B. FMA Österreich, BaFin Deutschland, AMF Frankreich) diese Leitlinien einhalten oder beabsichtigen, sie einzuhalten. Einige Behörden geben zusätzliche Informationen zu ihrer Umsetzung an, wie die Veröffentlichung auf ihren Websites, die Integration in Aufsichtsverfahren oder die Entwicklung spezifischer nationaler Anweisungen und Formulare zur Berichterstattung.\n\nDie Leitlinien sind ab dem 19. Mai 2025 anwendbar. Mehrere nationale Behörden haben bereits Maßnahmen zur Umsetzung ergriffen oder planen diese, um die Anforderungen der DORA-Verordnung bezüglich der Meldung von Kosten und Verlusten aus IKT-Vorfällen zu erfüllen.",
-          "en": "This document is a compliance table for the Joint Guidelines of the European Supervisory Authorities (ESAs) on the estimation of aggregated annual costs and losses caused by major ICT-related incidents under the DORA Regulation (EU) 2022/2554 (JC/GL/2024/34).\n\nThe table lists which national competent authorities (e.g., FMA Austria, BaFin Germany, AMF France) comply or intend to comply with these guidelines. Some authorities provide additional information on their implementation, such as publication on their websites, integration into supervisory procedures, or the development of specific national instructions and forms for reporting.\n\nThe guidelines are applicable from May 19, 2025. Several national authorities have already taken or plan to take measures for implementation to meet the DORA Regulation's requirements regarding the reporting of costs and losses from ICT incidents."
-        },
-        "url": "https://www.esma.europa.eu/document/compliance-table-joint-guidelines-costs-and-losses-under-dora",
-        "imp": "low",
-        "eff": "27.08.2026",
-        "refnum": "ESMA75-1012365701-566"
-      },
-      {
-        "d": "31.07.2026",
-        "t": {
-          "de": "Meldung",
-          "en": "News"
-        },
-        "src": "esma.europa.eu",
-        "ti": {
-          "de": "EBA, EIOPA und ESMA fordern verbesserte Governance und konsistente Aufsicht zur Minderung von IKT-Risiken durch KI-Modelle im EU-Finanzsektor",
-          "en": "EBA, EIOPA and ESMA call for enhanced governance and consistent supervision to mitigate ICT risks from frontier AI models in the EU financial sector"
-        },
-        "sl": "eba-eiopa-and-esma-call-for-enhanced-governance-and-consistent-supervision-to-mi",
-        "s": {
-          "de": "Die Europäischen Aufsichtsbehörden (EBA, EIOPA und ESMA – ESAs) fordern einen sektorübergreifenden, risikobasierten und konsistenten Aufsichtsansatz zur Minderung von IKT-Risiken, die von „Frontier AI“-Modellen ausgehen. Die Erklärung berücksichtigt bestehende regulatorische Anforderungen sowie Veröffentlichungen anderer Behörden wie der Europäischen Kommission, des ESRB und der ENISA.\n\nDie ESAs skizzieren Maßnahmen, die Finanzunternehmen dabei helfen sollen, ihre operationelle Resilienz gegenüber Cyberrisiken im Zusammenhang mit „Frontier AI“-Modellen zu stärken. Besonderes Augenmerk liegt auf der Prävention, Erkennung und dem Management dieser Risiken. Finanzunternehmen sollen robuste Governance- und Risikomanagementrahmen implementieren.\n\nDie ESAs ermutigen Finanzunternehmen und zuständige Behörden, die Erklärung als Grundlage für den Aufsichtsdialog zu nutzen. Dies soll dazu beitragen, die Widerstandsfähigkeit des EU-Finanzsystems gegenüber Risiken durch „Frontier AI“-Technologien zu gewährleisten. Die Erklärung informiert auch über laufende und geplante DORA-Aufsichtsaktivitäten für kritische IKT-Drittanbieter (CTPPs).",
-          "en": "The European Supervisory Authorities (EBA, EIOPA, and ESMA – ESAs) are calling for a cross-sectoral, risk-based, and consistent supervisory approach to mitigate ICT risks stemming from frontier AI models. The statement considers existing regulatory requirements and publications from other authorities such as the European Commission, ESRB, and ENISA.\n\nThe ESAs outline measures to help financial entities strengthen their operational resilience against cyber risks linked to frontier AI models. Particular emphasis is placed on the prevention, detection, and management of these risks. Financial entities should implement robust governance and risk management frameworks.\n\nThe ESAs encourage both financial entities and competent authorities to use the statement as a basis for supervisory dialogue. This approach aims to ensure the EU financial system remains resilient against risks driven by frontier AI technologies. The statement also provides updates on ongoing and planned DORA oversight activities for critical ICT third-party providers (CTPPs)."
-        },
-        "url": "https://www.esma.europa.eu/press-news/esma-news/eba-eiopa-and-esma-call-enhanced-governance-and-consistent-supervision",
-        "imp": "medium"
-      },
-      {
-        "d": "31.07.2026",
-        "t": {
-          "de": "Meldung",
-          "en": "News"
-        },
-        "src": "esma.europa.eu",
-        "ti": {
-          "de": "ESAs-Stellungnahme zu IKT-Risiken durch Frontier AI-Modelle (JC 2026 25)",
-          "en": "ESAs' Statement on ICT Risks from Frontier AI Models (JC 2026 25)"
-        },
-        "sl": "esas-statement-toward-a-consistent-and-risk-based-approach-for-ict-risks-from-fr",
-        "s": {
-          "de": "Die Europäischen Aufsichtsbehörden (ESAs) haben eine Stellungnahme zu einem konsistenten und risikobasierten Ansatz für IKT-Risiken durch „Frontier AI“-Modelle veröffentlicht. Diese Modelle, die an der Spitze der KI-Entwicklung stehen, bergen neue Herausforderungen für die operationelle Resilienz von Finanzunternehmen. Die Stellungnahme betont die Notwendigkeit, bestehende IKT-Risikomanagementrahmen anzupassen, um diesen neuen Bedrohungen zu begegnen.\n\nFinanzinstitute müssen ihre Präventions-, Detektions- und Managementstrategien für Cyberrisiken überdenken. Dazu gehören die kontinuierliche Aktualisierung von IT-Inventaren, die Implementierung von „Secure-by-Design“-Prinzipien, verbesserte Überwachungsprozesse und die Anpassung von Risikomanagement-Frameworks an KI-gestützte Bedrohungen. Auch die Schulung des Managements und der Mitarbeiter im Bereich Cybersicherheit muss weiterentwickelt werden, um eine proaktivere Haltung zu fördern.\n\nDie Stellungnahme fordert eine Weiterentwicklung der Cybersicherheitsstrategien, um auf KI-gestützte Angriffe reagieren zu können. Dies beinhaltet die Integration automatisierter Sicherheitskontrollen in Entwicklungsprozesse und die Berücksichtigung neuer oder verstärkter Risiken durch KI-Modelle, einschließlich der Abhängigkeiten von Drittanbietern und Open-Source-Gemeinschaften.",
-          "en": "The European Supervisory Authorities (ESAs) have issued a statement on a consistent and risk-based approach to ICT risks arising from frontier AI models. These cutting-edge AI models pose new challenges to the operational resilience of financial entities. The statement emphasizes the need to adapt existing ICT risk management frameworks to address these emerging threats.\n\nFinancial institutions must re-evaluate their cyber risk prevention, detection, and management strategies. This includes continuously updating IT inventories, implementing secure-by-design principles, enhancing monitoring processes, and adapting risk management frameworks to AI-assisted threats. Cybersecurity awareness training for management and staff also needs to evolve to foster a more proactive mindset.\n\nThe statement calls for the evolution of cybersecurity strategies to respond to AI-enhanced attacks. This involves integrating automated security controls into development processes and considering new or heightened risks from AI models, including dependencies on third-party providers and open-source communities."
-        },
-        "url": "https://www.esma.europa.eu/document/esas-statement-toward-consistent-and-risk-based-approach-ict-risks-frontier-ai-models",
-        "imp": "medium"
-      },
-      {
-        "d": "23.07.2025",
-        "t": {
-          "de": "Konsultation",
-          "en": "Consultation"
-        },
-        "src": "bafin.de",
-        "ti": {
-          "de": "Konsultation zur Anpassung der PrüfV wegen DORA, Taxonomie und Offenlegungsverordnung (Konsultation 14/2025)",
-          "en": "Consultation on the amendment of the PrüfV due to DORA, Taxonomy, and Disclosure Regulations (Consultation 14/2025)"
-        },
-        "sl": "konsultation-14-2025-entwurf-einer-aenderungsverordnung-zur-anpassung-der-pruefv",
-        "s": {
-          "de": "Die BaFin konsultiert einen Entwurf zur Änderung der Prüfungsberichteverordnung (PrüfV). Ziel ist die Konkretisierung der Berichtspflichten für Abschlussprüfer im Zusammenhang mit der EU-Offenlegungsverordnung, der EU-Taxonomieverordnung und der DORA-Verordnung.\n\nDie Anpassung der PrüfV soll sicherstellen, dass die BaFin ausreichend detaillierte Informationen über die Prüfungsergebnisse erhält, um ihren Aufsichtspflichten nachkommen zu können. Hierfür werden die §§ 40a und 40b PrüfV neu eingeführt, die spezifische Anforderungen an die Prüfungsberichterstattung zu diesen neuen Regelwerken festlegen.\n\nDie neuen Vorgaben sollen erstmals auf den Prüfungsbericht für Geschäftsjahre angewendet werden, die nach dem 31. Dezember 2024 beginnen. Stellungnahmen zum Entwurf können bis zum 12. August 2025 eingereicht werden.",
-          "en": "BaFin is consulting on a draft amendment to the German Audit Report Regulation (PrüfV). The aim is to specify the reporting obligations for auditors in connection with the EU Disclosure Regulation, the EU Taxonomy Regulation, and the DORA Regulation.\n\nThe amendment to the PrüfV is intended to ensure that BaFin receives sufficiently detailed information on audit results to fulfill its supervisory duties. For this purpose, new sections 40a and 40b PrüfV are introduced, which set specific requirements for audit reporting on these new regulatory frameworks.\n\nThe new provisions are to be applied for the first time to audit reports for financial years beginning after December 31, 2024. Comments on the draft can be submitted until August 12, 2025."
-        },
-        "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Konsultation/2025/kon_14_2025_entwurf_aenderungsverordnung_zur_pruefv_va.html",
-        "imp": "high",
-        "refnum": "Konsultation 14/2025"
-      },
-      {
-        "d": "17.01.2025",
-        "t": {
-          "de": "Rundschreiben",
-          "en": "Circular"
-        },
-        "src": "bafin.de",
-        "ti": {
-          "de": "Bankaufsichtliche Anforderungen an die IT (BAIT) – Aktualisierung (Rundschreiben 10/2017)",
-          "en": "Banking Supervisory Requirements for IT (BAIT) – Update (Circular 10/2017)"
-        },
-        "sl": "rundschreiben-10-2017-ba-bankaufsichtliche-anforderungen-an-die-it-bait",
-        "s": {
-          "de": "Das Rundschreiben 10/2017 (BA) der BaFin, bekannt als BAIT, legt einen flexiblen und praxisnahen Rahmen für die technisch-organisatorische Ausstattung von Instituten fest. Es konzentriert sich dabei auf das Management von IT-Ressourcen, das Informationsrisikomanagement und das Informationssicherheitsmanagement. Zudem präzisiert es die Anforderungen des § 25b KWG bezüglich der Auslagerung von Aktivitäten und Prozessen.\n\nDie BAIT konkretisiert die Anforderungen der MaRisk im Bereich der IT und gilt für alle Kredit- und Finanzdienstleistungsinstitute in Deutschland. Ab dem 17. Januar 2025 sind Institute, die ein IKT-Risikomanagement nach Art. 5-15 oder Art. 16 der DORA-Verordnung betreiben müssen, von diesem Rundschreiben ausgenommen. Die Geschäftsleitung ist für die Festlegung und Anpassung einer konsistenten IT-Strategie und IT-Governance verantwortlich, die auch die Informationssicherheit und das IT-Notfallmanagement umfasst.\n\nDie aktualisierte Fassung des Rundschreibens tritt am 17. Januar 2025 in Kraft. Institute sollten ihre IT-Strategien und -Prozesse entsprechend den präzisierten Anforderungen überprüfen und anpassen, insbesondere im Hinblick auf die IT-Governance, das Informationsrisikomanagement und die operative Informationssicherheit.",
-          "en": "BaFin's Circular 10/2017 (BA), known as BAIT, establishes a flexible and practical framework for the technical and organizational setup of institutions. It focuses on IT resource management, information risk management, and information security management. Furthermore, it clarifies the requirements of Section 25b KWG regarding the outsourcing of activities and processes.\n\nBAIT specifies the IT-related requirements of MaRisk and applies to all credit institutions and financial service institutions in Germany. As of January 17, 2025, institutions that are required to implement ICT risk management according to Articles 5-15 or Article 16 of the DORA Regulation are exempt from this circular. The management board is responsible for defining and adapting a consistent IT strategy and IT governance, which also includes information security and IT emergency management.\n\nThe updated version of the circular comes into effect on January 17, 2025. Institutions should review and adjust their IT strategies and processes in accordance with the clarified requirements, particularly concerning IT governance, information risk management, and operational information security."
-        },
-        "url": "https://www.bafin.de/SharedDocs/Downloads/DE/Rundschreiben/dl_rs_1710_ba_BAIT.html",
-        "imp": "high",
-        "refnum": "Rundschreiben 10/2017"
-      },
-      {
-        "d": "09.10.2024",
-        "t": {
-          "de": "Mitteilung",
-          "en": "Statement"
-        },
-        "src": "bafin.de",
-        "ti": {
-          "de": "BaFin-Umsetzungshinweise zu DORA für IKT-Risikomanagement",
-          "en": "BaFin Implementation Guidance on DORA for ICT Risk Management"
-        },
-        "sl": "bafin-veroeffentlicht-umsetzungshinweise-zu-dora",
-        "s": {
-          "de": "Die BaFin hat Umsetzungshinweise zum Digital Operational Resilience Act (DORA) veröffentlicht. Diese nicht-verpflichtende Aufsichtsmitteilung soll Banken und Versicherer bei der Implementierung der DORA-Anforderungen an das IKT-Risikomanagement und das IKT-Drittparteienrisikomanagement unterstützen.\n\nDie Hinweise vergleichen die DORA-Anforderungen mit den bestehenden bank- und versicherungsaufsichtlichen Anforderungen an die IT (BAIT und VAIT) und identifizieren Handlungsbedarfe. Sie enthalten auch eine Übersicht der Mindestvertragsinhalte für Vereinbarungen mit IKT-Drittdienstleistern. Die Ergebnisse sind in der Regel auch auf Kapitalverwaltungsgesellschaften (KAIT) sowie Zahlungs- und E-Geld-Institute (ZAIT) übertragbar.\n\nAb dem 17. Januar 2025 müssen die meisten beaufsichtigten Unternehmen DORA anwenden. Die BaFin beabsichtigt, die Rundschreiben BAIT, VAIT, ZAIT und KAIT aufzuheben, da sich viele Anforderungen mit DORA decken.",
-          "en": "The BaFin has published implementation guidance on the Digital Operational Resilience Act (DORA). This non-binding supervisory statement aims to support banks and insurers in implementing DORA's requirements for ICT risk management and ICT third-party risk management.\n\nThe guidance compares DORA's requirements with the existing banking and insurance supervisory requirements for IT (BAIT and VAIT) and identifies areas for action. It also includes an overview of minimum contractual contents for agreements with ICT third-party service providers. The findings are generally transferable to capital management companies (KAIT) and payment and e-money institutions (ZAIT).\n\nFrom January 17, 2025, most supervised entities must apply DORA. The BaFin intends to repeal the circulars BAIT, VAIT, ZAIT, and KAIT, as many of their requirements overlap with DORA."
-        },
-        "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Aufsichtsmitteilung/2024/Aufsichtsmitteilung_Umsetzungshinweise_DORA.html",
-        "imp": "high"
       }
     ],
     "cssfreport": [

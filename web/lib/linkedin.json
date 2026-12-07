@@ -1,47 +1,5 @@
 {
  "posts": {
-  "2026-11-23": {
-   "window": [
-    "2026-11-20",
-    "2026-11-21",
-    "2026-11-22"
-   ],
-   "keys": [
-    "2026-7936-finrep-f-16-08-treatment-of-dora-related-ict-service-provider-costs-an",
-    "2026-7947-annex-ii-of-instructions-for-resolution-planning-report-representation",
-    "2026-7973-z07-01-3-value-of-transactions-for-securities-settlement-services-func",
-    "2026-7976-finrep-template-f-20-04",
-    "2026-7978-supervisory-reporting-finrep",
-    "2026-7988-reporting-of-beneficiary-accounts-in-row-0110-covered-deposits-of-temp",
-    "2026-8014-finrep-f22-01-row-0080-column-0010-f22-02-row-0060-column-0010",
-    "commission-welcomes-political-agreement-to-simplify-transparency-rules-for-susta",
-    "thematic-review-self-assessment-questionnaires-submitted-by-ifms-relating-to-cir"
-   ],
-   "hook": "Die EU vereinfacht die SFDR-Regeln: Ein neues Drei-Kategorien-System soll Greenwashing verhindern.",
-   "folge": "Die Überarbeitung der SFDR führt ein Drei-Kategorien-System für nachhaltige Finanzprodukte ein: „sustainable“, „transition“ oder „ESG basics“. Dies soll Anlegern die Bewertung erleichtern und die Offenlegungspflichten für Finanzmarktteilnehmer straffen.",
-   "cover": "EU-Kommission: SFDR-Regeln werden vereinfacht",
-   "zeilen": [
-    "CSSF: Thematische Prüfung zu Selbstbewertungsfragebögen von Investmentfondsmanagern veröffentlicht",
-    "EBA: Sechs Q&A zu FINREP-Meldungen, u.a. zu DORA-Kosten und geografischer Aufschlüsselung",
-    "EBA: Drei Q&A zu BRRD-Reporting, u.a. zu SFTs und Wertpapierabwicklungsdienstleistungen"
-   ],
-   "frage": "Welche Herausforderungen sehen Sie bei der Kategorisierung Ihrer Finanzprodukte nach den neuen SFDR-Regeln?",
-   "top": "commission-welcomes-political-agreement-to-simplify-transparency-rules-for-susta",
-   "kern": {
-    "2026-7936-finrep-f-16-08-treatment-of-dora-related-ict-service-provider-costs-an": "Die EBA präzisiert, dass DORA-bezogene IKT-Kosten und -Verluste in FINREP F 16.08 unter „Sonstige Verwaltungsaufwendungen – IT-Outsourcing“ zu melden sind.",
-    "2026-7947-annex-ii-of-instructions-for-resolution-planning-report-representation": "Die EBA stellt klar, dass SFTs im Abwicklungsplanungsbericht als Netting-Set zu melden sind, auch wenn Netting nicht für Rechnungslegungszwecke anerkannt ist.",
-    "2026-7973-z07-01-3-value-of-transactions-for-securities-settlement-services-func": "Die EBA präzisiert, dass „gesendete Transaktionen“ im BRRD-Reporting Wertpapierübertragungen im Kundenauftrag umfassen, aber keine reinen Zins- oder Dividendenzahlungen.",
-    "2026-7988-reporting-of-beneficiary-accounts-in-row-0110-covered-deposits-of-temp": "Die EBA stellt klar, dass Treuhandkonten ohne bekannte Begünstigte nicht automatisch als gedeckte Einlagen im Abwicklungsplanungsbericht gelten.",
-    "2026-7976-finrep-template-f-20-04": "Die EBA präzisiert, dass für FINREP F 20.04 bei Geschäften mit Zweigstellen das Land des Hauptsitzes des Geschäftspartners maßgeblich ist.",
-    "2026-7978-supervisory-reporting-finrep": "Die EBA stellt klar, dass die Übertragung des kumulierten OCI bei Ausbuchung von FVOCI-Eigenkapitalinstrumenten in FINREP F 46.00 unter „einbehaltene Gewinne“ zu melden ist.",
-    "2026-8014-finrep-f22-01-row-0080-column-0010-f22-02-row-0060-column-0010": "Die EBA präzisiert, dass alle Verwahr- und Depotdienstleistungen sowie zugehörige Erträge und Aufwendungen in den FINREP-Templates F 22.01 und F 22.02 zu melden sind.",
-    "commission-welcomes-political-agreement-to-simplify-transparency-rules-for-susta": "Die EU-Kommission begrüßt die politische Einigung zur Überarbeitung der SFDR, die ein Drei-Kategorien-System für nachhaltige Finanzprodukte einführt und Offenlegungspflichten strafft.",
-    "thematic-review-self-assessment-questionnaires-submitted-by-ifms-relating-to-cir": "Die CSSF hat eine thematische Prüfung zu Selbstbewertungsfragebögen von Investmentfondsmanagern veröffentlicht, die Feststellungen und Empfehlungen zur Compliance enthält."
-   },
-   "doppelt": [],
-   "fmt": 5,
-   "model": "google/gemini-2.5-flash"
-  },
   "2026-11-24": {
    "window": [
     "2026-11-23"
@@ -102,6 +60,7 @@
    ],
    "keys": [
     "basel-committee-publishes-more-details-on-the-2026-assessment-of-global-systemic",
+    "commission-proposes-quantum-act-and-new-sovereign-tech-equity-fund-to-strengthen",
     "consultation-on-the-draft-guidelines-on-determining-the-base-amount-for-imposing",
     "consultation-on-the-draft-guidelines-on-determining-the-minimum-base-amount-for",
     "eug-t-532-24-rangecourt-sa-anciennement-banque-havilland-sa-v-european-central-b",
@@ -111,31 +70,29 @@
     "projet-de-loi-relative-a-l-octroi-d-une-dotation-annuelle-a-l-autorite-luxembour",
     "verordnung-eu-2026-2632-des-rates-vom-25-november-2026-zur-aenderung-der-verordn"
    ],
-   "hook": "Bei Liquiditätstools entscheidet allein die KVG: Anleger haben laut BaFin kein Wahlrecht.",
-   "folge": "Das Rundschreiben 17/2026 gilt seit dem 25.11.2026. KVGen müssen Auswahl und Aktivierung der LMTs selbst verantworten und dabei Informationspflichten gegenüber Anlegern sowie Meldepflichten gegenüber der BaFin beachten.",
-   "cover": "BaFin: Nur die KVG entscheidet über LMTs",
+   "hook": "Die KVG entscheidet allein: Anleger haben bei Liquiditätsmanagement-Tools kein Wahlrecht.",
+   "folge": "Das BaFin-Rundschreiben 17/2026 gilt seit 25.11.2026: KVGen müssen Liquiditätsmanagement-Tools implementieren, Anleger bei Aktivierung und Deaktivierung informieren und der BaFin melden.",
+   "cover": "BaFin: KVGen entscheiden allein über LMT-Aktivierung",
    "zeilen": [
-    "EU-Amtsblatt: Russland-Sanktionen, 15 Organisationen neu in Anhang IV, eine gestrichen",
-    "AMLA: Konsultation zum Basisbetrag von AML/CFT-Geldstrafen mit Frist 25.02.2027",
-    "Bundesgesetzblatt: Gesetz zur Umsetzung der Cyberresilienz-Verordnung veröffentlicht"
+    "EU-Rat: 15 Organisationen neu in Anhang IV der Russland-Sanktionen, 1 gestrichen",
+    "AMLA: Leitlinien zu AML/CFT-Sanktionen, Konsultation bis 25.02.2027",
+    "Luxemburg: Gesetzentwurf zur Schaffung der ALBA, Umsetzung der Richtlinie 2024/1640"
    ],
-   "frage": "Wie ist bei Ihnen geregelt, wer Anleger und BaFin informiert, wenn ein LMT aktiviert wird?",
+   "frage": "Wie schnell können Sie bei Ihren Fonds ein Liquiditätsmanagement-Tool aktivieren und Anleger informieren?",
    "top": "fondsrisikobegrenzungsgesetz-bafin-veroeffentlicht-rundschreiben",
    "kern": {
-    "consultation-on-the-draft-guidelines-on-determining-the-minimum-base-amount-for": "Die AMLA konsultiert mit Frist 25.02.2027, wie Aufsichtsbehörden den Mindestbasisbetrag von Geldsanktionen bei AML/CFT-Verstößen bestimmen sollen.",
-    "consultation-on-the-draft-guidelines-on-determining-the-base-amount-for-imposing": "Zum AMLA-Entwurf für einen gemeinsamen Basisbetrag von Geldstrafen bei AML/CFT-Verstößen gilt für die Konsultation die Frist 25.02.2027.",
-    "basel-committee-publishes-more-details-on-the-2026-assessment-of-global-systemic": "Der Basler Ausschuss legt zur G-SIB-Bewertung 2026 unter anderem Indikatoren je Bank der Stichprobe, Cut-off-Score und Kategorie-Schwellenwerte offen.",
-    "projet-de-loi-relative-a-l-octroi-d-une-dotation-annuelle-a-l-autorite-luxembour": "Ein am 25.11.2026 in Luxemburg eingebrachter Gesetzentwurf soll der Anti-Geldwäsche-Behörde ALBA eine jährliche Dotation geben.",
-    "projet-de-loi-portant-creation-de-l-autorite-luxembourgeoise-de-lutte-contre-le": "Luxemburg will mit einem am 25.11.2026 eingebrachten Entwurf die Behörde ALBA schaffen und die Richtlinie (EU) 2024/1640 teilweise umsetzen.",
-    "fondsrisikobegrenzungsgesetz-bafin-veroeffentlicht-rundschreiben": "Seit dem 25.11.2026 gilt das BaFin-Rundschreiben zum geänderten KAGB: Über Liquiditätsmanagement-Tools entscheidet allein die KVG, Anleger haben kein Wahlrecht.",
-    "gesetz-zur-durchfuehrung-der-verordnung-eu-2024-2847-ueber-horizontale-cybersich": "Das am 25.11.2026 verkündete Gesetz schafft den deutschen Rahmen, um die Cyberresilienz-Verordnung für Produkte mit digitalen Elementen durchzusetzen.",
-    "verordnung-eu-2026-2632-des-rates-vom-25-november-2026-zur-aenderung-der-verordn": "Für 15 neu gelistete Organisationen gelten strengere Ausfuhrbeschränkungen, die Yusha Group wird gestrichen; Screenings sollten beides abbilden.",
-    "eug-t-532-24-rangecourt-sa-anciennement-banque-havilland-sa-v-european-central-b": "Das EuG-Verfahren betrifft den Lizenzentzug durch die EZB bei der früheren Banque Havilland; Ausgang und Begründung gehen aus dem vorliegenden Text nicht hervor."
+    "consultation-on-the-draft-guidelines-on-determining-the-minimum-base-amount-for": "Die AMLA-Leitlinien legen fest, wie Aufsichtsbehörden den Mindestbasisbetrag von AML/CFT-Geldsanktionen bestimmen; Konsultation bis 25.02.2027.",
+    "consultation-on-the-draft-guidelines-on-determining-the-base-amount-for-imposing": "Die AMLA-Leitlinien sollen den Basisbetrag von AML/CFT-Geldsanktionen EU-weit einheitlich bestimmen; die Konsultation lief bis 25.02.2027.",
+    "basel-committee-publishes-more-details-on-the-2026-assessment-of-global-systemic": "Der Basler Ausschuss legt Indikatoren, Cut-off-Score und Kategorie-Schwellen der G-SIB-Bewertung 2026 auf Basis der Daten von 2025 offen.",
+    "commission-proposes-quantum-act-and-new-sovereign-tech-equity-fund-to-strengthen": "Der Kommissionsentwurf zum Quantum Act will digitale Systeme auf Post-Quanten-Kryptografie vorbereiten; konkrete Pflichten und Fristen nennt er nicht.",
+    "projet-de-loi-relative-a-l-octroi-d-une-dotation-annuelle-a-l-autorite-luxembour": "Luxemburg hat am 25.11.2026 einen Gesetzentwurf zur jährlichen Dotierung der Geldwäschebehörde ALBA eingebracht; er liegt bei der Finanzkommission.",
+    "projet-de-loi-portant-creation-de-l-autorite-luxembourgeoise-de-lutte-contre-le": "Luxemburgs Entwurf vom 25.11.2026 schafft die Behörde ALBA und setzt die Richtlinie 2024/1640 teilweise um; viele Gesetze, auch zur CSSF, ändern sich.",
+    "fondsrisikobegrenzungsgesetz-bafin-veroeffentlicht-rundschreiben": "Das Rundschreiben 17/2026 gilt seit 25.11.2026 und regelt für KVGen Auswahl, Aktivierung und Meldung von Liquiditätsmanagement-Tools nach dem FRiG.",
+    "gesetz-zur-durchfuehrung-der-verordnung-eu-2024-2847-ueber-horizontale-cybersich": "Das Gesetz zur Cyberresilienz-Verordnung steht seit 25.11.2026 im Bundesgesetzblatt und regelt deren Durchsetzung für Produkte mit digitalen Elementen.",
+    "verordnung-eu-2026-2632-des-rates-vom-25-november-2026-zur-aenderung-der-verordn": "15 Organisationen aus dem russischen Rüstungsumfeld kommen in Anhang IV, eine chinesische wird gestrichen; Screenings sind entsprechend zu ergänzen.",
+    "eug-t-532-24-rangecourt-sa-anciennement-banque-havilland-sa-v-european-central-b": "Das EuG verhandelt die Klage der Rangecourt SA gegen den EZB-Lizenzentzug wegen Geldwäscheverstößen; der Text nennt weder Ausgang noch Begründung."
    },
-   "doppelt": [
-    "consultation-on-the-draft-guidelines-on-determining-the-minimum-base-amount-for",
-    "projet-de-loi-relative-a-l-octroi-d-une-dotation-annuelle-a-l-autorite-luxembour"
-   ],
+   "doppelt": [],
    "fmt": 5,
    "model": "google/gemini-2.5-flash"
   },
