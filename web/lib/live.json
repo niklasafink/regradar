@@ -344,7 +344,7 @@
           "en": "The Basel Committee on Banking Supervision (BCBS) has agreed that supervisors may allow banks to apply a 0% risk weight to exposures to the Inter-American Investment Corporation (IDB Invest) in accordance with CRE20.14 of the Basel Framework. To this end, IDB Invest has been included in the list of multilateral development banks in footnote 8 to CRE20.14. The standard has been integrated into the consolidated Basel Framework.\n\nThis is relevant for banks with exposures to IDB Invest. The decision gives supervisors the option of permitting the 0% risk weight."
         },
         "url": "https://www.bis.org/publications/risk-weight-inter-american-investment-corporation",
-        "imp": "medium"
+        "imp": "low"
       },
       {
         "d": "25.11.2026",
@@ -1627,7 +1627,7 @@
           "en": "BaFin has published Supervisory Notice 11/2026 (BA) on ICT risks in financial entities during the transition to post-quantum cryptography (PQC). It sets out supervisory expectations for preparing for quantum computers, which can break cryptographic methods in widespread use today. It highlights in particular the \"harvest now, decrypt later\" risk, where criminals capture encrypted data in order to decrypt it later. Following the 2026 supervisory surveys, BaFin sees significant need for action across all key areas of PQC preparation.\n\nThe notice is addressed to entities supervised by BaFin that fall within the scope of DORA and must comply with the ICT risk management requirements under Art. 5 to 15 DORA. Entities subject to the simplified ICT risk management framework (Art. 16 DORA) must take it into account to the extent compatible with those requirements. The expectations are to be applied in line with the principle of proportionality (Art. 4 DORA). For material ICT services obtained from third-party providers, the focus may lie on managing the providers, for example regarding their cryptographic methods and migration plans; responsibility remains with the entity. PQC migration is to be embedded in the existing DORA ICT risk management framework (including governance, resilience testing, third-party management, RTS RMF). The excerpt covers strategic governance, ICT risk management and the cryptographic inventory.\n\nThe notice applies from publication until 31.12.2028, unless superseded earlier; BaFin intends to update it in response to relevant technological and regulatory developments. By 30.06.2027, a first roadmap approved by the management body is expected, with priorities, responsibilities and verifiable milestones; a complete inventory is not a prerequisite. By the end of 2027, responsibilities, resources and the integration of the PQC migration strategy into the DOR strategy and the ICT risk management framework are to be in place, among other things. By the end of 2029, a complete, documented assessment of relevant quantum risks is expected. BaFin draws on the roadmaps of the G7 Cyber Expert Group (2030 to 2032 for particularly critical systems, 2035 as the horizon for overall migration) and the EU (high-risk use cases by the end of 2030, medium risk by the end of 2035); these do not set statutory deadlines directly applicable to every financial entity."
         },
         "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Meldung/2026/meldung_2026_12_07_am_quantencomputing.html",
-        "imp": "medium"
+        "imp": "high"
       },
       {
         "d": "11.11.2026",

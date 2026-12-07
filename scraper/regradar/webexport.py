@@ -236,7 +236,8 @@ FRAMEWORK_RULES = [
     # Cyber Resilience Act (Produkte mit digitalen Elementen) vor DORA/NIS-2.
     ("cra", r"cyber resilience act|cyber-resilience-act|cyberresilienz|\bcra\b(?=[\s\S]*(product|produkt|manufactur|hersteller|vulnerab|schwachstell))"),
     ("dora", r"\bdora\b|digital operational resilience|ikt-drittdienstleister|\bict risks?\b|ikt-risik|"
-            r"dora-verordnung|ikt-vorfall|ict incident|ict-related incident|threat-led penetration|\btlpt\b|register of information|informationsregister"),
+            r"dora-verordnung|ikt-vorfall|ict incident|ict-related incident|threat-led penetration|\btlpt\b|register of information|informationsregister|"
+            r"post-quanten|post-quantum|quantencomput"),
     ("nis2", r"\bnis-?2\b|bsi-gesetz|\bbsig\b|"
             r"network and information security|cybersicherheitsrichtlinie|nis-2-umsetzung"),
     ("fida", r"\bfida\b|financial data access|open finance|zugang zu finanzdaten|"
