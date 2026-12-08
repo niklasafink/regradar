@@ -1,6 +1,279 @@
 {
-  "generated_at": "2026-12-07T23:27:21Z",
+  "generated_at": "2026-12-08T10:35:51Z",
   "updates": {
+    "dora": [
+      {
+        "d": "07.12.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "bafin.de",
+        "ti": {
+          "de": "BaFin-Erwartungen zur Post-Quanten-Kryptografie (Aufsichtsmitteilung 11/2026 (BA))",
+          "en": "BaFin expectations on post-quantum cryptography (Supervisory Notice 11/2026 (BA))"
+        },
+        "sl": "bafin-veroeffentlicht-aufsichtsmitteilung-zu-quantencomputing",
+        "s": {
+          "de": "Die BaFin erwartet von allen DORA-pflichtigen Finanzunternehmen, dass sie sich jetzt auf die Bedrohung durch Quantencomputer vorbereiten (Aufsichtsmitteilung 11/2026 (BA), gültig bis 31.12.2028). Anlass ist das Risiko „Harvest now, decrypt later“: Kriminelle greifen verschlüsselte Daten heute ab, um sie später mit Quantencomputern zu entschlüsseln. Die aufsichtlichen Erhebungen 2026 haben bei allen zentralen Bereichen der Vorbereitung erheblichen Handlungsbedarf gezeigt.\n\nDie Migration auf Post-Quanten-Kryptografie ist Teil des IKT-Risikomanagements nach DORA, einschließlich der Steuerung von IKT-Drittdienstleistern. Die BaFin nennt Meilensteine: bis 30.06.2027 eine vom Leitungsorgan genehmigte Roadmap mit Prioritäten, Verantwortlichkeiten und Meilensteinen; bis Ende 2027 Governance, Zuständigkeiten und Einbindung in die Strategie zur digitalen operationalen Resilienz; bis Ende 2028 eine vollständige kryptografische Inventur; bis Ende 2029 eine dokumentierte Bewertung der Quantenrisiken; bis Ende 2030 die Migration besonders kritischer Systeme und langfristig schützenswerter Daten, bis spätestens Ende 2035 alle übrigen Systeme.\n\nZu tun: Roadmap bis Mitte 2027 vom Leitungsorgan freigeben lassen, die kryptografische Inventur anstoßen (auch bei Dienstleistern) und die Quantenrisiken in den IKT-Risikomanagementrahmen aufnehmen.",
+          "en": "The BaFin expects all financial entities subject to DORA to prepare for the quantum computing threat now (Supervisory Notice 11/2026 (BA), valid until 31 December 2028). The trigger is “harvest now, decrypt later”: criminals collect encrypted data today to decrypt it later with quantum computers. The 2026 supervisory surveys showed significant need for action in all key areas of preparation.\n\nMigration to post-quantum cryptography is part of ICT risk management under DORA, including management of ICT third-party providers. Milestones: by 30 June 2027 a roadmap approved by the management body; by end 2027 governance, responsibilities and integration into the digital operational resilience strategy; by end 2028 a complete cryptographic inventory; by end 2029 a documented quantum risk assessment; by end 2030 migration of critical systems and long-term sensitive data, and all other systems by end 2035 at the latest.\n\nTo do: have the management body approve the roadmap by mid-2027, start the cryptographic inventory (including at providers) and add quantum risks to the ICT risk management framework."
+        },
+        "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Meldung/2026/meldung_2026_12_07_am_quantencomputing.html",
+        "imp": "high",
+        "deadline": "30.06.2027"
+      },
+      {
+        "d": "02.12.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "bafin.de",
+        "ti": {
+          "de": "Vollständiges Aus für BAIT zum Jahresende",
+          "en": "Vollständiges Aus für BAIT zum Jahresende"
+        },
+        "sl": "vollstaendiges-aus-fuer-bait-zum-jahresende",
+        "s": {
+          "de": "Die BaFin hebt die Bankaufsichtlichen Anforderungen an die IT (BAIT) zum Jahresende 2026 endgültig auf, weil die Verordnung über die digitale operationale Resilienz im Finanzsektor (DORA) die BAIT vollständig ablöst. Darüber hat die BaFin die Verbände in einem Anschreiben informiert. Bereits zum 17.01.2025 hatte sie den BAIT-Anwenderkreis reduziert: Institute, die ab diesem Tag ein IKT-Risikomanagement nach Artikel 5 bis 15 oder Artikel 16 DORA betreiben müssen, wurden ausgenommen, um Doppelregulierung zu vermeiden.\n\nHintergrund der Aufhebung ist § 1a Abs. 2a KWG: Zum 01.01.2027 fallen dadurch weitere Institute unter DORA. Für Institute, die ein vereinfachtes IKT-Risikomanagement nach Artikel 16 DORA umsetzen müssen, hat die BaFin am 21.08.2025 eine Aufsichtsmitteilung mit Hinweisen zur Umsetzung von DORA mit vereinfachtem IKT-Risikomanagementrahmen und zum IKT-Drittparteienrisikomanagement veröffentlicht. Sie behandelt unter anderem Governance, Informationsrisiko- und Informationssicherheitsmanagement, IT-Betrieb, (IKT-)Geschäftsfortführung, IKT-Projektmanagement, Drittparteienrisikomanagement sowie Identitäts- und Rechtemanagement. Nach den Angaben in der Aufsichtsmitteilung stellt sie keine verbindliche Auslegung der BaFin dar.\n\nBetroffene Institute, die bisher noch nach BAIT arbeiten, sollten ihr IKT-Risikomanagement bis zum Jahresende auf DORA ausrichten. Die BAIT wird zum Jahresende 2026 aufgehoben, DORA-Pflichten für die zusätzlich erfassten Institute greifen nach dem Text zum 01.01.2027.",
+          "en": "BaFin is definitively repealing the Banking Supervisory Requirements for IT (BAIT) at the end of 2026, as the Digital Operational Resilience Act (DORA) fully replaces BAIT. BaFin informed the industry associations in a letter. Already on 17.01.2025, BaFin had narrowed the scope of BAIT: institutions required from that date to operate ICT risk management under Articles 5 to 15 or Article 16 DORA were exempted in order to avoid dual regulation.\n\nThe repeal is linked to § 1a (2a) KWG, under which further institutions fall under DORA as of 01.01.2027. For institutions that must implement the simplified ICT risk management framework under Article 16 DORA, BaFin published a supervisory notice on 21.08.2025 with guidance on implementing DORA with the simplified ICT risk management framework and on ICT third-party risk management. It covers, among other things, governance, information risk and information security management, IT operations, (ICT) business continuity, ICT project management, third-party risk management, and identity and access management. According to the notice itself, it does not constitute a binding interpretation by BaFin.\n\nInstitutions still working under BAIT should align their ICT risk management with DORA by year-end. BAIT will be repealed at the end of 2026; according to the text, DORA obligations for the additionally covered institutions apply from 01.01.2027."
+        },
+        "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Meldung/2026/meldung_2026_12_02_vollstaendiges_aus_fuer_bait_zum_jahresende.html",
+        "imp": "high"
+      },
+      {
+        "d": "25.11.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "digital-strategy.ec.europa.eu",
+        "ti": {
+          "de": "Kommission schlägt Quantum Act und Sovereign Tech Equity Fund vor",
+          "en": "Commission proposes Quantum Act and new Sovereign Tech Equity Fund to strengthen Europe's industrial capacity and security"
+        },
+        "sl": "commission-proposes-quantum-act-and-new-sovereign-tech-equity-fund-to-strengthen",
+        "s": {
+          "de": "Die Europäische Kommission hat den Quantum Act vorgeschlagen, einen neuen Rahmen, um Europas Quantenforschung in Produkte und Dienstleistungen zu überführen, Lieferketten zu stärken und digitale Systeme auf Post-Quanten-Kryptografie vorzubereiten. Der Vorschlag beruht auf drei Säulen: Forschungsexzellenz, Überführung von Quantentechnologie in die Anwendung sowie Sicherheit von Systemen und Lieferungen. Umgesetzt werden soll dies über die Quantum Europe Framework Initiative, die EU- und nationale Programme um gemeinsame Prioritäten bündelt. Zudem legt der Vorschlag die Grundlagen für den Sovereign Tech Equity Fund (STEF).\n\nFür Finanzunternehmen ist vor allem der Aspekt der Vorbereitung digitaler Systeme auf Post-Quanten-Kryptografie und der Cyberrisiken durch Quantencomputing von Interesse. Konkrete Pflichten für bestimmte Institute oder Unternehmensgruppen nennt der vorliegende Auszug nicht; der Vorschlag ist ein Kommissionsentwurf, kein geltendes Recht.\n\nDer Quantum Act wurde in der Quantum Europe Strategy vom Juli 2025 angekündigt und soll Europa bis 2030 zu einer weltweit führenden Rolle bei Quantentechnologien verhelfen. Fristen oder der weitere Verfahrensverlauf sind im Text nicht genannt.",
+          "en": "The European Commission has proposed the Quantum Act, a new framework to turn Europe's quantum research into products and services, strengthen supply chains and prepare digital systems for post-quantum cryptography. The proposal rests on three pillars: research excellence, bringing quantum technology into use, and keeping systems and supplies secure. These are to be delivered through the Quantum Europe Framework Initiative, which brings together EU and national programmes around shared priorities. The proposal also lays the groundwork for the Sovereign Tech Equity Fund (STEF).\n\nFor financial firms, the most relevant aspect is the preparation of digital systems for post-quantum cryptography and the cyber risks linked to quantum computing. The extract does not name concrete obligations for specific institutions or groups of firms; the proposal is a Commission draft, not applicable law.\n\nThe Quantum Act was announced in the Quantum Europe Strategy of July 2025 and aims to help Europe become a global leader in quantum technologies by 2030. The text does not state any deadlines or the further procedure."
+        },
+        "url": "https://digital-strategy.ec.europa.eu/en/news/commission-proposes-quantum-act-and-new-sovereign-tech-equity-fund-strengthen-europes-industrial",
+        "imp": "medium"
+      },
+      {
+        "d": "20.11.2026",
+        "t": {
+          "de": "Q&A",
+          "en": "Q&A"
+        },
+        "src": "eba.europa.eu",
+        "ti": {
+          "de": "FINREP: Behandlung von DORA-bezogenen IKT-Kosten und -Verlusten (Q&A 2026_7936)",
+          "en": "FINREP: Treatment of DORA-related ICT costs and losses (Q&A 2026_7936)"
+        },
+        "sl": "2026-7936-finrep-f-16-08-treatment-of-dora-related-ict-service-provider-costs-an",
+        "s": {
+          "de": "Die EBA hat eine Q&A zur Behandlung von DORA-bezogenen Kosten und Verlusten aus IKT-Dienstleistungen in FINREP-Meldungen veröffentlicht. Konkret geht es um die Frage, ob solche Aufwendungen in der FINREP-Vorlage F 16.08 unter der Position „IT-Outsourcing“ zu melden sind, insbesondere wenn sie auf ausgelagerte IKT-Dienste zurückzuführen sind, die in den Anwendungsbereich von DORA fallen.\n\nDie EBA stellt klar, dass diese Kosten und Verluste in den entsprechenden Positionen der Gewinn- und Verlustrechnung gemäß ihrer Art und der Klassifizierung in den öffentlichen Abschlüssen des Instituts zu melden sind. Ausgaben an IKT-Drittanbieter sind demnach unter „Sonstige Verwaltungsaufwendungen – IT-Outsourcing“ in der Vorlage F 16.08 auszuweisen. Andere Aufwendungen und Verluste sind je nach ihrer spezifischen Natur (z. B. Wertminderungen von Software-Anlagen, Rückstellungen, sonstige betriebliche Aufwendungen) und konsistent mit der Rechnungslegungsklassifizierung in den öffentlichen Abschlüssen zu behandeln.\n\nDiese Klarstellung ist relevant für Kreditinstitute, die von DORA betroffen sind und IKT-Dienstleistungen auslagern. Sie präzisiert die Meldepflichten für Kosten und Verluste, die im Zusammenhang mit IKT-Drittanbietern entstehen, und stellt sicher, dass diese konsistent in den FINREP-Berichten erfasst werden, unabhängig davon, ob das Verlustereignis aus den eigenen IKT-Systemen des Instituts oder von einem IKT-Drittanbieter stammt.",
+          "en": "The EBA has published a Q&A on the treatment of DORA-related costs and losses from ICT services in FINREP reports. Specifically, it addresses whether such expenses should be reported in FINREP template F 16.08 under the 'IT outsourcing' line item, particularly when attributable to outsourced ICT services falling within the scope of DORA.\n\nThe EBA clarifies that these costs and losses should be reported in the appropriate items of the income statement according to their nature and the classification used in the institution's public financial statements. Expenses paid to ICT third-party providers are to be reported under 'Other administrative expenses – IT outsourcing' in template F 16.08. Other expenses and losses are to be treated according to their specific nature (e.g., impairment on software assets, provisions, other operating expenses) and consistently with the accounting classification used in the public financial statements.\n\nThis clarification is relevant for credit institutions affected by DORA and outsourcing ICT services. It specifies the reporting obligations for costs and losses arising in connection with ICT third-party providers, ensuring consistent recording in FINREP reports, regardless of whether the loss event originates from the institution's own ICT systems or from an ICT third-party service provider."
+        },
+        "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2026_7936",
+        "imp": "low"
+      },
+      {
+        "d": "12.10.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "bsi.bund.de",
+        "ti": {
+          "de": "Umstellung auf Post-Quanten-Kryptografie: Leitlinie zur nationalen Umsetzung der EU-Roadmap veröffentlicht",
+          "en": "Umstellung auf Post-Quanten-Kryptografie: Leitlinie zur nationalen Umsetzung der EU-Roadmap veröffentlicht"
+        },
+        "sl": "umstellung-auf-post-quanten-kryptografie-leitlinie-zur-nationalen-umsetzung-der",
+        "s": {
+          "de": "BMI, BMDS und BSI haben gemeinsam eine Leitlinie zur nationalen Umsetzung der EU-Roadmap für die Umstellung auf Post-Quanten-Kryptografie (PQC) veröffentlicht. Sie enthält einen Zeitplan, der mit der EU-Roadmap vom Juni 2025 im Einklang steht: Anwendungsfälle mit hohem Risiko sollen so früh wie möglich umgestellt werden, die Migration dieser Systeme soll spätestens Ende 2030 abgeschlossen sein. Bis 2035 soll die Umstellung für möglichst viele Systeme weitgehend abgeschlossen sein.\n\nEmpfohlen werden unter anderem verbindliche Fristen und klare Verantwortlichkeiten (u. a. Koordinierungsgremien bzw. verantwortliche Stellen), die Inventarisierung kryptografischer Verfahren und Schlüssel, die Berücksichtigung von PQC als Stand der Technik, die Bewertung des Quantenrisikos mit Verankerung im Risikomanagement sowie die frühzeitige Einbindung von Herstellern und Lieferketten. Systemarchitekturen, Beschaffung und Risikomanagement sollen zudem so gestaltet werden, dass kryptografische Verfahren und Einstellungen wie Schlüssellängen zügig und kontrolliert ausgetauscht werden können („Kryptoagilität“).\n\nDie Leitlinie richtet sich an Bundes-, Landes- und Kommunalverwaltungen sowie an Organisationen und Unternehmen, insbesondere Betreiber kritischer Infrastrukturen. Als Beispiele für auf Kryptografie angewiesene Bereiche nennt sie u. a. das Bankensystem. Die Leitlinie enthält Empfehlungen und bildet einen Orientierungsrahmen für öffentliche wie private Akteure.\n\nNach dem Auszug der Leitlinie sollte die initiale Vorbereitungs- und Planungsphase (PQC-Readiness) bis Ende 2026 abgeschlossen sein und es sollten erste Umstellungsschritte begonnen werden; bis 2030 sollen sämtliche Hochrisiko-Anwendungen umgestellt sein.",
+          "en": "BMI, BMDS and BSI have jointly published a guideline on the national implementation of the EU roadmap for the transition to post-quantum cryptography (PQC). It sets out a timeline consistent with the EU roadmap of June 2025: high-risk use cases should be migrated as early as possible, with migration of these systems completed by the end of 2030 at the latest. By 2035, the transition should be largely completed for as many systems as possible.\n\nThe recommendations include binding deadlines and clear responsibilities (including coordination bodies or responsible units), an inventory of cryptographic methods and keys, treating PQC as state of the art, assessing quantum risk and embedding it in risk management, and involving manufacturers and supply chains early. System architectures, procurement and risk management should also be designed so that cryptographic methods and settings such as key lengths can be replaced quickly and in a controlled manner (\"crypto-agility\").\n\nThe guideline is addressed to federal, state and municipal administrations as well as organisations and companies, in particular operators of critical infrastructure. It cites the banking system, among others, as an area that relies on cryptography. The guideline contains recommendations and provides an orientation framework for public and private actors.\n\nAccording to the guideline excerpt, the initial preparation and planning phase (PQC readiness) should be completed by the end of 2026 and first migration steps should begin; all high-risk applications are to be migrated by 2030."
+        },
+        "url": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261012_Leitlinie-PQC.html",
+        "imp": "medium"
+      },
+      {
+        "d": "23.09.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "esma.europa.eu",
+        "ti": {
+          "de": "ESMA legt neue Aufsichtspriorität für digitale Innovationen ab 2027 fest",
+          "en": "ESMA sets new supervisory priority on digital innovation from 2027"
+        },
+        "sl": "esma-sets-new-supervisory-priority-on-digital-innovation-from-2027",
+        "s": {
+          "de": "Die Europäische Wertpapier- und Marktaufsichtsbehörde (ESMA) führt ab 2027 eine neue strategische EU-weite Aufsichtspriorität (USSP) für digitale Innovationen ein. Ziel ist es, Innovationen zu fördern und gleichzeitig den Anlegerschutz sowie robuste Sicherheitsvorkehrungen zu gewährleisten. Die ESMA will sicherstellen, dass die Aufsichtsbehörden über das nötige Fachwissen und die Kapazitäten verfügen, um neue Technologien zu überwachen.\n\nDer anfängliche Fokus der Zusammenarbeit mit den nationalen zuständigen Behörden liegt auf der Nutzung von künstlicher Intelligenz und Tokenisierung durch beaufsichtigte Unternehmen. Die ESMA wird flexibel bleiben, um auf zukünftige technologische Entwicklungen reagieren zu können. Diese neue Priorität ergänzt die bereits seit 2025 bestehende USSP zur Cyber- und operationellen Resilienz.\n\nDie ESMA schließt in diesem Jahr die 2023 gestartete USSP zu ESG-Offenlegungen ab. USSPs sind Konvergenzinstrumente der ESMA, die auf Hochrisikobereiche von strategischer Bedeutung in der gesamten EU abzielen, um Aufsichtsressourcen auf die wichtigsten Risiken für Anlegerschutz, Finanzstabilität und das ordnungsgemäße Funktionieren der EU-Finanzmärkte zu lenken.",
+          "en": "The European Securities and Markets Authority (ESMA) is introducing a new Union Strategic Supervisory Priority (USSP) on digital innovation from 2027. The aim is to embrace innovation while protecting investors and maintaining strong safeguards. ESMA seeks to ensure that supervisors have the expertise and capacity to oversee the use of new technologies.\n\nInitially, in collaboration with National Competent Authorities, the focus will be on how supervised entities use artificial intelligence and tokenisation. ESMA will remain flexible to address future technological developments as they emerge. This new priority will run alongside the USSP on cyber and operational resilience, which has been in place since 2025.\n\nESMA is concluding the USSP on ESG disclosures, launched in 2023, this year. USSPs are ESMA’s convergence tools that address high-risk areas of strategic importance across the EU, helping to direct supervisory resources towards the most critical risks for investor protection, financial stability, and the orderly functioning of EU financial markets."
+        },
+        "url": "https://www.esma.europa.eu/press-news/esma-news/esma-sets-new-supervisory-priority-digital-innovation-2027",
+        "imp": "medium"
+      },
+      {
+        "d": "16.09.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "esma.europa.eu",
+        "ti": {
+          "de": "DORA: Operationelle Anweisungen zur Meldung von IKT-Vorfällen",
+          "en": "DORA incident reporting - operational instructions"
+        },
+        "sl": "dora-incident-reporting-operational-instructions",
+        "s": {
+          "de": "Dieses Dokument der ESMA enthält operationelle Anweisungen für die zuständigen Behörden zur Meldung schwerwiegender IKT-bezogener Vorfälle gemäß der DORA-Verordnung. Ziel ist es, die Datenqualität zu verbessern und die Konsistenz der Meldungen über verschiedene Jurisdiktionen hinweg zu fördern. Die Anweisungen basieren auf den Implementing Technical Standards (ITS) 2025/302 und den Regulatory Technical Standards (RTS) 2025/301 und 2024/1772, die die Meldeformulare, Verfahren, Inhalte, Fristen und Klassifizierungskriterien für IKT-Vorfälle festlegen.\n\nDie Anweisungen behandeln spezifische Aspekte wie die Verwendung der englischen Sprache für Meldungen an die ESAs, die einheitliche Angabe monetärer Felder in Tausendereinheiten und die korrekte Nutzung von Freitextfeldern. Weiterhin wird die Notwendigkeit der Einreichung von Abschlussberichten, die Vorgehensweise bei Korrekturmeldungen und die konsistente Verwendung eindeutiger Identifikatoren für Vorfälle betont. Auch die Kriterien für die Klassifizierung von Vorfällen als schwerwiegend und die geografische Verbreitung werden präzisiert.\n\nFinanzunternehmen, die unter DORA fallen, müssen nach der Erkennung eines als schwerwiegend eingestuften IKT-Vorfalls Informationen über den Vorfall an ihre zuständige Behörde melden. Diese Behörden wiederum benachrichtigen die ESAs unter Verwendung vordefinierter englischer Vorlagen. Die Anweisungen sollen regelmäßig aktualisiert werden, um Erfahrungen aus der Praxis zu berücksichtigen.",
+          "en": "This ESMA document provides operational instructions for competent authorities regarding the reporting of major ICT-related incidents under the DORA Regulation. The aim is to enhance data quality and promote greater consistency in reporting across jurisdictions. The instructions are based on Implementing Technical Standards (ITS) 2025/302 and Regulatory Technical Standards (RTS) 2025/301 and 2024/1772, which define reporting forms, procedures, content, timelines, and classification criteria for ICT incidents.\n\nThe instructions cover specific aspects such as the use of the English language for reports to the ESAs, the consistent reporting of monetary fields in thousands of units, and the correct use of free-text fields. Furthermore, the document emphasizes the necessity of submitting final reports, the procedure for correction reports, and the consistent use of unique identifiers for incidents. Criteria for classifying incidents as major and their geographical spread are also clarified.\n\nFinancial entities falling under DORA must report information on ICT-related incidents classified as major to their competent authority. These authorities, in turn, notify the ESAs using predefined English templates. The instructions will be updated regularly to incorporate practical experience."
+        },
+        "url": "https://www.esma.europa.eu/document/dora-incident-reporting-operational-instructions",
+        "imp": "medium"
+      },
+      {
+        "d": "10.09.2026",
+        "t": {
+          "de": "Gesetz",
+          "en": "Law"
+        },
+        "src": "recht.bund.de",
+        "ti": {
+          "de": "Verordnung zur Anpassung von Prüfungsberichtsverordnungen an DORA",
+          "en": "Regulation amending audit report regulations to incorporate DORA requirements"
+        },
+        "sl": "verordnung-zur-aenderung-der-wertpapierinstituts-pruefungsberichtsverordnung-und",
+        "s": {
+          "de": "Diese Verordnung ändert die Wertpapierinstituts-Prüfungsberichtsverordnung und die Schwarmfinanzierungsdienstleister-Prüfungsverordnung. Ziel ist es, die Vorgaben der Verordnung (EU) 2022/2554 (DORA) im Rahmen von Prüfungen zu berücksichtigen.\n\nDie Änderungen betreffen Wertpapierinstitute und Schwarmfinanzierungsdienstleister. Für diese Unternehmen bedeutet dies, dass ihre Prüfungen künftig die Anforderungen der DORA-Verordnung an die digitale operationale Resilienz einbeziehen müssen. Dies wird voraussichtlich Anpassungen in den Prüfprozessen und den zugehörigen Berichten erfordern.\n\nDie Verordnung wurde am 10.09.2026 im Bundesgesetzblatt veröffentlicht und trat am 26.08.2026 in Kraft.",
+          "en": "This regulation amends the Investment Firm Audit Report Regulation and the Crowdfunding Service Provider Audit Regulation. The aim is to incorporate the requirements of Regulation (EU) 2022/2554 (DORA) into audits.\n\nThe amendments affect investment firms and crowdfunding service providers. For these entities, this means that their audits will in future have to include the DORA regulation's requirements for digital operational resilience. This will likely necessitate adjustments to audit processes and related reports.\n\nThe regulation was published in the Federal Law Gazette on 10.09.2026 and entered into force on 26.08.2026."
+        },
+        "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/256",
+        "imp": "high"
+      },
+      {
+        "d": "25.08.2026",
+        "t": {
+          "de": "Leitlinien",
+          "en": "Guidelines"
+        },
+        "src": "esma.europa.eu",
+        "ti": {
+          "de": "Compliance-Tabelle zu den gemeinsamen DORA-Leitlinien für IKT-Kosten und -Verluste (ESMA75-1012365701-566)",
+          "en": "Compliance Table on Joint DORA Guidelines for ICT Costs and Losses (ESMA75-1012365701-566)"
+        },
+        "sl": "compliance-table-on-the-joint-guidelines-on-costs-and-losses-under-dora",
+        "s": {
+          "de": "Dieses Dokument ist eine Compliance-Tabelle zu den gemeinsamen Leitlinien der Europäischen Aufsichtsbehörden (ESAs) zur Schätzung der aggregierten jährlichen Kosten und Verluste, die durch schwerwiegende IKT-bezogene Vorfälle gemäß der DORA-Verordnung (EU) 2022/2554 (JC/GL/2024/34) verursacht werden.\n\nDie Tabelle listet auf, welche nationalen zuständigen Behörden (z.B. FMA Österreich, BaFin Deutschland, AMF Frankreich) diese Leitlinien einhalten oder beabsichtigen, sie einzuhalten. Einige Behörden geben zusätzliche Informationen zu ihrer Umsetzung an, wie die Veröffentlichung auf ihren Websites, die Integration in Aufsichtsverfahren oder die Entwicklung spezifischer nationaler Anweisungen und Formulare zur Berichterstattung.\n\nDie Leitlinien sind ab dem 19. Mai 2025 anwendbar. Mehrere nationale Behörden haben bereits Maßnahmen zur Umsetzung ergriffen oder planen diese, um die Anforderungen der DORA-Verordnung bezüglich der Meldung von Kosten und Verlusten aus IKT-Vorfällen zu erfüllen.",
+          "en": "This document is a compliance table for the Joint Guidelines of the European Supervisory Authorities (ESAs) on the estimation of aggregated annual costs and losses caused by major ICT-related incidents under the DORA Regulation (EU) 2022/2554 (JC/GL/2024/34).\n\nThe table lists which national competent authorities (e.g., FMA Austria, BaFin Germany, AMF France) comply or intend to comply with these guidelines. Some authorities provide additional information on their implementation, such as publication on their websites, integration into supervisory procedures, or the development of specific national instructions and forms for reporting.\n\nThe guidelines are applicable from May 19, 2025. Several national authorities have already taken or plan to take measures for implementation to meet the DORA Regulation's requirements regarding the reporting of costs and losses from ICT incidents."
+        },
+        "url": "https://www.esma.europa.eu/document/compliance-table-joint-guidelines-costs-and-losses-under-dora",
+        "imp": "low",
+        "eff": "27.08.2026",
+        "refnum": "ESMA75-1012365701-566"
+      },
+      {
+        "d": "31.07.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "esma.europa.eu",
+        "ti": {
+          "de": "EBA, EIOPA und ESMA fordern verbesserte Governance und konsistente Aufsicht zur Minderung von IKT-Risiken durch KI-Modelle im EU-Finanzsektor",
+          "en": "EBA, EIOPA and ESMA call for enhanced governance and consistent supervision to mitigate ICT risks from frontier AI models in the EU financial sector"
+        },
+        "sl": "eba-eiopa-and-esma-call-for-enhanced-governance-and-consistent-supervision-to-mi",
+        "s": {
+          "de": "Die Europäischen Aufsichtsbehörden (EBA, EIOPA und ESMA – ESAs) fordern einen sektorübergreifenden, risikobasierten und konsistenten Aufsichtsansatz zur Minderung von IKT-Risiken, die von „Frontier AI“-Modellen ausgehen. Die Erklärung berücksichtigt bestehende regulatorische Anforderungen sowie Veröffentlichungen anderer Behörden wie der Europäischen Kommission, des ESRB und der ENISA.\n\nDie ESAs skizzieren Maßnahmen, die Finanzunternehmen dabei helfen sollen, ihre operationelle Resilienz gegenüber Cyberrisiken im Zusammenhang mit „Frontier AI“-Modellen zu stärken. Besonderes Augenmerk liegt auf der Prävention, Erkennung und dem Management dieser Risiken. Finanzunternehmen sollen robuste Governance- und Risikomanagementrahmen implementieren.\n\nDie ESAs ermutigen Finanzunternehmen und zuständige Behörden, die Erklärung als Grundlage für den Aufsichtsdialog zu nutzen. Dies soll dazu beitragen, die Widerstandsfähigkeit des EU-Finanzsystems gegenüber Risiken durch „Frontier AI“-Technologien zu gewährleisten. Die Erklärung informiert auch über laufende und geplante DORA-Aufsichtsaktivitäten für kritische IKT-Drittanbieter (CTPPs).",
+          "en": "The European Supervisory Authorities (EBA, EIOPA, and ESMA – ESAs) are calling for a cross-sectoral, risk-based, and consistent supervisory approach to mitigate ICT risks stemming from frontier AI models. The statement considers existing regulatory requirements and publications from other authorities such as the European Commission, ESRB, and ENISA.\n\nThe ESAs outline measures to help financial entities strengthen their operational resilience against cyber risks linked to frontier AI models. Particular emphasis is placed on the prevention, detection, and management of these risks. Financial entities should implement robust governance and risk management frameworks.\n\nThe ESAs encourage both financial entities and competent authorities to use the statement as a basis for supervisory dialogue. This approach aims to ensure the EU financial system remains resilient against risks driven by frontier AI technologies. The statement also provides updates on ongoing and planned DORA oversight activities for critical ICT third-party providers (CTPPs)."
+        },
+        "url": "https://www.esma.europa.eu/press-news/esma-news/eba-eiopa-and-esma-call-enhanced-governance-and-consistent-supervision",
+        "imp": "medium"
+      },
+      {
+        "d": "31.07.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "esma.europa.eu",
+        "ti": {
+          "de": "ESAs-Stellungnahme zu IKT-Risiken durch Frontier AI-Modelle (JC 2026 25)",
+          "en": "ESAs' Statement on ICT Risks from Frontier AI Models (JC 2026 25)"
+        },
+        "sl": "esas-statement-toward-a-consistent-and-risk-based-approach-for-ict-risks-from-fr",
+        "s": {
+          "de": "Die Europäischen Aufsichtsbehörden (ESAs) haben eine Stellungnahme zu einem konsistenten und risikobasierten Ansatz für IKT-Risiken durch „Frontier AI“-Modelle veröffentlicht. Diese Modelle, die an der Spitze der KI-Entwicklung stehen, bergen neue Herausforderungen für die operationelle Resilienz von Finanzunternehmen. Die Stellungnahme betont die Notwendigkeit, bestehende IKT-Risikomanagementrahmen anzupassen, um diesen neuen Bedrohungen zu begegnen.\n\nFinanzinstitute müssen ihre Präventions-, Detektions- und Managementstrategien für Cyberrisiken überdenken. Dazu gehören die kontinuierliche Aktualisierung von IT-Inventaren, die Implementierung von „Secure-by-Design“-Prinzipien, verbesserte Überwachungsprozesse und die Anpassung von Risikomanagement-Frameworks an KI-gestützte Bedrohungen. Auch die Schulung des Managements und der Mitarbeiter im Bereich Cybersicherheit muss weiterentwickelt werden, um eine proaktivere Haltung zu fördern.\n\nDie Stellungnahme fordert eine Weiterentwicklung der Cybersicherheitsstrategien, um auf KI-gestützte Angriffe reagieren zu können. Dies beinhaltet die Integration automatisierter Sicherheitskontrollen in Entwicklungsprozesse und die Berücksichtigung neuer oder verstärkter Risiken durch KI-Modelle, einschließlich der Abhängigkeiten von Drittanbietern und Open-Source-Gemeinschaften.",
+          "en": "The European Supervisory Authorities (ESAs) have issued a statement on a consistent and risk-based approach to ICT risks arising from frontier AI models. These cutting-edge AI models pose new challenges to the operational resilience of financial entities. The statement emphasizes the need to adapt existing ICT risk management frameworks to address these emerging threats.\n\nFinancial institutions must re-evaluate their cyber risk prevention, detection, and management strategies. This includes continuously updating IT inventories, implementing secure-by-design principles, enhancing monitoring processes, and adapting risk management frameworks to AI-assisted threats. Cybersecurity awareness training for management and staff also needs to evolve to foster a more proactive mindset.\n\nThe statement calls for the evolution of cybersecurity strategies to respond to AI-enhanced attacks. This involves integrating automated security controls into development processes and considering new or heightened risks from AI models, including dependencies on third-party providers and open-source communities."
+        },
+        "url": "https://www.esma.europa.eu/document/esas-statement-toward-consistent-and-risk-based-approach-ict-risks-frontier-ai-models",
+        "imp": "medium"
+      },
+      {
+        "d": "23.07.2025",
+        "t": {
+          "de": "Konsultation",
+          "en": "Consultation"
+        },
+        "src": "bafin.de",
+        "ti": {
+          "de": "Konsultation zur Anpassung der PrüfV wegen DORA, Taxonomie und Offenlegungsverordnung (Konsultation 14/2025)",
+          "en": "Consultation on the amendment of the PrüfV due to DORA, Taxonomy, and Disclosure Regulations (Consultation 14/2025)"
+        },
+        "sl": "konsultation-14-2025-entwurf-einer-aenderungsverordnung-zur-anpassung-der-pruefv",
+        "s": {
+          "de": "Die BaFin konsultiert einen Entwurf zur Änderung der Prüfungsberichteverordnung (PrüfV). Ziel ist die Konkretisierung der Berichtspflichten für Abschlussprüfer im Zusammenhang mit der EU-Offenlegungsverordnung, der EU-Taxonomieverordnung und der DORA-Verordnung.\n\nDie Anpassung der PrüfV soll sicherstellen, dass die BaFin ausreichend detaillierte Informationen über die Prüfungsergebnisse erhält, um ihren Aufsichtspflichten nachkommen zu können. Hierfür werden die §§ 40a und 40b PrüfV neu eingeführt, die spezifische Anforderungen an die Prüfungsberichterstattung zu diesen neuen Regelwerken festlegen.\n\nDie neuen Vorgaben sollen erstmals auf den Prüfungsbericht für Geschäftsjahre angewendet werden, die nach dem 31. Dezember 2024 beginnen. Stellungnahmen zum Entwurf können bis zum 12. August 2025 eingereicht werden.",
+          "en": "BaFin is consulting on a draft amendment to the German Audit Report Regulation (PrüfV). The aim is to specify the reporting obligations for auditors in connection with the EU Disclosure Regulation, the EU Taxonomy Regulation, and the DORA Regulation.\n\nThe amendment to the PrüfV is intended to ensure that BaFin receives sufficiently detailed information on audit results to fulfill its supervisory duties. For this purpose, new sections 40a and 40b PrüfV are introduced, which set specific requirements for audit reporting on these new regulatory frameworks.\n\nThe new provisions are to be applied for the first time to audit reports for financial years beginning after December 31, 2024. Comments on the draft can be submitted until August 12, 2025."
+        },
+        "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Konsultation/2025/kon_14_2025_entwurf_aenderungsverordnung_zur_pruefv_va.html",
+        "imp": "high",
+        "refnum": "Konsultation 14/2025"
+      },
+      {
+        "d": "17.01.2025",
+        "t": {
+          "de": "Rundschreiben",
+          "en": "Circular"
+        },
+        "src": "bafin.de",
+        "ti": {
+          "de": "Bankaufsichtliche Anforderungen an die IT (BAIT) – Aktualisierung (Rundschreiben 10/2017)",
+          "en": "Banking Supervisory Requirements for IT (BAIT) – Update (Circular 10/2017)"
+        },
+        "sl": "rundschreiben-10-2017-ba-bankaufsichtliche-anforderungen-an-die-it-bait",
+        "s": {
+          "de": "Das Rundschreiben 10/2017 (BA) der BaFin, bekannt als BAIT, legt einen flexiblen und praxisnahen Rahmen für die technisch-organisatorische Ausstattung von Instituten fest. Es konzentriert sich dabei auf das Management von IT-Ressourcen, das Informationsrisikomanagement und das Informationssicherheitsmanagement. Zudem präzisiert es die Anforderungen des § 25b KWG bezüglich der Auslagerung von Aktivitäten und Prozessen.\n\nDie BAIT konkretisiert die Anforderungen der MaRisk im Bereich der IT und gilt für alle Kredit- und Finanzdienstleistungsinstitute in Deutschland. Ab dem 17. Januar 2025 sind Institute, die ein IKT-Risikomanagement nach Art. 5-15 oder Art. 16 der DORA-Verordnung betreiben müssen, von diesem Rundschreiben ausgenommen. Die Geschäftsleitung ist für die Festlegung und Anpassung einer konsistenten IT-Strategie und IT-Governance verantwortlich, die auch die Informationssicherheit und das IT-Notfallmanagement umfasst.\n\nDie aktualisierte Fassung des Rundschreibens tritt am 17. Januar 2025 in Kraft. Institute sollten ihre IT-Strategien und -Prozesse entsprechend den präzisierten Anforderungen überprüfen und anpassen, insbesondere im Hinblick auf die IT-Governance, das Informationsrisikomanagement und die operative Informationssicherheit.",
+          "en": "BaFin's Circular 10/2017 (BA), known as BAIT, establishes a flexible and practical framework for the technical and organizational setup of institutions. It focuses on IT resource management, information risk management, and information security management. Furthermore, it clarifies the requirements of Section 25b KWG regarding the outsourcing of activities and processes.\n\nBAIT specifies the IT-related requirements of MaRisk and applies to all credit institutions and financial service institutions in Germany. As of January 17, 2025, institutions that are required to implement ICT risk management according to Articles 5-15 or Article 16 of the DORA Regulation are exempt from this circular. The management board is responsible for defining and adapting a consistent IT strategy and IT governance, which also includes information security and IT emergency management.\n\nThe updated version of the circular comes into effect on January 17, 2025. Institutions should review and adjust their IT strategies and processes in accordance with the clarified requirements, particularly concerning IT governance, information risk management, and operational information security."
+        },
+        "url": "https://www.bafin.de/SharedDocs/Downloads/DE/Rundschreiben/dl_rs_1710_ba_BAIT.html",
+        "imp": "high",
+        "refnum": "Rundschreiben 10/2017"
+      },
+      {
+        "d": "09.10.2024",
+        "t": {
+          "de": "Mitteilung",
+          "en": "Statement"
+        },
+        "src": "bafin.de",
+        "ti": {
+          "de": "BaFin-Umsetzungshinweise zu DORA für IKT-Risikomanagement",
+          "en": "BaFin Implementation Guidance on DORA for ICT Risk Management"
+        },
+        "sl": "bafin-veroeffentlicht-umsetzungshinweise-zu-dora",
+        "s": {
+          "de": "Die BaFin hat Umsetzungshinweise zum Digital Operational Resilience Act (DORA) veröffentlicht. Diese nicht-verpflichtende Aufsichtsmitteilung soll Banken und Versicherer bei der Implementierung der DORA-Anforderungen an das IKT-Risikomanagement und das IKT-Drittparteienrisikomanagement unterstützen.\n\nDie Hinweise vergleichen die DORA-Anforderungen mit den bestehenden bank- und versicherungsaufsichtlichen Anforderungen an die IT (BAIT und VAIT) und identifizieren Handlungsbedarfe. Sie enthalten auch eine Übersicht der Mindestvertragsinhalte für Vereinbarungen mit IKT-Drittdienstleistern. Die Ergebnisse sind in der Regel auch auf Kapitalverwaltungsgesellschaften (KAIT) sowie Zahlungs- und E-Geld-Institute (ZAIT) übertragbar.\n\nAb dem 17. Januar 2025 müssen die meisten beaufsichtigten Unternehmen DORA anwenden. Die BaFin beabsichtigt, die Rundschreiben BAIT, VAIT, ZAIT und KAIT aufzuheben, da sich viele Anforderungen mit DORA decken.",
+          "en": "The BaFin has published implementation guidance on the Digital Operational Resilience Act (DORA). This non-binding supervisory statement aims to support banks and insurers in implementing DORA's requirements for ICT risk management and ICT third-party risk management.\n\nThe guidance compares DORA's requirements with the existing banking and insurance supervisory requirements for IT (BAIT and VAIT) and identifies areas for action. It also includes an overview of minimum contractual contents for agreements with ICT third-party service providers. The findings are generally transferable to capital management companies (KAIT) and payment and e-money institutions (ZAIT).\n\nFrom January 17, 2025, most supervised entities must apply DORA. The BaFin intends to repeal the circulars BAIT, VAIT, ZAIT, and KAIT, as many of their requirements overlap with DORA."
+        },
+        "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Aufsichtsmitteilung/2024/Aufsichtsmitteilung_Umsetzungshinweise_DORA.html",
+        "imp": "high"
+      }
+    ],
     "amla": [
       {
         "d": "26.11.2026",
@@ -708,7 +981,7 @@
         },
         "url": "https://www.eiopa.europa.eu/consultations/consultation-draft-supervisory-statement-ibip-sales-processes_en",
         "imp": "medium",
-        "deadline": "04.01.2027"
+        "deadline": "18.01.2027"
       },
       {
         "d": "28.10.2026",
@@ -1411,6 +1684,28 @@
         "refnum": "M 02/2012"
       }
     ],
+    "ukfscs": [
+      {
+        "d": "08.12.2026",
+        "t": {
+          "de": "Konsultation",
+          "en": "Consultation"
+        },
+        "src": "bankofengland.co.uk",
+        "ti": {
+          "de": "PRA-Konsultation zu Einlagensicherung und weiteren FSCS-Änderungen (CP18/26)",
+          "en": "CP18/26 – Depositor Protection and further Financial Services Compensation Scheme (FSCS) related policy changes"
+        },
+        "sl": "cp18-26-depositor-protection-and-further-financial-services-compensation-scheme",
+        "s": {
+          "de": "Die PRA schlägt Änderungen an der Einlagensicherung des Financial Services Compensation Scheme (FSCS) vor. Beim Finanzierungsmodell soll die jährliche Umlagegrenze für Einlagenverbindlichkeiten (Entschädigungskosten, bestimmte Kosten und Rekapitalisierungszahlungen) von 1,5 Mrd. £ auf 3 Mrd. £ steigen. Zudem sollen die bestehenden Regelungen erweitert werden, nach denen Institute Umlagezahlungen unter bestimmten Umständen aufschieben können. Die Erhöhung begründet die PRA mit dem Anstieg der gedeckten Einlagen seit der letzten Anpassung der Grenze im Jahr 2013. Das Prinzip, dass die Kosten von Institutsausfällen nur bei Bedarf umgelegt werden, bleibt unverändert.\n\nBeim Schutzumfang sollen Credit Unions und bestimmte öffentliche Stellen in den Schutz einbezogen werden. Für vorübergehend hohe Guthaben registrierter Wohltätigkeitsorganisationen ist ein neuer Schutz vorgesehen. Hinzu kommen kleinere technische Änderungen, darunter eine Anpassung im Policyholder Protection Part des PRA Rulebook, damit die elektronische Abtretung von Rechten durch den FSCS schottischem Recht entspricht. Geändert würden Teile des PRA Rulebook (Glossary, Depositor Protection, FSCS Management Expenses Levy Limit and Base Costs, Policyholder Protection), SS 18/15 und SoP 1/15.\n\nBetroffen sind von der PRA zugelassene Banken, Building Societies und Credit Unions, ausländische Institute mit Einlagengeschäft über eine britische Niederlassung oder Tochter, von der PRA zugelassene Versicherer sowie FSCS Limited. Einlageninstitute müssten ihre Single-Customer-View-(SCV-)Dateien aktualisieren; Einlagen von Credit Unions und öffentlichen Stellen wären aufzunehmen, sofern sie berücksichtigungsfähig sind. Die Exclusions List soll nach Bestätigung der finalen Regeln so bald wie vernünftigerweise möglich angepasst werden, eine feste Übergangsfrist ist nicht vorgesehen. Für Versicherer ergeben sich aus den Änderungen zum Policyholder Protection keine direkten Auswirkungen.\n\nStellungnahmen sind bis zum 08.03.2027 möglich. Die PRA schlägt vor, dass die Änderungen ab dem 01.07.2027 gelten, und erwartet, die finalen Regeln im ersten Halbjahr 2027 zu bestätigen.",
+          "en": "The PRA proposes changes to deposit protection provided by the Financial Services Compensation Scheme (FSCS). On funding, the annual levy limit for deposit liabilities (compensation costs, specific costs and recapitalisation payments) would rise from £1.5 billion to £3 billion, and existing provisions allowing firms to defer levy payments in certain circumstances would be enhanced. The PRA justifies the increase by the growth in covered deposits since the limit was last updated in 2013. The principle that the costs of firm failures are only levied on industry when needed remains unchanged.\n\nOn scope, protection would be extended to credit unions and certain public authorities, and new protection would be introduced for temporary high balances held by registered charities. Further minor technical changes include an amendment to the Policyholder Protection Part of the PRA Rulebook so that the FSCS's electronic assignment of rights complies with Scottish law. The changes would affect parts of the PRA Rulebook (Glossary, Depositor Protection, FSCS Management Expenses Levy Limit and Base Costs, Policyholder Protection), SS 18/15 and SoP 1/15.\n\nThe CP is relevant to PRA-authorised UK banks, building societies and credit unions, overseas firms accepting deposits through a UK branch or subsidiary, PRA-authorised insurers, and FSCS Limited. Deposit takers would have to update their single customer view (SCV) files; deposits of credit unions and public authorities would be included where they are eligible deposits. Firms would be expected to update the Exclusions List as soon as reasonably practicable once final rules are confirmed, with no set transitional period. There would be no direct impact on insurers from the Policyholder Protection changes.\n\nResponses are invited by 08.03.2027. The PRA proposes that the changes apply from 01.07.2027 and expects to confirm the final rules in the first half of 2027."
+        },
+        "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/december/depositor-protection-and-further-fscs-related-policy-changes-consultation-paper",
+        "imp": "high",
+        "refnum": "CP18/26"
+      }
+    ],
     "consumerde": [
       {
         "d": "07.12.2026",
@@ -1607,279 +1902,6 @@
         "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2026-04/cp260063de.pdf",
         "imp": "high",
         "refnum": "C-744/24"
-      }
-    ],
-    "dora": [
-      {
-        "d": "07.12.2026",
-        "t": {
-          "de": "Meldung",
-          "en": "News"
-        },
-        "src": "bafin.de",
-        "ti": {
-          "de": "BaFin-Erwartungen zur Post-Quanten-Kryptografie (Aufsichtsmitteilung 11/2026 (BA))",
-          "en": "BaFin expectations on post-quantum cryptography (Supervisory Notice 11/2026 (BA))"
-        },
-        "sl": "bafin-veroeffentlicht-aufsichtsmitteilung-zu-quantencomputing",
-        "s": {
-          "de": "Die BaFin erwartet von allen DORA-pflichtigen Finanzunternehmen, dass sie sich jetzt auf die Bedrohung durch Quantencomputer vorbereiten (Aufsichtsmitteilung 11/2026 (BA), gültig bis 31.12.2028). Anlass ist das Risiko „Harvest now, decrypt later“: Kriminelle greifen verschlüsselte Daten heute ab, um sie später mit Quantencomputern zu entschlüsseln. Die aufsichtlichen Erhebungen 2026 haben bei allen zentralen Bereichen der Vorbereitung erheblichen Handlungsbedarf gezeigt.\n\nDie Migration auf Post-Quanten-Kryptografie ist Teil des IKT-Risikomanagements nach DORA, einschließlich der Steuerung von IKT-Drittdienstleistern. Die BaFin nennt Meilensteine: bis 30.06.2027 eine vom Leitungsorgan genehmigte Roadmap mit Prioritäten, Verantwortlichkeiten und Meilensteinen; bis Ende 2027 Governance, Zuständigkeiten und Einbindung in die Strategie zur digitalen operationalen Resilienz; bis Ende 2028 eine vollständige kryptografische Inventur; bis Ende 2029 eine dokumentierte Bewertung der Quantenrisiken; bis Ende 2030 die Migration besonders kritischer Systeme und langfristig schützenswerter Daten, bis spätestens Ende 2035 alle übrigen Systeme.\n\nZu tun: Roadmap bis Mitte 2027 vom Leitungsorgan freigeben lassen, die kryptografische Inventur anstoßen (auch bei Dienstleistern) und die Quantenrisiken in den IKT-Risikomanagementrahmen aufnehmen.",
-          "en": "The BaFin expects all financial entities subject to DORA to prepare for the quantum computing threat now (Supervisory Notice 11/2026 (BA), valid until 31 December 2028). The trigger is “harvest now, decrypt later”: criminals collect encrypted data today to decrypt it later with quantum computers. The 2026 supervisory surveys showed significant need for action in all key areas of preparation.\n\nMigration to post-quantum cryptography is part of ICT risk management under DORA, including management of ICT third-party providers. Milestones: by 30 June 2027 a roadmap approved by the management body; by end 2027 governance, responsibilities and integration into the digital operational resilience strategy; by end 2028 a complete cryptographic inventory; by end 2029 a documented quantum risk assessment; by end 2030 migration of critical systems and long-term sensitive data, and all other systems by end 2035 at the latest.\n\nTo do: have the management body approve the roadmap by mid-2027, start the cryptographic inventory (including at providers) and add quantum risks to the ICT risk management framework."
-        },
-        "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Meldung/2026/meldung_2026_12_07_am_quantencomputing.html",
-        "imp": "high",
-        "deadline": "30.06.2027"
-      },
-      {
-        "d": "02.12.2026",
-        "t": {
-          "de": "Meldung",
-          "en": "News"
-        },
-        "src": "bafin.de",
-        "ti": {
-          "de": "Vollständiges Aus für BAIT zum Jahresende",
-          "en": "Vollständiges Aus für BAIT zum Jahresende"
-        },
-        "sl": "vollstaendiges-aus-fuer-bait-zum-jahresende",
-        "s": {
-          "de": "Die BaFin hebt die Bankaufsichtlichen Anforderungen an die IT (BAIT) zum Jahresende 2026 endgültig auf, weil die Verordnung über die digitale operationale Resilienz im Finanzsektor (DORA) die BAIT vollständig ablöst. Darüber hat die BaFin die Verbände in einem Anschreiben informiert. Bereits zum 17.01.2025 hatte sie den BAIT-Anwenderkreis reduziert: Institute, die ab diesem Tag ein IKT-Risikomanagement nach Artikel 5 bis 15 oder Artikel 16 DORA betreiben müssen, wurden ausgenommen, um Doppelregulierung zu vermeiden.\n\nHintergrund der Aufhebung ist § 1a Abs. 2a KWG: Zum 01.01.2027 fallen dadurch weitere Institute unter DORA. Für Institute, die ein vereinfachtes IKT-Risikomanagement nach Artikel 16 DORA umsetzen müssen, hat die BaFin am 21.08.2025 eine Aufsichtsmitteilung mit Hinweisen zur Umsetzung von DORA mit vereinfachtem IKT-Risikomanagementrahmen und zum IKT-Drittparteienrisikomanagement veröffentlicht. Sie behandelt unter anderem Governance, Informationsrisiko- und Informationssicherheitsmanagement, IT-Betrieb, (IKT-)Geschäftsfortführung, IKT-Projektmanagement, Drittparteienrisikomanagement sowie Identitäts- und Rechtemanagement. Nach den Angaben in der Aufsichtsmitteilung stellt sie keine verbindliche Auslegung der BaFin dar.\n\nBetroffene Institute, die bisher noch nach BAIT arbeiten, sollten ihr IKT-Risikomanagement bis zum Jahresende auf DORA ausrichten. Die BAIT wird zum Jahresende 2026 aufgehoben, DORA-Pflichten für die zusätzlich erfassten Institute greifen nach dem Text zum 01.01.2027.",
-          "en": "BaFin is definitively repealing the Banking Supervisory Requirements for IT (BAIT) at the end of 2026, as the Digital Operational Resilience Act (DORA) fully replaces BAIT. BaFin informed the industry associations in a letter. Already on 17.01.2025, BaFin had narrowed the scope of BAIT: institutions required from that date to operate ICT risk management under Articles 5 to 15 or Article 16 DORA were exempted in order to avoid dual regulation.\n\nThe repeal is linked to § 1a (2a) KWG, under which further institutions fall under DORA as of 01.01.2027. For institutions that must implement the simplified ICT risk management framework under Article 16 DORA, BaFin published a supervisory notice on 21.08.2025 with guidance on implementing DORA with the simplified ICT risk management framework and on ICT third-party risk management. It covers, among other things, governance, information risk and information security management, IT operations, (ICT) business continuity, ICT project management, third-party risk management, and identity and access management. According to the notice itself, it does not constitute a binding interpretation by BaFin.\n\nInstitutions still working under BAIT should align their ICT risk management with DORA by year-end. BAIT will be repealed at the end of 2026; according to the text, DORA obligations for the additionally covered institutions apply from 01.01.2027."
-        },
-        "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Meldung/2026/meldung_2026_12_02_vollstaendiges_aus_fuer_bait_zum_jahresende.html",
-        "imp": "high"
-      },
-      {
-        "d": "25.11.2026",
-        "t": {
-          "de": "Meldung",
-          "en": "News"
-        },
-        "src": "digital-strategy.ec.europa.eu",
-        "ti": {
-          "de": "Kommission schlägt Quantum Act und Sovereign Tech Equity Fund vor",
-          "en": "Commission proposes Quantum Act and new Sovereign Tech Equity Fund to strengthen Europe's industrial capacity and security"
-        },
-        "sl": "commission-proposes-quantum-act-and-new-sovereign-tech-equity-fund-to-strengthen",
-        "s": {
-          "de": "Die Europäische Kommission hat den Quantum Act vorgeschlagen, einen neuen Rahmen, um Europas Quantenforschung in Produkte und Dienstleistungen zu überführen, Lieferketten zu stärken und digitale Systeme auf Post-Quanten-Kryptografie vorzubereiten. Der Vorschlag beruht auf drei Säulen: Forschungsexzellenz, Überführung von Quantentechnologie in die Anwendung sowie Sicherheit von Systemen und Lieferungen. Umgesetzt werden soll dies über die Quantum Europe Framework Initiative, die EU- und nationale Programme um gemeinsame Prioritäten bündelt. Zudem legt der Vorschlag die Grundlagen für den Sovereign Tech Equity Fund (STEF).\n\nFür Finanzunternehmen ist vor allem der Aspekt der Vorbereitung digitaler Systeme auf Post-Quanten-Kryptografie und der Cyberrisiken durch Quantencomputing von Interesse. Konkrete Pflichten für bestimmte Institute oder Unternehmensgruppen nennt der vorliegende Auszug nicht; der Vorschlag ist ein Kommissionsentwurf, kein geltendes Recht.\n\nDer Quantum Act wurde in der Quantum Europe Strategy vom Juli 2025 angekündigt und soll Europa bis 2030 zu einer weltweit führenden Rolle bei Quantentechnologien verhelfen. Fristen oder der weitere Verfahrensverlauf sind im Text nicht genannt.",
-          "en": "The European Commission has proposed the Quantum Act, a new framework to turn Europe's quantum research into products and services, strengthen supply chains and prepare digital systems for post-quantum cryptography. The proposal rests on three pillars: research excellence, bringing quantum technology into use, and keeping systems and supplies secure. These are to be delivered through the Quantum Europe Framework Initiative, which brings together EU and national programmes around shared priorities. The proposal also lays the groundwork for the Sovereign Tech Equity Fund (STEF).\n\nFor financial firms, the most relevant aspect is the preparation of digital systems for post-quantum cryptography and the cyber risks linked to quantum computing. The extract does not name concrete obligations for specific institutions or groups of firms; the proposal is a Commission draft, not applicable law.\n\nThe Quantum Act was announced in the Quantum Europe Strategy of July 2025 and aims to help Europe become a global leader in quantum technologies by 2030. The text does not state any deadlines or the further procedure."
-        },
-        "url": "https://digital-strategy.ec.europa.eu/en/news/commission-proposes-quantum-act-and-new-sovereign-tech-equity-fund-strengthen-europes-industrial",
-        "imp": "medium"
-      },
-      {
-        "d": "20.11.2026",
-        "t": {
-          "de": "Q&A",
-          "en": "Q&A"
-        },
-        "src": "eba.europa.eu",
-        "ti": {
-          "de": "FINREP: Behandlung von DORA-bezogenen IKT-Kosten und -Verlusten (Q&A 2026_7936)",
-          "en": "FINREP: Treatment of DORA-related ICT costs and losses (Q&A 2026_7936)"
-        },
-        "sl": "2026-7936-finrep-f-16-08-treatment-of-dora-related-ict-service-provider-costs-an",
-        "s": {
-          "de": "Die EBA hat eine Q&A zur Behandlung von DORA-bezogenen Kosten und Verlusten aus IKT-Dienstleistungen in FINREP-Meldungen veröffentlicht. Konkret geht es um die Frage, ob solche Aufwendungen in der FINREP-Vorlage F 16.08 unter der Position „IT-Outsourcing“ zu melden sind, insbesondere wenn sie auf ausgelagerte IKT-Dienste zurückzuführen sind, die in den Anwendungsbereich von DORA fallen.\n\nDie EBA stellt klar, dass diese Kosten und Verluste in den entsprechenden Positionen der Gewinn- und Verlustrechnung gemäß ihrer Art und der Klassifizierung in den öffentlichen Abschlüssen des Instituts zu melden sind. Ausgaben an IKT-Drittanbieter sind demnach unter „Sonstige Verwaltungsaufwendungen – IT-Outsourcing“ in der Vorlage F 16.08 auszuweisen. Andere Aufwendungen und Verluste sind je nach ihrer spezifischen Natur (z. B. Wertminderungen von Software-Anlagen, Rückstellungen, sonstige betriebliche Aufwendungen) und konsistent mit der Rechnungslegungsklassifizierung in den öffentlichen Abschlüssen zu behandeln.\n\nDiese Klarstellung ist relevant für Kreditinstitute, die von DORA betroffen sind und IKT-Dienstleistungen auslagern. Sie präzisiert die Meldepflichten für Kosten und Verluste, die im Zusammenhang mit IKT-Drittanbietern entstehen, und stellt sicher, dass diese konsistent in den FINREP-Berichten erfasst werden, unabhängig davon, ob das Verlustereignis aus den eigenen IKT-Systemen des Instituts oder von einem IKT-Drittanbieter stammt.",
-          "en": "The EBA has published a Q&A on the treatment of DORA-related costs and losses from ICT services in FINREP reports. Specifically, it addresses whether such expenses should be reported in FINREP template F 16.08 under the 'IT outsourcing' line item, particularly when attributable to outsourced ICT services falling within the scope of DORA.\n\nThe EBA clarifies that these costs and losses should be reported in the appropriate items of the income statement according to their nature and the classification used in the institution's public financial statements. Expenses paid to ICT third-party providers are to be reported under 'Other administrative expenses – IT outsourcing' in template F 16.08. Other expenses and losses are to be treated according to their specific nature (e.g., impairment on software assets, provisions, other operating expenses) and consistently with the accounting classification used in the public financial statements.\n\nThis clarification is relevant for credit institutions affected by DORA and outsourcing ICT services. It specifies the reporting obligations for costs and losses arising in connection with ICT third-party providers, ensuring consistent recording in FINREP reports, regardless of whether the loss event originates from the institution's own ICT systems or from an ICT third-party service provider."
-        },
-        "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2026_7936",
-        "imp": "low"
-      },
-      {
-        "d": "12.10.2026",
-        "t": {
-          "de": "Meldung",
-          "en": "News"
-        },
-        "src": "bsi.bund.de",
-        "ti": {
-          "de": "Umstellung auf Post-Quanten-Kryptografie: Leitlinie zur nationalen Umsetzung der EU-Roadmap veröffentlicht",
-          "en": "Umstellung auf Post-Quanten-Kryptografie: Leitlinie zur nationalen Umsetzung der EU-Roadmap veröffentlicht"
-        },
-        "sl": "umstellung-auf-post-quanten-kryptografie-leitlinie-zur-nationalen-umsetzung-der",
-        "s": {
-          "de": "BMI, BMDS und BSI haben gemeinsam eine Leitlinie zur nationalen Umsetzung der EU-Roadmap für die Umstellung auf Post-Quanten-Kryptografie (PQC) veröffentlicht. Sie enthält einen Zeitplan, der mit der EU-Roadmap vom Juni 2025 im Einklang steht: Anwendungsfälle mit hohem Risiko sollen so früh wie möglich umgestellt werden, die Migration dieser Systeme soll spätestens Ende 2030 abgeschlossen sein. Bis 2035 soll die Umstellung für möglichst viele Systeme weitgehend abgeschlossen sein.\n\nEmpfohlen werden unter anderem verbindliche Fristen und klare Verantwortlichkeiten (u. a. Koordinierungsgremien bzw. verantwortliche Stellen), die Inventarisierung kryptografischer Verfahren und Schlüssel, die Berücksichtigung von PQC als Stand der Technik, die Bewertung des Quantenrisikos mit Verankerung im Risikomanagement sowie die frühzeitige Einbindung von Herstellern und Lieferketten. Systemarchitekturen, Beschaffung und Risikomanagement sollen zudem so gestaltet werden, dass kryptografische Verfahren und Einstellungen wie Schlüssellängen zügig und kontrolliert ausgetauscht werden können („Kryptoagilität“).\n\nDie Leitlinie richtet sich an Bundes-, Landes- und Kommunalverwaltungen sowie an Organisationen und Unternehmen, insbesondere Betreiber kritischer Infrastrukturen. Als Beispiele für auf Kryptografie angewiesene Bereiche nennt sie u. a. das Bankensystem. Die Leitlinie enthält Empfehlungen und bildet einen Orientierungsrahmen für öffentliche wie private Akteure.\n\nNach dem Auszug der Leitlinie sollte die initiale Vorbereitungs- und Planungsphase (PQC-Readiness) bis Ende 2026 abgeschlossen sein und es sollten erste Umstellungsschritte begonnen werden; bis 2030 sollen sämtliche Hochrisiko-Anwendungen umgestellt sein.",
-          "en": "BMI, BMDS and BSI have jointly published a guideline on the national implementation of the EU roadmap for the transition to post-quantum cryptography (PQC). It sets out a timeline consistent with the EU roadmap of June 2025: high-risk use cases should be migrated as early as possible, with migration of these systems completed by the end of 2030 at the latest. By 2035, the transition should be largely completed for as many systems as possible.\n\nThe recommendations include binding deadlines and clear responsibilities (including coordination bodies or responsible units), an inventory of cryptographic methods and keys, treating PQC as state of the art, assessing quantum risk and embedding it in risk management, and involving manufacturers and supply chains early. System architectures, procurement and risk management should also be designed so that cryptographic methods and settings such as key lengths can be replaced quickly and in a controlled manner (\"crypto-agility\").\n\nThe guideline is addressed to federal, state and municipal administrations as well as organisations and companies, in particular operators of critical infrastructure. It cites the banking system, among others, as an area that relies on cryptography. The guideline contains recommendations and provides an orientation framework for public and private actors.\n\nAccording to the guideline excerpt, the initial preparation and planning phase (PQC readiness) should be completed by the end of 2026 and first migration steps should begin; all high-risk applications are to be migrated by 2030."
-        },
-        "url": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261012_Leitlinie-PQC.html",
-        "imp": "medium"
-      },
-      {
-        "d": "23.09.2026",
-        "t": {
-          "de": "Meldung",
-          "en": "News"
-        },
-        "src": "esma.europa.eu",
-        "ti": {
-          "de": "ESMA legt neue Aufsichtspriorität für digitale Innovationen ab 2027 fest",
-          "en": "ESMA sets new supervisory priority on digital innovation from 2027"
-        },
-        "sl": "esma-sets-new-supervisory-priority-on-digital-innovation-from-2027",
-        "s": {
-          "de": "Die Europäische Wertpapier- und Marktaufsichtsbehörde (ESMA) führt ab 2027 eine neue strategische EU-weite Aufsichtspriorität (USSP) für digitale Innovationen ein. Ziel ist es, Innovationen zu fördern und gleichzeitig den Anlegerschutz sowie robuste Sicherheitsvorkehrungen zu gewährleisten. Die ESMA will sicherstellen, dass die Aufsichtsbehörden über das nötige Fachwissen und die Kapazitäten verfügen, um neue Technologien zu überwachen.\n\nDer anfängliche Fokus der Zusammenarbeit mit den nationalen zuständigen Behörden liegt auf der Nutzung von künstlicher Intelligenz und Tokenisierung durch beaufsichtigte Unternehmen. Die ESMA wird flexibel bleiben, um auf zukünftige technologische Entwicklungen reagieren zu können. Diese neue Priorität ergänzt die bereits seit 2025 bestehende USSP zur Cyber- und operationellen Resilienz.\n\nDie ESMA schließt in diesem Jahr die 2023 gestartete USSP zu ESG-Offenlegungen ab. USSPs sind Konvergenzinstrumente der ESMA, die auf Hochrisikobereiche von strategischer Bedeutung in der gesamten EU abzielen, um Aufsichtsressourcen auf die wichtigsten Risiken für Anlegerschutz, Finanzstabilität und das ordnungsgemäße Funktionieren der EU-Finanzmärkte zu lenken.",
-          "en": "The European Securities and Markets Authority (ESMA) is introducing a new Union Strategic Supervisory Priority (USSP) on digital innovation from 2027. The aim is to embrace innovation while protecting investors and maintaining strong safeguards. ESMA seeks to ensure that supervisors have the expertise and capacity to oversee the use of new technologies.\n\nInitially, in collaboration with National Competent Authorities, the focus will be on how supervised entities use artificial intelligence and tokenisation. ESMA will remain flexible to address future technological developments as they emerge. This new priority will run alongside the USSP on cyber and operational resilience, which has been in place since 2025.\n\nESMA is concluding the USSP on ESG disclosures, launched in 2023, this year. USSPs are ESMA’s convergence tools that address high-risk areas of strategic importance across the EU, helping to direct supervisory resources towards the most critical risks for investor protection, financial stability, and the orderly functioning of EU financial markets."
-        },
-        "url": "https://www.esma.europa.eu/press-news/esma-news/esma-sets-new-supervisory-priority-digital-innovation-2027",
-        "imp": "medium"
-      },
-      {
-        "d": "16.09.2026",
-        "t": {
-          "de": "Meldung",
-          "en": "News"
-        },
-        "src": "esma.europa.eu",
-        "ti": {
-          "de": "DORA: Operationelle Anweisungen zur Meldung von IKT-Vorfällen",
-          "en": "DORA incident reporting - operational instructions"
-        },
-        "sl": "dora-incident-reporting-operational-instructions",
-        "s": {
-          "de": "Dieses Dokument der ESMA enthält operationelle Anweisungen für die zuständigen Behörden zur Meldung schwerwiegender IKT-bezogener Vorfälle gemäß der DORA-Verordnung. Ziel ist es, die Datenqualität zu verbessern und die Konsistenz der Meldungen über verschiedene Jurisdiktionen hinweg zu fördern. Die Anweisungen basieren auf den Implementing Technical Standards (ITS) 2025/302 und den Regulatory Technical Standards (RTS) 2025/301 und 2024/1772, die die Meldeformulare, Verfahren, Inhalte, Fristen und Klassifizierungskriterien für IKT-Vorfälle festlegen.\n\nDie Anweisungen behandeln spezifische Aspekte wie die Verwendung der englischen Sprache für Meldungen an die ESAs, die einheitliche Angabe monetärer Felder in Tausendereinheiten und die korrekte Nutzung von Freitextfeldern. Weiterhin wird die Notwendigkeit der Einreichung von Abschlussberichten, die Vorgehensweise bei Korrekturmeldungen und die konsistente Verwendung eindeutiger Identifikatoren für Vorfälle betont. Auch die Kriterien für die Klassifizierung von Vorfällen als schwerwiegend und die geografische Verbreitung werden präzisiert.\n\nFinanzunternehmen, die unter DORA fallen, müssen nach der Erkennung eines als schwerwiegend eingestuften IKT-Vorfalls Informationen über den Vorfall an ihre zuständige Behörde melden. Diese Behörden wiederum benachrichtigen die ESAs unter Verwendung vordefinierter englischer Vorlagen. Die Anweisungen sollen regelmäßig aktualisiert werden, um Erfahrungen aus der Praxis zu berücksichtigen.",
-          "en": "This ESMA document provides operational instructions for competent authorities regarding the reporting of major ICT-related incidents under the DORA Regulation. The aim is to enhance data quality and promote greater consistency in reporting across jurisdictions. The instructions are based on Implementing Technical Standards (ITS) 2025/302 and Regulatory Technical Standards (RTS) 2025/301 and 2024/1772, which define reporting forms, procedures, content, timelines, and classification criteria for ICT incidents.\n\nThe instructions cover specific aspects such as the use of the English language for reports to the ESAs, the consistent reporting of monetary fields in thousands of units, and the correct use of free-text fields. Furthermore, the document emphasizes the necessity of submitting final reports, the procedure for correction reports, and the consistent use of unique identifiers for incidents. Criteria for classifying incidents as major and their geographical spread are also clarified.\n\nFinancial entities falling under DORA must report information on ICT-related incidents classified as major to their competent authority. These authorities, in turn, notify the ESAs using predefined English templates. The instructions will be updated regularly to incorporate practical experience."
-        },
-        "url": "https://www.esma.europa.eu/document/dora-incident-reporting-operational-instructions",
-        "imp": "medium"
-      },
-      {
-        "d": "10.09.2026",
-        "t": {
-          "de": "Gesetz",
-          "en": "Law"
-        },
-        "src": "recht.bund.de",
-        "ti": {
-          "de": "Verordnung zur Anpassung von Prüfungsberichtsverordnungen an DORA",
-          "en": "Regulation amending audit report regulations to incorporate DORA requirements"
-        },
-        "sl": "verordnung-zur-aenderung-der-wertpapierinstituts-pruefungsberichtsverordnung-und",
-        "s": {
-          "de": "Diese Verordnung ändert die Wertpapierinstituts-Prüfungsberichtsverordnung und die Schwarmfinanzierungsdienstleister-Prüfungsverordnung. Ziel ist es, die Vorgaben der Verordnung (EU) 2022/2554 (DORA) im Rahmen von Prüfungen zu berücksichtigen.\n\nDie Änderungen betreffen Wertpapierinstitute und Schwarmfinanzierungsdienstleister. Für diese Unternehmen bedeutet dies, dass ihre Prüfungen künftig die Anforderungen der DORA-Verordnung an die digitale operationale Resilienz einbeziehen müssen. Dies wird voraussichtlich Anpassungen in den Prüfprozessen und den zugehörigen Berichten erfordern.\n\nDie Verordnung wurde am 10.09.2026 im Bundesgesetzblatt veröffentlicht und trat am 26.08.2026 in Kraft.",
-          "en": "This regulation amends the Investment Firm Audit Report Regulation and the Crowdfunding Service Provider Audit Regulation. The aim is to incorporate the requirements of Regulation (EU) 2022/2554 (DORA) into audits.\n\nThe amendments affect investment firms and crowdfunding service providers. For these entities, this means that their audits will in future have to include the DORA regulation's requirements for digital operational resilience. This will likely necessitate adjustments to audit processes and related reports.\n\nThe regulation was published in the Federal Law Gazette on 10.09.2026 and entered into force on 26.08.2026."
-        },
-        "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/256",
-        "imp": "high"
-      },
-      {
-        "d": "25.08.2026",
-        "t": {
-          "de": "Leitlinien",
-          "en": "Guidelines"
-        },
-        "src": "esma.europa.eu",
-        "ti": {
-          "de": "Compliance-Tabelle zu den gemeinsamen DORA-Leitlinien für IKT-Kosten und -Verluste (ESMA75-1012365701-566)",
-          "en": "Compliance Table on Joint DORA Guidelines for ICT Costs and Losses (ESMA75-1012365701-566)"
-        },
-        "sl": "compliance-table-on-the-joint-guidelines-on-costs-and-losses-under-dora",
-        "s": {
-          "de": "Dieses Dokument ist eine Compliance-Tabelle zu den gemeinsamen Leitlinien der Europäischen Aufsichtsbehörden (ESAs) zur Schätzung der aggregierten jährlichen Kosten und Verluste, die durch schwerwiegende IKT-bezogene Vorfälle gemäß der DORA-Verordnung (EU) 2022/2554 (JC/GL/2024/34) verursacht werden.\n\nDie Tabelle listet auf, welche nationalen zuständigen Behörden (z.B. FMA Österreich, BaFin Deutschland, AMF Frankreich) diese Leitlinien einhalten oder beabsichtigen, sie einzuhalten. Einige Behörden geben zusätzliche Informationen zu ihrer Umsetzung an, wie die Veröffentlichung auf ihren Websites, die Integration in Aufsichtsverfahren oder die Entwicklung spezifischer nationaler Anweisungen und Formulare zur Berichterstattung.\n\nDie Leitlinien sind ab dem 19. Mai 2025 anwendbar. Mehrere nationale Behörden haben bereits Maßnahmen zur Umsetzung ergriffen oder planen diese, um die Anforderungen der DORA-Verordnung bezüglich der Meldung von Kosten und Verlusten aus IKT-Vorfällen zu erfüllen.",
-          "en": "This document is a compliance table for the Joint Guidelines of the European Supervisory Authorities (ESAs) on the estimation of aggregated annual costs and losses caused by major ICT-related incidents under the DORA Regulation (EU) 2022/2554 (JC/GL/2024/34).\n\nThe table lists which national competent authorities (e.g., FMA Austria, BaFin Germany, AMF France) comply or intend to comply with these guidelines. Some authorities provide additional information on their implementation, such as publication on their websites, integration into supervisory procedures, or the development of specific national instructions and forms for reporting.\n\nThe guidelines are applicable from May 19, 2025. Several national authorities have already taken or plan to take measures for implementation to meet the DORA Regulation's requirements regarding the reporting of costs and losses from ICT incidents."
-        },
-        "url": "https://www.esma.europa.eu/document/compliance-table-joint-guidelines-costs-and-losses-under-dora",
-        "imp": "low",
-        "eff": "27.08.2026",
-        "refnum": "ESMA75-1012365701-566"
-      },
-      {
-        "d": "31.07.2026",
-        "t": {
-          "de": "Meldung",
-          "en": "News"
-        },
-        "src": "esma.europa.eu",
-        "ti": {
-          "de": "EBA, EIOPA und ESMA fordern verbesserte Governance und konsistente Aufsicht zur Minderung von IKT-Risiken durch KI-Modelle im EU-Finanzsektor",
-          "en": "EBA, EIOPA and ESMA call for enhanced governance and consistent supervision to mitigate ICT risks from frontier AI models in the EU financial sector"
-        },
-        "sl": "eba-eiopa-and-esma-call-for-enhanced-governance-and-consistent-supervision-to-mi",
-        "s": {
-          "de": "Die Europäischen Aufsichtsbehörden (EBA, EIOPA und ESMA – ESAs) fordern einen sektorübergreifenden, risikobasierten und konsistenten Aufsichtsansatz zur Minderung von IKT-Risiken, die von „Frontier AI“-Modellen ausgehen. Die Erklärung berücksichtigt bestehende regulatorische Anforderungen sowie Veröffentlichungen anderer Behörden wie der Europäischen Kommission, des ESRB und der ENISA.\n\nDie ESAs skizzieren Maßnahmen, die Finanzunternehmen dabei helfen sollen, ihre operationelle Resilienz gegenüber Cyberrisiken im Zusammenhang mit „Frontier AI“-Modellen zu stärken. Besonderes Augenmerk liegt auf der Prävention, Erkennung und dem Management dieser Risiken. Finanzunternehmen sollen robuste Governance- und Risikomanagementrahmen implementieren.\n\nDie ESAs ermutigen Finanzunternehmen und zuständige Behörden, die Erklärung als Grundlage für den Aufsichtsdialog zu nutzen. Dies soll dazu beitragen, die Widerstandsfähigkeit des EU-Finanzsystems gegenüber Risiken durch „Frontier AI“-Technologien zu gewährleisten. Die Erklärung informiert auch über laufende und geplante DORA-Aufsichtsaktivitäten für kritische IKT-Drittanbieter (CTPPs).",
-          "en": "The European Supervisory Authorities (EBA, EIOPA, and ESMA – ESAs) are calling for a cross-sectoral, risk-based, and consistent supervisory approach to mitigate ICT risks stemming from frontier AI models. The statement considers existing regulatory requirements and publications from other authorities such as the European Commission, ESRB, and ENISA.\n\nThe ESAs outline measures to help financial entities strengthen their operational resilience against cyber risks linked to frontier AI models. Particular emphasis is placed on the prevention, detection, and management of these risks. Financial entities should implement robust governance and risk management frameworks.\n\nThe ESAs encourage both financial entities and competent authorities to use the statement as a basis for supervisory dialogue. This approach aims to ensure the EU financial system remains resilient against risks driven by frontier AI technologies. The statement also provides updates on ongoing and planned DORA oversight activities for critical ICT third-party providers (CTPPs)."
-        },
-        "url": "https://www.esma.europa.eu/press-news/esma-news/eba-eiopa-and-esma-call-enhanced-governance-and-consistent-supervision",
-        "imp": "medium"
-      },
-      {
-        "d": "31.07.2026",
-        "t": {
-          "de": "Meldung",
-          "en": "News"
-        },
-        "src": "esma.europa.eu",
-        "ti": {
-          "de": "ESAs-Stellungnahme zu IKT-Risiken durch Frontier AI-Modelle (JC 2026 25)",
-          "en": "ESAs' Statement on ICT Risks from Frontier AI Models (JC 2026 25)"
-        },
-        "sl": "esas-statement-toward-a-consistent-and-risk-based-approach-for-ict-risks-from-fr",
-        "s": {
-          "de": "Die Europäischen Aufsichtsbehörden (ESAs) haben eine Stellungnahme zu einem konsistenten und risikobasierten Ansatz für IKT-Risiken durch „Frontier AI“-Modelle veröffentlicht. Diese Modelle, die an der Spitze der KI-Entwicklung stehen, bergen neue Herausforderungen für die operationelle Resilienz von Finanzunternehmen. Die Stellungnahme betont die Notwendigkeit, bestehende IKT-Risikomanagementrahmen anzupassen, um diesen neuen Bedrohungen zu begegnen.\n\nFinanzinstitute müssen ihre Präventions-, Detektions- und Managementstrategien für Cyberrisiken überdenken. Dazu gehören die kontinuierliche Aktualisierung von IT-Inventaren, die Implementierung von „Secure-by-Design“-Prinzipien, verbesserte Überwachungsprozesse und die Anpassung von Risikomanagement-Frameworks an KI-gestützte Bedrohungen. Auch die Schulung des Managements und der Mitarbeiter im Bereich Cybersicherheit muss weiterentwickelt werden, um eine proaktivere Haltung zu fördern.\n\nDie Stellungnahme fordert eine Weiterentwicklung der Cybersicherheitsstrategien, um auf KI-gestützte Angriffe reagieren zu können. Dies beinhaltet die Integration automatisierter Sicherheitskontrollen in Entwicklungsprozesse und die Berücksichtigung neuer oder verstärkter Risiken durch KI-Modelle, einschließlich der Abhängigkeiten von Drittanbietern und Open-Source-Gemeinschaften.",
-          "en": "The European Supervisory Authorities (ESAs) have issued a statement on a consistent and risk-based approach to ICT risks arising from frontier AI models. These cutting-edge AI models pose new challenges to the operational resilience of financial entities. The statement emphasizes the need to adapt existing ICT risk management frameworks to address these emerging threats.\n\nFinancial institutions must re-evaluate their cyber risk prevention, detection, and management strategies. This includes continuously updating IT inventories, implementing secure-by-design principles, enhancing monitoring processes, and adapting risk management frameworks to AI-assisted threats. Cybersecurity awareness training for management and staff also needs to evolve to foster a more proactive mindset.\n\nThe statement calls for the evolution of cybersecurity strategies to respond to AI-enhanced attacks. This involves integrating automated security controls into development processes and considering new or heightened risks from AI models, including dependencies on third-party providers and open-source communities."
-        },
-        "url": "https://www.esma.europa.eu/document/esas-statement-toward-consistent-and-risk-based-approach-ict-risks-frontier-ai-models",
-        "imp": "medium"
-      },
-      {
-        "d": "23.07.2025",
-        "t": {
-          "de": "Konsultation",
-          "en": "Consultation"
-        },
-        "src": "bafin.de",
-        "ti": {
-          "de": "Konsultation zur Anpassung der PrüfV wegen DORA, Taxonomie und Offenlegungsverordnung (Konsultation 14/2025)",
-          "en": "Consultation on the amendment of the PrüfV due to DORA, Taxonomy, and Disclosure Regulations (Consultation 14/2025)"
-        },
-        "sl": "konsultation-14-2025-entwurf-einer-aenderungsverordnung-zur-anpassung-der-pruefv",
-        "s": {
-          "de": "Die BaFin konsultiert einen Entwurf zur Änderung der Prüfungsberichteverordnung (PrüfV). Ziel ist die Konkretisierung der Berichtspflichten für Abschlussprüfer im Zusammenhang mit der EU-Offenlegungsverordnung, der EU-Taxonomieverordnung und der DORA-Verordnung.\n\nDie Anpassung der PrüfV soll sicherstellen, dass die BaFin ausreichend detaillierte Informationen über die Prüfungsergebnisse erhält, um ihren Aufsichtspflichten nachkommen zu können. Hierfür werden die §§ 40a und 40b PrüfV neu eingeführt, die spezifische Anforderungen an die Prüfungsberichterstattung zu diesen neuen Regelwerken festlegen.\n\nDie neuen Vorgaben sollen erstmals auf den Prüfungsbericht für Geschäftsjahre angewendet werden, die nach dem 31. Dezember 2024 beginnen. Stellungnahmen zum Entwurf können bis zum 12. August 2025 eingereicht werden.",
-          "en": "BaFin is consulting on a draft amendment to the German Audit Report Regulation (PrüfV). The aim is to specify the reporting obligations for auditors in connection with the EU Disclosure Regulation, the EU Taxonomy Regulation, and the DORA Regulation.\n\nThe amendment to the PrüfV is intended to ensure that BaFin receives sufficiently detailed information on audit results to fulfill its supervisory duties. For this purpose, new sections 40a and 40b PrüfV are introduced, which set specific requirements for audit reporting on these new regulatory frameworks.\n\nThe new provisions are to be applied for the first time to audit reports for financial years beginning after December 31, 2024. Comments on the draft can be submitted until August 12, 2025."
-        },
-        "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Konsultation/2025/kon_14_2025_entwurf_aenderungsverordnung_zur_pruefv_va.html",
-        "imp": "high",
-        "refnum": "Konsultation 14/2025"
-      },
-      {
-        "d": "17.01.2025",
-        "t": {
-          "de": "Rundschreiben",
-          "en": "Circular"
-        },
-        "src": "bafin.de",
-        "ti": {
-          "de": "Bankaufsichtliche Anforderungen an die IT (BAIT) – Aktualisierung (Rundschreiben 10/2017)",
-          "en": "Banking Supervisory Requirements for IT (BAIT) – Update (Circular 10/2017)"
-        },
-        "sl": "rundschreiben-10-2017-ba-bankaufsichtliche-anforderungen-an-die-it-bait",
-        "s": {
-          "de": "Das Rundschreiben 10/2017 (BA) der BaFin, bekannt als BAIT, legt einen flexiblen und praxisnahen Rahmen für die technisch-organisatorische Ausstattung von Instituten fest. Es konzentriert sich dabei auf das Management von IT-Ressourcen, das Informationsrisikomanagement und das Informationssicherheitsmanagement. Zudem präzisiert es die Anforderungen des § 25b KWG bezüglich der Auslagerung von Aktivitäten und Prozessen.\n\nDie BAIT konkretisiert die Anforderungen der MaRisk im Bereich der IT und gilt für alle Kredit- und Finanzdienstleistungsinstitute in Deutschland. Ab dem 17. Januar 2025 sind Institute, die ein IKT-Risikomanagement nach Art. 5-15 oder Art. 16 der DORA-Verordnung betreiben müssen, von diesem Rundschreiben ausgenommen. Die Geschäftsleitung ist für die Festlegung und Anpassung einer konsistenten IT-Strategie und IT-Governance verantwortlich, die auch die Informationssicherheit und das IT-Notfallmanagement umfasst.\n\nDie aktualisierte Fassung des Rundschreibens tritt am 17. Januar 2025 in Kraft. Institute sollten ihre IT-Strategien und -Prozesse entsprechend den präzisierten Anforderungen überprüfen und anpassen, insbesondere im Hinblick auf die IT-Governance, das Informationsrisikomanagement und die operative Informationssicherheit.",
-          "en": "BaFin's Circular 10/2017 (BA), known as BAIT, establishes a flexible and practical framework for the technical and organizational setup of institutions. It focuses on IT resource management, information risk management, and information security management. Furthermore, it clarifies the requirements of Section 25b KWG regarding the outsourcing of activities and processes.\n\nBAIT specifies the IT-related requirements of MaRisk and applies to all credit institutions and financial service institutions in Germany. As of January 17, 2025, institutions that are required to implement ICT risk management according to Articles 5-15 or Article 16 of the DORA Regulation are exempt from this circular. The management board is responsible for defining and adapting a consistent IT strategy and IT governance, which also includes information security and IT emergency management.\n\nThe updated version of the circular comes into effect on January 17, 2025. Institutions should review and adjust their IT strategies and processes in accordance with the clarified requirements, particularly concerning IT governance, information risk management, and operational information security."
-        },
-        "url": "https://www.bafin.de/SharedDocs/Downloads/DE/Rundschreiben/dl_rs_1710_ba_BAIT.html",
-        "imp": "high",
-        "refnum": "Rundschreiben 10/2017"
-      },
-      {
-        "d": "09.10.2024",
-        "t": {
-          "de": "Mitteilung",
-          "en": "Statement"
-        },
-        "src": "bafin.de",
-        "ti": {
-          "de": "BaFin-Umsetzungshinweise zu DORA für IKT-Risikomanagement",
-          "en": "BaFin Implementation Guidance on DORA for ICT Risk Management"
-        },
-        "sl": "bafin-veroeffentlicht-umsetzungshinweise-zu-dora",
-        "s": {
-          "de": "Die BaFin hat Umsetzungshinweise zum Digital Operational Resilience Act (DORA) veröffentlicht. Diese nicht-verpflichtende Aufsichtsmitteilung soll Banken und Versicherer bei der Implementierung der DORA-Anforderungen an das IKT-Risikomanagement und das IKT-Drittparteienrisikomanagement unterstützen.\n\nDie Hinweise vergleichen die DORA-Anforderungen mit den bestehenden bank- und versicherungsaufsichtlichen Anforderungen an die IT (BAIT und VAIT) und identifizieren Handlungsbedarfe. Sie enthalten auch eine Übersicht der Mindestvertragsinhalte für Vereinbarungen mit IKT-Drittdienstleistern. Die Ergebnisse sind in der Regel auch auf Kapitalverwaltungsgesellschaften (KAIT) sowie Zahlungs- und E-Geld-Institute (ZAIT) übertragbar.\n\nAb dem 17. Januar 2025 müssen die meisten beaufsichtigten Unternehmen DORA anwenden. Die BaFin beabsichtigt, die Rundschreiben BAIT, VAIT, ZAIT und KAIT aufzuheben, da sich viele Anforderungen mit DORA decken.",
-          "en": "The BaFin has published implementation guidance on the Digital Operational Resilience Act (DORA). This non-binding supervisory statement aims to support banks and insurers in implementing DORA's requirements for ICT risk management and ICT third-party risk management.\n\nThe guidance compares DORA's requirements with the existing banking and insurance supervisory requirements for IT (BAIT and VAIT) and identifies areas for action. It also includes an overview of minimum contractual contents for agreements with ICT third-party service providers. The findings are generally transferable to capital management companies (KAIT) and payment and e-money institutions (ZAIT).\n\nFrom January 17, 2025, most supervised entities must apply DORA. The BaFin intends to repeal the circulars BAIT, VAIT, ZAIT, and KAIT, as many of their requirements overlap with DORA."
-        },
-        "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Aufsichtsmitteilung/2024/Aufsichtsmitteilung_Umsetzungshinweise_DORA.html",
-        "imp": "high"
       }
     ],
     "brrd": [
@@ -2567,6 +2589,190 @@
         },
         "url": "https://www.bankofengland.co.uk/payments/payments-innovation/innovation-in-wholesale-markets/a-pathway-to-the-uks-future-settlement-regime",
         "imp": "medium"
+      }
+    ],
+    "sanctions": [
+      {
+        "d": "07.12.2026",
+        "t": {
+          "de": "Durchführungs-VO",
+          "en": "Implementing regulation"
+        },
+        "src": "eur-lex.europa.eu",
+        "ti": {
+          "de": "Berichtigung der Durchführungsverordnung (EU) 2026/2574: Russland-Sanktionen (Ukraine)",
+          "en": "Corrigendum to Implementing Regulation (EU) 2026/2574: Russia sanctions (Ukraine)"
+        },
+        "sl": "berichtigung-der-durchfuehrungsverordnung-eu-2026-2574-des-rates-vom-16-november",
+        "s": {
+          "de": "Im Amtsblatt der EU wurde eine Berichtigung der Durchführungsverordnung (EU) 2026/2574 des Rates vom 16.11.2026 veröffentlicht. Diese Durchführungsverordnung setzt die Verordnung (EU) Nr. 269/2014 um, die restriktive Maßnahmen (Russland-Sanktionen wegen der Ukraine) gegen Handlungen vorsieht, welche die territoriale Unversehrtheit, Souveränität und Unabhängigkeit der Ukraine untergraben oder bedrohen. Der vorliegende Text enthält keine Angaben dazu, welche Stellen berichtigt wurden.\n\nZu Inhalt, Relevanz und Fristen der Berichtigung lässt sich dem Text nichts Weiteres entnehmen.",
+          "en": "A corrigendum to Council Implementing Regulation (EU) 2026/2574 of 16 November 2026 was published in the Official Journal of the EU. The implementing regulation implements Regulation (EU) No 269/2014 on restrictive measures (Russia sanctions in response to Ukraine) in respect of actions undermining or threatening the territorial integrity, sovereignty and independence of Ukraine. The text provided does not state which passages were corrected.\n\nNo further information on content, relevance or deadlines of the corrigendum can be derived from the text."
+        },
+        "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32026R2574R(01)",
+        "imp": "medium",
+        "refnum": "32026R2574R(01)"
+      },
+      {
+        "d": "25.11.2026",
+        "t": {
+          "de": "Verordnung",
+          "en": "Regulation"
+        },
+        "src": "eur-lex.europa.eu",
+        "ti": {
+          "de": "Russland-Sanktionen (Ukraine): 15 neue Einträge in Anhang IV der VO 833/2014 (VO (EU) 2026/2632)",
+          "en": "Russia sanctions (Ukraine): 15 new entries in Annex IV of Regulation 833/2014 (Regulation (EU) 2026/2632)"
+        },
+        "sl": "verordnung-eu-2026-2632-des-rates-vom-25-november-2026-zur-aenderung-der-verordn",
+        "s": {
+          "de": "Der Rat hat Anhang IV der Verordnung (EU) Nr. 833/2014 (Russland-Sanktionen wegen der Ukraine) geändert. Es werden 15 Organisationen neu aufgenommen, die zum militärisch-industriellen Komplex Russlands gehören oder diesen bzw. den Verteidigungs- und Sicherheitssektor unterstützen oder mit ihm geschäftlich verbunden sind. Die Einträge Nr. 973 bis 987 betreffen überwiegend russische Gesellschaften mit Sitz u. a. in Moskau, Sankt Petersburg, Woronesch, Kasan, Perm und Nowosibirsk. Für sie gelten strengere Ausfuhrbeschränkungen für Güter und Technologien mit doppeltem Verwendungszweck sowie für Güter und Technologien, die zur technologischen Stärkung des Verteidigungs- und Sicherheitssektors Russlands beitragen könnten. Zugleich wird die Yusha Group Co. Ltd. (Eintrag Nr. 708, ansässig in China) aus Anhang IV gestrichen.\n\nRelevant ist dies vor allem für Unternehmen mit Exportgeschäft, Handelsfinanzierung oder Zahlungsverkehr, etwa Banken mit Dokumentenakkreditiven und Exportfinanzierungen. Betroffen sind auch Zahlungsinstitute sowie Wertpapier- und Vermögensverwalter mit entsprechenden Kundenbeziehungen. Kunden- und Transaktionsscreenings sowie Sanktionslisten-Abgleiche sollten um die neuen Einträge ergänzt und der entfernte Eintrag berücksichtigt werden. Das Datum der Aufnahme in die Liste ist für alle neuen Einträge der 27.11.2026.\n\nDie Verordnung ist am 25.11.2026 ergangen und im Amtsblatt vom 26.11.2026 veröffentlicht. Sie tritt laut Text am Tag nach ihrer Veröffentlichung im Amtsblatt in Kraft und gilt unmittelbar in jedem Mitgliedstaat.",
+          "en": "The Council has amended Annex IV to Regulation (EU) No 833/2014 (Russia sanctions in response to the situation in Ukraine). Fifteen organisations are newly listed that belong to Russia's military-industrial complex, or that support it or Russia's defence and security sector or maintain commercial or other links with it. Entries 973 to 987 mainly concern Russian companies based in Moscow, Saint Petersburg, Voronezh, Kazan, Perm and Novosibirsk, among others. They are subject to stricter export restrictions for dual-use goods and technology as well as for goods and technology that could contribute to the technological enhancement of Russia's defence and security sector. At the same time, Yusha Group Co. Ltd. (entry no. 708, based in China) is removed from Annex IV.\n\nThis is particularly relevant for firms involved in export business, trade finance or payments, such as banks with letters of credit and export financing. Payment institutions as well as securities and asset managers with corresponding client relationships are also affected. Customer and transaction screening and sanctions list checks should be updated with the new entries and take the deleted entry into account. The listing date for all new entries is 27.11.2026.\n\nThe regulation was adopted on 25.11.2026 and published in the Official Journal on 26.11.2026. According to its text, it enters into force on the day following its publication in the Official Journal and is directly applicable in every Member State."
+        },
+        "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32026R2632",
+        "imp": "high",
+        "refnum": "32026R2632"
+      },
+      {
+        "d": "09.10.2026",
+        "t": {
+          "de": "Verordnung",
+          "en": "Regulation"
+        },
+        "src": "eur-lex.europa.eu",
+        "ti": {
+          "de": "Libyen-Sanktionen: Streichung der Bezugnahme auf EUNAVFOR MED IRINI (VO (EU) 2026/2259)",
+          "en": "Libya restrictive measures: deletion of references to EUNAVFOR MED IRINI (Regulation (EU) 2026/2259)"
+        },
+        "sl": "verordnung-eu-2026-2259-des-rates-vom-9-oktober-2026-zur-aenderung-der-verordnun",
+        "s": {
+          "de": "Der Rat hebt Artikel 22a der Libyen-Verordnung (EU) 2016/44 auf. Die Vorschrift nahm Bezug auf die EU-Militäroperation im Mittelmeer EUNAVFOR MED IRINI. Hintergrund ist, dass die Ermächtigung des VN-Sicherheitsrats (Resolution 2292 (2016), zuletzt verlängert durch Resolution 2804 (2025)) zur Überprüfung von Schiffen vor der libyschen Küste am 25.05.2026 endete und nicht erneut verlängert wurde. Parallel wurde der Beschluss (GASP) 2015/1333 durch den Beschluss (GASP) 2026/2242 entsprechend angepasst.\n\nDie Änderung betrifft ausschließlich die Streichung der Bezugnahmen auf IRINI. Inhaltliche Änderungen an Finanzsanktionen, Einfrierungen oder Bereitstellungsverboten sind im Text nicht enthalten. Für Finanzunternehmen ergibt sich daraus kein neuer Handlungsbedarf im Sanktions-Screening oder in den Compliance-Prozessen.\n\nDie Verordnung tritt am Tag nach ihrer Veröffentlichung im Amtsblatt (veröffentlicht am 12.10.2026) in Kraft, gilt in allen Teilen verbindlich und unmittelbar in jedem Mitgliedstaat.",
+          "en": "The Council repeals Article 22a of the Libya Regulation (EU) 2016/44. The provision referred to the EU military operation in the Mediterranean, EUNAVFOR MED IRINI. The background is that the UN Security Council authorisation (Resolution 2292 (2016), last extended by Resolution 2804 (2025)) to inspect vessels off the Libyan coast expired on 25.05.2026 and was not extended again. In parallel, Decision (CFSP) 2015/1333 was amended accordingly by Decision (CFSP) 2026/2242.\n\nThe amendment is limited to deleting the references to IRINI. The text contains no substantive changes to financial sanctions, asset freezes or prohibitions on making funds available. Financial institutions therefore face no new action items in sanctions screening or compliance processes.\n\nThe Regulation enters into force on the day after its publication in the Official Journal (published on 12.10.2026), is binding in its entirety and directly applicable in all Member States."
+        },
+        "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32026R2259",
+        "imp": "low",
+        "refnum": "32026R2259"
+      },
+      {
+        "d": "03.09.2026",
+        "t": {
+          "de": "Urteil",
+          "en": "Court decision"
+        },
+        "src": "curia.europa.eu",
+        "ti": {
+          "de": "EuGH-Urteil zu Beweisanforderungen bei Kontrolle von Unternehmen durch sanktionierte Personen (C-147/25)",
+          "en": "ECJ ruling on evidentiary requirements for control of companies by sanctioned persons (C-147/25)"
+        },
+        "sl": "judgment-of-the-court-in-case-c-147-25-inter-rao-lietuva",
+        "s": {
+          "de": "Der Europäische Gerichtshof (EuGH) hat entschieden, dass die Kontrolle einer Gesellschaft durch eine Person, die EU-restriktiven Maßnahmen unterliegt, objektiv und hinreichend gesichert nachgewiesen werden muss. Der autokratische Charakter eines politischen Regimes allein reicht nicht aus, um eine solche Kontrolle zu belegen. Nationale Behörden müssen die Kontrolle durch unmittelbare Beweise oder ein Bündel konkreter, genauer und übereinstimmender Indizien belegen.\n\nDies betrifft Finanzinstitute und andere Unternehmen, die mit Sanktionen belegte Personen oder Unternehmen identifizieren und deren Vermögenswerte einfrieren müssen. Die Entscheidung präzisiert die Anforderungen an die Beweisführung für die Kontrolle von Unternehmen im Kontext von EU-Sanktionen und betont die Notwendigkeit einer soliden faktischen Grundlage für solche Maßnahmen. Nationale Gerichte müssen die Rechtmäßigkeit von Einfrierungsmaßnahmen überprüfen, ohne jedoch die Frage einer Bedrohung der nationalen Sicherheit beurteilen zu müssen.\n\nDie Begründung für das Einfrieren von Geldern muss den Betroffenen so bald wie möglich mitgeteilt werden, um deren Recht auf gerichtlichen Rechtsschutz zu gewährleisten. Eine vorherige Anhörung oder Mitteilung ist nicht erforderlich, um die Wirksamkeit der Maßnahme nicht zu gefährden.",
+          "en": "The European Court of Justice (ECJ) has ruled that the control of a company by a person subject to EU restrictive measures must be proven objectively and with sufficient certainty. The autocratic nature of a political regime alone is not sufficient to demonstrate such control. National authorities must prove control through direct evidence or a set of concrete, precise, and consistent indications.\n\nThis affects financial institutions and other companies that need to identify sanctioned individuals or entities and freeze their assets. The decision clarifies the evidentiary requirements for proving company control in the context of EU sanctions and emphasizes the need for a solid factual basis for such measures. National courts must review the legality of asset-freezing measures but are not required to assess the question of a threat to national security.\n\nThe reasons for freezing funds must be communicated to the affected parties as soon as possible to ensure their right to judicial review. Prior hearings or notifications are not required to avoid jeopardizing the effectiveness of the measure."
+        },
+        "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2026-09/cp260116de.pdf",
+        "imp": "medium",
+        "refnum": "C-147/25"
+      },
+      {
+        "d": "11.08.2026",
+        "t": {
+          "de": "Verordnung",
+          "en": "Regulation"
+        },
+        "src": "eur-lex.europa.eu",
+        "ti": {
+          "de": "Berichtigung der Verordnung (EU) 2026/513 zu restriktiven Maßnahmen gegen Belarus (32026R0513R(01))",
+          "en": "Corrigendum to Regulation (EU) 2026/513 concerning restrictive measures against Belarus (32026R0513R(01))"
+        },
+        "sl": "berichtigung-der-verordnung-eu-2026-513-des-rates-vom-23-april-2026-zur-aenderun",
+        "s": {
+          "de": "Diese Berichtigung korrigiert einen Fehler in der Verordnung (EU) 2026/513 des Rates, die restriktive Maßnahmen gegen Belarus aufgrund seiner Beteiligung an der Aggression Russlands gegen die Ukraine festlegt. Konkret wird eine Ungenauigkeit in Anhang Nummer 6 Buchstabe c der Verordnung behoben.\n\nDie Korrektur betrifft die Zolltarifnummern für Platin in Rohform, als Halbzeug oder Pulver. Anstatt „ex 7110 Platin, in Rohform oder als Halbzeug oder Pulver, ausgenommen KN-Codes 7110 21 und 7210 29“ muss es korrekt „ex 7110 Platin, in Rohform oder als Halbzeug oder Pulver, ausgenommen KN-Codes 7110 21 und 7110 29“ heißen. Dies ist relevant für Unternehmen, die mit Platin handeln und von den Sanktionen betroffen sind.\n\nDie Berichtigung wurde am 11. August 2026 im Amtsblatt der Europäischen Union veröffentlicht und ist ab diesem Datum gültig.",
+          "en": "This corrigendum rectifies an error in Council Regulation (EU) 2026/513, which establishes restrictive measures against Belarus due to its involvement in Russia's aggression against Ukraine. Specifically, an inaccuracy in Annex No 6, letter c of the regulation is corrected.\n\nThe correction concerns the customs tariff numbers for platinum in unwrought, semi-manufactured, or powder form. Instead of “ex 7110 Platinum, in unwrought, semi-manufactured or powder form, excluding CN codes 7110 21 and 7210 29”, it should correctly read “ex 7110 Platinum, in unwrought, semi-manufactured or powder form, excluding CN codes 7110 21 and 7110 29”. This is relevant for companies trading in platinum and affected by the sanctions.\n\nThe corrigendum was published in the Official Journal of the European Union on 11 August 2026 and is valid from that date."
+        },
+        "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32026R0513R(01)",
+        "imp": "low",
+        "refnum": "32026R0513R(01)"
+      },
+      {
+        "d": "11.08.2026",
+        "t": {
+          "de": "Verordnung",
+          "en": "Regulation"
+        },
+        "src": "eur-lex.europa.eu",
+        "ti": {
+          "de": "Berichtigung der Verordnung (EU) 2026/506 zu restriktiven Maßnahmen gegen Russland (32026R0506R(03))",
+          "en": "Corrigendum to Regulation (EU) 2026/506 concerning restrictive measures against Russia (32026R0506R(03))"
+        },
+        "sl": "berichtigung-der-verordnung-eu-2026-506-des-rates-vom-23-april-2026-zur-aenderun",
+        "s": {
+          "de": "Diese Berichtigung korrigiert einen Fehler in der Verordnung (EU) 2026/506 des Rates, die restriktive Maßnahmen gegen Russland festlegt. Konkret wird eine Änderung im Anhang VI vorgenommen, der sich auf die Zolltarifnummern für Platin bezieht.\n\nDie Korrektur betrifft die Angabe der KN-Codes für Platin in Rohform, als Halbzeug oder Pulver. Statt „ausgenommen KN-Codes 7110 21 und 7210 29“ muss es nun korrekt „ausgenommen KN-Codes 7110 21 und 7110 29“ heißen. Dies ist relevant für Unternehmen, die mit Platin handeln und die Sanktionsvorschriften einhalten müssen.\n\nDie Berichtigung wurde am 11.08.2026 veröffentlicht und ist ab diesem Datum gültig.",
+          "en": "This corrigendum rectifies an error in Council Regulation (EU) 2026/506, which establishes restrictive measures against Russia. Specifically, an amendment is made to Annex VI, concerning the customs tariff numbers for platinum.\n\nThe correction pertains to the specification of CN codes for platinum in unwrought, semi-manufactured forms, or powder. Instead of “excluding CN codes 7110 21 and 7210 29”, it should now correctly read “excluding CN codes 7110 21 and 7110 29”. This is relevant for companies dealing with platinum that must comply with the sanctions regulations.\n\nThe corrigendum was published on 11.08.2026 and is effective from that date."
+        },
+        "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32026R0506R(03)",
+        "imp": "low",
+        "refnum": "32026R0506R(03)",
+        "adv": [
+          {
+            "f": "PwC Legal",
+            "ti": "Das 20. und 21. Sanktionspaket der EU gegen Russland: Eine neue Compliance-Architektur für Finanzdienstleistungsunternehmen",
+            "url": "https://legal.pwc.de/de/news/fachbeitraege/das-20-und-21-sanktionspaket-der-eu-gegen-russland-eine-neue-compliance-architektur-fuer-finanzdienstleistungsunternehmen",
+            "d": "03.08.2026"
+          }
+        ]
+      },
+      {
+        "d": "23.07.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "finance.ec.europa.eu",
+        "ti": {
+          "de": "21. Sanktionspaket der EU gegen Russland",
+          "en": "EU adopts 21st package of sanctions against Russia"
+        },
+        "sl": "eu-adopts-21th-package-of-sanctions-against-russia",
+        "s": {
+          "de": "Die Europäische Kommission hat das 21. Sanktionspaket der EU gegen Russland begrüßt, das darauf abzielt, Russlands Fähigkeit zur Finanzierung des Krieges und zur Durchführung von Angriffen auf die Ukraine weiter einzuschränken. Das Paket konzentriert sich auf die Bereiche Energie, Finanzdienstleistungen (einschließlich Krypto), Handel und den militärisch-industriellen Komplex Russlands.\n\nZu den wesentlichen Elementen gehören Anpassungen der Ölpreisobergrenze, ein Ausbau des Infrastrukturverbots auf Raffinerien und Häfen, eine Meldepflicht für den Verkauf von LNG-Tankern an Drittländer sowie die Klarstellung, dass das Verbot von LNG-Terminaldienstleistungen auch von russischen Unternehmen kontrollierte Drittlandbetreiber umfasst. Im Finanzbereich werden über 100 russische Banken einem Transaktionsverbot unterworfen, das auch die Nutzung von Finanznachrichtendiensten untersagt. Zudem werden neue Beschränkungen für Krypto-Dienstleistungen und -Plattformen eingeführt, einschließlich eines Verbots für russische Staatsangehörige, in Krypto-Dienstleistungsunternehmen tätig zu sein. Das Paket enthält auch Maßnahmen zum Rechtsschutz von EU-Betreibern gegen missbräuchliche Klagen.\n\nDas Paket erweitert Export- und Importbeschränkungen, fügt 51 Einrichtungen zur Liste der sanktionierten Unternehmen hinzu, die den militärisch-industriellen Komplex unterstützen oder Sanktionen umgehen, und listet 218 weitere Personen und Organisationen. Dies umfasst 94 Banken und Finanzinstitute sowie wichtige Akteure im russischen Bankensektor und im Krypto-Bereich. PwC Legal weist in einem Fachbeitrag darauf hin, dass die Sanktionspakete eine neue Compliance-Architektur für Finanzdienstleistungsunternehmen erfordern.",
+          "en": "The European Commission has welcomed the EU's 21st package of sanctions against Russia, aimed at further restricting Russia's ability to fund the war and carry out attacks on Ukraine. The package focuses on energy, financial services (including crypto), trade, and Russia's military-industrial complex.\n\nKey elements include adjustments to the oil price cap, an expansion of the infrastructure ban to refineries and ports, a notification obligation for LNG tanker sales to third countries, and clarification that the ban on LNG terminal services also covers third-country operators controlled by Russian companies. In the financial sector, over 100 Russian banks are subject to a transaction ban, which also prohibits the use of financial messaging services. New restrictions on crypto services and platforms are introduced, including a ban on Russian nationals owning, controlling, or serving on the boards of crypto service companies. The package also includes measures for the legal protection of EU operators against abusive lawsuits.\n\nThe package expands export and import restrictions, adds 51 entities to the list of sanctioned companies supporting the military-industrial complex or circumventing sanctions, and lists 218 additional individuals and entities. This includes 94 banks and financial institutions, as well as key players in the Russian banking and crypto sectors. PwC Legal notes in an expert article that the sanctions packages require a new compliance architecture for financial services companies."
+        },
+        "url": "https://finance.ec.europa.eu/news/eu-adopts-21th-package-sanctions-against-russia-2026-07-23_en",
+        "imp": "high",
+        "adv": [
+          {
+            "f": "PwC Legal",
+            "ti": "Das 20. und 21. Sanktionspaket der EU gegen Russland: Eine neue Compliance-Architektur für Finanzdienstleistungsunternehmen",
+            "url": "https://legal.pwc.de/de/news/fachbeitraege/das-20-und-21-sanktionspaket-der-eu-gegen-russland-eine-neue-compliance-architektur-fuer-finanzdienstleistungsunternehmen",
+            "d": "03.08.2026"
+          }
+        ]
+      },
+      {
+        "d": "23.07.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "finance.ec.europa.eu",
+        "ti": {
+          "de": "Russland-Sanktionen (Ukraine): 21. Paket mit neuen Finanz- und Krypto-Beschränkungen",
+          "en": "Russia Sanctions (Ukraine): 21st Package with New Financial and Crypto Restrictions"
+        },
+        "sl": "eu-adopts-21st-package-of-sanctions-against-russia",
+        "s": {
+          "de": "Die EU hat das 21. Sanktionspaket gegen Russland verabschiedet, das darauf abzielt, Russlands Fähigkeit zur Finanzierung des Krieges und zur Durchführung von Angriffen auf zivile Infrastruktur weiter einzuschränken. Die Maßnahmen konzentrieren sich auf die Bereiche Energie, Finanzdienstleistungen (einschließlich Krypto), Handel und den militärisch-industriellen Komplex.\n\nDas Paket enthält Anpassungen der Ölpreisobergrenze, ein Infrastrukturverbot für bestimmte russische Häfen, Flughäfen und Raffinerien sowie eine Notifizierungspflicht für den Verkauf von LNG-Tankern an Drittländer. Im Finanzsektor werden die Transaktionsverbote auf weitere Banken und Drittlandbanken ausgeweitet, und es gibt neue Beschränkungen für Krypto-Dienstleistungen und -Plattformen, einschließlich eines Verbots für russische Staatsangehörige, in Vorständen von Krypto-Dienstleistern tätig zu sein. Zudem werden Export- und Importbeschränkungen für Güter, die den militärisch-industriellen Komplex betreffen, erweitert.\n\nDas Paket listet 218 zusätzliche Personen und Organisationen, darunter 94 Banken und Finanzinstitute, die nun Vermögenssperren und Reiseverboten unterliegen. Es wurden auch 51 Unternehmen, die den militärisch-industriellen Komplex unterstützen oder Sanktionen umgehen, in die Liste aufgenommen, darunter Unternehmen aus China, der Türkei, Kirgisistan, Indien, Kasachstan und den Vereinigten Arabischen Emiraten. Für EU-Unternehmen werden rechtliche Schutzmaßnahmen gegen missbräuchliche Klagen eingeführt, die als Vergeltung für EU-Sanktionen dienen.",
+          "en": "The EU has adopted its 21st package of sanctions against Russia, aiming to further restrict Russia's ability to fund its war and carry out attacks on civilian infrastructure. The measures focus on the energy, financial services (including crypto), trade, and military-industrial complex sectors.\n\nThe package includes adjustments to the oil price cap, an infrastructure ban for certain Russian ports, airports, and refineries, and a notification obligation for LNG tanker sales to third countries. In the financial sector, transaction bans are extended to additional banks and third-country banks, and new restrictions are imposed on crypto services and platforms, including a prohibition for Russian nationals to serve on the boards of crypto service companies. Export and import restrictions for goods related to the military-industrial complex are also expanded.\n\nThe package lists 218 additional individuals and entities, including 94 banks and financial institutions, who are now subject to asset freezes and travel bans. Furthermore, 51 entities supporting the military-industrial complex or enabling sanctions circumvention have been added to the list, including entities from China, Turkey, Kyrgyzstan, India, Kazakhstan, and the United Arab Emirates. Legal protection measures for EU operators against abusive lawsuits used in retaliation for EU sanctions are also introduced."
+        },
+        "url": "https://finance.ec.europa.eu/news/eu-adopts-21st-package-sanctions-against-russia-2026-07-23_en",
+        "imp": "high",
+        "adv": [
+          {
+            "f": "PwC Legal",
+            "ti": "Das 20. und 21. Sanktionspaket der EU gegen Russland: Eine neue Compliance-Architektur für Finanzdienstleistungsunternehmen",
+            "url": "https://legal.pwc.de/de/news/fachbeitraege/das-20-und-21-sanktionspaket-der-eu-gegen-russland-eine-neue-compliance-architektur-fuer-finanzdienstleistungsunternehmen",
+            "d": "03.08.2026"
+          }
+        ]
       }
     ],
     "ukgdpr": [
@@ -6120,170 +6326,6 @@
             "ti": "Meldepflichten nach dem Cyber Resilience Act: Was Unternehmen jetzt wissen müssen",
             "url": "https://www.deloitte.com/dl/de/services/legal/perspectives/meldepflichten-cyber-resilience-act.html",
             "d": "10.09.2026"
-          }
-        ]
-      }
-    ],
-    "sanctions": [
-      {
-        "d": "25.11.2026",
-        "t": {
-          "de": "Verordnung",
-          "en": "Regulation"
-        },
-        "src": "eur-lex.europa.eu",
-        "ti": {
-          "de": "Russland-Sanktionen (Ukraine): 15 neue Einträge in Anhang IV der VO 833/2014 (VO (EU) 2026/2632)",
-          "en": "Russia sanctions (Ukraine): 15 new entries in Annex IV of Regulation 833/2014 (Regulation (EU) 2026/2632)"
-        },
-        "sl": "verordnung-eu-2026-2632-des-rates-vom-25-november-2026-zur-aenderung-der-verordn",
-        "s": {
-          "de": "Der Rat hat Anhang IV der Verordnung (EU) Nr. 833/2014 (Russland-Sanktionen wegen der Ukraine) geändert. Es werden 15 Organisationen neu aufgenommen, die zum militärisch-industriellen Komplex Russlands gehören oder diesen bzw. den Verteidigungs- und Sicherheitssektor unterstützen oder mit ihm geschäftlich verbunden sind. Die Einträge Nr. 973 bis 987 betreffen überwiegend russische Gesellschaften mit Sitz u. a. in Moskau, Sankt Petersburg, Woronesch, Kasan, Perm und Nowosibirsk. Für sie gelten strengere Ausfuhrbeschränkungen für Güter und Technologien mit doppeltem Verwendungszweck sowie für Güter und Technologien, die zur technologischen Stärkung des Verteidigungs- und Sicherheitssektors Russlands beitragen könnten. Zugleich wird die Yusha Group Co. Ltd. (Eintrag Nr. 708, ansässig in China) aus Anhang IV gestrichen.\n\nRelevant ist dies vor allem für Unternehmen mit Exportgeschäft, Handelsfinanzierung oder Zahlungsverkehr, etwa Banken mit Dokumentenakkreditiven und Exportfinanzierungen. Betroffen sind auch Zahlungsinstitute sowie Wertpapier- und Vermögensverwalter mit entsprechenden Kundenbeziehungen. Kunden- und Transaktionsscreenings sowie Sanktionslisten-Abgleiche sollten um die neuen Einträge ergänzt und der entfernte Eintrag berücksichtigt werden. Das Datum der Aufnahme in die Liste ist für alle neuen Einträge der 27.11.2026.\n\nDie Verordnung ist am 25.11.2026 ergangen und im Amtsblatt vom 26.11.2026 veröffentlicht. Sie tritt laut Text am Tag nach ihrer Veröffentlichung im Amtsblatt in Kraft und gilt unmittelbar in jedem Mitgliedstaat.",
-          "en": "The Council has amended Annex IV to Regulation (EU) No 833/2014 (Russia sanctions in response to the situation in Ukraine). Fifteen organisations are newly listed that belong to Russia's military-industrial complex, or that support it or Russia's defence and security sector or maintain commercial or other links with it. Entries 973 to 987 mainly concern Russian companies based in Moscow, Saint Petersburg, Voronezh, Kazan, Perm and Novosibirsk, among others. They are subject to stricter export restrictions for dual-use goods and technology as well as for goods and technology that could contribute to the technological enhancement of Russia's defence and security sector. At the same time, Yusha Group Co. Ltd. (entry no. 708, based in China) is removed from Annex IV.\n\nThis is particularly relevant for firms involved in export business, trade finance or payments, such as banks with letters of credit and export financing. Payment institutions as well as securities and asset managers with corresponding client relationships are also affected. Customer and transaction screening and sanctions list checks should be updated with the new entries and take the deleted entry into account. The listing date for all new entries is 27.11.2026.\n\nThe regulation was adopted on 25.11.2026 and published in the Official Journal on 26.11.2026. According to its text, it enters into force on the day following its publication in the Official Journal and is directly applicable in every Member State."
-        },
-        "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32026R2632",
-        "imp": "high",
-        "refnum": "32026R2632"
-      },
-      {
-        "d": "09.10.2026",
-        "t": {
-          "de": "Verordnung",
-          "en": "Regulation"
-        },
-        "src": "eur-lex.europa.eu",
-        "ti": {
-          "de": "Libyen-Sanktionen: Streichung der Bezugnahme auf EUNAVFOR MED IRINI (VO (EU) 2026/2259)",
-          "en": "Libya restrictive measures: deletion of references to EUNAVFOR MED IRINI (Regulation (EU) 2026/2259)"
-        },
-        "sl": "verordnung-eu-2026-2259-des-rates-vom-9-oktober-2026-zur-aenderung-der-verordnun",
-        "s": {
-          "de": "Der Rat hebt Artikel 22a der Libyen-Verordnung (EU) 2016/44 auf. Die Vorschrift nahm Bezug auf die EU-Militäroperation im Mittelmeer EUNAVFOR MED IRINI. Hintergrund ist, dass die Ermächtigung des VN-Sicherheitsrats (Resolution 2292 (2016), zuletzt verlängert durch Resolution 2804 (2025)) zur Überprüfung von Schiffen vor der libyschen Küste am 25.05.2026 endete und nicht erneut verlängert wurde. Parallel wurde der Beschluss (GASP) 2015/1333 durch den Beschluss (GASP) 2026/2242 entsprechend angepasst.\n\nDie Änderung betrifft ausschließlich die Streichung der Bezugnahmen auf IRINI. Inhaltliche Änderungen an Finanzsanktionen, Einfrierungen oder Bereitstellungsverboten sind im Text nicht enthalten. Für Finanzunternehmen ergibt sich daraus kein neuer Handlungsbedarf im Sanktions-Screening oder in den Compliance-Prozessen.\n\nDie Verordnung tritt am Tag nach ihrer Veröffentlichung im Amtsblatt (veröffentlicht am 12.10.2026) in Kraft, gilt in allen Teilen verbindlich und unmittelbar in jedem Mitgliedstaat.",
-          "en": "The Council repeals Article 22a of the Libya Regulation (EU) 2016/44. The provision referred to the EU military operation in the Mediterranean, EUNAVFOR MED IRINI. The background is that the UN Security Council authorisation (Resolution 2292 (2016), last extended by Resolution 2804 (2025)) to inspect vessels off the Libyan coast expired on 25.05.2026 and was not extended again. In parallel, Decision (CFSP) 2015/1333 was amended accordingly by Decision (CFSP) 2026/2242.\n\nThe amendment is limited to deleting the references to IRINI. The text contains no substantive changes to financial sanctions, asset freezes or prohibitions on making funds available. Financial institutions therefore face no new action items in sanctions screening or compliance processes.\n\nThe Regulation enters into force on the day after its publication in the Official Journal (published on 12.10.2026), is binding in its entirety and directly applicable in all Member States."
-        },
-        "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32026R2259",
-        "imp": "low",
-        "refnum": "32026R2259"
-      },
-      {
-        "d": "03.09.2026",
-        "t": {
-          "de": "Urteil",
-          "en": "Court decision"
-        },
-        "src": "curia.europa.eu",
-        "ti": {
-          "de": "EuGH-Urteil zu Beweisanforderungen bei Kontrolle von Unternehmen durch sanktionierte Personen (C-147/25)",
-          "en": "ECJ ruling on evidentiary requirements for control of companies by sanctioned persons (C-147/25)"
-        },
-        "sl": "judgment-of-the-court-in-case-c-147-25-inter-rao-lietuva",
-        "s": {
-          "de": "Der Europäische Gerichtshof (EuGH) hat entschieden, dass die Kontrolle einer Gesellschaft durch eine Person, die EU-restriktiven Maßnahmen unterliegt, objektiv und hinreichend gesichert nachgewiesen werden muss. Der autokratische Charakter eines politischen Regimes allein reicht nicht aus, um eine solche Kontrolle zu belegen. Nationale Behörden müssen die Kontrolle durch unmittelbare Beweise oder ein Bündel konkreter, genauer und übereinstimmender Indizien belegen.\n\nDies betrifft Finanzinstitute und andere Unternehmen, die mit Sanktionen belegte Personen oder Unternehmen identifizieren und deren Vermögenswerte einfrieren müssen. Die Entscheidung präzisiert die Anforderungen an die Beweisführung für die Kontrolle von Unternehmen im Kontext von EU-Sanktionen und betont die Notwendigkeit einer soliden faktischen Grundlage für solche Maßnahmen. Nationale Gerichte müssen die Rechtmäßigkeit von Einfrierungsmaßnahmen überprüfen, ohne jedoch die Frage einer Bedrohung der nationalen Sicherheit beurteilen zu müssen.\n\nDie Begründung für das Einfrieren von Geldern muss den Betroffenen so bald wie möglich mitgeteilt werden, um deren Recht auf gerichtlichen Rechtsschutz zu gewährleisten. Eine vorherige Anhörung oder Mitteilung ist nicht erforderlich, um die Wirksamkeit der Maßnahme nicht zu gefährden.",
-          "en": "The European Court of Justice (ECJ) has ruled that the control of a company by a person subject to EU restrictive measures must be proven objectively and with sufficient certainty. The autocratic nature of a political regime alone is not sufficient to demonstrate such control. National authorities must prove control through direct evidence or a set of concrete, precise, and consistent indications.\n\nThis affects financial institutions and other companies that need to identify sanctioned individuals or entities and freeze their assets. The decision clarifies the evidentiary requirements for proving company control in the context of EU sanctions and emphasizes the need for a solid factual basis for such measures. National courts must review the legality of asset-freezing measures but are not required to assess the question of a threat to national security.\n\nThe reasons for freezing funds must be communicated to the affected parties as soon as possible to ensure their right to judicial review. Prior hearings or notifications are not required to avoid jeopardizing the effectiveness of the measure."
-        },
-        "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2026-09/cp260116de.pdf",
-        "imp": "medium",
-        "refnum": "C-147/25"
-      },
-      {
-        "d": "11.08.2026",
-        "t": {
-          "de": "Verordnung",
-          "en": "Regulation"
-        },
-        "src": "eur-lex.europa.eu",
-        "ti": {
-          "de": "Berichtigung der Verordnung (EU) 2026/513 zu restriktiven Maßnahmen gegen Belarus (32026R0513R(01))",
-          "en": "Corrigendum to Regulation (EU) 2026/513 concerning restrictive measures against Belarus (32026R0513R(01))"
-        },
-        "sl": "berichtigung-der-verordnung-eu-2026-513-des-rates-vom-23-april-2026-zur-aenderun",
-        "s": {
-          "de": "Diese Berichtigung korrigiert einen Fehler in der Verordnung (EU) 2026/513 des Rates, die restriktive Maßnahmen gegen Belarus aufgrund seiner Beteiligung an der Aggression Russlands gegen die Ukraine festlegt. Konkret wird eine Ungenauigkeit in Anhang Nummer 6 Buchstabe c der Verordnung behoben.\n\nDie Korrektur betrifft die Zolltarifnummern für Platin in Rohform, als Halbzeug oder Pulver. Anstatt „ex 7110 Platin, in Rohform oder als Halbzeug oder Pulver, ausgenommen KN-Codes 7110 21 und 7210 29“ muss es korrekt „ex 7110 Platin, in Rohform oder als Halbzeug oder Pulver, ausgenommen KN-Codes 7110 21 und 7110 29“ heißen. Dies ist relevant für Unternehmen, die mit Platin handeln und von den Sanktionen betroffen sind.\n\nDie Berichtigung wurde am 11. August 2026 im Amtsblatt der Europäischen Union veröffentlicht und ist ab diesem Datum gültig.",
-          "en": "This corrigendum rectifies an error in Council Regulation (EU) 2026/513, which establishes restrictive measures against Belarus due to its involvement in Russia's aggression against Ukraine. Specifically, an inaccuracy in Annex No 6, letter c of the regulation is corrected.\n\nThe correction concerns the customs tariff numbers for platinum in unwrought, semi-manufactured, or powder form. Instead of “ex 7110 Platinum, in unwrought, semi-manufactured or powder form, excluding CN codes 7110 21 and 7210 29”, it should correctly read “ex 7110 Platinum, in unwrought, semi-manufactured or powder form, excluding CN codes 7110 21 and 7110 29”. This is relevant for companies trading in platinum and affected by the sanctions.\n\nThe corrigendum was published in the Official Journal of the European Union on 11 August 2026 and is valid from that date."
-        },
-        "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32026R0513R(01)",
-        "imp": "low",
-        "refnum": "32026R0513R(01)"
-      },
-      {
-        "d": "11.08.2026",
-        "t": {
-          "de": "Verordnung",
-          "en": "Regulation"
-        },
-        "src": "eur-lex.europa.eu",
-        "ti": {
-          "de": "Berichtigung der Verordnung (EU) 2026/506 zu restriktiven Maßnahmen gegen Russland (32026R0506R(03))",
-          "en": "Corrigendum to Regulation (EU) 2026/506 concerning restrictive measures against Russia (32026R0506R(03))"
-        },
-        "sl": "berichtigung-der-verordnung-eu-2026-506-des-rates-vom-23-april-2026-zur-aenderun",
-        "s": {
-          "de": "Diese Berichtigung korrigiert einen Fehler in der Verordnung (EU) 2026/506 des Rates, die restriktive Maßnahmen gegen Russland festlegt. Konkret wird eine Änderung im Anhang VI vorgenommen, der sich auf die Zolltarifnummern für Platin bezieht.\n\nDie Korrektur betrifft die Angabe der KN-Codes für Platin in Rohform, als Halbzeug oder Pulver. Statt „ausgenommen KN-Codes 7110 21 und 7210 29“ muss es nun korrekt „ausgenommen KN-Codes 7110 21 und 7110 29“ heißen. Dies ist relevant für Unternehmen, die mit Platin handeln und die Sanktionsvorschriften einhalten müssen.\n\nDie Berichtigung wurde am 11.08.2026 veröffentlicht und ist ab diesem Datum gültig.",
-          "en": "This corrigendum rectifies an error in Council Regulation (EU) 2026/506, which establishes restrictive measures against Russia. Specifically, an amendment is made to Annex VI, concerning the customs tariff numbers for platinum.\n\nThe correction pertains to the specification of CN codes for platinum in unwrought, semi-manufactured forms, or powder. Instead of “excluding CN codes 7110 21 and 7210 29”, it should now correctly read “excluding CN codes 7110 21 and 7110 29”. This is relevant for companies dealing with platinum that must comply with the sanctions regulations.\n\nThe corrigendum was published on 11.08.2026 and is effective from that date."
-        },
-        "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32026R0506R(03)",
-        "imp": "low",
-        "refnum": "32026R0506R(03)",
-        "adv": [
-          {
-            "f": "PwC Legal",
-            "ti": "Das 20. und 21. Sanktionspaket der EU gegen Russland: Eine neue Compliance-Architektur für Finanzdienstleistungsunternehmen",
-            "url": "https://legal.pwc.de/de/news/fachbeitraege/das-20-und-21-sanktionspaket-der-eu-gegen-russland-eine-neue-compliance-architektur-fuer-finanzdienstleistungsunternehmen",
-            "d": "03.08.2026"
-          }
-        ]
-      },
-      {
-        "d": "23.07.2026",
-        "t": {
-          "de": "Meldung",
-          "en": "News"
-        },
-        "src": "finance.ec.europa.eu",
-        "ti": {
-          "de": "21. Sanktionspaket der EU gegen Russland",
-          "en": "EU adopts 21st package of sanctions against Russia"
-        },
-        "sl": "eu-adopts-21th-package-of-sanctions-against-russia",
-        "s": {
-          "de": "Die Europäische Kommission hat das 21. Sanktionspaket der EU gegen Russland begrüßt, das darauf abzielt, Russlands Fähigkeit zur Finanzierung des Krieges und zur Durchführung von Angriffen auf die Ukraine weiter einzuschränken. Das Paket konzentriert sich auf die Bereiche Energie, Finanzdienstleistungen (einschließlich Krypto), Handel und den militärisch-industriellen Komplex Russlands.\n\nZu den wesentlichen Elementen gehören Anpassungen der Ölpreisobergrenze, ein Ausbau des Infrastrukturverbots auf Raffinerien und Häfen, eine Meldepflicht für den Verkauf von LNG-Tankern an Drittländer sowie die Klarstellung, dass das Verbot von LNG-Terminaldienstleistungen auch von russischen Unternehmen kontrollierte Drittlandbetreiber umfasst. Im Finanzbereich werden über 100 russische Banken einem Transaktionsverbot unterworfen, das auch die Nutzung von Finanznachrichtendiensten untersagt. Zudem werden neue Beschränkungen für Krypto-Dienstleistungen und -Plattformen eingeführt, einschließlich eines Verbots für russische Staatsangehörige, in Krypto-Dienstleistungsunternehmen tätig zu sein. Das Paket enthält auch Maßnahmen zum Rechtsschutz von EU-Betreibern gegen missbräuchliche Klagen.\n\nDas Paket erweitert Export- und Importbeschränkungen, fügt 51 Einrichtungen zur Liste der sanktionierten Unternehmen hinzu, die den militärisch-industriellen Komplex unterstützen oder Sanktionen umgehen, und listet 218 weitere Personen und Organisationen. Dies umfasst 94 Banken und Finanzinstitute sowie wichtige Akteure im russischen Bankensektor und im Krypto-Bereich. PwC Legal weist in einem Fachbeitrag darauf hin, dass die Sanktionspakete eine neue Compliance-Architektur für Finanzdienstleistungsunternehmen erfordern.",
-          "en": "The European Commission has welcomed the EU's 21st package of sanctions against Russia, aimed at further restricting Russia's ability to fund the war and carry out attacks on Ukraine. The package focuses on energy, financial services (including crypto), trade, and Russia's military-industrial complex.\n\nKey elements include adjustments to the oil price cap, an expansion of the infrastructure ban to refineries and ports, a notification obligation for LNG tanker sales to third countries, and clarification that the ban on LNG terminal services also covers third-country operators controlled by Russian companies. In the financial sector, over 100 Russian banks are subject to a transaction ban, which also prohibits the use of financial messaging services. New restrictions on crypto services and platforms are introduced, including a ban on Russian nationals owning, controlling, or serving on the boards of crypto service companies. The package also includes measures for the legal protection of EU operators against abusive lawsuits.\n\nThe package expands export and import restrictions, adds 51 entities to the list of sanctioned companies supporting the military-industrial complex or circumventing sanctions, and lists 218 additional individuals and entities. This includes 94 banks and financial institutions, as well as key players in the Russian banking and crypto sectors. PwC Legal notes in an expert article that the sanctions packages require a new compliance architecture for financial services companies."
-        },
-        "url": "https://finance.ec.europa.eu/news/eu-adopts-21th-package-sanctions-against-russia-2026-07-23_en",
-        "imp": "high",
-        "adv": [
-          {
-            "f": "PwC Legal",
-            "ti": "Das 20. und 21. Sanktionspaket der EU gegen Russland: Eine neue Compliance-Architektur für Finanzdienstleistungsunternehmen",
-            "url": "https://legal.pwc.de/de/news/fachbeitraege/das-20-und-21-sanktionspaket-der-eu-gegen-russland-eine-neue-compliance-architektur-fuer-finanzdienstleistungsunternehmen",
-            "d": "03.08.2026"
-          }
-        ]
-      },
-      {
-        "d": "23.07.2026",
-        "t": {
-          "de": "Meldung",
-          "en": "News"
-        },
-        "src": "finance.ec.europa.eu",
-        "ti": {
-          "de": "Russland-Sanktionen (Ukraine): 21. Paket mit neuen Finanz- und Krypto-Beschränkungen",
-          "en": "Russia Sanctions (Ukraine): 21st Package with New Financial and Crypto Restrictions"
-        },
-        "sl": "eu-adopts-21st-package-of-sanctions-against-russia",
-        "s": {
-          "de": "Die EU hat das 21. Sanktionspaket gegen Russland verabschiedet, das darauf abzielt, Russlands Fähigkeit zur Finanzierung des Krieges und zur Durchführung von Angriffen auf zivile Infrastruktur weiter einzuschränken. Die Maßnahmen konzentrieren sich auf die Bereiche Energie, Finanzdienstleistungen (einschließlich Krypto), Handel und den militärisch-industriellen Komplex.\n\nDas Paket enthält Anpassungen der Ölpreisobergrenze, ein Infrastrukturverbot für bestimmte russische Häfen, Flughäfen und Raffinerien sowie eine Notifizierungspflicht für den Verkauf von LNG-Tankern an Drittländer. Im Finanzsektor werden die Transaktionsverbote auf weitere Banken und Drittlandbanken ausgeweitet, und es gibt neue Beschränkungen für Krypto-Dienstleistungen und -Plattformen, einschließlich eines Verbots für russische Staatsangehörige, in Vorständen von Krypto-Dienstleistern tätig zu sein. Zudem werden Export- und Importbeschränkungen für Güter, die den militärisch-industriellen Komplex betreffen, erweitert.\n\nDas Paket listet 218 zusätzliche Personen und Organisationen, darunter 94 Banken und Finanzinstitute, die nun Vermögenssperren und Reiseverboten unterliegen. Es wurden auch 51 Unternehmen, die den militärisch-industriellen Komplex unterstützen oder Sanktionen umgehen, in die Liste aufgenommen, darunter Unternehmen aus China, der Türkei, Kirgisistan, Indien, Kasachstan und den Vereinigten Arabischen Emiraten. Für EU-Unternehmen werden rechtliche Schutzmaßnahmen gegen missbräuchliche Klagen eingeführt, die als Vergeltung für EU-Sanktionen dienen.",
-          "en": "The EU has adopted its 21st package of sanctions against Russia, aiming to further restrict Russia's ability to fund its war and carry out attacks on civilian infrastructure. The measures focus on the energy, financial services (including crypto), trade, and military-industrial complex sectors.\n\nThe package includes adjustments to the oil price cap, an infrastructure ban for certain Russian ports, airports, and refineries, and a notification obligation for LNG tanker sales to third countries. In the financial sector, transaction bans are extended to additional banks and third-country banks, and new restrictions are imposed on crypto services and platforms, including a prohibition for Russian nationals to serve on the boards of crypto service companies. Export and import restrictions for goods related to the military-industrial complex are also expanded.\n\nThe package lists 218 additional individuals and entities, including 94 banks and financial institutions, who are now subject to asset freezes and travel bans. Furthermore, 51 entities supporting the military-industrial complex or enabling sanctions circumvention have been added to the list, including entities from China, Turkey, Kyrgyzstan, India, Kazakhstan, and the United Arab Emirates. Legal protection measures for EU operators against abusive lawsuits used in retaliation for EU sanctions are also introduced."
-        },
-        "url": "https://finance.ec.europa.eu/news/eu-adopts-21st-package-sanctions-against-russia-2026-07-23_en",
-        "imp": "high",
-        "adv": [
-          {
-            "f": "PwC Legal",
-            "ti": "Das 20. und 21. Sanktionspaket der EU gegen Russland: Eine neue Compliance-Architektur für Finanzdienstleistungsunternehmen",
-            "url": "https://legal.pwc.de/de/news/fachbeitraege/das-20-und-21-sanktionspaket-der-eu-gegen-russland-eine-neue-compliance-architektur-fuer-finanzdienstleistungsunternehmen",
-            "d": "03.08.2026"
           }
         ]
       }
@@ -15698,6 +15740,23 @@
   },
   "praxis": [
     {
+      "d": "08.12.2026",
+      "ti": "MetLife Investment Management GmbH: Bafin warnt vor Identitätsmissbrauch",
+      "auth": "BaFin",
+      "src": "bafin.de",
+      "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Verbrauchermitteilung/unerlaubte/2026/meldung_2026_12_08_metlife_investment_management_gmbh.html",
+      "cat": "massnahme",
+      "sum": "Nach Informationen der Finanzaufsicht Bafin wenden sich Unbekannte derzeit per WhatsApp an deutsche Anlegerinnen und Anleger. Sie erwecken den Anschein, dass sie für die MetLife Investment Management GmbH (früher bekannt als PineBridge Investments Deutschland GmbH) auftreten."
+    },
+    {
+      "d": "08.12.2026",
+      "ti": "Philip R. Lane: Interview mit Le Monde",
+      "auth": "EZB",
+      "src": "ecb.europa.eu",
+      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
+      "cat": "rede"
+    },
+    {
       "d": "07.12.2026",
       "ti": "C24 Bank GmbH: Bafin ordnet erneut Beseitigung von Mängeln bei der Geldwäscheprävention an",
       "auth": "BaFin",
@@ -16726,22 +16785,6 @@
       "auth": "BaFin",
       "src": "bafin.de",
       "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Bekanntmachungen/15_Uebertragung_Versicherungsbestand/2026_11_06_signal_iduna_va.html",
-      "cat": "massnahme"
-    },
-    {
-      "d": "06.11.2026",
-      "ti": "Baloise Sachversicherung AG Deutschland",
-      "auth": "BaFin",
-      "src": "bafin.de",
-      "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Bekanntmachungen/15_Uebertragung_Versicherungsbestand/2026_11_06_baloise_sachversicherung_va.html",
-      "cat": "massnahme"
-    },
-    {
-      "d": "06.11.2026",
-      "ti": "Guardian Group Nederland N.V.",
-      "auth": "BaFin",
-      "src": "bafin.de",
-      "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Bekanntmachungen/04_Anmeldung_Dienstleistungsverkehr_DE/2026_11_06_guardian_group_va.html",
       "cat": "massnahme"
     }
   ]
