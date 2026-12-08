@@ -24557,9 +24557,9 @@
     "ref": "Art. 17 Abs. 11",
     "due": "",
     "act": "MAR",
-    "status": "Entwurf vorgelegt",
-    "note": "Finale Überarbeitung 16.10.2026; Geltung ab Veröffentlichung in allen Sprachen",
-    "slug": "mar-2026-10-16-final-report-on-the-mar-guidelines-on-delay-in-the-disclosure-of-inside-informat",
+    "status": "erlassen",
+    "note": "ESMA-Leitlinien zum Aufschub der Offenlegung von Insiderinformationen (ESMA74-268544963-1718) gelten ab 08.12.2026.",
+    "slug": "mar-2026-12-08-mar-guidelines-on-delay-in-the-disclosure-of-inside-information",
     "package": "Insiderinformationen veröffentlichen"
    },
    {
@@ -24741,6 +24741,21 @@
      "Die Rechtsabteilung bewertet Sachverhalte zuerst danach, ob ein Zwischenschritt vorliegt. Sie legt Aufschubakten an und prüft Vertraulichkeitsklauseln auf Vorbehalte gesetzlicher Offenlegungspflichten.",
      "Das Incident-Management und der Bereich IKT-Risiko binden Compliance bei schweren Vorfällen sofort ein. Der Aufschub reicht nur bis zur groben Schadensschätzung, die Meldefristen nach DORA, NIS 2 und DSGVO bleiben davon getrennt."
     ]
+   },
+   {
+    "slug": "mar-2026-12-08-mar-guidelines-on-delay-in-the-disclosure-of-inside-information",
+    "status": "final",
+    "package": "Insiderinformationen veröffentlichen",
+    "obligations": [
+     "Die ESMA-Leitlinien enthalten eine nicht abschließende Beispielliste berechtigter Interessen, die eine unverzügliche Veröffentlichung wahrscheinlich beeinträchtigen würde. Dazu zählen etwa die Befolgung einer behördlichen Vertraulichkeitsanordnung und die Sammlung weiterer Informationen zu einem außergewöhnlichen Ereignis wie einem schweren Vorfall oder Cyberangriff.",
+     "Die Leitlinien klären, ob und wann bei Pillar-2-Kapitalanforderungen (P2R) und Pillar-2-Kapitalempfehlung (P2G) eine Insiderinformation vorliegt. Der Wortlaut dieses Abschnitts liegt in der Quelle nicht vor.",
+     "Die Leitlinien gelten ab dem 08.12.2026. Emittenten und Behörden müssen sich nach Kräften um Einhaltung bemühen, und die Aufsicht soll die Befolgung durch Marktteilnehmer sicherstellen."
+    ],
+    "steps": [
+     "Die Compliance gleicht die Beispielliste berechtigter Interessen mit der bestehenden Vorlage für Aufschubentscheidungen ab und ergänzt fehlende Kriterien. Sie hält je Aufschub das berechtigte Interesse schriftlich fest.",
+     "Die Compliance legt gemeinsam mit der Rechtsabteilung fest, wer bei einem schweren Vorfall oder Cyberangriff die Prüfung auf Insiderinformationen auslöst. Sie dokumentiert, welche Informationen noch fehlen, und überprüft den Aufschub fortlaufend.",
+     "Die Rechtsabteilung wertet den Volltext zu P2R und P2G aus und legt die Einstufung fest. Die Compliance nimmt eine entsprechende Regel in die Insiderinformations- und Ad-hoc-Richtlinie auf, die der Vorstand genehmigt."
+    ]
    }
   ],
   "processed": [
@@ -24749,7 +24764,8 @@
    "mar-2026-10-15-enforcement-snapshot-sanctions-and-measures-under-eu-acts-in-2025",
    "mar-2026-10-15-report-on-sanctions-and-measures-imposed-in-member-states-in-2025",
    "mar-2026-10-16-final-report-on-the-mar-guidelines-on-delay-in-the-disclosure-of-inside-informat",
-   "mar-2026-10-22-esma-streamlines-several-q-as-as-part-of-simplification-efforts"
+   "mar-2026-10-22-esma-streamlines-several-q-as-as-part-of-simplification-efforts",
+   "mar-2026-12-08-mar-guidelines-on-delay-in-the-disclosure-of-inside-information"
   ],
   "departments": [
    {
