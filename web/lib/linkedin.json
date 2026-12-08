@@ -277,16 +277,20 @@
     "2026-12-08"
    ],
    "keys": [
-    "liquidity-targeted-review-of-the-principles-for-sound-liquidity-risk-management"
+    "liquidity-targeted-review-of-the-principles-for-sound-liquidity-risk-management",
+    "mar-guidelines-on-delay-in-the-disclosure-of-inside-information"
    ],
-   "hook": "Die Liquiditätsprinzipien stehen auf dem Prüfstand: Die Konsultation läuft bis zum 08.03.2027.",
-   "folge": "Die BIS überprüft gezielt ihre Principles for Sound Liquidity Risk Management and Supervision. Stellungnahmen sind bis zum 08.03.2027 möglich; bis dahin lässt sich das eigene Liquiditätsrisikomanagement abgleichen.",
-   "cover": "BIS: Liquiditätsprinzipien gehen in die Konsultation",
-   "zeilen": [],
-   "frage": "Wann haben Sie Ihr Liquiditätsrisikomanagement zuletzt gegen die BIS-Prinzipien abgeglichen?",
-   "top": "liquidity-targeted-review-of-the-principles-for-sound-liquidity-risk-management",
+   "hook": "P2R und P2G als Insiderinformation: ESMA klärt, wann Emittenten Meldungen aufschieben dürfen",
+   "folge": "Die Leitlinien gelten ab 08.12.2026. Emittenten, auch Kreditinstitute, müssen ihren Prozess für den Aufschub nach Art. 17 MAR und die Einordnung von P2R und P2G daran ausrichten.",
+   "cover": "ESMA: Leitlinien zum Aufschub von Insiderinformationen",
+   "zeilen": [
+    "BCBS: Konsultation zu Liquiditätsprinzipien, Frist bis 08.03.2027"
+   ],
+   "frage": "Wer entscheidet bei Ihnen, ob P2R oder P2G eine Insiderinformation ist, und wie schnell?",
+   "top": "mar-guidelines-on-delay-in-the-disclosure-of-inside-information",
    "kern": {
-    "liquidity-targeted-review-of-the-principles-for-sound-liquidity-risk-management": "Die BIS konsultiert die gezielte Überprüfung ihrer Liquiditätsprinzipien; Stellungnahmen sind bis zum 08.03.2027 möglich."
+    "mar-guidelines-on-delay-in-the-disclosure-of-inside-information": "Die ESMA-Leitlinien listen berechtigte Interessen für den Aufschub von Insiderinformationen und ordnen P2R/P2G ein; Geltung ab 08.12.2026.",
+    "liquidity-targeted-review-of-the-principles-for-sound-liquidity-risk-management": "Der Basler Ausschuss konsultiert eine gezielte Überprüfung seiner Liquiditätsprinzipien; Stellungnahmen sind bis 08.03.2027 möglich."
    },
    "doppelt": [],
    "fmt": 5,
