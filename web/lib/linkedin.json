@@ -271,6 +271,26 @@
    "doppelt": [],
    "fmt": 5,
    "model": "google/gemini-2.5-flash"
+  },
+  "2026-12-09": {
+   "window": [
+    "2026-12-08"
+   ],
+   "keys": [
+    "liquidity-targeted-review-of-the-principles-for-sound-liquidity-risk-management"
+   ],
+   "hook": "Die Liquiditätsprinzipien stehen auf dem Prüfstand: Die Konsultation läuft bis zum 08.03.2027.",
+   "folge": "Die BIS überprüft gezielt ihre Principles for Sound Liquidity Risk Management and Supervision. Stellungnahmen sind bis zum 08.03.2027 möglich; bis dahin lässt sich das eigene Liquiditätsrisikomanagement abgleichen.",
+   "cover": "BIS: Liquiditätsprinzipien gehen in die Konsultation",
+   "zeilen": [],
+   "frage": "Wann haben Sie Ihr Liquiditätsrisikomanagement zuletzt gegen die BIS-Prinzipien abgeglichen?",
+   "top": "liquidity-targeted-review-of-the-principles-for-sound-liquidity-risk-management",
+   "kern": {
+    "liquidity-targeted-review-of-the-principles-for-sound-liquidity-risk-management": "Die BIS konsultiert die gezielte Überprüfung ihrer Liquiditätsprinzipien; Stellungnahmen sind bis zum 08.03.2027 möglich."
+   },
+   "doppelt": [],
+   "fmt": 5,
+   "model": "google/gemini-2.5-flash"
   }
  }
 }
