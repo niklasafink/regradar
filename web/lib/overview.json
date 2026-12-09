@@ -13656,6 +13656,60 @@
      "Das zentrale Auslagerungsmanagement fordert bis Ende 2028 von betroffenen Dienstleistern schriftlich Migrationsplan, Krypto-Agilität und Unterstützungsumfang an.",
      "Das Auslagerungsmanagement ergänzt mit Recht und Einkauf die Verträge um Mindestinhalte zu Verfügbarkeit, Integrität, Vertraulichkeit und Dienstleistungsgüte und dokumentiert Restrisiken bei fehlenden Angaben."
     ]
+   },
+   {
+    "slug": "dora-2026-12-09-praesentation-dora-in-der-praxis-erkennung-und-behebung-von-anomalien-ikt-bezoge",
+    "status": "final",
+    "package": "Identifizierung, Schutz und Erkennung",
+    "obligations": [
+     "Die Bank braucht für alle Ausprägungen von IKT-Anomalien, IKT-bezogenen Vorfällen und Schwachstellen einen Erkennungs- und Behebungsprozess. Ein gemeinsamer Prozess ist nicht zwingend, aber vorteilhaft. Die BaFin erwartet eine pragmatische Auslegung der Begriffe, da es für Anomalien keine Definition gibt.",
+     "Im Follow-up verlangt die BaFin Ticketerfassung, einen definierten Workflow, Reaktions- und Behebungsfristen, dokumentierte Risikobewertung, einen Eskalationsmechanismus und Lessons Learnt.",
+     "Bei nicht behobenen Anomalien braucht die Bank eine begründete Restrisikobewertung und eine Entscheidung geeigneter Kompetenzträger. Die Risikoakzeptanz ist zu dokumentieren und im IKT-Risikoinventar sowie im OpRisk zu erfassen. Ein Reviewzyklus gehört dazu.",
+     "Als typische Feststellungen nennt die BaFin zersplitterte Prozesse, widersprüchliche Definitionen, zu lange Fristen ohne Eskalation und informelle Risikoakzeptanzen. Hinzu kommen unzureichende Service Level für SIEM-Alarme sowie Personalmangel und Rückstau bei Schwachstellen und Pentestergebnissen."
+    ],
+    "steps": [
+     "Die IT kartiert bestehende Erkennungsprozesse und Tools, dokumentiert Schnittstellen und prüft die Zusammenführung in einen gemeinsamen Prozess mit Ticketerfassung und Workflow.",
+     "Compliance vereinheitlicht die Definitionen von Anomalie, Vorfall und Schwachstelle in allen Regelwerken und weist Rollen und Kompetenzen eindeutig zu.",
+     "Das Risikomanagement führt ein Verfahren für Risikoakzeptanzen mit Begründung, Entscheidung durch Kompetenzträger, Erfassung im Risikoinventar und Reviewzyklus ein.",
+     "Die IT definiert Service Level für SIEM-Alarme sowie Fristen mit automatischer Eskalation und misst den Rückstau bei Schwachstellen und Pentestergebnissen."
+    ]
+   },
+   {
+    "slug": "dora-2026-12-09-praesentation-dora-in-der-praxis-typische-feststellungen-und-wege-zu-mehr-resili",
+    "status": "final",
+    "package": "Identifizierung, Schutz und Erkennung",
+    "obligations": [
+     "Die BaFin macht kritische oder wichtige Funktionen zum Pflichtbestandteil aufsichtsrechtlicher IKT-Prüfungen. Die Bank muss ihre Einstufung nachvollziehbar belegen und mit Risikomanagement, Drittparteien und Geschäftsfortführung verknüpfen.",
+     "Beim Schwachstellenmanagement beanstandet die BaFin fragmentierten Erkennungsumfang, veraltete Asset-Inventare, fehlende risikobasierte Priorisierung und unvollständige Nachverfolgung. In der Netzwerksicherheit fallen unzureichende Segmentierung, nicht rezertifizierte Firewallregeln und veraltete Architekturdokumentation auf.",
+     "Im Identitäts- und Zugangsmanagement bemängelt die BaFin unscharfe Rollenkonzepte, fehlende Funktionstrennungsmatrizen, verspätete Rezertifizierungen, unzureichende MFA, dauerhafte Administratorrechte und lückenhafte Protokollierung."
+    ],
+    "steps": [
+     "Die Fachbereiche aktualisieren die Liste der kritischen oder wichtigen Funktionen. Die IT ordnet jeder Funktion Systeme, Berechtigungen und Drittdienstleister zu.",
+     "Die IT gleicht Asset-Inventar und Scan-Abdeckung ab, rezertifiziert Firewallregeln regelmäßig und aktualisiert die Architekturdokumentation.",
+     "Die IT erstellt Rollenkonzepte und Funktionstrennungsmatrizen, befristet Administratorrechte, setzt MFA für privilegierte Zugriffe durch und protokolliert Zugriffe lückenlos."
+    ]
+   },
+   {
+    "slug": "dora-2026-12-09-praesentation-dora-in-der-praxis-typische-feststellungen-und-wege-zu-mehr-resili",
+    "status": "final",
+    "package": "Geschäftsfortführung, Backup, Lernprozesse und Kommunikation",
+    "obligations": [
+     "Die BaFin beanstandet schlecht plausibilisierte RTO und RPO, lückenhafte oder ungetestete Reaktions- und Wiederherstellungspläne und überwiegend theoretische Tests. Sie empfiehlt, KI-gestützte Cyberangriffe und Deepfake-Social-Engineering in Szenarien und Tests einzubeziehen."
+    ],
+    "steps": [
+     "Das Notfallmanagement leitet RTO und RPO je kritischer oder wichtiger Funktion nachvollziehbar her und ergänzt den Szenariokatalog um KI-gestützte Angriffe und Deepfakes. Die IT führt praktische Wiederherstellungstests durch."
+    ]
+   },
+   {
+    "slug": "dora-2026-12-09-praesentation-dora-in-der-praxis-typische-feststellungen-und-wege-zu-mehr-resili",
+    "status": "final",
+    "package": "Governance und Verantwortung des Leitungsorgans",
+    "obligations": [
+     "Bei der IKT-Revision bemängelt die BaFin fehlende Ressourcen und Kompetenzen. Dem Leitungsorgan fehlt der Überblick über Prüfinhalte und Prüfturnus, und IKT-Drittdienstleister fehlen in der Mehrjahresplanung."
+    ],
+    "steps": [
+     "Die Interne Revision bezieht IKT-Drittdienstleister in die Mehrjahresplanung ein, informiert das Leitungsorgan über Prüfinhalte und Turnus und weist Ressourcen und Fachkompetenz nach."
+    ]
    }
   ],
   "processed": [
@@ -13683,7 +13737,9 @@
    "doratlpt-2026-11-26-berichtigung-der-delegierten-verordnung-eu-2025-1190-der-kommission-vom-13-febru",
    "dora-2026-12-02-vollstaendiges-aus-fuer-bait-zum-jahresende",
    "dora-2026-12-07-bafin-veroeffentlicht-aufsichtsmitteilung-zu-quantencomputing",
-   "dora-2026-11-25-commission-proposes-quantum-act-and-new-sovereign-tech-equity-fund-to-strengthen"
+   "dora-2026-11-25-commission-proposes-quantum-act-and-new-sovereign-tech-equity-fund-to-strengthen",
+   "dora-2026-12-09-praesentation-dora-in-der-praxis-erkennung-und-behebung-von-anomalien-ikt-bezoge",
+   "dora-2026-12-09-praesentation-dora-in-der-praxis-typische-feststellungen-und-wege-zu-mehr-resili"
   ]
  },
  "dsgvo": {
