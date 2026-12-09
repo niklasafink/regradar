@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T23:18:16Z",
+  "generated_at": "2026-12-09T10:30:43Z",
   "updates": {
     "bcbs": [
       {
@@ -482,6 +482,44 @@
         "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Meldung/2026/meldung_2026_12_07_am_quantencomputing.html",
         "imp": "high",
         "deadline": "30.06.2027"
+      },
+      {
+        "d": "09.12.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "bafin.de",
+        "ti": {
+          "de": "Präsentation: DORA in der Praxis: Typische Feststellungen und Wege zu mehr Resilienz",
+          "en": "Präsentation: DORA in der Praxis: Typische Feststellungen und Wege zu mehr Resilienz"
+        },
+        "sl": "praesentation-dora-in-der-praxis-typische-feststellungen-und-wege-zu-mehr-resili",
+        "s": {
+          "de": "Die BaFin hat die Präsentation „DORA in der Praxis: Typische Feststellungen und Wege zu mehr Resilienz“ aus der Veranstaltung „IT-Aufsicht im Finanzsektor“ vom 08.12.2026 veröffentlicht. Sie bündelt die DORA-Anforderungen aufsichtsseitig in Prüfthemen (u. a. Governance und Organisation, IKT-Risikomanagementrahmen, IKT-Drittparteienrisikomanagement, Identitäts- und Zugangsmanagement, IKT-Betrieb, IKT-Revision). Neues Prüfungsthema sind die „kritischen oder wichtigen Funktionen“, die als Pflichtbestandteil aufsichtsrechtlicher IKT-Prüfungen genannt werden. Eine Heatmap zeigt die durchschnittliche Schwere der Feststellungen je Prüffeld aus DORA-Prüfungen bei Banken, Versicherungen, MMDL, Kryptodienstleistern, ZAGs und Börsen (Stand 30.09.2026); in allen ausgewählten Prüffeldern wurden Mängel festgestellt.\n\nDetailliert werden typische Mängel und Handlungsbedarf in fünf Feldern beschrieben. Schwachstellenmanagement: fragmentierter Erkennungsumfang, veraltete Asset-Inventare, fehlende risikobasierte Priorisierung und unvollständige Nachverfolgung. Netzwerksicherheit: unzureichende Segmentierung und Firewallregeln, fehlende Rezertifizierung, veraltete Architekturdokumentation, unwirksame Netzwerkzugriffskontrolle. Identitäts- und Zugangsmanagement: unscharfe Rollenkonzepte, fehlende Funktionstrennungsmatrizen, verspätete Rezertifizierungen, unzureichende MFA, dauerhafte Administratorrechte, lückenhafte Protokollierung.\n\nIm IKT-Geschäftsfortführungsmanagement bestehen Mängel bei der Plausibilisierung von RTO/RPO, bei lückenhaften oder ungetesteten Reaktions- und Wiederherstellungsplänen sowie bei überwiegend theoretischen Tests (Schreibtischtests); die BaFin empfiehlt, KI-gestützte Cyberangriffe und Deepfake-Social-Engineering in Szenarien und Tests einzubeziehen. Bei der IKT-Revision werden zu wenig Ressourcen und Kompetenzen, fehlender Überblick des Leitungsorgans über Prüfinhalte und -turnus sowie die mangelnde Einbindung von IKT-Drittdienstleistern in die Mehrjahresplanung genannt.\n\nDie Präsentation ist für alle DORA-pflichtigen Institute als Orientierung für eigene Selbstprüfungen nützlich, insbesondere für die Vorbereitung auf IKT-Prüfungen. Sie enthält Feststellungen und Handlungsempfehlungen, aber keine neuen verbindlichen Vorgaben.",
+          "en": "BaFin has published the presentation \"DORA in practice: typical findings and paths to greater resilience\" from its \"IT supervision in the financial sector\" event of 08.12.2026. It groups the DORA requirements into supervisory audit topics (including governance and organisation, ICT risk management framework, ICT third-party risk management, identity and access management, ICT operations, ICT audit). \"Critical or important functions\" is a new audit topic and is described as a mandatory component of supervisory ICT audits. A heatmap shows the average severity of findings per audit area from DORA audits of banks, insurers, MMDL, crypto service providers, payment institutions (ZAGs) and exchanges (as of 30.09.2026); deficiencies were identified in all selected audit areas.\n\nTypical deficiencies and required actions are detailed in five areas. Vulnerability management: fragmented detection scope, outdated asset inventories, missing risk-based prioritisation and incomplete follow-up. Network security: insufficient segmentation and firewall rules, missing recertification, outdated architecture documentation, ineffective network access control. Identity and access management: unclear role concepts, missing segregation-of-duties matrices, delayed recertifications, insufficient MFA, permanent administrator rights, incomplete logging.\n\nIn ICT business continuity management, deficiencies exist in the plausibility checks of RTO/RPO, in incomplete or untested response and recovery plans, and in predominantly theoretical tests (desktop exercises); BaFin recommends including AI-supported cyberattacks and deepfake social engineering in scenarios and tests. For ICT audit, the presentation cites insufficient resources and expertise, a management body lacking an overview of audit content and cycle, and ICT third-party providers not being regularly included in multi-year planning.\n\nThe presentation is a useful reference for all institutions subject to DORA for self-assessment, in particular when preparing for ICT audits. It contains findings and recommendations but no new binding requirements."
+        },
+        "url": "https://www.bafin.de/SharedDocs/Downloads/DE/Veranstaltung/dl_it-aufsicht_im_finanzsektor_2026_vortrag2.html",
+        "imp": "medium"
+      },
+      {
+        "d": "09.12.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "bafin.de",
+        "ti": {
+          "de": "Präsentation: DORA in der Praxis: Erkennung und Behebung von Anomalien, IKT-bezogenen Vorfällen und Schwachstellen",
+          "en": "Präsentation: DORA in der Praxis: Erkennung und Behebung von Anomalien, IKT-bezogenen Vorfällen und Schwachstellen"
+        },
+        "sl": "praesentation-dora-in-der-praxis-erkennung-und-behebung-von-anomalien-ikt-bezoge",
+        "s": {
+          "de": "Die BaFin hat die Präsentation „DORA in der Praxis: Erkennung und Behebung von Anomalien, IKT-bezogenen Vorfällen und Schwachstellen“ aus der Veranstaltung „IT-Aufsicht im Finanzsektor“ vom 08.12.2026 veröffentlicht. Sie stellt das DORA-Prüffeld „Erkennung“ (Art. 10 DORA) vor. Für „Anomalie“ gibt es keine Begriffsdefinition, der IKT-bezogene Vorfall (Art. 3 Nr. 8 DORA) ist auslegungsfähig, die Schwachstelle ist in Art. 3 Nr. 16 DORA definiert. Beide erstgenannten Begriffe passen nur eingeschränkt in etablierte Abgrenzungen wie Incident-, Problem- und Schwachstellenmanagement oder SIEM/SOC; gefragt sei eine pragmatische Auslegung und Umsetzung im Finanzunternehmen.\n\nAls Prüfaspekte nennt die BaFin einen ganzheitlichen Blick auf alle Ausprägungen von IKT-Anomalien: Definitionen und Abgrenzungskriterien, Schnittstellen und Überleitungen zwischen den Prozessen, Rollen und Kompetenzen sowie Tool-Einsatz. Für das Follow-up zählen dazu u. a. Ticketerfassung, definierter Workflow, Reaktions- und Behebungsfristen, dokumentierte Risikobewertung, Eskalationsmechanismus und Lessons Learnt. Ein Prozess ist für alle Ausprägungen gefordert; eine Kanalisierung in einen gemeinsamen Prozess ist nicht zwingend, aber vorteilhaft. Nicht behobene Anomalien erfordern eine begründete Restrisikobewertung, eine Entscheidung durch geeignete Kompetenzträger, dokumentierte Risikoakzeptanz, Erfassung im IKT-Risikoinventar und im OpRisk sowie einen Reviewzyklus.\n\nRelevant ist die Präsentation für Finanzunternehmen unter DORA, insbesondere für IT-Betrieb, Informationssicherheit (CISO) und Risikomanagement. Aus aktuellen Prüfungen berichtet die BaFin zersplitterte Erkennungsprozesse mit separaten Tools, unklare und z. T. widersprüchliche Definitionen, unscharfe Verantwortlichkeiten, zu lange Reaktions- und Behebungsfristen ohne Eskalation, informelle Risikoakzeptanzen, fehlenden Überblick über risikoakzeptierte Schwachstellen, unzureichende Service Level für SIEM-Alarme, Personalmangel sowie Rückstau bei Schwachstellen und Pentestergebnissen. Ihr Fazit: Die Resilienz sei beeinträchtigt; eine Konsolidierung der Erkennungsprozesse könnte sie verbessern.",
+          "en": "BaFin has published the presentation \"DORA in practice: detection and remediation of anomalies, ICT-related incidents and vulnerabilities\" from the event \"IT supervision in the financial sector\" held on 08.12.2026. It covers the DORA audit area \"detection\" (Art. 10 DORA). There is no definition of \"anomaly\", the ICT-related incident (Art. 3(8) DORA) is open to interpretation, and vulnerability is defined in Art. 3(16) DORA. The first two terms fit only partly into established delineations such as incident, problem and vulnerability management or SIEM/SOC; a pragmatic interpretation and implementation within the financial entity is called for.\n\nBaFin lists audit aspects that take a holistic view of all forms of ICT anomalies: definitions and delineation criteria, interfaces and handovers between processes, roles and responsibilities, and tool use. For follow-up these include ticket logging, a defined workflow, response and remediation deadlines, documented risk assessment, an escalation mechanism and lessons learnt. A process is required for all forms of anomalies; channelling them into one common process is not mandatory but advantageous. Unremedied anomalies require a reasoned residual-risk assessment, a decision by suitable competent officers, documented risk acceptance, recording in the ICT risk inventory and in OpRisk, and a review cycle.\n\nThe presentation is relevant for financial entities subject to DORA, in particular IT operations, information security (CISO) and risk management. From current audits, BaFin reports fragmented detection processes with separate tools, unclear and partly contradictory definitions, blurred responsibilities, response and remediation deadlines that are too long and lack escalation, informal risk acceptances, no overview of risk-accepted vulnerabilities, insufficient service levels for SIEM alerts, staff shortages, and a backlog of vulnerabilities and pentest findings. Its conclusion: resilience is impaired; consolidating the detection processes could improve it."
+        },
+        "url": "https://www.bafin.de/SharedDocs/Downloads/DE/Veranstaltung/dl_it-aufsicht_im_finanzsektor_2026_vortrag3.html",
+        "imp": "medium"
       },
       {
         "d": "02.12.2026",
@@ -1702,6 +1740,310 @@
         "url": "https://www.oak-bv.admin.ch/de/mitteilungen-m-02-2012",
         "imp": "low",
         "refnum": "M 02/2012"
+      }
+    ],
+    "csrd": [
+      {
+        "d": "09.12.2026",
+        "t": {
+          "de": "Delegierte VO",
+          "en": "Delegated regulation"
+        },
+        "src": "eur-lex.europa.eu",
+        "ti": {
+          "de": "Berichtigung der Delegierten Verordnung (EU) 2026/1563 zur Vereinfachung der ESRS",
+          "en": "Corrigendum to Delegated Regulation (EU) 2026/1563 simplifying certain sustainability reporting standards (ESRS)"
+        },
+        "sl": "berichtigung-der-delegierten-verordnung-2026-1563-der-kommission-vom-3-juli-2026",
+        "s": {
+          "de": "Im Amtsblatt der EU wurde eine Berichtigung der Delegierten Verordnung (EU) 2026/1563 der Kommission vom 3. Juli 2026 veröffentlicht. Die Verordnung ändert die Delegierte Verordnung (EU) 2023/2772 im Hinblick auf die Vereinfachung bestimmter Standards für die Nachhaltigkeitsberichterstattung (ESRS). Der Text enthält keine Angaben dazu, welche Stellen berichtigt wurden.",
+          "en": "A corrigendum to Commission Delegated Regulation (EU) 2026/1563 of 3 July 2026 has been published in the Official Journal of the EU. The regulation amends Delegated Regulation (EU) 2023/2772 with regard to the simplification of certain sustainability reporting standards (ESRS). The text does not specify which passages were corrected."
+        },
+        "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32026R1563R(03)",
+        "imp": "low",
+        "refnum": "32026R1563R(03)"
+      },
+      {
+        "d": "13.10.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "esma.europa.eu",
+        "ti": {
+          "de": "ESMA: Gemeinsame Prüfungsschwerpunkte für Jahresfinanzberichte 2026",
+          "en": "ESMA sets out 2026 European Common Enforcement Priorities"
+        },
+        "sl": "esma-sets-out-2026-european-common-enforcement-priorities",
+        "s": {
+          "de": "Die ESMA hat die europäischen gemeinsamen Prüfungsschwerpunkte (ECEP) für die Jahresfinanzberichte 2026 börsennotierter Emittenten festgelegt. Diese Schwerpunkte umfassen die IFRS-Finanzberichte, insbesondere geopolitische Risiken, Unsicherheiten sowie Restrukturierungsrückstellungen und Schuldenrestrukturierungen.\n\nZusätzlich werden Nachhaltigkeitserklärungen gemäß den European Sustainability Reporting Standards (ESRS) beleuchtet, wobei der Fokus auf der Anwendung der Wesentlichkeitsanalyse und der Bereitstellung verknüpfter Informationen zu Auswirkungen, Risiken und Chancen liegt. Im Bereich des digitalen Berichtswesens im European Single Electronic Format (ESEF) werden häufige Fehler in der Eigenkapitalveränderungsrechnung hervorgehoben. Die ESMA betont die Bedeutung von Wesentlichkeitsbeurteilungen für die Offenlegung von Informationen.\n\nEmittenten, Prüfer und Aufsichtsbehörden sollen diese Empfehlungen anwenden, sofern sie für die Geschäftstätigkeit und Berichterstattung des Emittenten wesentlich und relevant sind. Die ESMA hat zudem den 31. Auszug aus der FRWG (EECS)-Datenbank zur Durchsetzung veröffentlicht, der sieben Entscheidungen zur Anwendung von IFRS-Rechnungslegungsstandards und den Leitlinien der ESMA zu alternativen Leistungskennzahlen enthält.",
+          "en": "ESMA has set out the European Common Enforcement Priorities (ECEP) for the 2026 annual financial reports of listed issuers. These priorities cover IFRS financial statements, with a focus on geopolitical risks and uncertainties, as well as restructuring provisions and debt restructuring.\n\nAdditionally, sustainability statements under the European Sustainability Reporting Standards (ESRS) are highlighted, emphasizing the application of materiality assessment and the provision of connected information on impacts, risks, and opportunities. In the area of European Single Electronic Format (ESEF) digital reporting, common filing errors in the statement of changes in equity are noted. ESMA stresses the importance of materiality assessments for information disclosure.\n\nIssuers, auditors, and supervisory bodies should apply these recommendations where relevant, considering their materiality and relevance for the issuer's operations and reporting. ESMA has also published the 31st extract from the FRWG (EECS) database of enforcement, which contains seven decisions related to the application of IFRS Accounting Standards and ESMA's Guidelines on Alternative Performance Measures."
+        },
+        "url": "https://www.esma.europa.eu/press-news/esma-news/esma-sets-out-2026-european-common-enforcement-priorities",
+        "imp": "low"
+      },
+      {
+        "d": "03.07.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "finance.ec.europa.eu",
+        "ti": {
+          "de": "Kommission verabschiedet überarbeitete ESRS und freiwilligen Berichtsstandard zur Reduzierung des Verwaltungsaufwands",
+          "en": "Commission adopts revised ESRS and voluntary reporting standard to reduce administrative burdens"
+        },
+        "sl": "commission-adopts-revised-sustainability-reporting-standards-to-reduce-administr",
+        "s": {
+          "de": "Die Europäische Kommission hat überarbeitete Europäische Nachhaltigkeitsberichtsstandards (ESRS) und einen freiwilligen Berichtsstandard für kleinere Unternehmen verabschiedet. Die ESRS decken Umwelt-, Sozial- und Governance-Themen ab und sollen Investoren sowie Stakeholdern Informationen über Nachhaltigkeitsrisiken und deren Auswirkungen auf Menschen und Umwelt liefern.\n\nDie überarbeiteten Standards zielen darauf ab, den Verwaltungsaufwand für EU-Unternehmen zu reduzieren, während gleichzeitig hochwertige Offenlegungen beibehalten werden. Sie sind Teil des „Omnibus I“-Vereinfachungspakets, das die Nachhaltigkeitsberichterstattung in der EU strafft und die Anzahl der von der Corporate Sustainability Reporting Directive (CSRD) erfassten Unternehmen verringert. Die Anzahl der obligatorischen Datenpunkte wurde um über 60 % und die Gesamtzahl der Datenpunkte um über 70 % reduziert, was die Berichtskosten pro Unternehmen um mehr als 30 % senken soll. Der freiwillige Berichtsstandard bietet einen proportionalen Referenzrahmen für kleinere Unternehmen außerhalb des CSRD-Anwendungsbereichs und erleichtert diesen die Beantwortung von Nachhaltigkeitsanfragen. Zudem wird eine Wertschöpfungskettenobergrenze eingeführt, die verhindert, dass CSRD-pflichtige Unternehmen mehr Informationen von ihren Zulieferern verlangen, als der freiwillige Standard vorsieht.\n\nDie delegierten Rechtsakte werden nun dem Europäischen Parlament und dem Rat der EU zur Prüfung übermittelt. Die Maßnahmen treten nach Ablauf der Prüfungsfrist von zwei Monaten, die um weitere zwei Monate verlängert werden kann, in Kraft.",
+          "en": "The European Commission has adopted revised European Sustainability Reporting Standards (ESRS) and a voluntary reporting standard for smaller companies. The ESRS cover environmental, social, and governance issues, providing information for investors and stakeholders to understand sustainability-related risks and their impacts on people and the environment.\n\nThe revised standards aim to reduce administrative burdens for EU businesses while maintaining high-quality disclosures. They are part of the “Omnibus I” simplification package, which streamlines sustainability reporting in the EU and reduces the number of companies within the scope of the Corporate Sustainability Reporting Directive (CSRD). The number of mandatory data points has been reduced by over 60%, and the total number of data points by over 70%, which is expected to cut reporting costs per company by more than 30%. The voluntary reporting standard provides a proportionate reference framework for sustainability reporting by smaller companies outside the scope of the CSRD, making it easier for them to respond to sustainability information requests. It also establishes a value chain cap, preventing CSRD-subject companies from requiring more information from their value chain partners than covered by the voluntary standard.\n\nThe delegated acts will now be transmitted to the European Parliament and the Council of the EU for scrutiny. The measures will apply once the scrutiny period of two months, which can be extended by another two months, is over."
+        },
+        "url": "https://finance.ec.europa.eu/news/commission-adopts-revised-sustainability-reporting-standards-reduce-administrative-burdens-eu-2026-07-03_en",
+        "imp": "medium",
+        "adv": [
+          {
+            "f": "PwC",
+            "ti": "Accounting and Reporting Blog: Europäische Kommission verabschiedet überarbeitete ESRS und VS",
+            "url": "https://blogs.pwc.de/de/accounting-and-reporting/article/255687/europaeische-kommission-verabschiedet-ueberarbeitete-esrs-und-vs/",
+            "d": "03.07.2026"
+          }
+        ]
+      },
+      {
+        "d": "06.05.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "finance.ec.europa.eu",
+        "ti": {
+          "de": "Erläuterungen zur Value Chain Cap der CSRD und zum freiwilligen Nachhaltigkeitsberichtsstandard",
+          "en": "Explanatory Information on CSRD Value Chain Cap and Voluntary Sustainability Reporting Standard"
+        },
+        "sl": "feedback-on-sustainability-reporting-standards-additional-explanatory-informatio",
+        "s": {
+          "de": "Die Europäische Kommission hat Erläuterungen zur neuen „Value Chain Cap“ veröffentlicht, die durch die Omnibus I Richtlinie eingeführt wurde. Diese Begrenzung soll den „Trickle-down-Effekt“ der Corporate Sustainability Reporting Directive (CSRD) reduzieren, indem sie festlegt, wie viele Nachhaltigkeitsinformationen CSRD-pflichtige Unternehmen von ihren Zulieferern anfordern dürfen.\n\nDie Value Chain Cap verbietet es CSRD-Unternehmen, von Unternehmen in ihrer Wertschöpfungskette mit 1.000 oder weniger Mitarbeitern mehr Nachhaltigkeitsinformationen zu verlangen, als im Standard für die freiwillige Nachhaltigkeitsberichterstattung vorgesehen ist. Dieser Standard umfasst zwei Module (Basis- und umfassendes Modul) und kategorisiert Offenlegungen als „notwendig“, „notwendig falls zutreffend“, „freiwillig“ oder „Berücksichtigung bei der Berichterstattung über Sektorinformationen“. Die Value Chain Cap bezieht sich nur auf die als „notwendig“ gekennzeichneten Offenlegungen. Für Unternehmen mit 10 oder weniger Mitarbeitern sind einige dieser „notwendigen“ Offenlegungen als „freiwillig“ eingestuft, um einen stärkeren Schutz zu gewährleisten.\n\nCSRD-pflichtige Unternehmen dürfen zwar weiterhin zusätzliche Informationen anfordern, müssen aber klar kennzeichnen, welche Informationen über die Value Chain Cap hinausgehen und die Zulieferer über ihr gesetzliches Recht informieren, diese zusätzlichen Informationen abzulehnen. Der freiwillige Standard ist nicht verpflichtend für Unternehmen in der Wertschöpfungskette. Es wird erwartet, dass CSRD-Unternehmen nur die Informationen anfordern, die sie tatsächlich benötigen.",
+          "en": "The European Commission has published explanatory information on the new “Value Chain Cap” introduced by the Omnibus I Directive. This cap aims to reduce the “trickle-down effect” of the Corporate Sustainability Reporting Directive (CSRD) by specifying how much sustainability information CSRD-obliged companies can request from their suppliers.\n\nThe Value Chain Cap prohibits CSRD companies from requiring companies in their value chain with 1,000 or fewer employees to provide more sustainability information than what is specified in the voluntary sustainability reporting standard. This standard comprises two modules (basic and comprehensive) and categorizes disclosures as “necessary,” “necessary if applicable,” “voluntary,” or “consideration when reporting sector information.” The Value Chain Cap only applies to disclosures marked as “necessary.” For companies with 10 or fewer employees, some of these “necessary” disclosures are classified as “voluntary” to provide greater protection.\n\nWhile CSRD-obliged companies may still request additional information, they must clearly indicate which information exceeds the Value Chain Cap and inform suppliers of their statutory right to decline providing this additional information. The voluntary standard is not mandatory for companies in the value chain. CSRD companies are expected to request only the information they genuinely need."
+        },
+        "url": "https://finance.ec.europa.eu/news/feedback-sustainability-reporting-standards-additional-explanatory-information-regarding-value-chain-2026-05-06_en",
+        "imp": "high",
+        "adv": [
+          {
+            "f": "PwC",
+            "ti": "Accounting and Reporting Blog: Überarbeitete ESRS: Europäische Kommission legt Entwürfe vor und startet den öffentlichen Feedbackprozess",
+            "url": "https://blogs.pwc.de/de/accounting-and-reporting/article/254500/ueberarbeitete-esrs-europaeische-kommission-legt-entwuerfe-vor-und-startet-den-oeffentlichen-feedbackprozess/",
+            "d": "06.05.2026"
+          }
+        ]
+      },
+      {
+        "d": "06.05.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "finance.ec.europa.eu",
+        "ti": {
+          "de": "Kommission bittet um Feedback zu überarbeiteten Nachhaltigkeitsberichtsstandards",
+          "en": "Commission seeks feedback on revised sustainability reporting standards"
+        },
+        "sl": "commission-seeks-feedback-on-revised-sustainability-reporting-standards",
+        "s": {
+          "de": "Die Europäische Kommission hat einen Monat lang eine öffentliche Konsultation zu den überarbeiteten Entwürfen der European Sustainability Reporting Standards (ESRS) und einem freiwilligen Berichtsstandard für kleinere Unternehmen gestartet. Ziel ist es, den Verwaltungsaufwand für EU-Unternehmen zu reduzieren und gleichzeitig die Qualität der Nachhaltigkeitsangaben zu erhalten.\n\nDie überarbeiteten ESRS reduzieren die Anzahl der obligatorischen Datenpunkte um über 60 % und die Gesamtzahl der Datenpunkte um über 70 %. Sie sind kürzer, klarer und führen neue Flexibilitäten sowie eine vereinfachte Wesentlichkeitsanalyse ein, was die Berichtskosten pro Unternehmen voraussichtlich um mehr als 30 % senken wird. Der Entwurf des freiwilligen Standards unterstützt Unternehmen, die nicht den obligatorischen CSRD-Anforderungen unterliegen, und führt eine „Wertschöpfungsketten-Obergrenze“ ein, die verhindert, dass CSRD-pflichtige Unternehmen von kleineren Partnern (bis 1000 Mitarbeiter) mehr Informationen verlangen, als im freiwilligen Standard festgelegt ist.\n\nInteressenträger können bis zum 3. Juni Feedback über das „Have-Your-Say“-Portal abgeben. Anschließend wird die Kommission die beiden delegierten Rechtsakte so schnell wie möglich verabschieden, die dann dem Europäischen Parlament und dem Rat zur Prüfung vorgelegt werden, bevor sie in Kraft treten.",
+          "en": "The European Commission has launched a one-month public consultation on the revised draft European Sustainability Reporting Standards (ESRS) and a voluntary reporting standard for smaller companies. The aim is to reduce administrative burden for EU businesses while maintaining the quality of sustainability disclosures.\n\nThe revised ESRS cut mandatory data points by over 60% and total data points by over 70%. They are shorter, clearer, introduce new flexibilities, and simplify the materiality assessment, which is expected to reduce reporting costs per company by more than 30%. The draft voluntary standard supports companies not subject to mandatory CSRD requirements and introduces a “value chain cap,” preventing CSRD-in-scope companies from demanding more information from smaller partners (up to 1000 employees) than set out in the voluntary standard.\n\nStakeholders are invited to provide feedback via the “Have-Your-Say” portal until June 3. The Commission will then adopt the two delegated acts as soon as possible, which will subsequently be transmitted to the European Parliament and the Council for scrutiny before entering into force."
+        },
+        "url": "https://finance.ec.europa.eu/news/commission-seeks-feedback-revised-sustainability-reporting-standards-2026-05-06_en",
+        "imp": "high",
+        "adv": [
+          {
+            "f": "PwC",
+            "ti": "Accounting and Reporting Blog: Überarbeitete ESRS: Europäische Kommission legt Entwürfe vor und startet den öffentlichen Feedbackprozess",
+            "url": "https://blogs.pwc.de/de/accounting-and-reporting/article/254500/ueberarbeitete-esrs-europaeische-kommission-legt-entwuerfe-vor-und-startet-den-oeffentlichen-feedbackprozess/",
+            "d": "06.05.2026"
+          }
+        ]
+      }
+    ],
+    "desonstige": [
+      {
+        "d": "09.12.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "bafin.de",
+        "ti": {
+          "de": "BaFin-Präsentation: Quantenrisiken und PQC-Migration im Finanzsektor",
+          "en": "BaFin presentation: Quantum Computing – How is the financial sector preparing?"
+        },
+        "sl": "praesentation-quantum-computing-wie-bereitet-sich-der-finanzsektor-vor",
+        "s": {
+          "de": "Die BaFin hat die Präsentation „Quantum Computing – Wie bereitet sich der Finanzsektor vor?“ der Veranstaltung „IT-Aufsicht im Finanzsektor“ vom 08.12.2026 veröffentlicht. Sie warnt, dass leistungsfähige Quantencomputer herkömmliche Verschlüsselungsmethoden brechen werden. Das Risiko bestehe bereits heute, weil verschlüsselte Informationen abgefangen und später entschlüsselt werden könnten (harvest now, decrypt later). Eine neue Regulierung ist laut Präsentation nicht vorgesehen; der Umstieg auf Post-Quanten-Kryptografie (PQC) soll in den DORA-Rahmen integriert und darüber gesteuert werden. Genannt werden Art. 5, 6, 8, 9 (Governance und Risiko), Art. 11–12 (Kontinuität), Art. 24–27 (Resilienztests) und Art. 28–30 DORA (Drittparteien) sowie die RTS RMF, u. a. zu Risikobewertung, Asset-Management, Verschlüsselung und Schlüsselmanagement.\n\nInhaltlich skizziert die BaFin ihre Erwartungen: Das Leitungsorgan soll Mandat, Verantwortlichkeiten, Ressourcen und eine Roadmap genehmigen. Kryptografische Verfahren, Protokolle, Zertifikate, Schlüssel sowie Systeme und Drittanbieter sind zu inventarisieren und nach Quantenanfälligkeit, Schutzbedarf und -dauer sowie Migrationsvorlauf zu priorisieren. Die Migration soll kontrolliert, resilient und krypto-agil erfolgen, also ohne fest einprogrammierte Algorithmen; zusätzlich sind hybride Ansätze und Notfallpläne für kryptografisches Versagen zu prüfen. Bei Dienstleistern sind Migrationspläne, Zeitfenster und Verträge sowie Rest- und Konzentrationsrisiken zu steuern. Bei TLPT-Pflicht ist ein Szenario mit kompromittierter klassischer Kryptografie zu berücksichtigen.\n\nRelevant ist dies für Institute, die dem DORA-Rahmen unterliegen; die BaFin kündigt an, den PQC-Übergang zum Gegenstand laufender Aufsicht zu machen (aufsichtlicher Dialog, risikoorientierte Prüfungen). Zeitachse laut Präsentation: erste Roadmap bis 30.06.2027, vollständige Inventur bis Ende 2028, kritische Systeme migriert bis Ende 2030, übrige Systeme bis Ende 2035. Weitere Erwartungen zu Governance, Inventur, Drittdienstleistern, Risikobewertung und Migrationsplanung (2027–2029) nennt die Präsentation in der Aufsichtsmitteilung 11/2026.",
+          "en": "BaFin has published the presentation \"Quantum Computing – How is the financial sector preparing?\" from the event \"IT Supervision in the Financial Sector\" held on 08.12.2026. It warns that powerful quantum computers will break conventional encryption methods. The risk already exists today, as encrypted information can be intercepted and stored for later decryption (harvest now, decrypt later). According to the presentation, no new regulation is planned; the transition to post-quantum cryptography (PQC) is to be integrated into the DORA framework and managed through it. It cites Art. 5, 6, 8, 9 (governance and risk), Art. 11–12 (continuity), Art. 24–27 (resilience testing) and Art. 28–30 DORA (third parties), as well as the RTS RMF, covering e.g. risk assessment, asset management, encryption and key management.\n\nBaFin outlines its expectations: the management body is to approve mandate, responsibilities, resources and a roadmap. Cryptographic methods, protocols, certificates, keys, as well as systems and third-party providers are to be inventoried and prioritised by quantum vulnerability, protection need and duration, and migration lead time. Migration is to be controlled, resilient and crypto-agile, i.e. without hard-coded algorithms; hybrid approaches and contingency plans for cryptographic failure are also to be examined. For service providers, migration plans, time windows and contracts as well as residual and concentration risks are to be managed. Where TLPT is mandatory, a scenario with compromised classical cryptography is to be considered.\n\nThis is relevant for institutions subject to the DORA framework; BaFin announces that the PQC transition will become a subject of ongoing supervision (supervisory dialogue, risk-based examinations). Timeline according to the presentation: first roadmap by 30.06.2027, complete inventory by end of 2028, critical systems migrated by end of 2030, remaining systems by end of 2035. The presentation refers to Supervisory Notice 11/2026 for further expectations on governance, inventory, third-party providers, risk assessment and migration planning (2027–2029)."
+        },
+        "url": "https://www.bafin.de/SharedDocs/Downloads/DE/Veranstaltung/dl_it-aufsicht_im_finanzsektor_2026_vortrag5.html",
+        "imp": "medium"
+      },
+      {
+        "d": "11.11.2026",
+        "t": {
+          "de": "Urteil",
+          "en": "Court decision"
+        },
+        "src": "rechtsprechung-im-internet.de",
+        "ti": {
+          "de": "Wohngebäudeversicherung: Erdrutsch bei unauffälligen Bodenbewegungen (IV ZR 41/26)",
+          "en": "BGH: No \"landslide\" cover for non-apparent ground movements in residential building insurance (IV ZR 41/26)"
+        },
+        "sl": "bgh-4-zivilsenat-iv-zr-41-26-vom-2026-11-11",
+        "s": {
+          "de": "Der BGH hat entschieden, dass der Begriff „Erdrutsch“ in der Wohngebäudeversicherung (Teil A Ziff. 2.5.6 VGB 2014: „naturbedingtes Abrutschen oder Abstürzen von Erd- oder Gesteinsmassen“) keine Schäden erfasst, die durch für einen Beobachter nicht augenscheinliche, naturbedingte Bewegungen von Erd- oder Gesteinsmassen entstehen. Der Senat beantwortet damit eine in der Literatur umstrittene Frage, die er im Urteil vom 9.11.2022 (IV ZR 62/22) bei abweichender Klauselfassung noch offengelassen hatte. Die Auslegung folgt dem Verständnis eines durchschnittlichen Versicherungsnehmers; „Abrutschen“ versteht er nach dem Auszug als Vorgang, bei dem Erd- oder Gesteinsmassen unter Überwindung einer größeren Reibung gleitend über eine Fläche hinweg bewegt werden.\n\nIm Fall ging es um Rissbildungen an Stufen, Außentreppe, Garagenbodenplatte und Zuwegung eines Hanggrundstücks, die nach einer Baugrunduntersuchung auf die Konsolidierung und Umlagerung nicht tragfähiger Auffüllungen zurückgehen sollten. Das Berufungsgericht hatte angenommen, die Klausel verlange in beiden Varianten einen sensorisch erfassbaren Vorgang. Dass die Risse als Folge mit bloßem Auge sichtbar sind, genügt danach nicht. Die Revision der Klägerin wurde zurückgewiesen; der Streitwert wurde auf bis 95.000 € festgesetzt.\n\nRelevant ist das Urteil für Wohngebäudeversicherer und Schadenabteilungen mit Elementarschadendeckung auf Basis vergleichbarer Klauseln: Schäden durch allmähliche, nicht augenscheinliche Bodenbewegungen fallen bei einer Fassung wie in den VGB 2014 nicht unter „Erdrutsch“. Der Senat grenzt ausdrücklich zum Urteil vom 9.11.2022 ab, das eine andere Klauselfassung betraf; bei abweichendem Wortlaut kann die Beurteilung daher anders ausfallen.",
+          "en": "The Federal Court of Justice (BGH) held that the term \"Erdrutsch\" (landslide) in residential building insurance (Part A No. 2.5.6 VGB 2014: \"naturally caused sliding or falling of earth or rock masses\") does not cover damage caused by natural movements of earth or rock masses that are not apparent to an observer. The Senate thereby answers a question disputed in the literature, which it had left open in its judgment of 9 November 2022 (IV ZR 62/22) on a differently worded clause. The interpretation follows the understanding of an average policyholder; according to the excerpt, such a person understands \"Abrutschen\" (sliding off) as a process in which earth or rock masses glide over a surface while overcoming greater friction.\n\nThe case concerned cracks in steps, an outside staircase, the garage floor slab and the access driveway of a hillside property, which a soil investigation attributed to consolidation and relocation of non-load-bearing fill. The appellate court had held that the clause requires a process perceivable by the senses in both variants. That the resulting cracks are visible to the naked eye is not sufficient. The plaintiff's appeal on points of law was dismissed; the amount in dispute was set at up to €95,000.\n\nThe judgment is relevant for residential building insurers and claims departments offering natural hazard cover on comparable clauses: damage from gradual, non-apparent ground movements does not fall under \"Erdrutsch\" where the wording is like VGB 2014. The Senate expressly distinguishes the judgment of 9 November 2022, which concerned a different clause wording; the assessment may therefore differ where the wording deviates."
+        },
+        "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KORE301062026&psml=bsjrsprod.psml",
+        "imp": "medium",
+        "refnum": "ECLI:DE:BGH:2026:111126UIVZR41.26.0"
+      },
+      {
+        "d": "11.11.2026",
+        "t": {
+          "de": "Urteil",
+          "en": "Court decision"
+        },
+        "src": "rechtsprechung-im-internet.de",
+        "ti": {
+          "de": "Rechtsschutz: Deckungsablehnung mangels Erfolgsaussicht bei Impfschaden (IV ZR 214/25)",
+          "en": "BGH: Legal expenses cover for claim against vaccine manufacturer (Comirnaty), IV ZR 214/25"
+        },
+        "sl": "bgh-4-zivilsenat-iv-zr-214-25-vom-2026-11-11",
+        "s": {
+          "de": "Der BGH (4. Zivilsenat) hat mit Urteil vom 11.11.2026 entschieden, dass ein Rechtsschutzversicherer im Juni 2023 den Deckungsschutz für eine Klage gegen die Herstellerin des COVID-19-Impfstoffs „Comirnaty“ nicht mit der Begründung ablehnen durfte, es fehle wegen eines positiven Nutzen-Risiko-Verhältnisses an den Haftungsvoraussetzungen des § 84 Abs. 1 Satz 1, Satz 2 Nr. 1 AMG und damit an hinreichender Erfolgsaussicht. Das Urteil des OLG Düsseldorf vom 9.9.2025 wurde auf die Revision des Klägers aufgehoben und die Sache zur neuen Verhandlung und Entscheidung an das Berufungsgericht zurückverwiesen. Der Streitwert für das Revisionsverfahren wurde auf bis 22.000 € festgesetzt.\n\nHintergrund: Der Kläger verlangt Deckungsschutz für die außergerichtliche und erstinstanzliche Geltendmachung von Schadensersatz in Höhe von 240.000 € wegen eines behaupteten Impfschadens. Der Versicherer hatte die Deckung nach den Rechtsschutzbedingungen (Teil D, § 4 Nr. 1.1 ARB) wegen mangelnder Erfolgsaussichten abgelehnt. Die Vorinstanzen hatten die Klage abgewiesen; das Berufungsgericht hatte die Erfolgsaussicht verneint, weil das Nutzen-Risiko-Verhältnis positiv sei und dies bereits bei der Deckungsablehnung ohne Schwierigkeiten erkennbar gewesen sei. Der BGH hielt die Revision für zulässig, soweit sie sich gegen die Verneinung der Erfolgsaussicht eines Anspruchs aus § 84 AMG richtet; die Zulassung sei wirksam darauf beschränkt worden. Die weitere Begründung des BGH ist im vorliegenden Auszug nicht enthalten.\n\nRelevanz: Die Entscheidung betrifft Rechtsschutzversicherer und deren Prüfung der Erfolgsaussichten bei der Deckungsablehnung in Fällen von Arzneimittelhaftung nach § 84 AMG. Für eine Einschätzung der tragenden Gründe ist die vollständige Entscheidung heranzuziehen.\n\nNächste Schritte: Das Berufungsgericht (OLG Düsseldorf) muss neu verhandeln und entscheiden, auch über die Kosten des Revisionsverfahrens.",
+          "en": "The Federal Court of Justice (BGH, 4th Civil Senate) ruled on 11.11.2026 that in June 2023 a legal expenses insurer was not entitled to refuse cover for a claim against the manufacturer of the COVID-19 vaccine \"Comirnaty\" on the grounds that a positive benefit-risk balance meant the liability requirements of § 84(1) sentence 1, sentence 2 no. 1 AMG were not met and the claim therefore lacked reasonable prospects of success. On the claimant's appeal on points of law, the judgment of the Higher Regional Court (OLG) Düsseldorf of 9.9.2025 was set aside and the case remitted to the court of appeal for a new hearing and decision. The amount in dispute for the appeal proceedings was set at up to €22,000.\n\nBackground: The claimant seeks cover for the out-of-court and first-instance pursuit of damages of €240,000 for an alleged vaccine injury. The insurer had refused cover for lack of prospects of success under the legal expenses terms (Part D, § 4 no. 1.1 ARB). The lower courts dismissed the claim; the court of appeal had denied prospects of success because the benefit-risk balance was positive and this had been readily apparent when cover was refused. The BGH held the appeal admissible insofar as it challenges the denial of prospects of success of a claim under § 84 AMG; the admission of the appeal was validly limited to this. The BGH's further reasoning is not included in the available excerpt.\n\nRelevance: The decision concerns legal expenses insurers and their assessment of prospects of success when refusing cover in pharmaceutical liability cases under § 84 AMG. The full decision should be consulted to assess the tragenden reasons.\n\nNext steps: The court of appeal (OLG Düsseldorf) must rehear the case and decide, including on the costs of the appeal proceedings."
+        },
+        "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KORE301072026&psml=bsjrsprod.psml",
+        "imp": "medium",
+        "refnum": "ECLI:DE:BGH:2026:111126UIVZR214.25.0"
+      },
+      {
+        "d": "03.11.2026",
+        "t": {
+          "de": "Urteil",
+          "en": "Court decision"
+        },
+        "src": "rechtsprechung-im-internet.de",
+        "ti": {
+          "de": "Prospekthaftung: Charterratenprognosen in Fondsprospekt (XI ZB 8/25)",
+          "en": "BGH on forecasts in the sales prospectus of a ship fund (KapMuG, XI ZB 8/25)"
+        },
+        "sl": "bgh-11-zivilsenat-xi-zb-8-25-vom-2026-11-03",
+        "s": {
+          "de": "Der BGH (11. Zivilsenat) hat mit Beschluss vom 03.11.2026 (XI ZB 8/25) die Rechtsbeschwerde der Musterrechtsbeschwerdeführer gegen den Musterentscheid des Hanseatischen Oberlandesgerichts Hamburg vom 08.10.2025 (13 Kap 2/20) zurückgewiesen. Gegenstand ist ein KapMuG-Verfahren zur Fehlerhaftigkeit des Verkaufsprospekts vom 23.07.2010 und des Nachtrags vom 22.10.2010 zu einem Schiffsfonds, der den Erwerb und Betrieb eines Massengutfrachters der Supramaxklasse zum Gegenstand hatte. Es geht um die Vertretbarkeit von Prognosen zur Entwicklung des Marktumfelds und der Charterraten (§ 8g Abs. 1 S. 1 VerkaufsprospektG, § 2 Abs. 1 S. 1 VermVerkProspV). Der Vorlagebeschluss des LG Hamburg vom 04.05.2020 wird hinsichtlich des Feststellungsziels II. bezüglich der Musterbeklagten zu 4 für gegenstandslos erklärt.\n\nDer Auszug dokumentiert vor allem den Prospektinhalt: eine fünfjährige Festcharter zu 23.600 USD brutto pro Tag, Hinweise auf Risiken nach Ablauf der Charter (Angebotsüberhang, sinkende Raten, Poolbeitritt ohne konkrete Vereinbarungen), das Totalverlustrisiko sowie eine Leistungsbilanz mit Verweis auf die negative Marktentwicklung seit 2008. Die rechtliche Begründung des BGH ist im Auszug nicht enthalten.\n\nFür Anbieter und Emittenten von Vermögensanlagen sowie Prospektverantwortliche ist die Entscheidung als Maßstab für die Prospektprognose und Risikodarstellung bei Beteiligungen einschlägig; Aussagen zum Ergebnis der Prognoseprüfung lassen sich dem Auszug nicht entnehmen. Die Kosten der Rechtsbeschwerdeverfahren tragen die Musterrechtsbeschwerdeführer und die Beigetretenen zu 1 bis 10 anteilig; der Streitwert beträgt 164.640 €.",
+          "en": "The Federal Court of Justice (BGH, 11th Civil Senate) dismissed, by order of 03.11.2026 (XI ZB 8/25), the appeal on points of law against the model ruling of the Hamburg Higher Regional Court of 08.10.2025 (13 Kap 2/20). The case is a KapMuG model proceeding on whether the sales prospectus of 23.07.2010 and its supplement of 22.10.2010 were defective for a ship fund covering the acquisition and operation of a Supramax bulk carrier. It concerns the justifiability of forecasts on the market environment and charter rates (§ 8g (1) sentence 1 VerkaufsprospektG, § 2 (1) sentence 1 VermVerkProspV). The Hamburg Regional Court's referral order of 04.05.2020 is declared moot with regard to declaratory objective II. as concerns model defendant no. 4.\n\nThe excerpt mainly reproduces the prospectus content: a five-year fixed charter at USD 23,600 gross per day, risk disclosures on the period after the charter ends (oversupply, falling rates, pool entry without concrete agreements), the risk of total loss, and a track record referring to negative market developments since 2008. The BGH's legal reasoning is not contained in the excerpt.\n\nThe decision is relevant as a benchmark for prospectus forecasts and risk disclosure for providers and issuers of investment products and parties responsible for prospectuses; the excerpt does not state how the forecasts were assessed. The costs of the appeal proceedings are borne proportionately by the model appellants and interveners 1 to 10; the amount in dispute is €164,640."
+        },
+        "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KORE307522026&psml=bsjrsprod.psml",
+        "imp": "low",
+        "refnum": "ECLI:DE:BGH:2026:031126BXIZB8.25.0"
+      },
+      {
+        "d": "30.09.2026",
+        "t": {
+          "de": "Rundschreiben",
+          "en": "Circular"
+        },
+        "src": "bafin.de",
+        "ti": {
+          "de": "Pensionskassen/-fonds: Mitteilung des Sicherungsfalls beim Arbeitgeber (RS 13/2026 VA)",
+          "en": "Pensionskassen/pension funds: reporting employer insolvency events (Circular 13/2026 VA)"
+        },
+        "sl": "rundschreiben-13-2026-va",
+        "s": {
+          "de": "Das BaFin-Rundschreiben 13/2026 (VA) beschreibt, was die Aufsicht erwartet, wenn eine Pensionskasse den Sicherungsfall bei einem Arbeitgeber mitteilt, dessen Versorgungszusage sie durchführt. Nach § 9 Abs. 3a Satz 1 BetrAVG ist die verantwortliche Aufsichtsbehörde und der PSVaG unverzüglich zu informieren und die Auswirkung auf die Pensionskasse zu beschreiben. Die BaFin erwartet, ohne schuldhaftes Zögern zunächst den Sicherungsfall und die bereits vorliegenden Informationen zu den Auswirkungen zu erhalten. Das Rundschreiben ersetzt die bisherige gleichnamige Aufsichtsmitteilung.\n\nEs richtet sich an Pensionskassen und, bei versicherungsförmigen Pensionsplänen, entsprechend an Pensionsfonds. Sind bei einem Pensionsfonds nicht versicherungsförmige Pläne betroffen, ist keine Mitteilung erforderlich, weil Vermögen und Verbindlichkeiten kraft Gesetzes auf den PSVaG übergehen. Zu verwenden ist das Formular „Meldung des Sicherungsfalls bei einem Arbeitgeber“, das an das zuständige Aufsichtsreferat geht. Der PSVaG bittet um eine Kopie des ausgefüllten Dokuments, und die BaFin kann weitere Informationen anfordern.\n\nDas Rundschreiben gilt ab dem 30.09.2026. Fehlende Angaben sollen schnellstmöglich nachgeliefert werden. Das Anschreiben zur Mitteilung soll dann den Zeithorizont der Nachlieferung und eine Begründung für die Verzögerung enthalten.",
+          "en": "BaFin Circular 13/2026 (VA) sets out the supervisor's expectations for a Pensionskasse reporting an insolvency insurance event (Sicherungsfall) at an employer whose pension commitment it administers. Under section 9(3a) sentence 1 BetrAVG, it must immediately notify the competent supervisory authority and the PSVaG, the insolvency insurance institution, and describe the impact on the Pensionskasse. BaFin expects to be told without culpable delay about the event and to receive the information on its effects that is already available. The circular replaces the previous supervisory notice of the same name.\n\nIt applies to Pensionskassen and, correspondingly, to Pensionsfonds with insurance-type pension plans. No notification is required where a Pensionsfonds' non-insurance-type plans are affected, because the assets and liabilities pass to the PSVaG by operation of law. The form “Meldung des Sicherungsfalls bei einem Arbeitgeber” must be used and sent to the responsible BaFin supervisory section. The PSVaG asks for a copy of the completed document, and BaFin may request further information.\n\nThe circular applies from 30 September 2026. Any missing information should be submitted as soon as possible. In that case, the cover letter should state the timeframe for the follow-up submission and the reason for the delay."
+        },
+        "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Rundschreiben/2026/rs_13_2026_mitteilung_sicherungsfall_va.html",
+        "imp": "high",
+        "refnum": "13/2026"
+      },
+      {
+        "d": "11.04.2025",
+        "t": {
+          "de": "Mitteilung",
+          "en": "Statement"
+        },
+        "src": "bafin.de",
+        "ti": {
+          "de": "Leistungsanträge in der Versicherungsbranche: BaFin erwartet grundsätzlich eine Bearbeitung innerhalb eines Monats",
+          "en": "Leistungsanträge in der Versicherungsbranche: BaFin erwartet grundsätzlich eine Bearbeitung innerhalb eines Monats"
+        },
+        "sl": "leistungsantraege-in-der-versicherungsbranche-bafin-erwartet-grundsaetzlich-eine",
+        "s": {
+          "de": "Die BaFin erwartet von Versicherungsunternehmen, dass Leistungsanträge von Verbrauchern grundsätzlich innerhalb eines Monats abschließend bearbeitet werden. Dies basiert auf § 14 Abs. 1 VVG, wonach Geldleistungen fällig werden, sobald die notwendigen Erhebungen zur Feststellung des Versicherungsfalles und des Leistungsumfangs abgeschlossen sind.\n\nDie BaFin betont, dass eine ordnungsgemäße Geschäftsorganisation gemäß § 23 Abs. 1 Satz 1 VAG die fristgerechte Erfüllung von Ansprüchen beinhaltet. Mangelnde Personalressourcen oder erhöhtes Schadenaufkommen sind keine Gründe für dauerhaft verzögerte Bearbeitung. In komplexeren Fällen, wie bei Personenschäden, können längere Bearbeitungszeiten angemessen sein, etwa wenn Sachverständigengutachten oder medizinische Untersuchungen erforderlich sind.\n\nSollten Leistungsverzögerungen Missstände begründen, kann die BaFin gemäß § 298 Abs. 1 VAG aufsichtsrechtliche Maßnahmen ergreifen, um diese zu vermeiden oder zu beseitigen. Ein Missstand liegt vor, wenn das Verhalten den Aufsichtszielen des § 294 Abs. 2 VAG widerspricht.",
+          "en": "The BaFin expects insurance companies to generally process consumer benefit claims within one month. This is based on Section 14 (1) of the German Insurance Contract Act (VVG), which states that monetary benefits become due once the necessary investigations to determine the insured event and the scope of the benefit have been completed.\n\nThe BaFin emphasizes that proper business organization, in accordance with Section 23 (1) sentence 1 of the German Insurance Supervision Act (VAG), includes the timely fulfillment of claims. Insufficient personnel resources or an increased claims volume are not valid reasons for persistently delayed processing. In more complex cases, such as personal injury claims, longer processing times may be appropriate, for example, if expert opinions or medical examinations are required.\n\nShould delays in benefit payments constitute grievances, the BaFin may take supervisory measures under Section 298 (1) VAG to prevent or remedy them. A grievance exists if the conduct contradicts the supervisory objectives of Section 294 (2) VAG."
+        },
+        "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Aufsichtsmitteilung/2025/aufsichtsmitteilung_250411_Leistungsantraege_va.html",
+        "imp": "medium"
+      }
+    ],
+    "sonstige": [
+      {
+        "d": "03.12.2026",
+        "t": {
+          "de": "Urteil",
+          "en": "Court decision"
+        },
+        "src": "eur-lex.europa.eu",
+        "ti": {
+          "de": "Ausschlussklauseln in der Kfz-Haftpflicht gegenüber Geschädigten (C-17/25)",
+          "en": "CJEU judgment on motor liability insurance: insurer's recourse and exclusion clauses (C-17/25)"
+        },
+        "sl": "eugh-c-17-25-ls-u-a-gegen-societa-cattolica-di-assicurazione-spa",
+        "s": {
+          "de": "Der EuGH (Vierte Kammer) hat über ein Vorabentscheidungsersuchen der Corte suprema di cassazione (Italien) zur Auslegung von Art. 2 Abs. 1 der Zweiten Kraftfahrzeug-Haftpflichtrichtlinie 84/5/EWG entschieden. Hintergrund ist eine Regressklage eines Kraftfahrzeug-Haftpflichtversicherers (Società Cattolica di Assicurazione SpA) gegen die Erben einer bei einem Verkehrsunfall verstorbenen Person. Der Versicherer verlangt Erstattung der gezahlten und noch zu zahlenden Entschädigung. Im Kern geht es um eine Ausschlussklausel in der Versicherungspolice und darum, ob sich der Regressgegner erst im Stadium der Kassationsbeschwerde auf deren relative Unwirksamkeit berufen kann, was das nationale Recht als unzulässig ansieht (Grundsatz der Rechtskraft, Grundsatz der Effektivität). Der vorliegende Auszug enthält nur Rahmen und Verfahrensgang; die Antwort des Gerichtshofs auf die Vorlagefragen ist darin nicht enthalten.\n\nRelevant ist die Entscheidung für Kraftfahrzeug-Haftpflichtversicherer und für Versicherte bei Regressforderungen aufgrund von Ausschlussklauseln. Art. 2 Abs. 1 der Zweiten Richtlinie bestimmt, dass bestimmte Ausschlussklauseln (etwa bei nicht ermächtigten Fahrern, fehlendem Führerschein oder mangelhaftem Fahrzeugzustand) gegenüber geschädigten Dritten als wirkungslos gelten. Nach dem siebten Erwägungsgrund sollen sich die Wirkungen solcher Klauseln auf das Verhältnis zwischen Versicherer und Verantwortlichem beschränken. Das italienische Recht (Art. 18 Abs. 2 des Gesetzes Nr. 990/1969) räumt dem Versicherer ein Rückgriffsrecht gegen den Versicherten ein, soweit er aus dem Vertrag zur Leistungsverweigerung oder -kürzung berechtigt gewesen wäre. Die Richtlinien 72/166/EWG und 84/5/EWG bleiben nach dem Urteil für den maßgeblichen Zeitpunkt des Ausgangsrechtsstreits anwendbar, obwohl sie durch die Richtlinie 2009/103/EG aufgehoben wurden.\n\nDas Urteil trägt das Datum 03.12.2026 und liegt in vorläufiger Fassung vor.",
+          "en": "The Court of Justice (Fourth Chamber) ruled on a request for a preliminary ruling from the Corte suprema di cassazione (Italy) concerning the interpretation of Art. 2(1) of the Second Motor Insurance Directive 84/5/EEC. The background is a recourse action by a motor liability insurer (Società Cattolica di Assicurazione SpA) against the heirs of a person killed in a road accident. The insurer seeks reimbursement of compensation already paid and still to be paid. At its core, the case concerns an exclusion clause in the insurance policy and whether the defendant in the recourse action may invoke its relative invalidity only at the stage of the appeal on points of law, which national law treats as inadmissible (principle of res judicata, principle of effectiveness). The excerpt available contains only the legal framework and procedural history; the Court's answer to the questions referred is not included.\n\nThe decision is relevant for motor liability insurers and for policyholders facing recourse claims based on exclusion clauses. Art. 2(1) of the Second Directive provides that certain exclusion clauses (e.g. unauthorised drivers, no driving licence, failure to meet legal obligations on vehicle condition and safety) are deemed void as against injured third parties. According to the seventh recital, the effects of such clauses are to be limited to the relationship between the insurer and the person responsible. Italian law (Art. 18(2) of Law No. 990/1969) gives the insurer a right of recourse against the insured to the extent that the insurer would have been entitled under the contract to refuse or reduce its performance. According to the judgment, Directives 72/166/EEC and 84/5/EEC remain applicable at the relevant time of the main proceedings, even though they were repealed by Directive 2009/103/EC.\n\nThe judgment is dated 03.12.2026 and is available in a provisional version."
+        },
+        "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:62025CJ0017",
+        "imp": "medium",
+        "refnum": "C-17/25"
+      },
+      {
+        "d": "19.11.2026",
+        "t": {
+          "de": "Urteil",
+          "en": "Court decision"
+        },
+        "src": "eur-lex.europa.eu",
+        "ti": {
+          "de": "Herabsetzung der Regressforderung eines Kfz-Versicherers gegen Fahrer unter Drogeneinfluss (C-29/25)",
+          "en": "CJEU lacks jurisdiction: motor insurer's recourse after drug-impaired driving (C-29/25)"
+        },
+        "sl": "eugh-c-29-25-kooperativa-poistovna-a-s-vienna-insurance-group-gegen-o-a",
+        "s": {
+          "de": "Das Vorabentscheidungsersuchen des Krajský súd v Prešove betrifft die obligatorische Kraftfahrzeug-Haftpflichtversicherung und die Richtlinie 2009/103/EG. Im Ausgangsfall geht es um die Regressklage eines Versicherers gegen den Versicherungsnehmer, der unter dem Einfluss eines Betäubungsmittels gefahren war und einen Verkehrsunfall verursacht hatte. Nach nationaler Regelung und Rechtsprechung darf das Gericht den vom Versicherer geforderten Betrag nicht herabsetzen. Als unionsrechtliche Bezugspunkte nennt der Teaser zudem Art. 17 und 47 der Charta der Grundrechte der Europäischen Union sowie den Äquivalenzgrundsatz.\n\nDer Teaser weist als Ergebnis die Unzuständigkeit des Gerichtshofs aus. Eine inhaltliche Vorgabe des EuGH dazu, ob ein solcher Regressbetrag gerichtlich herabgesetzt werden können muss, lässt sich daraus nicht ableiten. Thematisch relevant ist die Rechtssache vor allem für Kfz-Haftpflichtversicherer im Zusammenhang mit Regressforderungen gegen Versicherungsnehmer. Die Gründe für die Unzuständigkeit werden im vorliegenden Text nicht erläutert.",
+          "en": "The request for a preliminary ruling from the Krajský súd v Prešove concerns compulsory motor vehicle liability insurance and Directive 2009/103/EC. The main proceedings involve an insurer's recourse action against a policyholder who caused a road accident while driving under the influence of a narcotic drug. Under national legislation and case law, the court may not reduce the amount claimed by the insurer. The teaser also cites Articles 17 and 47 of the Charter of Fundamental Rights of the European Union and the principle of equivalence.\n\nThe outcome stated in the teaser is that the Court of Justice lacks jurisdiction. It therefore provides no basis for concluding that the CJEU requires courts to be able to reduce such a recourse amount, or that it does not. In terms of subject matter, the case is mainly relevant to motor liability insurers in connection with recourse claims against policyholders. The text provided does not explain why the Court lacks jurisdiction."
+        },
+        "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:62025CJ0029",
+        "imp": "low",
+        "refnum": "C-29/25"
+      },
+      {
+        "d": "05.11.2026",
+        "t": {
+          "de": "Urteil",
+          "en": "Court decision"
+        },
+        "src": "eur-lex.europa.eu",
+        "ti": {
+          "de": "Pflicht zur Kontoinformation bei europäischem Kontenpfändungsbeschluss (C-716/24)",
+          "en": "CJEU: Account preservation – third-country insolvency and account information (C-716/24)"
+        },
+        "sl": "eugh-c-716-24-vorlage-zur-vorabentscheidung-justizielle-zusammenarbeit-in-zivils",
+        "s": {
+          "de": "Der EuGH (Vierte Kammer) hat am 05.11.2026 in der Rechtssache C-716/24 über ein Vorabentscheidungsersuchen des OLG Frankfurt am Main zur Verordnung (EU) Nr. 655/2014 (Europäischer Beschluss zur vorläufigen Kontenpfändung) geurteilt. Es geht zum einen um den Ausschluss nach Art. 2 Abs. 2 Buchst. c für Forderungen gegen Schuldner in Insolvenz- oder ähnlichen Verfahren, hier mit Blick auf ein in einem Drittstaat eröffnetes Insolvenzverfahren. Zum anderen geht es darum, wie Gläubiger einen Antrag auf Einholung von Kontoinformationen nach Art. 14 begründen müssen und welche Gesichtspunkte dabei relevant sind, auch im Hinblick auf starke wirtschaftliche Verbindungen des Schuldners zum betreffenden Mitgliedstaat. Der vorliegende Auszug enthält die Antworten des Gerichtshofs nicht.\n\nIm Ausgangsfall will eine in Deutschland wohnende Gläubigerin Verluste aus Online-Glücksspielen vollstrecken, zu deren Erstattung die DX NV, eine Gesellschaft nach dem Recht von Curaçao, verurteilt wurde. Sie beantragt Informationen über vermutete Konten der Gesellschaft in Zypern und deren vorläufige Pfändung. Das Urteil betrifft ein Instrument, mit dem Gelder auf in Mitgliedstaaten geführten Bankkonten gesichert werden können, und ist damit vor allem für kontoführende Institute sowie für Unternehmen von Interesse, die Forderungen grenzüberschreitend durchsetzen.",
+          "en": "On 05.11.2026, the CJEU (Fourth Chamber) ruled in Case C-716/24 on a request for a preliminary ruling from the Higher Regional Court of Frankfurt am Main concerning Regulation (EU) No 655/2014 (European Account Preservation Order). One issue is the exclusion under Art. 2(2)(c) of claims against debtors subject to insolvency or similar proceedings, here with regard to insolvency proceedings opened in a third country. The other is how creditors must substantiate a request for account information under Art. 14 and which factors are relevant, including with regard to strong economic links between the debtor and the Member State concerned. The available excerpt does not contain the Court's answers.\n\nIn the main proceedings, a creditor resident in Germany seeks to enforce a decision ordering DX NV, a company incorporated under the law of Curaçao, to reimburse losses from online gambling. She requests information on accounts the company is presumed to hold in Cyprus and a preservation order covering them. The judgment concerns an instrument for preserving funds in bank accounts held in Member States. It is therefore mainly of interest to account-holding institutions and to companies enforcing claims across borders."
+        },
+        "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:62024CJ0716",
+        "imp": "medium",
+        "refnum": "C-716/24"
       }
     ],
     "ukfscs": [
@@ -3072,169 +3414,6 @@
         },
         "url": "https://www.legislation.gov.uk/uksi/2026/1167/made",
         "imp": "low"
-      }
-    ],
-    "sonstige": [
-      {
-        "d": "03.12.2026",
-        "t": {
-          "de": "Urteil",
-          "en": "Court decision"
-        },
-        "src": "eur-lex.europa.eu",
-        "ti": {
-          "de": "Ausschlussklauseln in der Kfz-Haftpflicht gegenüber Geschädigten (C-17/25)",
-          "en": "CJEU judgment on motor liability insurance: insurer's recourse and exclusion clauses (C-17/25)"
-        },
-        "sl": "eugh-c-17-25-ls-u-a-gegen-societa-cattolica-di-assicurazione-spa",
-        "s": {
-          "de": "Der EuGH (Vierte Kammer) hat über ein Vorabentscheidungsersuchen der Corte suprema di cassazione (Italien) zur Auslegung von Art. 2 Abs. 1 der Zweiten Kraftfahrzeug-Haftpflichtrichtlinie 84/5/EWG entschieden. Hintergrund ist eine Regressklage eines Kraftfahrzeug-Haftpflichtversicherers (Società Cattolica di Assicurazione SpA) gegen die Erben einer bei einem Verkehrsunfall verstorbenen Person. Der Versicherer verlangt Erstattung der gezahlten und noch zu zahlenden Entschädigung. Im Kern geht es um eine Ausschlussklausel in der Versicherungspolice und darum, ob sich der Regressgegner erst im Stadium der Kassationsbeschwerde auf deren relative Unwirksamkeit berufen kann, was das nationale Recht als unzulässig ansieht (Grundsatz der Rechtskraft, Grundsatz der Effektivität). Der vorliegende Auszug enthält nur Rahmen und Verfahrensgang; die Antwort des Gerichtshofs auf die Vorlagefragen ist darin nicht enthalten.\n\nRelevant ist die Entscheidung für Kraftfahrzeug-Haftpflichtversicherer und für Versicherte bei Regressforderungen aufgrund von Ausschlussklauseln. Art. 2 Abs. 1 der Zweiten Richtlinie bestimmt, dass bestimmte Ausschlussklauseln (etwa bei nicht ermächtigten Fahrern, fehlendem Führerschein oder mangelhaftem Fahrzeugzustand) gegenüber geschädigten Dritten als wirkungslos gelten. Nach dem siebten Erwägungsgrund sollen sich die Wirkungen solcher Klauseln auf das Verhältnis zwischen Versicherer und Verantwortlichem beschränken. Das italienische Recht (Art. 18 Abs. 2 des Gesetzes Nr. 990/1969) räumt dem Versicherer ein Rückgriffsrecht gegen den Versicherten ein, soweit er aus dem Vertrag zur Leistungsverweigerung oder -kürzung berechtigt gewesen wäre. Die Richtlinien 72/166/EWG und 84/5/EWG bleiben nach dem Urteil für den maßgeblichen Zeitpunkt des Ausgangsrechtsstreits anwendbar, obwohl sie durch die Richtlinie 2009/103/EG aufgehoben wurden.\n\nDas Urteil trägt das Datum 03.12.2026 und liegt in vorläufiger Fassung vor.",
-          "en": "The Court of Justice (Fourth Chamber) ruled on a request for a preliminary ruling from the Corte suprema di cassazione (Italy) concerning the interpretation of Art. 2(1) of the Second Motor Insurance Directive 84/5/EEC. The background is a recourse action by a motor liability insurer (Società Cattolica di Assicurazione SpA) against the heirs of a person killed in a road accident. The insurer seeks reimbursement of compensation already paid and still to be paid. At its core, the case concerns an exclusion clause in the insurance policy and whether the defendant in the recourse action may invoke its relative invalidity only at the stage of the appeal on points of law, which national law treats as inadmissible (principle of res judicata, principle of effectiveness). The excerpt available contains only the legal framework and procedural history; the Court's answer to the questions referred is not included.\n\nThe decision is relevant for motor liability insurers and for policyholders facing recourse claims based on exclusion clauses. Art. 2(1) of the Second Directive provides that certain exclusion clauses (e.g. unauthorised drivers, no driving licence, failure to meet legal obligations on vehicle condition and safety) are deemed void as against injured third parties. According to the seventh recital, the effects of such clauses are to be limited to the relationship between the insurer and the person responsible. Italian law (Art. 18(2) of Law No. 990/1969) gives the insurer a right of recourse against the insured to the extent that the insurer would have been entitled under the contract to refuse or reduce its performance. According to the judgment, Directives 72/166/EEC and 84/5/EEC remain applicable at the relevant time of the main proceedings, even though they were repealed by Directive 2009/103/EC.\n\nThe judgment is dated 03.12.2026 and is available in a provisional version."
-        },
-        "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:62025CJ0017",
-        "imp": "medium",
-        "refnum": "C-17/25"
-      },
-      {
-        "d": "19.11.2026",
-        "t": {
-          "de": "Urteil",
-          "en": "Court decision"
-        },
-        "src": "eur-lex.europa.eu",
-        "ti": {
-          "de": "Herabsetzung der Regressforderung eines Kfz-Versicherers gegen Fahrer unter Drogeneinfluss (C-29/25)",
-          "en": "CJEU lacks jurisdiction: motor insurer's recourse after drug-impaired driving (C-29/25)"
-        },
-        "sl": "eugh-c-29-25-kooperativa-poistovna-a-s-vienna-insurance-group-gegen-o-a",
-        "s": {
-          "de": "Das Vorabentscheidungsersuchen des Krajský súd v Prešove betrifft die obligatorische Kraftfahrzeug-Haftpflichtversicherung und die Richtlinie 2009/103/EG. Im Ausgangsfall geht es um die Regressklage eines Versicherers gegen den Versicherungsnehmer, der unter dem Einfluss eines Betäubungsmittels gefahren war und einen Verkehrsunfall verursacht hatte. Nach nationaler Regelung und Rechtsprechung darf das Gericht den vom Versicherer geforderten Betrag nicht herabsetzen. Als unionsrechtliche Bezugspunkte nennt der Teaser zudem Art. 17 und 47 der Charta der Grundrechte der Europäischen Union sowie den Äquivalenzgrundsatz.\n\nDer Teaser weist als Ergebnis die Unzuständigkeit des Gerichtshofs aus. Eine inhaltliche Vorgabe des EuGH dazu, ob ein solcher Regressbetrag gerichtlich herabgesetzt werden können muss, lässt sich daraus nicht ableiten. Thematisch relevant ist die Rechtssache vor allem für Kfz-Haftpflichtversicherer im Zusammenhang mit Regressforderungen gegen Versicherungsnehmer. Die Gründe für die Unzuständigkeit werden im vorliegenden Text nicht erläutert.",
-          "en": "The request for a preliminary ruling from the Krajský súd v Prešove concerns compulsory motor vehicle liability insurance and Directive 2009/103/EC. The main proceedings involve an insurer's recourse action against a policyholder who caused a road accident while driving under the influence of a narcotic drug. Under national legislation and case law, the court may not reduce the amount claimed by the insurer. The teaser also cites Articles 17 and 47 of the Charter of Fundamental Rights of the European Union and the principle of equivalence.\n\nThe outcome stated in the teaser is that the Court of Justice lacks jurisdiction. It therefore provides no basis for concluding that the CJEU requires courts to be able to reduce such a recourse amount, or that it does not. In terms of subject matter, the case is mainly relevant to motor liability insurers in connection with recourse claims against policyholders. The text provided does not explain why the Court lacks jurisdiction."
-        },
-        "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:62025CJ0029",
-        "imp": "low",
-        "refnum": "C-29/25"
-      },
-      {
-        "d": "05.11.2026",
-        "t": {
-          "de": "Urteil",
-          "en": "Court decision"
-        },
-        "src": "eur-lex.europa.eu",
-        "ti": {
-          "de": "Pflicht zur Kontoinformation bei europäischem Kontenpfändungsbeschluss (C-716/24)",
-          "en": "CJEU: Account preservation – third-country insolvency and account information (C-716/24)"
-        },
-        "sl": "eugh-c-716-24-vorlage-zur-vorabentscheidung-justizielle-zusammenarbeit-in-zivils",
-        "s": {
-          "de": "Der EuGH (Vierte Kammer) hat am 05.11.2026 in der Rechtssache C-716/24 über ein Vorabentscheidungsersuchen des OLG Frankfurt am Main zur Verordnung (EU) Nr. 655/2014 (Europäischer Beschluss zur vorläufigen Kontenpfändung) geurteilt. Es geht zum einen um den Ausschluss nach Art. 2 Abs. 2 Buchst. c für Forderungen gegen Schuldner in Insolvenz- oder ähnlichen Verfahren, hier mit Blick auf ein in einem Drittstaat eröffnetes Insolvenzverfahren. Zum anderen geht es darum, wie Gläubiger einen Antrag auf Einholung von Kontoinformationen nach Art. 14 begründen müssen und welche Gesichtspunkte dabei relevant sind, auch im Hinblick auf starke wirtschaftliche Verbindungen des Schuldners zum betreffenden Mitgliedstaat. Der vorliegende Auszug enthält die Antworten des Gerichtshofs nicht.\n\nIm Ausgangsfall will eine in Deutschland wohnende Gläubigerin Verluste aus Online-Glücksspielen vollstrecken, zu deren Erstattung die DX NV, eine Gesellschaft nach dem Recht von Curaçao, verurteilt wurde. Sie beantragt Informationen über vermutete Konten der Gesellschaft in Zypern und deren vorläufige Pfändung. Das Urteil betrifft ein Instrument, mit dem Gelder auf in Mitgliedstaaten geführten Bankkonten gesichert werden können, und ist damit vor allem für kontoführende Institute sowie für Unternehmen von Interesse, die Forderungen grenzüberschreitend durchsetzen.",
-          "en": "On 05.11.2026, the CJEU (Fourth Chamber) ruled in Case C-716/24 on a request for a preliminary ruling from the Higher Regional Court of Frankfurt am Main concerning Regulation (EU) No 655/2014 (European Account Preservation Order). One issue is the exclusion under Art. 2(2)(c) of claims against debtors subject to insolvency or similar proceedings, here with regard to insolvency proceedings opened in a third country. The other is how creditors must substantiate a request for account information under Art. 14 and which factors are relevant, including with regard to strong economic links between the debtor and the Member State concerned. The available excerpt does not contain the Court's answers.\n\nIn the main proceedings, a creditor resident in Germany seeks to enforce a decision ordering DX NV, a company incorporated under the law of Curaçao, to reimburse losses from online gambling. She requests information on accounts the company is presumed to hold in Cyprus and a preservation order covering them. The judgment concerns an instrument for preserving funds in bank accounts held in Member States. It is therefore mainly of interest to account-holding institutions and to companies enforcing claims across borders."
-        },
-        "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:62024CJ0716",
-        "imp": "medium",
-        "refnum": "C-716/24"
-      }
-    ],
-    "desonstige": [
-      {
-        "d": "11.11.2026",
-        "t": {
-          "de": "Urteil",
-          "en": "Court decision"
-        },
-        "src": "rechtsprechung-im-internet.de",
-        "ti": {
-          "de": "Wohngebäudeversicherung: Erdrutsch bei unauffälligen Bodenbewegungen (IV ZR 41/26)",
-          "en": "BGH: No \"landslide\" cover for non-apparent ground movements in residential building insurance (IV ZR 41/26)"
-        },
-        "sl": "bgh-4-zivilsenat-iv-zr-41-26-vom-2026-11-11",
-        "s": {
-          "de": "Der BGH hat entschieden, dass der Begriff „Erdrutsch“ in der Wohngebäudeversicherung (Teil A Ziff. 2.5.6 VGB 2014: „naturbedingtes Abrutschen oder Abstürzen von Erd- oder Gesteinsmassen“) keine Schäden erfasst, die durch für einen Beobachter nicht augenscheinliche, naturbedingte Bewegungen von Erd- oder Gesteinsmassen entstehen. Der Senat beantwortet damit eine in der Literatur umstrittene Frage, die er im Urteil vom 9.11.2022 (IV ZR 62/22) bei abweichender Klauselfassung noch offengelassen hatte. Die Auslegung folgt dem Verständnis eines durchschnittlichen Versicherungsnehmers; „Abrutschen“ versteht er nach dem Auszug als Vorgang, bei dem Erd- oder Gesteinsmassen unter Überwindung einer größeren Reibung gleitend über eine Fläche hinweg bewegt werden.\n\nIm Fall ging es um Rissbildungen an Stufen, Außentreppe, Garagenbodenplatte und Zuwegung eines Hanggrundstücks, die nach einer Baugrunduntersuchung auf die Konsolidierung und Umlagerung nicht tragfähiger Auffüllungen zurückgehen sollten. Das Berufungsgericht hatte angenommen, die Klausel verlange in beiden Varianten einen sensorisch erfassbaren Vorgang. Dass die Risse als Folge mit bloßem Auge sichtbar sind, genügt danach nicht. Die Revision der Klägerin wurde zurückgewiesen; der Streitwert wurde auf bis 95.000 € festgesetzt.\n\nRelevant ist das Urteil für Wohngebäudeversicherer und Schadenabteilungen mit Elementarschadendeckung auf Basis vergleichbarer Klauseln: Schäden durch allmähliche, nicht augenscheinliche Bodenbewegungen fallen bei einer Fassung wie in den VGB 2014 nicht unter „Erdrutsch“. Der Senat grenzt ausdrücklich zum Urteil vom 9.11.2022 ab, das eine andere Klauselfassung betraf; bei abweichendem Wortlaut kann die Beurteilung daher anders ausfallen.",
-          "en": "The Federal Court of Justice (BGH) held that the term \"Erdrutsch\" (landslide) in residential building insurance (Part A No. 2.5.6 VGB 2014: \"naturally caused sliding or falling of earth or rock masses\") does not cover damage caused by natural movements of earth or rock masses that are not apparent to an observer. The Senate thereby answers a question disputed in the literature, which it had left open in its judgment of 9 November 2022 (IV ZR 62/22) on a differently worded clause. The interpretation follows the understanding of an average policyholder; according to the excerpt, such a person understands \"Abrutschen\" (sliding off) as a process in which earth or rock masses glide over a surface while overcoming greater friction.\n\nThe case concerned cracks in steps, an outside staircase, the garage floor slab and the access driveway of a hillside property, which a soil investigation attributed to consolidation and relocation of non-load-bearing fill. The appellate court had held that the clause requires a process perceivable by the senses in both variants. That the resulting cracks are visible to the naked eye is not sufficient. The plaintiff's appeal on points of law was dismissed; the amount in dispute was set at up to €95,000.\n\nThe judgment is relevant for residential building insurers and claims departments offering natural hazard cover on comparable clauses: damage from gradual, non-apparent ground movements does not fall under \"Erdrutsch\" where the wording is like VGB 2014. The Senate expressly distinguishes the judgment of 9 November 2022, which concerned a different clause wording; the assessment may therefore differ where the wording deviates."
-        },
-        "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KORE301062026&psml=bsjrsprod.psml",
-        "imp": "medium",
-        "refnum": "ECLI:DE:BGH:2026:111126UIVZR41.26.0"
-      },
-      {
-        "d": "11.11.2026",
-        "t": {
-          "de": "Urteil",
-          "en": "Court decision"
-        },
-        "src": "rechtsprechung-im-internet.de",
-        "ti": {
-          "de": "Rechtsschutz: Deckungsablehnung mangels Erfolgsaussicht bei Impfschaden (IV ZR 214/25)",
-          "en": "BGH: Legal expenses cover for claim against vaccine manufacturer (Comirnaty), IV ZR 214/25"
-        },
-        "sl": "bgh-4-zivilsenat-iv-zr-214-25-vom-2026-11-11",
-        "s": {
-          "de": "Der BGH (4. Zivilsenat) hat mit Urteil vom 11.11.2026 entschieden, dass ein Rechtsschutzversicherer im Juni 2023 den Deckungsschutz für eine Klage gegen die Herstellerin des COVID-19-Impfstoffs „Comirnaty“ nicht mit der Begründung ablehnen durfte, es fehle wegen eines positiven Nutzen-Risiko-Verhältnisses an den Haftungsvoraussetzungen des § 84 Abs. 1 Satz 1, Satz 2 Nr. 1 AMG und damit an hinreichender Erfolgsaussicht. Das Urteil des OLG Düsseldorf vom 9.9.2025 wurde auf die Revision des Klägers aufgehoben und die Sache zur neuen Verhandlung und Entscheidung an das Berufungsgericht zurückverwiesen. Der Streitwert für das Revisionsverfahren wurde auf bis 22.000 € festgesetzt.\n\nHintergrund: Der Kläger verlangt Deckungsschutz für die außergerichtliche und erstinstanzliche Geltendmachung von Schadensersatz in Höhe von 240.000 € wegen eines behaupteten Impfschadens. Der Versicherer hatte die Deckung nach den Rechtsschutzbedingungen (Teil D, § 4 Nr. 1.1 ARB) wegen mangelnder Erfolgsaussichten abgelehnt. Die Vorinstanzen hatten die Klage abgewiesen; das Berufungsgericht hatte die Erfolgsaussicht verneint, weil das Nutzen-Risiko-Verhältnis positiv sei und dies bereits bei der Deckungsablehnung ohne Schwierigkeiten erkennbar gewesen sei. Der BGH hielt die Revision für zulässig, soweit sie sich gegen die Verneinung der Erfolgsaussicht eines Anspruchs aus § 84 AMG richtet; die Zulassung sei wirksam darauf beschränkt worden. Die weitere Begründung des BGH ist im vorliegenden Auszug nicht enthalten.\n\nRelevanz: Die Entscheidung betrifft Rechtsschutzversicherer und deren Prüfung der Erfolgsaussichten bei der Deckungsablehnung in Fällen von Arzneimittelhaftung nach § 84 AMG. Für eine Einschätzung der tragenden Gründe ist die vollständige Entscheidung heranzuziehen.\n\nNächste Schritte: Das Berufungsgericht (OLG Düsseldorf) muss neu verhandeln und entscheiden, auch über die Kosten des Revisionsverfahrens.",
-          "en": "The Federal Court of Justice (BGH, 4th Civil Senate) ruled on 11.11.2026 that in June 2023 a legal expenses insurer was not entitled to refuse cover for a claim against the manufacturer of the COVID-19 vaccine \"Comirnaty\" on the grounds that a positive benefit-risk balance meant the liability requirements of § 84(1) sentence 1, sentence 2 no. 1 AMG were not met and the claim therefore lacked reasonable prospects of success. On the claimant's appeal on points of law, the judgment of the Higher Regional Court (OLG) Düsseldorf of 9.9.2025 was set aside and the case remitted to the court of appeal for a new hearing and decision. The amount in dispute for the appeal proceedings was set at up to €22,000.\n\nBackground: The claimant seeks cover for the out-of-court and first-instance pursuit of damages of €240,000 for an alleged vaccine injury. The insurer had refused cover for lack of prospects of success under the legal expenses terms (Part D, § 4 no. 1.1 ARB). The lower courts dismissed the claim; the court of appeal had denied prospects of success because the benefit-risk balance was positive and this had been readily apparent when cover was refused. The BGH held the appeal admissible insofar as it challenges the denial of prospects of success of a claim under § 84 AMG; the admission of the appeal was validly limited to this. The BGH's further reasoning is not included in the available excerpt.\n\nRelevance: The decision concerns legal expenses insurers and their assessment of prospects of success when refusing cover in pharmaceutical liability cases under § 84 AMG. The full decision should be consulted to assess the tragenden reasons.\n\nNext steps: The court of appeal (OLG Düsseldorf) must rehear the case and decide, including on the costs of the appeal proceedings."
-        },
-        "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KORE301072026&psml=bsjrsprod.psml",
-        "imp": "medium",
-        "refnum": "ECLI:DE:BGH:2026:111126UIVZR214.25.0"
-      },
-      {
-        "d": "03.11.2026",
-        "t": {
-          "de": "Urteil",
-          "en": "Court decision"
-        },
-        "src": "rechtsprechung-im-internet.de",
-        "ti": {
-          "de": "Prospekthaftung: Charterratenprognosen in Fondsprospekt (XI ZB 8/25)",
-          "en": "BGH on forecasts in the sales prospectus of a ship fund (KapMuG, XI ZB 8/25)"
-        },
-        "sl": "bgh-11-zivilsenat-xi-zb-8-25-vom-2026-11-03",
-        "s": {
-          "de": "Der BGH (11. Zivilsenat) hat mit Beschluss vom 03.11.2026 (XI ZB 8/25) die Rechtsbeschwerde der Musterrechtsbeschwerdeführer gegen den Musterentscheid des Hanseatischen Oberlandesgerichts Hamburg vom 08.10.2025 (13 Kap 2/20) zurückgewiesen. Gegenstand ist ein KapMuG-Verfahren zur Fehlerhaftigkeit des Verkaufsprospekts vom 23.07.2010 und des Nachtrags vom 22.10.2010 zu einem Schiffsfonds, der den Erwerb und Betrieb eines Massengutfrachters der Supramaxklasse zum Gegenstand hatte. Es geht um die Vertretbarkeit von Prognosen zur Entwicklung des Marktumfelds und der Charterraten (§ 8g Abs. 1 S. 1 VerkaufsprospektG, § 2 Abs. 1 S. 1 VermVerkProspV). Der Vorlagebeschluss des LG Hamburg vom 04.05.2020 wird hinsichtlich des Feststellungsziels II. bezüglich der Musterbeklagten zu 4 für gegenstandslos erklärt.\n\nDer Auszug dokumentiert vor allem den Prospektinhalt: eine fünfjährige Festcharter zu 23.600 USD brutto pro Tag, Hinweise auf Risiken nach Ablauf der Charter (Angebotsüberhang, sinkende Raten, Poolbeitritt ohne konkrete Vereinbarungen), das Totalverlustrisiko sowie eine Leistungsbilanz mit Verweis auf die negative Marktentwicklung seit 2008. Die rechtliche Begründung des BGH ist im Auszug nicht enthalten.\n\nFür Anbieter und Emittenten von Vermögensanlagen sowie Prospektverantwortliche ist die Entscheidung als Maßstab für die Prospektprognose und Risikodarstellung bei Beteiligungen einschlägig; Aussagen zum Ergebnis der Prognoseprüfung lassen sich dem Auszug nicht entnehmen. Die Kosten der Rechtsbeschwerdeverfahren tragen die Musterrechtsbeschwerdeführer und die Beigetretenen zu 1 bis 10 anteilig; der Streitwert beträgt 164.640 €.",
-          "en": "The Federal Court of Justice (BGH, 11th Civil Senate) dismissed, by order of 03.11.2026 (XI ZB 8/25), the appeal on points of law against the model ruling of the Hamburg Higher Regional Court of 08.10.2025 (13 Kap 2/20). The case is a KapMuG model proceeding on whether the sales prospectus of 23.07.2010 and its supplement of 22.10.2010 were defective for a ship fund covering the acquisition and operation of a Supramax bulk carrier. It concerns the justifiability of forecasts on the market environment and charter rates (§ 8g (1) sentence 1 VerkaufsprospektG, § 2 (1) sentence 1 VermVerkProspV). The Hamburg Regional Court's referral order of 04.05.2020 is declared moot with regard to declaratory objective II. as concerns model defendant no. 4.\n\nThe excerpt mainly reproduces the prospectus content: a five-year fixed charter at USD 23,600 gross per day, risk disclosures on the period after the charter ends (oversupply, falling rates, pool entry without concrete agreements), the risk of total loss, and a track record referring to negative market developments since 2008. The BGH's legal reasoning is not contained in the excerpt.\n\nThe decision is relevant as a benchmark for prospectus forecasts and risk disclosure for providers and issuers of investment products and parties responsible for prospectuses; the excerpt does not state how the forecasts were assessed. The costs of the appeal proceedings are borne proportionately by the model appellants and interveners 1 to 10; the amount in dispute is €164,640."
-        },
-        "url": "https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid=KORE307522026&psml=bsjrsprod.psml",
-        "imp": "low",
-        "refnum": "ECLI:DE:BGH:2026:031126BXIZB8.25.0"
-      },
-      {
-        "d": "30.09.2026",
-        "t": {
-          "de": "Rundschreiben",
-          "en": "Circular"
-        },
-        "src": "bafin.de",
-        "ti": {
-          "de": "Pensionskassen/-fonds: Mitteilung des Sicherungsfalls beim Arbeitgeber (RS 13/2026 VA)",
-          "en": "Pensionskassen/pension funds: reporting employer insolvency events (Circular 13/2026 VA)"
-        },
-        "sl": "rundschreiben-13-2026-va",
-        "s": {
-          "de": "Das BaFin-Rundschreiben 13/2026 (VA) beschreibt, was die Aufsicht erwartet, wenn eine Pensionskasse den Sicherungsfall bei einem Arbeitgeber mitteilt, dessen Versorgungszusage sie durchführt. Nach § 9 Abs. 3a Satz 1 BetrAVG ist die verantwortliche Aufsichtsbehörde und der PSVaG unverzüglich zu informieren und die Auswirkung auf die Pensionskasse zu beschreiben. Die BaFin erwartet, ohne schuldhaftes Zögern zunächst den Sicherungsfall und die bereits vorliegenden Informationen zu den Auswirkungen zu erhalten. Das Rundschreiben ersetzt die bisherige gleichnamige Aufsichtsmitteilung.\n\nEs richtet sich an Pensionskassen und, bei versicherungsförmigen Pensionsplänen, entsprechend an Pensionsfonds. Sind bei einem Pensionsfonds nicht versicherungsförmige Pläne betroffen, ist keine Mitteilung erforderlich, weil Vermögen und Verbindlichkeiten kraft Gesetzes auf den PSVaG übergehen. Zu verwenden ist das Formular „Meldung des Sicherungsfalls bei einem Arbeitgeber“, das an das zuständige Aufsichtsreferat geht. Der PSVaG bittet um eine Kopie des ausgefüllten Dokuments, und die BaFin kann weitere Informationen anfordern.\n\nDas Rundschreiben gilt ab dem 30.09.2026. Fehlende Angaben sollen schnellstmöglich nachgeliefert werden. Das Anschreiben zur Mitteilung soll dann den Zeithorizont der Nachlieferung und eine Begründung für die Verzögerung enthalten.",
-          "en": "BaFin Circular 13/2026 (VA) sets out the supervisor's expectations for a Pensionskasse reporting an insolvency insurance event (Sicherungsfall) at an employer whose pension commitment it administers. Under section 9(3a) sentence 1 BetrAVG, it must immediately notify the competent supervisory authority and the PSVaG, the insolvency insurance institution, and describe the impact on the Pensionskasse. BaFin expects to be told without culpable delay about the event and to receive the information on its effects that is already available. The circular replaces the previous supervisory notice of the same name.\n\nIt applies to Pensionskassen and, correspondingly, to Pensionsfonds with insurance-type pension plans. No notification is required where a Pensionsfonds' non-insurance-type plans are affected, because the assets and liabilities pass to the PSVaG by operation of law. The form “Meldung des Sicherungsfalls bei einem Arbeitgeber” must be used and sent to the responsible BaFin supervisory section. The PSVaG asks for a copy of the completed document, and BaFin may request further information.\n\nThe circular applies from 30 September 2026. Any missing information should be submitted as soon as possible. In that case, the cover letter should state the timeframe for the follow-up submission and the reason for the delay."
-        },
-        "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Rundschreiben/2026/rs_13_2026_mitteilung_sicherungsfall_va.html",
-        "imp": "high",
-        "refnum": "13/2026"
-      },
-      {
-        "d": "11.04.2025",
-        "t": {
-          "de": "Mitteilung",
-          "en": "Statement"
-        },
-        "src": "bafin.de",
-        "ti": {
-          "de": "Leistungsanträge in der Versicherungsbranche: BaFin erwartet grundsätzlich eine Bearbeitung innerhalb eines Monats",
-          "en": "Leistungsanträge in der Versicherungsbranche: BaFin erwartet grundsätzlich eine Bearbeitung innerhalb eines Monats"
-        },
-        "sl": "leistungsantraege-in-der-versicherungsbranche-bafin-erwartet-grundsaetzlich-eine",
-        "s": {
-          "de": "Die BaFin erwartet von Versicherungsunternehmen, dass Leistungsanträge von Verbrauchern grundsätzlich innerhalb eines Monats abschließend bearbeitet werden. Dies basiert auf § 14 Abs. 1 VVG, wonach Geldleistungen fällig werden, sobald die notwendigen Erhebungen zur Feststellung des Versicherungsfalles und des Leistungsumfangs abgeschlossen sind.\n\nDie BaFin betont, dass eine ordnungsgemäße Geschäftsorganisation gemäß § 23 Abs. 1 Satz 1 VAG die fristgerechte Erfüllung von Ansprüchen beinhaltet. Mangelnde Personalressourcen oder erhöhtes Schadenaufkommen sind keine Gründe für dauerhaft verzögerte Bearbeitung. In komplexeren Fällen, wie bei Personenschäden, können längere Bearbeitungszeiten angemessen sein, etwa wenn Sachverständigengutachten oder medizinische Untersuchungen erforderlich sind.\n\nSollten Leistungsverzögerungen Missstände begründen, kann die BaFin gemäß § 298 Abs. 1 VAG aufsichtsrechtliche Maßnahmen ergreifen, um diese zu vermeiden oder zu beseitigen. Ein Missstand liegt vor, wenn das Verhalten den Aufsichtszielen des § 294 Abs. 2 VAG widerspricht.",
-          "en": "The BaFin expects insurance companies to generally process consumer benefit claims within one month. This is based on Section 14 (1) of the German Insurance Contract Act (VVG), which states that monetary benefits become due once the necessary investigations to determine the insured event and the scope of the benefit have been completed.\n\nThe BaFin emphasizes that proper business organization, in accordance with Section 23 (1) sentence 1 of the German Insurance Supervision Act (VAG), includes the timely fulfillment of claims. Insufficient personnel resources or an increased claims volume are not valid reasons for persistently delayed processing. In more complex cases, such as personal injury claims, longer processing times may be appropriate, for example, if expert opinions or medical examinations are required.\n\nShould delays in benefit payments constitute grievances, the BaFin may take supervisory measures under Section 298 (1) VAG to prevent or remedy them. A grievance exists if the conduct contradicts the supervisory objectives of Section 294 (2) VAG."
-        },
-        "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Aufsichtsmitteilung/2025/aufsichtsmitteilung_250411_Leistungsantraege_va.html",
-        "imp": "medium"
       }
     ],
     "ukpensions": [
@@ -10491,108 +10670,6 @@
         "imp": "medium"
       }
     ],
-    "csrd": [
-      {
-        "d": "13.10.2026",
-        "t": {
-          "de": "Meldung",
-          "en": "News"
-        },
-        "src": "esma.europa.eu",
-        "ti": {
-          "de": "ESMA: Gemeinsame Prüfungsschwerpunkte für Jahresfinanzberichte 2026",
-          "en": "ESMA sets out 2026 European Common Enforcement Priorities"
-        },
-        "sl": "esma-sets-out-2026-european-common-enforcement-priorities",
-        "s": {
-          "de": "Die ESMA hat die europäischen gemeinsamen Prüfungsschwerpunkte (ECEP) für die Jahresfinanzberichte 2026 börsennotierter Emittenten festgelegt. Diese Schwerpunkte umfassen die IFRS-Finanzberichte, insbesondere geopolitische Risiken, Unsicherheiten sowie Restrukturierungsrückstellungen und Schuldenrestrukturierungen.\n\nZusätzlich werden Nachhaltigkeitserklärungen gemäß den European Sustainability Reporting Standards (ESRS) beleuchtet, wobei der Fokus auf der Anwendung der Wesentlichkeitsanalyse und der Bereitstellung verknüpfter Informationen zu Auswirkungen, Risiken und Chancen liegt. Im Bereich des digitalen Berichtswesens im European Single Electronic Format (ESEF) werden häufige Fehler in der Eigenkapitalveränderungsrechnung hervorgehoben. Die ESMA betont die Bedeutung von Wesentlichkeitsbeurteilungen für die Offenlegung von Informationen.\n\nEmittenten, Prüfer und Aufsichtsbehörden sollen diese Empfehlungen anwenden, sofern sie für die Geschäftstätigkeit und Berichterstattung des Emittenten wesentlich und relevant sind. Die ESMA hat zudem den 31. Auszug aus der FRWG (EECS)-Datenbank zur Durchsetzung veröffentlicht, der sieben Entscheidungen zur Anwendung von IFRS-Rechnungslegungsstandards und den Leitlinien der ESMA zu alternativen Leistungskennzahlen enthält.",
-          "en": "ESMA has set out the European Common Enforcement Priorities (ECEP) for the 2026 annual financial reports of listed issuers. These priorities cover IFRS financial statements, with a focus on geopolitical risks and uncertainties, as well as restructuring provisions and debt restructuring.\n\nAdditionally, sustainability statements under the European Sustainability Reporting Standards (ESRS) are highlighted, emphasizing the application of materiality assessment and the provision of connected information on impacts, risks, and opportunities. In the area of European Single Electronic Format (ESEF) digital reporting, common filing errors in the statement of changes in equity are noted. ESMA stresses the importance of materiality assessments for information disclosure.\n\nIssuers, auditors, and supervisory bodies should apply these recommendations where relevant, considering their materiality and relevance for the issuer's operations and reporting. ESMA has also published the 31st extract from the FRWG (EECS) database of enforcement, which contains seven decisions related to the application of IFRS Accounting Standards and ESMA's Guidelines on Alternative Performance Measures."
-        },
-        "url": "https://www.esma.europa.eu/press-news/esma-news/esma-sets-out-2026-european-common-enforcement-priorities",
-        "imp": "low"
-      },
-      {
-        "d": "03.07.2026",
-        "t": {
-          "de": "Meldung",
-          "en": "News"
-        },
-        "src": "finance.ec.europa.eu",
-        "ti": {
-          "de": "Kommission verabschiedet überarbeitete ESRS und freiwilligen Berichtsstandard zur Reduzierung des Verwaltungsaufwands",
-          "en": "Commission adopts revised ESRS and voluntary reporting standard to reduce administrative burdens"
-        },
-        "sl": "commission-adopts-revised-sustainability-reporting-standards-to-reduce-administr",
-        "s": {
-          "de": "Die Europäische Kommission hat überarbeitete Europäische Nachhaltigkeitsberichtsstandards (ESRS) und einen freiwilligen Berichtsstandard für kleinere Unternehmen verabschiedet. Die ESRS decken Umwelt-, Sozial- und Governance-Themen ab und sollen Investoren sowie Stakeholdern Informationen über Nachhaltigkeitsrisiken und deren Auswirkungen auf Menschen und Umwelt liefern.\n\nDie überarbeiteten Standards zielen darauf ab, den Verwaltungsaufwand für EU-Unternehmen zu reduzieren, während gleichzeitig hochwertige Offenlegungen beibehalten werden. Sie sind Teil des „Omnibus I“-Vereinfachungspakets, das die Nachhaltigkeitsberichterstattung in der EU strafft und die Anzahl der von der Corporate Sustainability Reporting Directive (CSRD) erfassten Unternehmen verringert. Die Anzahl der obligatorischen Datenpunkte wurde um über 60 % und die Gesamtzahl der Datenpunkte um über 70 % reduziert, was die Berichtskosten pro Unternehmen um mehr als 30 % senken soll. Der freiwillige Berichtsstandard bietet einen proportionalen Referenzrahmen für kleinere Unternehmen außerhalb des CSRD-Anwendungsbereichs und erleichtert diesen die Beantwortung von Nachhaltigkeitsanfragen. Zudem wird eine Wertschöpfungskettenobergrenze eingeführt, die verhindert, dass CSRD-pflichtige Unternehmen mehr Informationen von ihren Zulieferern verlangen, als der freiwillige Standard vorsieht.\n\nDie delegierten Rechtsakte werden nun dem Europäischen Parlament und dem Rat der EU zur Prüfung übermittelt. Die Maßnahmen treten nach Ablauf der Prüfungsfrist von zwei Monaten, die um weitere zwei Monate verlängert werden kann, in Kraft.",
-          "en": "The European Commission has adopted revised European Sustainability Reporting Standards (ESRS) and a voluntary reporting standard for smaller companies. The ESRS cover environmental, social, and governance issues, providing information for investors and stakeholders to understand sustainability-related risks and their impacts on people and the environment.\n\nThe revised standards aim to reduce administrative burdens for EU businesses while maintaining high-quality disclosures. They are part of the “Omnibus I” simplification package, which streamlines sustainability reporting in the EU and reduces the number of companies within the scope of the Corporate Sustainability Reporting Directive (CSRD). The number of mandatory data points has been reduced by over 60%, and the total number of data points by over 70%, which is expected to cut reporting costs per company by more than 30%. The voluntary reporting standard provides a proportionate reference framework for sustainability reporting by smaller companies outside the scope of the CSRD, making it easier for them to respond to sustainability information requests. It also establishes a value chain cap, preventing CSRD-subject companies from requiring more information from their value chain partners than covered by the voluntary standard.\n\nThe delegated acts will now be transmitted to the European Parliament and the Council of the EU for scrutiny. The measures will apply once the scrutiny period of two months, which can be extended by another two months, is over."
-        },
-        "url": "https://finance.ec.europa.eu/news/commission-adopts-revised-sustainability-reporting-standards-reduce-administrative-burdens-eu-2026-07-03_en",
-        "imp": "medium",
-        "adv": [
-          {
-            "f": "PwC",
-            "ti": "Accounting and Reporting Blog: Europäische Kommission verabschiedet überarbeitete ESRS und VS",
-            "url": "https://blogs.pwc.de/de/accounting-and-reporting/article/255687/europaeische-kommission-verabschiedet-ueberarbeitete-esrs-und-vs/",
-            "d": "03.07.2026"
-          }
-        ]
-      },
-      {
-        "d": "06.05.2026",
-        "t": {
-          "de": "Meldung",
-          "en": "News"
-        },
-        "src": "finance.ec.europa.eu",
-        "ti": {
-          "de": "Erläuterungen zur Value Chain Cap der CSRD und zum freiwilligen Nachhaltigkeitsberichtsstandard",
-          "en": "Explanatory Information on CSRD Value Chain Cap and Voluntary Sustainability Reporting Standard"
-        },
-        "sl": "feedback-on-sustainability-reporting-standards-additional-explanatory-informatio",
-        "s": {
-          "de": "Die Europäische Kommission hat Erläuterungen zur neuen „Value Chain Cap“ veröffentlicht, die durch die Omnibus I Richtlinie eingeführt wurde. Diese Begrenzung soll den „Trickle-down-Effekt“ der Corporate Sustainability Reporting Directive (CSRD) reduzieren, indem sie festlegt, wie viele Nachhaltigkeitsinformationen CSRD-pflichtige Unternehmen von ihren Zulieferern anfordern dürfen.\n\nDie Value Chain Cap verbietet es CSRD-Unternehmen, von Unternehmen in ihrer Wertschöpfungskette mit 1.000 oder weniger Mitarbeitern mehr Nachhaltigkeitsinformationen zu verlangen, als im Standard für die freiwillige Nachhaltigkeitsberichterstattung vorgesehen ist. Dieser Standard umfasst zwei Module (Basis- und umfassendes Modul) und kategorisiert Offenlegungen als „notwendig“, „notwendig falls zutreffend“, „freiwillig“ oder „Berücksichtigung bei der Berichterstattung über Sektorinformationen“. Die Value Chain Cap bezieht sich nur auf die als „notwendig“ gekennzeichneten Offenlegungen. Für Unternehmen mit 10 oder weniger Mitarbeitern sind einige dieser „notwendigen“ Offenlegungen als „freiwillig“ eingestuft, um einen stärkeren Schutz zu gewährleisten.\n\nCSRD-pflichtige Unternehmen dürfen zwar weiterhin zusätzliche Informationen anfordern, müssen aber klar kennzeichnen, welche Informationen über die Value Chain Cap hinausgehen und die Zulieferer über ihr gesetzliches Recht informieren, diese zusätzlichen Informationen abzulehnen. Der freiwillige Standard ist nicht verpflichtend für Unternehmen in der Wertschöpfungskette. Es wird erwartet, dass CSRD-Unternehmen nur die Informationen anfordern, die sie tatsächlich benötigen.",
-          "en": "The European Commission has published explanatory information on the new “Value Chain Cap” introduced by the Omnibus I Directive. This cap aims to reduce the “trickle-down effect” of the Corporate Sustainability Reporting Directive (CSRD) by specifying how much sustainability information CSRD-obliged companies can request from their suppliers.\n\nThe Value Chain Cap prohibits CSRD companies from requiring companies in their value chain with 1,000 or fewer employees to provide more sustainability information than what is specified in the voluntary sustainability reporting standard. This standard comprises two modules (basic and comprehensive) and categorizes disclosures as “necessary,” “necessary if applicable,” “voluntary,” or “consideration when reporting sector information.” The Value Chain Cap only applies to disclosures marked as “necessary.” For companies with 10 or fewer employees, some of these “necessary” disclosures are classified as “voluntary” to provide greater protection.\n\nWhile CSRD-obliged companies may still request additional information, they must clearly indicate which information exceeds the Value Chain Cap and inform suppliers of their statutory right to decline providing this additional information. The voluntary standard is not mandatory for companies in the value chain. CSRD companies are expected to request only the information they genuinely need."
-        },
-        "url": "https://finance.ec.europa.eu/news/feedback-sustainability-reporting-standards-additional-explanatory-information-regarding-value-chain-2026-05-06_en",
-        "imp": "high",
-        "adv": [
-          {
-            "f": "PwC",
-            "ti": "Accounting and Reporting Blog: Überarbeitete ESRS: Europäische Kommission legt Entwürfe vor und startet den öffentlichen Feedbackprozess",
-            "url": "https://blogs.pwc.de/de/accounting-and-reporting/article/254500/ueberarbeitete-esrs-europaeische-kommission-legt-entwuerfe-vor-und-startet-den-oeffentlichen-feedbackprozess/",
-            "d": "06.05.2026"
-          }
-        ]
-      },
-      {
-        "d": "06.05.2026",
-        "t": {
-          "de": "Meldung",
-          "en": "News"
-        },
-        "src": "finance.ec.europa.eu",
-        "ti": {
-          "de": "Kommission bittet um Feedback zu überarbeiteten Nachhaltigkeitsberichtsstandards",
-          "en": "Commission seeks feedback on revised sustainability reporting standards"
-        },
-        "sl": "commission-seeks-feedback-on-revised-sustainability-reporting-standards",
-        "s": {
-          "de": "Die Europäische Kommission hat einen Monat lang eine öffentliche Konsultation zu den überarbeiteten Entwürfen der European Sustainability Reporting Standards (ESRS) und einem freiwilligen Berichtsstandard für kleinere Unternehmen gestartet. Ziel ist es, den Verwaltungsaufwand für EU-Unternehmen zu reduzieren und gleichzeitig die Qualität der Nachhaltigkeitsangaben zu erhalten.\n\nDie überarbeiteten ESRS reduzieren die Anzahl der obligatorischen Datenpunkte um über 60 % und die Gesamtzahl der Datenpunkte um über 70 %. Sie sind kürzer, klarer und führen neue Flexibilitäten sowie eine vereinfachte Wesentlichkeitsanalyse ein, was die Berichtskosten pro Unternehmen voraussichtlich um mehr als 30 % senken wird. Der Entwurf des freiwilligen Standards unterstützt Unternehmen, die nicht den obligatorischen CSRD-Anforderungen unterliegen, und führt eine „Wertschöpfungsketten-Obergrenze“ ein, die verhindert, dass CSRD-pflichtige Unternehmen von kleineren Partnern (bis 1000 Mitarbeiter) mehr Informationen verlangen, als im freiwilligen Standard festgelegt ist.\n\nInteressenträger können bis zum 3. Juni Feedback über das „Have-Your-Say“-Portal abgeben. Anschließend wird die Kommission die beiden delegierten Rechtsakte so schnell wie möglich verabschieden, die dann dem Europäischen Parlament und dem Rat zur Prüfung vorgelegt werden, bevor sie in Kraft treten.",
-          "en": "The European Commission has launched a one-month public consultation on the revised draft European Sustainability Reporting Standards (ESRS) and a voluntary reporting standard for smaller companies. The aim is to reduce administrative burden for EU businesses while maintaining the quality of sustainability disclosures.\n\nThe revised ESRS cut mandatory data points by over 60% and total data points by over 70%. They are shorter, clearer, introduce new flexibilities, and simplify the materiality assessment, which is expected to reduce reporting costs per company by more than 30%. The draft voluntary standard supports companies not subject to mandatory CSRD requirements and introduces a “value chain cap,” preventing CSRD-in-scope companies from demanding more information from smaller partners (up to 1000 employees) than set out in the voluntary standard.\n\nStakeholders are invited to provide feedback via the “Have-Your-Say” portal until June 3. The Commission will then adopt the two delegated acts as soon as possible, which will subsequently be transmitted to the European Parliament and the Council for scrutiny before entering into force."
-        },
-        "url": "https://finance.ec.europa.eu/news/commission-seeks-feedback-revised-sustainability-reporting-standards-2026-05-06_en",
-        "imp": "high",
-        "adv": [
-          {
-            "f": "PwC",
-            "ti": "Accounting and Reporting Blog: Überarbeitete ESRS: Europäische Kommission legt Entwürfe vor und startet den öffentlichen Feedbackprozess",
-            "url": "https://blogs.pwc.de/de/accounting-and-reporting/article/254500/ueberarbeitete-esrs-europaeische-kommission-legt-entwuerfe-vor-und-startet-den-oeffentlichen-feedbackprozess/",
-            "d": "06.05.2026"
-          }
-        ]
-      }
-    ],
     "srep": [
       {
         "d": "08.10.2026",
@@ -15703,6 +15780,15 @@
   },
   "praxis": [
     {
+      "d": "09.12.2026",
+      "ti": "Herzogfinanz(.)com: Bafin warnt vor Website und weist auf Identitätsmissbrauch hin",
+      "auth": "BaFin",
+      "src": "bafin.de",
+      "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Verbrauchermitteilung/unerlaubte/2026/meldung_2026_12_09_herzogfinanz.html",
+      "cat": "massnahme",
+      "sum": "Die Finanzaufsicht Bafin warnt vor Angeboten auf der Website herzogfinanz(.)com. Es besteht der Verdacht, dass deren unbekannte Betreiber ohne die erforderliche Erlaubnis bzw. Zulassung Finanz-, Wertpapier- und Kryptowerte-Dienstleistungen anbieten."
+    },
+    {
       "d": "08.12.2026",
       "ti": "MetLife Investment Management GmbH: Bafin warnt vor Identitätsmissbrauch",
       "auth": "BaFin",
@@ -16740,15 +16826,6 @@
       "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Verbrauchermitteilung/unerlaubte/2026/meldung_2026_11_06_klever_beratung.html",
       "cat": "massnahme",
       "sum": "Die Finanzaufsicht Bafin warnt vor Jobangeboten der „Klever Beratung“ als „Mitarbeiter in der Verwaltung im Home Office“ bzw. als „Kaufmännische Assistenz im Homeoffice“, die auf der Website klever-beratung(.)de angeboten werden."
-    },
-    {
-      "d": "06.11.2026",
-      "ti": "landshypotek-bnk(.)com: Bafin warnt vor Website und weist auf mutmaßlichen Identitätsdiebstahl hin",
-      "auth": "BaFin",
-      "src": "bafin.de",
-      "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Verbrauchermitteilung/unerlaubte/2026/meldung_2026_11_06_landshypotek_bnk_com.html",
-      "cat": "massnahme",
-      "sum": "Die Finanzaufsicht Bafin warnt vor Angeboten über die Website landshypotek-bnk(.)com. Nach Erkenntnissen der Bafin werden dort ohne Erlaubnis Bankgeschäfte angeboten."
     }
   ]
 }

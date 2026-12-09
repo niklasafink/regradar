@@ -271,6 +271,36 @@
    "doppelt": [],
    "fmt": 5,
    "model": "google/gemini-2.5-flash"
+  },
+  "2026-12-10": {
+   "window": [
+    "2026-12-09"
+   ],
+   "keys": [
+    "berichtigung-der-delegierten-verordnung-2026-1563-der-kommission-vom-3-juli-2026",
+    "praesentation-dora-in-der-praxis-erkennung-und-behebung-von-anomalien-ikt-bezoge",
+    "praesentation-dora-in-der-praxis-typische-feststellungen-und-wege-zu-mehr-resili",
+    "praesentation-quantum-computing-wie-bereitet-sich-der-finanzsektor-vor"
+   ],
+   "hook": "Die Quantengefahr gilt schon heute: BaFin erwartet bis 30.06.2027 eine PQC-Roadmap",
+   "folge": "Der PQC-Umstieg läuft über den DORA-Rahmen, neue Regeln gibt es nicht. Institute brauchen bis 30.06.2027 eine erste Roadmap, bis Ende 2028 die vollständige Kryptografie-Inventur, kritische Systeme bis Ende 2030 migriert.",
+   "cover": "BaFin: PQC-Roadmap bis 30.06.2027 erwartet",
+   "zeilen": [
+    "BaFin: DORA-Prüfungen finden in allen ausgewählten Prüffeldern Mängel",
+    "BaFin: Erkennungsprozesse zersplittert, Risikoakzeptanzen oft informell",
+    "EU-Amtsblatt: Berichtigung der Delegierten VO 2026/1563 zur ESRS-Vereinfachung"
+   ],
+   "frage": "Wie weit ist Ihre Inventur kryptografischer Verfahren, Zertifikate und Schlüssel bei Dienstleistern?",
+   "top": "praesentation-quantum-computing-wie-bereitet-sich-der-finanzsektor-vor",
+   "kern": {
+    "praesentation-quantum-computing-wie-bereitet-sich-der-finanzsektor-vor": "BaFin integriert den PQC-Umstieg in DORA: Roadmap bis 30.06.2027, Inventur bis Ende 2028, kritische Systeme bis Ende 2030, übrige bis Ende 2035.",
+    "praesentation-dora-in-der-praxis-typische-feststellungen-und-wege-zu-mehr-resili": "BaFin nennt typische DORA-Mängel aus Prüfungen, u. a. bei Zugriffsrechten und Notfalltests; kritische oder wichtige Funktionen werden Pflichtthema.",
+    "praesentation-dora-in-der-praxis-erkennung-und-behebung-von-anomalien-ikt-bezoge": "BaFin erwartet für Anomalien, Vorfälle und Schwachstellen einen definierten Follow-up-Prozess mit Fristen, Eskalation und dokumentierter Risikoakzeptanz.",
+    "berichtigung-der-delegierten-verordnung-2026-1563-der-kommission-vom-3-juli-2026": "Das Amtsblatt veröffentlicht eine Berichtigung der Delegierten VO 2026/1563 zur ESRS-Vereinfachung; welche Stellen geändert wurden, nennt die Meldung nicht."
+   },
+   "doppelt": [],
+   "fmt": 5,
+   "model": "google/gemini-2.5-flash"
   }
  }
 }
