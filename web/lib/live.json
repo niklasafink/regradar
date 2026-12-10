@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T14:39:56Z",
+  "generated_at": "2026-12-10T16:42:52Z",
   "updates": {
     "bcbs": [
       {
@@ -2504,6 +2504,28 @@
         "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/4dokumentation/finma-aufsichtsmitteilungen/20170131-finma-aufsichtsmitteilung-01-2017.pdf",
         "imp": "high",
         "refnum": "Aufsichtsmitteilung 01/2017"
+      }
+    ],
+    "ukmmf": [
+      {
+        "d": "10.12.2026",
+        "t": {
+          "de": "Leitlinien",
+          "en": "Guidelines"
+        },
+        "src": "fca.org.uk",
+        "ti": {
+          "de": "FCA: Aktualisierte Leitlinie zur UK Money Market Fund Regulation – Liquiditätserwartungen (FG26/12)",
+          "en": "FG26/12: Updated Finalised Guidance on the UK Money Market Fund Regulation"
+        },
+        "sl": "fg26-12-updated-finalised-guidance-on-the-uk-money-market-fund-regulation",
+        "s": {
+          "de": "Die FCA hat die aktualisierte Finalised Guidance FG26/12 zur UK Money Market Fund Regulation (MMFR) veröffentlicht. Sie legt fest, dass UK-Geldmarktfonds (MMFs) ausreichend Liquidität für eine angemessene Widerstandsfähigkeit halten sollen. Konkret erwartet die FCA, dass Stable-NAV-MMFs (PD CNAV und LVNAV) mindestens 40 % Weekly Liquid Assets (WLA) halten, VNAV-MMFs mindestens 20 % WLA. Die bisherigen WLA-Mindestanforderungen der MMFR bleiben unverändert. Die Leitlinie ersetzt FG22/3, das aufgehoben wurde, und übernimmt weitgehend dessen übrige Inhalte.\n\nDie ursprünglich in CP23/28 vorgeschlagenen 15 % DLA und 50 % WLA für alle MMF-Typen hat die FCA angepasst. Nahezu alle Antwortenden hatten die 50 % WLA abgelehnt, unter anderem wegen knapper kurzfristiger Sterling-Anlagen zu Quartals- und Jahresenden und wegen der Annahmen im Modell der Bank of England. Weitere Analysen der britischen Behörden deuten laut FCA darauf hin, dass Abflüsse in einigen Szenarien geringer ausfallen könnten als in früheren Stressphasen. Die Leitlinie gilt für in UK domizilierte MMFs, also vor allem für deren Manager.\n\nDie neuen Liquiditätserwartungen sollen UK-MMFs bis zum 1. Februar 2027 erfüllen. Die aus FG22/3 übernommenen Inhalte gelten sofort. Die FCA plant, die finalen Handbook-Regeln und -Leitlinien im ersten Quartal 2027 zu erlassen, mit Umsetzung im dritten Quartal 2027. Die Leitlinie soll zurückgezogen werden, sobald die UK MMFR aufgehoben wird und das neue Regime in Kraft tritt.",
+          "en": "The FCA has published updated Finalised Guidance FG26/12 on the UK Money Market Fund Regulation (MMFR). It sets out the expectation that UK money market funds (MMFs) hold sufficient liquidity for adequate resilience. Specifically, the FCA expects stable NAV MMFs (PD CNAV and LVNAV) to hold at least 40% Weekly Liquid Assets (WLA) and VNAV MMFs at least 20% WLA. The current minimum WLA requirements in the MMFR remain unchanged. The guidance replaces FG22/3, which has been revoked, and largely carries over its other content.\n\nThe FCA has adjusted the 15% DLA and 50% WLA for all MMF types originally proposed in CP23/28. Nearly all respondents disagreed with the 50% WLA, citing among other things limited availability of short-term sterling assets at quarter-end and year-end and the assumptions in the Bank of England modelling. According to the FCA, further analysis by UK authorities indicates that outflows in some scenarios may be lower than in previous stress episodes. The guidance applies to UK domiciled MMFs, i.e. primarily their managers.\n\nUK MMFs are expected to meet the new liquidity expectations by 1 February 2027. The material carried over from FG22/3 applies with immediate effect. The FCA plans to make the final Handbook rules and guidance in Q1 2027, for implementation in Q3 2027. The guidance is to be withdrawn once the UK MMFR is revoked and the new regime takes effect."
+        },
+        "url": "https://www.fca.org.uk/publications/finalised-guidance/fg26-12-updated-finalised-guidance-uk-money-market-fund-regulation",
+        "imp": "high",
+        "refnum": "FG26/12"
       }
     ],
     "csrd": [
@@ -15945,6 +15967,32 @@
       "cat": "rede"
     },
     {
+      "d": "10.12.2026",
+      "ti": "Partners Group Holding AG: Bafin warnt vor Anbieter und weist auf Identitätsmissbrauch zulasten von FINRA und Citadel Securities hin",
+      "auth": "BaFin",
+      "src": "bafin.de",
+      "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Verbrauchermitteilung/unerlaubte/2026/meldung_2026_12_10_partners_group_holding_ag.html",
+      "cat": "massnahme",
+      "sum": "Die Finanzaufsicht Bafin warnt vor Angeboten, die unbekannte Täter über die E-Mail-Adresse „justin.s@finrateam(.)net“ unterbreiten. Nach ihren Erkenntnissen werden darüber ohne Erlaubnis Finanz- und Wertpapierdienstleistungen angeboten."
+    },
+    {
+      "d": "10.12.2026",
+      "ti": "Bafin warnt vor Jobangeboten auf Website hh-beratung(.)com",
+      "auth": "BaFin",
+      "src": "bafin.de",
+      "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Verbrauchermitteilung/unerlaubte/2026/meldung_2026_12_10_hh-beratung.html",
+      "cat": "massnahme",
+      "sum": "Die Bafin warnt davor, Jobangebote als „Kaufmännische Assistenz - Datenerfassung im Homeoffice“ anzunehmen. Diese werden auf der Website hh-beratung(.)com und in Telegram-Chats beworben und vermittelt."
+    },
+    {
+      "d": "10.12.2026",
+      "ti": "ERGO insurance NV",
+      "auth": "BaFin",
+      "src": "bafin.de",
+      "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Bekanntmachungen/21_Namensaenderung/2026_ergo_insurance_nv.html",
+      "cat": "massnahme"
+    },
+    {
       "d": "09.12.2026",
       "ti": "Herzogfinanz(.)com: Bafin warnt vor Website und weist auf Identitätsmissbrauch hin",
       "auth": "BaFin",
@@ -16912,33 +16960,6 @@
       "src": "amla.europa.eu",
       "url": "https://www.amla.europa.eu/news-media/news-articles/delivering-more-consistent-and-risk-based-approach-amlcft-across-europe-rikke-louise-orum-petersen_en",
       "cat": "rede"
-    },
-    {
-      "d": "09.11.2026",
-      "ti": "DF Deutsche Finance Investment GmbH: Bafin macht Sonderbeauftragten zum Geschäftsführer",
-      "auth": "BaFin",
-      "src": "bafin.de",
-      "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Massnahmen/40c_neu_124_WpHG/meldung_2026_11_09_df_deutsche_finance_investment_gmbh.html?cms_expanded=true",
-      "cat": "massnahme",
-      "sum": "Gegenüber der DF Deutsche Finance Investment GmbH ordnet die Bafin an, dass der von ihr im Juni 2026 eingesetzte Sonderbeauftragte künftig die Aufgaben und Befugnisse eines Geschäftsleiters übernimmt."
-    },
-    {
-      "d": "09.11.2026",
-      "ti": "Standard Chartered Bank AG: Bafin setzt Bußgeld fest",
-      "auth": "BaFin",
-      "src": "bafin.de",
-      "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Massnahmen/60b_KWG_84_WpIG_und_57_GwG/meldung_2026_11_09_standard_chartered_bank_ag.html?cms_expanded=true",
-      "cat": "bussgeld",
-      "sum": "Die Finanzaufsicht Bafin hat gegen die Standard Chartered Bank AG ein Bußgeld von 200.000 Euro festgesetzt. Grund dafür ist eine Überschreitung der Großkreditobergrenze."
-    },
-    {
-      "d": "09.11.2026",
-      "ti": "privaninvestment(.)com: Bafin warnt vor Website",
-      "auth": "BaFin",
-      "src": "bafin.de",
-      "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Verbrauchermitteilung/unerlaubte/2026/meldung_2026_11_09_privaninvestment_com.html",
-      "cat": "massnahme",
-      "sum": "Die Finanzaufsicht Bafin warnt vor Angeboten auf der Website privaninvestment(.)com. Es besteht der Verdacht, dass die unbekannten Betreiber dort ohne die erforderliche Erlaubnis Finanzdienstleistungen und Kryptowerte-Dienstleistungen anbieten."
     }
   ]
 }
