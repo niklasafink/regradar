@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T22:15:46Z",
+  "generated_at": "2026-12-10T23:14:23Z",
   "updates": {
     "bcbs": [
       {
@@ -2567,6 +2567,189 @@
         "refnum": "FG26/12"
       }
     ],
+    "taxonomy": [
+      {
+        "d": "10.12.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "esma.europa.eu",
+        "ti": {
+          "de": "ESEF-Taxonomie zu IFRS 18: Implementierungshilfe der ESMA",
+          "en": "IFRS 18 ESEF taxonomy implementation guidance"
+        },
+        "sl": "ifrs-18-esef-taxonomy-implementation-guidance",
+        "s": {
+          "de": "Die ESMA hat eine Implementierungshilfe (Implementation Guidance) zur ESEF-Taxonomie für IFRS 18 veröffentlicht. Sie betrifft die 2025 ESEF-Taxonomie, die im April 2026 zusammen mit einer aktualisierten ESEF Conformance Suite veröffentlicht wurde und die Änderungen aus IFRS 18 (Darstellung und Angaben im Abschluss) enthält. Die Taxonomie bietet getrennte Entry Points für Berichte nach IAS 1 und nach IFRS 18. Das Dokument ist nicht abschließend und begründet nach Angabe der ESMA keine neue Policy.\n\nInhaltlich legt die Guidance fest, wie die Entry Points zu verwenden sind (IG 1): Emittenten sollen den angewendeten Standard (IAS 1 oder IFRS 18) bestimmen und in ihre Erweiterungstaxonomie nur die „element definitions“-Entry Points des jeweiligen Standards importieren, mindestens in der Berichtssprache. „Relationships“-Entry Points dienen nur zum Nachschlagen und dürfen nicht importiert oder referenziert werden. Dateien aus IAS-1- und IFRS-18-Entry-Points dürfen nicht in derselben Erweiterungstaxonomie kombiniert werden, da dasselbe Element sonst Labels und Dokumentation beider Standards erhielte und die IFRS-18-Kategorie nicht zuverlässig erkennbar wäre. Softwareanbieter sollen nur die „element definitions“-Entry Points anbieten und Kombinationen verhindern. IG 2 betrifft die Auswahl von Line-Item-Elementen für die Gewinn- und Verlustrechnung anhand der Guidance-Labels; der Auszug bricht hier ab. Bei der Auswahl von Kernelementen, der Bildung und Beschriftung von Erweiterungselementen und dem Anchoring soll sowohl die Art von Ertrag oder Aufwand als auch die IFRS-18-Kategorie berücksichtigt werden.\n\nAdressiert sind vor allem Emittenten, Abschlussprüfer und Softwareanbieter. IFRS 18 gilt für Berichtszeiträume ab dem 01.01.2027, eine frühere Anwendung ist zulässig. Die ESMA plant 2026 kein Update der ESEF-Taxonomie oder des ESEF Reporting Manual. Die Guidance kann während der Übergangsphase aktualisiert werden; danach prüft die ESMA, welche Teile in das ESEF Reporting Manual übernommen werden.",
+          "en": "ESMA has published implementation guidance on the ESEF taxonomy for IFRS 18. It relates to the 2025 ESEF taxonomy, published in April 2026 together with an updated ESEF Conformance Suite, which incorporates the changes resulting from IFRS 18 Presentation and Disclosure in Financial Statements. The taxonomy provides separate entry points for reporting under IAS 1 and under IFRS 18. According to ESMA, the document is not exhaustive and does not constitute new policy.\n\nThe guidance sets out how to use the entry points (IG 1): issuers should identify the standard they apply (IAS 1 or IFRS 18) and import into their extension taxonomy only the \"element definitions\" entry points of that standard, at least for the language of the report. \"Relationships\" entry points are for browsing only and must not be imported or referenced. Files from IAS 1 and IFRS 18 entry points must not be combined in the same extension taxonomy, because the same element would otherwise carry labels and documentation from both standards and its IFRS 18 category could not be reliably identified. Software vendors are encouraged to offer only the \"element definitions\" entry points and to prevent such combinations. IG 2 addresses the selection of line-item elements for the statement of profit or loss using guidance labels; the excerpt ends there. When selecting core elements, creating and labelling extension elements and applying anchoring, both the nature of the income or expense and its IFRS 18 category are to be considered.\n\nThe guidance is primarily addressed to issuers, auditors and software vendors. IFRS 18 applies to annual reporting periods beginning on or after 01.01.2027, with earlier application permitted. ESMA does not plan to update the ESEF taxonomy or the ESEF Reporting Manual in 2026. The guidance may be updated during the transitional period; afterwards ESMA will assess which parts should be incorporated into the ESEF Reporting Manual."
+        },
+        "url": "https://www.esma.europa.eu/sites/default/files/2026-12/ESMA32-1867552937-3952_IFRS_18_ESEF_taxonomy_implementation_guidance.pdf",
+        "imp": "medium",
+        "refnum": "ESMA32-1867552937-3952"
+      },
+      {
+        "d": "29.10.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "eba.europa.eu",
+        "ti": {
+          "de": "EBA empfiehlt Vereinfachungen bei Taxonomie-Offenlegungen",
+          "en": "EBA advises on targeted simplifications to Taxonomy disclosures"
+        },
+        "sl": "the-eba-advises-on-targeted-simplifications-to-taxonomy-disclosures",
+        "s": {
+          "de": "Die EBA hat auf eine Anfrage der Europäischen Kommission technische Empfehlungen zur Vereinfachung der Taxonomie-Offenlegungspflichten veröffentlicht. Ziel ist es, die Komplexität zu reduzieren und die Nutzbarkeit der offengelegten Informationen von Kreditinstituten und Wertpapierfirmen zu verbessern.\n\nDie Empfehlungen konzentrieren sich auf fünf Bereiche: die Streichung des KPIs für Gebühren und Provisionen sowie des Handelsbuch-KPIs, die Vereinfachung des KPIs für „andere Dienstleistungen“ von Wertpapierfirmen, die Angleichung von Bestandsschutzbestimmungen an die EU-Green-Bond-Verordnung, die Nicht-Einführung des operativen Aufwands-KPIs von Nicht-Finanzunternehmen in die Berechnung der KPIs von Finanzunternehmen sowie die Vereinfachung von Konzernoffenlegungen. Zudem schlägt die EBA gezielte Verbesserungen am Offenlegungsrahmen vor, wie die Harmonisierung von Vorlagen für verschiedene Aktivitäten und die Vereinfachung der Green Asset Ratio-Vorlagen für Kreditinstitute.\n\nDie Empfehlungen sind Teil der EBA-Kampagne „Simplifying to strengthen“ und sollen die Effizienz und Wirksamkeit der EU-Bankenregulierung und -aufsicht verbessern. Sie berücksichtigen Rückmeldungen aus einer öffentlichen Konsultation und wurden in Zusammenarbeit mit ESMA und EIOPA entwickelt.",
+          "en": "The EBA has published technical advice in response to a European Commission request on simplifying Taxonomy disclosure requirements. The aim is to reduce complexity and enhance the usability of information disclosed by credit institutions and investment firms.\n\nThe recommendations focus on five areas: removing the Fees and Commission KPI and the Trading Book KPI, simplifying the 'other services' KPI for investment firms, aligning grandfathering provisions with the EU Green Bond Regulation, not introducing the operational expenditure KPI disclosed by non-financial undertakings into the calculation of financial undertakings' KPIs, and simplifying group disclosures. Additionally, the EBA proposes targeted improvements to the broader disclosure framework, such as harmonizing templates for various activities and simplifying Green Asset Ratio templates for credit institutions.\n\nThe advice is part of the EBA's 'Simplifying to strengthen' campaign, aiming to improve the efficiency and effectiveness of EU banking regulation and supervision. It incorporates feedback from a public consultation and was developed in cooperation with ESMA and EIOPA."
+        },
+        "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-advises-targeted-simplifications-taxonomy-disclosures",
+        "imp": "medium",
+        "adv": [
+          {
+            "f": "PwC",
+            "ti": "Accounting and Reporting Blog: EU-Taxonomie: Europäische Aufsichtsbehörden übermitteln fachliche Stellungnahmen zur Überarbeitung der Berichtspflichten an die Europäische Kommission",
+            "url": "https://blogs.pwc.de/de/accounting-and-reporting/article/257653/eu-taxonomie-europaeische-aufsichtsbehoerden-uebermitteln-fachliche-stellungnahmen-zur-ueberarbeitung-der-berichtspflichten-an-die-europaeische-kommission/",
+            "d": "04.11.2026"
+          }
+        ]
+      },
+      {
+        "d": "01.07.2026",
+        "t": {
+          "de": "Konsultation",
+          "en": "Consultation"
+        },
+        "src": "eiopa.europa.eu",
+        "ti": {
+          "de": "Konsultation zur Überprüfung der Offenlegungspflichten für Versicherungen unter dem Taxonomie-Delegierten Rechtsakt (EIOPA)",
+          "en": "Consultation on the review of insurance disclosures under the Taxonomy Disclosures Delegated Act (EIOPA)"
+        },
+        "sl": "consultation-on-the-review-of-insurance-disclosures-under-the-taxonomy-disclosur",
+        "s": {
+          "de": "Die EIOPA hat eine Konsultation zu vorgeschlagenen Änderungen der Offenlegungspflichten für Versicherungsunternehmen im Rahmen der EU-Taxonomie für ökologisch nachhaltige Aktivitäten durchgeführt. Die Entwürfe zielen darauf ab, die Transparenz zu erhöhen, die Berichterstattung zu vereinfachen und die Taxonomie-bezogenen Berichtspflichten der Versicherer besser an andere Rahmenwerke für nachhaltige Finanzen sowie an die Anforderungen für andere Finanzinstitute anzugleichen.\n\nDiese Änderungen betreffen Versicherungsunternehmen, die unter die EU-Taxonomie fallen. Praktisch bedeutet dies eine Anpassung der Offenlegungspraktiken, um eine konsistentere und vergleichbarere Berichterstattung über nachhaltige Aktivitäten zu gewährleisten. Die Angleichung an andere Finanzrahmenwerke könnte den Compliance-Aufwand durch Harmonisierung reduzieren.\n\nDie Konsultationsfrist endete am 12. August 2026. Die EIOPA hat am 28. August 2026 die Antworten auf die Konsultation veröffentlicht.",
+          "en": "EIOPA has conducted a consultation on proposed changes to insurance corporate disclosure requirements under the EU Taxonomy framework for environmentally sustainable activities. The draft proposals aim to increase transparency, simplify reporting, and better align insurers' Taxonomy-related reporting requirements with other sustainable finance frameworks as well as with requirements applicable to other financial institutions.\n\nThese changes affect insurance undertakings falling under the EU Taxonomy. Practically, this means an adjustment of disclosure practices to ensure more consistent and comparable reporting on sustainable activities. Alignment with other financial frameworks could reduce compliance efforts through harmonization.\n\nThe consultation period ended on August 12, 2026. EIOPA published the responses to the consultation on August 28, 2026."
+        },
+        "url": "https://www.eiopa.europa.eu/consultations/consultation-review-insurance-disclosures-under-taxonomy-disclosures-delegated-act_en",
+        "imp": "low",
+        "deadline": "12.08.2026",
+        "adv": [
+          {
+            "f": "PwC",
+            "ti": "Accounting and Reporting Blog: Konsultationen zur Vereinfachung der EU-Taxonomie",
+            "url": "https://blogs.pwc.de/de/accounting-and-reporting/article/255637/konsultationen-zur-vereinfachung-der-eu-taxonomie/",
+            "d": "02.07.2026"
+          }
+        ]
+      },
+      {
+        "d": "01.07.2026",
+        "t": {
+          "de": "Konsultation",
+          "en": "Consultation"
+        },
+        "src": "eiopa.europa.eu",
+        "ti": {
+          "de": "EIOPA konsultiert Verbesserungen der Unternehmensangaben zur EU-Taxonomie (Versicherung)",
+          "en": "EIOPA consults on enhancements to insurance corporate disclosures under EU Taxonomy for environmentally sustainable activities"
+        },
+        "sl": "eiopa-consults-on-enhancements-to-insurance-corporate-disclosures-under-eu-taxon",
+        "s": {
+          "de": "Die EIOPA konsultiert Vorschläge zur Verbesserung der Unternehmensangaben von Versicherern gemäß der EU-Taxonomie. Ziel ist es, die Transparenz zu erhöhen, die Berichterstattung zu vereinfachen und die Anforderungen besser an andere nachhaltige Finanzrahmen sowie an andere Finanzinstitute anzugleichen.\n\nWesentliche Änderungen umfassen die Überarbeitung des „Underwriting KPI“ für (Rück-)Versicherer, indem der Nenner auf taxonomiekonforme Geschäftsbereiche eingeengt und der KPI in „Adaptation Underwriting KPI“ umbenannt wird. Zudem wird die Einführung eines neuen „Green Insured Activities KPI“ vorgeschlagen, um den Anteil taxonomiekonformer versicherter Aktivitäten zu messen. Dieser KPI würde alle Policen abdecken, die an Unternehmen verkauft werden, die unter die Taxonomie-Verordnung fallen, sowie private Versicherungen für Wohnen und Transport.\n\nDie Konsultation läuft bis zum 12. August 2026. Eine öffentliche Anhörung findet am 16. Juli statt. Die Vorschläge erfolgen auf Anfrage der Europäischen Kommission an die ESAs zur Vereinfachung und Verbesserung des Delegierten Rechtsakts zu Offenlegungen unter der Taxonomie-Verordnung.",
+          "en": "EIOPA is consulting on proposed enhancements to insurance corporate disclosures under the EU Taxonomy framework. The aim is to increase transparency, simplify reporting, and better align requirements with other sustainable finance frameworks and those applicable to other financial institutions.\n\nKey amendments include revising the 'underwriting KPI' for (re)insurers by narrowing the denominator to Taxonomy-eligible lines of business and renaming it to 'Adaptation Underwriting KPI'. Furthermore, the introduction of a new 'Green Insured Activities KPI' is proposed to measure the ratio of Taxonomy-aligned insured activities. This KPI would cover all policies sold to companies reporting under the Taxonomy Regulation, as well as retail insurance policies for housing and transport.\n\nThe consultation period ends on 12 August 2026, with a public hearing scheduled for 16 July. These proposals are in response to a European Commission request to the ESAs for technical advice on simplifying and improving the Disclosures Delegated Act under the Taxonomy Regulation."
+        },
+        "url": "https://www.eiopa.europa.eu/eiopa-consults-enhancements-insurance-corporate-disclosures-under-eu-taxonomy-environmentally-2026-07-01_en",
+        "imp": "medium"
+      },
+      {
+        "d": "24.06.2026",
+        "t": {
+          "de": "Urteil",
+          "en": "Court decision"
+        },
+        "src": "curia.europa.eu",
+        "ti": {
+          "de": "EU-Taxonomie: Gericht annulliert Ausschluss von Geschäftsflugzeugen aus Übergangstätigkeiten (T-77/24)",
+          "en": "EU Taxonomy: Court annuls exclusion of business aviation from transitional activities (T-77/24)"
+        },
+        "sl": "judgment-of-the-general-court-in-case-t-77-24-dassault-aviation-v-commission",
+        "s": {
+          "de": "Das Gericht der Europäischen Union hat den Ausschluss der Herstellung von Luftfahrzeugen für die private oder gewerbliche Geschäftsreiseluftfahrt aus dem Bereich der „Übergangstätigkeiten“ der EU-Taxonomie für nichtig erklärt. Die Kommission hatte diese Luftfahrzeuge aufgrund ihres CO2-Fußabdrucks pro Passagierkilometer von den zum Klimaschutz beitragenden Tätigkeiten ausgeschlossen. Das Gericht stellte fest, dass die Kommission nicht davon ausgehen durfte, dass andere Verkehrsmittel zwangsläufig CO2-arme Alternativen darstellen.\n\nDas Urteil ist relevant für Unternehmen, die in der Herstellung von Geschäftsflugzeugen tätig sind, da sie ihre Aktivitäten nun möglicherweise nicht mehr als nicht taxonomiekonform in ihrer Nachhaltigkeitsberichterstattung ausweisen müssen. Dies könnte sich positiv auf ihren Zugang zu Finanzmitteln auswirken. Das Gericht kritisierte, dass die Kommission ein nicht in der Taxonomie-Verordnung vorgesehenes Kriterium (CO2-Fußabdruck pro Passagierkilometer) angewendet und relevante Aspekte wie die Eignung für nachhaltige Flugkraftstoffe unberücksichtigt gelassen hat.\n\nGegen die Entscheidung des Gerichts kann innerhalb von zwei Monaten und zehn Tagen nach Zustellung ein auf Rechtsfragen beschränktes Rechtsmittel beim Gerichtshof eingelegt werden. Entsteht durch die Nichtigerklärung eine Regelungslücke, hat das betreffende Organ diese zu schließen.",
+          "en": "The General Court of the European Union has annulled the exclusion of the manufacture of aircraft intended for private or commercial business aviation from the scope of 'transitional activities' under the EU taxonomy. The Commission had excluded these aircraft from activities contributing to climate change mitigation based on their CO2 footprint per passenger-kilometre. The Court found that the Commission could not assume that other modes of transport necessarily constitute low-CO2 alternatives.\n\nThis judgment is relevant for companies involved in the manufacture of business aircraft, as they may no longer be required to report their activities as non-taxonomy-aligned in their sustainability reporting. This could positively impact their access to finance. The Court criticised the Commission for applying a criterion not provided for in the Taxonomy Regulation (CO2 footprint per passenger-kilometre) and for failing to consider relevant aspects such as the suitability for sustainable aviation fuels.\n\nAn appeal on points of law may be lodged with the Court of Justice within two months and ten days of notification of the decision. If the annulment creates a regulatory gap, the institution concerned must fill it."
+        },
+        "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2026-06/cp260091de.pdf",
+        "imp": "low",
+        "refnum": "T-77/24"
+      },
+      {
+        "d": "17.03.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "finance.ec.europa.eu",
+        "ti": {
+          "de": "Kommission bittet um Feedback zur Überarbeitung der Kriterien für nachhaltige Wirtschaftsaktivitäten",
+          "en": "Commission seeks feedback on revision of criteria for sustainable economic activities"
+        },
+        "sl": "commission-seeks-feedback-on-revision-of-criteria-for-sustainable-economic-activ",
+        "s": {
+          "de": "Die Europäische Kommission hat Entwürfe zur Überarbeitung der technischen Bewertungskriterien der EU-Taxonomie veröffentlicht. Ziel ist es, das Rahmenwerk zu vereinfachen, die Anwendung zu erleichtern und die Kriterien an aktuelle EU-Gesetzgebung sowie technologische Fortschritte anzupassen.\n\nDie Änderungen betreffen die meisten Aktivitäten der Klima- und Umwelt-Delegierten Rechtsakte, darunter Forstwirtschaft, Umweltschutz, Fertigung, Energie, Verkehr und Bauwesen. Auch die generischen „Do no significant harm“-Anhänge sind betroffen. Dies soll die Akzeptanz der Taxonomie fördern, den Zugang zu grünen Finanzierungen verbessern und die Markttransparenz durch klarere Offenlegungen erhöhen.\n\nInteressenträger können bis zum 14. April Rückmeldungen zu den Entwürfen geben. Die Kommission plant, die überarbeiteten Kriterien bis zum Sommer zu verabschieden.",
+          "en": "The European Commission has published draft revisions to the technical screening criteria of the EU Taxonomy. The aim is to simplify the framework, make it easier to use, and align the criteria with updated EU legislation and technological advancements.\n\nThe changes cover most activities under the Climate and Environmental Delegated Acts, including forestry, environmental protection, manufacturing, energy, transport, and construction. The generic 'do no significant harm' appendices are also affected. This is intended to boost taxonomy adoption, improve access to green finance, and enhance market transparency through clearer disclosures.\n\nStakeholders can provide feedback on the drafts until April 14. The Commission plans to adopt the revised criteria by the summer."
+        },
+        "url": "https://finance.ec.europa.eu/news/commission-seeks-feedback-revision-criteria-sustainable-economic-activities-2026-03-17_en",
+        "imp": "medium",
+        "adv": [
+          {
+            "f": "PwC",
+            "ti": "Accounting and Reporting Blog: EU-Taxonomie: Öffentliches Feedback zur Anpassung des Klima- und Umweltrechtsakts",
+            "url": "https://blogs.pwc.de/de/accounting-and-reporting/article/253721/eu-taxonomie-oeffentliches-feedback-zur-anpassung-des-klima-und-umweltrechtsakts/",
+            "d": "19.03.2026"
+          }
+        ]
+      }
+    ],
+    "ukdss": [
+      {
+        "d": "10.12.2026",
+        "t": {
+          "de": "Verordnung",
+          "en": "Regulation"
+        },
+        "src": "legislation.gov.uk",
+        "ti": {
+          "de": "UK: Änderung der Digital Securities Sandbox Regulations (S.I. 2026/1302)",
+          "en": "UK: Digital Securities Sandbox (Amendment) Regulations 2026 (S.I. 2026/1302)"
+        },
+        "sl": "the-financial-services-and-markets-act-2023-digital-securities-sandbox-amendment",
+        "s": {
+          "de": "Das HM Treasury ändert mit der Statutory Instrument 2026 No. 1302 die Digital Securities Sandbox Regulations 2023 (S.I. 2023/1398), die auf Grundlage des Financial Services and Markets Act 2023 die „Digital Securities Sandbox“ (DSS) zur Erprobung neuer Technologien bei Finanzmarktinfrastruktur-Tätigkeiten einrichten. Regulation 13 wird so geändert, dass die FMI-Sandbox nicht 2029, sondern 2032 endet. Zudem wird Regulation 6(1)(c) ergänzt: Weitere Bestimmungen in einschlägigen Rechtsakten, die auf modifizierte Vorschriften verweisen, gelten insoweit als entsprechend modifiziert.\n\nInhaltlich erweitert die Änderungsverordnung die Anlage (Schedule) mit den Modifikationen bestehender Gesetze. Teil 1 nennt nun zusätzlich die Teile 7 bis 19, die Modifikationen unter anderem der Government Stock Regulations 2004, der Financial Markets and Insolvency (Settlement Finality) Regulations 1999, der Payment Services Regulations 2017, des Companies Act 1989, des Insolvency Act 1986 und des National Debt Act 1870 enthalten. Im Teil 2 (UK CSDR) wird u. a. die Definition des „securities settlement system“ so gefasst, dass sie Systeme digitaler Wertpapierverwahrer im Rahmen der Sandbox einschließt, unabhängig von einer Designation nach den Settlement Finality Regulations; auch Aufzeichnungen mittels DLT gelten als „book-entry form“. Weitere Anpassungen betreffen FSMA 2000 (section 168, Ermittlungsbefugnisse gegenüber Sandbox-Teilnehmern) und die Uncertificated Securities Regulations 2001 (u. a. Register, Anweisungen und Mitteilungen, die mit der in der Sandbox zugelassenen Technologie erzeugt werden).\n\nRelevant ist dies für Unternehmen, die an der Digital Securities Sandbox teilnehmen oder eine Teilnahme erwägen, etwa als digitale Wertpapierverwahrer oder Betreiber von Abwicklungssystemen mit DLT. Der Text des Auszugs sagt zu Teil 7 nur, dass bestimmte Vorschriften der Government Stock Regulations 2004 unter Bedingungen als nicht anwendbar behandelt werden; der Auszug bricht dort ab.\n\nDie Verordnung wurde am 09.12.2026 erlassen, am 10.12.2026 dem Parlament vorgelegt und tritt am 31.12.2026 in Kraft. Sie gilt für England und Wales, Schottland und Nordirland.",
+          "en": "HM Treasury amends the Digital Securities Sandbox Regulations 2023 (S.I. 2023/1398) through Statutory Instrument 2026 No. 1302. These regulations, made under the Financial Services and Markets Act 2023, establish the Digital Securities Sandbox (DSS) for testing developing technology in financial market infrastructure activities. Regulation 13 is amended so that the FMI sandbox terminates in 2032 instead of 2029. Regulation 6(1)(c) is also supplemented: other provisions in relevant enactments that refer to modified provisions are treated as modified accordingly.\n\nThe amendments also extend the Schedule with modifications of existing legislation. Part 1 now additionally lists Parts 7 to 19, which contain modifications of, among others, the Government Stock Regulations 2004, the Financial Markets and Insolvency (Settlement Finality) Regulations 1999, the Payment Services Regulations 2017, the Companies Act 1989, the Insolvency Act 1986 and the National Debt Act 1870. In Part 2 (UK CSDR), the definition of \"securities settlement system\" is modified to include systems operated by a digital securities depository within the sandbox arrangements, irrespective of a designation under the Settlement Finality Regulations; recording using DLT is also treated as \"book-entry form\". Further adjustments concern FSMA 2000 (section 168, investigatory powers regarding sandbox participants) and the Uncertificated Securities Regulations 2001 (including registers, instructions and notices generated using the technology permitted in the sandbox).\n\nThis is relevant for firms participating in, or considering participation in, the Digital Securities Sandbox, for example as digital securities depositories or operators of settlement systems using DLT. As to Part 7, the extract only states that certain provisions of the Government Stock Regulations 2004 are treated as disapplied subject to conditions; the extract breaks off there.\n\nThe Regulations were made on 09.12.2026, laid before Parliament on 10.12.2026 and come into force on 31.12.2026. They extend to England and Wales, Scotland and Northern Ireland."
+        },
+        "url": "https://www.legislation.gov.uk/uksi/2026/1302/made",
+        "imp": "medium"
+      },
+      {
+        "d": "07.12.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "bankofengland.co.uk",
+        "ti": {
+          "de": "Fahrplan zum künftigen britischen Regime für Wertpapierabwicklung (vom DSS zum permanenten Regime)",
+          "en": "A pathway to the UK's future settlement regime"
+        },
+        "sl": "a-pathway-to-the-uk-s-future-settlement-regime",
+        "s": {
+          "de": "Die Bank of England veröffentlicht gemeinsam mit FCA und HM Treasury (\"UK authorities\") einen Fahrplan vom Digital Securities Sandbox (DSS) zu einem dauerhaften, technologieneutralen Regime für Wertpapierabwicklung. Ziel ist, dass Unternehmen ab Mitte 2028 Abwicklungssysteme für tokenisierte Assets unter einem permanenten Regulierungsrahmen betreiben können. Das Regime soll herkömmliche und neue Technologien (u. a. DLT-basierte Modelle) abdecken und Betriebsstabilität, solides Risikomanagement, Settlement Finality und Rechtssicherheit beim Eigentum wahren. Mögliche Reformbereiche sind u. a. Anwendungsbereich und Regulierungsperimeter, Zulassung von Abwicklungs-, Notar- und zentralen Kontoführungsdiensten, verhältnismäßige Anwendung der Anforderungen, digitale Emission und Eigentumsnachweise, Aufsichts- und Betriebsanforderungen, Verknüpfungen und Interoperabilität sowie Abwicklungsvermögenswerte und Geldlösungen.\n\nRelevant ist die Veröffentlichung für Zentralverwahrer (CSDs), neue Marktinfrastrukturanbieter und Unternehmen, die tokenisierte Wertpapiere im UK emittieren oder abwickeln wollen. Im DSS haben drei Unternehmen die nötigen Genehmigungen erhalten, 15 weitere wurden aufgenommen. Bis Ende 2027 soll die neue Stufe \"authorisation launchpad\" Unternehmen, die den späteren Standards entsprechende Anforderungen erfüllen, unbegrenzte Aktivität in zentralen Märkten erlauben. Eine optionale Stufe \"live accelerator\" und ein vereinfachtes Stufenmodell sind ebenfalls vorgesehen. Die DSS-Teilnahme wird bei einem Zulassungsantrag berücksichtigt; Unternehmen im Launchpad müssen bereits erfüllte Anforderungen nicht erneut nachweisen.\n\nDas DSS wird ab Januar 2029 um drei Jahre verlängert. Die Branchenbeteiligung beginnt Anfang 2027, im Frühjahr 2027 folgt ein Call for Input. Bis Ende 2027 soll HM Treasury seine politischen Absichten darlegen, und Bank of England und FCA sollen zu ihren Regeln konsultieren. Der endgültige Ansatz für Gesetzes- und Regelrahmen soll bis Mitte 2028 feststehen; der Zeitplan steht unter dem Vorbehalt der nötigen parlamentarischen Zeit. Nach Inkrafttreten ist für bestehende CSDs eine Umsetzungsfrist und für neue Unternehmen eine Aufbauphase vorgesehen.",
+          "en": "The Bank of England, together with the FCA and HM Treasury (the \"UK authorities\"), sets out a pathway from the Digital Securities Sandbox (DSS) to a permanent, technology-neutral securities settlement regime. The aim is for firms to operate settlement systems for tokenised assets under a permanent regulatory regime from mid-2028. The regime is to cover traditional and emerging technologies (including DLT-based models) while preserving operational resilience, sound risk management, settlement finality and certainty of ownership. Potential reform areas include scope and regulatory perimeter, authorisation of settlement, notary and central maintenance services, proportionate application of requirements, digital issuance and ownership records, prudential and operational requirements, links, interoperability and access, and settlement assets and cash arrangements.\n\nThe publication is relevant to central securities depositories (CSDs), new market infrastructure providers and firms that wish to issue or settle tokenised securities in the UK. In the DSS, three firms have received the necessary approvals and 15 further firms have been accepted. By the end of 2027, the new \"authorisation launchpad\" stage is to allow firms meeting standards equivalent to those of the future regime to operate without limits in key markets. An optional \"live accelerator\" stage and a simplified progression framework are also planned. DSS participation will be taken into account in authorisation applications; firms in the launchpad will not need to resubmit evidence for requirements already met.\n\nThe DSS will be extended by three years from January 2029. Industry engagement begins in early 2027, with a Call for Input in spring 2027. By the end of 2027, HM Treasury is to set out its policy intentions and the Bank and FCA are to consult on their rules. The final approach to the legislative and rule framework is targeted for mid-2028, subject to securing the necessary Parliamentary time. After the regime comes into force, existing CSDs will have an implementation period and new firms a mobilisation period."
+        },
+        "url": "https://www.bankofengland.co.uk/payments/payments-innovation/innovation-in-wholesale-markets/a-pathway-to-the-uks-future-settlement-regime",
+        "imp": "medium"
+      }
+    ],
     "csrd": [
       {
         "d": "09.12.2026",
@@ -3807,27 +3990,6 @@
         "refnum": "Ra 2024/02/0233"
       }
     ],
-    "ukdss": [
-      {
-        "d": "07.12.2026",
-        "t": {
-          "de": "Meldung",
-          "en": "News"
-        },
-        "src": "bankofengland.co.uk",
-        "ti": {
-          "de": "Fahrplan zum künftigen britischen Regime für Wertpapierabwicklung (vom DSS zum permanenten Regime)",
-          "en": "A pathway to the UK's future settlement regime"
-        },
-        "sl": "a-pathway-to-the-uk-s-future-settlement-regime",
-        "s": {
-          "de": "Die Bank of England veröffentlicht gemeinsam mit FCA und HM Treasury (\"UK authorities\") einen Fahrplan vom Digital Securities Sandbox (DSS) zu einem dauerhaften, technologieneutralen Regime für Wertpapierabwicklung. Ziel ist, dass Unternehmen ab Mitte 2028 Abwicklungssysteme für tokenisierte Assets unter einem permanenten Regulierungsrahmen betreiben können. Das Regime soll herkömmliche und neue Technologien (u. a. DLT-basierte Modelle) abdecken und Betriebsstabilität, solides Risikomanagement, Settlement Finality und Rechtssicherheit beim Eigentum wahren. Mögliche Reformbereiche sind u. a. Anwendungsbereich und Regulierungsperimeter, Zulassung von Abwicklungs-, Notar- und zentralen Kontoführungsdiensten, verhältnismäßige Anwendung der Anforderungen, digitale Emission und Eigentumsnachweise, Aufsichts- und Betriebsanforderungen, Verknüpfungen und Interoperabilität sowie Abwicklungsvermögenswerte und Geldlösungen.\n\nRelevant ist die Veröffentlichung für Zentralverwahrer (CSDs), neue Marktinfrastrukturanbieter und Unternehmen, die tokenisierte Wertpapiere im UK emittieren oder abwickeln wollen. Im DSS haben drei Unternehmen die nötigen Genehmigungen erhalten, 15 weitere wurden aufgenommen. Bis Ende 2027 soll die neue Stufe \"authorisation launchpad\" Unternehmen, die den späteren Standards entsprechende Anforderungen erfüllen, unbegrenzte Aktivität in zentralen Märkten erlauben. Eine optionale Stufe \"live accelerator\" und ein vereinfachtes Stufenmodell sind ebenfalls vorgesehen. Die DSS-Teilnahme wird bei einem Zulassungsantrag berücksichtigt; Unternehmen im Launchpad müssen bereits erfüllte Anforderungen nicht erneut nachweisen.\n\nDas DSS wird ab Januar 2029 um drei Jahre verlängert. Die Branchenbeteiligung beginnt Anfang 2027, im Frühjahr 2027 folgt ein Call for Input. Bis Ende 2027 soll HM Treasury seine politischen Absichten darlegen, und Bank of England und FCA sollen zu ihren Regeln konsultieren. Der endgültige Ansatz für Gesetzes- und Regelrahmen soll bis Mitte 2028 feststehen; der Zeitplan steht unter dem Vorbehalt der nötigen parlamentarischen Zeit. Nach Inkrafttreten ist für bestehende CSDs eine Umsetzungsfrist und für neue Unternehmen eine Aufbauphase vorgesehen.",
-          "en": "The Bank of England, together with the FCA and HM Treasury (the \"UK authorities\"), sets out a pathway from the Digital Securities Sandbox (DSS) to a permanent, technology-neutral securities settlement regime. The aim is for firms to operate settlement systems for tokenised assets under a permanent regulatory regime from mid-2028. The regime is to cover traditional and emerging technologies (including DLT-based models) while preserving operational resilience, sound risk management, settlement finality and certainty of ownership. Potential reform areas include scope and regulatory perimeter, authorisation of settlement, notary and central maintenance services, proportionate application of requirements, digital issuance and ownership records, prudential and operational requirements, links, interoperability and access, and settlement assets and cash arrangements.\n\nThe publication is relevant to central securities depositories (CSDs), new market infrastructure providers and firms that wish to issue or settle tokenised securities in the UK. In the DSS, three firms have received the necessary approvals and 15 further firms have been accepted. By the end of 2027, the new \"authorisation launchpad\" stage is to allow firms meeting standards equivalent to those of the future regime to operate without limits in key markets. An optional \"live accelerator\" stage and a simplified progression framework are also planned. DSS participation will be taken into account in authorisation applications; firms in the launchpad will not need to resubmit evidence for requirements already met.\n\nThe DSS will be extended by three years from January 2029. Industry engagement begins in early 2027, with a Call for Input in spring 2027. By the end of 2027, HM Treasury is to set out its policy intentions and the Bank and FCA are to consult on their rules. The final approach to the legislative and rule framework is targeted for mid-2028, subject to securing the necessary Parliamentary time. After the regime comes into force, existing CSDs will have an implementation period and new firms a mobilisation period."
-        },
-        "url": "https://www.bankofengland.co.uk/payments/payments-innovation/innovation-in-wholesale-markets/a-pathway-to-the-uks-future-settlement-regime",
-        "imp": "medium"
-      }
-    ],
     "sanctions": [
       {
         "d": "07.12.2026",
@@ -4687,26 +4849,6 @@
         "url": "https://www.eiopa.europa.eu/consultations/consultation-assessment-prudential-treatment-under-solvency-ii-adaptation-measures-natcat-insurance_en",
         "imp": "medium",
         "deadline": "17.04.2026"
-      },
-      {
-        "d": "03.02.2026",
-        "t": {
-          "de": "Konsultation",
-          "en": "Consultation"
-        },
-        "src": "eiopa.europa.eu",
-        "ti": {
-          "de": "Konsultation zur Aufsichtserklärung für (Rück-)Versicherer und Private Equity",
-          "en": "Consultation on Supervisory Statement for (Re-)Insurance Undertakings and Private Equity"
-        },
-        "sl": "consultation-on-supervisory-statement-on-the-authorisation-and-ongoing-supervisi",
-        "s": {
-          "de": "Die EIOPA konsultiert eine Aufsichtserklärung zur Genehmigung und laufenden Beaufsichtigung von (Rück-)Versicherungsunternehmen im Zusammenhang mit Private-Equity-Firmen. Ziel ist es, die spezifische Art und die Risiken dieser Unternehmen zu berücksichtigen, um Risiken zu adressieren und eine hochwertige sowie konvergente Aufsicht zu gewährleisten.\n\nDie Erklärung legt aufsichtsrechtliche Erwartungen für den Erwerb qualifizierter Beteiligungen, Portfolioübertragungen und Fusionen sowie für die laufende Aufsicht fest. Sie richtet sich an europäische Aufsichtsbehörden und soll im Einklang mit den Grundsätzen einer risikobasierten und verhältnismäßigen Aufsicht angewendet werden.\n\nDie Konsultationsfrist endete am 30.04.2026.",
-          "en": "EIOPA is consulting on a supervisory statement concerning the authorisation and ongoing supervision of (re-)insurance undertakings related to private equity firms. The aim is to address the specific nature and risks of these entities, ensuring high-quality and convergent supervision.\n\nThe statement sets out supervisory expectations for acquisitions of qualifying holdings, portfolio transfers, and mergers, as well as for ongoing supervision. It is intended to be applied by European supervisory authorities in line with the principles of risk-based and proportionate supervision.\n\nThe consultation period closed on 30 April 2026."
-        },
-        "url": "https://www.eiopa.europa.eu/consultations/consultation-supervisory-statement-authorisation-and-ongoing-supervision-re-insurance-undertakings_en",
-        "imp": "low",
-        "deadline": "30.04.2026"
       }
     ],
     "chbankrs": [
@@ -10418,129 +10560,6 @@
         },
         "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Auslegungsentscheidung/VA/ae_140218_hinweise_emir_va.html",
         "imp": "medium"
-      }
-    ],
-    "taxonomy": [
-      {
-        "d": "29.10.2026",
-        "t": {
-          "de": "Meldung",
-          "en": "News"
-        },
-        "src": "eba.europa.eu",
-        "ti": {
-          "de": "EBA empfiehlt Vereinfachungen bei Taxonomie-Offenlegungen",
-          "en": "EBA advises on targeted simplifications to Taxonomy disclosures"
-        },
-        "sl": "the-eba-advises-on-targeted-simplifications-to-taxonomy-disclosures",
-        "s": {
-          "de": "Die EBA hat auf eine Anfrage der Europäischen Kommission technische Empfehlungen zur Vereinfachung der Taxonomie-Offenlegungspflichten veröffentlicht. Ziel ist es, die Komplexität zu reduzieren und die Nutzbarkeit der offengelegten Informationen von Kreditinstituten und Wertpapierfirmen zu verbessern.\n\nDie Empfehlungen konzentrieren sich auf fünf Bereiche: die Streichung des KPIs für Gebühren und Provisionen sowie des Handelsbuch-KPIs, die Vereinfachung des KPIs für „andere Dienstleistungen“ von Wertpapierfirmen, die Angleichung von Bestandsschutzbestimmungen an die EU-Green-Bond-Verordnung, die Nicht-Einführung des operativen Aufwands-KPIs von Nicht-Finanzunternehmen in die Berechnung der KPIs von Finanzunternehmen sowie die Vereinfachung von Konzernoffenlegungen. Zudem schlägt die EBA gezielte Verbesserungen am Offenlegungsrahmen vor, wie die Harmonisierung von Vorlagen für verschiedene Aktivitäten und die Vereinfachung der Green Asset Ratio-Vorlagen für Kreditinstitute.\n\nDie Empfehlungen sind Teil der EBA-Kampagne „Simplifying to strengthen“ und sollen die Effizienz und Wirksamkeit der EU-Bankenregulierung und -aufsicht verbessern. Sie berücksichtigen Rückmeldungen aus einer öffentlichen Konsultation und wurden in Zusammenarbeit mit ESMA und EIOPA entwickelt.",
-          "en": "The EBA has published technical advice in response to a European Commission request on simplifying Taxonomy disclosure requirements. The aim is to reduce complexity and enhance the usability of information disclosed by credit institutions and investment firms.\n\nThe recommendations focus on five areas: removing the Fees and Commission KPI and the Trading Book KPI, simplifying the 'other services' KPI for investment firms, aligning grandfathering provisions with the EU Green Bond Regulation, not introducing the operational expenditure KPI disclosed by non-financial undertakings into the calculation of financial undertakings' KPIs, and simplifying group disclosures. Additionally, the EBA proposes targeted improvements to the broader disclosure framework, such as harmonizing templates for various activities and simplifying Green Asset Ratio templates for credit institutions.\n\nThe advice is part of the EBA's 'Simplifying to strengthen' campaign, aiming to improve the efficiency and effectiveness of EU banking regulation and supervision. It incorporates feedback from a public consultation and was developed in cooperation with ESMA and EIOPA."
-        },
-        "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-advises-targeted-simplifications-taxonomy-disclosures",
-        "imp": "medium",
-        "adv": [
-          {
-            "f": "PwC",
-            "ti": "Accounting and Reporting Blog: EU-Taxonomie: Europäische Aufsichtsbehörden übermitteln fachliche Stellungnahmen zur Überarbeitung der Berichtspflichten an die Europäische Kommission",
-            "url": "https://blogs.pwc.de/de/accounting-and-reporting/article/257653/eu-taxonomie-europaeische-aufsichtsbehoerden-uebermitteln-fachliche-stellungnahmen-zur-ueberarbeitung-der-berichtspflichten-an-die-europaeische-kommission/",
-            "d": "04.11.2026"
-          }
-        ]
-      },
-      {
-        "d": "01.07.2026",
-        "t": {
-          "de": "Konsultation",
-          "en": "Consultation"
-        },
-        "src": "eiopa.europa.eu",
-        "ti": {
-          "de": "Konsultation zur Überprüfung der Offenlegungspflichten für Versicherungen unter dem Taxonomie-Delegierten Rechtsakt (EIOPA)",
-          "en": "Consultation on the review of insurance disclosures under the Taxonomy Disclosures Delegated Act (EIOPA)"
-        },
-        "sl": "consultation-on-the-review-of-insurance-disclosures-under-the-taxonomy-disclosur",
-        "s": {
-          "de": "Die EIOPA hat eine Konsultation zu vorgeschlagenen Änderungen der Offenlegungspflichten für Versicherungsunternehmen im Rahmen der EU-Taxonomie für ökologisch nachhaltige Aktivitäten durchgeführt. Die Entwürfe zielen darauf ab, die Transparenz zu erhöhen, die Berichterstattung zu vereinfachen und die Taxonomie-bezogenen Berichtspflichten der Versicherer besser an andere Rahmenwerke für nachhaltige Finanzen sowie an die Anforderungen für andere Finanzinstitute anzugleichen.\n\nDiese Änderungen betreffen Versicherungsunternehmen, die unter die EU-Taxonomie fallen. Praktisch bedeutet dies eine Anpassung der Offenlegungspraktiken, um eine konsistentere und vergleichbarere Berichterstattung über nachhaltige Aktivitäten zu gewährleisten. Die Angleichung an andere Finanzrahmenwerke könnte den Compliance-Aufwand durch Harmonisierung reduzieren.\n\nDie Konsultationsfrist endete am 12. August 2026. Die EIOPA hat am 28. August 2026 die Antworten auf die Konsultation veröffentlicht.",
-          "en": "EIOPA has conducted a consultation on proposed changes to insurance corporate disclosure requirements under the EU Taxonomy framework for environmentally sustainable activities. The draft proposals aim to increase transparency, simplify reporting, and better align insurers' Taxonomy-related reporting requirements with other sustainable finance frameworks as well as with requirements applicable to other financial institutions.\n\nThese changes affect insurance undertakings falling under the EU Taxonomy. Practically, this means an adjustment of disclosure practices to ensure more consistent and comparable reporting on sustainable activities. Alignment with other financial frameworks could reduce compliance efforts through harmonization.\n\nThe consultation period ended on August 12, 2026. EIOPA published the responses to the consultation on August 28, 2026."
-        },
-        "url": "https://www.eiopa.europa.eu/consultations/consultation-review-insurance-disclosures-under-taxonomy-disclosures-delegated-act_en",
-        "imp": "low",
-        "deadline": "12.08.2026",
-        "adv": [
-          {
-            "f": "PwC",
-            "ti": "Accounting and Reporting Blog: Konsultationen zur Vereinfachung der EU-Taxonomie",
-            "url": "https://blogs.pwc.de/de/accounting-and-reporting/article/255637/konsultationen-zur-vereinfachung-der-eu-taxonomie/",
-            "d": "02.07.2026"
-          }
-        ]
-      },
-      {
-        "d": "01.07.2026",
-        "t": {
-          "de": "Konsultation",
-          "en": "Consultation"
-        },
-        "src": "eiopa.europa.eu",
-        "ti": {
-          "de": "EIOPA konsultiert Verbesserungen der Unternehmensangaben zur EU-Taxonomie (Versicherung)",
-          "en": "EIOPA consults on enhancements to insurance corporate disclosures under EU Taxonomy for environmentally sustainable activities"
-        },
-        "sl": "eiopa-consults-on-enhancements-to-insurance-corporate-disclosures-under-eu-taxon",
-        "s": {
-          "de": "Die EIOPA konsultiert Vorschläge zur Verbesserung der Unternehmensangaben von Versicherern gemäß der EU-Taxonomie. Ziel ist es, die Transparenz zu erhöhen, die Berichterstattung zu vereinfachen und die Anforderungen besser an andere nachhaltige Finanzrahmen sowie an andere Finanzinstitute anzugleichen.\n\nWesentliche Änderungen umfassen die Überarbeitung des „Underwriting KPI“ für (Rück-)Versicherer, indem der Nenner auf taxonomiekonforme Geschäftsbereiche eingeengt und der KPI in „Adaptation Underwriting KPI“ umbenannt wird. Zudem wird die Einführung eines neuen „Green Insured Activities KPI“ vorgeschlagen, um den Anteil taxonomiekonformer versicherter Aktivitäten zu messen. Dieser KPI würde alle Policen abdecken, die an Unternehmen verkauft werden, die unter die Taxonomie-Verordnung fallen, sowie private Versicherungen für Wohnen und Transport.\n\nDie Konsultation läuft bis zum 12. August 2026. Eine öffentliche Anhörung findet am 16. Juli statt. Die Vorschläge erfolgen auf Anfrage der Europäischen Kommission an die ESAs zur Vereinfachung und Verbesserung des Delegierten Rechtsakts zu Offenlegungen unter der Taxonomie-Verordnung.",
-          "en": "EIOPA is consulting on proposed enhancements to insurance corporate disclosures under the EU Taxonomy framework. The aim is to increase transparency, simplify reporting, and better align requirements with other sustainable finance frameworks and those applicable to other financial institutions.\n\nKey amendments include revising the 'underwriting KPI' for (re)insurers by narrowing the denominator to Taxonomy-eligible lines of business and renaming it to 'Adaptation Underwriting KPI'. Furthermore, the introduction of a new 'Green Insured Activities KPI' is proposed to measure the ratio of Taxonomy-aligned insured activities. This KPI would cover all policies sold to companies reporting under the Taxonomy Regulation, as well as retail insurance policies for housing and transport.\n\nThe consultation period ends on 12 August 2026, with a public hearing scheduled for 16 July. These proposals are in response to a European Commission request to the ESAs for technical advice on simplifying and improving the Disclosures Delegated Act under the Taxonomy Regulation."
-        },
-        "url": "https://www.eiopa.europa.eu/eiopa-consults-enhancements-insurance-corporate-disclosures-under-eu-taxonomy-environmentally-2026-07-01_en",
-        "imp": "medium"
-      },
-      {
-        "d": "24.06.2026",
-        "t": {
-          "de": "Urteil",
-          "en": "Court decision"
-        },
-        "src": "curia.europa.eu",
-        "ti": {
-          "de": "EU-Taxonomie: Gericht annulliert Ausschluss von Geschäftsflugzeugen aus Übergangstätigkeiten (T-77/24)",
-          "en": "EU Taxonomy: Court annuls exclusion of business aviation from transitional activities (T-77/24)"
-        },
-        "sl": "judgment-of-the-general-court-in-case-t-77-24-dassault-aviation-v-commission",
-        "s": {
-          "de": "Das Gericht der Europäischen Union hat den Ausschluss der Herstellung von Luftfahrzeugen für die private oder gewerbliche Geschäftsreiseluftfahrt aus dem Bereich der „Übergangstätigkeiten“ der EU-Taxonomie für nichtig erklärt. Die Kommission hatte diese Luftfahrzeuge aufgrund ihres CO2-Fußabdrucks pro Passagierkilometer von den zum Klimaschutz beitragenden Tätigkeiten ausgeschlossen. Das Gericht stellte fest, dass die Kommission nicht davon ausgehen durfte, dass andere Verkehrsmittel zwangsläufig CO2-arme Alternativen darstellen.\n\nDas Urteil ist relevant für Unternehmen, die in der Herstellung von Geschäftsflugzeugen tätig sind, da sie ihre Aktivitäten nun möglicherweise nicht mehr als nicht taxonomiekonform in ihrer Nachhaltigkeitsberichterstattung ausweisen müssen. Dies könnte sich positiv auf ihren Zugang zu Finanzmitteln auswirken. Das Gericht kritisierte, dass die Kommission ein nicht in der Taxonomie-Verordnung vorgesehenes Kriterium (CO2-Fußabdruck pro Passagierkilometer) angewendet und relevante Aspekte wie die Eignung für nachhaltige Flugkraftstoffe unberücksichtigt gelassen hat.\n\nGegen die Entscheidung des Gerichts kann innerhalb von zwei Monaten und zehn Tagen nach Zustellung ein auf Rechtsfragen beschränktes Rechtsmittel beim Gerichtshof eingelegt werden. Entsteht durch die Nichtigerklärung eine Regelungslücke, hat das betreffende Organ diese zu schließen.",
-          "en": "The General Court of the European Union has annulled the exclusion of the manufacture of aircraft intended for private or commercial business aviation from the scope of 'transitional activities' under the EU taxonomy. The Commission had excluded these aircraft from activities contributing to climate change mitigation based on their CO2 footprint per passenger-kilometre. The Court found that the Commission could not assume that other modes of transport necessarily constitute low-CO2 alternatives.\n\nThis judgment is relevant for companies involved in the manufacture of business aircraft, as they may no longer be required to report their activities as non-taxonomy-aligned in their sustainability reporting. This could positively impact their access to finance. The Court criticised the Commission for applying a criterion not provided for in the Taxonomy Regulation (CO2 footprint per passenger-kilometre) and for failing to consider relevant aspects such as the suitability for sustainable aviation fuels.\n\nAn appeal on points of law may be lodged with the Court of Justice within two months and ten days of notification of the decision. If the annulment creates a regulatory gap, the institution concerned must fill it."
-        },
-        "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2026-06/cp260091de.pdf",
-        "imp": "low",
-        "refnum": "T-77/24"
-      },
-      {
-        "d": "17.03.2026",
-        "t": {
-          "de": "Meldung",
-          "en": "News"
-        },
-        "src": "finance.ec.europa.eu",
-        "ti": {
-          "de": "Kommission bittet um Feedback zur Überarbeitung der Kriterien für nachhaltige Wirtschaftsaktivitäten",
-          "en": "Commission seeks feedback on revision of criteria for sustainable economic activities"
-        },
-        "sl": "commission-seeks-feedback-on-revision-of-criteria-for-sustainable-economic-activ",
-        "s": {
-          "de": "Die Europäische Kommission hat Entwürfe zur Überarbeitung der technischen Bewertungskriterien der EU-Taxonomie veröffentlicht. Ziel ist es, das Rahmenwerk zu vereinfachen, die Anwendung zu erleichtern und die Kriterien an aktuelle EU-Gesetzgebung sowie technologische Fortschritte anzupassen.\n\nDie Änderungen betreffen die meisten Aktivitäten der Klima- und Umwelt-Delegierten Rechtsakte, darunter Forstwirtschaft, Umweltschutz, Fertigung, Energie, Verkehr und Bauwesen. Auch die generischen „Do no significant harm“-Anhänge sind betroffen. Dies soll die Akzeptanz der Taxonomie fördern, den Zugang zu grünen Finanzierungen verbessern und die Markttransparenz durch klarere Offenlegungen erhöhen.\n\nInteressenträger können bis zum 14. April Rückmeldungen zu den Entwürfen geben. Die Kommission plant, die überarbeiteten Kriterien bis zum Sommer zu verabschieden.",
-          "en": "The European Commission has published draft revisions to the technical screening criteria of the EU Taxonomy. The aim is to simplify the framework, make it easier to use, and align the criteria with updated EU legislation and technological advancements.\n\nThe changes cover most activities under the Climate and Environmental Delegated Acts, including forestry, environmental protection, manufacturing, energy, transport, and construction. The generic 'do no significant harm' appendices are also affected. This is intended to boost taxonomy adoption, improve access to green finance, and enhance market transparency through clearer disclosures.\n\nStakeholders can provide feedback on the drafts until April 14. The Commission plans to adopt the revised criteria by the summer."
-        },
-        "url": "https://finance.ec.europa.eu/news/commission-seeks-feedback-revision-criteria-sustainable-economic-activities-2026-03-17_en",
-        "imp": "medium",
-        "adv": [
-          {
-            "f": "PwC",
-            "ti": "Accounting and Reporting Blog: EU-Taxonomie: Öffentliches Feedback zur Anpassung des Klima- und Umweltrechtsakts",
-            "url": "https://blogs.pwc.de/de/accounting-and-reporting/article/253721/eu-taxonomie-oeffentliches-feedback-zur-anpassung-des-klima-und-umweltrechtsakts/",
-            "d": "19.03.2026"
-          }
-        ]
       }
     ],
     "securitisation": [
