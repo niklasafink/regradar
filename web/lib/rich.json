@@ -85050,6 +85050,342 @@
    "dropped": 1
   }
  },
+ "taxonomy-2026-12-10-ifrs-18-esef-taxonomy-implementation-guidance": {
+  "h1": "ESEF-Taxonomie zu IFRS 18: Implementierungshilfe der ESMA (ESMA32-1867552937-3952)",
+  "seo_title": "ESEF IFRS 18 Taxonomie: ESMA Implementierungshilfe",
+  "meta_description": "ESMA-Guidance vom 10.12.2026 zur ESEF-Taxonomie 2025 und IFRS 18: Entry Points, Line-Item-Auswahl, Erweiterungselemente, Anchoring und Text-Blocks.",
+  "lead": "Die ESMA hat am 10.12.2026 eine Implementierungshilfe zur ESEF-Taxonomie 2025 für IFRS 18 veröffentlicht. Sie richtet sich an Emittenten, Abschlussprüfer und Softwareanbieter; IFRS 18 gilt für Berichtszeiträume ab dem 01.01.2027.",
+  "aka": [
+   "ESEF IFRS 18 Guidance",
+   "IFRS 18 ESEF taxonomy implementation guidance",
+   "ESEF-Taxonomie 2025 IFRS 18",
+   "ESMA32-1867552937-3952",
+   "ESEF Entry Points IAS 1 IFRS 18"
+  ],
+  "summary": "Die ESMA gibt acht Implementierungshinweise (IG 1 bis IG 8) für die Nutzung der ESEF-Taxonomie 2025 mit IFRS 18. Das Dokument ist nicht abschließend und begründet keine neue Policy[1].\n\nIG 1: Emittenten bestimmen den angewendeten Standard (IAS 1 oder IFRS 18) und importieren nur die \"element definitions\"-Entry Points dieses Standards, mindestens in der Berichtssprache. \"Relationships\"-Entry Points dienen nur zum Nachschlagen. Dateien beider Standards dürfen nicht in einer Erweiterungstaxonomie kombiniert werden[1].\n\nIG 2 bis IG 5: Für Posten der Gewinn- und Verlustrechnung gilt, dass Kernelemente mit IFRS-18-Kategorie (operating, investing, financing, income taxes) Vorrang haben. Kategorielose Elemente für Anhangangaben dürfen nicht für Posten der GuV genutzt werden. Fehlt ein passendes Element, ist ein Erweiterungselement mit Kategorie-Suffix im Label anzulegen, und beim Anchoring haben kategoriespezifische Elemente Vorrang[1].\n\nIG 6: Bestehende Erweiterungselemente behalten ihren Namen, wenn sie dasselbe Konzept abbilden; die Labels sind an die IFRS-18-Einstufung anzupassen. Ändert sich Bedeutung oder Umfang, ist ein neues Element anzulegen[1].\n\nIG 7 und IG 8: Die neuen IFRS-18-Text-Blocks sind nach der RTS Anhang II nicht verpflichtend, die ESMA empfiehlt sie freiwillig. Für MPM-Abstimmung und Aufwendungen nach Art sollen vorhandene GuV-Line-Items wiederverwendet statt neuer Erweiterungselemente angelegt werden[1].\n\nDie ESMA plant 2026 kein Update der ESEF-Taxonomie oder des ESEF Reporting Manual. Nach der Übergangsphase prüft sie, was ins Reporting Manual übernommen wird[1].",
+  "overview": [
+   "Im April 2026 veröffentlichte die ESMA die ESEF-Taxonomie 2025 mit aktualisierter Conformance Suite. Sie enthält die Änderungen aus IFRS 18 Darstellung und Angaben im Abschluss. IFRS 18 gilt für Berichtszeiträume ab dem 01.01.2027, eine frühere Anwendung ist zulässig. Die Taxonomie bietet getrennte Entry Points für IAS 1 und IFRS 18[1].",
+   "Da die ESMA 2026 kein Update der Taxonomie oder des ESEF Reporting Manual plant, ergänzt sie Hinweise aus Stakeholder-Fragen. Leitgedanke ist, dass die IFRS-18-Kategorie eines Ertrags- oder Aufwandspostens in den strukturierten Daten erkennbar bleibt, auch wenn Fakten losgelöst von der lesbaren GuV ausgewertet werden. Das Dokument ist zusammen mit dem ESEF-Regelwerk (RTS on ESEF) zu lesen[1]."
+  ],
+  "facts": [
+   {
+    "label": "Kennung",
+    "value": "ESMA32-1867552937-3952"
+   },
+   {
+    "label": "Datum",
+    "value": "10.12.2026"
+   },
+   {
+    "label": "Taxonomie",
+    "value": "ESEF-Taxonomie 2025 (veröffentlicht April 2026)"
+   },
+   {
+    "label": "IFRS 18 gilt ab",
+    "value": "Berichtszeiträume ab 01.01.2027, frühere Anwendung zulässig"
+   },
+   {
+    "label": "Adressaten",
+    "value": "Emittenten, Abschlussprüfer, Softwareanbieter"
+   },
+   {
+    "label": "Rechtsnatur",
+    "value": "Nicht abschließend, keine neue Policy"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Emittenten",
+    "note": "Erstellen ESEF-Berichte nach IFRS",
+    "detail": "Kapitalmarktorientierte Banken und andere Emittenten mit IFRS-Konzernabschluss müssen Taxonomie-Auswahl, Erweiterungen und Anchoring anpassen.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Banken",
+    "note": "Soweit Emittent mit ESEF-Pflicht",
+    "detail": "Gilt nur für Institute, die als Emittenten ESEF-Berichte nach IFRS erstellen.",
+    "status": "teilweise"
+   },
+   {
+    "name": "Versicherer",
+    "note": "Soweit Emittent mit ESEF-Pflicht",
+    "detail": "Gilt nur für börsennotierte Unternehmen mit IFRS-Abschluss und ESEF-Pflicht.",
+    "status": "teilweise"
+   },
+   {
+    "name": "Abschlussprüfer",
+    "note": "Prüfung der ESEF-Auszeichnung",
+    "detail": "Von der ESMA ausdrücklich als Adressat genannt.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Softwareanbieter",
+    "note": "Tools für ESEF-Berichte",
+    "detail": "Sollen nur \"element definitions\"-Entry Points anbieten und Kombinationen von IAS 1 und IFRS 18 verhindern.",
+    "status": "betroffen"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Rn. 7 bis 9",
+    "title": "Leitprinzip: IFRS-18-Kategorie in strukturierten Daten",
+    "text": "Die IFRS Accounting Taxonomy bildet die Kategorie eines Postens im Label des Line-Items ab. Bei Elementauswahl und Anchoring ist die Bedeutung eines GuV-Postens nach Art von Ertrag oder Aufwand und IFRS-18-Kategorie zu beurteilen. Ziel ist, dass Nutzer die Klassifizierung konsistent erkennen, auch bei isoliertem Zugriff auf einzelne Fakten.",
+    "tags": null
+   },
+   {
+    "ref": "IG 1, Rn. 10 bis 14",
+    "title": "Entry Points: nur element definitions, kein Mischen",
+    "text": "Import nur der \"element definitions\"-Entry Points des angewendeten Standards, mindestens in der Berichtssprache oder alternativ [all languages]. Keine \"relationships\"-Entry Points importieren oder referenzieren. IAS-1- und IFRS-18-Dateien nicht kombinieren, da beide dieselbe esef_cor.xsd, aber unterschiedliche Label- und Dokumentations-Linkbases nutzen. Schemas per xsd:import, Linkbases per link:linkbaseRef einbinden. Softwareanbieter sollen Kombinationen verhindern.",
+    "tags": null
+   },
+   {
+    "ref": "IG 2, Rn. 15 bis 20",
+    "title": "Auswahl der GuV-Line-Items und Guidance-Labels",
+    "text": "Kategorielose Elemente, etwa das allgemeine \"foreign exchange gain (loss)\", sind für Anhangangaben gedacht und tragen Guidance-Labels, die eine GuV-Nutzung ausschließen. Bei der Wahl des Elements mit der nächsten Bedeutung (RTS ESEF Anhang IV) sind diese Labels und die IFRS-18-Klassifizierung zu beachten. Ist kein passendes kategoriespezifisches Kernelement vorhanden, ist ein Erweiterungselement anzulegen, auch wenn ein kategorieloses Element ähnlich passt.",
+    "tags": null
+   },
+   {
+    "ref": "IG 3, Rn. 21 bis 23",
+    "title": "Label-Suffix bei Erweiterungselementen",
+    "text": "Das Label eines Erweiterungs-Line-Items für die GuV muss die Kategorie widerspiegeln, z. B. mit Endung \"..., operating\", \"..., investing\" oder \"..., financing\". Eine bloße Übernahme des Labels aus dem lesbaren Abschluss genügt nicht, wenn die Kategorie nicht erkennbar ist.",
+    "tags": null
+   },
+   {
+    "ref": "IG 4, Rn. 24 bis 27",
+    "title": "Erweiterung trotz kategorielosem Kernelement",
+    "text": "Ein kategorieloses Kernelement ist nicht automatisch für GuV-Posten geeignet, weil es Summen über Kategorien oder Anhangangaben abbilden kann. Definition und Label der Erweiterung sollen am IFRS-Konzept ausgerichtet und um die Kategorie ergänzt werden. Beispiel: \"Interest expense for financial liabilities not at fair value through profit or loss, financing\".",
+    "tags": null
+   },
+   {
+    "ref": "IG 5, Rn. 28 bis 33",
+    "title": "Anchoring von Erweiterungselementen in der GuV",
+    "text": "Die Anchoring-Pflichten aus RTS ESEF Anhang IV gelten auch für GuV-Erweiterungen. Als weiterer Anchor hat ein kategoriespezifisches Element Vorrang; ein kategorieloses Element kommt nur in Betracht, wenn kein passendes kategoriespezifisches vorhanden ist, da es mehrere Kategorien umfassen kann. Als engerer Anchor sind kategoriespezifische Elemente zu erwägen, kategorielose nur bei tatsächlich engerer Bedeutung. Mehrere engere Anchors dürfen kombiniert werden, jeder einzeln geprüft.",
+    "tags": null
+   },
+   {
+    "ref": "IG 6, Rn. 34 bis 36",
+    "title": "Überführung bestehender Erweiterungen auf IFRS 18",
+    "text": "Stellt eine bestehende Erweiterung weiterhin dasselbe Konzept dar, bleibt der Name erhalten und die Labels werden an die IFRS-18-Einstufung angepasst. Ändern sich Bedeutung oder Umfang, ist ein neues Element anzulegen. So bleibt Kontinuität erhalten, ohne unterschiedliche Bedeutungen vor und nach dem Übergang im selben Element abzubilden.",
+    "tags": null
+   },
+   {
+    "ref": "IG 7, Rn. 37 bis 39",
+    "title": "Neue IFRS-18-Text-Blocks, freiwillig",
+    "text": "Neue Text-Blocks gibt es für die Überleitung zwischen angepassten IFRS-18-Beträgen und früheren IAS-1-Beträgen, für spezifizierte Aufwendungen nach Art und für management-defined performance measures. Sie gehören nicht zu den Pflicht-Block-Tags nach RTS ESEF Anhang II. Die ESMA empfiehlt die freiwillige Nutzung zusätzlich zur Pflichtauszeichnung.",
+    "tags": null
+   },
+   {
+    "ref": "IG 8, Rn. 40 bis 43",
+    "title": "Wiederverwendung von GuV-Line-Items",
+    "text": "Die Taxonomie nutzt GuV-Line-Items auch bei MPM-Angaben und Aufwendungen nach Art. Bei freiwilliger Auszeichnung soll dasselbe Kern- oder Erweiterungselement wiederverwendet werden. Für MPM-Überleitung oder Aufwendungen nach Art sollen keine gesonderten Erweiterungs-Line-Items entstehen, wenn das GuV-Element die Information angemessen abbildet.",
+    "tags": null
+   }
+  ],
+  "todos": [
+   "Standard je Berichtsentität festlegen und in der Erweiterungstaxonomie ausschließlich die passenden \"element definitions\"-Entry Points importieren.",
+   "Alle GuV-Auszeichnungen auf kategorielose Kernelemente mit Guidance-Label prüfen und durch kategoriespezifische Elemente oder Erweiterungen ersetzen.",
+   "Bestehende Erweiterungselemente auf Fortbestand des Konzepts prüfen, Labels anpassen oder neue Elemente anlegen.",
+   "Mit Softwareanbieter und Abschlussprüfer klären, wie Kombination der Entry Points verhindert und Anchoring dokumentiert wird."
+  ],
+  "timeline": [
+   {
+    "date": "29.10.2026",
+    "label": "EBA zu Taxonomie-Offenlegung",
+    "kind": "schritt",
+    "slug": "taxonomy-2026-10-29-the-eba-advises-on-targeted-simplifications-to-taxonomy-disclosures"
+   },
+   {
+    "date": "10.12.2026",
+    "label": "ESMA-Guidance zu IFRS 18 ESEF",
+    "kind": "kern"
+   },
+   {
+    "date": "01.01.2027",
+    "label": "IFRS 18 erstmals anzuwenden",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "1 Purpose of this document",
+    "items": [
+     "Im April 2026 veröffentlichte die ESMA die ESEF-Taxonomie 2025 samt aktualisierter Conformance Suite; sie enthält die IFRS-18-Änderungen[1].",
+     "IFRS 18 gilt für Berichtszeiträume ab dem 01.01.2027, frühere Anwendung ist erlaubt[1].",
+     "Getrennte Entry Points für IAS 1 und IFRS 18 unterstützen den Übergang[1].",
+     "Die ESMA plant 2026 kein Update von Taxonomie oder Reporting Manual, gibt aber auf Stakeholder-Fragen zusätzliche Guidance[1].",
+     "Das Dokument ist nicht abschließend, begründet keine neue Policy und kann in der Übergangsphase aktualisiert werden[1]."
+    ]
+   },
+   {
+    "heading": "2 Implementation guidance: Grundansatz",
+    "items": [
+     "Die Kategorie eines Postens steht im Label des Line-Items; bei Auswahl und Anchoring ist sie neben der Art des Postens zu beurteilen[1].",
+     "Ziel ist die konsistente Erkennbarkeit der IFRS-18-Klassifizierung bei Kernelementen, Erweiterungen und Anchoring[1]."
+    ]
+   },
+   {
+    "heading": "IG 1: Use of ESEF 2025 taxonomy entry points",
+    "items": [
+     "Zwei Typen: \"element definitions\" zum Import (je Sprache oder [all languages]) und \"relationships\" nur zum Nachschlagen[1].",
+     "Emittenten bestimmen den Standard, importieren nur passende element-definitions-Entry-Points und kombinieren nie IAS 1 und IFRS 18[1].",
+     "Alle Dokumente des Entry Points sind einzubinden, Schemas per xsd:import, Linkbases per link:linkbaseRef[1].",
+     "Softwareanbieter sollen nur element-definitions-Entry-Points anbieten und Kombinationen verhindern[1]."
+    ]
+   },
+   {
+    "heading": "IG 2: Selection of line-item elements for the P&L statement",
+    "items": [
+     "Kategoriespezifische Elemente tragen Suffixe wie operating, investing, financing; kategorielose Elemente bleiben für Anhangangaben[1].",
+     "Guidance-Labels untersagen die GuV-Nutzung solcher Elemente[1].",
+     "Ein kategorieloses Anhangselement darf nicht allein wegen inhaltlicher Nähe in der GuV genutzt werden[1].",
+     "Fehlt ein passendes kategoriespezifisches Kernelement, ist ein Erweiterungselement nach RTS Anhang IV anzulegen[1]."
+    ]
+   },
+   {
+    "heading": "IG 3 und IG 4: Labelling und Erweiterung",
+    "items": [
+     "Erweiterungs-Labels enden auf die Kategorie, z. B. \", operating\", \", investing\" oder \", financing\"[1].",
+     "Definition und Label sollen am passenden IFRS-Taxonomie-Konzept ausgerichtet und um die Kategorie ergänzt werden[1].",
+     "Das Label im lesbaren Abschluss bestimmt nicht allein Namen und Standardlabel der Erweiterung[1]."
+    ]
+   },
+   {
+    "heading": "IG 5: Anchoring of extension elements",
+    "items": [
+     "Anchoring-Pflichten gelten auch für GuV-Erweiterungen, mit Blick auf Bedeutung, Umfang und Kategorie[1].",
+     "Weiterer Anchor: kategoriespezifisch vorrangig, kategorielos nur ohne passende Alternative[1].",
+     "Engerer Anchor: kategoriespezifische Elemente erwägen; kategorielose nur, wenn sie wirklich enger sind[1].",
+     "Kombination mehrerer engerer Anchors ist zulässig, jeder wird einzeln bewertet[1]."
+    ]
+   },
+   {
+    "heading": "IG 6: Transition of existing extension line-item elements",
+    "items": [
+     "Die IASB hat Elemente mit IAS-1-Bezug teils als deprecated eingestuft, z. B. \"Profit or loss from operating activities\"[1].",
+     "Gleiches Konzept: Name behalten, Labels anpassen. Geänderte Bedeutung oder Umfang: neues Element[1]."
+    ]
+   },
+   {
+    "heading": "IG 7 und IG 8: Text-Blocks und Wiederverwendung",
+    "items": [
+     "Drei neue Text-Blocks: Überleitung IFRS 18 zu IAS 1, spezifizierte Aufwendungen nach Art, MPM-Angaben[1].",
+     "Sie sind nach RTS Anhang II nicht Pflicht; freiwillige Nutzung wird empfohlen[1].",
+     "GuV-Line-Items sollen in verwandten Angaben wiederverwendet werden; keine eigenen Erweiterungen für MPM-Überleitung oder Aufwendungen nach Art, wenn das GuV-Element passt[1]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Darf ich Dateien aus IAS-1- und IFRS-18-Entry-Points mischen?",
+    "a": "Nein. Beide nutzen dieselbe esef_cor.xsd mit unterschiedlichen Labels. Eine Mischung gäbe einem Element Labels beider Standards, die IFRS-18-Kategorie wäre nicht erkennbar[1]."
+   },
+   {
+    "q": "Muss ich die neuen IFRS-18-Text-Blocks auszeichnen?",
+    "a": "Nein, sie stehen nicht in Anhang II der RTS on ESEF. Die ESMA empfiehlt die freiwillige Nutzung zusätzlich zur Pflichtauszeichnung[1]."
+   },
+   {
+    "q": "Wann gilt IFRS 18 und kommt ein Taxonomie-Update?",
+    "a": "IFRS 18 gilt ab Berichtszeiträumen ab dem 01.01.2027, frühere Anwendung ist zulässig. Die ESMA plant 2026 kein Update von Taxonomie oder Reporting Manual[1]."
+   }
+  ],
+  "impact": "mittel",
+  "open_points": [
+   "Die Guidance ist nicht abschließend und kann in der Übergangsphase aktualisiert werden; die spätere Aufnahme ins ESEF Reporting Manual ist offen.",
+   "Die Quelle nennt keine Sanktionen oder Prüfungsfolgen bei Abweichungen; die Verbindlichkeit richtet sich nach dem RTS on ESEF."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Kontrolle der Entry-Point-Importe in der Erweiterungstaxonomie",
+     "change": "Nach IG 1 darf die Erweiterungstaxonomie nur die element-definitions-Entry-Points eines Standards importieren, ohne relationships-Dateien und ohne Mischung von IAS 1 und IFRS 18.",
+     "steps": [
+      "Das Reporting-Team dokumentiert je Konzernabschluss, ob IAS 1 oder IFRS 18 angewendet wird, und hinterlegt den gewählten Entry Point.",
+      "Das ESEF-Team prüft vor jeder Einreichung per Auswertung der xsd:import- und link:linkbaseRef-Verweise, dass keine relationships-Dateien und keine Dateien des anderen Standards enthalten sind.",
+      "Das Ergebnis wird als Prüfnachweis im Freigabeprozess abgelegt."
+     ]
+    },
+    {
+     "name": "Plausibilisierung der GuV-Auszeichnung auf Kategorie",
+     "change": "Kategorielose Elemente mit Guidance-Label dürfen nach IG 2 nicht für GuV-Posten genutzt werden, die Kategorie ist in der Auswahl zu berücksichtigen.",
+     "steps": [
+      "Das Reporting-Team listet alle für die GuV verwendeten Kernelemente und prüft deren Guidance-Labels in der IFRS Accounting Taxonomy.",
+      "Treffer mit Verbot werden durch kategoriespezifische Elemente oder Erweiterungen ersetzt.",
+      "Die Ersetzungen werden in einer Mapping-Tabelle mit Begründung dokumentiert."
+     ]
+    },
+    {
+     "name": "Anchoring-Prüfung für GuV-Erweiterungen",
+     "change": "Nach IG 5 haben kategoriespezifische Elemente als weiterer Anchor Vorrang; kategorielose nur ohne Alternative.",
+     "steps": [
+      "Das Reporting-Team prüft für jede GuV-Erweiterung, ob ein kategoriespezifisches weiteres Anchor-Element existiert.",
+      "Wird ein kategorieloses Element gewählt, wird die fehlende Alternative schriftlich begründet.",
+      "Bei engeren Anchors wird je Element Bedeutung und Umfang einzeln bewertet und dokumentiert."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Erstellung des ESEF-Berichts mit IFRS 18",
+     "change": "Der Prozess muss Entry-Point-Wahl, Elementauswahl, Labelling und Anchoring der GuV um die IFRS-18-Kategorie erweitern.",
+     "steps": [
+      "Das Reporting-Team ergänzt den Prozess um einen Schritt zur Standardfestlegung vor dem Taxonomie-Import.",
+      "Es ergänzt die Elementauswahl um die Prüfung der Guidance-Labels und der IFRS-18-Kategorie.",
+      "Es vergibt für neue Erweiterungen Labels mit Kategorie-Suffix und dokumentiert die Anlage."
+     ]
+    },
+    {
+     "name": "Überführung bestehender Erweiterungselemente",
+     "change": "Nach IG 6 sind bestehende Erweiterungen auf Fortbestand des Konzepts zu beurteilen.",
+     "steps": [
+      "Das Reporting-Team erstellt eine Liste aller bestehenden GuV-Erweiterungen.",
+      "Es klassifiziert jede als unverändert (Labels anpassen) oder verändert (neues Element).",
+      "Das Ergebnis wird vor dem ersten IFRS-18-Bericht abgenommen."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "ESEF-Arbeitsanweisung und Taxonomie-Richtlinie",
+     "change": "Die interne Anweisung zur Erstellung von ESEF-Berichten muss die Regeln aus IG 1 bis IG 8 abbilden.",
+     "steps": [
+      "Die Anweisung wird um Regeln zu Entry Points, Label-Suffixen, Anchoring-Vorrang und Wiederverwendung von GuV-Elementen ergänzt.",
+      "Die freiwillige Nutzung der IFRS-18-Text-Blocks wird als Entscheidung des Instituts festgehalten.",
+      "Die überarbeitete Fassung wird von der verantwortlichen Leitung freigegeben."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Rechnungswesen / Einkauf",
+     "detail": "Verantwortet ESEF-Auszeichnung, Elementauswahl, Labelling, Anchoring und Überführung bestehender Erweiterungen.",
+     "workload": "hoch"
+    },
+    {
+     "name": "IT",
+     "detail": "Konfiguriert ESEF-Software, sperrt relationships- und Mischimporte und klärt Anpassungen mit Anbietern.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Interne Revision",
+     "detail": "Prüft Einhaltung der Entry-Point-, Label- und Anchoring-Regeln im ESEF-Prozess.",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originaldokument (PDF)",
+    "url": "https://www.esma.europa.eu/sites/default/files/2026-12/ESMA32-1867552937-3952_IFRS_18_ESEF_taxonomy_implementation_guidance.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-11",
+   "model": "sonnet",
+   "source": "PDF, 1 Quelle(n), 25792 Zeichen, gekürzt auf 25950",
+   "dropped": 0,
+   "tokens": 23664
+  }
+ },
  "ukai-2026-11-30-personal-ai-agents-good-practice-and-areas-for-improvement": {
   "h1": "Persönliche KI-Agenten im Finanzsektor: gute und schlechte Praxis (FCA)",
   "seo_title": "Persönliche KI-Agenten: FCA Good Practice",
@@ -99205,6 +99541,336 @@
    "source": "HTML, 1 Quelle(n), 26745 Zeichen, gekürzt auf 26928",
    "dropped": 3,
    "tokens": 23142
+  }
+ },
+ "ukdss-2026-12-10-the-financial-services-and-markets-act-2023-digital-securities-sandbox-amendment": {
+  "h1": "Digital Securities Sandbox: Änderung der DSS Regulations (S.I. 2026/1302)",
+  "seo_title": "Digital Securities Sandbox Änderung 2026 (S.I. 2026/1302)",
+  "meta_description": "UK verlängert die FMI-Sandbox der Digital Securities Sandbox von 2029 auf 2032 und erweitert die Modifikationen in 13 neuen Teilen. In Kraft ab 31.12.2026.",
+  "lead": "HM Treasury verlängert mit S.I. 2026/1302 die FMI-Sandbox der Digital Securities Sandbox bis 2032 und erweitert die Liste modifizierter Gesetze. Die Verordnung tritt am 31.12.2026 in Kraft.",
+  "aka": [
+   "DSS Amendment Regulations 2026",
+   "S.I. 2026/1302",
+   "Digital Securities Sandbox Amendment",
+   "UK DSS Verlängerung 2032",
+   "FSMA 2023 Digital Securities Sandbox Amendment"
+  ],
+  "summary": "Die Frist der FMI-Sandbox wird verlängert: Nach Regulation 13 der DSS Regulations 2023 endet sie nicht mehr 2029, sondern 2032. Die Erläuterung nennt als neues Enddatum den 08.01.2032 statt 08.01.2029[1, 2].\n\nRegulation 6(1)(c) wird klargestellt: Andere Vorschriften in relevanten Rechtsakten, die auf modifizierte Vorschriften verweisen, gelten als entsprechend modifiziert, soweit sie die Personen nach Buchst. a bis c betreffen[2].\n\nTeil 1 der Anlage erhält neue Buchstaben f bis r. Damit kommen die Teile 7 bis 19 mit Modifikationen unter anderem der Government Stock Regulations 2004, der Settlement Finality Regulations 1999, der Payment Services Regulations 2017, des Companies Act 1989, des Insolvency Act 1986 und des National Debt Act 1870 hinzu[2].\n\nIm Teil 2 (UK CSDR) umfasst die Definition des „securities settlement system“ nun Systeme digitaler Wertpapierverwahrer, unabhängig von einer Designation nach den Settlement Finality Regulations. DLT-Aufzeichnungen gelten als „book-entry form“[2].\n\nWeitere Anpassungen betreffen section 168 FSMA 2000 (Ermittlungsbefugnisse) und die Uncertificated Securities Regulations 2001 (DLT-basierte Register, Anweisungen und Mitteilungen). Die Verordnung wurde am 09.12.2026 erlassen und gilt für England und Wales, Schottland und Nordirland[2].",
+  "overview": [
+   "Die Verordnung ändert die Financial Services and Markets Act 2023 (Digital Securities Sandbox) Regulations 2023 (S.I. 2023/1398). Diese richten die Digital Securities Sandbox (DSS) ein, in der neue Technologien bei Tätigkeiten der Finanzmarktinfrastruktur erprobt werden[2].",
+   "Die Änderung hat drei Schwerpunkte: Sie verlängert die FMI-Sandbox um drei Jahre bis 08.01.2032, sie stellt in Regulation 6 klar, dass Folgeverweise mitmodifiziert gelten, und sie erweitert die Anlage um zahlreiche Modifikationen, vor allem für digitale Wertpapierverwahrer (digital securities depository, DSD). HM Treasury erwartet keine oder keine wesentlichen Auswirkungen auf den privaten, ehrenamtlichen oder öffentlichen Sektor und hat nur eine de-minimis-Folgenabschätzung erstellt[2]."
+  ],
+  "facts": [
+   {
+    "label": "Rechtsakt",
+    "value": "S.I. 2026/1302, Änderung der DSS Regulations 2023 (S.I. 2023/1398)"
+   },
+   {
+    "label": "Erlassen",
+    "value": "09.12.2026"
+   },
+   {
+    "label": "Dem Parlament vorgelegt",
+    "value": "10.12.2026"
+   },
+   {
+    "label": "Inkrafttreten",
+    "value": "31.12.2026"
+   },
+   {
+    "label": "Geltungsbereich",
+    "value": "England und Wales, Schottland, Nordirland"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Sandbox-Teilnehmer",
+    "note": "DSD und Betreiber von DLT-Systemen",
+    "detail": "Unternehmen in der DSS, vor allem digitale Wertpapierverwahrer, erhalten angepasste Rechtsgrundlagen und eine längere Laufzeit.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Banken",
+    "note": "Teilnahme oder Anbindung an die DSS",
+    "detail": "Betroffen, soweit sie an der DSS teilnehmen oder Sandbox-Infrastruktur nutzen, etwa als Settlement Bank oder Teilnehmer.",
+    "status": "teilweise"
+   },
+   {
+    "name": "Wertpapierinstitute",
+    "note": "Emittenten und Intermediäre",
+    "detail": "Betroffen nur bei Nutzung der DSS, etwa bei Government Stock oder Anteilen an Collective Investment Schemes.",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Reg. 4",
+    "title": "Verlängerung der FMI-Sandbox bis 2032",
+    "text": "In Regulation 13 der DSS Regulations wird „2029“ durch „2032“ ersetzt. Die Erläuterung nennt als Enddatum den 08.01.2032 statt 08.01.2029. Teilnehmer und Interessenten können Projekte mit drei Jahren mehr Laufzeit planen[2]."
+   },
+   {
+    "ref": "Reg. 3",
+    "title": "Klarstellung zu Regulation 6(1)(c)",
+    "text": "Nach „DSS activities“ wird ergänzt, dass andere Vorschriften in relevanten Rechtsakten, die auf modifizierte Vorschriften verweisen, als entsprechend modifiziert gelten, soweit sie die Personen nach Buchst. a bis c betreffen. Die Erläuterung nennt dies eine klarstellende Änderung[2]."
+   },
+   {
+    "ref": "Reg. 5",
+    "title": "Neue Teile 7 bis 19 in Teil 1 der Anlage",
+    "text": "Teil 1 erhält die Buchstaben f bis r. Sie nennen die Teile 7 bis 19 mit Modifikationen von u. a. Government Stock Regulations 2004, Settlement Finality Regulations 1999, CIS Order 2001, Payment Services Regulations 2017, Companies Act 1989, Banking Reform Act 2013, drei Rehabilitation-of-Offenders-Verordnungen, Insolvency Act 1986, Insolvency (NI) Order 1989, National Debt Act 1870 und den Dividendenregeln von 1957[2]."
+   },
+   {
+    "ref": "Reg. 6, Art. 2(1)(9) und (10) UK CSDR",
+    "title": "Definition „securities settlement system“",
+    "text": "Bei Art. 2(1)(9) gilt „designated system“ auch als „securities settlement system“ nach Art. 2(1)(10) DSS CSDR. Neu ist Art. 2(1)(10): Die Definition umfasst Systeme eines digitalen Wertpapierverwahrers, die Transaktionen mit Finanzinstrumenten gegen Zahlung oder Lieferung im Rahmen der FMI-Sandbox abwickeln. Eine Designation nach Regulation 4 der Settlement Finality Regulations 1999 ist nicht nötig[2]."
+   },
+   {
+    "ref": "Reg. 6, Art. 3(2), 5(1), 5(3) UK CSDR",
+    "title": "Book-entry form, Teilnehmer, zuständige Behörde",
+    "text": "Der Verweis auf „book-entry form in a CSD“ umfasst Aufzeichnungen mit neuer Technologie, auch DLT. Bei Art. 5(1) schließt „participant“ einen Sandbox-Entrant und Personen nach Regulation 3(4) ein. Bei Art. 5(3) schließt „competent authority“ den zuständigen Regulator nach Regulation 3(8) ein[2]."
+   },
+   {
+    "ref": "Reg. 7, s. 168 FSMA 2000",
+    "title": "Ermittlungsbefugnisse",
+    "text": "Section 168(4) erfasst auch Fälle, in denen ein Sandbox-Entrant oder Teilnehmer nach Regulation 3(4) eine Pflicht aus den DSS Regulations verletzt haben könnte. In section 168(6) bedeutet „investigating authority“ den zuständigen Regulator nach Regulation 3(8)[2]."
+   },
+   {
+    "ref": "Reg. 8, Uncertificated Securities Regs 2001",
+    "title": "DLT in der Uncertificated Securities Regulations",
+    "text": "Regulation 3: Zahlungsverpflichtungen, die mit neuer Technologie erzeugt werden, zählen zum Settlement. Regulation 22: Operator register, record of uncertificated corporate securities und Operator register of eligible debt securities umfassen technologiebasierte Systeme. Regulation 36: Dematerialisierte Anweisungen gelten als von den Computern des Teilnehmers oder Operator-Systems gesendet. Regulation 41: „notice“ umfasst die Erzeugung mit dieser Technologie[2]."
+   },
+   {
+    "ref": "Teil 7 und 18/19",
+    "title": "Government Stock und National Debt Act",
+    "text": "Regulations 3 bis 14 und 16 bis 35 der Government Stock Regulations 2004 gelten als nicht anwendbar, wenn das FMI-Sandbox-Instrument ein eligible debt security ist. Sections 11 und 13 bis 16 des National Debt Act 1870 sowie die Dividendenregeln von 1957 gelten als nicht anwendbar[2]."
+   },
+   {
+    "ref": "Teil 8",
+    "title": "Settlement Finality Regulations 1999",
+    "text": "Als nicht anwendbar gelten Regulation 4(2), 8(1)(a), Schedule Paragraph 1(2)(b) und 1(4)(b). In Regulation 9(1) entfallen die Worte „where it considers this to be required on grounds of systemic risk“[2]."
+   },
+   {
+    "ref": "Teile 9 bis 17",
+    "title": "Gleichstellung des DSD mit dem recognised CSD",
+    "text": "Ein digital securities depository gilt als „recognised CSD“ bzw. „central securities depository“ in der CIS Order (Schedule Para. 16A), den Payment Services Regulations (Schedule 1 Para. 2(h)), dem Companies Act 1989 (ss. 155, 169(3), 188(1B), 190(1)), dem Banking Reform Act 2013 (ss. 41(3), 113(1), 115(3); s. 120(2) nicht anwendbar), den drei Rehabilitation-Verordnungen und dem Insolvency Act 1986 sowie der NI-Order 1989[2]."
+   }
+  ],
+  "todos": [
+   "Teilnahmeplanung und Business Case an das neue Enddatum 08.01.2032 anpassen.",
+   "Prüfen, ob Sandbox-Aktivitäten unter die neuen Modifikationen der Teile 7 bis 19 fallen, und Rechtsgutachten oder Memos aktualisieren.",
+   "Insolvenz-, Abwicklungs- und Default-Rules-Dokumentation auf die Gleichstellung des DSD mit dem recognised CSD abgleichen.",
+   "Regulatorische Ansprechpartner und Zuständigkeiten nach Regulation 3(8) für Ermittlungen nach s. 168 FSMA klären."
+  ],
+  "timeline": [
+   {
+    "date": "07.12.2026",
+    "label": "Fahrplan permanentes Regime",
+    "kind": "schritt",
+    "slug": "ukdss-2026-12-07-a-pathway-to-the-uk-s-future-settlement-regime"
+   },
+   {
+    "date": "09.12.2026",
+    "label": "Verordnung erlassen",
+    "kind": "schritt"
+   },
+   {
+    "date": "10.12.2026",
+    "label": "Dem Parlament vorgelegt",
+    "kind": "kern"
+   },
+   {
+    "date": "31.12.2026",
+    "label": "Inkrafttreten",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Eingangsformel, Citation, Commencement, Extent (Reg. 1)",
+    "items": [
+     "Die Verordnung ergeht nach sections 13(1), (5), (6), 16(1) und 84(2) sowie Schedule 4 des Financial Services and Markets Act 2023[2].",
+     "HM Treasury hat nach section 16(2) die Bank of England und die FCA konsultiert[2].",
+     "Inkrafttreten am 31.12.2026, Geltung in England und Wales, Schottland und Nordirland[2]."
+    ]
+   },
+   {
+    "heading": "Änderungen der DSS Regulations 2023 (Reg. 2 bis 4)",
+    "items": [
+     "Regulation 6(1)(c): Folgeverweise in relevanten Rechtsakten gelten als mitmodifiziert, soweit sie die Personen nach Buchst. a bis c betreffen[2].",
+     "Regulation 13: Das Ende der FMI-Sandbox wird von 2029 auf 2032 verschoben, laut Erläuterung vom 08.01.2029 auf den 08.01.2032[2]."
+    ]
+   },
+   {
+    "heading": "Teil 1 der Anlage (Reg. 5)",
+    "items": [
+     "Neue Buchstaben f bis r verweisen auf die Teile 7 bis 19[2].",
+     "Die Erläuterung sagt, es würden Verweise auf neue relevante Rechtsakte für Regulation 6 ergänzt[2]."
+    ]
+   },
+   {
+    "heading": "Teil 2 der Anlage: UK CSDR (Reg. 6)",
+    "items": [
+     "Art. 2(1)(9): „designated system“ schließt ein „securities settlement system“ nach Art. 2(1)(10) DSS CSDR ein[2].",
+     "Art. 2(1)(10): Systeme eines DSD gelten als securities settlement system, unabhängig von einer Designation[2].",
+     "Art. 3(2): DLT-Aufzeichnung gilt als „book-entry form in a CSD“[2].",
+     "Art. 5(1) und 5(3): Teilnehmer und zuständige Behörde werden um Sandbox-Entrants und den Regulator nach Regulation 3(8) erweitert[2]."
+    ]
+   },
+   {
+    "heading": "Teile 3 und 5 der Anlage: FSMA 2000 und Uncertificated Securities Regulations (Reg. 7, 8)",
+    "items": [
+     "Section 168 FSMA 2000 erfasst Pflichtverletzungen von Sandbox-Teilnehmern[2].",
+     "Uncertificated Securities Regulations 2001: Anpassungen zu regulations 3, 22, 36 und 41 für DLT-basierte Systeme, Anweisungen und Mitteilungen[2]."
+    ]
+   },
+   {
+    "heading": "Neue Teile 7 und 8: Government Stock und Settlement Finality (Reg. 9)",
+    "items": [
+     "Teil 7: Regulations 3 bis 14 und 16 bis 35 der Government Stock Regulations 2004 gelten als nicht anwendbar, wenn das Instrument ein eligible debt security ist[2].",
+     "Teil 8: Regulation 4(2), 8(1)(a), 9(1) (teilweise) und zwei Absätze der Schedule gelten als nicht anwendbar[2]."
+    ]
+   },
+   {
+    "heading": "Neue Teile 9 bis 12: CIS Order, PSR, Companies Act, Banking Reform Act",
+    "items": [
+     "Ein DSD gilt als recognised CSD bzw. central securities depository in der CIS Order und den Payment Services Regulations[2].",
+     "Companies Act 1989: Sandbox-Entrants gelten als „member“, DSD-Dienste als „authorised central securities depository services“, die Löschung der SAN gilt als Widerruf der Anerkennung, Default Rules schließen Bank-of-England-Regeln ein[2].",
+     "Banking Reform Act 2013: DSD gleich recognised CSD, „protected activities“ umfassen die FMI-Tätigkeiten, s. 120(2) nicht anwendbar[2]."
+    ]
+   },
+   {
+    "heading": "Neue Teile 13 bis 19: Rehabilitation, Insolvenz, National Debt",
+    "items": [
+     "Rehabilitation-of-Offenders-Verordnungen (England/Wales, Nordirland, Schottland): DSD gilt als recognised CSD, der Regulator nach Regulation 3(8) wird in Entry 6 einbezogen[2].",
+     "Insolvency Act 1986 und Insolvency (NI) Order 1989: DSD gilt als recognised CSD in den genannten Schedules[2].",
+     "National Debt Act 1870: sections 11 und 13 bis 16 nicht anwendbar; Dividendenregeln von 1957 insgesamt nicht anwendbar[2]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Wann endet die FMI-Sandbox künftig?",
+    "a": "Laut Erläuterung endet sie am 08.01.2032 statt am 08.01.2029. Regulation 13 der DSS Regulations ersetzt dazu „2029“ durch „2032“[2]."
+   },
+   {
+    "q": "Ab wann gilt die Änderung?",
+    "a": "Die Verordnung wurde am 09.12.2026 erlassen und am 10.12.2026 dem Parlament vorgelegt. Sie tritt am 31.12.2026 in Kraft[2]."
+   },
+   {
+    "q": "Was bedeuten die neuen Teile 7 bis 19?",
+    "a": "Sie modifizieren weitere Gesetze so, dass ein digital securities depository dort wie ein recognised CSD behandelt wird oder bestimmte Vorschriften nicht gelten[2]."
+   }
+  ],
+  "impact": "mittel",
+  "open_points": [
+   "Der Text von Regulation 6 Teil 4 und die DSS Regulations 2023 selbst liegen nicht vor, der Gesamteffekt der Modifikationen bleibt daher nur anhand der Änderungsvorschriften beurteilbar.",
+   "Die Erläuterung nennt 08.01.2032 als Enddatum, der Verordnungstext selbst nur „2032“.",
+   "Die Zusammenhänge mit dem Fahrplan zum permanenten Regime vom 07.12.2026 sind in der Quelle nicht belegt."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Abgleich Teilnahmebedingungen mit neuem Sandbox-Ende 2032",
+     "change": "Regulation 13 verlängert die FMI-Sandbox von 2029 auf 2032, laut Erläuterung auf den 08.01.2032. Genehmigungen, Planungen und Exit-Kriterien müssen mit dem neuen Zeitraum übereinstimmen[2].",
+     "steps": [
+      "Das Projektteam gleicht Sandbox-Approval-Notices und Zulassungsbedingungen mit dem Enddatum 08.01.2032 ab und dokumentiert Abweichungen.",
+      "Das Management aktualisiert Business Cases und Exit-Szenarien auf den verlängerten Zeitraum.",
+      "Die Rechtsabteilung hält fest, welche Fristen in Verträgen mit Sandbox-Bezug an das alte Enddatum 2029 geknüpft waren."
+     ]
+    },
+    {
+     "name": "Kontrolle zu Default Rules und Insolvenzfestigkeit eines DSD",
+     "change": "Der Companies Act 1989 behandelt Regeln, die ein DSD nach Regulation 7 der DSS Regulations der Bank of England erlassen muss, als „default rules“. Die Löschung der SAN gilt als Widerruf der Anerkennung[2].",
+     "steps": [
+      "Die Rechtsabteilung prüft, ob die Default Rules des Instituts den Vorgaben der Bank of England nach Regulation 7 entsprechen, und hält das Ergebnis schriftlich fest.",
+      "Das Risikomanagement beschreibt Szenarien bei Löschung der SAN nach Regulation 12 und die Folgen für offene Abwicklungen.",
+      "Compliance verankert die Szenarien im Notfall- und Exit-Plan."
+     ]
+    },
+    {
+     "name": "Überwachung von Ermittlungsrisiken nach s. 168 FSMA",
+     "change": "Section 168(4) erfasst nun auch mögliche Pflichtverletzungen von Sandbox-Entrants und Teilnehmern nach Regulation 3(4). Der zuständige Regulator nach Regulation 3(8) gilt als investigating authority[2].",
+     "steps": [
+      "Compliance legt fest, wer Ermittlungsanfragen des Regulators nach Regulation 3(8) annimmt und beantwortet.",
+      "Das Institut dokumentiert die Einhaltung der Pflichten aus den DSS Regulations so, dass sie auf Anfrage vorgelegt werden kann.",
+      "Die Interne Revision ergänzt ihren Prüfplan um die Einhaltung der DSS-Pflichten."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Abwicklung digitaler Wertpapiere mit DLT",
+     "change": "Das Settlement-System eines DSD gilt als securities settlement system, auch ohne Designation nach den Settlement Finality Regulations. DLT-Aufzeichnungen gelten als book-entry form[2].",
+     "steps": [
+      "Der Betreiber ordnet jeden Abwicklungsschritt der Definition in Art. 2(1)(10) DSS CSDR zu und dokumentiert die Zuordnung.",
+      "Die IT stellt sicher, dass DLT-Register als Operator register im Sinne von regulation 22 der Uncertificated Securities Regulations geführt werden.",
+      "Die Fachabteilung dokumentiert, dass dematerialisierte Anweisungen nach regulation 36 als vom Teilnehmersystem gesendet gelten."
+     ]
+    },
+    {
+     "name": "Emission von Staatsanleihen und Schuldtiteln in der DSS",
+     "change": "Die Government Stock Regulations 2004 (Regulations 3 bis 14 und 16 bis 35) gelten als nicht anwendbar, wenn das Sandbox-Instrument ein eligible debt security ist[2].",
+     "steps": [
+      "Das Produktmanagement prüft für jedes Instrument, ob es ein eligible debt security nach den Uncertificated Securities Regulations 2001 ist.",
+      "Das Institut dokumentiert, welche Regeln der Government Stock Regulations im Einzelfall entfallen.",
+      "Die Rechtsabteilung hält die Prüfung im Produktfreigabeprozess fest."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Sandbox-Teilnahme- und Rechtsgutachten",
+     "change": "Die Teile 7 bis 19 verändern die anwendbaren Regeln in zahlreichen Gesetzen, insbesondere durch die Gleichstellung des DSD mit dem recognised CSD[2].",
+     "steps": [
+      "Die Rechtsabteilung aktualisiert bestehende Memos um die Teile 7 bis 19.",
+      "Compliance ergänzt die Richtlinie um die Zuordnung der Pflichten zu den modifizierten Gesetzen.",
+      "Das Institut trägt Änderungen und Fundstellen in das Regelwerksverzeichnis ein."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Rechtsabteilung",
+     "detail": "Bewertet die neuen Modifikationen der Teile 7 bis 19 und aktualisiert Gutachten und Verträge.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Steuert Sandbox-Pflichten, Ermittlungsanfragen und Dokumentation.",
+     "workload": "mittel"
+    },
+    {
+     "name": "IT",
+     "detail": "Passt DLT-Register und Anweisungsflüsse an die Uncertificated Securities Regulations an.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Produktmanagement / Fachbereiche",
+     "detail": "Prüft Instrumente auf eligible debt security und plant bis 2032.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Vorstand / Aufsichtsrat",
+     "detail": "Entscheidet über Teilnahme und Strategie angesichts der Verlängerung.",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, legislation.gov.uk",
+    "url": "https://www.legislation.gov.uk/uksi/2026/1302/made"
+   },
+   {
+    "label": "uksi 20261302 en",
+    "url": "https://www.legislation.gov.uk/uksi/2026/1302/pdfs/uksi_20261302_en.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-11",
+   "model": "sonnet",
+   "source": "HTML, 2 Quelle(n), 47302 Zeichen, gekürzt auf 27140",
+   "dropped": 2,
+   "tokens": 25075
   }
  },
  "ukemir-2026-11-02-ps26-21-neues-ausnahmeverfahren-fuer-gruppeninterne-derivate-ab-2027": {
