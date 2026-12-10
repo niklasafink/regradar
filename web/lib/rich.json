@@ -107863,6 +107863,310 @@
    "tokens": 15092
   }
  },
+ "ukmmf-2026-12-10-fg26-12-updated-finalised-guidance-on-the-uk-money-market-fund-regulation": {
+  "h1": "UK Money Market Funds: Liquiditätserwartungen 40 % und 20 % WLA (FG26/12)",
+  "seo_title": "FCA FG26/12: UK-Geldmarktfonds, 40 % und 20 % WLA",
+  "meta_description": "FCA FG26/12 erwartet von UK-Geldmarktfonds ab 01.02.2027 mindestens 40 % WLA (Stable NAV) bzw. 20 % WLA (VNAV). FG22/3 ist aufgehoben.",
+  "lead": "Die FCA erwartet von in UK domizilierten Geldmarktfonds ausreichende Liquidität für angemessene Widerstandsfähigkeit, konkret mindestens 40 % WLA bei Stable-NAV-MMFs und 20 % bei VNAV-MMFs. Die neuen Erwartungen gelten ab 01.02.2027, die übernommenen Inhalte aus FG22/3 sofort.",
+  "aka": [
+   "FG26/12",
+   "UK MMF Regulation Guidance",
+   "UK MMFR Liquiditätspuffer",
+   "Weekly Liquid Assets 40 %",
+   "FG22/3 Nachfolger"
+  ],
+  "summary": "Die FCA erwartet, dass UK-MMFs ausreichend Liquidität für angemessene Widerstandsfähigkeit halten. Dazu sollen Public Debt CNAV und LVNAV MMFs mindestens 40 % Weekly Maturing Assets (WLA) halten, VNAV-MMFs mindestens 20 %[1, 2].\n\nDie Erwartungen gelten ab 01.02.2027, bis dahin müssen UK-MMFs sie erfüllen. Die Mindestanforderungen der UK MMFR bleiben unverändert, die Leitlinie ergänzt sie als Aufsichtserwartung[1, 2].\n\nDie in CP23/28 vorgeschlagenen 15 % DLA und 50 % WLA für alle MMF-Typen hat die FCA nicht übernommen. Nahezu alle Antwortenden lehnten 50 % WLA ab, und neue Analysen der britischen Behörden (SWES der Bank of England) deuten in einigen Szenarien auf geringere Abflüsse hin[2].\n\nFG22/3 wurde aufgehoben und weitgehend übernommen. Die Hinweise zu den „regulatory links“ nach Art. 34 UK MMFR und zur Wiederauffüllung der Liquidität gelten sofort[1, 2].\n\nDie FCA plant finale Handbook-Regeln und Leitlinien im ersten Quartal 2027 mit Umsetzung im dritten Quartal 2027, vorbehaltlich Zustimmung des FCA Board und der Gesetzgebung von HM Treasury. Die Leitlinie soll zurückgezogen werden, sobald die UK MMFR aufgehoben ist und das neue Regime gilt[1, 2].",
+  "overview": [
+   "Nach CP23/28 hatte die FCA vorgeschlagen, die Mindestliquidität aller UK-MMFs auf 15 % Daily Liquid Assets (DLA) und 50 % Weekly Liquid Assets (WLA) anzuheben. Hintergrund waren die Schwachstellen, die der „dash for cash“ 2020 und andere Marktstressphasen gezeigt hatten[2]. Eine deutliche Mehrheit der Antworten stellte vor allem die 50 % WLA in Frage[2].",
+   "FG26/12 setzt nun eine angepasste Politik auf Übergangsbasis um: allgemeine Erwartung ausreichender Liquidität, dazu 40 % WLA für Stable-NAV-MMFs und 20 % WLA für VNAV-MMFs[2]. Dauerhaft sollen diese Erwartungen als Handbook-Guidance zu einer neuen hochrangigen Regel („sufficient liquidity for adequate resilience“) umgesetzt werden. Die Leitlinie gilt nur für in UK domizilierte MMFs[1, 2]."
+  ],
+  "facts": [
+   {
+    "label": "Kennung",
+    "value": "FG26/12, Finalised Guidance der FCA"
+   },
+   {
+    "label": "Veröffentlicht",
+    "value": "10.12.2026"
+   },
+   {
+    "label": "WLA-Erwartung Stable NAV",
+    "value": "mindestens 40 % (Public Debt CNAV, LVNAV)"
+   },
+   {
+    "label": "WLA-Erwartung VNAV",
+    "value": "mindestens 20 %"
+   },
+   {
+    "label": "Geltung neue Erwartungen",
+    "value": "ab 01.02.2027"
+   },
+   {
+    "label": "Ersetzt",
+    "value": "FG22/3 (aufgehoben)"
+   }
+  ],
+  "audience": [
+   {
+    "name": "MMF-Manager",
+    "note": "Manager UK-domizilierter Geldmarktfonds",
+    "detail": "Die Leitlinie gilt für in UK domizilierte MMFs. Manager müssen die WLA-Erwartungen ab 01.02.2027 erfüllen.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Kapitalverwaltungsges.",
+    "note": "Manager von UK UCITS und AIFs mit MMF-Status",
+    "detail": "Art. 7 UK MMFR verweist auf UK UCITS und UK AIFM. Die Liquiditätspflichten dieser Regime stützen die Erwartung.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Banken",
+    "note": "Nur mittelbar, etwa als Anlagekonzern oder Gegenpartei",
+    "detail": "Die Quelle nennt Banken nicht als Adressaten. Mittelbar relevant sind Einlagen und Reverse Repos als Anlagen von MMFs.",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Rn. 1.14, 1.15",
+    "title": "WLA-Erwartung 40 % und 20 %",
+    "text": "Die FCA erwartet, dass Public Debt CNAV und LVNAV MMFs mindestens 40 % Weekly Maturing Assets halten, VNAV-MMFs mindestens 20 % (jeweils in Prozent des Gesamtvermögens). Grundlage ist eine Analyse von Marktdaten. Manager müssen die Fondsliquidität an diesen Schwellen ausrichten[2]."
+   },
+   {
+    "ref": "Rn. 1.16",
+    "title": "Höhere Liquidität nach KYC und Stresstests",
+    "text": "KYC (Art. 27) und Stresstests (Art. 28) UK MMFR sowie Pflichten nach UK AIFM und UCITS können dazu führen, dass der Manager mehr WLA als 40 % bzw. 20 % und mehr DLA als das UK-MMFR-Minimum für nötig hält. Die Erwartungen sind also Untergrenzen[2]."
+   },
+   {
+    "ref": "Rn. 1.10 bis 1.13",
+    "title": "Begründung: Mindestwerte reichen nicht immer",
+    "text": "Die Einhaltung der Mindestwerte aus Art. 24 und 25 UK MMFR genügt nicht immer für angemessene Resilienz. Manager sollen das Liquiditätsrisiko einzelner Wertpapiere berücksichtigen (Art. 2a Abs. 4 Buchst. b UK MMFR). Vermögensverkäufe im Stress sind für MMFs oft weder wünschenswert noch praktikabel[2]."
+   },
+   {
+    "ref": "Rn. 1.17",
+    "title": "Geltungsbeginn 01.02.2027",
+    "text": "Die Rn. 1.10 bis 1.16 gelten ab 01.02.2027. UK-MMFs sollen die Puffererwartungen bis dahin erfüllen. Der Termin entspricht den Umsetzungsterminen vergleichbarer Leitlinien von Aufsehern wichtiger EU-MMF-Jurisdiktionen[1, 2]."
+   },
+   {
+    "ref": "Rn. 1.18 bis 1.22",
+    "title": "Wiederauffüllung auf UK-MMFR-Minima",
+    "text": "Die Liquidität darf unter die Minima fallen, etwa durch Rücknahmen oder Gründe außerhalb der Kontrolle des Managers. Solche Gründe sieht die FCA nur sehr selten, also unerwartet und nicht routinemäßig oder vorhersehbar. Das Auffüllen nach Art. 24 Abs. 2 und Art. 25 Abs. 2 ist vorrangiges Ziel. Es darf aber im besten Interesse der Anteilinhaber (COLL 6.6A.2R, COBS 2.1.4R) langsamer erfolgen. Gilt sofort[2]."
+   },
+   {
+    "ref": "Rn. 1.23, 1.24",
+    "title": "Wiederauffüllung auf 40/20 %",
+    "text": "Dieselben Überlegungen gelten für WLA oberhalb der Minima: WLA darf zur Erfüllung von Rücknahmen oder aus Gründen außerhalb der Kontrolle unter 40 % bzw. 20 % fallen. Die FCA erwartet nicht, dass MMFs zu Quartals- und Jahresenden regelmäßig darunter liegen. Das Auffüllen erfolgt in einem Tempo, das den Anteilinhaberinteressen am besten dient. Gilt ab 01.02.2027[2]."
+   },
+   {
+    "ref": "Rn. 1.3 bis 1.9",
+    "title": "Regulatory links nach Art. 34 UK MMFR",
+    "text": "Art. 34 Abs. 1 Buchst. a ist einschlägig, wenn ein Public Debt CNAV oder LVNAV MMF weniger als 30 % Weekly Maturing Assets hält und die Netto-Tagesrücknahmen an einem Arbeitstag 10 % des Gesamtvermögens übersteigen. Das Board muss sofort informiert werden und dokumentiert beurteilen. Optionen: Liquiditätsgebühren, Gates bis 10 % für bis zu 15 Arbeitstage, Aussetzung bis zu 15 Arbeitstage oder keine Sofortmaßnahme außer Art. 24 Abs. 2. Der Manager hat Ermessen; eine Pflicht zu Gebühren, Gates oder Aussetzung besteht nicht. Gilt sofort[2]."
+   },
+   {
+    "ref": "Kap. 2",
+    "title": "Abweichung von CP23/28",
+    "text": "Statt 15 % DLA und 50 % WLA für alle MMF-Typen gelten nun 40 % und 20 % WLA als Erwartung. Die UK-MMFR-Minima bleiben, die FCA will sie im neuen Regime behalten. Die Anhebung der DLA auf 15 % wird in FG26/12 nicht übernommen[1, 2]."
+   }
+  ],
+  "todos": [
+   "WLA-Bestand jedes UK-MMF gegen 40 % (Public Debt CNAV, LVNAV) bzw. 20 % (VNAV) abgleichen und Lücken bis 01.02.2027 schließen.",
+   "Management-Puffer, Quartals- und Jahresendpositionen und Anlagebedarf an kurzfristigen Sterling-Papieren planen, da WLA dort nicht regelmäßig unter die Schwellen fallen soll.",
+   "Prozesse zum Wiederauffüllen und zur Board-Dokumentation nach Art. 34, Art. 24 Abs. 2 und Art. 25 Abs. 2 UK MMFR mit den Hinweisen der Leitlinie abgleichen.",
+   "Zeitplan der FCA (Handbook-Regeln Q1 2027, Umsetzung Q3 2027) und die Gesetzgebung von HM Treasury verfolgen."
+  ],
+  "timeline": [
+   {
+    "date": "08.06.2026",
+    "label": "FCA-Update zum Puffer",
+    "kind": "schritt"
+   },
+   {
+    "date": "10.12.2026",
+    "label": "FG26/12 veröffentlicht",
+    "kind": "kern"
+   },
+   {
+    "date": "01.02.2027",
+    "label": "Puffererwartungen gelten",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "1 Summary (Feedback Statement)",
+    "items": [
+     "CP23/28 schlug nach dem „dash for cash“ 2020 höhere Mindestliquidität vor: 15 % DLA und 50 % WLA für alle MMFs[2].",
+     "Eine deutliche Mehrheit der Antworten äußerte Bedenken, besonders zu 50 % WLA. Neue Analysen zeigen in einigen Szenarien geringere Abflüsse[2].",
+     "Die FCA erwartet nun ausreichende Liquidität, mindestens 40 % WLA (Stable NAV) bzw. 20 % (VNAV), ab 01.02.2027[2].",
+     "Finale Handbook-Regeln sind für Anfang 2027 vorgesehen, vorbehaltlich FCA Board und HM Treasury. FG26/12 ersetzt FG22/3[2]."
+    ]
+   },
+   {
+    "heading": "2 Feedback and our response",
+    "items": [
+     "Die Bank-of-England-Modellierung ließ 50 bis 60 % WLA für Stress als angemessen erscheinen[2].",
+     "Die meisten Antwortenden hielten 15 % DLA für vertretbar, nahezu alle lehnten 50 % WLA ab, viele nannten 30 bis 40 % als realistischer[2].",
+     "Rund die Hälfte sah Engpässe bei kurzfristigen Sterling-Anlagen zu Quartals- und Jahresenden und fehlende Zentralbankfazilität, mit Risiken für Zeichnungen, Renditen und Wettbewerbsfähigkeit[2].",
+     "Management-Puffer über dem Minimum würden die Knappheit verschärfen. Weiterhin wurden Konzentrationsrisiken und die Unterscheidung Stable NAV und VNAV angeführt[2].",
+     "Kritisiert wurden Modellannahmen: anhaltend hohe Abflüsse, Kalibrierung am schwächsten Fonds, keine Verkäufe, Nichtberücksichtigung der Abschaffung der regulatory links[2].",
+     "Antwort: SWES-Ergebnisse und weitere Daten führten zur Anpassung. Die Erwartungen gelten ab 01.02.2027 und entsprechen EU-Terminen. Die FCA hält sie für sektorweit umsetzbar[2]."
+    ]
+   },
+   {
+    "heading": "Annex 1, Background",
+    "items": [
+     "Die Leitlinie gilt nur für UK-domizilierte MMFs und behandelt Maßnahmen bei Unterschreiten von Schwellen sowie Liquiditätsniveaus[2].",
+     "Sie ersetzt FG22/3[2]."
+    ]
+   },
+   {
+    "heading": "MMFR Art. 34: Public Debt CNAV und LVNAV",
+    "items": [
+     "Das FSB wies 2021 darauf hin, dass Regeln vorbeugende Rücknahmen fördern können. Ähnliches ist für März 2020 belegbar[2].",
+     "Art. 34 verlangt keine Liquiditätsinstrumente allein wegen Unterschreitens von 30 % Weekly Maturing Assets[2].",
+     "Bei weniger als 30 % WLA und Netto-Tagesrücknahmen über 10 % entscheidet das Board nach dokumentierter Prüfung über Gebühren, Gates, Aussetzung oder Beobachtung[2].",
+     "Gilt sofort (Rn. 1.3 bis 1.9)[2]."
+    ]
+   },
+   {
+    "heading": "MMF liquidity: Art. 24, 25, 27, 28 und UK AIFM/UCITS",
+    "items": [
+     "Die Mindestanteile in Art. 24 und 25 genügen nicht immer. KYC und Stresstests (Art. 27, 28) können höhere Liquidität erfordern[2].",
+     "Manager sollen das Liquiditätsrisiko einzelner Wertpapiere berücksichtigen[2].",
+     "Konkrete Erwartung: 40 % WLA für Public Debt CNAV und LVNAV, 20 % für VNAV. Gilt ab 01.02.2027[2]."
+    ]
+   },
+   {
+    "heading": "Replenishing MMF liquidity levels",
+    "items": [
+     "Zu den UK-MMFR-Minima: Auffüllen ist vorrangiges Ziel, darf aber im Interesse der Anteilinhaber nicht das schnellstmögliche sein. Gründe außerhalb der Kontrolle sind sehr selten[2].",
+     "Zu 40/20 %: gleiche Grundsätze, keine regelmäßige Unterschreitung zu Quartals- und Jahresenden. Gilt ab 01.02.2027[2]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Ab wann gelten die 40 % und 20 % WLA?",
+    "a": "Die FCA erwartet die Einhaltung ab 01.02.2027. Die übernommenen Inhalte aus FG22/3 zu Art. 34 und zum Auffüllen gelten sofort[1, 2]."
+   },
+   {
+    "q": "Sind die 40 % und 20 % verbindliche Mindestquoten?",
+    "a": "Es sind Aufsichtserwartungen („strong supervisory expectation“) unter den UK-MMFR-Pflichten, die UK-MMFR-Minima bleiben unverändert. Dauerhaft sollen sie als Handbook-Guidance zu einer Regel kommen[1, 2]."
+   },
+   {
+    "q": "Was geschieht mit den 15 % DLA und 50 % WLA aus CP23/28?",
+    "a": "Die FCA hat die Vorschläge angepasst. FG26/12 enthält 40 % bzw. 20 % WLA und keine erhöhte DLA-Erwartung[1, 2]."
+   }
+  ],
+  "impact": "hoch",
+  "open_points": [
+   "Die Quelle nennt keine DLA-Erwartung über dem UK-MMFR-Minimum. Der genaue Umgang mit DLA in den künftigen Handbook-Regeln ist offen.",
+   "Finale Handbook-Regeln stehen unter Vorbehalt der Zustimmung des FCA Board und der Gesetzgebung von HM Treasury.",
+   "Zeitliche Details des neuen Regimes (Q1 2027 Erlass, Q3 2027 Umsetzung) stammen von der FCA-Webseite; genaue Daten sind nicht genannt."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "WLA-Schwellenüberwachung 40 % und 20 %",
+     "change": "Ab 01.02.2027 erwartet die FCA mindestens 40 % WLA bei Public Debt CNAV und LVNAV und 20 % bei VNAV, zusätzlich zu den UK-MMFR-Minima.",
+     "steps": [
+      "Das Risikomanagement legt für jeden Fonds interne WLA-Limits fest, die auf den Erwartungen von 40 % bzw. 20 % samt Management-Puffer basieren.",
+      "Die tägliche Liquiditätsüberwachung wird um Warnstufen oberhalb der Schwellen erweitert, damit Abweichungen früh sichtbar sind.",
+      "Verstöße und Gründe für eine Unterschreitung werden dokumentiert, mit Bewertung, ob sie unerwartet und außerhalb der Kontrolle des Managers lagen.",
+      "Das Ergebnis ist ein Nachweis, dass jeder UK-MMF zum 01.02.2027 die Erwartung erfüllt."
+     ]
+    },
+    {
+     "name": "Quartals- und Jahresendplanung der WLA",
+     "change": "Die FCA erwartet nicht, dass MMFs zu Quartals- und Jahresenden regelmäßig unter die 40/20 %-Levels fallen (Rn. 1.23).",
+     "steps": [
+      "Das Portfoliomanagement plant die Anlage in kurzfristigen Sterling-Papieren vor den Stichtagen.",
+      "Die Kontrolle vergleicht tatsächliche Stichtagswerte mit den Erwartungen und erklärt Abweichungen.",
+      "Ergebnis ist eine Stichtagsübersicht je Fonds für Management und Revision."
+     ]
+    },
+    {
+     "name": "Board-Entscheidungsprozess bei Art. 34 Abs. 1 Buchst. a",
+     "change": "Bei unter 30 % WLA und Netto-Tagesrücknahmen über 10 % muss das Board sofort informiert werden und dokumentiert entscheiden. Eine Pflicht zu Gebühren oder Gates besteht nicht.",
+     "steps": [
+      "Das Risikomanagement richtet einen automatischen Alarm an das Board bei Eintritt beider Bedingungen ein.",
+      "Eine Vorlage für die dokumentierte Beurteilung mit den vier Handlungsoptionen wird erstellt.",
+      "Ergebnis ist ein nachvollziehbares Protokoll je Entscheidung."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Wiederauffüllung der Liquidität nach Unterschreitung",
+     "change": "Auffüllen auf UK-MMFR-Minima und auf 40/20 % WLA erfolgt in einem Tempo, das den Interessen der Anteilinhaber am besten dient, ist aber vorrangiges Ziel.",
+     "steps": [
+      "Das Portfoliomanagement erstellt einen Auffüllplan mit Zeitrahmen und Begründung nach COLL 6.6A.2R und COBS 2.1.4R.",
+      "Anteilinhaberinteressen werden dokumentiert abgewogen.",
+      "Das Ergebnis ist ein Entscheidungsnachweis je Vorfall."
+     ]
+    },
+    {
+     "name": "Liquiditätssteuerung und Anlegerkenntnis (KYC, Stresstests)",
+     "change": "KYC und Stresstests nach Art. 27 und 28 können höhere Liquidität als 40/20 % erfordern.",
+     "steps": [
+      "Die Stresstests werden mit den neuen Schwellen neu kalibriert.",
+      "Ergebnisse der Anlegerstrukturanalyse fließen in die individuelle WLA- und DLA-Zielgröße ein.",
+      "Ergebnis ist eine fondsindividuelle Zielliquidität, die über den FCA-Erwartungen liegen kann."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Liquiditätsrisikomanagement-Richtlinie des MMF-Managers",
+     "change": "Die Richtlinie muss die Erwartung ausreichender Liquidität und die Quoten 40 % und 20 % WLA, Auffüllgrundsätze und den Art.-34-Prozess abbilden.",
+     "steps": [
+      "Die Rechtsabteilung ergänzt die Richtlinie um die neuen Schwellen und das Geltungsdatum 01.02.2027.",
+      "Der Vorstand genehmigt die Änderung.",
+      "Ergebnis ist eine versionierte Richtlinie mit klarer Abgrenzung zu den UK-MMFR-Minima."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Produktmanagement / Fachbereiche",
+     "detail": "Steuert Portfolio und WLA-Bestände der Fonds und plant Stichtage.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Überwacht die Einhaltung der Erwartungen und dokumentiert Abweichungen.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Vorstand / Aufsichtsrat",
+     "detail": "Entscheidet nach Art. 34 und genehmigt angepasste Richtlinien.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Rechtsabteilung",
+     "detail": "Passt Fondsdokumente und Richtlinien an die Leitlinie an.",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, fca.org.uk",
+    "url": "https://www.fca.org.uk/publications/finalised-guidance/fg26-12-updated-finalised-guidance-uk-money-market-fund-regulation"
+   },
+   {
+    "label": "fg26-12",
+    "url": "https://www.fca.org.uk/publication/finalised-guidance/fg26-12.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-10",
+   "model": "sonnet",
+   "source": "HTML, 2 Quelle(n), 26795 Zeichen, gekürzt auf 27035",
+   "dropped": 0,
+   "tokens": 23817
+  }
+ },
  "ukmotorfinance-2026-11-26-fca-meldet-einordnungsfehler-in-den-daten-zur-entschaedigungsberechnung": {
   "h1": "FCA: Einordnungsfehler in den Daten zur Motor-Finance-Entschädigung (APR-Abschlag 17 %)",
   "seo_title": "FCA Motor Finance Redress: Datenfehler APR-Abschlag",
