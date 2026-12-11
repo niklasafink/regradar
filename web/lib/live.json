@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T23:14:23Z",
+  "generated_at": "2026-12-11T10:13:25Z",
   "updates": {
     "bcbs": [
       {
@@ -1725,6 +1725,25 @@
     ],
     "desonstige": [
       {
+        "d": "11.12.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "bafin.de",
+        "ti": {
+          "de": "BaFin-Konferenz IT-Aufsicht: operationale Resilienz, KI und Post-Quanten-Kryptografie",
+          "en": "BaFin IT supervision conference: operational resilience, AI and post-quantum cryptography"
+        },
+        "sl": "schneller-hoeher-staerker",
+        "s": {
+          "de": "Bei der digitalen BaFin-Konferenz „IT-Aufsicht im Finanzsektor“ am 8. Dezember diskutierten BaFin-Präsident Mark Branson und Nikolas Speer, Exekutivdirektor Bankenaufsicht, über die operationale Resilienz des Finanzsektors, die Abhängigkeit von IKT-Dienstleistern sowie Chancen und Risiken von Künstlicher Intelligenz und Quantencomputing. Branson verwies darauf, dass KI Geschwindigkeit, Reichweite und Qualität von Angriffen verändere, während die grundsätzlichen Angriffsmuster bestehen blieben. Speer erwartet von Finanzinstituten, dass sie sich intensiv mit ihren Abhängigkeiten auseinandersetzen, mögliche Ausfallszenarien durchspielen und einen Plan B haben.\n\nZum Quantencomputing wies Speer darauf hin, dass Angreifer bereits heute Daten sammeln, um sie später mit Quantencomputern zu entschlüsseln. Er rief dazu auf, kryptografische Verfahren schon jetzt zu überprüfen. Für beaufsichtigte Finanzunternehmen sind IKT-Risikomanagement, Auslagerungs- und Notfallplanung sowie die Kryptografie-Strategie unmittelbar berührt. Die BaFin verweist dazu auf eine Aufsichtsmitteilung zu Quantencomputing.\n\nDie BaFin erwartet von beaufsichtigten Finanzunternehmen bis zum 30.06.2027 eine Roadmap für quantensichere Verschlüsselung. Besonders kritische Systeme müssen laut Branson bis Ende 2030 verschlüsselt sein.",
+          "en": "At the digital BaFin conference \"IT Supervision in the Financial Sector\" on 8 December, BaFin President Mark Branson and Nikolas Speer, Executive Director of Banking Supervision, discussed the operational resilience of the financial sector, dependence on ICT service providers, and the opportunities and risks of artificial intelligence and quantum computing. Branson noted that AI changes the speed, reach and quality of attacks, while the basic attack patterns remain. Speer expects financial institutions to engage intensively with their dependencies, play through possible outage scenarios and have a plan B.\n\nOn quantum computing, Speer pointed out that attackers are already collecting data today in order to decrypt it later with quantum computers. He urged firms to review their cryptographic methods now. ICT risk management, outsourcing and contingency planning, and cryptography strategy are directly affected for supervised financial firms. BaFin refers to a supervisory notice on quantum computing in this context.\n\nBaFin expects supervised financial firms to have a roadmap for quantum-safe encryption by 30 June 2027. According to Branson, particularly critical systems must be encrypted by the end of 2030."
+        },
+        "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Fachartikel/2026/fa_261211_it-aufsicht_im_finanzsektor.html",
+        "imp": "medium"
+      },
+      {
         "d": "10.12.2026",
         "t": {
           "de": "Meldung",
@@ -1981,6 +2000,68 @@
         "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:62024CJ0716",
         "imp": "medium",
         "refnum": "C-716/24"
+      }
+    ],
+    "uksolvency": [
+      {
+        "d": "11.12.2026",
+        "t": {
+          "de": "Final Report",
+          "en": "Final report"
+        },
+        "src": "bankofengland.co.uk",
+        "ti": {
+          "de": "PRA: Finale Regeln zu Funded Reinsurance (PS23/26)",
+          "en": "PS23/26 – Funded reinsurance"
+        },
+        "sl": "ps23-26-funded-reinsurance",
+        "s": {
+          "de": "Die PRA hat ihre Regeln zu Funded Reinsurance finalisiert (Policy Statement PS23/26 zu CP8/26). Funded Reinsurance überträgt über einen Rückversicherungsvertrag Aktiv- und Passivrisiken eines Annuitätenportfolios auf einen oft im Ausland ansässigen Rückversicherer. Die PRA will die Nutzung nicht verbieten, sieht aber die Gefahr, dass sich bei wachsenden Volumina unterschätzte Gegenparteirisiken gegenüber wenigen korrelierten Rückversicherern aufbauen. Bei einem Abschwung an den Private-Credit-Märkten könnten gleichzeitig viele Verbindlichkeiten zurückübertragen werden (Recaptures), was laut LIST 2025 die Unternehmen wesentlich treffen und die Finanzstabilität sowie den Schutz der Versicherungsnehmer gefährden könnte.\n\nInhaltlich bleibt es beim vorgeschlagenen Ansatz auf Basis der Counterparty Default Adjustment (CDA) unter Verwendung des Financial Fundamental Spread (FS). Die drei Kriterien für Aufwärts-Notches bei der Kreditqualität einer Funded-Reinsurance-Vereinbarung bleiben bestehen. Neu ist, dass die maximale Zahl der Notches von drei auf vier steigt: Ein zusätzlicher Notch ist für „Funds withheld“-Vereinbarungen vorgesehen, bei denen die Zedentin das rechtliche Eigentum an den Sicherheiten hat, was die Kapitalanforderung für diese Geschäfte weiter senkt. Außerdem wird die Frist der Ausnahme für den Abschluss von Part-VII-Transfers auf drei Jahre verlängert. Die Kriterien für die Ausnahme bestimmter konzerninterner Vereinbarungen bleiben unverändert. Ebenso bleibt die Übergangsregelung, wonach die Regeln nicht für Vereinbarungen gelten, bei denen alle Risiken bis zum 30.09.2026 auf den Rückversicherer übertragen wurden.\n\nBetroffen sind Solvency-UK-Unternehmen, der Society of Lloyd’s mit Mitgliedern und Managing Agents sowie Versicherer und Rückversicherer mit UK-Niederlassung (Drittstaaten-Niederlassungen), die Funded-Reinsurance-Vereinbarungen halten oder abschließen wollen. Die PRA ändert die Teile Glossary, Technical Provisions – Further Requirements und Fees des PRA Rulebook sowie das Supervisory Statement SS5/24 – Funded reinsurance. Nach Angaben der PRA wurden zuletzt rund 15 % des neuen Bulk-Purchase-Annuity-Geschäfts über Funded Reinsurance abgegeben.\n\nDie neuen Regeln gelten ab dem 01.07.2027.",
+          "en": "The PRA has finalised its rules on funded reinsurance (Policy Statement PS23/26, following CP8/26). Funded reinsurance transfers both asset and liability risks of an annuity portfolio to a reinsurer, often based offshore, via a reinsurance contract. The PRA does not aim to prohibit its use, but is concerned that continued growth could build up underestimated counterparty risks to a concentrated set of correlated reinsurers. In a downturn in private credit markets, widespread recaptures of liabilities could, as supported by LIST 2025, materially affect firms and threaten financial stability and policyholder protection.\n\nThe final policy keeps the proposed counterparty default adjustment (CDA) approach using the financial fundamental spread (FS). The criteria for the three potential upward notches to the credit quality of a funded reinsurance arrangement are retained. The maximum number of notches rises from three to four, with an additional notch for 'funds withheld' arrangements where the cedant has legal title to the collateral assets, further reducing the capital charge for these transactions. The exemption period for completing Part VII transfers is extended to three years. The criteria for exempting certain intra-group arrangements are retained, as is the savings provision under which the rules do not apply to arrangements where all risks were transferred to the reinsurer on or before 30 September 2026.\n\nThe PS is relevant to Solvency UK firms, the Society of Lloyd's and its members and managing agents, and insurance and reinsurance undertakings with a UK branch (third-country branch undertakings) that hold or intend to enter into funded reinsurance arrangements. The PRA amends the Glossary, Technical Provisions – Further Requirements and Fees Parts of the PRA Rulebook as well as SS5/24 – Funded reinsurance. According to the PRA, about 15% of new Bulk Purchase Annuity business has recently been ceded via funded reinsurance.\n\nThe new policy takes effect from 1 July 2027."
+        },
+        "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/december/funded-reinsurance-policy-statement",
+        "imp": "high",
+        "refnum": "PS23/26"
+      },
+      {
+        "d": "11.12.2026",
+        "t": {
+          "de": "Mitteilung",
+          "en": "Statement"
+        },
+        "src": "bankofengland.co.uk",
+        "ti": {
+          "de": "SS5/24 – Funded Reinsurance: PRA-Erwartungen an Lebensversicherer (aktualisiert)",
+          "en": "SS5/24 – Funded reinsurance"
+        },
+        "sl": "ss5-24-funded-reinsurance",
+        "s": {
+          "de": "Die PRA legt in SS5/24 ihre Erwartungen an UK-Solvency-II-Lebensversicherer dar, die als Zedenten Funded-Reinsurance-Vereinbarungen abschließen oder halten. Hintergrund ist die Sorge, dass Kontrahentenrisiken wegen des Risikoprofils der Kontrahenten, der Komplexität der Vereinbarungen und der unsicheren Wirksamkeit von Managementmaßnahmen im Stressfall unterschätzt werden. Das Statement ergänzt bestehende Anforderungen (u. a. UK Solvency II) und andere PRA-Erwartungen, ersetzt oder ändert sie aber nicht.\n\nInhaltlich behandelt es das laufende Risikomanagement bestehender Verträge (Kap. 2), die Berechnung der Solvenzkapitalanforderung (Kap. 3), den Entscheidungsprozess beim Abschluss und der Strukturierung neuer Vereinbarungen (Kap. 4) sowie die Berechnung der Counterparty Default Adjustment (CDA) (Kap. 5). Das Risikomanagement soll auf das gesamte Tail-Risiko ausgerichtet sein. Die Analysen sollen mit hoher Sicherheit belegen, dass das Unternehmen ein einzelnes Recapture-Ereignis oder mehrere Recapture-Ereignisse mit stark korrelierten Kontrahenten in überlebensfähiger Form übersteht. Für interne Anlagegrenzen je Kontrahent sollen Unternehmen mindestens eine Kennzahl „immediate recapture“ berechnen, die die Auswirkung einer sofortigen Rückübertragung des gesamten an einen Kontrahenten zedierten Geschäfts auf die SCR-Bedeckungsquote misst.\n\nRelevant ist das für Lebensversicherer unter UK Solvency II mit Funded Reinsurance. Die PRA will die Einhaltung verhältnismäßig prüfen, etwa im Periodic Summary Meeting oder über eine Skilled-Persons-Prüfung, und hält weitere Maßnahmen offen.\n\nDie aktuelle Fassung wurde am 23.10.2025 veröffentlicht und gilt ab 27.10.2025 (im Nachgang zu PS17/25). Die am 11.12.2026 aktualisierte künftige Fassung (im Nachgang zu PS23/26) gilt ab 01.07.2027.",
+          "en": "In SS5/24, the PRA sets out its expectations for UK Solvency II life insurers that enter into or hold funded reinsurance arrangements as cedants. The concern is that counterparty risks may be underestimated because of the counterparties' risk profile, the complexity of the arrangements and uncertainty about the effectiveness of management actions in stress. The statement supplements existing requirements (including under UK Solvency II) and other PRA expectations, but does not modify or replace them.\n\nIt covers ongoing risk management of existing contracts (Ch. 2), calculation of solvency capital requirements (Ch. 3), the decision-making process when entering into and structuring new arrangements (Ch. 4), and calculation of the Counterparty Default Adjustment (CDA) (Ch. 5). Risk management should focus on the whole tail risk. Analyses should demonstrate with a high level of confidence that the firm can withstand, in a viable form, a single recapture event or multiple recapture events involving highly correlated counterparties. For internal counterparty investment limits, firms should at a minimum calculate an 'immediate recapture' metric, measuring the impact on the SCR coverage ratio of an immediate recapture of all business ceded to a counterparty.\n\nThis is relevant for UK Solvency II life insurers using funded reinsurance. The PRA will seek assurance proportionately, for example through the Periodic Summary Meeting or a Skilled Persons review, and keeps further policy measures under review.\n\nThe current version was published on 23.10.2025 and is effective from 27.10.2025 (following PS17/25). The future version, last updated on 11.12.2026 (following PS23/26), is effective from 01.07.2027."
+        },
+        "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2024/july/funded-reinsurance-implementation-approach",
+        "imp": "high",
+        "refnum": "SS5/24"
+      },
+      {
+        "d": "01.12.2026",
+        "t": {
+          "de": "Final Report",
+          "en": "Final report"
+        },
+        "src": "bankofengland.co.uk",
+        "ti": {
+          "de": "Solvency UK Own Funds: Aktualisierungen und Korrekturen der Regeln und Erwartungen (PS22/26)",
+          "en": "PS22/26 – Solvency UK Own Funds: Updates and fixes to rules and expectations"
+        },
+        "sl": "ps22-26-solvency-uk-own-funds-updates-and-fixes-to-rules-and-expectations",
+        "s": {
+          "de": "Die PRA schließt mit PS22/26 ihre Überarbeitung der Own-Funds-Regeln unter Solvency UK ab (Vorschläge 2–4 aus CP4/26). Vorschlag 3 korrigiert bekannte Inkonsistenzen und Ungenauigkeiten in den Own-Funds-Regeln und nimmt kleinere Folgeanpassungen im PRA Rulebook vor (Own Funds, Reporting, Group Supervision, Solvency Capital Requirement – Standard Formula, Glossary). Vorschlag 4 überführt die verbleibenden EIOPA-Leitlinien zur Klassifizierung von Own Funds (COF) und Ancillary Own Funds (AOF) in die Supervisory Statements SS2/15, SS3/15 und SS22/15 sowie in SoP1/19. Die PRA setzt Vorschlag 3 wie konsultiert um und nimmt bei Vorschlag 4 begrenzte Änderungen vor, darunter die Übernahme weiteren Textes aus EIOPA AOF Guideline 4 in SS2/15, angepasste Formulierungen in SS3/15 zur Ausbuchung von Eigenmittelinstrumenten bei Tender Offers sowie eine Zuordnungstabelle zu den EIOPA-Leitlinien.\n\nVorschlag 2, zusätzliche Hinweise zur Refinanzierung von Kapital durch Tender Offers parallel zu Neuemissionen, verfolgt die PRA nicht weiter. Nach Rückmeldungen zu reduzierter Flexibilität, operativen Herausforderungen und Ausführungsunsicherheit bleibt es bei der Beurteilung im Einzelfall im Rahmen des Aufsichtsdialogs; bestehende Regeln und Erwartungen ändern sich nicht. Die Änderungen sollen laut PRA keine inhaltlichen Politikänderungen bringen, die EIOPA-Leitlinien werden im Wesentlichen als bestehende Erwartungen wiedergegeben. Die PRA erwartet nur minimale Einarbeitungskosten.\n\nRelevant für UK-Solvency-II-Unternehmen, die Society of Lloyd’s, Versicherungs- und Rückversicherungsgruppen sowie UK-Holdinggesellschaften. Die Regeln in Anhang 1 gelten ab 31.12.2026, alle übrigen Teile der finalen Policy ab Veröffentlichung am 01.12.2026. Zu CP4/26 gingen fünf Stellungnahmen ein; der Vorschlag 1 wurde bereits in PS18/26 behandelt.",
+          "en": "With PS22/26, the PRA completes its revision of the Solvency UK own funds rules (proposals 2–4 of CP4/26). Proposal 3 corrects known inconsistencies and inaccuracies in the own funds rules and makes minor consequential amendments to the PRA Rulebook (Own Funds, Reporting, Group Supervision, Solvency Capital Requirement – Standard Formula, Glossary). Proposal 4 restates the remaining EIOPA Guidelines on classification of own funds (COF) and ancillary own funds (AOF) in supervisory statements SS2/15, SS3/15 and SS22/15 and in SoP1/19. The PRA proceeds with proposal 3 as consulted and makes limited changes to proposal 4, including restating further text from EIOPA AOF Guideline 4 in SS2/15, amended drafting in SS3/15 on derecognition of own funds instruments in connection with tender offers, and a mapping table for the EIOPA Guidelines.\n\nThe PRA will not proceed with proposal 2, additional guidance on refinancing capital through tender offers run concurrently with new issuances. Following responses on reduced flexibility, operational challenges and execution uncertainty, such transactions remain subject to case-by-case supervisory engagement; existing rules and expectations are unchanged. According to the PRA, the changes are not intended to introduce substantive policy changes, and the EIOPA Guidelines generally restate existing expectations. The PRA expects only minimal familiarisation costs.\n\nRelevant for UK Solvency II firms, the Society of Lloyd’s, insurance and reinsurance groups, and UK holding companies. The rules in Appendix 1 take effect on 31.12.2026; all other final policy takes effect from publication on 01.12.2026. The PRA received five responses to CP4/26; proposal 1 was already addressed in PS18/26."
+        },
+        "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/december/solvency-uk-own-funds-updates-and-fixes-policy-statement",
+        "imp": "high",
+        "refnum": "PS22/26"
       }
     ],
     "gwg": [
@@ -4608,28 +4689,6 @@
         "imp": "medium",
         "eff": "01.01.2027",
         "refnum": "SR 951.11"
-      }
-    ],
-    "uksolvency": [
-      {
-        "d": "01.12.2026",
-        "t": {
-          "de": "Final Report",
-          "en": "Final report"
-        },
-        "src": "bankofengland.co.uk",
-        "ti": {
-          "de": "Solvency UK Own Funds: Aktualisierungen und Korrekturen der Regeln und Erwartungen (PS22/26)",
-          "en": "PS22/26 – Solvency UK Own Funds: Updates and fixes to rules and expectations"
-        },
-        "sl": "ps22-26-solvency-uk-own-funds-updates-and-fixes-to-rules-and-expectations",
-        "s": {
-          "de": "Die PRA schließt mit PS22/26 ihre Überarbeitung der Own-Funds-Regeln unter Solvency UK ab (Vorschläge 2–4 aus CP4/26). Vorschlag 3 korrigiert bekannte Inkonsistenzen und Ungenauigkeiten in den Own-Funds-Regeln und nimmt kleinere Folgeanpassungen im PRA Rulebook vor (Own Funds, Reporting, Group Supervision, Solvency Capital Requirement – Standard Formula, Glossary). Vorschlag 4 überführt die verbleibenden EIOPA-Leitlinien zur Klassifizierung von Own Funds (COF) und Ancillary Own Funds (AOF) in die Supervisory Statements SS2/15, SS3/15 und SS22/15 sowie in SoP1/19. Die PRA setzt Vorschlag 3 wie konsultiert um und nimmt bei Vorschlag 4 begrenzte Änderungen vor, darunter die Übernahme weiteren Textes aus EIOPA AOF Guideline 4 in SS2/15, angepasste Formulierungen in SS3/15 zur Ausbuchung von Eigenmittelinstrumenten bei Tender Offers sowie eine Zuordnungstabelle zu den EIOPA-Leitlinien.\n\nVorschlag 2, zusätzliche Hinweise zur Refinanzierung von Kapital durch Tender Offers parallel zu Neuemissionen, verfolgt die PRA nicht weiter. Nach Rückmeldungen zu reduzierter Flexibilität, operativen Herausforderungen und Ausführungsunsicherheit bleibt es bei der Beurteilung im Einzelfall im Rahmen des Aufsichtsdialogs; bestehende Regeln und Erwartungen ändern sich nicht. Die Änderungen sollen laut PRA keine inhaltlichen Politikänderungen bringen, die EIOPA-Leitlinien werden im Wesentlichen als bestehende Erwartungen wiedergegeben. Die PRA erwartet nur minimale Einarbeitungskosten.\n\nRelevant für UK-Solvency-II-Unternehmen, die Society of Lloyd’s, Versicherungs- und Rückversicherungsgruppen sowie UK-Holdinggesellschaften. Die Regeln in Anhang 1 gelten ab 31.12.2026, alle übrigen Teile der finalen Policy ab Veröffentlichung am 01.12.2026. Zu CP4/26 gingen fünf Stellungnahmen ein; der Vorschlag 1 wurde bereits in PS18/26 behandelt.",
-          "en": "With PS22/26, the PRA completes its revision of the Solvency UK own funds rules (proposals 2–4 of CP4/26). Proposal 3 corrects known inconsistencies and inaccuracies in the own funds rules and makes minor consequential amendments to the PRA Rulebook (Own Funds, Reporting, Group Supervision, Solvency Capital Requirement – Standard Formula, Glossary). Proposal 4 restates the remaining EIOPA Guidelines on classification of own funds (COF) and ancillary own funds (AOF) in supervisory statements SS2/15, SS3/15 and SS22/15 and in SoP1/19. The PRA proceeds with proposal 3 as consulted and makes limited changes to proposal 4, including restating further text from EIOPA AOF Guideline 4 in SS2/15, amended drafting in SS3/15 on derecognition of own funds instruments in connection with tender offers, and a mapping table for the EIOPA Guidelines.\n\nThe PRA will not proceed with proposal 2, additional guidance on refinancing capital through tender offers run concurrently with new issuances. Following responses on reduced flexibility, operational challenges and execution uncertainty, such transactions remain subject to case-by-case supervisory engagement; existing rules and expectations are unchanged. According to the PRA, the changes are not intended to introduce substantive policy changes, and the EIOPA Guidelines generally restate existing expectations. The PRA expects only minimal familiarisation costs.\n\nRelevant for UK Solvency II firms, the Society of Lloyd’s, insurance and reinsurance groups, and UK holding companies. The rules in Appendix 1 take effect on 31.12.2026; all other final policy takes effect from publication on 01.12.2026. The PRA received five responses to CP4/26; proposal 1 was already addressed in PS18/26."
-        },
-        "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/december/solvency-uk-own-funds-updates-and-fixes-policy-statement",
-        "imp": "high",
-        "refnum": "PS22/26"
       }
     ],
     "ukai": [
@@ -15972,6 +16031,15 @@
   },
   "praxis": [
     {
+      "d": "11.12.2026",
+      "ti": "VIVAT Investment GmbH: Bafin ordnet Einstellung und Abwicklung des Einlagengeschäfts an",
+      "auth": "BaFin",
+      "src": "bafin.de",
+      "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Verbrauchermitteilung/unerlaubte/2026/meldung_2026_12_11_vivat_investment_gmbh.html",
+      "cat": "massnahme",
+      "sum": "Die Finanzaufsicht Bafin hat angeordnet, dass die in Kempten ansässige VIVAT Investment GmbH ihr Einlagengeschäft einstellen und abwickeln muss. Sie hat dafür keine Erlaubnis."
+    },
+    {
       "d": "10.12.2026",
       "ti": "„Betrug ist mit Abstand die häufigste Vortat von Geldwäsche“",
       "auth": "BaFin",
@@ -17010,14 +17078,6 @@
       "url": "https://www.srb.europa.eu/en/content/keynote-speech-srb-chair-dominique-laboureix-10th-mrel-workshop-mrel-ten-workshops-later",
       "cat": "rede",
       "sum": "In his speech at the 10th MREL Workshop in Vienna, SRB Chair Dominique Laboureix highlighted the importance of developing MREL capital markets to strengthen banking resilience and competitiveness in Central, Eastern and Southeastern Europe, stressing that MREL alone is not enough and must be complemented by robust crisis preparedness measures to ensure effective bank resolution."
-    },
-    {
-      "d": "10.11.2026",
-      "ti": "Konsistenterer und risikobasierterer Ansatz zur Geldwäschebekämpfung in Europa",
-      "auth": "AMLA",
-      "src": "amla.europa.eu",
-      "url": "https://www.amla.europa.eu/news-media/news-articles/delivering-more-consistent-and-risk-based-approach-amlcft-across-europe-rikke-louise-orum-petersen_en",
-      "cat": "rede"
     }
   ]
 }
