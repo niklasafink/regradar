@@ -59788,6 +59788,303 @@
    "tokens": 12889
   }
  },
+ "emir-2026-12-11-esma-seeks-market-input-to-assess-the-effectiveness-of-the-active-account-requir": {
+  "h1": "ESMA Call for Evidence zur Wirksamkeit der Active Account Requirement (AAR)",
+  "seo_title": "Active Account Requirement: ESMA Call for Evidence",
+  "meta_description": "ESMA fragt bis 12.02.2027 Erfahrungen zur Active Account Requirement ab: 25 Fragen zu Umsetzung, Wirkung und möglichen Zusatzmaßnahmen nach EMIR 3.",
+  "lead": "Die ESMA hat am 11.12.2026 einen Call for Evidence zur Active Account Requirement (AAR) nach EMIR 3 gestartet. Clearingmitglieder, Kunden, CCPs und weitere Stakeholder können bis 12.02.2027 Stellung nehmen.",
+  "aka": [
+   "AAR Call for Evidence",
+   "Active Account Requirement EMIR 3",
+   "Aktivkontopflicht EMIR",
+   "ESMA91-934075275-1990",
+   "AAR Wirksamkeitsbewertung"
+  ],
+  "summary": "Die ESMA erhebt per Call for Evidence, wie die AAR nach EMIR 3 in der Praxis wirkt und ob sie die übermäßige Abhängigkeit von systemrelevanten Drittstaaten-CCPs (Tier 2 CCPs) senkt. Sie fragt zudem nach ergänzenden Maßnahmen[1, 3].\n\nAdressiert sind Unternehmen, die der AAR unterliegen, darunter Clearingmitglieder sowie finanzielle und nichtfinanzielle Gegenparteien, außerdem CCPs und Branchenverbände. Stellungnahmen sind bis 12.02.2027 über das Antwortformular einzureichen[1, 3].\n\nDas Papier enthält 25 Fragen zu Umsetzung (Q4 bis Q6), Wirksamkeit (Q7 bis Q11), Repräsentativitätspflicht und quantitativen Schwellen (Q12 bis Q20) sowie Umfang und weiteren Maßnahmen (Q21 bis Q25)[3].\n\nAusgangslage laut Zwischenbericht vom 06.07.2026: Rund 500 Gegenparteien hatten ihre AAR-Unterworfenheit gemeldet, die Mehrheit erfüllt auch die Repräsentativitätspflicht. Der Anteil der Initial Margin von EU-Clearingmitgliedern bei Tier 2 CCPs gegenüber EU-CCPs sank von 58 % (Q4 2024) auf 51 % (Q4 2025)[2, 3].\n\nDie Beiträge fließen zusammen mit Meldedaten in die umfassende Wirksamkeitsbewertung, die für 2027 geplant ist. Rechtliche Pflichten entstehen aus dem Call for Evidence nicht, er kann aber spätere Änderungen am AAR-Rahmen vorbereiten[1, 2, 3].",
+  "overview": [
+   "Die AAR wurde durch Verordnung (EU) 2024/2987 (EMIR 3) eingeführt, die am 24.12.2024 in Kraft trat. Sie verpflichtet der Clearingpflicht unterliegende finanzielle und nichtfinanzielle EU-Gegenparteien unter bestimmten Bedingungen, aktive Konten bei EU-CCPs zu halten und dort eine repräsentative Zahl von Geschäften zu clearen. Erfasst sind OTC-Zinsderivate in EUR oder PLN sowie auf EUR lautende STIR, die bei einem Clearingdienst von wesentlicher systemischer Bedeutung einer Tier 2 CCP geclear t werden[2, 3].",
+   "Nach Art. 7a Abs. 10 EMIR muss die ESMA die Wirksamkeit der AAR bewerten, in enger Zusammenarbeit mit ESCB und ESRB und nach Konsultation des Joint Monitoring Mechanism (JMM). Die Methodik dazu veröffentlichte die ESMA am 19.10.2026. Der Call for Evidence ergänzt die vorhandenen Daten um Praxiserfahrungen. Der Abschlussbericht geht 2027 an Parlament, Rat und Kommission und kann Empfehlungen zu ergänzenden Maßnahmen enthalten[2, 3]."
+  ],
+  "facts": [
+   {
+    "label": "Dokument",
+    "value": "ESMA91-934075275-1990, Call for Evidence vom 11.12.2026"
+   },
+   {
+    "label": "Rechtsgrundlage",
+    "value": "Art. 7a Abs. 10 EMIR (EMIR 3, Verordnung (EU) 2024/2987)"
+   },
+   {
+    "label": "Frist für Stellungnahmen",
+    "value": "12.02.2027 über das Antwortformular"
+   },
+   {
+    "label": "Umfang",
+    "value": "25 Fragen (Q1 bis Q25)"
+   },
+   {
+    "label": "Nächster Schritt",
+    "value": "Umfassende Wirksamkeitsbewertung und Bericht 2027; Roundtables Anfang 2027"
+   },
+   {
+    "label": "Produktumfang AAR",
+    "value": "OTC-Zinsderivate in EUR/PLN, EUR-STIR bei Tier 2 CCPs"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Banken",
+    "note": "Clearingmitglieder und Clients unter der AAR",
+    "detail": "Clearingmitglieder und Kunden, die der AAR unterliegen, sind ausdrücklich zur Stellungnahme eingeladen.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Wertpapierinstitute",
+    "note": "Dealer und Market Maker, soweit AAR-pflichtig",
+    "detail": "Dealer und Market Maker werden zu Intermediationsanteilen am Tier-2-Clearing befragt (Q19, Q20).",
+    "status": "betroffen"
+   },
+   {
+    "name": "Nichtfin. Gegenparteien",
+    "note": "Soweit der AAR unterliegend",
+    "detail": "Nichtfinanzielle Gegenparteien über den Schwellen sind als Adressaten genannt.",
+    "status": "betroffen"
+   },
+   {
+    "name": "CCPs",
+    "note": "Eingeladen zur Stellungnahme",
+    "detail": "EU-CCPs und Tier 2 CCPs können Erfahrungen und Evidenz einreichen.",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Kap. 2, Rz. 5 bis 7",
+    "title": "Befunde des Zwischenberichts",
+    "text": "Rund 500 Einheiten hatten bis Februar 2026 ihre AAR-Unterworfenheit gemeldet, die Mehrheit auch der Repräsentativitätspflicht. Die größten Konzentrationen liegen in Frankreich, Deutschland und den Niederlanden. Das Clearing bei EU-CCPs stieg bei einer Teilmenge der Meldenden, besonders bei kleineren Einheiten. Der Initial-Margin-Anteil bei Tier 2 CCPs sank von 58 % auf 51 %[3]."
+   },
+   {
+    "ref": "Kap. 3, Rz. 12 bis 15",
+    "title": "Umsetzung der AAR",
+    "text": "Aktive Konten waren binnen sechs Monaten, bis 25.06.2025, einzurichten. Wer über der Schwelle von EUR 6 Mrd. nach Art. 7a Abs. 4 liegt, muss zusätzlich einen repräsentativen Teil im EU-CCP clearen. Das Industry Roundtable im Februar 2026 nannte keine wesentlichen operativen Probleme. Fragen Q4 bis Q6 erheben Änderungen, Schwierigkeiten und laufende Belastung[3]."
+   },
+   {
+    "ref": "Kap. 4, Rz. 16 bis 19",
+    "title": "Wirksamkeitsindikatoren",
+    "text": "Die ESMA prüft vier Dimensionen: Größe und Marktanteil der Tier-2-Dienste gegenüber EU-CCPs, Kredit-, Liquiditäts- und Sicherheitenexposures, operative Bereitschaft und Migrationskapazität sowie Aufbau liquider EU-Kapazität. Q7 bis Q11 fragen nach Verlagerungen, Exposures, Kapazität, Liquidität und zeitlicher Wirkung[3]."
+   },
+   {
+    "ref": "Kap. 5.1, Rz. 24 bis 29",
+    "title": "Schwellen und Repräsentativität",
+    "text": "Diskutiert werden Schwellen nach Positionen (Notional Outstanding), Aktivität (Volumen) oder Risikomaß (Initial Margin) statt Mindestanzahl Geschäfte. Positionen könnten den gesamten Bestand oder nur Neugeschäft erfassen. Möglich sind eine schrittweise Erhöhung der Mindestzahl und Differenzierung nach Market Makern und Buy-Side. Q12 bis Q20 fragen dazu, inklusive Intermediationsanteile für 2026[3]."
+   },
+   {
+    "ref": "Kap. 5.2, Rz. 30 bis 32",
+    "title": "Entitäts- und Produktumfang",
+    "text": "Der aktuelle Rahmen erfasst trotz weniger Gegenparteien einen großen Teil des EU-Clearings. Ein breiterer Umfang wird geprüft. Inflation Swaps, Basis Swaps und EUR-STIR-Optionen sind bisher ausgenommen. Q21 und Q22 fragen nach Schwächen des Umfangs und einer Erweiterung[3]."
+   },
+   {
+    "ref": "Kap. 5.2, Rz. 33 bis 35",
+    "title": "Strukturelle und weitere Maßnahmen",
+    "text": "Marktteilnehmer nutzen weiter Zinskurven von Tier 2 CCPs für Pricing und Risikomanagement, etwa aus Vertrags- oder Aufsichtsgründen, was Basisrisiko erzeugen kann. Geprüft werden auch Cross-Margining, Netting, Portabilität und freiwilliges Clearing. Q23 bis Q25 erheben Faktoren und Vorschläge[3]."
+   },
+   {
+    "ref": "Kap. 5, Rz. 23",
+    "title": "Mögliche Nachteile",
+    "text": "Ergänzende Maßnahmen können geringere Netting-Vorteile, höhere Margenanforderungen, mehr Basisrisiko durch fragmentierte Liquidität sowie zusätzlichen operativen Aufwand verursachen. Institute sollten Kosten daher mit Zahlen belegen[3]."
+   }
+  ],
+  "todos": [
+   "Intern klären, ob und für welche Produkte das Institut der AAR-Betriebs- und Repräsentativitätspflicht unterliegt, und Teilnahme an der Konsultation entscheiden (Frist 12.02.2027).",
+   "Daten zu Verlagerungen zwischen Tier 2 CCPs und EU-CCPs, Exposures, Umsetzungskosten und laufender Belastung für die Antworten zu Q4 bis Q11 zusammenstellen.",
+   "Eigene Position zu quantitativen Schwellen, Differenzierung nach Geschäftsmodell und Produktumfang (Q12 bis Q22) mit Belegen erarbeiten.",
+   "Vertrauliche Teile der Antwort kennzeichnen, da Antworten nach Fristende grundsätzlich veröffentlicht werden."
+  ],
+  "timeline": [
+   {
+    "date": "24.12.2024",
+    "label": "EMIR 3 in Kraft",
+    "kind": "schritt"
+   },
+   {
+    "date": "25.06.2025",
+    "label": "Aktive Konten einzurichten",
+    "kind": "schritt"
+   },
+   {
+    "date": "06.07.2026",
+    "label": "Zwischenbericht AAR",
+    "kind": "schritt"
+   },
+   {
+    "date": "18.08.2026",
+    "label": "Konsultation Berichtsrahmen Drittland-CCPs",
+    "kind": "schritt",
+    "slug": "emir-2026-08-18-esma-consults-on-reporting-framework-for-clearing-activity-at-recognised-third-c"
+   },
+   {
+    "date": "19.10.2026",
+    "label": "Methodik Wirksamkeitsbewertung",
+    "kind": "schritt"
+   },
+   {
+    "date": "11.12.2026",
+    "label": "Call for Evidence",
+    "kind": "kern"
+   },
+   {
+    "date": "12.02.2027",
+    "label": "Frist Stellungnahmen",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "1 Executive Summary",
+    "items": [
+     "Die AAR soll die übermäßige Abhängigkeit von Tier 2 CCPs senken und gilt seit Juni 2025[3].",
+     "Der Zwischenbericht vom Juli 2026 zeigte breite Umsetzung und einen begrenzten Marktanteilsverschub zu EU-CCPs[3].",
+     "Der Call for Evidence stützt den Abschlussbericht für 2027 und fragt nach ergänzenden Maßnahmen[3]."
+    ]
+   },
+   {
+    "heading": "2 Introduction",
+    "items": [
+     "EMIR 3 trat am 24.12.2024 in Kraft und führte die AAR ein[3].",
+     "Art. 7a Abs. 10 EMIR verpflichtet die ESMA zur Bewertung mit ESCB, ESRB und JMM[3].",
+     "Rund 500 Einheiten hatten bis Februar 2026 gemeldet. Besonders stark stiegen EUR-FRAs und Euribor-Futures bei EU-CCPs[3].",
+     "Roundtables sind für Anfang 2027 vorgesehen. Q1 bis Q3 fragen nach Rolle und AAR-Pflichten[3]."
+    ]
+   },
+   {
+    "heading": "3 Implementation of the AAR",
+    "items": [
+     "Konten waren bis 25.06.2025 einzurichten, die Repräsentativität gilt ab der Schwelle von EUR 6 Mrd[3].",
+     "Betroffene mussten Clearingbeziehungen, Prozesse, Sicherheiten und Liquidität anpassen[3].",
+     "Q4 bis Q6 erheben Änderungen, Schwierigkeiten und laufende Belastung[3]."
+    ]
+   },
+   {
+    "heading": "4 Effectiveness of the AAR",
+    "items": [
+     "Bewertet werden vier Dimensionen von Marktanteil bis EU-Kapazität[3].",
+     "Q7 bis Q11 fragen nach Verlagerung, Exposures, operativer Bereitschaft, EU-Liquidität und noch erwarteten Effekten[3].",
+     "Die Methodik unterscheidet Risiken aus Ausfall, diskretionären Entscheidungen und struktureller Abhängigkeit von Tier 2 CCPs[2]."
+    ]
+   },
+   {
+    "heading": "5.1 Quantitative thresholds and AAR design",
+    "items": [
+     "Schwellen nach Positionen, Aktivität oder Risikomaß statt Geschäftsanzahl sind denkbar[3].",
+     "Eine schrittweise Erhöhung der Mindestgeschäftszahl und Differenzierung nach Market Makern und Buy-Side wird erwogen[3].",
+     "Die Umsetzungsfristen müssten Anpassungskosten begrenzen. Q12 bis Q20 fragen dazu[3]."
+    ]
+   },
+   {
+    "heading": "5.2 Other complementing measures",
+    "items": [
+     "Geprüft werden Entitätsumfang, Produktumfang, strukturelle Faktoren und Attraktivität der EU-CCPs[3].",
+     "Die Methodik nennt als Entitätsschwellen EUR 3 Mrd. und EUR 6 Mrd. für die Repräsentativität[2].",
+     "Q21 bis Q25 erheben Einschätzungen und Vorschläge[3]."
+    ]
+   },
+   {
+    "heading": "Annex I und Verfahren",
+    "items": [
+     "Annex I listet die 25 Fragen. Antworten sollen die Frage benennen und begründet sein[3].",
+     "Antworten werden nach Fristende veröffentlicht, sofern keine Vertraulichkeit beantragt wird[3]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Bis wann kann ich antworten?",
+    "a": "Bis 12.02.2027 über das Antwortformular zum Call for Evidence. Die Antwort sollte die jeweilige Frage nennen und begründet sein[1, 3]."
+   },
+   {
+    "q": "Entstehen aus dem Call for Evidence neue Pflichten?",
+    "a": "Nein. Er sammelt Evidenz für die Wirksamkeitsbewertung 2027. Mögliche Änderungen am AAR-Rahmen wären Gegenstand des späteren Berichts[2, 3]."
+   },
+   {
+    "q": "Welche Themen deckt das Papier ab?",
+    "a": "Umsetzung (Q4 bis Q6), Wirksamkeit (Q7 bis Q11), Schwellen und Repräsentativität (Q12 bis Q20) sowie Umfang und weitere Maßnahmen (Q21 bis Q25)[3]."
+   }
+  ],
+  "impact": "mittel",
+  "open_points": [
+   "Der Seitentext nennt im Zwischenbericht Juli 2026 Meldedaten, die Quelle nennt für die 500 Meldungen den Stand Februar 2026.",
+   "Konkrete Schwellenwerte oder Änderungen am Rahmen sind nicht vorgeschlagen; sie hängen vom Abschlussbericht 2027 ab.",
+   "Der genaue Termin des Abschlussberichts und der Roundtables ist nur mit 2027 bzw. Anfang 2027 angegeben."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Monitoring AAR-Schwellen und Repräsentativität",
+     "change": "Die ESMA prüft, ob Schwellen von EUR 3 Mrd. und EUR 6 Mrd. und die Mindestzahl an Geschäften geändert werden. Institute sollten ihre Einordnung belegen können.",
+     "steps": [
+      "Compliance dokumentiert je Produktkategorie, ob das Institut über EUR 3 Mrd. bzw. EUR 6 Mrd. liegt und welche Pflichten daraus folgen.",
+      "Das Institut weist die Repräsentativität mit Geschäftszahlen im aktiven EU-Konto nach und führt diese quartalsweise fort.",
+      "Es simuliert, wie sich alternative Schwellen nach Notional, Volumen oder Initial Margin auf die eigene Quote auswirken."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Erstellung der Stellungnahme zum Call for Evidence",
+     "change": "Das Institut kann bis 12.02.2027 zu 25 Fragen Evidenz liefern und so die Ausgestaltung mitprägen.",
+     "steps": [
+      "Compliance legt Verantwortliche je Fragenblock fest und sammelt Daten zu Verlagerungen, Exposures und Kosten.",
+      "Die Rechtsabteilung prüft, welche Teile als vertraulich zu kennzeichnen sind.",
+      "Der Vorstand gibt die finale Antwort vor Fristende frei."
+     ]
+    }
+   ],
+   "policies": [],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Koordiniert die Antwort und prüft die AAR-Einordnung des Instituts.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Produktmanagement / Fachbereiche",
+     "detail": "Liefert Daten zu Clearingverlagerung, Exposures und Kosten (Q4 bis Q11).",
+     "workload": "mittel"
+    },
+    {
+     "name": "Rechtsabteilung",
+     "detail": "Prüft Vertraulichkeit und rechtliche Faktoren zur Clearingortwahl (Q23).",
+     "workload": "gering"
+    },
+    {
+     "name": "Vorstand / Aufsichtsrat",
+     "detail": "Entscheidet über Positionierung zu Schwellen und Umfang.",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, esma.europa.eu",
+    "url": "https://www.esma.europa.eu/press-news/esma-news/esma-seeks-market-input-assess-effectiveness-active-account-requirement"
+   },
+   {
+    "label": "ESMA91-1525761655-5615 Methodology for assessing the effectiveness of the AAR",
+    "url": "https://www.esma.europa.eu/sites/default/files/2026-10/ESMA91-1525761655-5615_Methodology_for_assessing_the_effectiveness_of_the_AAR.pdf"
+   },
+   {
+    "label": "ESMA91-934075275-1990- Call for evidence AAR assessment",
+    "url": "https://www.esma.europa.eu/sites/default/files/2026-12/ESMA91-934075275-1990-_Call_for_evidence_AAR_assessment.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-11",
+   "model": "sonnet",
+   "source": "HTML, 3 Quelle(n), 87639 Zeichen, gekürzt auf 88202",
+   "dropped": 0,
+   "tokens": 41959
+  }
+ },
  "esgrating-2026-10-21-decision-on-delegating-to-the-esma-chair-the-refusal-of-registration-decisions-u": {
   "h1": "Kleine ESG-Ratinganbieter: Delegation von Ablehnungen (ESMA80-519981123-3461)",
   "seo_title": "ESG-Ratinganbieter: ESMA delegiert Ablehnungen",
