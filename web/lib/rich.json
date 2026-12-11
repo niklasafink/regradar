@@ -60015,6 +60015,303 @@
    "tokens": 12889
   }
  },
+ "emir-2026-12-11-call-for-evidence-for-supporting-the-assessment-of-the-effectiveness-of-the-acti": {
+  "h1": "ESMA Call for Evidence zur Wirksamkeit des Active Account Requirement (ESMA91-934075275-1990)",
+  "seo_title": "Active Account Requirement: ESMA Call for Evidence",
+  "meta_description": "ESMA sammelt bis 12.02.2027 Evidenz zur Wirksamkeit des Active Account Requirement nach EMIR 3 und zu ergänzenden Maßnahmen. 25 Fragen.",
+  "lead": "Die ESMA hat am 11.12.2026 einen Call for Evidence zur Wirksamkeit des Active Account Requirement (AAR) nach EMIR 3 veröffentlicht. Angesprochen sind AAR-pflichtige Gegenparteien, Clearingmitglieder und CCPs; Stellungnahmen sind bis zum 12.02.2027 möglich[1].",
+  "aka": [
+   "AAR Call for Evidence",
+   "Active Account Requirement EMIR 3",
+   "aktives Konto EU-CCP",
+   "Art. 7a EMIR Wirksamkeitsbewertung",
+   "ESMA AAR Assessment"
+  ],
+  "summary": "Die ESMA bewertet nach Art. 7a Abs. 10 EMIR, ob das AAR die Finanzstabilitätsrisiken einer übermäßigen Abhängigkeit von Tier 2 CCPs wirksam mindert und ob ergänzende Maßnahmen nötig sind. Das AAR gilt für finanzielle und nichtfinanzielle EU-Gegenparteien mit Clearingpflicht und betrifft OTC-Zinsderivate in EUR oder PLN sowie EUR-STIR[1].\n\nNach dem Zwischenbericht vom Juli 2026 verlief die Umsetzung weitgehend wie vorgesehen. Rund 500 Gegenparteien haben ESMA und ihre nationalen Behörden benachrichtigt, die Mehrheit erfüllt auch die Repräsentativitätspflicht. Der Anteil der Initial Margin bei Tier 2 CCPs im Verhältnis zu EU-CCPs sank von 58 % (Q4 2024) auf 51 % (Q4 2025)[1].\n\nDer Call enthält 25 Fragen zu Umsetzung (Q1 bis Q6), Wirksamkeit (Q7 bis Q11) und ergänzenden Maßnahmen (Q12 bis Q25). Dazu zählen quantitative Schwellen auf Basis von Positionen, Volumen oder Initial Margin statt einer Mindestzahl von Geschäften, ein höherer Mindestwert, differenzierte Vorgaben für Market Maker und Buy-Side sowie eine Ausweitung von Entitäten- und Produktumfang, etwa auf EUR STIR Optionen[1].\n\nStellungnahmen sind bis zum 12.02.2027 online einzureichen. Der Abschlussbericht wird 2027 erwartet und kann Empfehlungen zu ergänzenden Maßnahmen enthalten. Für 2027 sind außerdem Industry Roundtables geplant[1].",
+  "overview": [
+   "Das AAR wurde mit EMIR 3 (Verordnung (EU) 2024/2987) eingeführt und gilt seit Juni 2025. Es verpflichtet bestimmte Gegenparteien, aktive und repräsentative Clearingvereinbarungen bei EU-CCPs zu unterhalten, um die Abhängigkeit von systemrelevanten Drittstaaten-CCPs (Tier 2 CCPs) zu verringern[1].",
+   "Der Call for Evidence ist Teil der Evidenzsammlung für den Abschlussbericht. Die ESMA stützt sich auf ihre im Oktober 2026 veröffentlichte Methodik, auf Aufsichtsdaten, Informationen von EU- und Tier 2 CCPs sowie Rückmeldungen der Marktteilnehmer. Sie fragt nach Erfahrungen, Kosten, Nutzen und unbeabsichtigten Folgen und prüft mögliche Verschärfungen oder Erweiterungen des AAR. Konkrete Änderungen sind noch nicht beschlossen[1]."
+  ],
+  "facts": [
+   {
+    "label": "Veröffentlichung",
+    "value": "11.12.2026 (ESMA91-934075275-1990)"
+   },
+   {
+    "label": "Frist für Stellungnahmen",
+    "value": "12.02.2027, Einreichung online"
+   },
+   {
+    "label": "Rechtsgrundlage",
+    "value": "Art. 7a Abs. 10 EMIR, geändert durch EMIR 3 (VO (EU) 2024/2987)"
+   },
+   {
+    "label": "Schwelle Repräsentativität",
+    "value": "EUR 6 Mrd. nach Art. 7a Abs. 4"
+   },
+   {
+    "label": "Erfasste Produkte",
+    "value": "OTC-IRD in EUR und PLN, EUR-STIR"
+   },
+   {
+    "label": "Abschlussbericht",
+    "value": "erwartet 2027"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Banken",
+    "note": "Clearingmitglieder und Gegenparteien im AAR",
+    "detail": "Banken als Clearingmitglieder oder Gegenparteien mit Clearingpflicht in EUR/PLN-Zinsderivaten sind direkt zur Stellungnahme eingeladen.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Wertpapierfirmen",
+    "note": "Market Maker, Dealer, Clearingkunden",
+    "detail": "Dealer und Market Maker werden speziell zu Intermediationsanteilen (Q19, Q20) befragt; mögliche Differenzierung nach Geschäftsmodell.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Versicherer",
+    "note": "Als finanzielle Gegenparteien möglich",
+    "detail": "Finanzielle Gegenparteien mit Clearingpflicht fallen in den Adressatenkreis, soweit sie dem AAR unterliegen.",
+    "status": "teilweise"
+   },
+   {
+    "name": "Fonds und KVGs",
+    "note": "Buy-Side-Gegenparteien",
+    "detail": "Buy-Side-Teilnehmer könnten bei differenzierten Schwellen anders behandelt werden; Betroffenheit hängt von AAR-Pflicht ab.",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Kap. 2, Rn. 1 bis 3",
+    "title": "Gegenstand des AAR und Bewertungsauftrag",
+    "text": "Das AAR verpflichtet clearingpflichtige finanzielle und nichtfinanzielle EU-Gegenparteien unter Bedingungen, aktive Clearingvereinbarungen zu halten und eine repräsentative Zahl von Geschäften bei EU-CCPs zu clearen. Erfasst sind OTC-IRD in EUR oder PLN sowie EUR-STIR bei Tier 2 CCPs. Die ESMA bewertet dies nach Art. 7a Abs. 10 EMIR mit ESCB und ESRB nach Anhörung des JMM und berichtet an Parlament, Rat und Kommission[1]."
+   },
+   {
+    "ref": "Kap. 2, Rn. 5 bis 7",
+    "title": "Befunde des Zwischenberichts",
+    "text": "Rund 500 Einheiten hatten bis Februar 2026 notifiziert, vor allem in Frankreich, Deutschland und den Niederlanden. Das Clearing bei EU-CCPs stieg bei einem Teil, besonders bei kleineren Einheiten, teils mit vollständiger Verlagerung. Marktanteile verschoben sich moderat, am stärksten bei EUR-FRAs und Euribor-Futures. Der Initial-Margin-Anteil bei Tier 2 CCPs sank von 58 % auf 51 %[1]."
+   },
+   {
+    "ref": "Kap. 2, Rn. 8 bis 11",
+    "title": "Methodik und Zeitplan",
+    "text": "Die Methodik wurde am 19.10.2026 veröffentlicht und stützt sich auf drei Dimensionen: Umsetzung, Wirksamkeit und ergänzende Maßnahmen. Der Abschlussbericht wird 2027 erwartet. Für Anfang 2027 sind Industry Roundtables vorgesehen[1]."
+   },
+   {
+    "ref": "Kap. 3, Q1 bis Q6",
+    "title": "Umsetzung des AAR",
+    "text": "Aktive Konten waren bis zum 25.06.2025 einzurichten. Wer die Schwelle von EUR 6 Mrd. nach Art. 7a Abs. 4 überschreitet, muss einen repräsentativen Teil clearen. Der Roundtable vom Februar 2026 zeigte keine wesentlichen operativen Probleme. Gefragt wird nach Änderungen bei Technik, Governance und Verträgen, Schwierigkeiten sowie laufendem Aufwand[1]."
+   },
+   {
+    "ref": "Kap. 4, Q7 bis Q11",
+    "title": "Wirksamkeit des AAR",
+    "text": "Die ESMA prüft vier Dimensionen: Größe und Marktanteil der Tier 2 CCPs, Kredit-, Liquiditäts- und Besicherungsrisiken, operative Bereitschaft und Migrationskapazität sowie Aufbau liquider EU-Clearingkapazität. Gefragt wird nach Verlagerungen mit Größenordnung, Risikoänderungen, genutzter und mobilisierbarer Kapazität, Marktveränderungen bei EU-CCPs und zeitlich erwarteten Effekten[1]."
+   },
+   {
+    "ref": "Kap. 5.1, Rn. 24 bis 29",
+    "title": "Quantitative Schwellen und AAR-Design",
+    "text": "Schwellen könnten statt an der Zahl der Geschäfte an Positionen (Nominal), Aktivität (Volumen) oder Risiko (Initial Margin) anknüpfen. Positionsbasierte Schwellen könnten alle Bestände oder nur Neugeschäft erfassen; Letzteres erlaubt einen graduelleren Übergang. Denkbar sind eine schrittweise Erhöhung der Mindestzahl, Differenzierung für Market Maker und Buy-Side und angemessene Übergangsfristen[1]."
+   },
+   {
+    "ref": "Kap. 5.1, Q12 bis Q20",
+    "title": "Fragen zu Repräsentativität",
+    "text": "Abgefragt werden Verfeinerungen der Repräsentativitätspflicht, Eignung quantitativer Schwellen samt Höhe, Metriken, Bestand oder Neugeschäft, Kalibrierung der Unterkategorien nach Größe und Laufzeit, Mindestzahl, Differenzierungskriterien sowie von Dealern und Market Makern der Intermediationsanteil am Nominal bei Tier 2 CCPs, insgesamt und mit EU-Kunden, getrennt nach ETD und OTC, Referenzjahr 2026[1]."
+   },
+   {
+    "ref": "Kap. 5.2, Rn. 30 bis 32",
+    "title": "Entitäten- und Produktumfang",
+    "text": "Geprüft werden könnte eine Ausweitung des Kreises der Gegenparteien, da der Rahmen bereits einen großen Teil der Aktivität bei wenigen Gegenparteien erfasst. Beim Produktumfang waren Inflations- und Basisswaps sowie EUR-STIR-Optionen wegen geringer Relevanz bzw. geringer Liquidität bei EU-CCPs ausgenommen. Eine Neubewertung hängt von Marktentwicklung und EU-Kapazität ab[1]."
+   },
+   {
+    "ref": "Kap. 5.2, Rn. 33 bis 35",
+    "title": "Strukturelle Faktoren und weitere Maßnahmen",
+    "text": "Manche Teilnehmer nutzen Zinskurven von Tier 2 CCPs für Bewertung und Risikomanagement, aus vertraglichen, marktüblichen oder aufsichtlichen Gründen; mehr EU-Clearing könnte Basisrisiko und Kosten erzeugen. Maßnahmen zur Attraktivität von EU-CCPs: Cross-Margining, Netting-Effizienz, Zugang, Portabilität, freiwilliges Clearing. Q21 bis Q25 fragen dazu[1]."
+   },
+   {
+    "ref": "Kap. 5, Rn. 22, 23",
+    "title": "Nutzen und Nachteile ergänzender Maßnahmen",
+    "text": "Ergänzende Maßnahmen könnten die Abhängigkeit von Tier 2 CCPs weiter senken und EU-Märkte stärken. Nachteile wären geringere Netting-Vorteile, höhere Margen, Basisrisiko durch fragmentierte Liquidität, Zusatzaufwand sowie Effekte auf Marktliquidität und Wettbewerb[1]."
+   }
+  ],
+  "todos": [
+   "Prüfen, ob das Institut dem AAR unterliegt (Betriebs- und Repräsentativitätspflicht, Schwelle EUR 6 Mrd.), und Antworten zu Q1 bis Q3 vorbereiten.",
+   "Interne Daten zu Clearingverlagerungen, Margen und Aufwand seit Einführung des AAR für Q4 bis Q11 zusammenstellen.",
+   "Eigene Position zu Schwellen, Differenzierung und Produktumfang (Q12 bis Q25) abstimmen und bis zum 12.02.2027 online einreichen; vertrauliche Teile deutlich kennzeichnen.",
+   "Szenarien für mögliche Verschärfungen (z. B. höhere Mindestzahl, positionsbasierte Schwellen, EUR-STIR-Optionen) auf Margen und Netting durchrechnen."
+  ],
+  "timeline": [
+   {
+    "date": "25.06.2025",
+    "label": "Aktive Konten einzurichten",
+    "kind": "schritt"
+   },
+   {
+    "date": "18.08.2026",
+    "label": "Konsultation Drittland-CCP-Reporting",
+    "kind": "schritt",
+    "slug": "emir-2026-08-18-esma-consults-on-reporting-framework-for-clearing-activity-at-recognised-third-c"
+   },
+   {
+    "date": "19.10.2026",
+    "label": "AAR-Methodik veröffentlicht",
+    "kind": "schritt"
+   },
+   {
+    "date": "11.12.2026",
+    "label": "Call for Evidence AAR",
+    "kind": "kern"
+   },
+   {
+    "date": "12.02.2027",
+    "label": "Ende der Antwortfrist",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "1 Executive Summary",
+    "items": [
+     "Das AAR gilt seit Juni 2025 und soll die Abhängigkeit von Tier 2 CCPs durch aktive, repräsentative EU-Clearingvereinbarungen senken[1].",
+     "Der Zwischenbericht vom Juli 2026 sieht eine weitgehend planmäßige Umsetzung mit rund 500 notifizierenden Gegenparteien[1].",
+     "Der Call ergänzt die Evidenzsammlung für den Abschlussbericht 2027 und fragt nach ergänzenden Maßnahmen[1]."
+    ]
+   },
+   {
+    "heading": "2 Introduction",
+    "items": [
+     "EMIR 3 führte das AAR nach Inkrafttreten am 24.12.2024 ein; erfasst sind EUR/PLN-OTC-IRD und EUR-STIR bei Tier 2 CCPs[1].",
+     "Die ESMA bewertet die Wirksamkeit nach Art. 7a Abs. 10 EMIR mit ESCB und ESRB nach Anhörung des JMM[1].",
+     "Daten nach Art. 9 EMIR zeigen mehr EU-CCP-Clearing, besonders bei kleineren Einheiten; der Initial-Margin-Anteil bei Tier 2 CCPs sank von 58 % auf 51 %[1].",
+     "Die Methodik vom 19.10.2026 umfasst Umsetzung, Wirksamkeit und ergänzende Maßnahmen; Roundtables folgen Anfang 2027[1]."
+    ]
+   },
+   {
+    "heading": "3 Implementation of the AAR",
+    "items": [
+     "Aktive Konten waren innerhalb von sechs Monaten, bis 25.06.2025, einzurichten[1].",
+     "Oberhalb der Schwelle von EUR 6 Mrd. ist ein repräsentativer Teil zu clearen, damit Konten nicht nur formal bestehen[1].",
+     "Der Roundtable vom Februar 2026 meldete keine wesentlichen operativen Probleme[1].",
+     "Q4 bis Q6 fragen nach Änderungen, Schwierigkeiten und laufender Belastung[1]."
+    ]
+   },
+   {
+    "heading": "4 Effectiveness of the AAR",
+    "items": [
+     "Die ESMA prüft vier Indikatorendimensionen von Marktanteil bis EU-Kapazität[1].",
+     "Q7 bis Q11 fragen nach Verlagerungen, Risikoexposition, operativer Bereitschaft, EU-Marktveränderungen und erwarteten Spätfolgen[1]."
+    ]
+   },
+   {
+    "heading": "5 Complementing measures",
+    "items": [
+     "Betrachtet werden Schwellen, Designänderungen und Faktoren außerhalb des AAR; Vor- und Nachteile werden abgewogen[1].",
+     "Mögliche Nachteile sind geringeres Netting, höhere Margen, Basisrisiko und zusätzlicher Aufwand[1]."
+    ]
+   },
+   {
+    "heading": "5.1 Quantitative thresholds and AAR design",
+    "items": [
+     "Schwellen nach Nominal, Volumen oder Initial Margin statt Zahl der Geschäfte sind denkbar[1].",
+     "Positionsbasiert: alle Bestände oder nur Neugeschäft; Letzteres erlaubt graduelleren Übergang[1].",
+     "Schrittweise höhere Mindestzahl und Differenzierung nach Market Makern und Buy-Side werden erwogen; Übergangsfristen sind nötig[1].",
+     "Q12 bis Q20 behandeln Kalibrierung, Differenzierung und Intermediationsanteile 2026[1]."
+    ]
+   },
+   {
+    "heading": "5.2 Other complementing measures",
+    "items": [
+     "Mögliche Ausweitung des Entitätenkreises und des Produktumfangs (Inflations-, Basisswaps, EUR-STIR-Optionen)[1].",
+     "Abhängigkeit von Tier 2 Zinskurven kann Basisrisiko und Kosten beim Wechsel erzeugen[1].",
+     "Cross-Margining, Netting, Zugang, Portabilität und freiwilliges Clearing könnten EU-CCPs attraktiver machen[1].",
+     "Q21 bis Q25 fragen nach Umfang, Produkten, Standortfaktoren und weiteren Maßnahmen[1]."
+    ]
+   },
+   {
+    "heading": "6 Annexes",
+    "items": [
+     "Annex I listet alle 25 Fragen; Antworten sollen die Frage nennen, begründen und Alternativen beschreiben[1].",
+     "Beiträge werden nach Konsultationsende veröffentlicht, sofern nicht ausdrücklich Vertraulichkeit beantragt wird[1]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Bis wann kann ich antworten?",
+    "a": "Bis zum 12.02.2027. Beiträge werden online unter der entsprechenden Konsultation eingereicht[1]."
+   },
+   {
+    "q": "Ändert der Call schon das AAR?",
+    "a": "Nein. Es ist eine Evidenzsammlung. Mögliche ergänzende Maßnahmen werden erst im Abschlussbericht 2027 untersucht[1]."
+   },
+   {
+    "q": "Wer sollte antworten?",
+    "a": "Clearingmitglieder, Clearingkunden, andere finanzielle und nichtfinanzielle Gegenparteien, CCPs und Verbände mit AAR-Erfahrung[1]."
+   }
+  ],
+  "impact": "mittel",
+  "open_points": [
+   "Die Quelle nennt keine konkreten Schwellenwerte oder Änderungsvorschläge; sie sind nur als Optionen genannt.",
+   "Form und Zeitpunkt der Rechtsänderungen nach dem Abschlussbericht 2027 sind offen."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Monitoring der Repräsentativität im AAR",
+     "change": "Die ESMA erwägt, die Repräsentativität statt an der Zahl der Geschäfte an Nominal, Volumen oder Initial Margin zu messen; bestehende Kennzahlen könnten dadurch unzureichend werden[1].",
+     "steps": [
+      "Das Institut legt zusätzlich zur Geschäftszahl Kennzahlen zu Nominal, Volumen und Initial Margin je Produktkategorie bei Tier 2 und EU-CCPs an.",
+      "Das Clearing-Team berechnet die Quoten für Bestand und für Neugeschäft getrennt, damit beide Varianten (Rn. 26) bewertbar sind.",
+      "Das Ergebnis ist ein Bericht, den Compliance in die Antwort auf Q13 bis Q15 einbringt."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Erstellung der Stellungnahme an die ESMA",
+     "change": "Der Call umfasst 25 Fragen mit Frist 12.02.2027; Antworten sollen die Frage benennen, begründen und Alternativen nennen[1].",
+     "steps": [
+      "Compliance legt bis zur Frist einen Zeitplan fest und verteilt die Fragen an Clearing, Treasury und Recht.",
+      "Die beteiligten Bereiche liefern Daten zu Verlagerung, Margen und Aufwand (Q4 bis Q11) mit Zahlen.",
+      "Der Vorstand gibt die Antwort frei; vertrauliche Passagen werden deutlich gekennzeichnet."
+     ]
+    }
+   ],
+   "policies": [],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Koordiniert die Stellungnahme und prüft die AAR-Betroffenheit.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Produktmanagement / Fachbereiche",
+     "detail": "Liefert Daten zu Clearingstandorten, Margen und Kosten.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Rechtsabteilung",
+     "detail": "Bewertet vertragliche und rechtliche Faktoren der Clearingortwahl (Q23).",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originaldokument (PDF)",
+    "url": "https://www.esma.europa.eu/sites/default/files/2026-12/ESMA91-934075275-1990-_Call_for_evidence_AAR_assessment.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-12",
+   "model": "sonnet",
+   "source": "PDF, 1 Quelle(n), 40291 Zeichen, gekürzt auf 40436",
+   "dropped": 0,
+   "tokens": 27418
+  }
+ },
  "emir-2026-12-11-esma-seeks-market-input-to-assess-the-effectiveness-of-the-active-account-requir": {
   "h1": "ESMA Call for Evidence zur Wirksamkeit der Active Account Requirement (AAR)",
   "seo_title": "Active Account Requirement: ESMA Call for Evidence",
@@ -115428,6 +115725,633 @@
    "source": "HTML, 2 Quelle(n), 41601 Zeichen, gekürzt auf 24343",
    "dropped": 2,
    "tokens": 25740
+  }
+ },
+ "uksanctions-2026-12-11-the-russia-sanctions-overseas-territories-amendment-order-2026": {
+  "h1": "Russland-Sanktionen: Änderung der Overseas Territories Order 2020 (S.I. 2026/1318)",
+  "seo_title": "Russia Sanctions Overseas Territories Order 2026/1318",
+  "meta_description": "S.I. 2026/1318 ändert Schedule 2 der Russia Overseas Territories Order 2020: Governor-Zuständigkeiten, LNG-Ausnahme, Korrekturen zu S.I. 2025/1307. In Kraft ab 10.12.2026.",
+  "lead": "Die Russia (Sanctions) (Overseas Territories) (Amendment) Order 2026 überträgt neue Russland-Handels- und Schiffssanktionen auf zwölf britische Überseegebiete und korrigiert Fehler aus S.I. 2025/1307. Sie wurde am 09.12.2026 erlassen und gilt seit dem 10.12.2026.",
+  "aka": [
+   "S.I. 2026/1318",
+   "Russia (Sanctions) (Overseas Territories) (Amendment) Order 2026",
+   "Overseas Territories Russia Sanctions Amendment",
+   "Russia Overseas Territories Order 2020 Änderung"
+  ],
+  "summary": "Die Order ändert Schedule 2 der Russia (Sanctions) (Overseas Territories) Order 2020 (S.I. 2020/1571) durch die Artikel 3 bis 19. Schedule 2 enthält die Anpassungen, mit denen die Russia (Sanctions) (EU Exit) Regulations 2019 (S.I. 2019/855) in den Überseegebieten gelten[1, 2].\n\nDie Order setzt in den Überseegebieten die Änderungen um, die S.I. 2026/543 (u. a. neue Handelssanktionen zu Uran, LNG-Seetransport, Bauleistungen, verarbeiteten Ölprodukten und Schiffsmaßnahmen) und S.I. 2026/443 (Endverwendungskontrollen) in der britischen Russland-Regelung eingeführt haben[2].\n\nZuständigkeiten wechseln teils vom Secretary of State oder Treasury auf den Governor. Lizenzen für festgesetzte Transportmittel und Schiffe (Regulations 65ZA, 65ZB) darf der Governor nur mit Zustimmung des Secretary of State erteilen[2].\n\nRegulation 60J wird gestrichen. Für Regulation 60L (LNG-Seetransport) wird „relevant institution“ neu definiert und auf im Territorium ansässige Personen bezogen, die die britischen Zulassungsvoraussetzungen erfüllen würden[2].\n\nDie Artikel 15, 17, 18 und 19 Buchst. b korrigieren Fehler aus S.I. 2025/1307. Die Order trat am 10.12.2026 in Kraft[2].",
+  "overview": [
+   "Die Order ändert die Russia (Sanctions) (Overseas Territories) Order 2020 (S.I. 2020/1571), die die Russia (Sanctions) (EU Exit) Regulations 2019 mit Anpassungen auf alle britischen Überseegebiete außer Bermuda und Gibraltar erstreckt. Diese beiden setzen Sanktionen nach eigenem Recht um[2]. Anlass sind die jüngsten Änderungen der Russland-Regelung durch S.I. 2026/543 und S.I. 2026/443[2].",
+   "Die Order gilt für zwölf im Schedule genannte Gebiete, darunter die Cayman Islands, die Virgin Islands, Anguilla, Turks and Caicos Islands und Montserrat. Eine Folgenabschätzung wurde nicht erstellt, weil der räumliche Geltungsbereich mit dem der Principal Order übereinstimmt[2]. Die Quelle weist darauf hin, dass die Order Fehler in S.I. 2025/1307 korrigiert[1, 2]."
+  ],
+  "facts": [
+   {
+    "label": "Rechtsakt",
+    "value": "S.I. 2026/1318, Russia (Sanctions) (Overseas Territories) (Amendment) Order 2026"
+   },
+   {
+    "label": "Erlassen",
+    "value": "09.12.2026"
+   },
+   {
+    "label": "In Kraft",
+    "value": "10.12.2026"
+   },
+   {
+    "label": "Geändert wird",
+    "value": "Schedule 2 der S.I. 2020/1571"
+   },
+   {
+    "label": "Geltungsbereich",
+    "value": "12 britische Überseegebiete laut Schedule, ohne Bermuda und Gibraltar"
+   },
+   {
+    "label": "Ermächtigung",
+    "value": "Section 63(3)(c) und (4) Sanctions and Anti-Money Laundering Act 2018"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Banken",
+    "note": "In Überseegebieten ansässige Banken",
+    "detail": "Betroffen sind im Territorium ansässige Institute, die als „relevant institution“ für die LNG-Ausnahme nach Regulation 60L in Betracht kommen.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Zahlungsinstitute",
+    "note": "Zahlungs- und E-Geld-Institute",
+    "detail": "Die neue Definition in Regulation 60L nennt Personen, die die Voraussetzungen der Payment Services Regulations 2017 oder Electronic Money Regulations 2011 erfüllen würden.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Schifffahrt, Handel",
+    "note": "Dienstleister, Reeder, Händler",
+    "detail": "Regeln zu specified ships, technischer Unterstützung, Endverwendungskontrolle und Handelsausnahmen werden territorial angepasst.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Institute im UK",
+    "note": "Nur mittelbar, bei Gruppenbezug",
+    "detail": "Die Order erstreckt sich nur auf die Überseegebiete. Für Gruppen mit Einheiten dort kann sie relevant sein.",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Art. 3, 4, 10",
+    "title": "Definitionen zu designated person und specified ship",
+    "text": "Regulation 46A Abs. 5 definiert „designated person“ neu als nach Regulation 5 im Vereinigten Königreich benannte Person. Regulations 46AA, 46AB und 57ZA Abs. 5 definieren „specified ship“ als ein vom Secretary of State nach Regulation 57F im Vereinigten Königreich festgelegtes Schiff. Institute müssen daher die britischen Benennungs- und Schiffslisten als Maßstab verwenden[2]."
+   },
+   {
+    "ref": "Art. 5 bis 7, 13 (34G), 14",
+    "title": "„third country“ und „United Kingdom“ werden zu „Territory“",
+    "text": "In den Regulations 46Z9E, 46Z23A, 46Z29A und 60K wird in der Definition „third country“ „United Kingdom, the Isle of Man“ durch „Territory“ ersetzt. In Regulation 61ZC Abs. 1 wird „United Kingdom“ an jeder Stelle durch „Territory“ ersetzt. Der Drittlandbezug richtet sich damit nach dem jeweiligen Überseegebiet[2]."
+   },
+   {
+    "ref": "Art. 8",
+    "title": "Detained transport assets: Definition",
+    "text": "In Regulation 46Z39 Abs. 5 wird die Definition von „designated person“ ersetzt. Gemeint ist eine nach Regulation 5 im Vereinigten Königreich benannte Person[2]."
+   },
+   {
+    "ref": "Art. 9",
+    "title": "Endverwendungskontrolle, Regulation 55A",
+    "text": "In Regulation 55A Abs. 1 Buchst. a wird „United Kingdom person“ durch „Territory person“ und „Secretary of State“ durch „Governor“ ersetzt. Die Endverwendungskontrolle knüpft damit an Personen des Territoriums an, und der Governor ist zuständig[2]."
+   },
+   {
+    "ref": "Art. 11, 12",
+    "title": "Registrar und Professional Services",
+    "text": "In Regulation 57E Abs. 1A wird „Registrar“ durch „Territory registrar“ ersetzt. Bei Regulation 60DA entfällt Abs. 6A, und in Abs. 6B wird „Secretary of State“ durch „Governor“ ersetzt[2]."
+   },
+   {
+    "ref": "Art. 13 (34F)",
+    "title": "Regulation 60J gestrichen",
+    "text": "Regulation 60J (Handelsausnahmen für bestimmte beschränkte Güter) wird einschließlich Überschrift gestrichen. Institute dürfen sich auf diese Ausnahme in den Überseegebieten nicht mehr stützen[2]."
+   },
+   {
+    "ref": "Art. 13 (34H)",
+    "title": "Regulation 60L: „relevant institution“",
+    "text": "Erfasst sind im Territorium ansässige Personen, die die Voraussetzungen nach FSMA 2000 Part 4A, Payment Services Regulations 2017 Part 2 oder Electronic Money Regulations 2011 Part 2 erfüllen würden, wenn sie ihren Sitz im Vereinigten Königreich hätten. Hinzu kommen Drittstaaten-CCPs und -CSDs nach Section 285 FSMA sowie anerkannte Zahlungssysteme und deren Dienstleister nach Part 5 Banking Act 2009[2]."
+   },
+   {
+    "ref": "Art. 15",
+    "title": "Treasury licences, Regulation 64",
+    "text": "In Paragraph 3(aa) des ersetzten Texts wird nach „Part 1ZA“ „or Part 1ZB“ eingefügt. Diese Korrektur betrifft S.I. 2025/1307[2]."
+   },
+   {
+    "ref": "Art. 16",
+    "title": "Lizenzen nach Regulations 65ZA und 65ZB",
+    "text": "Der bisherige Text wird Abs. 1, „Secretary of State“ wird durch „Governor“ ersetzt. Der neue Abs. 2 erlaubt dem Governor eine Lizenz nur mit Zustimmung des Secretary of State. Das verlängert die Bearbeitungswege bei Lizenzanträgen[2]."
+   },
+   {
+    "ref": "Art. 17, 18, 19",
+    "title": "Meldepflichten und Schedule 5",
+    "text": "In Regulation 70ZA Abs. 1 bis 3 wird „Treasury“ durch „Governor“ ersetzt, in Abs. 5 „58A(8)“ durch „58A(7)“. Paragraph 43A entfällt. In Paragraph 78 entfällt Buchst. c, und die Definition „frozen account“ verweist auf Regulation 58(7) statt Section 54(6) des Act. Die Artikel 17, 18 und 19 Buchst. b korrigieren laut Explanatory Note Fehler aus S.I. 2025/1307[2]."
+   }
+  ],
+  "todos": [
+   "Prüfen, ob das Institut im Territorium ansässig ist und nach Regulation 60L als „relevant institution“ gilt.",
+   "Meldewege nach Regulation 70ZA auf den Governor als Adressaten umstellen.",
+   "Lizenzprozesse für festgesetzte Transportmittel und Schiffe (65ZA, 65ZB) um die Zustimmung des Secretary of State ergänzen.",
+   "Verweise auf die gestrichene Regulation 60J aus Richtlinien und Prüflisten entfernen."
+  ],
+  "timeline": [
+   {
+    "date": "09.12.2026",
+    "label": "Order erlassen",
+    "kind": "schritt"
+   },
+   {
+    "date": "10.12.2026",
+    "label": "S.I. 2026/1318 in Kraft",
+    "kind": "kern"
+   },
+   {
+    "date": "11.12.2026",
+    "label": "Sammeländerung Overseas Territories",
+    "kind": "schritt",
+    "slug": "uksanctions-2026-12-11-the-sanctions-miscellaneous-amendments-overseas-territories-order-2026"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Art. 1: Citation, commencement and extent",
+    "items": [
+     "Die Order trägt den Titel Russia (Sanctions) (Overseas Territories) (Amendment) Order 2026 und gilt ab 10.12.2026[2].",
+     "Sie erstreckt sich auf jedes im Schedule genannte Überseegebiet[2]."
+    ]
+   },
+   {
+    "heading": "Art. 2 bis 4: Schedule 2 und Definitionen",
+    "items": [
+     "Art. 2 erklärt Schedule 2 der Order 2020 für nach den Art. 3 bis 19 geändert[2].",
+     "Art. 3 und 4 fassen die Definitionen von „designated person“ und „specified ship“ in den Regulations 46A, 46AA und 46AB neu[2]."
+    ]
+   },
+   {
+    "heading": "Art. 5 bis 8: Interpretationsvorschriften",
+    "items": [
+     "Die Definitionen von „third country“ in den Regulations 46Z9E, 46Z23A und 46Z29A verweisen künftig auf „Territory“[2].",
+     "Regulation 46Z39 erhält eine neue Definition von „designated person“[2]."
+    ]
+   },
+   {
+    "heading": "Art. 9 bis 14: Handel und Schiffe",
+    "items": [
+     "Regulation 55A: „Territory person“ und „Governor“. Regulation 57ZA: neue Definition von „specified ship“[2].",
+     "Regulation 57E: „Territory registrar“. Regulation 60DA: Abs. 6A entfällt, Zuständigkeit in Abs. 6B beim Governor[2].",
+     "Regulation 60J entfällt, Regulation 60K nutzt „Territory“, Regulation 60L erhält die neue Definition von „relevant institution“[2].",
+     "Regulation 61ZC verweist statt auf das Vereinigte Königreich auf das Territorium[2]."
+    ]
+   },
+   {
+    "heading": "Art. 15 bis 19: Lizenzen, Meldungen, Schedule 5",
+    "items": [
+     "Regulation 64 ergänzt um Part 1ZB. Regulations 65ZA und 65ZB: Governor mit Zustimmung des Secretary of State[2].",
+     "Regulation 70ZA: Governor statt Treasury, Verweis 58A(7). Paragraph 43A entfällt[2].",
+     "Schedule 5: Paragraph 78 Buchst. c entfällt, „frozen account“ verweist auf Regulation 58(7)[2]."
+    ]
+   },
+   {
+    "heading": "Schedule und Explanatory Note",
+    "items": [
+     "Das Schedule nennt zwölf Überseegebiete, u. a. Anguilla, Cayman Islands, Falkland Islands, Montserrat, Turks and Caicos Islands und Virgin Islands[2].",
+     "Bermuda und Gibraltar sind ausgenommen, weil sie nach eigenem Recht umsetzen. Eine Folgenabschätzung wurde nicht erstellt[2]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Wann gilt die Order?",
+    "a": "Sie wurde am 09.12.2026 erlassen und ist am 10.12.2026 in Kraft getreten[2]."
+   },
+   {
+    "q": "Welche Gebiete sind erfasst?",
+    "a": "Zwölf im Schedule genannte Überseegebiete. Bermuda und Gibraltar sind nicht erfasst, weil sie eigene Rechtsgrundlagen haben[2]."
+   },
+   {
+    "q": "Wer erteilt Lizenzen für festgesetzte Transportmittel?",
+    "a": "Der Governor, aber nur mit Zustimmung des Secretary of State (Regulations 65ZA und 65ZB)[2]."
+   }
+  ],
+  "impact": "hoch",
+  "open_points": [
+   "Die Wirkung der Änderungen hängt von den Regulations des Hauptrechtsakts ab, deren Volltext nicht Teil der Quelle ist.",
+   "Zu den Fehlern in S.I. 2025/1307 nennt die Quelle nur die korrigierten Artikel (15, 17, 18, 19 Buchst. b), nicht deren frühere Fassung.",
+   "Die Seite beschreibt den Textauszug als abgebrochen. Die Quelle enthält jedoch alle Artikel bis 19."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Prüfung der Rolle als „relevant institution“ (Regulation 60L)",
+     "change": "Regulation 60L Abs. 3 definiert „relevant institution“ neu über hypothetische britische Zulassungsvoraussetzungen nach FSMA, Payment Services Regulations 2017, Electronic Money Regulations 2011 und Banking Act 2009.",
+     "steps": [
+      "Die Compliance stellt für jede Einheit im Überseegebiet fest, welcher der Buchst. a bis e der Definition zutrifft, und dokumentiert das Ergebnis.",
+      "Die Rechtsabteilung bewertet, ob die Einheit die Voraussetzungen erfüllen würde, wenn sie ihren Sitz im Vereinigten Königreich hätte.",
+      "Das Institut passt Freigabekriterien für LNG-Seetransportgeschäfte an die neue Definition an."
+     ]
+    },
+    {
+     "name": "Screening gegen designated persons und specified ships",
+     "change": "Die Definitionen in den Regulations 46A, 46AA, 46AB, 57ZA und 46Z39 verweisen auf Benennungen und Schiffslisten nach britischem Recht.",
+     "steps": [
+      "Die Compliance stellt sicher, dass das Screening die nach Regulation 5 benannten Personen und nach Regulation 57F festgelegten Schiffe abdeckt.",
+      "Das Institut dokumentiert die Listenquellen und prüft die Aktualität bei jeder Listenänderung."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Lizenzanträge für festgesetzte Transportmittel und Schiffe",
+     "change": "Der Governor erteilt Lizenzen nach 65ZA und 65ZB nur mit Zustimmung des Secretary of State.",
+     "steps": [
+      "Das Institut richtet Lizenzanträge an den Governor des jeweiligen Territoriums.",
+      "Die Rechtsabteilung plant zusätzliche Bearbeitungszeit für die Zustimmung des Secretary of State ein.",
+      "Das Institut dokumentiert Antragsstand und Zustimmung je Fall."
+     ]
+    },
+    {
+     "name": "Meldungen nach Regulation 70ZA",
+     "change": "Adressat der Meldepflichten für required payments ist nun der Governor statt des Treasury.",
+     "steps": [
+      "Die Compliance passt Meldeadressat und Meldevorlage an den Governor an.",
+      "Das Institut prüft den geänderten Verweis auf Regulation 58A(7) in der Meldelogik."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Sanktionsrichtlinie für Überseegebiete",
+     "change": "Regulation 60J entfällt, mehrere Zuständigkeiten gehen auf den Governor über, und die Begriffe „Territory“ und „Territory person“ ersetzen UK-Bezüge.",
+     "steps": [
+      "Die Compliance streicht Verweise auf Regulation 60J.",
+      "Die Richtlinie wird auf Governor als zuständige Stelle für Regulation 55A, 60DA, 65ZA, 65ZB und 70ZA angepasst.",
+      "Begriffsdefinitionen werden an „Territory“ angeglichen."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Setzt Screening, Meldewege und Richtlinienanpassungen um.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Rechtsabteilung",
+     "detail": "Bewertet die Definition von „relevant institution“ und die Lizenzwege.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Vorstand / Aufsichtsrat",
+     "detail": "Nimmt die geänderte Zuständigkeitsordnung zur Kenntnis.",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, legislation.gov.uk",
+    "url": "https://www.legislation.gov.uk/uksi/2026/1318/made"
+   },
+   {
+    "label": "uksi 20261318 en",
+    "url": "https://www.legislation.gov.uk/uksi/2026/1318/pdfs/uksi_20261318_en.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-12",
+   "model": "sonnet",
+   "source": "HTML, 2 Quelle(n), 32443 Zeichen, gekürzt auf 19846",
+   "dropped": 0,
+   "tokens": 43369
+  }
+ },
+ "uksanctions-2026-12-11-the-sanctions-miscellaneous-amendments-overseas-territories-order-2026": {
+  "h1": "Sammeländerung der Overseas-Territories-Sanktionsorders 2026 (S.I. 2026/1321)",
+  "seo_title": "Overseas Territories Sanktionen Order 2026 (1321)",
+  "meta_description": "S.I. 2026/1321 passt 24 Overseas-Territories-Orders an: Territory person, Governor, Treasury-Debt-Ausnahme, Libyen-Änderungen. Gültig ab 10.12.2026.",
+  "lead": "Die Sanctions (Miscellaneous Amendments) (Overseas Territories) Order 2026 ändert 24 Overseas-Territories-Orders und überträgt UK-Sanktionsänderungen auf zwölf britische Überseegebiete. Sie gilt ab 10.12.2026, die Libyen-Änderungen (Schedule 25) ab 16.12.2026.",
+  "aka": [
+   "S.I. 2026 No. 1321",
+   "Sanctions (Miscellaneous Amendments) (Overseas Territories) Order 2026",
+   "Overseas Territories Sanctions Order 2026",
+   "Sammeländerung Sanktionen Überseegebiete",
+   "Territory person end-use control"
+  ],
+  "summary": "Die Order ändert in 24 Absätzen von Art. 2 jeweils Schedule 2 der Overseas-Territories-Orders zu Sanktionsregimen, darunter Venezuela, Nordkorea, Südsudan, Iran, Belarus, Syrien, Libyen, Myanmar und Haiti. Sie überträgt damit die jüngsten Änderungen der UK-Regime auf die Überseegebiete[1, 2].\n\nDie Order setzt die Änderungen aus S.I. 2026/436 (Syrien), S.I. 2026/443 (Sammeländerung) und S.I. 2026/1236 (Libyen) in den Gebieten um. Zudem korrigiert sie einen Fehler in S.I. 2025/1307[2].\n\nFür mehrere Regime wird die Endverwendungskontrolle (trade: end-use control) übernommen. „United Kingdom person“ wird dabei durch „Territory person“ und „Secretary of State“ durch „Governor“ ersetzt. Das betrifft Venezuela, Nordkorea, Iran (Nuklear und 2023), Belarus, Simbabwe, Syrien, Somalia, Libyen und Myanmar[2].\n\nFür Südsudan, Iran (Nuklear), Zentralafrikanische Republik, Jemen, Libyen und Haiti wird die Ausnahme für die Zahlung von Treasury-Schulden mit Gebietsbezug eingefügt. Bei elf Regimen entfallen bestimmte Lizenzzwecke aus den Treasury-Lizenzschedules[2].\n\nSchedule 25 ändert Libyen nochmals: Der Begriff „designated person“ wird erweitert, Verweise auf Art. 20 werden zu 20A, und für das Libyan Africa Investment Portfolio gilt eine eigene Lizenzregel des Governors. Diese Teile treten am 16.12.2026 in Kraft[2].\n\nDie Order wurde am 09.12.2026 erlassen und erstreckt sich auf zwölf Gebiete, nicht auf Bermuda und Gibraltar[2].",
+  "overview": [
+   "Die Order ist ein Folgeakt zu den UK-Sanktionsänderungen 2026. Jede Principal Order erstreckt ein UK-Sanktionsregime mit Modifikationen auf die britischen Überseegebiete außer Bermuda und Gibraltar, die eigene Rechtsgrundlagen nutzen. Die Order gleicht diese Modifikationen an die geänderten UK-Regime an[2].",
+   "Sie wurde zugleich veröffentlicht, um einen Fehler in S.I. 2025/1307 zu korrigieren, und wird kostenlos an alle bekannten Empfänger dieses Instruments versandt. Eine Folgenabschätzung wurde nicht erstellt, weil für den Privatsektor im Vereinigten Königreich keine oder keine nennenswerten Auswirkungen erwartet werden[1, 2]."
+  ],
+  "facts": [
+   {
+    "label": "Kennung",
+    "value": "S.I. 2026 No. 1321"
+   },
+   {
+    "label": "Erlassen",
+    "value": "09.12.2026"
+   },
+   {
+    "label": "Inkrafttreten",
+    "value": "10.12.2026; Art. 2 Abs. 24 und Schedule 25 am 16.12.2026"
+   },
+   {
+    "label": "Rechtsgrundlage",
+    "value": "Section 63(3)(c) und (4) Sanctions and Anti-Money Laundering Act 2018"
+   },
+   {
+    "label": "Geltungsbereich",
+    "value": "12 Überseegebiete laut Schedule 1, ohne Bermuda und Gibraltar"
+   },
+   {
+    "label": "Korrigiert",
+    "value": "Fehler in S.I. 2025/1307"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Banken",
+    "note": "Tätigkeit in Überseegebieten, z. B. Cayman",
+    "detail": "Betroffen, soweit Konzernstellen in den Gebieten Sanktionsrecht anwenden oder Geschäft mit dortigen Einheiten besteht.",
+    "status": "teilweise"
+   },
+   {
+    "name": "Wertpapierinstitute",
+    "note": "Gebietsbezogene Einheiten und Kunden",
+    "detail": "Relevant bei Handel, Verwahrung und Zahlungen mit Bezug zu den zwölf Gebieten und den genannten Regimen.",
+    "status": "teilweise"
+   },
+   {
+    "name": "Fondsgesellschaften",
+    "note": "Fondsstandorte Cayman, BVI",
+    "detail": "Relevant, wenn Fonds oder Verwaltungsgesellschaften in den Gebieten ansässig sind oder dort Vermögen halten.",
+    "status": "teilweise"
+   },
+   {
+    "name": "Versicherer",
+    "note": "Gebietsbezug",
+    "detail": "Nur betroffen bei Geschäft oder Einheiten in den aufgeführten Gebieten.",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Schedule 2, 3, 5, 7, 8",
+    "title": "Endverwendungskontrolle: Territory person und Governor",
+    "text": "Venezuela (Reg. 31A), Nordkorea (31A), Iran Nuklear (35A), Belarus (28A) und Simbabwe (29A) erhalten einen neuen Absatz zur Endverwendungskontrolle. In Abs. 1 Buchst. a wird „United Kingdom person“ durch „Territory person“ und „Secretary of State“ durch „Governor“ ersetzt. Zuständig ist damit der Governor des jeweiligen Gebiets[2]."
+   },
+   {
+    "ref": "Schedule 10, 16, 19, 21, 23",
+    "title": "Weitere Endverwendungskontrollen",
+    "text": "Dieselbe Ersetzung gilt für Syrien (Reg. 49A), Somalia (41A), Libyen (39A), Myanmar (39A) und Iran 2023 (44A). In Syrien entfallen zudem die Modifikationen zu Reg. 42 (Gold, Edelmetalle, Diamanten), Reg. 45 (Vermittlung) und Reg. 46 (Luxusgüter). Institute müssen Gold- und Luxusgüterbezug in Syrien neu bewerten[2]."
+   },
+   {
+    "ref": "Schedule 4, 5, 15, 17, 19, 22",
+    "title": "Ausnahme für Zahlung von Treasury-Schulden",
+    "text": "Eingefügt wird eine Finanzausnahme zur Zahlung von Treasury-Schulden für Südsudan (Reg. 31ZZB), Iran Nuklear (37ZZB), Zentralafrikanische Republik (31ZZB), Jemen (30ZB), Libyen (43ZB) und Haiti (25A). „Treasury“ und „United Kingdom“ werden durch „Territory“ ersetzt, „non-UK“ durch „non-Territory“. Die Definition „recognised CSD“ und Buchst. b der Definition „specified account“ entfallen[2]."
+   },
+   {
+    "ref": "Schedule 2, 6, 7, 8, 9, 11",
+    "title": "Gestrichene Lizenzzwecke (Teil 1)",
+    "text": "In den Modifikationen zu den Treasury-Lizenzschedules entfällt jeweils ein Buchstabe: Venezuela Abs. 60 Buchst. c, Guinea-Bissau Abs. 38 Buchst. c, Belarus Abs. 59 Buchst. b, Simbabwe Abs. 60 Buchst. c, Chemische Waffen Abs. 38 Buchst. c, Guinea Abs. 37 Buchst. c. Der Quelltext nennt die Gründe nicht. Institute sollten ihre Lizenzpraxis gegen den jeweiligen Schedule abgleichen[2]."
+   },
+   {
+    "ref": "Schedule 12, 13, 14, 18, 20, 21, 23, 24",
+    "title": "Gestrichene Lizenzzwecke (Teil 2)",
+    "text": "Weitere Streichungen: Cyber Abs. 36 Buchst. b, Bosnien Abs. 33 Buchst. c, Nicaragua Abs. 36 Buchst. c, Östliches Mittelmeer Abs. 36 Buchst. c, Globale Antikorruption Abs. 33 Buchst. c, Myanmar Abs. 60 Buchst. b, Iran 2023 Abs. 75 Buchst. b, Globale irreguläre Migration Abs. 35 Buchst. c[2]."
+   },
+   {
+    "ref": "Schedule 24, Nr. 1",
+    "title": "Korrektur Verweis Globale irreguläre Migration",
+    "text": "In Abs. 21, Unterabs. (3G), Definition „letting agency work“, wird „paragraph (3H)“ an der zweiten Stelle durch „paragraph (3F)“ ersetzt. Das ist eine Korrektur eines Binnenverweises im Zusammenhang mit S.I. 2025/1307. Materiell wirkt sie auf die Reichweite der Definition[2]."
+   },
+   {
+    "ref": "Schedule 25, Nr. 1 und 2",
+    "title": "Libyen: designated person und Exportausnahme",
+    "text": "In Abs. 13 (Reg. 23, Export beschränkter Güter) wird nach „Libya“ ergänzt „, or that the export was to, or for the benefit of, a designated person“. In Abs. 19 wird die Definition „designated person“ auf Benennungen durch den Secretary of State nach Reg. 5 gemäß UK-Fassung für Reg. 23 bis 30 gestützt. Geltung ab 16.12.2026[2]."
+   },
+   {
+    "ref": "Schedule 25, Nr. 3 und 4",
+    "title": "Libyen: Verweis 20A und Africa Investment Portfolio",
+    "text": "In Abs. 24 und Abs. 26 wird „20“ durch „20A“ ersetzt (Reg. 46 Abs. 3 Buchst. b, Reg. 48 Abs. 1, 6, 9 Buchst. a). In Reg. 48 Abs. 7 entfällt „or the Libyan Africa Investment Portfolio“. Neu ist Abs. 7A: Der Governor darf Lizenzen für das Portfolio nur für Zwecke nach Schedule 4 Part 1 Chapter 1 oder 2 oder Part 2 erteilen[2]."
+   },
+   {
+    "ref": "Art. 1 und 2",
+    "title": "Inkrafttreten und Geltungsbereich",
+    "text": "Die Order gilt ab 10.12.2026, Art. 2 Abs. 24 und Schedule 25 ab 16.12.2026. Sie erstreckt sich auf die zwölf Gebiete in Schedule 1: Anguilla, British Antarctic Territory, British Indian Ocean Territory, Cayman Islands, Falkland Islands, Montserrat, Pitcairn, St Helena, South Georgia, Sovereign Base Areas, Turks and Caicos, Virgin Islands[2]."
+   }
+  ],
+  "todos": [
+   "Gebietsbezogene Einheiten und Kunden gegen die zwölf Gebiete in Schedule 1 abgleichen und die betroffenen Regime je Gebiet festlegen.",
+   "Sanktionsrichtlinien und Screening-Regeln auf die neue Endverwendungskontrolle mit Territory person und Governor anpassen.",
+   "Lizenzprozesse für Treasury-Lizenzzwecke gegen die gestrichenen Buchstaben abgleichen, besonders Libyen ab 16.12.2026.",
+   "Rechtsstand in den Gebieten mit lokalem Rechtsrat bestätigen, da der Auszug keine Gründe für Streichungen nennt."
+  ],
+  "timeline": [
+   {
+    "date": "26.11.2026",
+    "label": "Libyen-Änderung S.I. 2026/1236",
+    "kind": "schritt",
+    "slug": "uksanctions-2026-11-26-the-libya-sanctions-eu-exit-amendment-regulations-2026"
+   },
+   {
+    "date": "09.12.2026",
+    "label": "Order erlassen",
+    "kind": "schritt"
+   },
+   {
+    "date": "10.12.2026",
+    "label": "Inkrafttreten (allgemein)",
+    "kind": "kern"
+   },
+   {
+    "date": "11.12.2026",
+    "label": "Russland-Order S.I. 2026/1318",
+    "kind": "schritt",
+    "slug": "uksanctions-2026-12-11-the-russia-sanctions-overseas-territories-amendment-order-2026"
+   },
+   {
+    "date": "16.12.2026",
+    "label": "Libyen Schedule 25 in Kraft",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Art. 1 Citation, commencement and extent",
+    "items": [
+     "Die Order tritt grundsätzlich am 10.12.2026 in Kraft[2].",
+     "Art. 2 Abs. 24 und Schedule 25 treten am 16.12.2026 in Kraft[2].",
+     "Sie erstreckt sich auf die Gebiete in Schedule 1[2]."
+    ]
+   },
+   {
+    "heading": "Art. 2 Amendment of Overseas Territories Orders",
+    "items": [
+     "Abs. 1 bis 23 ändern Schedule 2 von 23 Principal Orders durch die Schedules 2 bis 24[2].",
+     "Betroffen sind Venezuela, Nordkorea, Südsudan, Iran, Guinea-Bissau, Belarus, Simbabwe, Chemische Waffen, Syrien, Guinea, Cyber, Bosnien, Nicaragua, ZAR, Somalia, Jemen, Östliches Mittelmeer, Libyen, Antikorruption, Myanmar, Haiti und Globale irreguläre Migration[2].",
+     "Abs. 24 ändert die Libyen-Order erneut durch Schedule 25[2]."
+    ]
+   },
+   {
+    "heading": "Schedule 1 British overseas territories",
+    "items": [
+     "Aufgeführt sind zwölf Gebiete von Anguilla bis Virgin Islands[2].",
+     "Bermuda und Gibraltar sind nicht erfasst, da sie eigene Regelungen haben[2]."
+    ]
+   },
+   {
+    "heading": "Schedules 2 bis 9: Venezuela bis Chemische Waffen",
+    "items": [
+     "Venezuela, Nordkorea, Iran Nuklear, Belarus und Simbabwe erhalten die Endverwendungskontrolle mit Territory person und Governor[2].",
+     "Südsudan und Iran Nuklear erhalten die Ausnahme zu Treasury-Schulden[2].",
+     "Bei Venezuela, Guinea-Bissau, Belarus, Simbabwe und Chemische Waffen entfällt je ein Lizenzzweck[2]."
+    ]
+   },
+   {
+    "heading": "Schedules 10 bis 18: Syrien bis Östliches Mittelmeer",
+    "items": [
+     "Syrien verliert drei Modifikationen (Gold, Vermittlung, Luxusgüter) und erhält die Endverwendungskontrolle[2].",
+     "Guinea, Cyber, Bosnien, Nicaragua und Östliches Mittelmeer verlieren je einen Lizenzzweck[2].",
+     "ZAR und Jemen erhalten die Treasury-Schulden-Ausnahme, Somalia die Endverwendungskontrolle[2]."
+    ]
+   },
+   {
+    "heading": "Schedules 19 bis 24: Libyen bis Globale irreguläre Migration",
+    "items": [
+     "Libyen erhält Endverwendungskontrolle und Treasury-Schulden-Ausnahme[2].",
+     "Antikorruption, Myanmar und Iran 2023 verlieren Lizenzzwecke; Myanmar und Iran 2023 erhalten die Endverwendungskontrolle[2].",
+     "Haiti erhält die Treasury-Schulden-Ausnahme[2].",
+     "Bei Globale irreguläre Migration wird ein Verweis korrigiert und ein Lizenzzweck gestrichen[2]."
+    ]
+   },
+   {
+    "heading": "Schedule 25 Further amendment Libya",
+    "items": [
+     "Exportausnahme und Definition „designated person“ werden angepasst[2].",
+     "Verweise auf 20 werden zu 20A[2].",
+     "Neuer Abs. 7A regelt Lizenzen zum Libyan Africa Investment Portfolio[2]."
+    ]
+   },
+   {
+    "heading": "Explanatory Note",
+    "items": [
+     "Die Order setzt S.I. 2026/436, 2026/443 und 2026/1236 in den Gebieten um[2].",
+     "Sie korrigiert einen Fehler in S.I. 2025/1307[2].",
+     "Eine Folgenabschätzung liegt nicht vor[2]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Gilt die Order für Bermuda und Gibraltar?",
+    "a": "Nein. Beide setzen Sanktionen über eigene Rechtsgrundlagen um und sind in Schedule 1 nicht aufgeführt[2]."
+   },
+   {
+    "q": "Ab wann gilt die Order?",
+    "a": "Grundsätzlich ab 10.12.2026. Art. 2 Abs. 24 und Schedule 25 (Libyen) gelten ab 16.12.2026[2]."
+   },
+   {
+    "q": "Was bedeutet Territory person?",
+    "a": "Die Order ersetzt „United Kingdom person“ durch „Territory person“ und „Secretary of State“ durch „Governor“. Eine Definition nennt der Auszug nicht[2]."
+   }
+  ],
+  "impact": "mittel",
+  "open_points": [
+   "Der Quelltext nennt keine Gründe für die gestrichenen Lizenzzwecke; die Inhalte der gestrichenen Buchstaben sind nicht wiedergegeben.",
+   "Welcher konkrete Fehler in S.I. 2025/1307 korrigiert wird, sagt die Quelle nur teilweise (Schedule 24 Nr. 1 erscheint einschlägig).",
+   "Die SEITE nennt Venezuela bis Myanmar; Haiti, Iran 2023 und Globale irreguläre Migration kommen in der Quelle zusätzlich vor."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Endverwendungskontrolle mit Territory person und Governor",
+     "change": "Für neun Regime (u. a. Venezuela, Nordkorea, Syrien, Libyen) gilt in den Gebieten die Endverwendungskontrolle mit Territory person und dem Governor als zuständiger Stelle statt dem Secretary of State[2].",
+     "steps": [
+      "Die Sanktionsabteilung erfasst je Regime die neue Regel (z. B. Reg. 31A Venezuela, 49A Syrien) und weist sie den betroffenen Gebietseinheiten zu.",
+      "Compliance legt fest, welche Einheiten Territory persons sind, und dokumentiert das Ergebnis im Sanktionsinventar.",
+      "Die Rechtsabteilung klärt, welcher Governor für Genehmigungen zuständig ist, und hinterlegt Ansprechpartner im Prozess."
+     ]
+    },
+    {
+     "name": "Libyen: designated person und Africa Investment Portfolio",
+     "change": "Ab 16.12.2026 gilt in den Gebieten eine erweiterte Exportausnahme-Regel mit Bezug auf designated persons sowie eine eigene Lizenzregel für das Libyan Africa Investment Portfolio (Abs. 7A)[2].",
+     "steps": [
+      "Compliance gleicht das Screening gegen die UK-Benennungen nach Reg. 5 für Reg. 23 bis 30 ab dem 16.12.2026 ab.",
+      "Das Lizenzteam stellt sicher, dass Anträge zum Portfolio nur mit Zwecken aus Schedule 4 Part 1 Chapter 1 oder 2 oder Part 2 gestellt werden.",
+      "Die Rechtsabteilung ersetzt interne Verweise auf Art. 20 durch 20A."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Lizenzanträge in den Überseegebieten",
+     "change": "In 12 Regimen entfallen Lizenzzwecke, sodass bestimmte Anträge in den Gebieten nicht mehr auf diese Zwecke gestützt werden können[2].",
+     "steps": [
+      "Das Lizenzteam vergleicht laufende und geplante Anträge mit den gestrichenen Buchstaben je Regime.",
+      "Es meldet betroffene Fälle an die Rechtsabteilung zur Neubewertung.",
+      "Es aktualisiert die Antragsvorlagen auf die verbleibenden Zwecke."
+     ]
+    },
+    {
+     "name": "Zahlungen mit Treasury-Schuldenbezug",
+     "change": "Die Ausnahme für Treasury-Schulden wird für sechs Regime mit Gebietsbezug (Territory, non-Territory) eingeführt[2].",
+     "steps": [
+      "Der Zahlungsverkehr identifiziert Zahlungen mit Bezug zu Südsudan, Iran, ZAR, Jemen, Libyen oder Haiti.",
+      "Compliance prüft, ob die Ausnahme nach Reg. 31ZZB, 37ZZB, 30ZB, 43ZB oder 25A einschlägig ist, und dokumentiert das Ergebnis.",
+      "Es erfolgt keine Anwendung der Definition „recognised CSD“, da sie gestrichen ist."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Sanktionsrichtlinie für Gebietseinheiten",
+     "change": "Die Richtlinie muss die geänderten Modifikationen der 24 Principal Orders abbilden, einschließlich Governor-Zuständigkeit und Territory-Begriffe[2].",
+     "steps": [
+      "Compliance ergänzt eine Regimetabelle mit den neuen Regeln je Gebiet.",
+      "Die Rechtsabteilung nimmt die Syrien-Streichungen zu Gold, Vermittlung und Luxusgütern auf.",
+      "Der Vorstand genehmigt die Fassung und ordnet Schulungen an."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Sanktionsinventar, Screening und Regimezuordnung je Gebiet aktualisieren.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Rechtsabteilung",
+     "detail": "Lokale Rechtslage, Governor-Zuständigkeit und Verweisänderungen bewerten.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Zahlungsverkehr / Marktservice",
+     "detail": "Zahlungen mit Treasury-Schuldenbezug und Libyen-Bezug identifizieren.",
+     "workload": "gering"
+    },
+    {
+     "name": "IT",
+     "detail": "Screening-Regeln und Regimeparameter anpassen.",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, legislation.gov.uk",
+    "url": "https://www.legislation.gov.uk/uksi/2026/1321/made"
+   },
+   {
+    "label": "uksi 20261321 en",
+    "url": "https://www.legislation.gov.uk/uksi/2026/1321/pdfs/uksi_20261321_en.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-12",
+   "model": "sonnet",
+   "source": "HTML, 2 Quelle(n), 59565 Zeichen, gekürzt auf 33305",
+   "dropped": 0,
+   "tokens": 29031
   }
  },
  "uksddt-2026-01-20-sddt-endgueltiges-vereinfachtes-kapitalregime-ab-01-01-2027-ps4-26": {
