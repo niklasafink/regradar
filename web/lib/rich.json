@@ -118867,6 +118867,360 @@
    "tokens": 37453
   }
  },
+ "uksolvency-2026-12-11-ss5-24-funded-reinsurance": {
+  "h1": "Funded Reinsurance: PRA-Erwartungen an Lebensversicherer (SS5/24)",
+  "seo_title": "SS5/24 Funded Reinsurance: PRA-Erwartungen",
+  "meta_description": "SS5/24 der PRA: Erwartungen an UK-Lebensversicherer zu Funded Reinsurance, Recapture-Plan, SCR und Vertragsgestaltung. Aktuelle Fassung gilt ab 27.10.2025.",
+  "lead": "Die PRA legt in SS5/24 ihre Erwartungen an UK-Solvency-II-Lebensversicherer dar, die als Zedenten Funded Reinsurance abschließen oder halten. Die Fassung vom 23.10.2025 gilt seit 27.10.2025, eine aktualisierte Fassung (nach PS23/26) gilt ab 01.07.2027.",
+  "aka": [
+   "SS5/24",
+   "Funded reinsurance supervisory statement",
+   "Asset intensive reinsurance PRA",
+   "Annuity quota share reinsurance",
+   "PRA Funded Reinsurance Erwartungen"
+  ],
+  "summary": "Das Statement gilt für UK-Solvency-II-Lebensversicherer als Zedenten. Funded Reinsurance ist nach der Quelle eine besicherte Quotenrückversicherung, die Teile oder alle Aktiv- und Passivrisiken eines Rentenbestands auf einen Kontrahenten überträgt. Die PRA sorgt sich, dass Kontrahentenrisiken wegen des Risikoprofils der Kontrahenten, der Komplexität der Verträge und unsicherer Managementmaßnahmen im Stress unterschätzt werden[1, 2].\n\nDas Risikomanagement muss auf das gesamte Tail-Risiko ausgerichtet sein. Die Analysen sollen mit hoher Sicherheit zeigen, dass das Unternehmen ein einzelnes Recapture-Ereignis oder mehrere Ereignisse mit stark korrelierten Kontrahenten in überlebensfähiger Form übersteht (Kap. 2)[2].\n\nFür interne Anlagegrenzen je Kontrahent berechnen Unternehmen mindestens eine Kennzahl „immediate recapture“. Sie misst die Wirkung einer sofortigen Rückübertragung des gesamten zedierten Geschäfts auf die SCR-Bedeckungsquote, vor Managementmaßnahmen und über das 1-in-200-Niveau hinaus (z. B. TVaR)[2].\n\nFür die SCR-Berechnung (Kap. 3) erwartet die PRA belastete PD und LGD, Look-through-Stress der Sicherheiten, vorsichtige Annahmen zur Nachbesicherung und die Annahme einer Rückübertragung außerhalb des MA-Portfolios, sofern MA-Konformität nicht klar belegt ist[2].\n\nBei Abschluss und Strukturierung (Kap. 4) nutzen Unternehmen ein Vier-Schritte-Rahmenwerk für Basisrisiko und Sicherheitenabweichung, eine genehmigte vertragsbezogene Risikoneigungserklärung sowie risikobasierte Haircuts oder Übersicherung[2].\n\nDie PRA prüft verhältnismäßig, etwa im Periodic Summary Meeting oder per Skilled-Persons-Prüfung. Die aktuelle Fassung gilt ab 27.10.2025, die aktualisierte Fassung nach PS23/26 ab 01.07.2027[1].",
+  "overview": [
+   "SS5/24 ergänzt bestehende Anforderungen, u. a. aus dem UK-Solvency-II-Rahmen, und ändert oder ersetzt sie nicht. Es konkretisiert, wie Lebensversicherer Risiken aus Funded Reinsurance steuern, im SCR abbilden und beim Vertragsabschluss begrenzen sollen[1, 2].",
+   "Die Quelle zeigt zwei Stände: die Fassung vom Oktober 2025 (nach PS17/25, mit den neuen Ziff. 2.7A und 3.13A sowie geänderter Ziff. 2.18 zur Matching Adjustment Investment Accelerator, MAIA) und die ab 01.07.2027 geltende künftige Fassung nach PS23/26. Der Text der künftigen Fassung liegt nur im Anfang vor, etwa mit einem zusätzlichen Kapitel 5 zur Berechnung der Counterparty Default Adjustment (CDA) und einer Einleitung, die Funded Reinsurance über das Glossar des PRA Rulebook definiert[1, 2]."
+  ],
+  "facts": [
+   {
+    "label": "Rechtsakt",
+    "value": "PRA Supervisory Statement SS5/24 – Funded reinsurance"
+   },
+   {
+    "label": "Aktuelle Fassung",
+    "value": "Veröffentlicht 23.10.2025, gültig ab 27.10.2025 (nach PS17/25)"
+   },
+   {
+    "label": "Künftige Fassung",
+    "value": "Gültig ab 01.07.2027 (nach PS23/26), aktualisiert am 11.12.2026"
+   },
+   {
+    "label": "Erstveröffentlichung",
+    "value": "26.07.2024"
+   },
+   {
+    "label": "Adressaten",
+    "value": "UK-Solvency-II-Lebensversicherer als Zedenten"
+   },
+   {
+    "label": "Kernkennzahl",
+    "value": "Immediate-recapture-Metrik auf die SCR-Bedeckungsquote"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Lebensversicherer",
+    "note": "UK Solvency II, Zedenten",
+    "detail": "Unternehmen, die Funded Reinsurance als Zedent abschließen oder halten, müssen die Erwartungen umsetzen.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Rückversicherer",
+    "note": "Nur mittelbar über Vertragsterms",
+    "detail": "Das Statement richtet sich nicht an Kontrahenten, wirkt aber über Haircuts, Besicherung und Vertragsklauseln.",
+    "status": "teilweise"
+   },
+   {
+    "name": "Banken",
+    "note": "Nicht adressiert",
+    "detail": "Der Anwendungsbereich nennt ausschließlich UK-Solvency-II-Lebensversicherer.",
+    "status": "nicht betroffen"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Ziff. 2.2 und 2.3",
+    "title": "Fokus auf das gesamte Tail-Risiko",
+    "text": "Das Risikomanagement muss auf das gesamte Tail-Risiko zielen, weil die Verlustverteilung stark fat-tailed ist. Die Analyse muss der versicherungsmathematischen Funktion ein informiertes Urteil erlauben und mit hoher Sicherheit zeigen, dass ein oder mehrere korrelierte Recapture-Ereignisse in überlebensfähiger Form überstanden werden. Volumen und Struktur sind so zu begrenzen, dass finanzielle und nichtfinanzielle Folgen verlässlich schätzbar sind[2]."
+   },
+   {
+    "ref": "Ziff. 2.5 bis 2.8",
+    "title": "Immediate-recapture-Metrik",
+    "text": "Mindestens zu berechnen ist die Wirkung einer sofortigen Rückübertragung des gesamten Geschäfts eines Kontrahenten auf die SCR-Quote, ohne Eintrittswahrscheinlichkeit und vor Managementmaßnahmen. Nur für interne Anlagegrenzen, nicht für Recapture-Plan oder Collateral-Policy. Zu berücksichtigen: geerbte Sicherheiten, keine bis kaum Nachbesicherung, Rebalancing- und Handelskosten im MA-Portfolio, Worst-Case-Portfolio bei Substitutionsrechten, Messung jenseits 1 in 200 über ein Jahr (z. B. TVaR oder Szenarien)[2]."
+   },
+   {
+    "ref": "Ziff. 2.7A, 2.18, 3.13A",
+    "title": "MAIA und Recapture ins MA-Portfolio",
+    "text": "Seit Oktober 2025: Recapture in ein MA-Portfolio ist nur für Vermögenswerte anzunehmen, die unter einer bestehenden MA-Genehmigung zulässig sind. Eine MAIA-Genehmigung darf nur angenommen werden, wenn der Vermögenswert Sicherheit in einer konzerninternen Rückversicherung ist und einem bereits unter MAIA im MA-Portfolio gehaltenen Vermögenswert entspricht (gleicher Schuldner, marktgleiche Merkmale)[2]."
+   },
+   {
+    "ref": "Ziff. 2.9 bis 2.14",
+    "title": "Interne Anlagegrenzen",
+    "text": "Grenzen sind so zu setzen, dass das Recapture eines Kontrahenten das Geschäftsmodell nicht gefährdet und keine wertvernichtenden Maßnahmen wie Neugeschäftsstopp nötig werden. Zusätzlich: Vermeidung hoher Abhängigkeit (Prudent Person Principle), Puffer für Phasen hoher SCR-Quote über dem Langfristziel, Kontrahentenprüfung statt nur externer Ratings, Limit für gleichzeitiges Recapture korrelierter Kontrahenten und aggregiertes Limit unter Einbindung des Vorstands[2]."
+   },
+   {
+    "ref": "Ziff. 2.15 bis 2.19",
+    "title": "Collateral-Policy",
+    "text": "Erforderlich ist eine klare Policy, die einen ausführbaren Recapture-Plan im Stress erlaubt. Für illiquide Sicherheiten ist sie detailliert: Bonitätsbewertung, Bewertung je Anlageklasse, MA-Eignungsüberwachung, SCR-Modellierung, Anlagesteuerung bei Recapture. Bei breiten Vertragsdefinitionen der MA-Eignung sind regelmäßig Stichproben zu testen. Analyse: kein MA-Verstoß im Normal- und Stressfall[2]."
+   },
+   {
+    "ref": "Ziff. 2.20 bis 2.23",
+    "title": "Recapture-Plan und ORSA",
+    "text": "Mindestinhalt: Überwachung des Kontrahenten, schrittweiser Recapture-Prozess, Übertragung je Anlageklasse inkl. Novation, MA-Maßnahmen, Unsicherheiten. Der Vorstand genehmigt die Grundprinzipien samt Unsicherheitserklärung. Entscheidungsprozess bei optionalen Kündigungsklauseln. Exposure mindestens jährlich analysieren, bei Wesentlichkeit ORSA-Stresstest[2]."
+   },
+   {
+    "ref": "Ziff. 3.2 bis 3.5",
+    "title": "SCR-Grundsätze",
+    "text": "Standardformel-Anwender bewerten im ORSA die Angemessenheit der Formel. Interne-Modell-Anwender modellieren robust und nutzen die Ergebnisse für die Abschlussentscheidung. Das Vertrauen in das Kontrahentenmodell ist zu dokumentieren, bei Unsicherheit sind engere Volumens- oder Strukturgrenzen zu setzen[2]."
+   },
+   {
+    "ref": "Ziff. 3.6 bis 3.8",
+    "title": "Ausfallwahrscheinlichkeit (PD)",
+    "text": "Gefordert: Datenwahl begründen, PD im Normal- und Stressfall, Kündigungsklauseln und Streitfälle berücksichtigen, Solvenzquote des Kontrahenten unter Stress analysieren, Validierung des Day-one-Neugeschäftsgewinns, vorausschauende Daten (z. B. CDS), nichtöffentliche Informationen nie für niedrigere PD. Bei unzureichender PD ist Rating-Herabstufung oder PD-Anpassung zu erwägen; Aggregation ist zu begründen[2]."
+   },
+   {
+    "ref": "Ziff. 3.9 bis 3.12",
+    "title": "LGD, Sicherheiten, Wrong-way-Risk",
+    "text": "Passiva sind mit den Methoden des Modells zu stressen (Langlebigkeit, Inflation, Optionen). Kreditverschlechterung, Risikomarge und Managementmaßnahmen nur bei Erfüllung von SCR Internal Models 11.8(3). Sicherheiten per Look-through stressen, Abweichungen und Nachbesicherungsrisiko vorsichtig ansetzen, Wrong-way-Risk nachweisen[2]."
+   },
+   {
+    "ref": "Ziff. 3.13 bis 3.16",
+    "title": "Recapture im MA-Portfolio",
+    "text": "Recapture ist außerhalb des MA-Portfolios anzunehmen, außer MA-Konformität ist im Normal- und Stressfall klar belegt. Bei Nachweis basiert das SCR auf dem Spread nach Rebalancing, inkl. gestresstem Fundamental Spread, Ersatzkosten, Währungs-Hedges, Handelskosten und weiteren Hedges. Nicht MA-genehmigte Assets gelten als nicht MA-fähig; Fehlerrisiko ist einzupreisen[2]."
+   },
+   {
+    "ref": "Ziff. 4.1 bis 4.13",
+    "title": "Abschluss und Vertragsgestaltung",
+    "text": "Vier-Schritte-Rahmenwerk: Basis- und Sicherheitenrisiken identifizieren, stressen, gegen die genehmigte Risikoneigungserklärung (maximaler Verlust je Vertrag) prüfen, ggf. Vertragsschutz nachverhandeln. Zeithorizont: gesamte Laufzeit und vorzeitige Beendigung; seltenes Margining bedenken. Mindestleitlinien zu Klauseln, Substitutionsrechten und Recht sowie risikobasierte Haircuts mit hohem Konfidenzniveau und Stressperiode[2]."
+   }
+  ],
+  "todos": [
+   "Immediate-recapture-Metrik je Kontrahent berechnen und in die internen Anlagegrenzen einbauen.",
+   "Recapture-Plan, Collateral-Policy und MA-Annahmen (inkl. MAIA-Regeln seit 27.10.2025) abgleichen und vom Vorstand billigen lassen.",
+   "SCR-Modellierung von PD, LGD und Sicherheiten gegen die Ziff. 3.6 bis 3.15 prüfen und Lücken dokumentieren.",
+   "Mindestleitlinien, Risikoneigungserklärung und Haircut-Kalibrierung für neue Verträge festlegen; Änderungen aus PS23/26 bis 01.07.2027 einplanen."
+  ],
+  "timeline": [
+   {
+    "date": "26.07.2024",
+    "label": "Erstveröffentlichung SS5/24",
+    "kind": "schritt"
+   },
+   {
+    "date": "23.10.2025",
+    "label": "Fassung nach PS17/25",
+    "kind": "schritt"
+   },
+   {
+    "date": "27.10.2025",
+    "label": "Aktuelle Fassung gilt",
+    "kind": "schritt"
+   },
+   {
+    "date": "01.12.2026",
+    "label": "PS22/26 Own Funds",
+    "kind": "schritt",
+    "slug": "uksolvency-2026-12-01-ps22-26-solvency-uk-own-funds-updates-and-fixes-to-rules-and-expectations"
+   },
+   {
+    "date": "11.12.2026",
+    "label": "PS23/26 Funded reinsurance",
+    "kind": "schritt",
+    "slug": "uksolvency-2026-12-11-ps23-26-funded-reinsurance"
+   },
+   {
+    "date": "11.12.2026",
+    "label": "SS5/24 aktualisiert",
+    "kind": "kern"
+   },
+   {
+    "date": "01.07.2027",
+    "label": "Künftige Fassung gilt",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "1: Introduction",
+    "items": [
+     "Das Statement richtet sich an UK-Solvency-II-Lebensversicherer, die als Zedenten Funded Reinsurance abschließen oder halten[1, 2].",
+     "Die PRA sieht Rückversicherung als wichtigen Teil des Risikomanagements, fürchtet aber unterschätzte Kontrahentenrisiken[1, 2].",
+     "Besonders riskant sind systematischer Einsatz als Teil des Geschäftsmodells und komplexe Strukturen[1, 2].",
+     "Das Statement ergänzt bestehende Anforderungen und ändert oder ersetzt sie nicht[1, 2].",
+     "Diversifikationsvorteile sind möglich, aber vorsichtig anzusetzen; die PRA prüft verhältnismäßig per Periodic Summary Meeting oder Skilled-Persons-Prüfung[1, 2]."
+    ]
+   },
+   {
+    "heading": "2: Ongoing risk management",
+    "items": [
+     "Fokus auf das gesamte Tail-Risiko; der Nachweis der Überlebensfähigkeit nach Recapture erfolgt mit hoher Sicherheit[2].",
+     "Counterparty internal investment limits: Immediate-recapture-Metrik, Stressmessung jenseits 1 in 200, Schutz des Geschäftsmodells, Limits für korrelierte Kontrahenten und aggregiertes Limit[2].",
+     "Collateral policy: detaillierte Regeln für illiquide Sicherheiten und MA-Eignungsüberwachung[2].",
+     "Recapture plan: Mindestinhalt, Vorstandsgenehmigung, Entscheidungsprozess bei Kündigungsoptionen, jährliche Analyse und ORSA-Stresstest[2]."
+    ]
+   },
+   {
+    "heading": "3: Solvency capital requirement",
+    "items": [
+     "Ziel ist, alle wesentlichen und quantifizierbaren Risiken im SCR zu erfassen[2].",
+     "Probability of default: Datenwahl, Stress-PD, Kündigungsklauseln, Solvenzquote, Validierung des Day-one-Gewinns, Forward-looking-Ansatz, keine niedrigere PD aus Privatinformationen[2].",
+     "Loss given default or downgrade: gestresste Passiva, Kreditverschlechterung, Risikomarge, Managementmaßnahmen und Wrong-way-Risk[2].",
+     "Collateral: Look-through, Sicherheitenabweichung, Nachbesicherung[2].",
+     "Recapture within MA portfolio: Annahme außerhalb des MA-Portfolios ohne Nachweis, Kostenkomponenten, MAIA-Regel in Ziff. 3.13A[2]."
+    ]
+   },
+   {
+    "heading": "4: Entering into and structuring of funded reinsurance arrangements",
+    "items": [
+     "Risk assessment: Quantitative Bewertung nach Prudent Person Principle, Vier-Schritte-Rahmenwerk, genehmigte Risikoneigungserklärung je Vertrag[2].",
+     "Basis risks: Vereinfachungen, Modellierung und Ausschlüsse als Quellen von Deckungslücken[2].",
+     "Collateral mismatch risks: Diskontkurve und Verhalten der Sicherheiten, z. B. Währungsabweichungen[2].",
+     "Time horizon: Analyse über die Laufzeit und bei vorzeitiger Beendigung; Lücken bei seltenem Margining[2].",
+     "Contractual mitigations: Mindestleitlinien und risikobasierte Haircuts mit hohem Konfidenzniveau und Stressperiode[2]."
+    ]
+   },
+   {
+    "heading": "Annex und künftige Fassung",
+    "items": [
+     "Oktober 2025: Ergänzung der Ziff. 2.7A und 3.13A, Änderung der Ziff. 2.18 wegen MAIA (PS17/25)[2].",
+     "November 2024: Verweise auf die Delegierte Verordnung (EU) 2015/35 wurden durch PRA-Rulebook-Regeln ersetzt (PS15/24)[3].",
+     "Die Fassung ab 01.07.2027 (PS23/26) nennt in der Einleitung ein zusätzliches Kapitel 5 zur CDA-Berechnung; der volle Text liegt nicht vor[1]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Wann gilt SS5/24?",
+    "a": "Die aktuelle Fassung gilt seit 27.10.2025. Die nach PS23/26 aktualisierte Fassung gilt ab 01.07.2027[1]."
+   },
+   {
+    "q": "Was ist die Immediate-recapture-Metrik?",
+    "a": "Sie misst die Wirkung einer sofortigen Rückübertragung des gesamten an einen Kontrahenten zedierten Geschäfts auf die SCR-Quote, vor Managementmaßnahmen, nur für interne Anlagegrenzen[2]."
+   },
+   {
+    "q": "Ist SS5/24 rechtlich verbindlich?",
+    "a": "Es legt Erwartungen der PRA dar, die bestehende Anforderungen ergänzen, ohne sie zu ändern. Die Einhaltung wird verhältnismäßig geprüft[1, 2]."
+   }
+  ],
+  "impact": "hoch",
+  "open_points": [
+   "Der Text der künftigen Fassung nach PS23/26 liegt nur im Anfang vor; Inhalt von Kap. 5 (CDA) und Änderungen ab 01.07.2027 sind nicht belegt.",
+   "Die Definition von Funded Reinsurance wechselt nach der Quelle vom Statement-Text zum Glossary des PRA Rulebook; der Wortlaut dort liegt nicht vor.",
+   "Die Seite nennt die Fassung vom 23.10.2025 als aktuell; die Quelle belegt kein Übergangsdatum zwischen beiden Fassungen außer 01.07.2027."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Immediate-recapture-Kennzahl je Kontrahent",
+     "change": "Die PRA verlangt mindestens eine Kennzahl zur Wirkung einer sofortigen Rückübertragung des gesamten zedierten Geschäfts auf die SCR-Quote, ohne Eintrittswahrscheinlichkeit und vor Managementmaßnahmen (Ziff. 2.5)[2].",
+     "steps": [
+      "Die Risikofunktion berechnet die Kennzahl je Kontrahent im Stressszenario jenseits 1 in 200 (TVaR oder Szenarien) und legt das Ergebnis dem Management vor.",
+      "Das Institut modelliert Sicherheiten mit Worst-Case-Portfolio, Rebalancing-Kosten und geringer Nachbesicherung.",
+      "Die Kennzahl wird ausschließlich für die Anlagegrenzen genutzt und im Limitsystem hinterlegt."
+     ]
+    },
+    {
+     "name": "Limits für korrelierte Kontrahenten und Aggregat",
+     "change": "Zusätzlich zu Einzellimits sind ein Limit für gleichzeitiges Recapture mehrerer stark korrelierter Kontrahenten und ein aggregiertes Limit zu setzen (Ziff. 2.13, 2.14)[2].",
+     "steps": [
+      "Das Institut bewertet Ähnlichkeiten der Kontrahentenrisikoprofile, etwa hohen Kreditanteil im Kapitalbedarf.",
+      "Es setzt ein Gesamtlimit und legt dem Vorstand die operative Umsetzbarkeit von Rebalancing und Hedging vor.",
+      "Es testet die Limits gegen Phasen hoher SCR-Quote über dem Langfristziel."
+     ]
+    },
+    {
+     "name": "Stichprobentest der MA-Eignung von Sicherheiten",
+     "change": "Bei breiten Vertragsdefinitionen der MA-Eignung sind regelmäßig Stichproben zu testen (Ziff. 2.17)[2].",
+     "steps": [
+      "Das Institut zieht Stichproben aus dem Sicherheitenpool und gleicht sie mit den eigenen MA-Genehmigungen ab.",
+      "Es legt die Prüffrequenz nach Wesentlichkeit fest.",
+      "Fehlklassifizierungen fließen als Fehlerzuschlag in das interne Modell ein."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Recapture-Plan und Entscheidung bei Kündigungsoptionen",
+     "change": "Der Plan muss Überwachung, Schrittfolge, Asset-Übertragung, MA-Maßnahmen und Unsicherheiten abdecken sowie ein Entscheidungsverfahren bei ausgelösten Klauseln enthalten (Ziff. 2.20 bis 2.22)[2].",
+     "steps": [
+      "Die zuständige Funktion dokumentiert Schritte je Anlageklasse inklusive Novation von Derivaten.",
+      "Der Vorstand genehmigt die Grundprinzipien samt Unsicherheitserklärung.",
+      "Das Institut definiert Kriterien für frühes Recapture oder Abwarten bei Klauselauslösung."
+     ]
+    },
+    {
+     "name": "Neuabschluss von Funded-Reinsurance-Verträgen",
+     "change": "Vor Abschluss ist eine quantitative Bewertung nach dem Vier-Schritte-Rahmenwerk gegen die Risikoneigungserklärung vorgesehen (Ziff. 4.3 bis 4.6)[2].",
+     "steps": [
+      "Das Produktteam identifiziert Basis- und Sicherheitenrisiken über Vertragslaufzeit und vorzeitige Beendigung.",
+      "Es stresst die Risikofaktoren und vergleicht den Verlust mit dem genehmigten Vertragslimit.",
+      "Bei Überschreitung verhandelt es Haircuts, Übersicherung oder Klauseln nach."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Collateral-Policy für illiquide Sicherheiten",
+     "change": "Für illiquide Sicherheiten ist eine detaillierte Policy mit Mindestinhalten gefordert (Ziff. 2.16)[2].",
+     "steps": [
+      "Das Institut ergänzt Bonitätsbewertung, Bewertung je Anlageklasse und SCR-Modellierung.",
+      "Es regelt MA-Eignungsüberwachung und Verwaltung nicht verkäuflicher Assets nach Recapture.",
+      "Der Detailgrad richtet sich nach der Größe der Exposures."
+     ]
+    },
+    {
+     "name": "Mindestleitlinien für Vertragsmerkmale",
+     "change": "Intern genehmigte Mindestleitlinien zu Kündigungsklauseln, Substitutionsrechten, Bewertung, Konzentrationslimits und anwendbarem Recht sind zu dokumentieren (Ziff. 4.12, 4.13)[2].",
+     "steps": [
+      "Das Institut legt die Leitlinien mit Begründung schriftlich fest.",
+      "Es kalibriert Haircuts mit hohem Konfidenzniveau und langer Historie mit Stressperiode.",
+      "Es nutzt Haircuts für Asset-Risiken und Übersicherung für Passiv- und Mismatch-Risiken."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Vorstand / Aufsichtsrat",
+     "detail": "Genehmigt Recapture-Plan-Prinzipien, Risikoneigungserklärung und aggregierte Limits.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Überwacht die Einhaltung der PRA-Erwartungen und bereitet Aufsichtsgespräche vor.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Produktmanagement / Fachbereiche",
+     "detail": "Strukturiert Verträge, Haircuts und Mindestleitlinien, stresst Basis- und Sicherheitenrisiken.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Interne Revision",
+     "detail": "Prüft Umsetzung von Limits, Recapture-Plan und Modelldokumentation.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Rechtsabteilung",
+     "detail": "Bewertet Kündigungsklauseln, Substitutionsrechte und anwendbares Recht.",
+     "workload": "mittel"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, bankofengland.co.uk",
+    "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2024/july/funded-reinsurance-implementation-approach"
+   },
+   {
+    "label": "ss524-october-2025",
+    "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2025/ss524-october-2025.pdf"
+   },
+   {
+    "label": "ss524-november-2024-update",
+    "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2024/ss524-november-2024-update.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-11",
+   "model": "sonnet",
+   "source": "HTML, 3 Quelle(n), 167004 Zeichen, gekürzt auf 111470",
+   "dropped": 0,
+   "tokens": 105862
+  }
+ },
  "uksrs-2026-09-30-ps26-19-listungsregeln-auf-uk-srs-umgestellt-comply-or-explain": {
   "h1": "UK SRS für Listed Issuers: FCA-Regeln nach Comply or explain (PS26/19)",
   "seo_title": "UK SRS Berichtspflicht ab 2027: FCA PS26/19 im Überblick",
