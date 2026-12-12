@@ -233,6 +233,32 @@
    "doppelt": [],
    "fmt": 5,
    "model": "google/gemini-2.5-flash"
+  },
+  "2026-12-14": {
+   "window": [
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13"
+   ],
+   "keys": [
+    "call-for-evidence-for-supporting-the-assessment-of-the-effectiveness-of-the-acti",
+    "schneller-hoeher-staerker"
+   ],
+   "hook": "Das AAR verschiebt Clearing zu EU-CCPs, aber bisher nur moderat.",
+   "folge": "Die ESMA prüft nach EMIR 3 die Wirksamkeit des AAR und holt bis 12.02.2027 Rückmeldungen ein. Betroffene Gegenparteien sollten Erfahrungen, Kosten und Schwellenwerte bis dahin aufbereiten.",
+   "cover": "ESMA: Call for Evidence zum Active Account Requirement",
+   "zeilen": [
+    "BaFin: Roadmap für quantensichere Verschlüsselung bis 30.06.2027 gefordert"
+   ],
+   "frage": "Wie viel Ihres Zinsderivate-Clearings läuft heute bei EU-CCPs, und wie haben Sie das AAR umgesetzt?",
+   "top": "call-for-evidence-for-supporting-the-assessment-of-the-effectiveness-of-the-acti",
+   "kern": {
+    "schneller-hoeher-staerker": "Die BaFin erwartet von beaufsichtigten Unternehmen bis zum 30.06.2027 eine Roadmap für quantensichere Verschlüsselung, kritische Systeme bis Ende 2030.",
+    "call-for-evidence-for-supporting-the-assessment-of-the-effectiveness-of-the-acti": "Die ESMA sammelt bis zum 12.02.2027 Erfahrungen zum Active Account Requirement nach EMIR 3, der Abschlussbericht wird 2027 erwartet."
+   },
+   "doppelt": [],
+   "fmt": 5,
+   "model": "google/gemini-2.5-flash"
   }
  }
 }
