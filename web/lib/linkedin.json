@@ -259,6 +259,30 @@
    "doppelt": [],
    "fmt": 5,
    "model": "google/gemini-2.5-flash"
+  },
+  "2026-12-15": {
+   "window": [
+    "2026-12-14"
+   ],
+   "keys": [
+    "bafin-rundschreiben-zu-ecai-bonitaetsbeurteilung",
+    "final-report-on-the-guidelines-on-the-endorsement-regime-under-esg-rating-regula"
+   ],
+   "hook": "LSIs verlieren Staatsstützen-Ratings schon 2027, alle anderen Institute erst 2029.",
+   "folge": "LSIs dürfen ECAI-Ratings mit impliziter staatlicher Unterstützung bei Instituts-Risikopositionen im KSA nur bis 31.12.2027 nutzen. Eine auf 2029 ausgelegte Planung im Interbankenportfolio muss angepasst werden.",
+   "cover": "BaFin: LSI-Frist für Staatsstützen-Ratings bis 2027",
+   "zeilen": [
+    "ESMA: Leitlinien zum Endorsement von Drittland-ESG-Ratings, Antrag nach Anhang IV"
+   ],
+   "frage": "Wie stark stützt sich Ihr Interbankenportfolio im KSA auf ECAI-Ratings mit impliziter Staatsstütze?",
+   "top": "bafin-rundschreiben-zu-ecai-bonitaetsbeurteilung",
+   "kern": {
+    "bafin-rundschreiben-zu-ecai-bonitaetsbeurteilung": "LSIs dürfen im KSA bei Instituts-Risikopositionen Ratings mit impliziter Staatsstütze nur bis 31.12.2027 nutzen, andere Institute bis 31.12.2029.",
+    "final-report-on-the-guidelines-on-the-endorsement-regime-under-esg-rating-regula": "Die ESMA legt fest, welche Unterlagen ESG-Rating-Anbieter für das Endorsement von Drittland-Ratings einreichen müssen; die Verordnung gilt ab 02.07.2026."
+   },
+   "doppelt": [],
+   "fmt": 5,
+   "model": "google/gemini-2.5-flash"
   }
  }
 }
