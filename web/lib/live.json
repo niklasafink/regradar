@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T13:07:54Z",
+  "generated_at": "2026-12-15T16:07:23Z",
   "updates": {
     "bcbs": [
       {
@@ -2124,6 +2124,48 @@
         "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/4dokumentation/finma-aufsichtsmitteilungen/20170131-finma-aufsichtsmitteilung-01-2017.pdf",
         "imp": "high",
         "refnum": "Aufsichtsmitteilung 01/2017"
+      }
+    ],
+    "ukstablecoin": [
+      {
+        "d": "15.12.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "bankofengland.co.uk",
+        "ti": {
+          "de": "Bank of England: Finales Policy Statement und Code of Practice zu systemischen Sterling-Stablecoins",
+          "en": "Final sterling-denominated systemic stablecoins policy statement and Code of Practice"
+        },
+        "sl": "final-sterling-denominated-systemic-stablecoins-policy-statement-and-code-of-pra",
+        "s": {
+          "de": "Die Bank of England hat ihr finales Policy Statement (PS) zu auf Pfund Sterling lautenden systemischen Stablecoins zusammen mit dem Code of Practice veröffentlicht. Der Code of Practice enthält die Anforderungen, die die Policy-Positionen der Bank umsetzen. Beide Dokumente schließen die Kernanforderungen des Regulierungsrahmens der Bank für systemische Stablecoin-Emittenten ab. Das PS folgt auf das PS und die Konsultation zum Entwurf des Code of Practice vom Juni 2026 und erläutert, welche Anforderungen nach dem Feedback beibehalten, geändert oder präzisiert wurden. Es ist Teil der britischen Tokenisation Roadmap.\n\nDer Code of Practice gilt für britische Emittenten von auf Sterling lautenden Stablecoins, die von HM Treasury (HMT) als systemrelevant anerkannt wurden. Die Anerkennung durch HMT ist der Einstieg in den systemischen Rahmen der Bank; diese Emittenten werden zusätzlich von der FCA reguliert. HMT berücksichtigt bei der Anerkennung u. a. Anzahl und Wert der Transaktionen, deren Art, Substituierbarkeit und die Verflechtung mit anderen Systemen; die Prüfung erfolgt ganzheitlich im Einzelfall. Eine Anerkennung ist auch vorausschauend möglich („systemic at launch“). Die Anforderungen der Bank gelten nur für systemische Emittenten; die Bank empfiehlt jedoch allen britischen Stablecoin-Emittenten, das PS zusammen mit dem Code of Practice und den finalen FCA-Regeln zu lesen. Einige Anforderungen überschneiden sich mit den finalen FCA-Regeln.\n\nFür 2027 kündigen Bank und FCA ein gemeinsames Dokument an, das das Zusammenwirken der finalen Regime einschließlich der Behandlung überlappender Anforderungen bestätigt. Dazu gehört auch das Verfahren für von HMT als systemrelevant anerkannte, FCA-zugelassene Unternehmen, die in den Zuständigkeitsbereich der Bank wechseln, sowie für „systemic at launch“-Unternehmen.",
+          "en": "The Bank of England has published its final policy statement (PS) on sterling-denominated systemic stablecoins together with the Code of Practice. The Code of Practice sets out the requirements that give effect to the Bank's policy positions. Together, the two publications complete the core requirements of the Bank's regulatory framework for systemic stablecoin issuers. The PS follows the Bank's June 2026 PS and consultation on the draft Code of Practice and explains which requirements were retained, revised or clarified in response to feedback. It forms part of the UK's Tokenisation Roadmap.\n\nThe Code of Practice applies to UK issuers of sterling-denominated stablecoins recognised by HM Treasury (HMT) as systemically important. HMT recognition is the entry point into the Bank's systemic regime; these issuers are also regulated by the FCA. In deciding on recognition, HMT considers, among other things, the number and value of transactions, their nature, substitutability and interconnections with other systems; the assessment is holistic and case-by-case. Recognition can also be forward-looking ('systemic at launch'). The Bank's requirements apply only to systemic issuers, but the Bank recommends that all UK stablecoin issuers read the PS alongside the Code of Practice and the FCA's final rules. Some requirements overlap with the FCA's final rules.\n\nIn 2027, the Bank and the FCA plan to publish a joint document confirming how their final regimes interact, including the treatment of overlapping requirements. This will also cover the process for FCA-authorised firms recognised by HMT as systemic to enter the Bank's remit, including those transitioning from sole FCA regulation and 'systemic at launch' firms."
+        },
+        "url": "https://www.bankofengland.co.uk/paper/2026/ps/final-sterling-denominated-systemic-stablecoins-ps-and-code-of-practice",
+        "imp": "high"
+      }
+    ],
+    "ukemir": [
+      {
+        "d": "15.12.2026",
+        "t": {
+          "de": "Konsultation",
+          "en": "Consultation"
+        },
+        "src": "gov.uk",
+        "ti": {
+          "de": "Reform des britischen Regulierungsrahmens für OTC-Derivate (DECA): Call for Evidence",
+          "en": "Reforming the UK's regulatory framework for OTC derivatives: Call for Evidence"
+        },
+        "sl": "reforming-the-uk-s-regulatory-framework-for-otc-derivatives-call-for-evidence",
+        "s": {
+          "de": "HM Treasury holt im Rahmen eines Call for Evidence Stellungnahmen zu möglichen Reformen des britischen Regulierungsrahmens für OTC-Derivate ein. Die Regierung beabsichtigt, das Derivatives Clearing, Reporting and Accountability (DECA) Framework einzuführen, das die bestehenden Anforderungen unter Title II von UK EMIR ersetzen soll. Die Rückmeldungen sollen in die Ausgestaltung von DECA einfließen, einschließlich möglicher Reformen bei zentraler Clearingpflicht, Risikominderung und Meldepflichten.\n\nRelevant ist der Call for Evidence für Unternehmen, die im Vereinigten Königreich OTC-Derivate handeln, clearen oder melden und derzeit unter Title II von UK EMIR fallen. Die Regierung nennt als Ziel, den Rahmen zu modernisieren und zu straffen sowie unnötige Belastungen für Unternehmen zu verringern, bei gleichzeitig angemessenen Standards für die Finanzstabilität. HM Treasury will die Rückmeldungen gemeinsam mit der Bank of England, der Financial Conduct Authority und der Prudential Regulation Authority auswerten und darauf aufbauend Vorschläge entwickeln.\n\nStellungnahmen sind bis 15.03.2027 (23:59 Uhr) online oder per E-Mail an Capital.Markets@hmtreasury.gov.uk möglich.",
+          "en": "HM Treasury is seeking views in a Call for Evidence on potential reforms to the UK regulatory framework for OTC derivatives. The government intends to introduce the Derivatives Clearing, Reporting and Accountability (DECA) framework, which would replace the existing requirements under Title II of UK EMIR. Responses are to inform the development of DECA, including potential reforms to central clearing, risk mitigation and reporting requirements.\n\nThe Call for Evidence is relevant to firms that trade, clear or report OTC derivatives in the UK and are currently subject to Title II of UK EMIR. The government states that it aims to modernise and streamline the framework and reduce unnecessary burdens on firms, while maintaining appropriate standards for financial stability. HM Treasury will consider responses together with the Bank of England, the Financial Conduct Authority and the Prudential Regulation Authority and develop proposals on that basis.\n\nResponses can be submitted until 11:59pm on 15.03.2027, online or by email to Capital.Markets@hmtreasury.gov.uk."
+        },
+        "url": "https://www.gov.uk/government/calls-for-evidence/reforming-the-uks-regulatory-framework-for-otc-derivatives-call-for-evidence",
+        "imp": "medium"
       }
     ],
     "crr3": [
