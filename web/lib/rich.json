@@ -102725,6 +102725,318 @@
    "tokens": 60635
   }
  },
+ "ukemir-2026-12-15-reforming-the-uk-s-regulatory-framework-for-otc-derivatives-call-for-evidence": {
+  "h1": "UK OTC-Derivate: Call for Evidence zum DECA-Rahmen (Ersatz für Title II UK EMIR)",
+  "seo_title": "DECA Call for Evidence: UK EMIR Title II Reform",
+  "meta_description": "HM Treasury will Title II von UK EMIR durch DECA ersetzen und fragt bis 15.03.2027 zu Clearing, Margin, Meldewesen und Anerkennung ab. 15 Fragen.",
+  "lead": "HM Treasury hat am 15.12.2026 einen Call for Evidence zur Reform der britischen OTC-Derivateregeln veröffentlicht. Title II von UK EMIR soll durch das DECA-Framework ersetzt werden; Antworten sind bis 15.03.2027 möglich.",
+  "aka": [
+   "DECA",
+   "Derivatives Clearing, Reporting and Accountability",
+   "UK EMIR Reform",
+   "UK EMIR Title II",
+   "OTC-Derivate UK Call for Evidence"
+  ],
+  "summary": "HM Treasury will Title II von UK EMIR aufheben und ersetzen. Die meisten firmenbezogenen Pflichten sollen von der Gesetzesebene in Regeln der Aufsichtsbehörden wandern, das Rahmenwerk heißt künftig Derivatives Clearing, Reporting and Accountability (DECA)[1, 2].\n\nBei der Clearingpflicht sieht HM Treasury keinen grundlegenden Reformbedarf. Gefragt wird nach gezielten Änderungen bei Clearingschwellen: Berechnung (inklusive zentral geclearter Geschäfte), Schwellenhöhe, gruppenweite Berechnung für NFCs einschließlich Auslandsaktivität und Hedging-Ausnahme[2].\n\nBei Risikominderung für nicht zentral geclearte Derivate hält HM Treasury die Regeln für weitgehend funktionsfähig. Es interessieren gezielte Anpassungen, etwa weitere Money Market Funds als Initial-Margin-Sicherheiten und die tägliche Bewertungspflicht (Daily Valuation Obligation) nach Art. 11[2].\n\nBei Meldepflichten will HM Treasury die Vorgaben in UK EMIR und UK SFTR später aufheben und durch Regeln von FCA und Bank of England ersetzen. Konkrete Änderungen werden nicht abgefragt; das läuft über die Transaction and Post-trade Reporting Harmonisation Taskforce[2].\n\nZudem geht es um Ausnahmen für Zentralbanken und öffentliche Stellen (Art. 1), die Äquivalenz nach Art. 2a und 13 mit Überführung in Overseas Recognition Regimes sowie um die Bündelung verbleibender CCP-Vorgaben. Antworten sind bis 15.03.2027 möglich[1, 2].",
+  "overview": [
+   "Der Call for Evidence ist eine frühe Stufe im Verfahren. HM Treasury legt keine Detailvorschläge vor, sondern sammelt Belege zur Praxis der aktuellen Regeln in Title II von UK EMIR und zu gezielten Änderungen. Das Ziel ist ein verhältnismäßigeres, weniger doppeltes und anpassungsfähiges Regime bei unverändertem Schutz der Finanzstabilität[2].",
+   "Nach Auswertung will HM Treasury ein Entwurfspaket zur Gesetzgebung für technische Kommentare veröffentlichen. Detailregeln folgen später über Konsultationen von Bank of England, FCA und PRA. Ein früherer Vorgriff bei den Clearingschwellen wird parallel geprüft[2]."
+  ],
+  "facts": [
+   {
+    "label": "Herausgeber",
+    "value": "HM Treasury, in Zusammenarbeit mit Bank of England, FCA und PRA"
+   },
+   {
+    "label": "Veröffentlicht",
+    "value": "15.12.2026"
+   },
+   {
+    "label": "Antwortfrist",
+    "value": "15.03.2027, 23:59 Uhr"
+   },
+   {
+    "label": "Gegenstand",
+    "value": "Ersatz von Title II UK EMIR durch DECA"
+   },
+   {
+    "label": "Fragen",
+    "value": "15 Fragen in 5 Themenblöcken"
+   },
+   {
+    "label": "Antwortweg",
+    "value": "Online (SmartSurvey) oder Capital.Markets@hmtreasury.gov.uk"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Banken",
+    "note": "FCs mit OTC-Derivaten in UK",
+    "detail": "Als Financial Counterparties unterliegen sie Clearing, Margin, Bewertung und Meldung nach Title II UK EMIR.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Nichtfinanzunternehmen",
+    "note": "NFCs mit Clearingschwellen",
+    "detail": "Gruppenweite Schwellenberechnung, Hedging-Ausnahme und Bewertungspflicht sind ausdrücklich Thema.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Wertpapierinstitute",
+    "note": "Je nach Derivategeschäft",
+    "detail": "Soweit sie als FC OTC-Derivate handeln, clearen oder melden, berühren die Reformfragen ihre Pflichten.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Clearingmitglieder",
+    "note": "Kunden- und Clearing-Anforderungen",
+    "detail": "Verbleibende Clearingmitglieder- und Kundenvorgaben (Title IV) sollen gebündelt werden.",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Kap. 1, Rz. 1.11, 1.13",
+    "title": "Aufhebung und Ersatz von Title II durch DECA",
+    "text": "HM Treasury will Title II von UK EMIR aufheben und ersetzen. Der Großteil der firmenbezogenen Pflichten wandert von der Gesetzesebene in Regeln der Aufseher. Das Rahmenwerk wird DECA genannt. Institute sollten mit häufigeren Anpassungen auf Ebene von FCA, PRA und Bank rechnen[2]."
+   },
+   {
+    "ref": "Kap. 1, Rz. 1.15 bis 1.17",
+    "title": "Mögliche Vorabreformen",
+    "text": "Bevorzugt wird ein einheitliches Reformprogramm. Geprüft wird aber, einzelne Reformen vorzuziehen. Stakeholder sehen besonders bei den Clearingschwellen (Berechnung und Anwendung auf Gegenparteien) Bedarf. Befragte sollen Prioritäten benennen[2]."
+   },
+   {
+    "ref": "Kap. 2, Rz. 2.4 bis 2.6",
+    "title": "Clearingpflicht und Aussetzung (Art. 4, 6a)",
+    "text": "Die Clearingpflicht gilt als funktionsfähig. Gefragt wird nach technischen Verbesserungen, etwa der Aussetzung nach Art. 6a: Die Bank kann mit Zustimmung von HM Treasury die Pflicht für bestimmte Klassen oder Gegenparteien aussetzen, etwa bei fehlender Clearingeignung, CCP-Ausfall oder Finanzstabilität[2]."
+   },
+   {
+    "ref": "Kap. 2, Rz. 2.7 bis 2.15",
+    "title": "Clearingschwellen und Berechnung",
+    "text": "Schwellen gelten je Asset-Klasse gruppenweit. Bei FCs löst eine Überschreitung die Pflicht für alle Klassen aus, bei NFCs nur für die betroffene Klasse. Berechnet wird der Monatsend-Durchschnitt der Nominalpositionen der letzten zwölf Monate inklusive geclearter Geschäfte. Kritik: geringes Systemrisiko, Kalibrierung vor über zehn Jahren. Die FCA hob im Mai 2026 die Schwelle für Rohstoffderivate übergangsweise an[2]."
+   },
+   {
+    "ref": "Kap. 2, Rz. 2.16 bis 2.19",
+    "title": "NFC-Gruppenberechnung und Hedging-Ausnahme",
+    "text": "NFCs zählen alle OTC-Kontrakte aller NFCs der Gruppe ohne Hedging, auch Auslandsaktivität. Die Schwellen wirken laut Feedback wie eine globale Aktivitätsdeckelung, was nicht beabsichtigt war. Zudem fallen etwa Virtual Power Purchase Agreements und zugehörige Absicherungen womöglich nicht unter die Hedging-Ausnahme[2]."
+   },
+   {
+    "ref": "Kap. 3, Rz. 3.5 bis 3.9",
+    "title": "Margin und Sicherheiten",
+    "text": "Die Margin-Regeln gelten als weitgehend funktionsfähig. PRA und FCA haben bereits gezielte Änderungen vorgenommen und planen weitere Arbeit. Firmen wünschen ein breiteres Spektrum zulässiger Sicherheiten für Initial Margin, etwa weitere Money Market Funds. Detailvorschläge gibt es nicht[2]."
+   },
+   {
+    "ref": "Kap. 3, Rz. 3.10 bis 3.14",
+    "title": "Operationelle Risikominderung, Bewertung",
+    "text": "Zeitnahe Bestätigung, Portfolioabgleich, Streitbeilegung und Bewertung wurden seit Einführung nicht angepasst. Nach Art. 11 müssen FCs und bestimmte NFCs über der Schwelle täglich den Marktwert berechnen (DVO). Das gilt als aufwendig, vor allem für NFCs, die neu über die Schwelle rutschen. Gezielte Anpassungen werden erwogen[2]."
+   },
+   {
+    "ref": "Kap. 4, Rz. 4.4 bis 4.8",
+    "title": "Meldewesen: spätere Aufhebung",
+    "text": "HM Treasury will die Meldevorgaben in UK EMIR und UK SFTR sowie die Trade-Repository-Vorgaben (Titles VI und VII) später aufheben und durch Aufseherregeln ersetzen. Der Zeitpunkt der Inkraftsetzung bleibt flexibel. Die Taskforce (seit Juli 2026) begleitet; konkrete Änderungen werden hier nicht abgefragt[2]."
+   },
+   {
+    "ref": "Kap. 5, Rz. 5.3 bis 5.6",
+    "title": "Ausnahmen nach Art. 1",
+    "text": "Die Liste befreiter Zentralbanken und öffentlicher Stellen (Art. 1 Abs. 4) wurde seit der Übernahme nicht aktualisiert. Gefragt wird, ob sie erweitert oder durch einen anderen Ansatz ersetzt werden soll. Die Befreiungen für Multilateral Development Banks und öffentliche Stellen gelten als weitgehend passend[2]."
+   },
+   {
+    "ref": "Kap. 5, Rz. 5.7 bis 5.15",
+    "title": "Äquivalenz und Overseas Recognition Regimes",
+    "text": "Art. 2a (gleichwertige Auslandsmärkte, derzeit per Sekundärrecht aktualisiert) und Art. 13 sollen in das ORR-System überführt werden. Möglich ist, dass HM Treasury Jurisdiktionen anerkennt und die Aufseher einzelne Märkte. Für Clearing und Meldewesen erscheint Anerkennung weniger geeignet; der Umfang von Art. 13 könnte schrumpfen[2]."
+   },
+   {
+    "ref": "Kap. 6, Rz. 6.2 bis 6.6",
+    "title": "CCP-Vorgaben und internationale Empfehlungen",
+    "text": "Verbleibende CCP- und Handelsplatzvorgaben sollen in FSMA oder Aufseherregeln überführt werden. Bestimmte Clearingmitglieder- und Kundenvorgaben in Title IV bleiben zunächst. Berücksichtigt werden könnten Empfehlungen von BCBS, CPMI und IOSCO (Januar 2025) zur Initial-Margin-Transparenz sowie des FSB (Dezember 2024) zur Liquiditätsvorsorge bei Margin Calls[2]."
+   }
+  ],
+  "todos": [
+   "Entscheiden, ob und zu welchen der 15 Fragen das Institut bis 15.03.2027 mit Belegen und Kostenangaben antwortet, und Zuständigkeiten festlegen.",
+   "Eigene Clearingschwellenberechnung inklusive geclearter Geschäfte und Auslandsgesellschaften auswerten und Auswirkungen möglicher Änderungen beziffern.",
+   "Aufwand der täglichen Bewertung nach Art. 11 und bestehende Sicherheitenpools für Initial Margin analysieren, um Reformwünsche zu begründen.",
+   "Den UK-Meldeprozess und die Intragroup-Regeln ab 01.01.2027 beobachten und die Taskforce-Arbeit verfolgen."
+  ],
+  "timeline": [
+   {
+    "date": "15.12.2026",
+    "label": "Call for Evidence veröffentlicht",
+    "kind": "kern"
+   },
+   {
+    "date": "01.01.2027",
+    "label": "Neue Intragroup-Regeln",
+    "kind": "schritt"
+   },
+   {
+    "date": "15.03.2027",
+    "label": "Ende der Antwortfrist",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Kapitel 1 Introduction",
+    "items": [
+     "UK EMIR geht auf die G20-Beschlüsse von 2009 zurück; Title II enthält Clearing, Risikominderung, Meldung und Auslandsregeln[2].",
+     "Parallel laufen die Ablösung der CCP-Vorgaben (Titles III bis V) durch das Bank-Regelwerk, voraussichtlich ab Q1 2027, die Intragroup-Reform ab 01.01.2027 und die Harmonisierung des Meldewesens[2].",
+     "Title II soll aufgehoben und ersetzt werden, die Vorgaben wandern größtenteils in Aufseherregeln; HM Treasury erwägt Vorabreformen bei Clearingschwellen[2].",
+     "Belege zu Kosten, Nutzen, Risikoprofil und operativen Folgen sind erwünscht[2]."
+    ]
+   },
+   {
+    "heading": "Kapitel 2 Clearing Obligation, Thresholds & Counterparty Classification",
+    "items": [
+     "Die Clearingpflicht gilt als funktionsfähig; Fragen betreffen Art. 6a und technische Punkte[2].",
+     "Clearingschwellen: Berechnungsmethode inklusive geclearter Geschäfte, Kalibrierung und Rohstoffschwelle der FCA seit Mai 2026[2].",
+     "NFCs: Gruppenberechnung samt Auslandsaktivität und Hedging-Ausnahme, auch bei Virtual Power Purchase Agreements[2].",
+     "Fragen 1 bis 6 decken Clearingpflicht, Aussetzung, Schwellen, NFC-Regime, Hedging und weitere Merkmale ab[2]."
+    ]
+   },
+   {
+    "heading": "Kapitel 3 Risk Mitigation",
+    "items": [
+     "Margin- und operationelle Anforderungen gelten als weitgehend funktionsfähig; tiefgreifende Umbauten wären teuer[2].",
+     "Mögliche Anpassungen: breitere Sicherheiten (Money Market Funds) und die Daily Valuation Obligation[2].",
+     "Fragen 7 und 8 betreffen die generelle Wirksamkeit und prüfenswerte Verhältnismäßigkeitsaspekte[2]."
+    ]
+   },
+   {
+    "heading": "Kapitel 4 Reporting Requirements under UK EMIR and UK SFTR",
+    "items": [
+     "Überlappende Meldepflichten (UK EMIR, UK SFTR, UK MiFIR) erhöhen Komplexität und Kosten[2].",
+     "Firmenbezogene Meldevorgaben und TR-Vorgaben sollen später durch Aufseherregeln ersetzt werden, Zeitpunkt flexibel[2].",
+     "Frage 9 betrifft den phasenweisen Ansatz und Prioritäten; Detailfeedback läuft über die Taskforce[2]."
+    ]
+   },
+   {
+    "heading": "Kapitel 5 Reforming overseas exemptions and recognition regimes",
+    "items": [
+     "Art. 1 Abs. 4: veraltete Liste befreiter Zentralbanken und Stellen; Fragen zur Erweiterung oder zum Alternativansatz[2].",
+     "Art. 2a und 13 sollen in Overseas Recognition Regimes überführt werden, mit möglicher Vereinfachung[2].",
+     "Fragen 10 bis 12 behandeln Art. 1, Äquivalenzpraxis und Art. 13[2]."
+    ]
+   },
+   {
+    "heading": "Kapitel 6 Other issues",
+    "items": [
+     "Bündelung verbleibender CCP- und Handelsplatzvorgaben (auch MiFIR Art. 29, 30, 35 bis 37) in FSMA oder Aufseherregeln[2].",
+     "Prüfung internationaler Empfehlungen zu Initial-Margin-Transparenz und Liquiditätsvorsorge[2].",
+     "Fragen 13 bis 15[2]."
+    ]
+   },
+   {
+    "heading": "Kapitel 7 und Anhänge A bis C",
+    "items": [
+     "Frist 15.03.2027; Antworten über SmartSurvey oder per E-Mail; Weitergabe an Bank, FCA und PRA möglich[2].",
+     "Danach plant HM Treasury ein Entwurfspaket zur technischen Kommentierung; Details folgen über Aufsichtskonsultationen[2].",
+     "Anhang A verteilt Zuständigkeiten: Bank (CCPs, Clearingpflicht-Klassen), PRA (Margin für PRA-Firmen), FCA (TRs, Margin für übrige Firmen, Aufsicht Meldung, Bewertung, Intragroup). Anhang C regelt den Datenschutz[2]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Müssen Institute jetzt Pflichten umsetzen?",
+    "a": "Nein. Es ist ein Call for Evidence ohne neue Pflichten. Title II UK EMIR gilt bis zur späteren Aufhebung weiter[2]."
+   },
+   {
+    "q": "Was ist DECA?",
+    "a": "Derivatives Clearing, Reporting and Accountability: der neue Name des Rahmens, der Title II UK EMIR ersetzen soll[2]."
+   },
+   {
+    "q": "Bis wann und wie kann geantwortet werden?",
+    "a": "Bis 15.03.2027 über SmartSurvey oder per E-Mail an Capital.Markets@hmtreasury.gov.uk[1, 2]."
+   },
+   {
+    "q": "Werden Meldepflichten hier konkret geändert?",
+    "a": "Nein. HM Treasury fragt nur den phasenweisen Ansatz ab; Detailfragen laufen über die Taskforce und Konsultationen der Aufseher[2]."
+   }
+  ],
+  "impact": "mittel",
+  "open_points": [
+   "Konkrete Schwellenwerte, Sicherheitenlisten und Zeitplan für DECA sind nicht genannt.",
+   "Der Zeitpunkt der Aufhebung der Meldevorgaben und der TR-Regeln ist offen.",
+   "Ob einzelne Reformen, etwa bei den Clearingschwellen, vorgezogen werden, ist noch nicht entschieden."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Berechnung der Clearingschwellen",
+     "change": "Die Methodik (Monatsend-Durchschnitt über zwölf Monate, gruppenweit, inklusive geclearter Geschäfte) steht zur Diskussion und kann sich ändern[2].",
+     "steps": [
+      "Das Institut dokumentiert, wie stark geclearte Geschäfte und Auslandsgesellschaften die aktuelle Schwellenposition je Asset-Klasse bestimmen.",
+      "Es simuliert die Schwellenstände ohne geclearte Geschäfte und ohne Auslandsentitäten als Beleg für die Antwort.",
+      "Es hält die Ergebnisse für Fragen 3 und 4 fest."
+     ]
+    },
+    {
+     "name": "Tägliche Bewertung nach Art. 11 (DVO)",
+     "change": "Die Bewertungspflicht gilt als aufwendig; gezielte Anpassungen werden erwogen[2].",
+     "steps": [
+      "Der Betrieb erfasst Aufwand und Kosten der täglichen Marktbewertung je Portfolio.",
+      "Das Institut identifiziert NFC-Einheiten, die zuletzt über die Schwelle kamen.",
+      "Es bereitet konkrete Entlastungsvorschläge vor."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Antwort auf den Call for Evidence",
+     "change": "Fünfzehn Fragen erlauben Rückmeldung zu Clearing, Margin, Meldung und Anerkennung bis 15.03.2027[2].",
+     "steps": [
+      "Compliance legt fest, welche Fragen für das Institut relevant sind.",
+      "Fachbereiche liefern Zahlen zu Kosten und Risiken.",
+      "Die Rechtsabteilung prüft die Antwort vor Absendung über SmartSurvey oder E-Mail."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Derivate- und Margin-Richtlinien",
+     "change": "Mit DECA werden Detailvorgaben in Aufseherregeln verlagert, Richtlinienverweise auf UK EMIR Title II werden mittelfristig anzupassen sein[2].",
+     "steps": [
+      "Das Institut listet Richtlinien mit Verweisen auf Title II UK EMIR.",
+      "Es markiert Sicherheitenvorgaben und Meldeprozesse als Änderungskandidaten.",
+      "Es beobachtet das Entwurfspaket von HM Treasury."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Koordiniert Antwort, beobachtet Gesetzesentwurf und Aufseherkonsultationen.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Rechtsabteilung",
+     "detail": "Bewertet Auswirkungen von DECA, ORR und Äquivalenzänderungen.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Zahlungsverkehr / Marktservice",
+     "detail": "Liefert Daten zu Bewertung, Margin und Meldeprozessen.",
+     "workload": "mittel"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, gov.uk",
+    "url": "https://www.gov.uk/government/calls-for-evidence/reforming-the-uks-regulatory-framework-for-otc-derivatives-call-for-evidence"
+   },
+   {
+    "label": "Reforming the UKs regulatory framework for Over-the-Counter derivatives",
+    "url": "https://assets.publishing.service.gov.uk/media/6b21126ae9512e18a4e69278/Reforming_the_UKs_regulatory_framework_for_Over-the-Counter_derivatives_.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-15",
+   "model": "sonnet",
+   "source": "HTML, 2 Quelle(n), 61529 Zeichen, gekürzt auf 61916",
+   "dropped": 0,
+   "tokens": 33877
+  }
+ },
  "ukesgr-2025-12-15-si-2025-1349-esg-ratings-werden-regulierte-taetigkeit": {
   "h1": "ESG-Ratings als regulierte Tätigkeit (SI 2025/1349)",
   "seo_title": "ESG-Ratings Regulated Activities Order 2025/1349",
@@ -122796,6 +123108,275 @@
    "source": "PDF, 1 Quelle(n), 298468 Zeichen, gekürzt auf 70084",
    "dropped": 0,
    "tokens": 36939
+  }
+ },
+ "ukstablecoin-2026-12-15-final-sterling-denominated-systemic-stablecoins-policy-statement-and-code-of-pra": {
+  "h1": "Systemische Sterling-Stablecoins: Bank of England Policy Statement und Code of Practice",
+  "seo_title": "Systemische Stablecoins UK: BoE Code of Practice",
+  "meta_description": "Bank of England veröffentlicht am 15.12.2026 das finale Policy Statement und den Code of Practice für systemische Sterling-Stablecoins; FCA-Regime ab 25.10.2027.",
+  "lead": "Die Bank of England hat am 15.12.2026 ihr finales Policy Statement und den Code of Practice für systemische, auf Pfund Sterling lautende Stablecoin-Emittenten veröffentlicht. Er gilt für britische Emittenten, die HM Treasury als systemrelevant anerkennt; diese werden zusätzlich von der FCA reguliert[1].",
+  "aka": [
+   "Systemic Stablecoins Code of Practice",
+   "BoE Stablecoin Policy Statement",
+   "Sterling Stablecoins Regulierung",
+   "UK Stablecoin Regime",
+   "Systemische Stablecoin-Emittenten UK"
+  ],
+  "summary": "Die Bank of England schließt mit dem finalen Policy Statement und dem Code of Practice die Kernanforderungen ihres Rahmens für systemische Sterling-Stablecoin-Emittenten ab. Der Code setzt die Policy-Positionen der Bank in konkrete Anforderungen um[1].\n\nDer Code gilt nur für britische Emittenten, die HM Treasury (HMT) als systemrelevant anerkennt. Diese Emittenten unterliegen zusätzlich der FCA-Regulierung; die Bank empfiehlt dennoch allen britischen Stablecoin-Emittenten, das Policy Statement zusammen mit dem Code und den finalen FCA-Regeln zu lesen[1].\n\nEinige Anforderungen der Bank überschneiden sich mit den finalen FCA-Regeln. Bank und FCA veröffentlichen 2027 ein gemeinsames Dokument zum Zusammenwirken, auch zum Übergang FCA-zugelassener, von HMT als systemrelevant anerkannter Unternehmen in die Zuständigkeit der Bank, einschließlich „systemic at launch“[1].\n\nDas FCA-Stablecoin-Regime geht am 25.10.2027 live; das Gateway für Emittenten-Zulassungen öffnete im September[3].\n\nBanken, die selbst Stablecoins oder E-Geld ausgeben wollen, müssen nach dem PRA-Schreiben vom 18.05.2026 eine eigene, insolvenzferne Nicht-Einlagenkreditinstitut-Einheit mit abgegrenzter Marke nutzen[2].",
+  "overview": [
+   "Das Policy Statement legt die finale Politik der Bank of England für systemische Sterling-Stablecoin-Emittenten fest. Es folgt auf das Policy Statement und die Konsultation zum Entwurf des Code of Practice vom Juni 2026 und erläutert, welche Anforderungen nach dem Feedback beibehalten, geändert oder präzisiert wurden. Es ist Teil der britischen Tokenisation Roadmap[1].",
+   "Ziel ist Vertrauen in systemische Stablecoins als Zahlungsmittel bei gleichzeitiger Steuerung der Risiken für die Finanzstabilität im Vereinigten Königreich. Gemeinsam mit den finalen FCA-Regeln für britische Emittenten qualifizierender Stablecoins bildet das Dokument die Hauptquelle für den finalen Rahmen des britischen Stablecoin-Regimes[1]. Die Quelle lag im Volltext nur teilweise vor; die Einzelanforderungen des Code of Practice sind hier nicht abgebildet."
+  ],
+  "facts": [
+   {
+    "label": "Veröffentlichung",
+    "value": "15.12.2026"
+   },
+   {
+    "label": "Dokumente",
+    "value": "Final Policy Statement und Code of Practice der Bank of England"
+   },
+   {
+    "label": "Anwendungsbereich",
+    "value": "Britische Emittenten von Sterling-Stablecoins, die HMT als systemrelevant anerkennt"
+   },
+   {
+    "label": "Parallele Aufsicht",
+    "value": "FCA und Bank of England"
+   },
+   {
+    "label": "FCA-Regime live",
+    "value": "25.10.2027"
+   },
+   {
+    "label": "Gemeinsames Dokument",
+    "value": "2027 von Bank und FCA angekündigt"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Stablecoin-Emittenten",
+    "note": "Systemisch anerkannte UK-Emittenten",
+    "detail": "Der Code of Practice gilt für britische Emittenten von Sterling-Stablecoins, die HMT als systemrelevant anerkannt hat.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Banken",
+    "note": "Eigene Stablecoin-Ausgabe oder Beteiligung",
+    "detail": "Banken, die Stablecoins ausgeben wollen, folgen PRA-Erwartungen zu getrennter, insolvenzferner Einheit; Code gilt nur bei systemischer Anerkennung.",
+    "status": "teilweise"
+   },
+   {
+    "name": "Zahlungsinstitute",
+    "note": "Nur bei Emission oder Anerkennung",
+    "detail": "Nicht systemische Emittenten fallen unter FCA-Regeln; die Bank empfiehlt dennoch die Lektüre des Policy Statements.",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Policy Statement, Abschn. 1.1",
+    "title": "Abschluss der Kernanforderungen",
+    "text": "Policy Statement und Code of Practice schließen zusammen die Kernanforderungen des Rahmens der Bank für systemische Stablecoin-Emittenten ab. Der Code enthält die Anforderungen, die die Policy-Positionen umsetzen. Institute sollten beide Dokumente zusammen mit den finalen FCA-Regeln als Primärquellen behandeln[1].",
+    "kind": null
+   },
+   {
+    "ref": "Policy Statement, Abschn. 1.2",
+    "title": "Anwendungsbereich und Einstieg",
+    "text": "Der Code gilt für britische Emittenten von Sterling-Stablecoins, die HMT als systemrelevant anerkennt. Die Anerkennung ist der Einstieg in das Regime der Bank. Alle Emittenten qualifizierender Stablecoins brauchen eine FCA-Zulassung. Als „systemic stablecoin issuer“ gilt ein Betreiber eines anerkannten Zahlungssystems oder ein Dienstleister, der den Stablecoin ausgibt[1].",
+    "kind": null
+   },
+   {
+    "ref": "Policy Statement, Abschn. 1.2",
+    "title": "Rechtsgrundlage Banking Act 2009",
+    "text": "Der Financial Services and Markets Act 2023 erweiterte die Befugnisse der Bank nach Teil 5 des Banking Act 2009 auf digitale Abwicklungsvermögenswerte (DSAs). HMT kann Zahlungssysteme und DSA-Dienstleister als systemrelevant anerkennen; Dienstleister dieser Einheiten können in der Anerkennungsverordnung benannt werden[1].",
+    "kind": null
+   },
+   {
+    "ref": "Policy Statement, Abschn. 1.1",
+    "title": "Doppelte Regulierung und Überschneidungen",
+    "text": "Systemische Emittenten werden von Bank und FCA reguliert. Die Behörden haben die Anforderungen soweit sinnvoll angeglichen, beachten aber ihre unterschiedlichen gesetzlichen Ziele. Deshalb überschneiden sich einzelne Anforderungen des Code mit den FCA-Regeln. Institute müssen beide Regelwerke abgleichen[1].",
+    "kind": null
+   },
+   {
+    "ref": "Policy Statement, Abschn. 1.1",
+    "title": "Gemeinsames Dokument 2027",
+    "text": "2027 veröffentlichen die Behörden ein gemeinsames Dokument zum Zusammenwirken der finalen Regime, einschließlich der Behandlung überlappender Anforderungen. Es regelt auch den Prozess für FCA-zugelassene, von HMT als systemisch anerkannte Unternehmen beim Eintritt in die Zuständigkeit der Bank, sowohl bei Übergang aus reiner FCA-Regulierung als auch bei „systemic at launch“[1].",
+    "kind": null
+   },
+   {
+    "ref": "Tokenisation Roadmap, Abschn. 5.60",
+    "title": "Zeitplan FCA-Regime",
+    "text": "Das FCA-Gateway für Emittenten-Zulassungen öffnete im September; das Regime geht am 25.10.2027 live. Die Roadmap nennt zudem für 2027 die finale Bank/FCA-Vorgehensweise zur gemeinsamen Regulierung systemischer Stablecoins[3].",
+    "kind": null
+   },
+   {
+    "ref": "PRA-Schreiben 18.05.2026",
+    "title": "Erwartungen an Einlagenkreditinstitute",
+    "text": "Wollen Einlagenkreditinstitute Stablecoins oder E-Geld an Privatkunden ausgeben, soll dies über eine separate, insolvenzferne Einheit ohne Einlagengeschäft mit eigener Marke erfolgen. Ausfall dieser Einheit darf die Gruppe und die Fortführung des Einlagengeschäfts nicht beeinträchtigen. Das Schreiben ersetzt den Dear-CEO-Brief von 2023[2]."
+   }
+  ],
+  "todos": [
+   "Prüfen, ob das Institut als Emittent oder Dienstleister für eine HMT-Anerkennung als systemisch in Betracht kommt, und das Ergebnis dokumentieren.",
+   "Policy Statement und Code of Practice mit den finalen FCA-Regeln abgleichen und Überschneidungen in einer Gap-Analyse festhalten.",
+   "Das gemeinsame Bank/FCA-Dokument 2027 und den Go-live des FCA-Regimes am 25.10.2027 in der Projektplanung als Meilensteine führen.",
+   "Bei Bankkonzernen mit Stablecoin-Plänen die Struktur über separate, insolvenzferne Einheit mit eigener Marke gemäß PRA-Schreiben prüfen."
+  ],
+  "timeline": [
+   {
+    "date": "18.05.2026",
+    "label": "PRA-Schreiben Digital Money",
+    "kind": "schritt"
+   },
+   {
+    "date": "15.12.2026",
+    "label": "BoE Final PS und Code of Practice",
+    "kind": "kern"
+   },
+   {
+    "date": "25.10.2027",
+    "label": "FCA-Stablecoin-Regime live",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "1: Overview",
+    "items": [
+     "Das Policy Statement legt die finale Politik für systemische Sterling-Stablecoin-Emittenten fest und erscheint mit dem Code of Practice[1].",
+     "Beide Dokumente schließen die Kernanforderungen des Rahmens der Bank ab und sind Teil des britischen Stablecoin-Regimes[1].",
+     "Das Policy Statement folgt auf das Juni-2026-PS und die Konsultation zum Code und ist Teil der Tokenisation Roadmap[1]."
+    ]
+   },
+   {
+    "heading": "1.1: What this publication does",
+    "items": [
+     "Systemische Emittenten werden von Bank und FCA reguliert, mit angeglichenen, teils überlappenden Anforderungen[1].",
+     "2027 folgt ein gemeinsames Dokument zu Zusammenwirken, Überlappungen und Eintritt in das Regime der Bank[1].",
+     "Die Anforderungen sollen Vertrauen als Zahlungsmittel stützen und Risiken für die Finanzstabilität steuern[1]."
+    ]
+   },
+   {
+    "heading": "1.2: Who is in scope and how firms enter the systemic regime",
+    "items": [
+     "Der Code gilt für britische Emittenten von Sterling-Stablecoins, die HMT als systemrelevant anerkannt hat[1].",
+     "Alle Emittenten qualifizierender Stablecoins brauchen eine FCA-Zulassung[1].",
+     "Der Financial Services and Markets Act 2023 erweiterte Teil 5 des Banking Act 2009 auf DSAs[1]."
+    ]
+   },
+   {
+    "heading": "Ergänzend: Einordnung durch Roadmap und PRA-Schreiben",
+    "items": [
+     "Die Bank veröffentlicht den Code im Dezember 2026; 2027 folgt die finale Vorgehensweise zur gemeinsamen Regulierung[3].",
+     "Das PRA-Schreiben fordert Abgrenzung von E-Geld und Stablecoins zu Einlagen bei Name, Marke, Zugang und Information[2].",
+     "Für rein wholesale-orientierte Stablecoins sollen Institute früh den Austausch mit der Aufsicht suchen[2]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Für wen gilt der Code of Practice der Bank of England?",
+    "a": "Für britische Emittenten von Sterling-Stablecoins, die HMT als systemrelevant anerkannt hat. Sie werden zusätzlich von der FCA reguliert[1]."
+   },
+   {
+    "q": "Müssen nicht systemische Emittenten den Code beachten?",
+    "a": "Nein, die Anforderungen der Bank gelten nur für systemische Emittenten. Die Bank empfiehlt aber allen britischen Emittenten die Lektüre[1]."
+   },
+   {
+    "q": "Wann geht das FCA-Stablecoin-Regime live?",
+    "a": "Am 25.10.2027. Das Zulassungs-Gateway der FCA öffnete im September[3]."
+   }
+  ],
+  "impact": "hoch",
+  "open_points": [
+   "Die Einzelanforderungen des Code of Practice lagen in der Quelle nicht vor und sind hier nicht abgebildet.",
+   "Das gemeinsame Bank/FCA-Dokument zum Zusammenwirken der Regime ist für 2027 angekündigt, ein genaues Datum fehlt.",
+   "Die Details zu den von HMT genutzten Anerkennungskriterien stammen nur aus der Seite, nicht aus dem gelieferten Quelltext."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Abgleich Code of Practice gegen finale FCA-Regeln",
+     "change": "Weil sich Anforderungen der Bank und der FCA teilweise überlappen, müssen systemisch relevante Emittenten beide Regelwerke parallel erfüllen und Doppelungen erkennen[1].",
+     "steps": [
+      "Das Institut erstellt eine Gegenüberstellung der Anforderungen des Code of Practice und der finalen FCA-Regeln mit Markierung der Überschneidungen.",
+      "Compliance weist jeder Anforderung einen Kontrollverantwortlichen und einen Nachweis zu.",
+      "Das Ergebnis wird nach Veröffentlichung des gemeinsamen Dokuments 2027 aktualisiert."
+     ]
+    },
+    {
+     "name": "Trennung von Stablecoin-Emittent und Einlagengeschäft",
+     "change": "Das PRA-Schreiben vom 18.05.2026 erwartet für Stablecoin- oder E-Geld-Ausgabe an Privatkunden eine separate, insolvenzferne Einheit ohne Einlagengeschäft[2].",
+     "steps": [
+      "Die Rechtsabteilung dokumentiert die Gruppenstruktur und belegt die Insolvenzferne der Emissionseinheit.",
+      "Bei Übergangsbedarf erstellt das Institut einen glaubwürdigen, terminierten Plan zur Insolvenzferne.",
+      "Der Vorstand zeichnet die Struktur ab."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Anerkennungs- und Eintrittsprozess in das systemische Regime",
+     "change": "Der Eintritt erfolgt über die HMT-Anerkennung; FCA-zugelassene Unternehmen wechseln in den Zuständigkeitsbereich der Bank, auch als „systemic at launch“[1].",
+     "steps": [
+      "Das Institut bewertet anhand der HMT-Kriterien, ob eine Anerkennung droht oder angestrebt wird.",
+      "Es plant Übergangsschritte und Kommunikation mit FCA und Bank und beobachtet das gemeinsame Dokument 2027."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Stablecoin-Governance und Produktabgrenzung",
+     "change": "Das PRA-Schreiben verlangt, dass Name und Darstellung eines Stablecoins klar von Einlageprodukten abweichen und Kunden fortlaufend über unterschiedliche Schutzmechanismen informiert werden[2].",
+     "steps": [
+      "Produktmanagement und Compliance definieren Namens-, Marken- und Zugangsregeln für Stablecoin-Produkte.",
+      "Die Richtlinie legt Pflichtinformationen zum Schutzumfang fest, ohne sich allein auf Warnhinweise zu stützen."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Abgleich von Code und FCA-Regeln, Überwachung der Meilensteine 2027.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Rechtsabteilung",
+     "detail": "Gruppenstruktur, Anerkennungsfragen, Insolvenzferne.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Vorstand / Aufsichtsrat",
+     "detail": "Strategische Entscheidung zu Emission und Strukturierung.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Produktmanagement / Fachbereiche",
+     "detail": "Produktabgrenzung und Markenführung.",
+     "workload": "mittel"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, bankofengland.co.uk",
+    "url": "https://www.bankofengland.co.uk/paper/2026/ps/final-sterling-denominated-systemic-stablecoins-ps-and-code-of-practice"
+   },
+   {
+    "label": "innovations-in-the-use-of-deposits-emoney-and-regulated-stablecoins",
+    "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/letter/2026/innovations-in-the-use-of-deposits-emoney-and-regulated-stablecoins.pdf"
+   },
+   {
+    "label": "tokenisation-roadmap-our-plan-wholesale-markets",
+    "url": "https://www.fca.org.uk/publication/corporate/tokenisation-roadmap-our-plan-wholesale-markets.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-15",
+   "model": "sonnet",
+   "source": "HTML, 3 Quelle(n), 235368 Zeichen, gekürzt auf 98938",
+   "dropped": 0,
+   "tokens": 45336
   }
  },
  "ukstewardship-2026-11-10-frc-wertet-erste-berichte-nach-dem-stewardship-code-2026-aus": {
