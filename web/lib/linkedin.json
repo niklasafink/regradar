@@ -234,19 +234,22 @@
    ],
    "keys": [
     "bafin-rundschreiben-zu-ecai-bonitaetsbeurteilung",
-    "final-report-on-the-guidelines-on-the-endorsement-regime-under-esg-rating-regula"
+    "final-report-on-the-guidelines-on-the-endorsement-regime-under-esg-rating-regula",
+    "verordnung-gasp-2026-2796-des-rates-vom-14-dezember-2026-ueber-restriktive-massn"
    ],
-   "hook": "LSIs verlieren Staatsstützen-Ratings schon 2027, alle anderen Institute erst 2029.",
-   "folge": "LSIs dürfen ECAI-Ratings mit impliziter staatlicher Unterstützung bei Instituts-Risikopositionen im KSA nur bis 31.12.2027 nutzen. Eine auf 2029 ausgelegte Planung im Interbankenportfolio muss angepasst werden.",
-   "cover": "BaFin: LSI-Frist für Staatsstützen-Ratings bis 2027",
+   "hook": "LSIs verlieren zwei Jahre: ECAI-Ratings mit Staatsstütze zählen nur noch bis 31.12.2027.",
+   "folge": "LSIs dürfen im Kreditrisikostandardansatz ECAI-Ratings mit impliziter Staatsstütze bei Instituten nur bis 31.12.2027 nutzen, andere bis 31.12.2029. Die Ratingplanung im Interbankenportfolio muss angepasst werden.",
+   "cover": "BaFin: ECAI-Frist für LSIs endet am 31.12.2027",
    "zeilen": [
-    "ESMA: Leitlinien zum Endorsement von Drittland-ESG-Ratings, Antrag nach Anhang IV"
+    "ESMA: Final Report zum Endorsement von Drittland-ESG-Ratings, Antrag über Anhang IV",
+    "EU-Rat: Neue GASP-Verordnung 2026/2796 gegen Bedrohungen von außerhalb der EU"
    ],
-   "frage": "Wie stark stützt sich Ihr Interbankenportfolio im KSA auf ECAI-Ratings mit impliziter Staatsstütze?",
+   "frage": "Wie viele Ihrer Interbankenpositionen stützen sich auf ECAI-Ratings mit impliziter Staatsunterstützung?",
    "top": "bafin-rundschreiben-zu-ecai-bonitaetsbeurteilung",
    "kern": {
-    "bafin-rundschreiben-zu-ecai-bonitaetsbeurteilung": "LSIs dürfen im KSA bei Instituts-Risikopositionen Ratings mit impliziter Staatsstütze nur bis 31.12.2027 nutzen, andere Institute bis 31.12.2029.",
-    "final-report-on-the-guidelines-on-the-endorsement-regime-under-esg-rating-regula": "Die ESMA legt fest, welche Unterlagen ESG-Rating-Anbieter für das Endorsement von Drittland-Ratings einreichen müssen; die Verordnung gilt ab 02.07.2026."
+    "bafin-rundschreiben-zu-ecai-bonitaetsbeurteilung": "LSIs dürfen ECAI-Ratings mit impliziter Staatsstütze bei Institutspositionen nur bis 31.12.2027 nutzen, übrige Institute bis 31.12.2029.",
+    "final-report-on-the-guidelines-on-the-endorsement-regime-under-esg-rating-regula": "Die ESMA konkretisiert, welche Unterlagen Anbieter für das Endorsement von Drittland-ESG-Ratings einreichen; Antrag über Anhang IV der VO (EU) 2026/1119.",
+    "verordnung-gasp-2026-2796-des-rates-vom-14-dezember-2026-ueber-restriktive-massn": "Die Verordnung 2026/2796 vom 14.12.2026 sieht restriktive Maßnahmen gegen Bedrohungen von außerhalb der EU vor; Betroffene und Details sind noch nicht bekannt."
    },
    "doppelt": [],
    "fmt": 5,
@@ -257,16 +260,23 @@
     "2026-12-15"
    ],
    "keys": [
-    "six-exchange-regulation-mitteilung-nr-5-2026-zusammenspiel-zwischen-ifrs-18-und"
+    "six-exchange-regulation-mitteilung-nr-5-2026-zusammenspiel-zwischen-ifrs-18-und",
+    "srb-finalises-operational-guidance-on-liquidity-and-funding-in-resolution",
+    "the-eba-consults-on-amendments-to-rts-expanding-the-scope-of-the-methodology-for"
    ],
-   "hook": "IFRS 18 reicht nicht: Die SIX-Richtlinie zu Performancekennzahlen gilt unverändert weiter.",
-   "folge": "Emittenten müssen bestehende APMs vor dem ersten IFRS-18-Abschluss für Geschäftsjahre ab 01.01.2027 separat gegen die RLAPM prüfen: Definition, Überleitung, Hervorhebung, Vergleichsinformationen, Konsistenz.",
-   "cover": "SIX Exchange Regulation: IFRS 18 ersetzt RLAPM nicht",
-   "zeilen": [],
-   "frage": "Wie stellen Sie sicher, dass Ihre APMs neben IFRS 18 auch die RLAPM-Vorgaben erfüllen?",
-   "top": "six-exchange-regulation-mitteilung-nr-5-2026-zusammenspiel-zwischen-ifrs-18-und",
+   "hook": "Eine Guidance statt drei: Der SRB verlangt zur Abwicklungsliquidität keine neuen Unterlagen.",
+   "folge": "Die Guidance ersetzt drei SRB-Dokumente zu Liquiditätsbedarf, Liquiditätslage und Sicherheiten. Banken mit Abwicklungsstrategie nutzen sie ab 2027 für RPC 2027 und 2028; Einreichungen erfolgen thematisch.",
+   "cover": "SRB: Neue Guidance zu Liquidität in der Abwicklung",
+   "zeilen": [
+    "EBA: Konsultation zur MREL-Methodik für P2R und CBR, Stellungnahmen bis 15.03.2027",
+    "SIX Exchange Regulation: IFRS 18 ersetzt die RLAPM nicht, APMs separat prüfen"
+   ],
+   "frage": "Wie weit decken Ihre Liquiditätsberichte für die Aufsicht die Erwartungen der Abwicklungsplanung ab?",
+   "top": "srb-finalises-operational-guidance-on-liquidity-and-funding-in-resolution",
    "kern": {
-    "six-exchange-regulation-mitteilung-nr-5-2026-zusammenspiel-zwischen-ifrs-18-und": "Emittenten müssen für Geschäftsjahre ab 01.01.2027 MPMs nach IFRS 18 angeben und ihre APMs separat auf RLAPM-Konformität prüfen."
+    "six-exchange-regulation-mitteilung-nr-5-2026-zusammenspiel-zwischen-ifrs-18-und": "Emittenten müssen APMs trotz IFRS 18 weiter nach der RLAPM darstellen; die MPM-Angaben nach IFRS 18 gelten für Geschäftsjahre ab 01.01.2027.",
+    "the-eba-consults-on-amendments-to-rts-expanding-the-scope-of-the-methodology-for": "Die EBA will die P2R- und CBR-Schätzmethodik für MREL auf Nicht-Abwicklungseinheiten ausweiten; Stellungnahmen sind bis 15.03.2027 möglich.",
+    "srb-finalises-operational-guidance-on-liquidity-and-funding-in-resolution": "Die SRB-Guidance bündelt drei Dokumente, führt keine neuen Unterlagen ein und gilt für Banken mit Abwicklung als Strategie; Einreichungen erfolgen thematisch."
    },
    "doppelt": [],
    "fmt": 5,
