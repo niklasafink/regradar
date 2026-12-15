@@ -15267,6 +15267,678 @@
    "tokens": 16890
   }
  },
+ "brrd-2026-12-15-srb-finalises-operational-guidance-on-liquidity-and-funding-in-resolution": {
+  "h1": "SRB Operational Guidance zu Liquidität und Finanzierung in der Abwicklung (Dezember 2026)",
+  "seo_title": "SRB Operational Guidance Liquidität in Abwicklung 2026",
+  "meta_description": "SRB veröffentlicht am 15.12.2026 die konsolidierte Operational Guidance zu Liquidität und Finanzierung in der Abwicklung: KLE, KLD, Szenarien, Collateral.",
+  "lead": "Der SRB hat am 15.12.2026 seine überarbeitete Operational Guidance zu Liquidität und Finanzierung in der Abwicklung veröffentlicht. Sie gilt für Banken unter direkter SRB-Aufsicht mit Abwicklung als bevorzugter Strategie und unterstützt ab 2027 die Arbeit im RPC 2027 und RPC 2028.",
+  "aka": [
+   "SRB Liquidity and Funding in Resolution",
+   "Operational Guidance Liquidität Abwicklung",
+   "KLE KLD Identifikation SRB",
+   "SRB Expectations for Banks Prinzipien 3.1 bis 3.3",
+   "Liquiditätsbedarf in der Abwicklung"
+  ],
+  "summary": "Der SRB führt die drei bisherigen Operational-Guidance-Dokumente (Liquiditäts- und Finanzierungsbedarf vom 30.04.2021, Collateral vom 17.03.2022, Messung und Berichterstattung vom Juni 2023) in einem Dokument zusammen und ersetzt sie[1, 3]. Die Guidance berücksichtigt praktische Erfahrungen und die Lehren aus den Bankenturbulenzen 2023, stellt Erwartungen klarer und streicht redundante Passagen; neue einzureichende Unterlagen führt sie nicht ein[1, 3, 4].\n\nSie gilt für Banken im direkten SRB-Zuständigkeitsbereich, für die Abwicklung die bevorzugte Strategie ist. Einheiten mit bevorzugter Liquidation im nationalen Insolvenzverfahren sind ausgenommen, sofern die IRTs nichts anderes entscheiden[3]. Tochterbanken von Gruppen außerhalb der Bankenunion (hosted banks) müssen unabhängig von SPE oder MPE angemessene gruppenweite Regelungen nachweisen, die denen von Bankenunion-Gruppen gleichwertig sind, sowie bei Bedarf lokale Fähigkeiten[3, 4].\n\nBei der Schätzung des Liquiditätsbedarfs gilt: KLE und KLD sind zu identifizieren, mindestens zwei Szenarien (langsam: Eintritt der Abwicklung frühestens 12 Monate nach Krisenbeginn; schnell: spätestens einen Monat danach) sind zu rechnen, und Schätzungen müssen innerhalb von 24 Stunden aktualisierbar sein[3]. Die Prognose reicht mindestens sechs Monate nach der Abwicklung bei Bail-in, bei Transferinstrumenten mindestens einen Monat[3]. Eine vollständige Bottom-up-Schätzung je KLE ist nicht automatisch Pflicht; Einschränkungen sind mit dem IRT abzustimmen[4].\n\nBanken dürfen bestehende Aufsichtsrahmen (ILAAP, Sanierungsplan, Governance) nutzen, wenn sie die abwicklungsspezifischen Erwartungen vollständig erfüllen[4]. Erwartungen zur Variantenstrategie sind für den RPC 2027 keine Priorität und werden ab dem RPC 2028 schrittweise eingeführt[3]. Für High-Frequency-Reporting (untertägig) gilt eine vom SRB noch festzulegende Einführungsphase[3, 4].\n\nUnterlagen werden nicht jährlich erwartet, sondern thematisch bei der jährlichen Prioritätensetzung (z. B. 2027 und 2028), bei Änderungen der Abwicklungsfähigkeitsbewertung und bei wesentlichen Liquiditätsereignissen oder Unternehmensänderungen[4]. Die Prinzipien 3.1 und 3.3 der Expectations for Banks sind laut Feedback Statement Prioritäten für 2027[4]. Die Guidance ist rechtlich nicht bindend[3].",
+  "overview": [
+   "Die Guidance konkretisiert die drei Prinzipien der SRB Expectations for Banks (EfB) zu Liquidität und Finanzierung: 3.1 Schätzung des Bedarfs, 3.2 Messung und Berichterstattung, 3.3 Identifizierung und Mobilisierung von Sicherheiten. Die frühere Phase-in-Umsetzung endete im Dezember 2023. Das neue Dokument ersetzt die drei Einzeldokumente, schärft Formulierungen (z. B. zur Identifikation von KLE und KLD) und entfernt redundante Absätze[3]. Nicht erfasst sind EfB-Prinzip 1.4 (Testing) und Vor-Ort-Prüfungen nach Art. 36 SRMR[3].",
+   "Zur Konsultation vom 11.05.2026 bis 06.07.2026 gingen 15 Stellungnahmen ein. Das Feedback Statement beschreibt Anpassungen bei Proportionalität, Einreichungsfrequenz, Variantenstrategie, Annex I und Phasierung[1, 4]. Zwei optionale Vorlagen sind beigefügt: Annex I (KLE & KLD Identification Template) und Annex II (Collateral Template)[1, 3]. Gegenüber dem Konsultationsentwurf sind etwa die Annex-Nummerierung (früher Annex I Table of equivalence, Annex II KLE-Vorlage, Annex III Time to mobilise collateral) und mehrere Absätze geändert[2, 3]. Der Quelltext lag nur gekürzt vor; die Kapitel 3.1.1 ff. und 4 sind daher nicht vollständig ausgewertet."
+  ],
+  "facts": [
+   {
+    "label": "Veröffentlichung",
+    "value": "15.12.2026"
+   },
+   {
+    "label": "Konsultation",
+    "value": "11.05.2026 bis 06.07.2026, 15 Stellungnahmen"
+   },
+   {
+    "label": "Ersetzt",
+    "value": "Drei Operational Guidances von 2021, 2022 und 2023"
+   },
+   {
+    "label": "Anwendungsbereich",
+    "value": "Banken im direkten SRB-Bereich mit Abwicklung als bevorzugter Strategie"
+   },
+   {
+    "label": "Szenarien",
+    "value": "Langsam (mind. 12 Monate), schnell (max. 1 Monat)"
+   },
+   {
+    "label": "Rechtsnatur",
+    "value": "Nicht rechtsverbindlich"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Banken (SRB)",
+    "note": "Direkte SRB-Zuständigkeit, Strategie Abwicklung",
+    "detail": "Banken mit Abwicklung als bevorzugter Strategie müssen die Erwartungen auf Ebene der Abwicklungsgruppe und der KLE erfüllen.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Hosted Banks",
+    "note": "Töchter von Gruppen außerhalb der BU",
+    "detail": "Nachweis gleichwertiger gruppenweiter Regelungen sowie lokaler Fähigkeiten, wo erforderlich.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Liquidationsbanken",
+    "note": "Bevorzugte Liquidation nach nationalem Recht",
+    "detail": "Grundsätzlich ausgenommen, sofern die IRTs nichts anderes entscheiden.",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Abs. 3, 4",
+    "title": "Zusammenführung von drei Dokumenten",
+    "text": "Die Guidance ersetzt die Dokumente vom 30.04.2021, 17.03.2022 und Juni 2023. Wortlaut wird dort geschärft, wo er Auslegungsspielraum ließ (KLE, KLD), redundante Absätze entfallen. Institute müssen ihre Unterlagen an der neuen Fassung ausrichten.",
+    "kind": ""
+   },
+   {
+    "ref": "Abs. 7",
+    "title": "Hosted Banks: gleichwertige Gruppenregelungen",
+    "text": "Hosted Banks müssen unabhängig von SPE oder MPE gleichwertige gruppenweite Regelungen und bei Bedarf lokale Fähigkeiten nachweisen. Im Entwurf galt die Pflicht nur bei SPE, mit Nachweis lokal, über die Gruppe oder kombiniert.",
+    "kind": ""
+   },
+   {
+    "ref": "Abs. 14",
+    "title": "Liste der Unterlagen an das IRT",
+    "text": "Abschnitt 2 nennt drei Unterlagen: Notiz zur KLE- und KLD-Identifikation (Annex I optional), qualitative Notiz und quantitative Notiz zur Bedarfsschätzung. Annex I bleibt optional; Pflichtfelder gibt es nur zum Einreicher[4].",
+    "kind": ""
+   },
+   {
+    "ref": "Abs. 15 bis 24",
+    "title": "KLE-Identifikation",
+    "text": "Mindestens RLE (Art. 1 VO (EU) 2025/2303) und MLE (Art. 7 Abs. 2 VO 2016/1075) sowie weitere relevante Einheiten wie bedeutende Zweigstellen, SPVs, Versicherer, Leasing, Broker-Dealer. Vier Kriterien, darunter neu: mögliche finanzielle Unterstützung einer notleidenden Einheit laut schriftlicher Vereinbarung. Ausnahmen oder Subgruppen sind mit dem IRT zu vereinbaren und zu begründen.",
+    "kind": ""
+   },
+   {
+    "ref": "Abs. 26 bis 34",
+    "title": "KLD-Identifikation",
+    "text": "Risiken aus ILAAP und Sanierungsplan sind Ausgangspunkt und müssen nur neu kalibriert werden, wenn die Abwicklungswirkung abweicht. Auswirkung je Phase und Zeitfenster mit relativem Score; Run-up umfasst Monate, Stabilisierung mindestens sechs Monate. Aktualisierung bei Änderung der Abwicklungsfähigkeitsbewertung oder wesentlichen Änderungen.",
+    "kind": ""
+   },
+   {
+    "ref": "Abs. 36, 60",
+    "title": "Aktualisierung binnen 24 Stunden",
+    "text": "Banken müssen Schätzungen bei kurzer Frist von 24 Stunden an die Marktlage anpassen und Datenquelle sowie Referenzdatum nennen. Das bedeutet keine Vervielfachung der Schätzungen in der Planung[4].",
+    "kind": ""
+   },
+   {
+    "ref": "Abs. 43, 47",
+    "title": "Kalibrierung und Intraday",
+    "text": "Parameter wie Run-off-Raten und Haircuts sind zu dokumentieren und vom zuständigen Managementgremium zu validieren; die Anpassung erfolgt bei Änderungen der Bewertung oder wesentlichen Änderungen. Intraday-Kennzahlen sind nur auf Anforderung kurz vor und nach der Abwicklung zu schätzen.",
+    "kind": ""
+   },
+   {
+    "ref": "Abs. 56 bis 83",
+    "title": "Szenarien und Ergebnisdarstellung",
+    "text": "Mindestens zwei Szenarien. Run-up: ein Monat (schnell) bzw. drei Monate (langsam). Der Verweis auf eine Mischung aus Solvenz- und Liquiditätsabfluss ist gestrichen. Abweichung vom Verstoß gegen Regulierungskennzahlen bei FOLTF ist mit Begründung möglich. Ergebnisse als Analysenotiz ohne feste Form, z. B. angelehnt an COREP C.66.",
+    "kind": ""
+   },
+   {
+    "ref": "Fn. 7, Abs. 89",
+    "title": "Phasierung",
+    "text": "Erwartungen zur Variantenstrategie sind für den RPC 2027 keine Priorität, Einführung schrittweise ab dem RPC 2028. High-Frequency-Reporting unterliegt einer vom SRB noch festzulegenden Einführungsphase; das JLT wird an den neuen EBA-Meldrahmen angepasst.",
+    "kind": ""
+   },
+   {
+    "ref": "Feedback 2.4, 2.5",
+    "title": "Collateral und Annexe",
+    "text": "Der SRB veröffentlicht keine zusätzlichen Eignungskriterien oder Haircuts. Entpriorisierung unwesentlicher, praktisch kaum mobilisierbarer Assets ist mit dem IRT möglich. Annex II ist kein verbindlicher Standard für Mobilisierungszeiten; der Nominalwert darf mit Kommentar gemeldet werden, wenn kein Marktwert vorliegt.",
+    "kind": ""
+   }
+  ],
+  "todos": [
+   "Bestehende KLE- und KLD-Dokumentation gegen die neue Fassung abgleichen, insbesondere gegen das vierte KLE-Kriterium und Absatz 18.",
+   "Planung für den RPC 2027 und RPC 2028 mit dem IRT abstimmen, auch zu Variantenstrategie und Prioritäten bei Prinzip 3.1 und 3.3.",
+   "Fähigkeit zur Aktualisierung der Liquiditätsschätzung binnen 24 Stunden mit Datenquelle und Referenzdatum nachweisen.",
+   "Zeitaufwand für Mobilisierung von Sicherheiten im Collateral Template erfassen und Entpriorisierungsanträge begründen."
+  ],
+  "timeline": [
+   {
+    "date": "11.05.2026",
+    "label": "Konsultation gestartet",
+    "kind": "schritt"
+   },
+   {
+    "date": "06.07.2026",
+    "label": "Konsultation beendet",
+    "kind": "schritt"
+   },
+   {
+    "date": "15.12.2026",
+    "label": "Guidance finalisiert",
+    "kind": "kern"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "1. Subject matter, scope and definitions",
+    "items": [
+     "Die Guidance konkretisiert die EfB-Prinzipien 3.1, 3.2 und 3.3 und ersetzt die drei früheren Dokumente[3].",
+     "Sie gilt für Banken im direkten SRB-Bereich mit Abwicklung als bevorzugter Strategie; Liquidationsfälle sind grundsätzlich ausgenommen[3].",
+     "Hosted Banks weisen gleichwertige gruppenweite Regelungen nach, unabhängig von SPE oder MPE[3].",
+     "Die Erwartungen sind allgemein und können von den IRTs nach Besonderheiten und Proportionalität angepasst werden[3].",
+     "Definiert sind u. a. short notice (maximal 24 Stunden), high frequency, material currency (Art. 415 Abs. 2 Buchst. a CRR), standardised set of data points (Joint Liquidity Template) und FOLTF triggers[3]."
+    ]
+   },
+   {
+    "heading": "2.1 Identification of Key Liquidity Entities",
+    "items": [
+     "Mindestens RLE, MLE und weitere für Liquidität relevante Einheiten sind zu bewerten[3].",
+     "Eine Einheit ist KLE, wenn sie eines von vier Kriterien erfüllt (Liquiditätsgeber, Liquiditätsempfänger, Liquiditätsmanagement, mögliche finanzielle Unterstützung)[3].",
+     "Gruppierung oder Ausschluss sind mit Begründung und IRT-Einigung möglich; Mortgage Credit Institutions und Drittlandseinheiten sind einzubeziehen[3].",
+     "Zu analysieren sind Unterschiede zwischen BaU und Abwicklungsfinanzierung, Rolle jeder KLE, Hauptaktivitäten nach Laufzeit und Währung sowie Konzernverknüpfungen[3]."
+    ]
+   },
+   {
+    "heading": "2.2 Identification of Key Liquidity Drivers",
+    "items": [
+     "KLD sind Faktoren, die die Liquiditätslage deutlich verschlechtern können[3].",
+     "Aufsichtliche Risikoidentifikation (ILAAP, Sanierungsplan) ist erster Schritt; abwicklungsspezifische oder extreme Risiken sind zusätzlich zu bewerten[3].",
+     "Bewertung je Zeitfenster mit relativem Score; wöchentliche Fenster nahe dem Abwicklungswochenende, sonst monatlich[3].",
+     "Zu berücksichtigen sind u. a. Einlagenabflüsse, Inanspruchnahme von Kreditzusagen, FMI-Anforderungen, Verlust des Marktzugangs, Rating-Herabstufung, Intraday-Bedarf[3]."
+    ]
+   },
+   {
+    "heading": "2.3 Methodologies to estimate liquidity and funding needs",
+    "items": [
+     "Banken entwickeln robuste Methoden unter verschiedenen Annahmen für bevorzugte und Variantenstrategie und können bestehende Fähigkeiten nutzen[3].",
+     "Zu berücksichtigen sind u. a. Abwicklungsinstrumente, Verhalten der Gegenparteien, FMI, Intraday, operationelle Kontinuität, Rating (Annahme: Non-Investment-Grade, Bail-in-Instrumente defaulted), Liquiditätswert von Assets, Transferhindernisse, Pfandbarkeit, Vertragskündigung[3].",
+     "Haircuts sind konservativer als im BaU zu wählen; bei Unsicherheit gilt ein konservativer Ansatz[3].",
+     "Szenarien: langsam und schnell; FOLTF-Auslöser liegt im Ermessen der Bank, Liquidität soll wesentliches Element sein; bei FOLTF sind Regulierungskennzahlen stark verschlechtert, Abweichung mit Begründung[3, 4].",
+     "Ergebnisnotiz enthält Entwicklung von Liquiditätslage und CBC, vereinfachte Bilanz, Kennzahlen (LCR, NSFR, NLP, Survival Period), KLE-Beiträge und Währungen; Liquiditätslücken sind zu erklären[3]."
+    ]
+   },
+   {
+    "heading": "3. Measurement and reporting of the liquidity situation",
+    "items": [
+     "Banken müssen Fähigkeiten zur Messung und Berichterstattung auf Ebene Abwicklungsgruppe und je KLE, in allen wesentlichen Währungen und hochfrequent entwickeln, gemäß BCBS 239[3].",
+     "Bei MPE entwickelt jede Abwicklungsgruppe in der BU eigene, unabhängige Fähigkeiten für 24 Stunden[3].",
+     "Die Fähigkeiten sind auch für Transferinstrumente zu analysieren (z. B. fragmentierte Liquiditätssicht beim Asset Deal)[3].",
+     "Governance muss Abwicklung unterstützen und durch Trennungsmaßnahmen nicht beeinträchtigt werden; manuelle Prozesse sind zulässig, wenn dokumentiert[3, 4].",
+     "Das JLT ist der standardisierte Datensatz; ein Review ist geplant[3, 4]."
+    ]
+   },
+   {
+    "heading": "4. Identification and mobilisation of collateral",
+    "items": [
+     "Die Kapitel 4.1 bis 4.3 (Governance, Identifikation, Mobilisierung) lagen im Quelltext nur im Inhaltsverzeichnis vor[3].",
+     "Laut Feedback Statement dürfen Banken bestehende Governance nutzen und für Daten auf den SRB Valuation Data Set verweisen[4].",
+     "Entpriorisierung kaum mobilisierbarer, unwesentlicher Assets ist mit dem IRT möglich, nicht aufgrund vermuteter ELA-Nichtberechtigung[4].",
+     "Annex II zeigt Mobilisierungszeiten und setzt keine verbindlichen Standards[4]."
+    ]
+   },
+   {
+    "heading": "Annexe und Folgenabschätzung",
+    "items": [
+     "Annex I (KLE & KLD) ist optional, ohne Pflichtfelder außer Angaben zum Einreicher; Spalten 40 bis 60 entfallen, Dropdowns und Definitionen sind ergänzt[4].",
+     "Nicht anwendbare Risikotreiber werden nicht bewertet[4].",
+     "Phasierung über mehrere RPC; Prioritäten 2027 sind EfB 3.1 und 3.3[4]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Müssen Banken die Unterlagen jährlich einreichen?",
+    "a": "Nein. Einreichungen werden thematisch bei jährlicher Prioritätensetzung, bei Änderung der Abwicklungsfähigkeitsbewertung und bei wesentlichen Liquiditätsereignissen oder Unternehmensänderungen erwartet[4]."
+   },
+   {
+    "q": "Ist Annex I verpflichtend?",
+    "a": "Nein. Das KLE & KLD Identification Template ist optional; Pflichtangaben betreffen nur den Einreicher[4]."
+   },
+   {
+    "q": "Wann gilt die Variantenstrategie?",
+    "a": "Sie ist für den RPC 2027 keine Priorität und wird ab dem RPC 2028 schrittweise eingeführt[3]."
+   }
+  ],
+  "impact": "mittel",
+  "open_points": [
+   "Der Quelltext war gekürzt: Kapitel 3.1.1 ff. und 4 wurden nicht vollständig ausgewertet.",
+   "Zeitplan und Umfang des High-Frequency- und Intraday-Reportings legt der SRB noch fest.",
+   "Die Guidance nennt keinen festen Stichtag; Anwendung ab 2027 über die Prioritäten der Resolution Planning Cycles."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "KLE- und KLD-Identifikation mit IRT-Abstimmung",
+     "change": "Die Identifikation von KLE und KLD wird mit vier KLE-Kriterien (neu: mögliche finanzielle Unterstützung laut schriftlicher Vereinbarung) und festen Aktualisierungsanlässen geschärft; Ausnahmen und Subgruppen verlangen Begründung und IRT-Einigung.",
+     "steps": [
+      "Das Treasury erstellt die KLE-Liste neu und prüft jede Konzerneinheit gegen die vier Kriterien aus Abs. 16; Ergebnis ist eine begründete Liste je Einheit.",
+      "Compliance und Treasury dokumentieren für beantragte Ausschlüsse, warum die Einheit Liquiditätsmanagement und Lage der Gruppe nicht beeinflusst.",
+      "Das Risikocontrolling vergleicht ILAAP- und Sanierungsplan-Risiken mit der Abwicklungswirkung und kalibriert nur bei abweichender Wirkung neu.",
+      "Die Bank legt Auslöser für Aktualisierung fest (Änderung der Abwicklungsfähigkeitsbewertung, wesentliche Änderungen) und verankert sie im Kontrollplan."
+     ]
+    },
+    {
+     "name": "Aktualisierung der Liquiditätsschätzung binnen 24 Stunden",
+     "change": "Die Schätzung des Liquiditätsbedarfs muss bei kurzer Frist von 24 Stunden an die Marktlage angepasst werden, mit Angabe von Datenquelle und Referenzdatum.",
+     "steps": [
+      "Die IT dokumentiert den Datenfluss vom Quellsystem zur Schätzung samt Referenzdatum je Datenquelle.",
+      "Das Treasury führt einen Probelauf durch und misst die Durchlaufzeit bis zur angepassten Haircut- und Run-off-Parametrisierung.",
+      "Das Ergebnis wird im Prozessnachweis festgehalten und bei Lücken mit Maßnahmenplan versehen."
+     ]
+    },
+    {
+     "name": "Validierung der Kalibrierungsparameter",
+     "change": "Run-off-Raten, Roll-over-Annahmen und Haircuts sind zu dokumentieren und vom zuständigen Managementgremium zu validieren; Neuvalidierung bei Änderungen der Abwicklungsfähigkeitsbewertung oder wesentlichen Änderungen.",
+     "steps": [
+      "Das Risikocontrolling legt dem Gremium die Parameter samt Begründung (Literatur, Krisenerfahrung) vor.",
+      "Das Gremium beschließt die Validierung; der Beschluss wird protokolliert.",
+      "Die Bank legt Neuvalidierungsanlässe fest."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Szenariorechnung langsam und schnell",
+     "change": "Mindestens zwei Szenarien mit Eintritt der Abwicklung frühestens 12 Monate bzw. spätestens einen Monat nach Krisenbeginn; Prognose mindestens sechs Monate (Bail-in) bzw. einen Monat (Transfer).",
+     "steps": [
+      "Das Treasury leitet Szenarien aus Sanierungsplanszenarien ab und ergänzt abwicklungsspezifische Annahmen.",
+      "Es erstellt je Szenario Liquiditätsentwicklung, vereinfachte Bilanz, Kennzahlen und KLE-Beiträge in der Analysenotiz.",
+      "Es erläutert Liquiditätslücken in wesentlichen Währungen und Wege zu ihrer Schließung."
+     ]
+    },
+    {
+     "name": "Berichterstattung nach JLT und BCBS 239",
+     "change": "Daten sind auf Gruppen- und KLE-Ebene, je wesentlicher Währung und hochfrequent bereitzustellen; manuelle Prozesse sind zulässig, wenn dokumentiert.",
+     "steps": [
+      "Das Datenmanagement dokumentiert Verantwortlichkeiten und Freigabewege je Datenpunkt.",
+      "Es dokumentiert manuelle Schritte und deren Kontrollen.",
+      "Es stellt sicher, dass bei SRB und Aufsicht gemeldete Daten konsistent sind."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Liquiditäts- und Abwicklungsplanungsrichtlinie",
+     "change": "Die Methodik zur Bedarfsschätzung, Szenarien und Governance der Berichterstattung ist an die konsolidierte Guidance anzupassen; bestehende Aufsichtsrahmen können genutzt werden, wenn Abwicklungserwartungen erfüllt sind.",
+     "steps": [
+      "Die Rechtsabteilung gleicht Richtlinie und Verweise auf die drei ersetzten Dokumente ab.",
+      "Das Treasury ergänzt Szenarien, Haircut-Konservativität und Konzernverknüpfungen.",
+      "Der Vorstand genehmigt die aktualisierte Fassung."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Koordiniert Abgleich mit der Guidance und die Abstimmung mit dem IRT.",
+     "workload": "mittel"
+    },
+    {
+     "name": "IT",
+     "detail": "Baut Datenfähigkeiten für 24-Stunden-Schätzung und JLT-Reporting aus.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Vorstand / Aufsichtsrat",
+     "detail": "Gremium validiert Parameter und genehmigt Richtlinien.",
+     "workload": "gering"
+    },
+    {
+     "name": "Interne Revision",
+     "detail": "Prüft Dokumentation, Datenqualität und Governance.",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, srb.europa.eu",
+    "url": "https://www.srb.europa.eu/en/content/srb-finalises-operational-guidance-liquidity-and-funding-resolution"
+   },
+   {
+    "label": "2026-05-11 SRB-Operational-guidance-on-liquidity-funding-in-resolution FOR-CONSULTATION",
+    "url": "https://www.srb.europa.eu/system/files/media/document/2026-05-11_SRB-Operational-guidance-on-liquidity-funding-in-resolution_FOR-CONSULTATION.pdf"
+   },
+   {
+    "label": "2026-12 Operational-guidance-on-liquidity-and-funding-in-resolution",
+    "url": "https://www.srb.europa.eu/system/files/media/document/2026-12_Operational-guidance-on-liquidity-and-funding-in-resolution.pdf"
+   },
+   {
+    "label": "2026-12 Operational-guidance-on-liquidity-and-funding-in-resolution FEEDBACK-STATEMENT",
+    "url": "https://www.srb.europa.eu/system/files/media/document/2026-12_Operational-guidance-on-liquidity-and-funding-in-resolution_FEEDBACK-STATEMENT.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-15",
+   "model": "sonnet",
+   "source": "HTML, 4 Quelle(n), 286731 Zeichen, gekürzt auf 181659",
+   "dropped": 0,
+   "tokens": 76624
+  }
+ },
+ "brrd-2026-12-15-the-eba-consults-on-amendments-to-rts-expanding-the-scope-of-the-methodology-for": {
+  "h1": "EBA-Konsultation: P2R- und CBR-Schätzung bei MREL (EBA/CP/2026/21)",
+  "seo_title": "P2R und CBR Schätzung MREL: EBA-Konsultation 2026",
+  "meta_description": "EBA konsultiert bis 15.03.2027 die Erweiterung der RTS zur P2R- und CBR-Schätzung auf Nicht-Abwicklungseinheiten und M-MDA. Alle Änderungen im Überblick.",
+  "lead": "Die EBA konsultiert bis 15.03.2027 Änderungen der Delegierten Verordnung (EU) 2021/1118, die die Schätzung von P2R und CBR auf Nicht-Abwicklungseinheiten und die M-MDA-Befugnisse ausweiten. Betroffen sind Institute und Gruppen, für die Abwicklungsbehörden MREL auf einem vom aufsichtlichen Konsolidierungskreis abweichenden Perimeter festlegen.",
+  "aka": [
+   "P2R CBR Schätzung MREL",
+   "RTS 2021/1118 Änderung",
+   "M-MDA Methodik",
+   "MREL Perimeter Nicht-Abwicklungseinheit",
+   "EBA/CP/2026/21"
+  ],
+  "summary": "Die EBA erweitert die RTS-Methodik zur Schätzung der Säule-2-Anforderung (P2R) und der kombinierten Pufferanforderung (CBR) auf Unternehmen, die nicht selbst Abwicklungseinheiten sind, sowie auf die Anwendung der M-MDA-Befugnisse. Die Änderung setzt das erweiterte Mandat aus Art. 45c Abs. 4 BRRD und Art. 16a Abs. 7 BRRD um[1, 2].\n\nDie P2R-Schätzung für Nicht-Abwicklungseinheiten folgt derselben Methodik wie für Abwicklungseinheiten, einschließlich der vier Szenarien und der 5-%-Schwelle beim Vergleich der Gesamtrisikobeträge (TREA). Für Einzelinstitute gibt es keine eigene Methodik, weil aufsichtlicher und abwicklungsrechtlicher Perimeter übereinstimmen[2].\n\nBei der CBR-Schätzung für Nicht-Abwicklungseinheiten werden O-SII-Puffer und Systemrisikopuffer (SyRB) als Verhältnis der nominalen Pufferbeträge zum konsolidierten TREA geschätzt. Der antizyklische Kapitalpuffer (CCyB) wird neu aufgenommen, und zwar für Abwicklungs- und Nicht-Abwicklungseinheiten[1, 2].\n\nZusätzlich streicht der Entwurf Art. 2 und 3 der Delegierten Verordnung (EU) 2021/1527 zur Undurchführbarkeit der vertraglichen Anerkennung nach Art. 55 Abs. 6 BRRD, weil diese Regeln nach der Richtlinie (EU) 2026/806 entfallen[1, 2].\n\nStellungnahmen sind bis 15.03.2027 möglich. Die öffentliche Anhörung findet am 01.02.2027 von 14:00 bis 16:00 Uhr CEST statt, Anmeldeschluss ist der 28.01.2027, 16:00 Uhr CEST[1].",
+  "overview": [
+   "Die EBA hat am 15.12.2026 das Konsultationspapier EBA/CP/2026/21 veröffentlicht. Es enthält Entwürfe für technische Regulierungsstandards, die die Delegierte Verordnung (EU) 2021/1118 ändern. Diese Verordnung beruht auf dem 2020 gelieferten RTS zur Schätzung von P2R und CBR, wenn MREL auf einem vom aufsichtlichen Perimeter abweichenden Perimeter gilt, etwa bei MPE-Strategien[1, 2].",
+   "Anlass ist die BRRD3-Änderung vom April 2026. Das Mandat wurde in zwei Richtungen erweitert: Die Schätzung gilt nun auch für Nicht-Abwicklungseinheiten, und sie dient auch der Ausübung der M-MDA-Befugnisse nach Art. 16a BRRD. Die EBA hält den Entwurf bewusst einfach und stützt sich auf die bestehende Methodik, die Abwicklungsbehörden als zweckmäßig bewerteten. Es handelt sich um einen Entwurf. Nach Auswertung der Antworten legt die EBA einen Abschlussbericht vor, danach folgt die Einreichung bei der Kommission[2]."
+  ],
+  "facts": [
+   {
+    "label": "Dokument",
+    "value": "EBA/CP/2026/21, Konsultationspapier vom 15.12.2026 [2]"
+   },
+   {
+    "label": "Geänderter Rechtsakt",
+    "value": "Delegierte Verordnung (EU) 2021/1118 sowie Art. 2 und 3 der Delegierten Verordnung (EU) 2021/1527 [2]"
+   },
+   {
+    "label": "Rechtsgrundlage",
+    "value": "Art. 45c Abs. 4 BRRD, Art. 16a BRRD, Art. 55 Abs. 6 BRRD [1, 2]"
+   },
+   {
+    "label": "Konsultationsfrist",
+    "value": "15.03.2027 [1]"
+   },
+   {
+    "label": "Öffentliche Anhörung",
+    "value": "01.02.2027, 14:00 bis 16:00 Uhr CEST; Anmeldung bis 28.01.2027, 16:00 Uhr CEST [1]"
+   },
+   {
+    "label": "Geplanter Geltungsbeginn",
+    "value": "Noch offen; Anwendung ggf. ab 12.05.2028 (BRRD3-Anwendungstag) [2]"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Banken",
+    "note": "Gruppen mit abweichendem MREL-Perimeter",
+    "detail": "Betroffen sind Gruppen, für die Abwicklungsbehörden MREL (auch internes MREL) auf anderer Basis als dem Prudential-Perimeter festlegen.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Wertpapierinstitute",
+    "note": "Soweit BRRD-MREL gilt",
+    "detail": "Die Quelle nennt Institute und Gruppen allgemein; Wertpapierinstitute sind nicht gesondert benannt.",
+    "status": "teilweise"
+   },
+   {
+    "name": "Einzelinstitute",
+    "note": "Keine eigene Methodik",
+    "detail": "Bei MREL auf Einzelebene stimmen die Perimeter überein; die Abwicklungsbehörde nutzt das P2R der zuständigen Behörde oder null.",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Art. 1a (neu) RTS 2021/1118",
+    "title": "P2R-Schätzung für Nicht-Abwicklungseinheiten",
+    "text": "Hat eine Nicht-Abwicklungseinheit MREL auf konsolidierter Basis und gilt für sie keine Säule-2-Anforderung auf gleicher Basis, schätzt die Abwicklungsbehörde diese nach Abs. 2 bis 7. Maßstab ist die 'nächstgelegene Ebene der aufsichtlichen Konsolidierung', gemessen am TREA. Sie kann über oder unter der Einheit liegen[2]."
+   },
+   {
+    "ref": "Art. 1a Abs. 2 bis 3",
+    "title": "Szenarien 1 und 2 mit 5-%-Schwellen",
+    "text": "Weicht der konsolidierte TREA um 5 % oder weniger vom TREA der nächstgelegenen aufsichtlichen Ebene ab, gilt deren P2R. Sonst gilt das P2R der Einheit mit dem größten TREA-Anteil, wenn der konsolidierte TREA gleich oder um weniger als 5 % abweicht vom individuellen TREA dieser Einheit und deren P2R über null liegt[2]."
+   },
+   {
+    "ref": "Art. 1a Abs. 4 bis 6",
+    "title": "Szenarien 3 und 4, gewichteter Durchschnitt",
+    "text": "Hat keine Einheit des Teilkonzerns ein höheres P2R als die nächstgelegene aufsichtliche Ebene, gilt deren P2R, ggf. angepasst nach Art. 2a. Sonst gilt der höhere Wert aus diesem P2R und dem nach individuellem TREA gewichteten Durchschnitt der Einzel-P2R. Fehlt ein Einzel-P2R, gilt null[2]."
+   },
+   {
+    "ref": "Art. 1a Abs. 7",
+    "title": "TREA-Berechnung",
+    "text": "Der TREA wird nach Art. 92 Abs. 3 und 4 der Verordnung (EU) Nr. 575/2013 auf Einzel- oder konsolidierter Basis berechnet[2]."
+   },
+   {
+    "ref": "Art. 2a (neu)",
+    "title": "Anpassungen des P2R",
+    "text": "Die Abwicklungsbehörde passt die Schätzung auf Grundlage von Informationen der zuständigen Behörde nach unten an, wenn Risiken, für die das P2R gesetzt wurde, im Teilkonzern fehlen, und nach oben, wenn Risiken ohne P2R dort vorliegen. Keine Anpassung erfolgt, wenn nach Konsultation der Behörde kein signifikantes Risiko außerhalb des Teilkonzerns besteht[2]."
+   },
+   {
+    "ref": "Art. 3 Abs. 1 und 6",
+    "title": "CBR für Abwicklungseinheiten: CCyB neu",
+    "text": "Die CBR-Definition verweist auf Art. 128 Nr. 6 CRD. Neu ist Abs. 6: Als CCyB-Schätzung gilt der von der Abwicklungseinheit nach Art. 130 Abs. 1 und Art. 140 CRD konsolidiert berechnete Betrag[2]."
+   },
+   {
+    "ref": "Art. 3a Abs. 2 bis 5 (neu)",
+    "title": "CBR-Schätzung für Nicht-Abwicklungseinheiten",
+    "text": "CCoB: Wert der nächstgelegenen aufsichtlichen Ebene (2,5 %). O-SII und SyRB: Verhältnis der nominalen Pufferbeträge der Einheiten im Perimeter zum konsolidierten TREA, bei nicht gesetztem Puffer null. CCyB: nach Art. 130 Abs. 1 und Art. 140 CRD berechneter Wert. Für den G-SII-Puffer gibt es keine Methodik[2]."
+   },
+   {
+    "ref": "Art. 2 Entwurf",
+    "title": "Streichung in RTS 2021/1527",
+    "text": "Art. 2 und 3 der Delegierten Verordnung (EU) 2021/1527 werden gestrichen. Hintergrund: Die BRRD3 strich im Mandat nach Art. 55 Abs. 6 die Bedingungen und die Frist für die Anordnung der Vertragsklausel durch die Abwicklungsbehörde. Die Änderungen gelten ab 12.05.2028[2]."
+   },
+   {
+    "ref": "Art. 3 Entwurf",
+    "title": "Inkrafttreten",
+    "text": "Vorgesehen ist das Inkrafttreten am zwanzigsten Tag nach Veröffentlichung. Alternativ soll die Anwendung erst ab dem BRRD3-Anwendungstag 12.05.2028 gelten. Die Entscheidung hängt vom Zeitpunkt der Annahme ab[2]."
+   }
+  ],
+  "todos": [
+   "Stellungnahme bis 15.03.2027 prüfen und die vier Konsultationsfragen intern bewerten, insbesondere die 5-%-Schwelle.",
+   "Gruppenstruktur auf Nicht-Abwicklungseinheiten mit konsolidiertem internem MREL untersuchen, deren Perimeter vom aufsichtlichen abweicht.",
+   "Für betroffene Teilkonzerne Daten zu TREA, Einzel-P2R, O-SII-, SyRB- und CCyB-Beträgen bereitstellen und Schätzungen testweise nachrechnen.",
+   "Teilnahme an der Anhörung am 01.02.2027 bis 28.01.2027 anmelden."
+  ],
+  "timeline": [
+   {
+    "date": "07.12.2026",
+    "label": "EBA-Fahrplan BRRD3-Mandate",
+    "kind": "schritt",
+    "slug": "brrd-2026-12-07-the-eba-publishes-roadmap-for-the-delivery-of-its-mandates-under-the-revised-ban"
+   },
+   {
+    "date": "15.12.2026",
+    "label": "Konsultation EBA/CP/2026/21",
+    "kind": "kern"
+   },
+   {
+    "date": "28.01.2027",
+    "label": "Anmeldeschluss Anhörung",
+    "kind": "frist"
+   },
+   {
+    "date": "01.02.2027",
+    "label": "Öffentliche Anhörung",
+    "kind": "schritt"
+   },
+   {
+    "date": "15.03.2027",
+    "label": "Ende der Konsultation",
+    "kind": "frist"
+   },
+   {
+    "date": "12.05.2028",
+    "label": "BRRD3-Anwendungstag",
+    "kind": "schritt"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "1. Responding to this consultation",
+    "items": [
+     "Antworten sind über die Konsultationsseite bis 15.03.2027 einzureichen; spätere oder anders übermittelte Stellungnahmen werden möglicherweise nicht bearbeitet[2].",
+     "Vertraulichkeit ist im Formular anzugeben; sonst werden Antworten nach Konsultationsende veröffentlicht[1, 2]."
+    ]
+   },
+   {
+    "heading": "2. Executive Summary",
+    "items": [
+     "Das BRRD3-Mandat erweitert den bestehenden RTS auf Nicht-Abwicklungseinheiten und auf Fälle, in denen Abwicklungsbehörden M-MDA-Befugnisse nutzen[2].",
+     "Das P2R wird für Nicht-Abwicklungseinheiten nach derselben Methodik geschätzt, mit angepasster Terminologie und Schätzung nach oben oder unten[2].",
+     "Abwicklungsbehörden sahen keinen Änderungsbedarf an der bestehenden Methodik[2].",
+     "Nächste Schritte: Auswertung, Abschlussbericht, Vorlage bei der Kommission, Veröffentlichung im Amtsblatt[2]."
+    ]
+   },
+   {
+    "heading": "3. Background and rationale: Hintergrund",
+    "items": [
+     "Art. 45c BRRD verpflichtet die EBA zur Methodik für Abwicklungseinheiten auf Abwicklungsgruppenebene; der RTS wurde im Dezember 2020 geliefert[2].",
+     "Die Erweiterung berücksichtigt, dass Tochterunternehmen internes MREL konsolidiert erfüllen müssen und die zuständige Behörde P2R oder CBR teils nicht auf derselben Basis setzt[2].",
+     "Zweite Lücke: Die Befugnis, Ausschüttungen bei Nichterfüllung der CBR neben MREL zu untersagen, braucht Rechtssicherheit, wenn die CBR nicht auf MREL-Basis gilt[2]."
+    ]
+   },
+   {
+    "heading": "3. Bestehender Ansatz: P2R",
+    "items": [
+     "Stufe 1: Weicht der TREA der Abwicklungsgruppe um höchstens 5 % vom TREA der aufsichtlichen Gruppe ab, gilt deren P2R (Typ 1)[2].",
+     "Stufe 2: Übersteigt der Einzel-TREA der größten Einheit 95 % des TREA der Abwicklungseinheit und ist deren P2R über null, gilt dieses P2R (Typ 2)[2].",
+     "Typ 3 und 4: Gruppen-P2R oder höherer Wert aus Gruppen-P2R und TREA-gewichtetem Durchschnitt der Einzel-P2R; Anpassungen nach unten oder oben nach Konsultation der zuständigen Behörde[2]."
+    ]
+   },
+   {
+    "heading": "3. Bestehender Ansatz: CBR",
+    "items": [
+     "Die CBR ist die Summe der Puffer nach Art. 129 Abs. 1, Art. 131 Abs. 4 und 5 sowie Art. 133 Abs. 4 CRD[2].",
+     "CCoB: Wert der aufsichtlichen Gruppe. G-SII: gleicher Wert, wenn die Abwicklungseinheit das EU-Mutterunternehmen ist[2].",
+     "O-SII und SyRB: Gruppenpuffer, oder bei weiterem Puffer auf anderer Ebene der hinsichtlich TREA nächstgelegene[2]."
+    ]
+   },
+   {
+    "heading": "3. Vorgeschlagene Änderungen: P2R und CBR",
+    "items": [
+     "Zwei neue Artikel für P2R und CBR bei Nicht-Abwicklungseinheiten auf (Teil-)Konsolidierungsebene; 'Union-Mutterinstitut' wird zur 'nächstgelegenen aufsichtlichen Konsolidierungsebene'[2].",
+     "Bei MREL auf Einzelebene bleibt der RTS unverändert; es gilt das P2R der zuständigen Behörde oder null, ein Dialog zwischen beiden Behörden wird erwartet[2].",
+     "Eine mechanische Übertragung der O-SII- und SyRB-Methodik würde die Anforderung ungenau abbilden, daher der Nominalbetrags-Ansatz[2].",
+     "CCyB wird nach Art. 130 Abs. 1 und Art. 140 CRD für M-MDA aufgenommen[2]."
+    ]
+   },
+   {
+    "heading": "3. Änderung der RTS zur vertraglichen Anerkennung",
+    "items": [
+     "Die BRRD3 streicht im Mandat nach Art. 55 Abs. 6 den zweiten und dritten Punkt; deshalb entfallen Art. 2 und 3 des RTS zur Undurchführbarkeit[2]."
+    ]
+   },
+   {
+    "heading": "4. Draft regulatory technical standards",
+    "items": [
+     "Erwägungsgründe: Nächstgelegene Ebene ist die Ebene mit gesetztem P2R, die dem Konsolidierungskreis hinsichtlich TREA am nächsten liegt[2].",
+     "Die CBR-Schätzung wird als tatsächlicher institutsspezifischer CCyB-Satz herangezogen[2].",
+     "Auf Einzelebene sind alle CBR-Komponenten bekannt, daher keine Schätzmethodik[2]."
+    ]
+   },
+   {
+    "heading": "5. Accompanying documents: Folgenabschätzung und Fragen",
+    "items": [
+     "Verworfen wurde ein Proportionalitätsmechanismus, weil nur wenige Nicht-Abwicklungseinheiten betroffen sind[2].",
+     "Der CCyB wird aufgenommen, um Rechtssicherheit zu schaffen und Anfechtungsrisiken bei M-MDA zu vermeiden[2].",
+     "Fragen: 5-%-Schwelle, P2R-Methodik, CBR-Methodik, Eignung für MREL und M-MDA[2]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Wer schätzt P2R und CBR nach dem Entwurf?",
+    "a": "Die Abwicklungsbehörden. Institute müssen die Schätzung nicht selbst erstellen, liefern aber Daten, und die zuständige Behörde stellt Informationen bereit[2]."
+   },
+   {
+    "q": "Gilt die neue Methodik auch für Einzelinstitute?",
+    "a": "Nein. Bei MREL auf Einzelebene stimmen die Perimeter überein; es gilt das P2R der zuständigen Behörde oder null[2]."
+   },
+   {
+    "q": "Warum wird der CCyB aufgenommen?",
+    "a": "Er wird für die M-MDA-Anwendung benötigt, war für die MREL-Festlegung aber nicht erforderlich. Er wird für Abwicklungs- und Nicht-Abwicklungseinheiten aufgenommen[2]."
+   }
+  ],
+  "impact": "mittel",
+  "open_points": [
+   "Geltungsbeginn offen: Inkrafttreten am zwanzigsten Tag nach Veröffentlichung oder Anwendung erst ab 12.05.2028.",
+   "Die Quelle nennt keine Institutsgruppen im Einzelnen; die Betroffenheit von Wertpapierinstituten ist nicht belegt.",
+   "Abweichung im Entwurfstext: Die Präambel nennt Richtlinie 2024/59/EU, der Text zitiert sonst Richtlinie 2014/59/EU."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Datenbereitstellung für TREA und Einzel-P2R im Teilkonzern",
+     "change": "Die Schätzung nach Art. 1a stützt sich auf konsolidierten und individuellen TREA sowie auf Einzel-P2R, sodass Abwicklungsbehörden diese Daten für Teilkonzerne mit konsolidiertem MREL benötigen[2].",
+     "steps": [
+      "Das Institut identifiziert Teilkonzerne, die internes MREL konsolidiert erfüllen, ohne dass ein P2R auf gleicher Basis gesetzt ist.",
+      "Das Meldewesen stellt je Teilkonzern den konsolidierten TREA und die Einzel-TREA nach Art. 92 Abs. 3 und 4 CRR bereit.",
+      "Die Abteilung vergleicht den Teilkonzern-TREA mit der nächstgelegenen aufsichtlichen Ebene und dokumentiert, ob die 5-%-Schwelle eingehalten wird."
+     ]
+    },
+    {
+     "name": "Nachrechnung der O-SII-, SyRB- und CCyB-Schätzung",
+     "change": "Für Nicht-Abwicklungseinheiten werden O-SII und SyRB als nominaler Betrag geteilt durch konsolidierten TREA geschätzt, der CCyB nach Art. 130 Abs. 1 und Art. 140 CRD[2].",
+     "steps": [
+      "Das Institut stellt die nominalen O-SII- und SyRB-Beträge je Einheit des Perimeters zusammen.",
+      "Es berechnet daraus die Quoten bezogen auf den konsolidierten TREA und weist nicht gesetzte Puffer mit null aus.",
+      "Es berechnet den CCyB aus dem gewichteten Durchschnitt der Quoten der Länder der Kreditrisikopositionen und legt das Ergebnis der Abwicklungsbehörde vor."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Konsultationsantwort und Folgenabschätzung",
+     "change": "Das Institut kann bis 15.03.2027 zu vier Fragen Stellung nehmen, darunter zur 5-%-Schwelle und zur Eignung der Methodik für M-MDA[1, 2].",
+     "steps": [
+      "Compliance wertet die Entwurfsartikel anhand der Gruppenstruktur aus und ermittelt konkrete Wirkungen.",
+      "Es formuliert begründete Antworten mit Belegen und Alternativen und kennzeichnet Vertrauliches im Formular.",
+      "Es meldet die Teilnahme an der Anhörung bis 28.01.2027 an."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Kapital- und Ausschüttungsplanung mit M-MDA-Bezug",
+     "change": "Resolution-Behörden können M-MDA-Befugnisse auf Basis geschätzter CBR auch bei Nicht-Abwicklungseinheiten ausüben, was Ausschüttungsentscheidungen betrifft[2].",
+     "steps": [
+      "Das Institut ergänzt die Ausschüttungs- und Kapitalplanung um den Abgleich mit MREL plus geschätzter CBR im betroffenen Teilkonzern.",
+      "Es legt Zuständigkeiten für den Austausch mit Abwicklungs- und zuständiger Behörde fest.",
+      "Es überprüft die Regelungen nach Verabschiedung des finalen RTS."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Wertet die Konsultation aus, koordiniert die Stellungnahme und überwacht den Geltungsbeginn.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Rechnungswesen / Einkauf",
+     "detail": "Liefert TREA- und Pufferdaten je Einheit und Teilkonzern.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Vorstand / Aufsichtsrat",
+     "detail": "Entscheidet über Stellungnahme und Steuerung von Ausschüttungen.",
+     "workload": "gering"
+    },
+    {
+     "name": "Rechtsabteilung",
+     "detail": "Bewertet Entwurfsartikel und die Streichung von Art. 2 und 3 der Verordnung (EU) 2021/1527.",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, eba.europa.eu",
+    "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-consults-amendments-rts-expanding-scope-methodology-estimating-p2r-and-cbr-mrel-setting"
+   },
+   {
+    "label": "Consultation paper on draft amending RTS on P2R and CBR estimation",
+    "url": "https://www.eba.europa.eu/sites/default/files/2026-12/e35288aa-0f79-42c3-93e5-5dfb65fe78a5/Consultation%20paper%20on%20draft%20amending%20RTS%20on%20P2R%20and%20CBR%20estimation.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-15",
+   "model": "sonnet",
+   "source": "HTML, 2 Quelle(n), 63275 Zeichen, gekürzt auf 63727",
+   "dropped": 0,
+   "tokens": 36791
+  }
+ },
  "chbankrs-2026-05-15-bankv-sr-952-02-neue-fassung-gilt-ab-1-1-2027": {
   "h1": "Bankenverordnung (BankV, SR 952.02): Änderungen in der Fassung ab 01.01.2027",
   "seo_title": "BankV (SR 952.02): Änderungen der Fassung ab 01.01.2027",
@@ -83687,6 +84359,335 @@
    "source": "HTML, 1 Quelle(n), 723 Zeichen, gekürzt auf 839",
    "dropped": 0,
    "tokens": 10627
+  }
+ },
+ "sanctions-2026-12-14-verordnung-gasp-2026-2796-des-rates-vom-14-dezember-2026-ueber-restriktive-massn": {
+  "h1": "Sanktionsrahmen gegen organisierte Bedrohungen von außerhalb der EU (VO (GASP) 2026/2796)",
+  "seo_title": "VO (GASP) 2026/2796: Sanktionen Menschenhandel, Drogen",
+  "meta_description": "VO (GASP) 2026/2796: Neuer EU-Sanktionsrahmen gegen Menschenhandel, Schleusung, Drogen- und Waffenhandel. Einfrieren, Meldepflicht sechs Wochen, Ausnahmen.",
+  "lead": "Der Rat der EU hat am 14.12.2026 die Verordnung (GASP) 2026/2796 erlassen, die einen Sanktionsrahmen gegen organisierte Bedrohungen von außerhalb der Union schafft. Sie tritt am Tag nach der Veröffentlichung im Amtsblatt (15.12.2026) in Kraft und verpflichtet alle Unionsmarktteilnehmer zum Einfrieren von Geldern gelisteter Personen.",
+  "aka": [
+   "EU-Sanktionsregime organisierte Kriminalität",
+   "Sanktionen Menschenhandel Schleusung",
+   "Beschluss (GASP) 2026/2797",
+   "Verordnung 2026/2796",
+   "Thematisches Sanktionsregime Drogenhandel Feuerwaffen"
+  ],
+  "summary": "Die Verordnung schafft ein neues thematisches Sanktionsregime: Gelder und wirtschaftliche Ressourcen der in Anhang I gelisteten Personen und Organisationen werden eingefroren, und ihnen dürfen weder unmittelbar noch mittelbar Gelder oder Ressourcen zur Verfügung gestellt werden[1].\n\nListungsgrund sind organisierte, großmaßstäbliche oder systematische Handlungen von außerhalb der Union in vier Kategorien: Menschenhandel einschließlich Kinderhandel, Schleusung von Migranten, illegaler Handel mit Suchtstoffen und Ausgangsstoffen sowie unerlaubte Herstellung von und Handel mit Feuerwaffen. Erfasst sind auch führende Mitglieder und mit ihnen verbundene Personen[1].\n\nGelistete müssen ihre Gelder im Hoheitsgebiet eines Mitgliedstaats innerhalb von sechs Wochen ab Listung der zuständigen Behörde melden. Alle Personen und Einrichtungen müssen Informationen über eingefrorene Konten und Beträge unverzüglich an die zuständige Behörde übermitteln; ein Umgehungsverbot gilt auch bei bedingtem Vorsatz[1].\n\nEs gibt Ausnahmen für Grundbedürfnisse, Rechtsdienstleistungen, Verwahrungskosten, außerordentliche Ausgaben, Gerichtsentscheidungen, Strafverfahren und humanitäre Hilfe. Bei humanitären Genehmigungsanträgen gilt die Genehmigung nach fünf Arbeitstagen ohne Reaktion der Behörde als erteilt[1].\n\nDie Verordnung gilt im Unionsgebiet, für Staatsangehörige und nach Mitgliedstaatsrecht gegründete Unternehmen weltweit sowie für Geschäfte, die ganz oder teilweise in der Union getätigt werden. Die Mitgliedstaaten müssen wirksame, verhältnismäßige und abschreckende Sanktionen bei Verstößen festlegen[1].",
+  "overview": [
+   "Die Verordnung (GASP) 2026/2796 setzt den Beschluss (GASP) 2026/2797 vom 14.12.2026 um, der einen Rahmen für gezielte restriktive Maßnahmen gegen ernsthafte Bedrohungen durch organisierte Handlungen von außerhalb der Union schafft. Anlass ist die Einschätzung des Rates, dass solche Handlungen die Ziele der GASP nach Art. 21 Abs. 2 EUV gefährden. Der Beschluss betrifft Menschenhandel, Schleusung, Drogenhandel und Feuerwaffenhandel und berücksichtigt die Rolle der Geldwäsche[1].",
+   "Für Institute ist vor allem relevant: Die Verordnung gilt unmittelbar, tritt am Tag nach der Veröffentlichung in Kraft, und die Namen in Anhang I sind in den Screening-Prozess aufzunehmen. Der in der Quelle wiedergegebene Anhang I enthält nur die Überschriften „A) Natürliche Personen“ und „B) Juristische Personen, Gruppen, Organisationen oder Einrichtungen“, aber keine Einträge[1]."
+  ],
+  "facts": [
+   {
+    "label": "Rechtsakt",
+    "value": "Verordnung (GASP) 2026/2796 des Rates vom 14.12.2026"
+   },
+   {
+    "label": "Veröffentlichung",
+    "value": "Amtsblatt L, 15.12.2026"
+   },
+   {
+    "label": "Inkrafttreten",
+    "value": "Tag nach der Veröffentlichung im Amtsblatt"
+   },
+   {
+    "label": "Basisbeschluss",
+    "value": "Beschluss (GASP) 2026/2797"
+   },
+   {
+    "label": "Meldefrist Gelistete",
+    "value": "Sechs Wochen ab Listung (Art. 10 Abs. 2)"
+   },
+   {
+    "label": "Überprüfung der Liste",
+    "value": "Mindestens alle 12 Monate (Art. 14 Abs. 4)"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Banken",
+    "note": "Einfrieren, Screening, Meldung an Behörde",
+    "detail": "Als Verwahrer von Konten und Depots müssen Banken Gelder gelisteter Personen einfrieren und Informationen unverzüglich melden.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Wertpapierinstitute",
+    "note": "Einfrieren von Wertpapieren und Portfolios",
+    "detail": "Wertpapiere, Derivate und Portfoliomanagement zählen zu Geldern; das Einfrieren umfasst auch das Portfoliomanagement.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Zahlungsdienstleister",
+    "note": "Zahlungsverbot, Gutschriften",
+    "detail": "Zahlungen an Gelistete sind verboten; Gutschriften auf eingefrorene Konten sind nur unter Art. 7 zulässig.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Versicherer, KVGs",
+    "note": "Einfrieren, Bereitstellungsverbot",
+    "detail": "Die Verordnung gilt für alle Wirtschaftsteilnehmer der Union; Fondsanteile und Versicherungsansprüche können Gelder sein.",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Art. 3 Abs. 1 und 2",
+    "title": "Einfrieren und Bereitstellungsverbot",
+    "text": "Sämtliche Gelder und wirtschaftlichen Ressourcen im Besitz, Eigentum, in der Verfügungsgewalt oder unter der Kontrolle gelisteter Personen werden eingefroren. Ihnen dürfen weder unmittelbar noch mittelbar Gelder oder Ressourcen zur Verfügung gestellt werden oder zugutekommen. Institute müssen Eigentum und Kontrolle (Art. 1 Buchst. n und o) im Screening abbilden.",
+    "kind": ""
+   },
+   {
+    "ref": "Art. 3 Abs. 3",
+    "title": "Listungskriterien",
+    "text": "Gelistet werden Personen, die Aktivitäten planen, steuern, umsetzen, erleichtern, unterstützen oder daraus Vorteile ziehen in vier Kategorien: Menschenhandel, Schleusung (auch durch gefälschte Reise- oder Identitätsdokumente), Drogen und Ausgangsstoffe, Feuerwaffen. Dazu kommen führende Mitglieder und verbundene Personen. Das Fälschungsmerkmal ist ein Typologie-Hinweis für Risikoanalysen.",
+    "kind": ""
+   },
+   {
+    "ref": "Art. 1 Buchst. n und o",
+    "title": "Eigentum und Kontrolle",
+    "text": "Eigentum bedeutet mindestens 50 % der Eigentumsrechte oder eine Mehrheitsbeteiligung. Kontrolle umfasst unter anderem die Bestellung der Mehrheit der Leitungsorgane, die Mehrheit der Stimmrechte, beherrschenden Einfluss per Vertrag oder Satzung, das Recht zur Verwendung der Vermögenswerte, einheitliche Geschäftsführung mit konsolidiertem Abschluss sowie gesamtschuldnerische Haftung oder Bürgschaft.",
+    "kind": ""
+   },
+   {
+    "ref": "Art. 4 bis 6",
+    "title": "Ausnahmen mit Genehmigung",
+    "text": "Die zuständigen Behörden können Freigaben genehmigen für Grundbedürfnisse, angemessene Rechtshonorare, Verwahrungsgebühren, außerordentliche Ausgaben (Mitteilung an Mitgliedstaaten und Kommission mindestens zwei Wochen vorher) und Zahlungen an privilegierte Missionen. Weitere Ausnahmen betreffen vorherige Gerichts- oder Schiedsentscheidungen, Strafverfahren und Altverträge. Genehmigungen werden binnen zwei Wochen gemeldet.",
+    "kind": ""
+   },
+   {
+    "ref": "Art. 7",
+    "title": "Gutschriften auf eingefrorene Konten",
+    "text": "Institute dürfen Drittüberweisungen sowie Zinsen und Erträge auf eingefrorenen Konten gutschreiben, wenn die Beträge ebenfalls eingefroren werden. Gleiches gilt für Zahlungen aus Altverträgen und vollstreckbaren Entscheidungen. Bei Drittüberweisungen müssen Institute die zuständige Behörde unverzüglich informieren.",
+    "kind": ""
+   },
+   {
+    "ref": "Art. 8",
+    "title": "Humanitäre Ausnahme",
+    "text": "Die Verbote gelten nicht für Hilfe durch UN, internationale Organisationen, zertifizierte Organisationen, spezialisierte Agenturen der Mitgliedstaaten und deren Partner. Daneben können Behörden Einzelgenehmigungen erteilen. Ergeht binnen fünf Arbeitstagen keine Ablehnung, kein Auskunftsersuchen und keine Fristverlängerung, gilt die Genehmigung als erteilt.",
+    "kind": ""
+   },
+   {
+    "ref": "Art. 9",
+    "title": "Informationspflichten",
+    "text": "Alle natürlichen und juristischen Personen müssen Informationen, die die Anwendung erleichtern, etwa zu eingefrorenen Konten und Beträgen, unverzüglich der zuständigen Behörde ihres Sitzmitgliedstaats und der Kommission übermitteln und bei der Prüfung mitwirken. Anwaltliches Berufsgeheimnis bleibt gewahrt.",
+    "kind": ""
+   },
+   {
+    "ref": "Art. 10",
+    "title": "Umgehungsverbot und Meldepflicht Gelistete",
+    "text": "Verboten ist die wissentliche und vorsätzliche Beteiligung an Umgehungstätigkeiten, auch bei billigend in Kauf genommener Möglichkeit. Gelistete müssen Gelder im Hoheitsgebiet eines Mitgliedstaats innerhalb von sechs Wochen ab Listung melden; Nichteinhaltung gilt als Umgehung.",
+    "kind": ""
+   },
+   {
+    "ref": "Art. 11 und 12",
+    "title": "Haftung und Ansprüche",
+    "text": "Wer im guten Glauben einfriert oder Leistung ablehnt, haftet nicht, außer bei nachweislicher Fahrlässigkeit. Ansprüche Gelisteter oder in deren Namen Handelnder aus betroffenen Verträgen werden nicht erfüllt; die Beweislast trägt der Anspruchsteller. Erwägungsgrund 10 nennt unterlassene einfache Kontrollen als Ausschluss des Haftungsschutzes.",
+    "kind": ""
+   },
+   {
+    "ref": "Art. 14 bis 16, 20",
+    "title": "Listung, Sanktionen, Geltungsbereich",
+    "text": "Der Rat überprüft Anhang I mindestens alle 12 Monate. Die Mitgliedstaaten legen wirksame, verhältnismäßige und abschreckende Sanktionen fest und ziehen Erträge ein. Die Verordnung gilt im Unionsgebiet, für Staatsangehörige, Unternehmen nach Mitgliedstaatsrecht und Geschäfte, die teilweise in der Union getätigt werden.",
+    "kind": ""
+   }
+  ],
+  "todos": [
+   "Sanktionslisten-Screening um Anhang I der VO (GASP) 2026/2796 erweitern, sobald Einträge veröffentlicht sind, einschließlich Eigentums- und Kontrollprüfung nach Art. 1 Buchst. n und o.",
+   "Verfahren für Einfrieren, Meldung an die zuständige Behörde (in Deutschland laut Anhang II die dort verlinkte Stelle) und Kommission festlegen.",
+   "Typologien zu Menschenhandel, Schleusung, Drogen- und Waffenhandel in die Geldwäsche-Risikoanalyse und Transaktionsüberwachung aufnehmen.",
+   "Ausnahme- und Genehmigungsprozess für Kundenanfragen (Art. 4 bis 8) mit Rechtsabteilung definieren."
+  ],
+  "timeline": [
+   {
+    "date": "14.12.2026",
+    "label": "Erlass VO und Beschluss",
+    "kind": "schritt"
+   },
+   {
+    "date": "15.12.2026",
+    "label": "Veröffentlichung im ABl.",
+    "kind": "kern"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Erwägungsgründe (1) bis (14)",
+    "items": [
+     "Der Beschluss (GASP) 2026/2797 schafft einen Rahmen für Maßnahmen gegen organisierte Bedrohungen von außerhalb der Union und nennt Menschenhandel, Schleusung, Drogen- und Feuerwaffenhandel sowie Geldwäsche[1].",
+     "Humanitäre Hilfe, Opferunterstützung und Grundbedürfnisse von Migranten bleiben unberührt[1].",
+     "Die Gründe der Listung werden nicht im Amtsblatt veröffentlicht, um Strafverfahren nicht zu gefährden; der Rat teilt sie den Betroffenen individuell mit[1].",
+     "Der Haftungsschutz greift nicht, wenn Sorgfaltspflichten verletzt wurden, etwa durch unterlassene einfache Kontrollen[1].",
+     "Die Mitgliedstaaten sollen Sanktionen gegebenenfalls einschließlich strafrechtlicher nach Richtlinie (EU) 2024/1226 festlegen[1]."
+    ]
+   },
+   {
+    "heading": "Artikel 1 und 2: Begriffe und Anwendungsbereich",
+    "items": [
+     "Definiert werden unter anderem Handlungen von außerhalb der Union, Gelder, wirtschaftliche Ressourcen, Einfrieren, Eigentum (mindestens 50 %) und Kontrolle[1].",
+     "Die Verordnung gilt für organisierte, großmaßstäbliche oder systematische Handlungen, die der Rat als ernsthafte Bedrohung der GASP-Ziele einstuft[1].",
+     "Bei der Anwendung sind Begriffe der UN-Übereinkommen zu Suchtstoffen, organisierter Kriminalität, Menschenhandel, Schleusung und Feuerwaffen zu berücksichtigen[1]."
+    ]
+   },
+   {
+    "heading": "Artikel 3: Einfrieren und Listungskategorien",
+    "items": [
+     "Gelder und Ressourcen Gelisteter werden eingefroren, Bereitstellung ist unmittelbar und mittelbar verboten[1].",
+     "Anhang I umfasst Verantwortliche und Nutznießer der vier Kategorien, führende Mitglieder und verbundene Personen[1]."
+    ]
+   },
+   {
+    "heading": "Artikel 4 bis 8: Ausnahmen",
+    "items": [
+     "Art. 4: Genehmigungen für Grundbedürfnisse, Rechtsdienstleistungen, Verwahrung, außerordentliche Ausgaben und privilegierte Missionen[1].",
+     "Art. 5: Gerichts- und Schiedsentscheidungen sowie Strafverfahren[1].",
+     "Art. 6 und 7: Altverträge, Zinsen und Gutschriften auf eingefrorene Konten[1].",
+     "Art. 8: Humanitäre Ausnahme mit Genehmigungsfiktion nach fünf Arbeitstagen und Mitteilung binnen vier Wochen[1]."
+    ]
+   },
+   {
+    "heading": "Artikel 9 bis 12: Pflichten, Umgehung, Haftung, Ansprüche",
+    "items": [
+     "Informationen sind unverzüglich der Behörde und der Kommission zu übermitteln; Datenaustausch zwischen Behörden einschließlich zentraler Meldestellen ist zulässig[1].",
+     "Umgehungsverbot und sechswöchige Meldepflicht der Gelisteten; das Recht auf Selbstbelastungsfreiheit bleibt unberührt[1].",
+     "Haftungsausschluss bei gutem Glauben; Ansprüche Gelisteter werden nicht erfüllt[1]."
+    ]
+   },
+   {
+    "heading": "Artikel 13 bis 19: Verfahren, Daten, Sanktionen",
+    "items": [
+     "Kommission und Mitgliedstaaten tauschen Informationen zu eingefrorenen Geldern, Genehmigungen und Verstößen aus[1].",
+     "Betroffene werden über Listung und Gründe informiert und können Stellung nehmen; Überprüfung mindestens alle 12 Monate[1].",
+     "Die Mitgliedstaaten melden der Kommission ihre Sanktionsvorschriften und zuständigen Behörden unverzüglich nach Inkrafttreten[1]."
+    ]
+   },
+   {
+    "heading": "Artikel 20 und 21: Geltung und Inkrafttreten",
+    "items": [
+     "Die Verordnung gilt im Unionsgebiet, an Bord von Luftfahrzeugen und Schiffen eines Mitgliedstaats, für Staatsangehörige und Unternehmen der Mitgliedstaaten weltweit sowie für teilweise in der Union getätigte Geschäfte[1].",
+     "Sie tritt am Tag nach der Veröffentlichung in Kraft und gilt unmittelbar[1]."
+    ]
+   },
+   {
+    "heading": "Anhänge I und II",
+    "items": [
+     "Anhang I enthält in der vorliegenden Fassung nur die Gliederung nach natürlichen und juristischen Personen ohne Einträge[1].",
+     "Anhang II listet Websites der zuständigen Behörden je Mitgliedstaat und die Anschrift der Kommission (GD FISMA, relex-sanctions@ec.europa.eu)[1]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Wen betrifft das Einfrieren?",
+    "a": "Alle in Anhang I Gelisteten sowie deren Gelder und Ressourcen, auch bei Eigentum oder Kontrolle Dritter. Eigentum beginnt bei 50 %[1]."
+   },
+   {
+    "q": "Welche Frist gilt für Gelistete?",
+    "a": "Sie müssen Gelder im Hoheitsgebiet eines Mitgliedstaats innerhalb von sechs Wochen ab Listung der zuständigen Behörde melden[1]."
+   },
+   {
+    "q": "Dürfen Banken Zahlungen auf eingefrorene Konten gutschreiben?",
+    "a": "Ja, wenn die Beträge ebenfalls eingefroren werden. Bei Drittüberweisungen ist die Behörde unverzüglich zu informieren[1]."
+   }
+  ],
+  "impact": "mittel",
+  "open_points": [
+   "Anhang I enthält in der Quelle keine Namen; konkrete Listungen und Prüfumfang sind noch offen.",
+   "Die zuständige Behörde in Deutschland wird nur über die Website in Anhang II benannt; nationale Durchführungsregeln sind nicht belegt.",
+   "Die Quelle nennt keine Übergangsfristen außer dem Inkrafttreten am Tag nach der Veröffentlichung."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Sanktionslisten-Screening für Anhang I (VO (GASP) 2026/2796)",
+     "change": "Mit Inkrafttreten gilt ein neues thematisches Regime, dessen Listen nach Art. 17 in die konsolidierte EU-Finanzsanktionsliste aufgenommen werden. Kunden, wirtschaftlich Berechtigte und Zahlungsbeteiligte müssen gegen die neuen Einträge geprüft werden.",
+     "steps": [
+      "Compliance stellt sicher, dass das Screening-Tool das neue Regime als eigene Listenquelle führt und Updates bei Änderungen von Anhang I einliest.",
+      "Die Fachabteilung dokumentiert, welche Datenfelder aus Art. 15 (Aliasnamen, Geburtsdaten, Registernummern) zum Abgleich genutzt werden.",
+      "Nach dem ersten Listen-Update erfolgt ein Abgleich des Gesamtbestands, dessen Treffer und Bearbeitungsergebnisse protokolliert werden."
+     ]
+    },
+    {
+     "name": "Prüfung von Eigentum und Kontrolle nach Art. 1 Buchst. n und o",
+     "change": "Gelder unter Kontrolle gelisteter Personen sind einzufrieren. Die Verordnung definiert Eigentum ab 50 % und acht Kontrollkriterien, sodass nicht nur Direktbeteiligungen relevant sind.",
+     "steps": [
+      "Compliance gleicht die Kontrollkriterien mit der bestehenden Methodik zur Bewertung von Eigentum und Kontrolle in anderen Sanktionsregimen ab.",
+      "Bei Treffern in Unternehmensstrukturen dokumentiert der Sachbearbeiter die Prüfung von Mehrheitsrechten, Vertrags- und Satzungseinfluss sowie Bürgschaften.",
+      "Ergebnis ist eine nachvollziehbare Entscheidung je Fall, ob Einfrieren erforderlich ist."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Einfrieren und Meldung an die zuständige Behörde",
+     "change": "Nach Art. 9 sind Informationen zu eingefrorenen Konten und Beträgen unverzüglich an die zuständige Behörde und die Kommission zu übermitteln. Bei Gutschriften auf eingefrorene Konten nach Art. 7 ist die Behörde ebenfalls unverzüglich zu informieren.",
+     "steps": [
+      "Compliance legt Zuständigkeiten und Fristen für Sperre, Meldung und Dokumentation fest.",
+      "IT richtet technische Kontosperren ein, die Gutschriften erlauben, aber Verfügungen verhindern.",
+      "Der Prozess sieht Eskalation an die Rechtsabteilung bei Genehmigungsanfragen nach Art. 4 bis 8 vor."
+     ]
+    },
+    {
+     "name": "Bearbeitung von Genehmigungs- und Freigabeanfragen",
+     "change": "Die Verordnung enthält mehrere Ausnahmetatbestände, die nur mit behördlicher Genehmigung oder nach Art. 8 Abs. 1 ohne Genehmigung greifen.",
+     "steps": [
+      "Die Rechtsabteilung erstellt eine Entscheidungshilfe, die die Ausnahmen aus Art. 4 bis 8 den Fallgruppen zuordnet.",
+      "Kundenanfragen werden mit Nachweisen, etwa Gerichtsentscheidungen, dokumentiert.",
+      "Das Ergebnis ist ein einheitlicher Antragsweg zur zuständigen Behörde."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Sanktions- und Embargorichtlinie",
+     "change": "Die Richtlinie muss das neue Regime nennen, seine vier Listungskategorien abbilden und die Haftungsfolgen bei unterlassenen einfachen Kontrollen berücksichtigen.",
+     "steps": [
+      "Compliance ergänzt den Regimekatalog um die VO (GASP) 2026/2796 und den Beschluss (GASP) 2026/2797.",
+      "Die Richtlinie beschreibt Melde-, Sperr- und Genehmigungsabläufe und weist Verantwortliche zu.",
+      "Der Vorstand nimmt die geänderte Fassung ab."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Verantwortlich für Screening, Einfrieren, Meldungen und Typologien zu Menschenhandel, Schleusung, Drogen und Waffen.",
+     "workload": "hoch"
+    },
+    {
+     "name": "IT",
+     "detail": "Einbindung der neuen Liste, Kontosperren und Anpassung der Screening-Systeme.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Rechtsabteilung",
+     "detail": "Bewertung von Ausnahmen, Genehmigungsanträgen und Ansprüchen Gelisteter nach Art. 12.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Zahlungsverkehr / Marktservice",
+     "detail": "Zahlungsstopps und Behandlung von Gutschriften auf eingefrorene Konten.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Vorstand / Aufsichtsrat",
+     "detail": "Freigabe der angepassten Sanktionsrichtlinie.",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, eur-lex.europa.eu",
+    "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32026R2796"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-15",
+   "model": "sonnet",
+   "source": "HTML, 1 Quelle(n), 51052 Zeichen, gekürzt auf 51163",
+   "dropped": 1,
+   "tokens": 39599
   }
  },
  "securitisation-2026-10-22-the-commission-welcomes-the-political-agreement-reached-on-the-review-of-the-sec": {
