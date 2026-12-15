@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T19:19:56Z",
+  "generated_at": "2026-12-15T22:16:37Z",
   "updates": {
     "bcbs": [
       {
@@ -2643,6 +2643,122 @@
         "url": "https://www.bafin.de/SharedDocs/Downloads/DE/Rundschreiben/dl_rs0124_MA_Abwicklungsfaehigkeit_V2.html",
         "imp": "high",
         "refnum": "Rundschreiben 01/2024"
+      }
+    ],
+    "ukccp": [
+      {
+        "d": "15.12.2026",
+        "t": {
+          "de": "Verordnung",
+          "en": "Regulation"
+        },
+        "src": "legislation.gov.uk",
+        "ti": {
+          "de": "UK: Kriterien zur Systemrelevanz von Drittstaaten-CCPs (SI 2026/1333)",
+          "en": "UK: Criteria for Determining the Systemic Importance of Third Country CCPs Regulations 2026 (SI 2026/1333)"
+        },
+        "sl": "the-financial-services-and-markets-act-2000-criteria-for-determining-the-systemi",
+        "s": {
+          "de": "Die britische Statutory Instrument 2026 No. 1333 legt die allgemeinen Kriterien fest, nach denen die Bank of England gemäß section 300G(7) FSMA 2000 bestimmt, ob eine Drittstaaten-CCP für die Finanzstabilität des Vereinigten Königreichs systemrelevant ist oder es voraussichtlich wird. Zu den Kriterien zählen Art, Größe und Komplexität des Geschäfts der CCP (u. a. der in Pfund Sterling aggregierte Wert der geclearten Transaktionen, das Gesamtengagement gegenüber Clearingmitgliedern und deren im Vereinigten Königreich ansässigen Kunden sowie das Risikoprofil), die Auswirkungen eines Ausfalls oder einer Störung auf Märkte, Institute und das Finanzsystem, die Struktur der Clearingmitglieder, die Verfügbarkeit alternativer Clearingdienste sowie die Verflechtungen mit anderen FMI-Unternehmen und Finanzinstituten. Berücksichtigt wird auch, ob Clearingmitglieder von der PRA als O-SII identifiziert wurden.\n\nRelevant ist die Verordnung für Drittstaaten-CCPs, die Clearingdienste mit Bezug zum Vereinigten Königreich erbringen, sowie für deren Clearingmitglieder und Kunden. Sie bestimmt die Maßstäbe der Systemrelevanz-Einstufung durch die Bank of England. Laut Erläuterung wird keine nennenswerte Auswirkung auf den privaten, gemeinnützigen oder öffentlichen Sektor erwartet; eine vollständige Folgenabschätzung wurde nicht erstellt.\n\nDie Verordnung wurde am 14.12.2026 erlassen und am 15.12.2026 dem Parlament vorgelegt. Sie tritt an dem Tag in Kraft, an dem die Aufhebung der Artikel 14 und 25 der EMIR-Verordnung durch section 1(1) und Schedule 1 des Financial Services and Markets Act 2023 in Kraft tritt.",
+          "en": "UK Statutory Instrument 2026 No. 1333 sets out the criteria of general application under which the Bank of England determines, under section 300G(7) FSMA 2000, whether a third country central counterparty is, or is likely to become, systemically important to the UK's financial stability. The criteria cover the nature, size and complexity of the CCP's business (including the aggregate sterling value of cleared transactions, aggregate exposure to clearing members and their UK-established clients, and the risk profile), the effect of a failure or disruption on markets, institutions and the wider financial system, the clearing membership structure, the availability of alternative clearing services, and connections with other FMI entities and financial institutions. Whether clearing members have been identified by the PRA as O-SIIs is also taken into account.\n\nThe Regulations are relevant to third country CCPs providing clearing services with a UK link, as well as their clearing members and clients. They define the yardstick for the Bank of England's systemic importance determinations. According to the Explanatory Note, no, or no significant, impact on the private, voluntary or public sector is foreseen; no full impact assessment was produced.\n\nThe Regulations were made on 14.12.2026 and laid before Parliament on 15.12.2026. They come into force on the day on which the revocation of Articles 14 and 25 of the EMIR regulation by section 1(1) of, and Schedule 1 to, the Financial Services and Markets Act 2023 comes into force."
+        },
+        "url": "https://www.legislation.gov.uk/uksi/2026/1333/made",
+        "imp": "medium"
+      },
+      {
+        "d": "16.11.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "bankofengland.co.uk",
+        "ti": {
+          "de": "BoE: Finales Policy Statement zur Mobilisation neuer CCPs",
+          "en": "BoE policy statement: requirements and permissions powers for mobilisation of new CCPs"
+        },
+        "sl": "the-bank-of-england-s-approach-to-using-its-requirements-and-permissions-powers",
+        "s": {
+          "de": "Die Bank of England hat ein Policy Statement mit ihrem finalen Statement of Policy (SoP) zur Mobilisation neuer CCPs veröffentlicht, einer optionalen Phase nach der Anerkennung und vor dem regulären Betrieb. Über ein freiwilliges Requirement (VREQ) werden der CCP für den gesamten vereinbarten Zeitraum im Einzelfall kalibrierte De-minimis-Grenzen auferlegt. Wo angemessen, kann die Bank auf Antrag bestimmte Regeln vorübergehend modifizieren oder von ihnen befreien. Das SoP nennt auch die Antragsinhalte, das Verfahren und die Bewertungsfaktoren.\n\nRelevant ist dies für alle künftigen britischen CCPs, die eine Anerkennung durch die Bank anstreben. Etablierten britischen CCPs steht die Mobilisation nicht offen, sie können aber Rule Permissions, Waiver oder Modifikationen sowie Requirements nach dem FSMA beantragen. Gegenüber dem Entwurf gibt es kleinere Klarstellungen, u. a. ein neues Kapitel zur Änderung eines VREQ mit möglichen Folgen von Verstößen gegen die De-minimis-Grenzen. Permissions sollen laut Erwartung der Bank nur bei erfolgreichem VREQ-Antrag erteilt werden. Verlängerungen können außergewöhnliche Umstände flexibler berücksichtigen, die Mitteilungsfrist beträgt nun „idealerweise“ drei Monate. Die Bank wird den Mobilisation-Status veröffentlichen; die CCPs müssen De-minimis-Vorgaben und etwaige Permissions gegenüber aktuellen und potenziellen Clearingmitgliedern und, soweit machbar, Kunden offenlegen.\n\nDer Mobilisation-Antrag soll zusammen mit dem Anerkennungsantrag eingereicht werden. Er besteht aus einem vorläufigen VREQ-Antrag und, falls Permissions angestrebt werden, einem vorläufigen Permissions-Antrag. Beide werden parallel zur Anerkennung vorläufig geprüft, damit sie zum Zeitpunkt der Anerkennung rechtswirksam gestellt und sofort bewertet werden können.",
+          "en": "The Bank of England has published a policy statement containing its final Statement of Policy (SoP) on the mobilisation of new CCPs, a discretionary stage after recognition and before business-as-usual operations. Through a voluntary requirement (VREQ), a CCP will be subject to de minimis limits, calibrated case by case, throughout the agreed mobilisation period. Where appropriate and sought, the Bank may temporarily modify or waive certain rules. The SoP also sets out application contents, the process and the assessment factors.\n\nThe policy is relevant to all prospective UK CCPs seeking recognition by the Bank. Mobilisation is not available to established UK CCPs, but they can apply for rule permissions, waivers or modifications, and requirements under FSMA. Minor clarifications to the draft include a new chapter on varying a VREQ, covering potential consequences of breaching de minimis limits. The Bank expects that permissions would only be given where the VREQ application is successful. The wording on extensions now allows more flexibility for exceptional circumstances, and the notification period is now “ideally” three months. The Bank will publish a CCP's mobilisation status, and CCPs must share their de minimis requirements and any permissions with current and prospective clearing members and, where feasible, clients.\n\nMobilisation applications should be submitted alongside recognition applications. They consist of a provisional VREQ application and, where permissions are sought, a provisional permissions application. Both will be provisionally assessed alongside recognition so that they can be legally made and immediately assessed at the point of recognition."
+        },
+        "url": "https://www.bankofengland.co.uk/paper/2026/ps/the-boes-approach-to-using-its-requirements-and-permissions-to-facilitate-mobilisation-of-new-ccps",
+        "imp": "low"
+      },
+      {
+        "d": "16.11.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "bankofengland.co.uk",
+        "ti": {
+          "de": "CCPs: Position im Default Waterfall und Kalibrierung von Pro-rata-Second-Skin-in-the-Game",
+          "en": "Default waterfall positioning and pro-rata second skin-in-the-game for CCPs"
+        },
+        "sl": "the-impact-of-default-waterfall-positioning-on-pro-rata-second-skin-in-the-game",
+        "s": {
+          "de": "Die Bank of England hat eine technische Notiz zur Kalibrierung anteiliger (pro-rata) Anforderungen an das Second Skin-in-the-Game (SSITG) zentraler Gegenparteien (CCPs) veröffentlicht. In einem vereinfachten Expected-Loss-Modell vergleicht sie zwei stilisierte Ausgestaltungen des Default Waterfall: Entweder greift das SSITG erst nach dem vorfinanzierten Ausfallfonds, oder es wird anteilig gleichzeitig mit diesem verbraucht. Unter den getroffenen Annahmen führt die Pro-rata-Variante bei gleichem Nominalbetrag zu einem höheren erwarteten Verlust der CCP, weil das SSITG früher belastet wird.\n\nFür die Praxis ist die Analyse vor allem beim Thema CCP-Eigenmittel im Default Waterfall relevant. In der Sensitivitätsanalyse entsprechen rund 17 % bis 49 % des Betrags der Single-Tranche-Variante einem gleichwertigen Pro-rata-SSITG. Im zentralen Fall (Wahrscheinlichkeit von 99,5 % dafür, dass das SSITG nicht genutzt wird) sind es etwa 32 % bzw. ein Drittel. Laut Notiz sind dies illustrative Schätzwerte auf Basis vereinfachender Annahmen, die das aufsichtliche Ermessen stützen können; sie sind keine mechanische Kalibrierungsregel und kein Ersatz für Szenariomodellierung mit tatsächlichen Daten. Als verwandtes Dokument ist das near-final Policy Statement „Ensuring the resilience of CCPs“ verlinkt.",
+          "en": "The Bank of England has published a technical note on calibrating pro-rata second skin-in-the-game (SSITG) requirements for central counterparties (CCPs). Using a simplified expected-loss framework, it compares two stylised default waterfall designs: SSITG is either positioned after the prefunded default fund or consumed pro rata alongside it. Under the assumptions used, the pro-rata design produces a higher expected loss for the CCP for the same nominal amount because SSITG is exposed earlier.\n\nIn practical terms, the analysis mainly concerns CCPs' own resources in the default waterfall. In the sensitivity analysis, pro-rata SSITG equivalent to the single-tranche design ranges from about 17% to 49% of the single-tranche amount. In the central case (a 99.5% probability that SSITG is not used), the figure is about 32%, or one third. According to the note, these are illustrative estimates based on simplifying assumptions that may support policy judgement; they are not a mechanistic calibration rule or a substitute for scenario-based modelling using actual data. The near-final policy statement “Ensuring the resilience of CCPs” is listed as a related link."
+        },
+        "url": "https://www.bankofengland.co.uk/paper/2026/the-impact-of-default-waterfall-positioning-on-pro-rata-second-ssitg-requirements-for-ccp",
+        "imp": "low"
+      },
+      {
+        "d": "16.11.2026",
+        "t": {
+          "de": "Mitteilung",
+          "en": "Statement"
+        },
+        "src": "bankofengland.co.uk",
+        "ti": {
+          "de": "BoE: Supervisory Statement zu CCP-Margins (near-final)",
+          "en": "Near-final Supervisory statement on CCP margin"
+        },
+        "sl": "near-final-supervisory-statement-on-ccp-margin",
+        "s": {
+          "de": "Die Bank of England hat ein Supervisory Statement (SS) zu CCP-Margins in nahezu finaler Fassung (near-final) veröffentlicht. Es erläutert vor allem die aufsichtlichen Erwartungen an den Umgang mit der Prozyklizität von Initial Margins, auch bei Entwicklung und Überprüfung der Margin-Modelle, sowie an das Portfolio Margining. Hinzu kommen Leitlinien zu vorausschauenden Margin-Simulationstools und zur Pflicht, Margins laufend zu überwachen. Hintergrund ist, dass große, unerwartete Anstiege der Initial Margin Liquiditätsengpässe bei Teilnehmern verstärken und so zu Risiken für die Finanzstabilität beitragen können.\n\nDas SS ist relevant für alle von der Bank beaufsichtigten CCPs sowie für UK-Einheiten, die bei ihr die Anerkennung als Recognised Central Counterparty beantragen wollen. Es ergänzt die CCP-Regeln im Bank of England FMI Rulebook und ist zusammen mit diesen zu lesen. CCPs sollen die Auswirkungen von Modelldesign und Modelländerungen auf die Prozyklizität vollständig berücksichtigen und beim Portfolio Margining vorsichtig vorgehen. Prozyklizität soll dabei nicht isoliert, sondern im Zusammenhang mit Margin Coverage und Margin Cost bewertet werden.",
+          "en": "The Bank of England has published a near-final Supervisory Statement (SS) on CCP margin. It mainly explains supervisory expectations on managing initial margin procyclicality, including in the design and review of margin models, and on portfolio margining. It also gives guidance on forward-looking margin simulation tools and the requirement to monitor margin continuously. The background is that large, unexpected increases in initial margin can amplify participants' liquidity strains and thereby contribute to financial stability risks.\n\nThe SS is relevant to all CCPs supervised by the Bank and to UK entities planning to apply to it for recognition as a recognised central counterparty. It complements the CCP rules in the Bank of England FMI Rulebook and should be read together with them. CCPs are expected to consider in full how model design and model revisions affect procyclicality, and to take a prudent approach to portfolio margining. Procyclicality should not be assessed in isolation but in the context of margin coverage and margin cost."
+        },
+        "url": "https://www.bankofengland.co.uk/paper/2026/ss/near-final-supervisory-statement-on-ccp-margin",
+        "imp": "medium"
+      },
+      {
+        "d": "16.11.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "bankofengland.co.uk",
+        "ti": {
+          "de": "BoE: Near-final SoP zu CCP-Genehmigungen (Offenlegung, Auslagerung, Interoperabilität)",
+          "en": "BoE near-final SoP: CCP permissions for disclosure, outsourcing and interoperability"
+        },
+        "sl": "near-final-statement-of-policy-the-bank-of-england-s-approach-to-permissions-in",
+        "s": {
+          "de": "Die Bank of England hat near-final Statements of Policy (SoPs) dazu veröffentlicht, wie sie über drei Arten von Genehmigungen nach den CCP rules (FMI Rulebook) entscheidet. Diese betreffen die abgeänderte Offenlegung oder Nichtoffenlegung vorgeschriebener Informationen, die Auslagerung wesentlicher Tätigkeiten im Zusammenhang mit dem Risikomanagement sowie neue Interoperabilitätsvereinbarungen und wesentliche Änderungen bestehender. Wo relevant, regeln die SoPs auch die Änderung und den Widerruf von Genehmigungen, wofür die Bank ihre Befugnisse nach s138BA FSMA nutzt.\n\nRelevant sind die SoPs für alle anerkannten britischen CCPs und systemrelevante ausländische CCPs. Für Offenlegungsgenehmigungen ist ein schriftlicher Antrag mit Formular und Nachweisen nötig, etwa dazu, warum eine Offenlegung Geschäftsgeheimnisse oder die Sicherheit und Solidität der CCP gefährden würde. Soll gar nicht offengelegt werden, ist zu begründen, warum eine abgeänderte Offenlegung nicht ausreicht. Die Bank kann Genehmigungen an Bedingungen knüpfen, etwa an einen Zeitplan für die spätere vollständige Offenlegung.\n\nDie SoPs stehen unter dem Vorbehalt, dass HM Treasury die finalen Rechtsvorschriften zur Aufhebung der Titel III–V der UK EMIR und zur Neufassung des CCP-Rahmens erlässt. Über Anträge auf Offenlegungsgenehmigungen will die Bank in der Regel innerhalb von 30 Geschäftstagen entscheiden, außer bei außergewöhnlichen Umständen. CCPs, die einen Genehmigungsantrag erwägen, sollen möglichst frühzeitig über ihren üblichen Aufsichtskontakt auf die Bank zugehen.",
+          "en": "The Bank of England has published near-final Statements of Policy (SoPs) on its approach to three types of permission under the CCP rules (FMI Rulebook). They cover modified disclosure or non-disclosure of mandated information, outsourcing of major activities linked to risk management, and new interoperability arrangements or material changes to existing ones. Where relevant, the SoPs also address variation and revocation of permissions, for which the Bank uses its powers under s138BA FSMA.\n\nThe SoPs are relevant to all recognised UK CCPs and systemic overseas CCPs. A disclosure permission requires a written application with a form and supporting evidence, including why disclosure would put business secrets or the CCP's safety and soundness at risk. If non-disclosure is proposed, the CCP must explain why modified disclosure cannot address those risks. The Bank may attach conditions, such as a timeline for future full disclosure.\n\nThe SoPs are subject to HM Treasury making the final legislation revoking Titles III–V of UK EMIR and restating the new CCP framework. For disclosure permissions, the Bank generally expects to decide within 30 business days, unless there are exceptional circumstances. It encourages CCPs considering a permission application to engage early through their usual supervisory contact."
+        },
+        "url": "https://www.bankofengland.co.uk/paper/2026/sop/near-final-sop-boes-approach-to-permissions-in-relation-to-ccp-rules",
+        "imp": "low"
+      },
+      {
+        "d": "16.11.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "bankofengland.co.uk",
+        "ti": {
+          "de": "Bank of England: Einstufung (Tiering) von Nicht-UK-CCPs (near-final Statement of Policy)",
+          "en": "Near-final Statement of Policy: BoE approach to tiering non-UK CCPs"
+        },
+        "sl": "near-final-statement-of-policy-the-bank-of-england-s-approach-to-tiering-non-uk",
+        "s": {
+          "de": "Die Bank of England (BoE) hat ein nahezu finales Statement of Policy zum „Tiering“ von CCPs mit Sitz außerhalb des Vereinigten Königreichs veröffentlicht. Es konkretisiert die gesetzlichen Kriterien, nach denen die BoE bestimmt, ob eine solche CCP für die Finanzstabilität des Vereinigten Königreichs systemrelevant ist oder dies voraussichtlich wird. Vorgesehen ist ein zweistufiges Verfahren. In der ersten Stufe (Triage) wird bei Anerkennungsanträgen u. a. geprüft, ob die CCP in den letzten fünf Kalenderjahren vor Antragstellung zu irgendeinem Zeitpunkt mindestens 10 Mrd. GBP Initial Margin britischer Clearingmitglieder über alle Dienste hinweg gehalten hat. Als weiterer Indikator werden Default-Fund-Beiträge mit einer Schwelle von mindestens 1 Mrd. GBP herangezogen.\n\nDas Dokument ist relevant für Nicht-UK-CCPs, die die Anerkennung durch die BoE für Clearingdienste im Vereinigten Königreich anstreben, sowie für die zuständigen Heimatbehörden. Die BoE muss die Einstufung unter bestimmten Umständen auch bei bereits anerkannten CCPs prüfen. Als „systemic“ eingestufte, anerkannte CCPs unterliegen der direkten britischen Aufsicht und den einschlägigen CCP-Regeln der BoE. Bei „non-systemic“ CCPs liegt die Aufsicht primär bei der Heimatbehörde, auf deren Aufsicht und Regulierung sich die BoE stützt.\n\nDas Statement steht unter dem Vorbehalt, dass HM Treasury die Rechtsvorschriften zur Aufhebung der Titel III bis V der UK EMIR und zur Neufassung des CCP-Rahmens erlässt. Es kann sich daher noch ändern, auch bei den Verweisen auf die Gesetzesentwürfe. Die BoE beabsichtigt, es nach Erlass der betreffenden Rechtsvorschriften zu finalisieren.",
+          "en": "The Bank of England (BoE) has published a near-final Statement of Policy on the tiering of non-UK CCPs. It further specifies the statutory criteria under which the BoE determines whether such a CCP is, or is likely to become, systemically important to UK financial stability. The approach consists of a two-stage process. In stage 1 (triage) of recognition applications, indicators include whether the CCP has held at least GBP 10 billion of UK clearing member initial margin across all services at any point in the last five calendar years before the application. Default fund contributions are a further indicator, with a threshold of at least GBP 1 billion.\n\nThe document is relevant to non-UK CCPs seeking BoE recognition to provide clearing services in the UK and to relevant home authorities. In certain circumstances, the BoE must also consider the determination for already recognised CCPs. Recognised CCPs designated as systemic are subject to direct UK supervision and the relevant BoE CCP rules. Non-systemic CCPs are primarily supervised by their home authority, to whose supervision and regulation the BoE will defer.\n\nThe statement is subject to HM Treasury making the legislation that revokes Titles III-V of UK EMIR and restates the CCP framework. It may therefore still change, including its references to draft legislation. The BoE intends to finalise it once the relevant legislation has been made."
+        },
+        "url": "https://www.bankofengland.co.uk/paper/2026/sop/near-final-statement-of-policy-the-boes-approach-to-tiering-non-uk-ccps",
+        "imp": "low"
       }
     ],
     "crr3": [
@@ -10386,103 +10502,6 @@
           "en": "CSSF Circular IML 98/144 introduced a new collection of statistical data from undertakings for collective investment in money market instruments. The objective was to prepare for the Economic and Monetary Union.\n\nThis circular was addressed to all Luxembourg UCITS investing in money market instruments. It specified which data had to be reported to create a consistent statistical basis for money market monitoring in the context of the upcoming introduction of the Euro.\n\nCircular IML 98/144 was later repealed by Circular BcL 2002/171."
         },
         "url": "https://www.cssf.lu/en/Document/circular-iml-98-144/",
-        "imp": "low"
-      }
-    ],
-    "ukccp": [
-      {
-        "d": "16.11.2026",
-        "t": {
-          "de": "Meldung",
-          "en": "News"
-        },
-        "src": "bankofengland.co.uk",
-        "ti": {
-          "de": "BoE: Finales Policy Statement zur Mobilisation neuer CCPs",
-          "en": "BoE policy statement: requirements and permissions powers for mobilisation of new CCPs"
-        },
-        "sl": "the-bank-of-england-s-approach-to-using-its-requirements-and-permissions-powers",
-        "s": {
-          "de": "Die Bank of England hat ein Policy Statement mit ihrem finalen Statement of Policy (SoP) zur Mobilisation neuer CCPs veröffentlicht, einer optionalen Phase nach der Anerkennung und vor dem regulären Betrieb. Über ein freiwilliges Requirement (VREQ) werden der CCP für den gesamten vereinbarten Zeitraum im Einzelfall kalibrierte De-minimis-Grenzen auferlegt. Wo angemessen, kann die Bank auf Antrag bestimmte Regeln vorübergehend modifizieren oder von ihnen befreien. Das SoP nennt auch die Antragsinhalte, das Verfahren und die Bewertungsfaktoren.\n\nRelevant ist dies für alle künftigen britischen CCPs, die eine Anerkennung durch die Bank anstreben. Etablierten britischen CCPs steht die Mobilisation nicht offen, sie können aber Rule Permissions, Waiver oder Modifikationen sowie Requirements nach dem FSMA beantragen. Gegenüber dem Entwurf gibt es kleinere Klarstellungen, u. a. ein neues Kapitel zur Änderung eines VREQ mit möglichen Folgen von Verstößen gegen die De-minimis-Grenzen. Permissions sollen laut Erwartung der Bank nur bei erfolgreichem VREQ-Antrag erteilt werden. Verlängerungen können außergewöhnliche Umstände flexibler berücksichtigen, die Mitteilungsfrist beträgt nun „idealerweise“ drei Monate. Die Bank wird den Mobilisation-Status veröffentlichen; die CCPs müssen De-minimis-Vorgaben und etwaige Permissions gegenüber aktuellen und potenziellen Clearingmitgliedern und, soweit machbar, Kunden offenlegen.\n\nDer Mobilisation-Antrag soll zusammen mit dem Anerkennungsantrag eingereicht werden. Er besteht aus einem vorläufigen VREQ-Antrag und, falls Permissions angestrebt werden, einem vorläufigen Permissions-Antrag. Beide werden parallel zur Anerkennung vorläufig geprüft, damit sie zum Zeitpunkt der Anerkennung rechtswirksam gestellt und sofort bewertet werden können.",
-          "en": "The Bank of England has published a policy statement containing its final Statement of Policy (SoP) on the mobilisation of new CCPs, a discretionary stage after recognition and before business-as-usual operations. Through a voluntary requirement (VREQ), a CCP will be subject to de minimis limits, calibrated case by case, throughout the agreed mobilisation period. Where appropriate and sought, the Bank may temporarily modify or waive certain rules. The SoP also sets out application contents, the process and the assessment factors.\n\nThe policy is relevant to all prospective UK CCPs seeking recognition by the Bank. Mobilisation is not available to established UK CCPs, but they can apply for rule permissions, waivers or modifications, and requirements under FSMA. Minor clarifications to the draft include a new chapter on varying a VREQ, covering potential consequences of breaching de minimis limits. The Bank expects that permissions would only be given where the VREQ application is successful. The wording on extensions now allows more flexibility for exceptional circumstances, and the notification period is now “ideally” three months. The Bank will publish a CCP's mobilisation status, and CCPs must share their de minimis requirements and any permissions with current and prospective clearing members and, where feasible, clients.\n\nMobilisation applications should be submitted alongside recognition applications. They consist of a provisional VREQ application and, where permissions are sought, a provisional permissions application. Both will be provisionally assessed alongside recognition so that they can be legally made and immediately assessed at the point of recognition."
-        },
-        "url": "https://www.bankofengland.co.uk/paper/2026/ps/the-boes-approach-to-using-its-requirements-and-permissions-to-facilitate-mobilisation-of-new-ccps",
-        "imp": "low"
-      },
-      {
-        "d": "16.11.2026",
-        "t": {
-          "de": "Meldung",
-          "en": "News"
-        },
-        "src": "bankofengland.co.uk",
-        "ti": {
-          "de": "CCPs: Position im Default Waterfall und Kalibrierung von Pro-rata-Second-Skin-in-the-Game",
-          "en": "Default waterfall positioning and pro-rata second skin-in-the-game for CCPs"
-        },
-        "sl": "the-impact-of-default-waterfall-positioning-on-pro-rata-second-skin-in-the-game",
-        "s": {
-          "de": "Die Bank of England hat eine technische Notiz zur Kalibrierung anteiliger (pro-rata) Anforderungen an das Second Skin-in-the-Game (SSITG) zentraler Gegenparteien (CCPs) veröffentlicht. In einem vereinfachten Expected-Loss-Modell vergleicht sie zwei stilisierte Ausgestaltungen des Default Waterfall: Entweder greift das SSITG erst nach dem vorfinanzierten Ausfallfonds, oder es wird anteilig gleichzeitig mit diesem verbraucht. Unter den getroffenen Annahmen führt die Pro-rata-Variante bei gleichem Nominalbetrag zu einem höheren erwarteten Verlust der CCP, weil das SSITG früher belastet wird.\n\nFür die Praxis ist die Analyse vor allem beim Thema CCP-Eigenmittel im Default Waterfall relevant. In der Sensitivitätsanalyse entsprechen rund 17 % bis 49 % des Betrags der Single-Tranche-Variante einem gleichwertigen Pro-rata-SSITG. Im zentralen Fall (Wahrscheinlichkeit von 99,5 % dafür, dass das SSITG nicht genutzt wird) sind es etwa 32 % bzw. ein Drittel. Laut Notiz sind dies illustrative Schätzwerte auf Basis vereinfachender Annahmen, die das aufsichtliche Ermessen stützen können; sie sind keine mechanische Kalibrierungsregel und kein Ersatz für Szenariomodellierung mit tatsächlichen Daten. Als verwandtes Dokument ist das near-final Policy Statement „Ensuring the resilience of CCPs“ verlinkt.",
-          "en": "The Bank of England has published a technical note on calibrating pro-rata second skin-in-the-game (SSITG) requirements for central counterparties (CCPs). Using a simplified expected-loss framework, it compares two stylised default waterfall designs: SSITG is either positioned after the prefunded default fund or consumed pro rata alongside it. Under the assumptions used, the pro-rata design produces a higher expected loss for the CCP for the same nominal amount because SSITG is exposed earlier.\n\nIn practical terms, the analysis mainly concerns CCPs' own resources in the default waterfall. In the sensitivity analysis, pro-rata SSITG equivalent to the single-tranche design ranges from about 17% to 49% of the single-tranche amount. In the central case (a 99.5% probability that SSITG is not used), the figure is about 32%, or one third. According to the note, these are illustrative estimates based on simplifying assumptions that may support policy judgement; they are not a mechanistic calibration rule or a substitute for scenario-based modelling using actual data. The near-final policy statement “Ensuring the resilience of CCPs” is listed as a related link."
-        },
-        "url": "https://www.bankofengland.co.uk/paper/2026/the-impact-of-default-waterfall-positioning-on-pro-rata-second-ssitg-requirements-for-ccp",
-        "imp": "low"
-      },
-      {
-        "d": "16.11.2026",
-        "t": {
-          "de": "Mitteilung",
-          "en": "Statement"
-        },
-        "src": "bankofengland.co.uk",
-        "ti": {
-          "de": "BoE: Supervisory Statement zu CCP-Margins (near-final)",
-          "en": "Near-final Supervisory statement on CCP margin"
-        },
-        "sl": "near-final-supervisory-statement-on-ccp-margin",
-        "s": {
-          "de": "Die Bank of England hat ein Supervisory Statement (SS) zu CCP-Margins in nahezu finaler Fassung (near-final) veröffentlicht. Es erläutert vor allem die aufsichtlichen Erwartungen an den Umgang mit der Prozyklizität von Initial Margins, auch bei Entwicklung und Überprüfung der Margin-Modelle, sowie an das Portfolio Margining. Hinzu kommen Leitlinien zu vorausschauenden Margin-Simulationstools und zur Pflicht, Margins laufend zu überwachen. Hintergrund ist, dass große, unerwartete Anstiege der Initial Margin Liquiditätsengpässe bei Teilnehmern verstärken und so zu Risiken für die Finanzstabilität beitragen können.\n\nDas SS ist relevant für alle von der Bank beaufsichtigten CCPs sowie für UK-Einheiten, die bei ihr die Anerkennung als Recognised Central Counterparty beantragen wollen. Es ergänzt die CCP-Regeln im Bank of England FMI Rulebook und ist zusammen mit diesen zu lesen. CCPs sollen die Auswirkungen von Modelldesign und Modelländerungen auf die Prozyklizität vollständig berücksichtigen und beim Portfolio Margining vorsichtig vorgehen. Prozyklizität soll dabei nicht isoliert, sondern im Zusammenhang mit Margin Coverage und Margin Cost bewertet werden.",
-          "en": "The Bank of England has published a near-final Supervisory Statement (SS) on CCP margin. It mainly explains supervisory expectations on managing initial margin procyclicality, including in the design and review of margin models, and on portfolio margining. It also gives guidance on forward-looking margin simulation tools and the requirement to monitor margin continuously. The background is that large, unexpected increases in initial margin can amplify participants' liquidity strains and thereby contribute to financial stability risks.\n\nThe SS is relevant to all CCPs supervised by the Bank and to UK entities planning to apply to it for recognition as a recognised central counterparty. It complements the CCP rules in the Bank of England FMI Rulebook and should be read together with them. CCPs are expected to consider in full how model design and model revisions affect procyclicality, and to take a prudent approach to portfolio margining. Procyclicality should not be assessed in isolation but in the context of margin coverage and margin cost."
-        },
-        "url": "https://www.bankofengland.co.uk/paper/2026/ss/near-final-supervisory-statement-on-ccp-margin",
-        "imp": "medium"
-      },
-      {
-        "d": "16.11.2026",
-        "t": {
-          "de": "Meldung",
-          "en": "News"
-        },
-        "src": "bankofengland.co.uk",
-        "ti": {
-          "de": "BoE: Near-final SoP zu CCP-Genehmigungen (Offenlegung, Auslagerung, Interoperabilität)",
-          "en": "BoE near-final SoP: CCP permissions for disclosure, outsourcing and interoperability"
-        },
-        "sl": "near-final-statement-of-policy-the-bank-of-england-s-approach-to-permissions-in",
-        "s": {
-          "de": "Die Bank of England hat near-final Statements of Policy (SoPs) dazu veröffentlicht, wie sie über drei Arten von Genehmigungen nach den CCP rules (FMI Rulebook) entscheidet. Diese betreffen die abgeänderte Offenlegung oder Nichtoffenlegung vorgeschriebener Informationen, die Auslagerung wesentlicher Tätigkeiten im Zusammenhang mit dem Risikomanagement sowie neue Interoperabilitätsvereinbarungen und wesentliche Änderungen bestehender. Wo relevant, regeln die SoPs auch die Änderung und den Widerruf von Genehmigungen, wofür die Bank ihre Befugnisse nach s138BA FSMA nutzt.\n\nRelevant sind die SoPs für alle anerkannten britischen CCPs und systemrelevante ausländische CCPs. Für Offenlegungsgenehmigungen ist ein schriftlicher Antrag mit Formular und Nachweisen nötig, etwa dazu, warum eine Offenlegung Geschäftsgeheimnisse oder die Sicherheit und Solidität der CCP gefährden würde. Soll gar nicht offengelegt werden, ist zu begründen, warum eine abgeänderte Offenlegung nicht ausreicht. Die Bank kann Genehmigungen an Bedingungen knüpfen, etwa an einen Zeitplan für die spätere vollständige Offenlegung.\n\nDie SoPs stehen unter dem Vorbehalt, dass HM Treasury die finalen Rechtsvorschriften zur Aufhebung der Titel III–V der UK EMIR und zur Neufassung des CCP-Rahmens erlässt. Über Anträge auf Offenlegungsgenehmigungen will die Bank in der Regel innerhalb von 30 Geschäftstagen entscheiden, außer bei außergewöhnlichen Umständen. CCPs, die einen Genehmigungsantrag erwägen, sollen möglichst frühzeitig über ihren üblichen Aufsichtskontakt auf die Bank zugehen.",
-          "en": "The Bank of England has published near-final Statements of Policy (SoPs) on its approach to three types of permission under the CCP rules (FMI Rulebook). They cover modified disclosure or non-disclosure of mandated information, outsourcing of major activities linked to risk management, and new interoperability arrangements or material changes to existing ones. Where relevant, the SoPs also address variation and revocation of permissions, for which the Bank uses its powers under s138BA FSMA.\n\nThe SoPs are relevant to all recognised UK CCPs and systemic overseas CCPs. A disclosure permission requires a written application with a form and supporting evidence, including why disclosure would put business secrets or the CCP's safety and soundness at risk. If non-disclosure is proposed, the CCP must explain why modified disclosure cannot address those risks. The Bank may attach conditions, such as a timeline for future full disclosure.\n\nThe SoPs are subject to HM Treasury making the final legislation revoking Titles III–V of UK EMIR and restating the new CCP framework. For disclosure permissions, the Bank generally expects to decide within 30 business days, unless there are exceptional circumstances. It encourages CCPs considering a permission application to engage early through their usual supervisory contact."
-        },
-        "url": "https://www.bankofengland.co.uk/paper/2026/sop/near-final-sop-boes-approach-to-permissions-in-relation-to-ccp-rules",
-        "imp": "low"
-      },
-      {
-        "d": "16.11.2026",
-        "t": {
-          "de": "Meldung",
-          "en": "News"
-        },
-        "src": "bankofengland.co.uk",
-        "ti": {
-          "de": "Bank of England: Einstufung (Tiering) von Nicht-UK-CCPs (near-final Statement of Policy)",
-          "en": "Near-final Statement of Policy: BoE approach to tiering non-UK CCPs"
-        },
-        "sl": "near-final-statement-of-policy-the-bank-of-england-s-approach-to-tiering-non-uk",
-        "s": {
-          "de": "Die Bank of England (BoE) hat ein nahezu finales Statement of Policy zum „Tiering“ von CCPs mit Sitz außerhalb des Vereinigten Königreichs veröffentlicht. Es konkretisiert die gesetzlichen Kriterien, nach denen die BoE bestimmt, ob eine solche CCP für die Finanzstabilität des Vereinigten Königreichs systemrelevant ist oder dies voraussichtlich wird. Vorgesehen ist ein zweistufiges Verfahren. In der ersten Stufe (Triage) wird bei Anerkennungsanträgen u. a. geprüft, ob die CCP in den letzten fünf Kalenderjahren vor Antragstellung zu irgendeinem Zeitpunkt mindestens 10 Mrd. GBP Initial Margin britischer Clearingmitglieder über alle Dienste hinweg gehalten hat. Als weiterer Indikator werden Default-Fund-Beiträge mit einer Schwelle von mindestens 1 Mrd. GBP herangezogen.\n\nDas Dokument ist relevant für Nicht-UK-CCPs, die die Anerkennung durch die BoE für Clearingdienste im Vereinigten Königreich anstreben, sowie für die zuständigen Heimatbehörden. Die BoE muss die Einstufung unter bestimmten Umständen auch bei bereits anerkannten CCPs prüfen. Als „systemic“ eingestufte, anerkannte CCPs unterliegen der direkten britischen Aufsicht und den einschlägigen CCP-Regeln der BoE. Bei „non-systemic“ CCPs liegt die Aufsicht primär bei der Heimatbehörde, auf deren Aufsicht und Regulierung sich die BoE stützt.\n\nDas Statement steht unter dem Vorbehalt, dass HM Treasury die Rechtsvorschriften zur Aufhebung der Titel III bis V der UK EMIR und zur Neufassung des CCP-Rahmens erlässt. Es kann sich daher noch ändern, auch bei den Verweisen auf die Gesetzesentwürfe. Die BoE beabsichtigt, es nach Erlass der betreffenden Rechtsvorschriften zu finalisieren.",
-          "en": "The Bank of England (BoE) has published a near-final Statement of Policy on the tiering of non-UK CCPs. It further specifies the statutory criteria under which the BoE determines whether such a CCP is, or is likely to become, systemically important to UK financial stability. The approach consists of a two-stage process. In stage 1 (triage) of recognition applications, indicators include whether the CCP has held at least GBP 10 billion of UK clearing member initial margin across all services at any point in the last five calendar years before the application. Default fund contributions are a further indicator, with a threshold of at least GBP 1 billion.\n\nThe document is relevant to non-UK CCPs seeking BoE recognition to provide clearing services in the UK and to relevant home authorities. In certain circumstances, the BoE must also consider the determination for already recognised CCPs. Recognised CCPs designated as systemic are subject to direct UK supervision and the relevant BoE CCP rules. Non-systemic CCPs are primarily supervised by their home authority, to whose supervision and regulation the BoE will defer.\n\nThe statement is subject to HM Treasury making the legislation that revokes Titles III-V of UK EMIR and restates the CCP framework. It may therefore still change, including its references to draft legislation. The BoE intends to finalise it once the relevant legislation has been made."
-        },
-        "url": "https://www.bankofengland.co.uk/paper/2026/sop/near-final-statement-of-policy-the-boes-approach-to-tiering-non-uk-ccps",
         "imp": "low"
       }
     ],
