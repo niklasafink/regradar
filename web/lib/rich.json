@@ -92615,6 +92615,275 @@
    "tokens": 18300
   }
  },
+ "ukccp-2026-12-15-the-financial-services-and-markets-act-2000-criteria-for-determining-the-systemi": {
+  "h1": "UK: Systemrelevanz-Kriterien für Drittstaaten-CCPs (SI 2026/1333)",
+  "seo_title": "Systemrelevanz Drittstaaten-CCPs UK SI 2026/1333",
+  "meta_description": "SI 2026/1333 legt fest, nach welchen Kriterien die Bank of England die Systemrelevanz von Drittstaaten-CCPs bestimmt. Inkrafttreten an EMIR-Aufhebungstag.",
+  "lead": "Das HM Treasury legt mit SI 2026/1333 die allgemeinen Kriterien fest, nach denen die Bank of England Drittstaaten-CCPs als systemrelevant für die Finanzstabilität des Vereinigten Königreichs einstuft. Die Verordnung tritt an dem Tag in Kraft, an dem die Aufhebung der Art. 14 und 25 EMIR durch den Financial Services and Markets Act 2023 wirksam wird.",
+  "aka": [
+   "SI 2026/1333",
+   "Criteria for Determining the Systemic Importance of Third Country CCPs",
+   "Systemrelevanz Drittstaaten-CCP UK",
+   "section 300G FSMA Kriterien",
+   "UK Third Country CCP Systemic Importance Regulations 2026"
+  ],
+  "summary": "Die Regulations legen fest, nach welchen allgemeinen Kriterien die Bank of England gemäß section 300G(7) FSMA 2000 entscheidet, ob eine Drittstaaten-CCP für die Finanzstabilität des Vereinigten Königreichs systemrelevant ist oder es voraussichtlich wird[1, 2].\n\nDas erste Kriterium betrifft Art, Größe und Komplexität des Geschäfts der CCP im Vereinigten Königreich und, soweit systemische Auswirkungen möglich sind, außerhalb davon. Dazu zählen der aggregierte Sterling-Wert der geclearten Transaktionen, das Gesamtengagement gegenüber Clearingmitgliedern, das Engagement gegenüber britischen Kunden der Clearingmitglieder (soweit Informationen vorliegen) und das Risikoprofil einschließlich rechtlicher, operationeller und geschäftlicher Risiken[2].\n\nBerücksichtigt wird, ob Clearingmitglieder von der PRA als O-SII nach regulation 15 der Capital Buffers and Macro-prudential Measures Regulations 2025 identifiziert wurden[2].\n\nWeitere Kriterien sind die Folgen eines Ausfalls oder einer Störung der CCP für Märkte (einschließlich Marktliquidität), Institute, das Finanzsystem und die Finanzstabilität, die Struktur der Clearingmitglieder und ihrer Kundennetzwerke, die Verfügbarkeit alternativer Clearingdienste sowie die Verflechtungen mit anderen FMI-Unternehmen und Finanzinstituten[2].\n\nDie Regulations wurden am 14.12.2026 erlassen, am 15.12.2026 dem Parlament vorgelegt und treten am Tag der Aufhebung der Art. 14 und 25 EMIR durch section 1(1) und Schedule 1 des Financial Services and Markets Act 2023 in Kraft. Eine Folgenabschätzung wurde nicht erstellt, weil keine nennenswerten Auswirkungen erwartet werden[1, 2].",
+  "overview": [
+   "Section 300G FSMA 2000, eingefügt durch section 9(1) des Financial Services and Markets Act 2023, ermächtigt die Bank of England festzustellen, ob eine Drittstaaten-CCP für die Finanzstabilität des Vereinigten Königreichs systemrelevant ist oder es voraussichtlich wird. Das Treasury hat dafür nach section 300G(9) die allgemeinen Kriterien per Verordnung festgelegt und die Bank of England nach section 300G(13) zuvor konsultiert[2].",
+   "Die Verordnung besteht aus zwei Regelungen. Regulation 1 betrifft Zitierung, Inkrafttreten und räumlichen Geltungsbereich (England und Wales, Schottland, Nordirland). Regulation 2 enthält die fünf Kriteriengruppen und drei Definitionen. Die Kriterien sind inhaltlich offen formuliert und nennen keine numerischen Schwellen[1, 2]."
+  ],
+  "facts": [
+   {
+    "label": "Kennung",
+    "value": "Statutory Instruments 2026 No. 1333"
+   },
+   {
+    "label": "Ermächtigung",
+    "value": "Section 300G(9) FSMA 2000, Konsultation der Bank of England nach section 300G(13)"
+   },
+   {
+    "label": "Erlass",
+    "value": "14.12.2026"
+   },
+   {
+    "label": "Vorlage im Parlament",
+    "value": "15.12.2026"
+   },
+   {
+    "label": "Inkrafttreten",
+    "value": "Am Tag des Inkrafttretens der Aufhebung der Art. 14 und 25 EMIR durch section 1(1) und Schedule 1 FSMA 2023"
+   },
+   {
+    "label": "Geltungsbereich",
+    "value": "England und Wales, Schottland, Nordirland"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Drittstaaten-CCPs",
+    "note": "Gegenstand der Einstufung",
+    "detail": "Drittstaaten-CCPs im Sinne von section 285(1)(d) FSMA 2000 werden anhand der Kriterien auf Systemrelevanz für das Vereinigte Königreich beurteilt.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Banken",
+    "note": "Als Clearingmitglieder und Kunden mittelbar",
+    "detail": "Als Clearingmitglieder oder Kunden von Drittstaaten-CCPs fließen Engagement, O-SII-Status und Kundenstruktur in die Einstufung ein.",
+    "status": "teilweise"
+   },
+   {
+    "name": "Wertpapierinstitute",
+    "note": "Als Kunden von Clearingmitgliedern",
+    "detail": "Britische Kunden von Clearingmitgliedern sind für Engagement und Netzwerkstruktur relevant, soweit Informationen verfügbar sind.",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Reg. 2 Abs. 1 Buchst. a",
+    "title": "Art, Größe und Komplexität des Geschäfts",
+    "text": "Die Bank of England bewertet das Geschäft der CCP im Vereinigten Königreich und außerhalb, soweit es systemische Auswirkungen auf das Vereinigte Königreich haben kann. Genannt sind der aggregierte Sterling-Wert der geclearten Transaktionen, das Gesamtengagement gegenüber Clearingmitgliedern, das Engagement gegenüber britischen Kunden der Clearingmitglieder (soweit Informationen verfügbar) und das Risikoprofil mit rechtlichem, operationellem und geschäftlichem Risiko. Schwellenwerte nennt die Verordnung nicht."
+   },
+   {
+    "ref": "Reg. 2 Abs. 1 Buchst. a Ziff. iii",
+    "title": "O-SII-Status der Clearingmitglieder",
+    "text": "Zu berücksichtigen ist, ob Clearingmitglieder von der PRA nach regulation 15 der Capital Buffers and Macro-prudential Measures Regulations 2025 (S.I. 2025/653) als O-SII identifiziert wurden. Institute mit O-SII-Status sollten wissen, dass dies in die CCP-Einstufung einfließt."
+   },
+   {
+    "ref": "Reg. 2 Abs. 1 Buchst. b",
+    "title": "Auswirkungen von Ausfall oder Störung",
+    "text": "Bewertet werden die Folgen eines Ausfalls oder einer Störung der CCP für Finanzmärkte einschließlich der Liquidität der bedienten Märkte, für Finanzinstitute, das übrige Finanzsystem und die Finanzstabilität des Vereinigten Königreichs."
+   },
+   {
+    "ref": "Reg. 2 Abs. 1 Buchst. c",
+    "title": "Struktur der Clearingmitgliedschaft",
+    "text": "Berücksichtigt wird die Mitgliederstruktur der CCP, soweit verfügbar auch die Struktur des Netzwerks der im Vereinigten Königreich ansässigen Kunden der Clearingmitglieder."
+   },
+   {
+    "ref": "Reg. 2 Abs. 1 Buchst. d",
+    "title": "Alternative Clearingdienste",
+    "text": "Geprüft wird, inwieweit andere CCPs alternative Clearingdienste für die Clearingmitglieder und, soweit Informationen vorliegen, für deren britische Kunden anbieten."
+   },
+   {
+    "ref": "Reg. 2 Abs. 1 Buchst. e",
+    "title": "Verflechtungen",
+    "text": "Berücksichtigt werden Verbindungen der CCP zu anderen FMI-Unternehmen, anderen Finanzinstituten und dem Finanzsystem, soweit sie die Finanzstabilität des Vereinigten Königreichs beeinflussen können."
+   },
+   {
+    "ref": "Reg. 2 Abs. 2",
+    "title": "Definitionen",
+    "text": "Clearingmitglied ist ein Unternehmen, das an der CCP teilnimmt und für die daraus folgenden finanziellen Verpflichtungen einsteht. Kunde ist ein Unternehmen mit direkter oder indirekter vertraglicher Beziehung zum Clearingmitglied, das ihm das Clearing über die CCP ermöglicht. FMI entity hat die Bedeutung nach section 300F FSMA 2000."
+   },
+   {
+    "ref": "Reg. 1",
+    "title": "Inkrafttreten und Geltungsbereich",
+    "text": "Die Verordnung tritt am Tag in Kraft, an dem die Aufhebung der Art. 14 und 25 EMIR durch section 1(1) und Schedule 1 FSMA 2023 in Kraft tritt. Ein konkretes Kalenderdatum nennt die Quelle nicht. Sie gilt in England und Wales, Schottland und Nordirland."
+   }
+  ],
+  "todos": [
+   "Prüfen, ob eigene Clearingmitglieder- oder Kundenbeziehungen zu Drittstaaten-CCPs mit Bezug zum Vereinigten Königreich bestehen.",
+   "Engagement gegenüber Drittstaaten-CCPs und die Verfügbarkeit alternativer Clearingwege dokumentieren.",
+   "Prüfen, ob das Institut von der PRA als O-SII identifiziert ist und was dies für die CCP-Einstufung bedeutet.",
+   "Den Zeitpunkt der Aufhebung der Art. 14 und 25 EMIR beobachten, da er das Inkrafttreten bestimmt."
+  ],
+  "timeline": [
+   {
+    "date": "16.11.2026",
+    "label": "BoE: Tiering Nicht-UK-CCPs",
+    "kind": "schritt",
+    "slug": "ukccp-2026-11-16-near-final-statement-of-policy-the-bank-of-england-s-approach-to-tiering-non-uk"
+   },
+   {
+    "date": "14.12.2026",
+    "label": "Verordnung erlassen",
+    "kind": "schritt"
+   },
+   {
+    "date": "15.12.2026",
+    "label": "SI 2026/1333 im Parlament",
+    "kind": "kern"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Eingangsformel",
+    "items": [
+     "Das Treasury erlässt die Verordnung aufgrund von section 300G(9) FSMA 2000[2].",
+     "Das Treasury hat die Bank of England nach section 300G(13) konsultiert[2].",
+     "Section 300G wurde durch section 9(1) des Financial Services and Markets Act 2023 eingefügt[2]."
+    ]
+   },
+   {
+    "heading": "1. Zitierung, Inkrafttreten und Geltungsbereich",
+    "items": [
+     "Die Verordnung trägt den Titel Financial Services and Markets Act 2000 (Criteria for Determining the Systemic Importance of Third Country Central Counterparties) Regulations 2026[2].",
+     "Sie tritt am Tag in Kraft, an dem die Aufhebung der Art. 14 und 25 EMIR durch section 1(1) und Schedule 1 FSMA 2023 in Kraft tritt[2].",
+     "Sie gilt in England und Wales, Schottland und Nordirland[2]."
+    ]
+   },
+   {
+    "heading": "2. Kriterien für die Bank of England (Abs. 1)",
+    "items": [
+     "Die Kriterien gelten allgemein für jede Entscheidung der Bank of England nach section 300G(7) FSMA 2000[2].",
+     "Buchst. a: Art, Größe und Komplexität des Geschäfts, einschließlich Sterling-Wert der Transaktionen, Engagement gegenüber Clearingmitgliedern, O-SII-Status, Engagement gegenüber britischen Kunden und Risikoprofil[2].",
+     "Buchst. b: Folgen eines Ausfalls oder einer Störung für Märkte, Institute, Finanzsystem und Finanzstabilität[2].",
+     "Buchst. c und d: Mitglieder- und Kundenstruktur sowie alternative Clearingdienste anderer CCPs[2].",
+     "Buchst. e: Verbindungen zu anderen FMI-Unternehmen, Finanzinstituten und dem Finanzsystem[2]."
+    ]
+   },
+   {
+    "heading": "2. Definitionen (Abs. 2)",
+    "items": [
+     "Clearingmitglied ist ein an der CCP teilnehmendes Unternehmen, das für die finanziellen Verpflichtungen aus der Teilnahme einsteht[2].",
+     "Kunde ist ein Unternehmen mit direkter oder indirekter vertraglicher Beziehung zum Clearingmitglied, das das Clearing über die CCP ermöglicht[2].",
+     "FMI entity hat die Bedeutung nach section 300F FSMA 2000[2]."
+    ]
+   },
+   {
+    "heading": "Erläuternder Vermerk",
+    "items": [
+     "Die Verordnung regelt die Kriterien für die Feststellung, dass eine Drittstaaten-CCP nach section 285(1)(d) FSMA 2000 systemrelevant ist oder es voraussichtlich wird[2].",
+     "Eine vollständige Folgenabschätzung wurde nicht erstellt, da keine oder keine nennenswerten Auswirkungen auf den privaten, gemeinnützigen oder öffentlichen Sektor erwartet werden[2]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Wer entscheidet über die Systemrelevanz einer Drittstaaten-CCP?",
+    "a": "Die Bank of England entscheidet nach section 300G(7) FSMA 2000. Die Verordnung gibt ihr die allgemeinen Kriterien vor[2]."
+   },
+   {
+    "q": "Nennt die Verordnung Schwellenwerte?",
+    "a": "Nein. Sie führt qualitative und quantitative Kriterien auf, etwa den Sterling-Wert geclearter Transaktionen, legt aber keine Zahlen fest[2]."
+   },
+   {
+    "q": "Ab wann gilt die Verordnung?",
+    "a": "Ab dem Tag, an dem die Aufhebung der Art. 14 und 25 EMIR durch den FSMA 2023 in Kraft tritt. Ein Kalenderdatum nennt die Quelle nicht[2]."
+   }
+  ],
+  "impact": "mittel",
+  "open_points": [
+   "Das konkrete Datum des Inkrafttretens ist in der Quelle nicht genannt und hängt vom Inkrafttreten der Aufhebung der Art. 14 und 25 EMIR ab.",
+   "Gewichtung der Kriterien und Schwellenwerte legt die Verordnung nicht fest; sie ergeben sich ggf. aus Veröffentlichungen der Bank of England.",
+   "Die Quelle wurde gekürzt; der Zusammenhang mit der Tiering-Policy der Bank of England ist nur aus den verwandten Meldungen ableitbar."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Monitoring des Engagements gegenüber Drittstaaten-CCPs",
+     "change": "Die Kriterien in Reg. 2 Abs. 1 Buchst. a machen Engagement gegenüber Clearingmitgliedern und britischen Kunden zu Einstufungsmerkmalen; Institute sollten ihre eigene Position gegenüber solchen CCPs kennen.",
+     "steps": [
+      "Das Risikocontrolling erstellt eine Übersicht aller Clearingbeziehungen zu Drittstaaten-CCPs mit Bezug zum Vereinigten Königreich.",
+      "Die Übersicht weist je CCP den Sterling-Wert der geclearten Transaktionen und die Rolle (Clearingmitglied oder Kunde) aus.",
+      "Compliance legt fest, wer die Übersicht bei Änderungen der Einstufung durch die Bank of England aktualisiert."
+     ]
+    },
+    {
+     "name": "Dokumentation alternativer Clearingwege",
+     "change": "Nach Reg. 2 Abs. 1 Buchst. d fließt die Verfügbarkeit alternativer Clearingdienste in die Einstufung ein; Institute sollten Ausweichmöglichkeiten dokumentiert haben.",
+     "steps": [
+      "Das Treasury erfasst je Drittstaaten-CCP, welche alternativen CCPs für dieselben Produkte zugänglich sind.",
+      "Die Erfassung wird dem Vorstand als Teil der Kontinuitätsplanung vorgelegt."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Beobachtung der Einstufungsentscheidungen der Bank of England",
+     "change": "Die Verordnung bildet die Grundlage künftiger Feststellungen nach section 300G(7) FSMA 2000, die Clearingstrategien beeinflussen können.",
+     "steps": [
+      "Compliance richtet eine Beobachtung der Veröffentlichungen der Bank of England zu Drittstaaten-CCPs ein.",
+      "Bei einer Einstufung bewertet Compliance die Folgen für bestehende Clearingbeziehungen und berichtet an den Vorstand.",
+      "Die Rechtsabteilung prüft vertragliche Folgen für Clearingvereinbarungen."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Clearing- und Gegenparteirisiko-Richtlinie",
+     "change": "Die Kriterien können Anlass sein, Auswahl und Überwachung von CCPs nach Systemrelevanz zu ergänzen.",
+     "steps": [
+      "Das Risikomanagement ergänzt die Richtlinie um einen Abschnitt zur Einstufung von CCPs durch die Bank of England.",
+      "Die Richtlinie legt Zuständigkeiten für die Neubewertung von Clearingwegen fest."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Beobachtet regulatorische Entscheidungen der Bank of England und bewertet Folgen für Clearingbeziehungen.",
+     "workload": "gering"
+    },
+    {
+     "name": "Rechtsabteilung",
+     "detail": "Prüft Auswirkungen auf Clearingvereinbarungen und die Rechtslage nach Aufhebung der Art. 14 und 25 EMIR.",
+     "workload": "gering"
+    },
+    {
+     "name": "Vorstand / Aufsichtsrat",
+     "detail": "Nimmt Berichte zu Abhängigkeiten von Drittstaaten-CCPs entgegen.",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, legislation.gov.uk",
+    "url": "https://www.legislation.gov.uk/uksi/2026/1333/made"
+   },
+   {
+    "label": "uksi 20261333 en",
+    "url": "https://www.legislation.gov.uk/uksi/2026/1333/pdfs/uksi_20261333_en.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-15",
+   "model": "sonnet",
+   "source": "HTML, 2 Quelle(n), 17007 Zeichen, gekürzt auf 11902",
+   "dropped": 0,
+   "tokens": 17176
+  }
+ },
  "ukcgc-2026-11-12-frc-review-qualitaet-der-begruendungen-fuer-kodex-abweichungen-weiter-uneinheitl": {
   "h1": "FRC-Review zur Governance-Berichterstattung 2026 (UK Corporate Governance Code)",
   "seo_title": "FRC Annual Review Corporate Governance Reporting 2026",
