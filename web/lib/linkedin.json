@@ -251,6 +251,26 @@
    "doppelt": [],
    "fmt": 5,
    "model": "google/gemini-2.5-flash"
+  },
+  "2026-12-16": {
+   "window": [
+    "2026-12-15"
+   ],
+   "keys": [
+    "six-exchange-regulation-mitteilung-nr-5-2026-zusammenspiel-zwischen-ifrs-18-und"
+   ],
+   "hook": "IFRS 18 reicht nicht: Die SIX-Richtlinie zu Performancekennzahlen gilt unverändert weiter.",
+   "folge": "Emittenten müssen bestehende APMs vor dem ersten IFRS-18-Abschluss für Geschäftsjahre ab 01.01.2027 separat gegen die RLAPM prüfen: Definition, Überleitung, Hervorhebung, Vergleichsinformationen, Konsistenz.",
+   "cover": "SIX Exchange Regulation: IFRS 18 ersetzt RLAPM nicht",
+   "zeilen": [],
+   "frage": "Wie stellen Sie sicher, dass Ihre APMs neben IFRS 18 auch die RLAPM-Vorgaben erfüllen?",
+   "top": "six-exchange-regulation-mitteilung-nr-5-2026-zusammenspiel-zwischen-ifrs-18-und",
+   "kern": {
+    "six-exchange-regulation-mitteilung-nr-5-2026-zusammenspiel-zwischen-ifrs-18-und": "Emittenten müssen für Geschäftsjahre ab 01.01.2027 MPMs nach IFRS 18 angeben und ihre APMs separat auf RLAPM-Konformität prüfen."
+   },
+   "doppelt": [],
+   "fmt": 5,
+   "model": "google/gemini-2.5-flash"
   }
  }
 }
