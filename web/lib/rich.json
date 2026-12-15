@@ -27408,6 +27408,274 @@
    "tokens": 11370
   }
  },
+ "chsix-2026-12-15-six-exchange-regulation-mitteilung-nr-5-2026-zusammenspiel-zwischen-ifrs-18-und": {
+  "h1": "IFRS 18 und RLAPM: Zusammenspiel (SIX-Mitteilung Nr. 5/2026)",
+  "seo_title": "IFRS 18 und RLAPM: SIX-Mitteilung Nr. 5/2026",
+  "meta_description": "SIX Exchange Regulation erklärt, wie IFRS 18 (MPMs, ab Geschäftsjahr 2027) und die Richtlinie Alternative Performancekennzahlen zusammenwirken.",
+  "lead": "SIX Exchange Regulation weist Emittenten am 15.12.2026 auf das Zusammenspiel von IFRS 18 (MPMs) und der RLAPM hin. IFRS 18 gilt für Geschäftsjahre ab dem 01.01.2027, die RLAPM bleibt unverändert anwendbar.",
+  "aka": [
+   "IFRS 18 MPM",
+   "Management Performance Measures",
+   "RLAPM",
+   "Alternative Performancekennzahlen SIX",
+   "SIX Mitteilung 5/2026"
+  ],
+  "summary": "IFRS 18 führt für Geschäftsjahre, die am oder nach dem 01.01.2027 beginnen, Angaben zu von der Unternehmensleitung definierten Performancekennzahlen (MPMs) ein. Sie sind in einer einzigen Anhangsangabe offenzulegen, mit Berechnung und Überleitung auf die am direktesten vergleichbare, in den IFRS Accounting Standards festgelegte Zwischen- oder Gesamtsumme[1].\n\nDie Einführung von IFRS 18 ändert weder Geltungsbereich noch Anwendung der RLAPM. Sie gilt weiterhin für Emittenten im Anwendungsbereich, unabhängig vom Rechnungslegungsstandard (z. B. IFRS Accounting Standards, US GAAP, Swiss GAAP FER)[1].\n\nMPMs und APMs sind nicht deckungsgleich. IFRS 18 beschränkt MPMs auf Zwischensummen aus Erträgen und Aufwendungen, die bestimmte Voraussetzungen erfüllen. Die RLAPM kann daher für Kennzahlen gelten, die keine MPMs sind. Da die Richtlinie APMs über den anwendbaren Rechnungslegungsstandard definiert, kann IFRS 18 beeinflussen, ob eine Kennzahl als APM gilt[1].\n\nFällt eine Kennzahl unter beide Regelwerke, genügt die Einhaltung von IFRS 18 allein nicht ohne Weiteres. Emittenten prüfen weiterhin separat Definition und Kennzeichnung, Überleitung, Hervorhebung, Vergleichsinformationen und Konsistenz nach RLAPM[1].\n\nEmittenten mit IFRS Accounting Standards sollen ihre bestehenden APMs im Zuge der IFRS-18-Vorbereitung anhand der neuen Anforderungen und Zwischensummen überprüfen[1].",
+  "overview": [
+   "Die Mitteilung Nr. 5/2026 vom 15.12.2026 richtet sich an Emittenten, deren Effekten an SIX kotiert sind. Anlass ist IFRS 18, das für Geschäftsjahre ab dem 01.01.2027 neue Anforderungen an MPMs einführt. SIX Exchange Regulation stellt klar, wie diese Anforderungen zur Richtlinie betr. Verwendung von alternativen Performancekennzahlen (RLAPM) stehen[1].",
+   "Die Mitteilung schafft keine neuen Pflichten. Sie ordnet das Verhältnis zweier Regelwerke ein: IFRS 18 regelt Angaben im Jahresabschluss, die RLAPM gilt für APMs in Informationen, die periodisch oder anlassbezogen im Zusammenhang mit der Aufrechterhaltung der Börsenkotierung veröffentlicht werden[1]. Beide Prüfungen bleiben getrennt durchzuführen."
+  ],
+  "facts": [
+   {
+    "label": "Veröffentlichung",
+    "value": "15.12.2026, Mitteilung Nr. 5/2026"
+   },
+   {
+    "label": "IFRS-18-Beginn",
+    "value": "Geschäftsjahre am oder nach dem 01.01.2027"
+   },
+   {
+    "label": "Herausgeber",
+    "value": "SIX Exchange Regulation AG, Zürich"
+   },
+   {
+    "label": "Betroffene Richtlinie",
+    "value": "RLAPM (Alternative Performancekennzahlen)"
+   },
+   {
+    "label": "Neue Pflichten",
+    "value": "Keine; Klarstellung zum Zusammenspiel"
+   },
+   {
+    "label": "Rechnungslegung",
+    "value": "IFRS, US GAAP, Swiss GAAP FER (RLAPM)"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Emittenten",
+    "note": "Kotierte Emittenten im RLAPM-Anwendungsbereich",
+    "detail": "Die RLAPM gilt unabhängig vom angewendeten Rechnungslegungsstandard weiterhin für Emittenten im Anwendungsbereich.",
+    "status": "betroffen"
+   },
+   {
+    "name": "IFRS-Anwender",
+    "note": "Emittenten mit IFRS Accounting Standards",
+    "detail": "Sie wenden IFRS 18 an und sollen bestehende APMs anhand der neuen Anforderungen und Zwischensummen überprüfen.",
+    "status": "betroffen"
+   },
+   {
+    "name": "US-GAAP/FER-Anwender",
+    "note": "RLAPM gilt weiter, IFRS 18 nicht",
+    "detail": "Für Emittenten mit US GAAP oder Swiss GAAP FER bleibt die RLAPM unverändert anwendbar; IFRS 18 gilt für sie nicht.",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "IFRS 18, MPM-Angaben",
+    "title": "Neue Offenlegung von MPMs im Anhang",
+    "text": "IFRS 18 verlangt für Geschäftsjahre ab dem 01.01.2027 Angaben zu MPMs in einer einzigen Anhangsangabe. Dazu gehören die Berechnung und eine Überleitung auf die am direktesten vergleichbare, in den IFRS Accounting Standards festgelegte Zwischen- oder Gesamtsumme. Emittenten müssen ihre Kennzahlen daraufhin einordnen."
+   },
+   {
+    "ref": "MPM-Definition",
+    "title": "Was als MPM gilt",
+    "text": "MPMs sind Zwischensummen aus Erträgen und Aufwendungen, die in der öffentlichen Kommunikation außerhalb des Jahresabschlusses verwendet werden, um die Sicht der Unternehmensleitung auf einen Aspekt der finanziellen Leistung zu vermitteln. IFRS 18 beschränkt MPMs auf Zwischensummen, die die Voraussetzungen erfüllen."
+   },
+   {
+    "ref": "RLAPM, Geltungsbereich",
+    "title": "Geltungsbereich der RLAPM unverändert",
+    "text": "IFRS 18 hat keine Auswirkungen auf Geltungsbereich oder Anwendung der RLAPM. Sie gilt weiter für Emittenten im Anwendungsbereich, gleich ob IFRS, US GAAP oder Swiss GAAP FER. Sie erfasst APMs in periodisch oder anlassbezogen veröffentlichten Informationen im Zusammenhang mit der Aufrechterhaltung der Kotierung."
+   },
+   {
+    "ref": "MPM und APM",
+    "title": "Definitionen nicht deckungsgleich",
+    "text": "MPMs und APMs haben Gemeinsamkeiten, aber unterschiedliche Definitionen und Anwendungsbereiche. Die RLAPM kann für Finanzkennzahlen gelten, die nach IFRS 18 keine MPMs sind. Emittenten dürfen daher nicht annehmen, dass der MPM-Katalog alle APMs abdeckt."
+   },
+   {
+    "ref": "APM-Definition",
+    "title": "Mögliche Verschiebung des APM-Begriffs",
+    "text": "Die Richtlinie definiert eine APM unter Bezugnahme auf den anwendbaren Rechnungslegungsstandard. Die Einführung von IFRS 18 könnte deshalb beeinflussen, ob bestimmte Kennzahlen als APMs gelten. Emittenten sollten ihre Kennzahlenliste neu einstufen."
+   },
+   {
+    "ref": "Doppelte Prüfung",
+    "title": "IFRS 18 allein genügt nicht",
+    "text": "Fällt eine Kennzahl unter beide Regelwerke, erfüllt IFRS 18 allein die RLAPM nicht ohne Weiteres. Separat zu prüfen sind Definition und Kennzeichnung, Überleitung, Hervorhebung, Vergleichsinformationen und Konsistenz."
+   },
+   {
+    "ref": "Vorbereitung",
+    "title": "Überprüfung bestehender APMs",
+    "text": "Emittenten mit IFRS Accounting Standards sind gehalten, ihre bestehenden APMs im Zuge der IFRS-18-Vorbereitung anhand der neuen Anforderungen und Zwischensummen zu überprüfen. Die Einhaltung von IFRS 18 und RLAPM ist weiterhin getrennt zu prüfen."
+   }
+  ],
+  "todos": [
+   "Alle in Geschäftsberichten, Medienmitteilungen und Präsentationen verwendeten Kennzahlen inventarisieren und je als MPM, APM, beides oder keines einstufen.",
+   "Bestehende APMs anhand der neuen IFRS-18-Zwischensummen abgleichen und prüfen, ob sich ihr APM-Status ändert.",
+   "Für jede Kennzahl getrennt die RLAPM-Kriterien dokumentieren: Definition und Kennzeichnung, Überleitung, Hervorhebung, Vergleichsinformationen, Konsistenz.",
+   "Die MPM-Anhangsangabe nach IFRS 18 mit der RLAPM-Überleitung abstimmen, sodass Berechnungen und Bezeichnungen konsistent sind."
+  ],
+  "timeline": [
+   {
+    "date": "15.12.2026",
+    "label": "Mitteilung Nr. 5/2026",
+    "kind": "kern"
+   },
+   {
+    "date": "01.01.2027",
+    "label": "IFRS 18 Beginn Geschäftsjahr",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Anlass: IFRS 18 und MPMs",
+    "items": [
+     "IFRS 18 führt neue Anforderungen für MPMs für Geschäftsjahre ein, die am oder nach dem 01.01.2027 beginnen[1].",
+     "SIX Exchange Regulation weist Emittenten auf das Zusammenspiel mit der RLAPM hin[1]."
+    ]
+   },
+   {
+    "heading": "Offenlegungspflichten nach IFRS 18",
+    "items": [
+     "MPMs sind Zwischensummen aus Erträgen und Aufwendungen, die außerhalb des Jahresabschlusses die Sicht der Unternehmensleitung vermitteln[1].",
+     "Die Angaben erfolgen in einer einzigen Anhangsangabe mit Berechnung und Überleitung auf die am direktesten vergleichbare IFRS-Zwischen- oder Gesamtsumme[1]."
+    ]
+   },
+   {
+    "heading": "Geltungsbereich der RLAPM",
+    "items": [
+     "IFRS 18 ändert Geltungsbereich und Anwendung der RLAPM nicht[1].",
+     "Die RLAPM gilt unabhängig vom Rechnungslegungsstandard, etwa IFRS, US GAAP oder Swiss GAAP FER[1].",
+     "Sie erfasst APMs in periodisch oder anlassbezogen veröffentlichten Informationen im Zusammenhang mit der Aufrechterhaltung der Börsenkotierung[1]."
+    ]
+   },
+   {
+    "heading": "Abgrenzung MPM und APM",
+    "items": [
+     "Definitionen und Anwendungsbereiche sind nicht identisch[1].",
+     "Die RLAPM kann für Kennzahlen gelten, die nach IFRS 18 keine MPMs sind[1].",
+     "IFRS 18 könnte beeinflussen, ob Kennzahlen als APMs gelten, weil die Richtlinie auf den Rechnungslegungsstandard verweist[1]."
+    ]
+   },
+   {
+    "heading": "Getrennte Prüfung und Vorbereitung",
+    "items": [
+     "IFRS 18 allein erfüllt die RLAPM nicht ohne Weiteres[1].",
+     "Zu prüfen bleiben Definition und Kennzeichnung, Überleitung, Hervorhebung, Vergleichsinformationen und Konsistenz[1].",
+     "IFRS-Anwender überprüfen bestehende APMs anhand der neuen Anforderungen und Zwischensummen[1]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Ersetzt IFRS 18 die RLAPM?",
+    "a": "Nein. Die RLAPM gilt unverändert weiter, unabhängig vom Rechnungslegungsstandard. IFRS 18 ändert ihren Geltungsbereich nicht[1]."
+   },
+   {
+    "q": "Reicht die MPM-Angabe nach IFRS 18 für die RLAPM?",
+    "a": "Nicht ohne Weiteres. Emittenten prüfen die RLAPM-Vorgaben zu Definition, Überleitung, Hervorhebung, Vergleichsinformationen und Konsistenz separat[1]."
+   },
+   {
+    "q": "Ist jede APM auch eine MPM?",
+    "a": "Nein. MPMs sind auf bestimmte Zwischensummen aus Erträgen und Aufwendungen beschränkt. Die RLAPM kann weitere Finanzkennzahlen erfassen[1]."
+   }
+  ],
+  "impact": "mittel",
+  "open_points": [
+   "Die Mitteilung nennt keine Fristen oder Sanktionen für die RLAPM-Überprüfung und enthält keine Beispiele für Kennzahlen.",
+   "Offen bleibt, welche konkreten Kennzahlen durch IFRS 18 ihren APM-Status ändern; die Mitteilung nennt dies nur als Möglichkeit."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Kennzahlen-Inventar und Einstufung MPM/APM",
+     "change": "Emittenten müssen jede öffentlich verwendete Finanzkennzahl künftig zweifach einordnen, weil MPM- und APM-Definition nicht deckungsgleich sind und IFRS 18 den APM-Status beeinflussen kann.",
+     "steps": [
+      "Das Finanzreporting erstellt ein Inventar aller Kennzahlen in Geschäftsbericht, Halbjahresbericht, Medienmitteilungen und Präsentationen.",
+      "Pro Kennzahl wird dokumentiert, ob sie eine Zwischensumme aus Erträgen und Aufwendungen ist und als MPM qualifiziert.",
+      "Pro Kennzahl wird getrennt festgehalten, ob sie nach der RLAPM unter Bezug auf den angewendeten Rechnungslegungsstandard eine APM ist.",
+      "Das Ergebnis liegt als freigegebene Einstufungsliste vor und wird bei neuen Kennzahlen fortgeschrieben."
+     ]
+    },
+    {
+     "name": "RLAPM-Darstellungsprüfung je APM",
+     "change": "Die Einhaltung von IFRS 18 ersetzt die RLAPM-Prüfung nicht, weshalb Kennzeichnung, Überleitung, Hervorhebung, Vergleichsinformationen und Konsistenz weiterhin eigenständig kontrolliert werden müssen.",
+     "steps": [
+      "Das Reporting prüft für jede APM Definition und Kennzeichnung gegen die RLAPM-Anforderungen.",
+      "Es prüft, ob eine Überleitung vorhanden ist und ob die Hervorhebung der APM im Verhältnis zu den Rechnungslegungskennzahlen angemessen ist.",
+      "Es prüft Vergleichsinformationen und die Konsistenz der Berechnung über Berichtsperioden.",
+      "Das Ergebnis wird in einer Checkliste je Kennzahl dokumentiert."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Vorbereitung auf IFRS 18 für Geschäftsjahre ab 01.01.2027",
+     "change": "IFRS-Anwender müssen im Zuge der IFRS-18-Einführung bestehende APMs gegen die neuen Zwischensummen und Anforderungen abgleichen.",
+     "steps": [
+      "Das Rechnungswesen gleicht jede bestehende APM mit den neuen IFRS-18-Zwischensummen ab.",
+      "Es entscheidet, ob die Kennzahl weiterverwendet, angepasst oder aufgegeben wird.",
+      "Es plant die MPM-Anhangsangabe mit Berechnung und Überleitung rechtzeitig vor dem ersten betroffenen Abschluss."
+     ]
+    },
+    {
+     "name": "Erstellung veröffentlichter Finanzinformationen",
+     "change": "Kennzahlen, die sowohl MPM als auch APM sind, müssen zwei Anforderungssätzen genügen, was den Freigabeprozess für Berichte und Mitteilungen erweitert.",
+     "steps": [
+      "Der Freigabeprozess erhält einen Prüfschritt zur RLAPM-Konformität neben der IFRS-18-Prüfung.",
+      "Berechnung und Bezeichnung der Kennzahl werden zwischen Anhangsangabe und übriger Kommunikation abgestimmt.",
+      "Die Freigabe wird je Veröffentlichung dokumentiert."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Richtlinie zur Verwendung von Kennzahlen",
+     "change": "Interne Regeln zur Kennzahlenkommunikation sollten die getrennte Prüfung nach IFRS 18 und RLAPM abbilden, da die Mitteilung diese ausdrücklich verlangt.",
+     "steps": [
+      "Die Rechtsabteilung ergänzt die interne Richtlinie um die getrennte Einstufung als MPM und APM.",
+      "Sie legt Zuständigkeiten für Definition, Überleitung und Freigabe von Kennzahlen fest.",
+      "Sie verankert die Pflicht, bei Änderung des Rechnungslegungsstandards den APM-Status neu zu prüfen."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Rechnungswesen / Einkauf",
+     "detail": "Setzt IFRS 18 um, stellt MPM-Anhangsangaben auf und gleicht bestehende APMs ab.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Überwacht die RLAPM-Konformität der veröffentlichten Kennzahlen und die Kotierungspflichten.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Rechtsabteilung",
+     "detail": "Passt interne Richtlinien an und bewertet Auswirkungen auf Kotierungspflichten.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Interne Revision",
+     "detail": "Prüft Inventar, Einstufung und Freigabeprozess der Kennzahlen.",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originaldokument (PDF)",
+    "url": "https://www.ser-ag.com/dam/downloads/regulation/listing/communiques-six-exchange-regulation/ser202605-de.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-15",
+   "model": "sonnet",
+   "source": "PDF, 1 Quelle(n), 3677 Zeichen, gekürzt auf 3816",
+   "dropped": 0,
+   "tokens": 14785
+  }
+ },
  "chsnb-2026-11-30-nbg-sr-951-11-neue-fassung-gilt-ab-1-1-2027": {
   "h1": "Nationalbankgesetz (NBG, SR 951.11): Fassung ab 01.01.2027",
   "seo_title": "Nationalbankgesetz NBG Änderungen ab 01.01.2027",
