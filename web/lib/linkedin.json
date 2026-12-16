@@ -255,16 +255,20 @@
     "2026-12-16"
    ],
    "keys": [
-    "amla-crypto-report-assessing-ml-tf-risks-in-the-eu-crypto-assets-sector"
+    "amla-crypto-report-assessing-ml-tf-risks-in-the-eu-crypto-assets-sector",
+    "eba-eiopa-and-esma-designate-19-ict-third-party-providers-as-critical-based-on-t"
    ],
-   "hook": "Geldwäscherisiken bei Kryptowerten: Die AMLA legt eine EU-weite Risikobewertung vor.",
-   "folge": "Die CSSF weist auf den AMLA Crypto Report zu ML/TF-Risiken im EU-Kryptowertesektor hin. Fristen oder Pflichten nennt der Hinweis nicht, die Bewertung kann aber die Risikoanalyse zu Kryptowerten betreffen.",
-   "cover": "CSSF: Hinweis auf AMLA-Krypto-Bericht zu ML/TF",
-   "zeilen": [],
-   "frage": "Wie berücksichtigen Sie Kryptowerte heute in Ihrer geldwäscherechtlichen Risikoanalyse?",
-   "top": "amla-crypto-report-assessing-ml-tf-risks-in-the-eu-crypto-assets-sector",
+   "hook": "19 IKT-Dienstleister unter DORA-Aufsicht, darunter AWS, Microsoft und SAP.",
+   "folge": "Die ESAs haben 19 kritische IKT-Drittdienstleister nach DORA benannt; die EBA ist Lead Overseer. Institute mit Leistungen dieser Anbieter sollten die Einstufung in ihre IKT-Drittparteirisiko-Steuerung einbeziehen.",
+   "cover": "ESAs: 19 kritische IKT-Drittdienstleister unter DORA",
+   "zeilen": [
+    "CSSF: Hinweis auf AMLA-Krypto-Bericht zu ML/TF-Risiken im EU-Kryptosektor"
+   ],
+   "frage": "Wie stark fließt die CTPP-Einstufung Ihrer Dienstleister in Ihre IKT-Drittparteirisiko-Steuerung ein?",
+   "top": "eba-eiopa-and-esma-designate-19-ict-third-party-providers-as-critical-based-on-t",
    "kern": {
-    "amla-crypto-report-assessing-ml-tf-risks-in-the-eu-crypto-assets-sector": "Der AMLA Crypto Report bewertet die ML/TF-Risiken im EU-Kryptowertesektor; der CSSF-Hinweis nennt weder Adressaten noch Fristen."
+    "eba-eiopa-and-esma-designate-19-ict-third-party-providers-as-critical-based-on-t": "Die ESAs haben 19 IKT-Drittdienstleister als kritisch nach DORA benannt; Oracle EMEA Holdings und Digital Realty Trust ersetzen ab 2027 ihre Vorgänger.",
+    "amla-crypto-report-assessing-ml-tf-risks-in-the-eu-crypto-assets-sector": "Die CSSF verweist auf den AMLA-Krypto-Bericht zur Bewertung der ML/TF-Risiken im EU-Kryptowertesektor; weitere Angaben liegen nicht vor."
    },
    "doppelt": [],
    "fmt": 5,

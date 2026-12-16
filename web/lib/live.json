@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T11:43:37Z",
+  "generated_at": "2026-12-16T13:37:52Z",
   "updates": {
     "bcbs": [
       {
@@ -3471,6 +3471,27 @@
         },
         "url": "https://www.cssf.lu/en/Document/circular-iml-94-112/",
         "imp": "low"
+      }
+    ],
+    "doraoversight": [
+      {
+        "d": "16.12.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "esma.europa.eu",
+        "ti": {
+          "de": "ESAs benennen 19 kritische IKT-Drittdienstleister nach DORA (Designation 2026)",
+          "en": "EBA, EIOPA and ESMA designate 19 ICT third-party providers as critical under DORA (2026 designation)"
+        },
+        "sl": "eba-eiopa-and-esma-designate-19-ict-third-party-providers-as-critical-based-on-t",
+        "s": {
+          "de": "EBA, EIOPA und ESMA haben gemeinsam ihre jährliche Liste kritischer IKT-Drittdienstleister (CTPPs) nach dem Digital Operational Resilience Act (DORA) veröffentlicht. Insgesamt 19 Anbieter wurden als kritisch für die Tätigkeiten von Finanzunternehmen in der EU eingestuft, darunter Accenture, Amazon Web Services EMEA, Bloomberg, Capgemini, Colt Technology Services, Deutsche Telekom, Digital Realty Trust, Equinix (EMEA), Fidelity National Information Services, Google Cloud EMEA, IBM, Kyndryl, LSEG Data and Risk, Microsoft Ireland Operations, NTT DATA, Oracle EMEA Holdings, Orange, SAP und Tata Consultancy Services.\n\nEs ist die zweite jährliche Designation unter DORA. Gegenüber der Designation 2025 gab es zwei Anpassungen, um den Umfang der CTPP-Tätigkeiten im EU-Finanzsektor besser abzubilden: Oracle EMEA Holdings Limited wird ab 2027 designiert und ersetzt Oracle Nederland BV; Digital Realty Trust wird ab 2027 designiert und ersetzt InterXion HeadQuarters B.V. Die Designation beruht auf der in DORA festgelegten Methodik und auf den von Finanzunternehmen gemeldeten Informationsregistern (\"registers of information\"), die von den ESAs gemeinsam mit den zuständigen EU-Behörden ausgewertet wurden.\n\nDie 19 CTPPs unterliegen der Überwachung durch das Joint DORA Oversight der ESAs; die EBA ist Lead Overseer. Für Finanzunternehmen, die Leistungen dieser Anbieter nutzen, ist die Einstufung ein Anhaltspunkt für ihre IKT-Drittparteirisiko-Steuerung. Das Joint DORA Oversight wird 2027 wie 2026 mit den CTPPs im Austausch stehen und prüfen, ob und wie deren Risikomanagement- und Governance-Regelungen zur operationellen Resilienz des EU-Finanzsektors beitragen.",
+          "en": "EBA, EIOPA and ESMA have jointly published their annual list of critical ICT third-party service providers (CTPPs) under the Digital Operational Resilience Act (DORA). A total of 19 providers have been identified as critical to the activities of financial entities in the EU: Accenture, Amazon Web Services EMEA, Bloomberg, Capgemini, Colt Technology Services, Deutsche Telekom, Digital Realty Trust, Equinix (EMEA), Fidelity National Information Services, Google Cloud EMEA, IBM, Kyndryl, LSEG Data and Risk, Microsoft Ireland Operations, NTT DATA, Oracle EMEA Holdings, Orange, SAP and Tata Consultancy Services.\n\nThis is the second annual designation under DORA. Compared with the 2025 designation, two adjustments were made to better reflect the scope of CTPP activities in the EU financial sector: Oracle EMEA Holdings Limited is designated from 2027, replacing Oracle Nederland BV; Digital Realty Trust is designated from 2027, replacing InterXion HeadQuarters B.V. The designation follows the methodology set out in DORA and is based on the registers of information reported by financial entities, which the ESAs assessed in cooperation with EU competent authorities.\n\nThe 19 CTPPs will be subject to oversight by the ESAs' Joint DORA Oversight, with the EBA as Lead Overseer. For financial entities using services from these providers, the designation is a reference point for their ICT third-party risk management. As in 2026, the Joint DORA Oversight will engage with the CTPPs throughout 2027 and assess how and whether their risk management and governance arrangements contribute to the operational resilience of the EU financial sector."
+        },
+        "url": "https://www.esma.europa.eu/press-news/esma-news/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their",
+        "imp": "high"
       }
     ],
     "chsix": [
@@ -16172,6 +16193,15 @@
   },
   "praxis": [
     {
+      "d": "16.12.2026",
+      "ti": "Kronhorst Kredit GmbH: Bafin ermittelt gegen Betreiberin mehrerer Websites",
+      "auth": "BaFin",
+      "src": "bafin.de",
+      "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Verbrauchermitteilung/unerlaubte/2026/meldung_2026_12_16_kronhorst_kredit_gmbh.html",
+      "cat": "massnahme",
+      "sum": "Die Finanzaufsicht Bafin warnt vor Angeboten der „Kronhorst Kredit GmbH“, Betreiberin der Websites kronhorst(.)com, kronhorst-kredit(.)de sowie kronhorst-online(.)de. Die Verantwortlichen werden nicht von der Bafin beaufsichtigt."
+    },
+    {
       "d": "15.12.2026",
       "ti": "Shinhan Bank Europe GmbH muss ordnungsgemäße Geschäftsorganisation sicherstellen",
       "auth": "BaFin",
@@ -17209,15 +17239,6 @@
       "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Verbrauchermitteilung/unerlaubte/2026/meldung_2026_11_11_kapitum_com.html",
       "cat": "massnahme",
       "sum": "Die Finanzaufsicht Bafin warnt vor Angeboten auf der Website kapitum(.)com. Es besteht der Verdacht, dass die Betreiber unter dem Namen Kapitum Finance in Deutschland ohne Erlaubnis Bankgeschäfte in Form von Kreditvergaben betreiben"
-    },
-    {
-      "d": "11.11.2026",
-      "ti": "davoripro(.)com: Bafin warnt vor Website",
-      "auth": "BaFin",
-      "src": "bafin.de",
-      "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Verbrauchermitteilung/unerlaubte/2026/meldung_2026_11_11_davoripro.html",
-      "cat": "massnahme",
-      "sum": "Die Finanzaufsicht Bafin warnt vor Angeboten auf der Website davoripro(.)com. Nach Erkenntnissen der Bafin werden dort ohne Erlaubnis Finanz- und Wertpapierdienstleistungen sowie Kryptowerte-Dienstleistungen angeboten."
     }
   ]
 }
