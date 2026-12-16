@@ -249,6 +249,26 @@
    "doppelt": [],
    "fmt": 5,
    "model": "google/gemini-2.5-flash"
+  },
+  "2026-12-17": {
+   "window": [
+    "2026-12-16"
+   ],
+   "keys": [
+    "amla-crypto-report-assessing-ml-tf-risks-in-the-eu-crypto-assets-sector"
+   ],
+   "hook": "Geldwäscherisiken bei Kryptowerten: Die AMLA legt eine EU-weite Risikobewertung vor.",
+   "folge": "Die CSSF weist auf den AMLA Crypto Report zu ML/TF-Risiken im EU-Kryptowertesektor hin. Fristen oder Pflichten nennt der Hinweis nicht, die Bewertung kann aber die Risikoanalyse zu Kryptowerten betreffen.",
+   "cover": "CSSF: Hinweis auf AMLA-Krypto-Bericht zu ML/TF",
+   "zeilen": [],
+   "frage": "Wie berücksichtigen Sie Kryptowerte heute in Ihrer geldwäscherechtlichen Risikoanalyse?",
+   "top": "amla-crypto-report-assessing-ml-tf-risks-in-the-eu-crypto-assets-sector",
+   "kern": {
+    "amla-crypto-report-assessing-ml-tf-risks-in-the-eu-crypto-assets-sector": "Der AMLA Crypto Report bewertet die ML/TF-Risiken im EU-Kryptowertesektor; der CSSF-Hinweis nennt weder Adressaten noch Fristen."
+   },
+   "doppelt": [],
+   "fmt": 5,
+   "model": "google/gemini-2.5-flash"
   }
  }
 }
