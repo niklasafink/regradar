@@ -9638,6 +9638,25 @@
      "Die Geldwäscheprävention bewertet für die gestrichenen Staaten das Länderrisiko selbst. Sie entscheidet, ob eine erhöhte Einstufung nach institutseigener Bewertung bestehen bleibt.",
      "Die Geldwäscheprävention ersetzt in den Arbeitsanweisungen namentliche Länderlisten durch einen Verweis auf die jeweils geltende EU-Liste."
     ]
+   },
+   {
+    "slug": "cssfaml-2026-12-17-planned-2027-aml-cft-data-collection",
+    "status": "final",
+    "package": "Direkte Aufsicht durch die AMLA und Mitwirkung an Datenerhebungen",
+    "obligations": [
+     "Die Erhebung für 2026 läuft 2027 in zwei Phasen. Institute mit einer CSSF-Mitteilung zur vorläufigen Erfüllung der Voraussetzungen für die direkte AMLA-Aufsicht erhalten die AMLA-Risikodatenerhebung und den Identifizierungsfragebogen am 15.02.2027 und liefern bis 31.03.2027. Alle übrigen beaufsichtigten Institute starten am 15.04.2027 und liefern bis 31.05.2027.",
+     "Den Identifizierungsfragebogen füllen grundsätzlich nur Institute aus, die 2026 als meldendes Institut (DROE) identifiziert wurden. Zahlungsinstitute, E-Geld-Institute und Kryptowerte-Dienstleister ohne Kreditinstitutsstatus reichen ihn unabhängig vom DROE-Status ein.",
+     "Das meldende Institut füllt den Fragebogen für alle Unternehmen seiner Gruppe aus und trägt dafür die Verantwortung. Die Daten der Gruppenunternehmen müssen deshalb gruppenweit zugeliefert werden.",
+     "Zusätzlich zu den AMLA-Erhebungen verlangt die CSSF ab 15.04.2027 einen überarbeiteten Aufsichtsfragebogen mit eigenen Datenpunkten. Fondsmanager und Fonds melden diese Punkte stattdessen im jährlichen SRRC-Bericht bis 31.05.2027. Die Meldung läuft über eDesk, Kreditinstitute und die meisten anderen Institute melden im XBRL-Format.",
+     "Ausfüllen müssen den Fragebogen der Compliance-Verantwortliche oder der Verantwortliche für die Geldwäschekontrolle, beide mit eDesk-Account und LuxTrust-Authentifizierung. Die Einreichung kann delegiert werden, die Verantwortung bleibt bei ihnen."
+    ],
+    "steps": [
+     "Compliance klärt, ob eine CSSF-Mitteilung zur AMLA-Aufsicht vorliegt, und ordnet das Institut der ersten oder zweiten Phase zu. Daraus leitet sie einen internen Zeitplan mit Puffer vor dem 31.03.2027 und dem 31.05.2027 ab.",
+     "Compliance und IT legen fest, aus welchen Systemen die Daten für 2026 stammen, und erzeugen die Meldungen im vorgeschriebenen Format. Vor der Einreichung prüft Compliance die Plausibilität gegen den Fragebogen 2025.",
+     "Das meldende Institut einer Gruppe holt von jedem Gruppenunternehmen bis zu einem internen Stichtag die Daten ein und dokumentiert die Vollständigkeitsprüfung je Unternehmen.",
+     "IT und Compliance stellen sicher, dass die Verantwortlichen und Delegierten eDesk-Accounts mit gültiger LuxTrust-Authentifizierung haben. Fehlende Zugänge beantragen sie vor dem 15.02.2027.",
+     "Fondsmanager planen die SRRC-Abgabe zum 31.05.2027 ein und verfolgen das angekündigte CSSF-Update. Compliance hält Delegationen schriftlich fest."
+    ]
    }
   ],
   "processed": [
@@ -9659,7 +9678,8 @@
    "cssfaml-2026-11-27-public-consultation-by-amla-on-the-methodology-for-setting-aml-cft-fines",
    "gwg-2026-12-07-commission-updates-list-of-high-risk-third-countries-in-support-of-international",
    "gwg-2026-12-10-abwarten-ist-keine-option",
-   "cssfaml-2026-12-16-amla-crypto-report-assessing-ml-tf-risks-in-the-eu-crypto-assets-sector"
+   "cssfaml-2026-12-16-amla-crypto-report-assessing-ml-tf-risks-in-the-eu-crypto-assets-sector",
+   "cssfaml-2026-12-17-planned-2027-aml-cft-data-collection"
   ],
   "summary": [
    "Die Verordnung gilt allgemein ab dem 10.07.2027. Die Bank braucht Compliance-Manager, Geldwäschebeauftragten, ausreichende Ressourcen, eine unternehmensweite Risikobewertung und ein schriftliches, geprüftes Regelwerk. Schulungen, Mitarbeiterprüfungen, Konfliktverfahren, Hinweisgeberkanäle und gegebenenfalls Gruppenvorgaben einschließlich Drittlandseinheiten gehören dazu.",

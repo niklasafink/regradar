@@ -42982,6 +42982,340 @@
    "tokens": 11921
   }
  },
+ "cssfaml-2026-12-17-planned-2027-aml-cft-data-collection": {
+  "h1": "CSSF: Geplante AML/CFT-Datenerhebung 2027 für AMLA und CSSF",
+  "seo_title": "AML/CFT-Datenerhebung 2027 CSSF und AMLA",
+  "meta_description": "CSSF erhebt 2027 AML/CFT-Daten für AMLA und Aufsicht in zwei Phasen: Q1 ab 15.02.2027, Q2 ab 15.04.2027, Abgabe spätestens 31.05.2027.",
+  "lead": "Die CSSF erhebt 2027 die standardisierten AML/CFT-Daten 2026 für die AMLA und für eigene Aufsichtszwecke in zwei Phasen. Betroffen sind alle von der CSSF beaufsichtigten Unternehmen, die erste Phase startet am 15.02.2027.",
+  "aka": [
+   "AMLA Risk assessment data collection 2027",
+   "AMLA Questionnaire on the identification of obliged entities",
+   "CSSF AML/CFT Fragebogen 2027",
+   "DROE Fragebogen AMLA",
+   "eDesk AML/CFT Meldung 2027"
+  ],
+  "summary": "Die CSSF erhebt die standardisierten AML/CFT-Daten 2026 in zwei Phasen im Jahr 2027, sowohl für die AMLA als auch für eigene Aufsichtszwecke[1].\n\nQ1-Phase: Für Unternehmen, die von der CSSF eine Mitteilung über die vorläufige Erfüllung der Voraussetzungen für die direkte AMLA-Aufsicht erhalten haben, starten am 15.02.2027 die AMLA „Risk assessment data collection“ und der AMLA „Questionnaire on the identification of obliged entities“. Abgabefrist ist der 31.03.2027[1].\n\nDen Fragebogen zur Identifizierung der Verpflichteten füllen grundsätzlich nur Unternehmen aus, die 2026 als Designated Reporting Obliged Entity (DROE) identifiziert wurden. Zahlungsinstitute, E-Geld-Institute und Kryptowerte-Dienstleister, die keine Kreditinstitute sind, müssen ihn unabhängig vom DROE-Status einreichen. Die DROE füllt ihn für alle Unternehmen ihrer Gruppe nach Art. 2 Abs. 1 Nr. 41 AMLR aus[1].\n\nQ2-Phase: Am 15.04.2027 startet die AMLA Risk assessment data collection für alle beaufsichtigten Unternehmen, außer für Unternehmen, die sie in Q1 erledigt haben, und die meisten Spezialisierten PFS. Der Identifizierungsfragebogen startet für alle Zahlungsinstitute, E-Geld-Institute und Kryptowerte-Dienstleister (keine Kreditinstitute), soweit nicht schon in Q1 erledigt. Abgabefrist für alle Einreichungen ist der 31.05.2027[1].\n\nFür die eigene Aufsicht erhebt die CSSF zusätzliche Datenpunkte: Fondsmanager und Fonds über den SRRC-Bericht (Abgabe 31.05.2027), alle übrigen Unternehmen über einen überarbeiteten CSSF-Fragebogen ab 15.04.2027. Ausfüllen muss ihn der RC oder RR, beide brauchen einen eDesk-Account mit LuxTrust-Authentifizierung[1].",
+  "overview": [
+   "Die CSSF kündigt an, die standardisierten AML/CFT-Daten für das Jahr 2026 im Jahr 2027 in einer Erhebungskampagne mit zwei getrennten Phasen einzuholen. Die Daten dienen der AMLA und der eigenen Aufsicht der CSSF[1]. Die AMLA-Erhebungen bestehen aus der „Risk assessment data collection“ und dem „Questionnaire on the identification of obliged entities“[1].",
+   "Die Q1-Phase richtet sich an Unternehmen, die nach Mitteilung der CSSF die Voraussetzungen für die direkte AMLA-Aufsicht vorläufig erfüllen (Verordnung (EU) 2024/1620, AMLAR) und deshalb für die periodische AMLA-Bewertung berücksichtigt werden[1]. In der Q2-Phase folgen alle übrigen Unternehmen sowie der CSSF-eigene Fragebogen bzw. der SRRC-Bericht[1]. Das Meldeformat hängt von der Institutsgruppe ab: xbrl nach EBA Reporting Framework 4.4 oder Excel, jeweils über eDesk[1]."
+  ],
+  "facts": [
+   {
+    "label": "Q1-Phase",
+    "value": "Start 15.02.2027, Abgabe bis 31.03.2027 [1]"
+   },
+   {
+    "label": "Q2-Phase",
+    "value": "Start 15.04.2027, Abgabe bis 31.05.2027 für alle Einreichungen [1]"
+   },
+   {
+    "label": "SRRC-Bericht",
+    "value": "Abgabe 31.05.2027 für Fondsmanager und Fonds, erstmals für 2027 [1]"
+   },
+   {
+    "label": "Meldeformat",
+    "value": "EBA Reporting Framework 4.4 (xbrl) oder Excel, über eDesk [1]"
+   },
+   {
+    "label": "Verantwortlich",
+    "value": "RC oder RR, Delegation der Einreichung in eDesk möglich [1]"
+   },
+   {
+    "label": "Zugang",
+    "value": "eDesk-Account mit LuxTrust-Authentifizierung [1]"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Banken",
+    "note": "Kreditinstitute: Q2, xbrl über eDesk",
+    "detail": "Kreditinstitute melden die AMLA Risk assessment data collection in Q2 per xbrl, sofern sie nicht in Q1 erfasst sind, und den CSSF-Fragebogen.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Wertpapierfirmen",
+    "note": "Q2, xbrl über eDesk",
+    "detail": "Wertpapierfirmen melden in Q2 nach EBA Reporting Framework 4.4 und reichen den CSSF-Fragebogen über eDesk ein.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Zahlungs-/E-Geld",
+    "note": "Auch Identifizierungsfragebogen, unabhängig DROE",
+    "detail": "Zahlungsinstitute, E-Geld-Institute und Kryptowerte-Dienstleister (keine Kreditinstitute) müssen den Identifizierungsfragebogen immer einreichen.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Fondsmanager",
+    "note": "Excel in Q2, Datenpunkte im SRRC-Bericht",
+    "detail": "Investmentfondsmanager, registrierte AIFM, Zweigniederlassungen, SIAG, FIAAG und Fonds ohne Manager melden per Excel und im SRRC-Bericht bis 31.05.2027.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Spezialisierte PFS",
+    "note": "Meist ausgenommen von AMLA-Erhebung",
+    "detail": "Die meisten PFS sind von der AMLA Risk assessment data collection ausgenommen. PFS nach Art. 26, 27, 28-4 LSF und POST Luxembourg gelten als Finanzinstitute nach AMLR.",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Q1-Phase",
+    "title": "AMLA-Erhebungen für Unternehmen im AMLA-Fokus",
+    "text": "Unternehmen mit CSSF-Mitteilung zur vorläufigen Erfüllung der Voraussetzungen für die direkte AMLA-Aufsicht erhalten am 15.02.2027 die AMLA Risk assessment data collection und den Identifizierungsfragebogen. Abgabe bis 31.03.2027. Das Format basiert auf EBA Reporting Framework 4.4 (xbrl) über eDesk[1]."
+   },
+   {
+    "ref": "Q1-Phase",
+    "title": "Identifizierungsfragebogen: DROE und Ausnahmen",
+    "text": "Den Fragebogen füllen nur Unternehmen aus, die in der Erhebung 2026 als DROE identifiziert wurden. Zahlungsinstitute, E-Geld-Institute und Kryptowerte-Dienstleister (keine Kreditinstitute) reichen ihn unabhängig vom DROE-Status ein[1]."
+   },
+   {
+    "ref": "Art. 2 Abs. 1 Nr. 41 AMLR",
+    "title": "Verantwortung der DROE für die Gruppe",
+    "text": "Die DROE ist dafür verantwortlich, den Fragebogen für alle Unternehmen ihrer Gruppe im Sinne von Art. 2 Abs. 1 Nr. 41 der Verordnung (EU) 2024/1624 korrekt auszufüllen. Gruppenweite Datenzulieferung ist daher nötig[1]."
+   },
+   {
+    "ref": "Q2-Phase",
+    "title": "AMLA Risk assessment data collection für alle",
+    "text": "Am 15.04.2027 startet die Erhebung für alle beaufsichtigten Unternehmen, außer Q1-Teilnehmer und die meisten Spezialisierten PFS. Kreditinstitute, Wertpapierfirmen, Zahlungs- und E-Geld-Institute, Kryptowerte-Dienstleister, einige PFS und Zentralverwahrer melden in xbrl (EBA Reporting Framework 4.4) über eDesk[1]."
+   },
+   {
+    "ref": "Q2-Phase",
+    "title": "Excel-Format für Fondsmanager und Fonds",
+    "text": "Zugelassene Investmentfondsmanager, registrierte AIFM, Luxemburger Zweigniederlassungen, SIAG, FIAAG und Fonds ohne benannten Manager melden im Excel-Format über eDesk[1]."
+   },
+   {
+    "ref": "Q2-Phase",
+    "title": "Identifizierungsfragebogen in Q2",
+    "text": "Am 15.04.2027 startet der Fragebogen für alle Zahlungsinstitute, E-Geld-Institute und Kryptowerte-Dienstleister (keine Kreditinstitute), außer für Unternehmen, die ihn in Q1 abgeschlossen haben. Format: xbrl über eDesk[1]."
+   },
+   {
+    "ref": "SRRC-Bericht",
+    "title": "CSSF-Datenpunkte für Fondsmanager und Fonds",
+    "text": "Für Fondsmanager, registrierte AIFM, Zweigniederlassungen, SIAG, FIAAG und Fonds ohne Manager sind die Datenpunkte im jährlichen SRRC-Bericht über eDesk enthalten. Abgabe am 31.05.2027, erstmals für 2027. Weitere Informationen folgen in einem CSSF-Update[1]."
+   },
+   {
+    "ref": "CSSF-Fragebogen",
+    "title": "Überarbeiteter CSSF-Fragebogen",
+    "text": "Alle übrigen Unternehmen erhalten am 15.04.2027 einen neuen CSSF-Fragebogen über eDesk. Er beruht auf dem Fragebogen 2025 (Referenzdaten 2024) und enthält nur Datenpunkte, die nicht in den AMLA-Fragebögen stehen und für die CSSF-Aufsicht als wesentlich gelten[1]."
+   },
+   {
+    "ref": "Zuständigkeit und Zugang",
+    "title": "RC/RR und eDesk-Account",
+    "text": "Ausfüllen müssen RC oder RR nach Art. 1 Abs. 1 CSSF-Verordnung 12-02. Die Einreichung kann in eDesk delegiert werden, die Verantwortung bleibt bei RC bzw. RR. Beide brauchen einen eDesk-Account mit LuxTrust-Authentifizierung[1]."
+   }
+  ],
+  "todos": [
+   "Prüfen, ob eine CSSF-Mitteilung zur vorläufigen AMLA-Eignung vorliegt und damit die Q1-Frist 31.03.2027 gilt.",
+   "Klären, ob das Unternehmen 2026 als DROE identifiziert wurde oder Zahlungs-, E-Geld- bzw. Kryptowerte-Dienstleister ist und den Identifizierungsfragebogen einreichen muss.",
+   "eDesk-Accounts mit LuxTrust-Authentifizierung für RC oder RR und mögliche Delegierte frühzeitig sicherstellen.",
+   "Datenquellen für das Referenzjahr 2026 sammeln und den Fragebogen 2025 (Referenzdaten 2024) als Vorlage nutzen."
+  ],
+  "timeline": [
+   {
+    "date": "17.12.2026",
+    "label": "Meldung CSSF Datenerhebung 2027",
+    "kind": "kern"
+   },
+   {
+    "date": "15.02.2027",
+    "label": "Start Q1-Phase",
+    "kind": "schritt"
+   },
+   {
+    "date": "31.03.2027",
+    "label": "Frist Q1-Phase",
+    "kind": "frist"
+   },
+   {
+    "date": "15.04.2027",
+    "label": "Start Q2-Phase, CSSF-Fragebogen",
+    "kind": "schritt"
+   },
+   {
+    "date": "31.05.2027",
+    "label": "Frist Q2 und SRRC-Bericht",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Einleitung",
+    "items": [
+     "Die CSSF will die standardisierten AML/CFT-Daten 2026 für die AMLA und eigene Aufsichtszwecke erheben[1].",
+     "Die Kampagne läuft in zwei getrennten Phasen im Jahr 2027[1]."
+    ]
+   },
+   {
+    "heading": "Q1 Phase",
+    "items": [
+     "Erfasst sind Unternehmen mit CSSF-Mitteilung zur vorläufigen Erfüllung der Voraussetzungen für die direkte AMLA-Aufsicht (AMLAR)[1].",
+     "Start der Risk assessment data collection und des Identifizierungsfragebogens am 15.02.2027, Abgabe bis 31.03.2027[1].",
+     "Den Identifizierungsfragebogen füllen nur 2026 identifizierte DROE aus, Zahlungsinstitute, E-Geld-Institute und Kryptowerte-Dienstleister immer[1].",
+     "Die DROE füllt ihn für alle Gruppenunternehmen nach Art. 2 Abs. 1 Nr. 41 AMLR aus[1].",
+     "Format: EBA Reporting Framework 4.4 (xbrl) über eDesk[1]."
+    ]
+   },
+   {
+    "heading": "Q2 Phase: AMLA Risk assessment data collection",
+    "items": [
+     "Start am 15.04.2027 für alle beaufsichtigten Unternehmen, außer Q1-Teilnehmer und die meisten Spezialisierten PFS[1].",
+     "PFS nach Art. 26, 27 und 28-4 LSF sowie POST Luxembourg gelten als Finanzinstitute nach AMLR[1].",
+     "Kreditinstitute, Wertpapierfirmen, Zahlungs- und E-Geld-Institute, Kryptowerte-Dienstleister, einige PFS und Zentralverwahrer melden in xbrl[1].",
+     "Fondsmanager, registrierte AIFM, Zweigniederlassungen, SIAG, FIAAG und Fonds ohne Manager melden in Excel[1]."
+    ]
+   },
+   {
+    "heading": "Q2 Phase: Questionnaire on the identification of obliged entities",
+    "items": [
+     "Start am 15.04.2027 für alle Zahlungsinstitute, E-Geld-Institute und Kryptowerte-Dienstleister (keine Kreditinstitute)[1].",
+     "Ausgenommen sind Unternehmen, die ihn schon in Q1 abgeschlossen haben[1].",
+     "Format: xbrl nach EBA Reporting Framework 4.4 über eDesk[1]."
+    ]
+   },
+   {
+    "heading": "CSSF Questionnaire und Datenpunkte für die AML/CFT-Aufsicht",
+    "items": [
+     "Fondsmanager und Fonds liefern die Datenpunkte im SRRC-Bericht, Abgabe 31.05.2027, erstmals für 2027[1].",
+     "Alle übrigen Unternehmen erhalten am 15.04.2027 einen überarbeiteten CSSF-Fragebogen über eDesk[1].",
+     "Er beruht auf dem Fragebogen 2025 (Referenzdaten 2024) und enthält nur Datenpunkte außerhalb der AMLA-Fragebögen[1].",
+     "Einreichung über eDesk für Kreditinstitute, Wertpapierfirmen, Zahlungs- und E-Geld-Institute, Kryptowerte-Dienstleister, Spezialisierte PFS und Zentralverwahrer[1].",
+     "Frist der Q2-Phase: 31.05.2027 für alle Einreichungen[1]."
+    ]
+   },
+   {
+    "heading": "Zuständigkeit und technischer Zugang",
+    "items": [
+     "Ausfüllen müssen RC oder RR gemäß Art. 1 Abs. 1 CSSF-Verordnung 12-02 vom 14.12.2012, geändert durch Verordnung 20-05 vom 14.08.2020[1].",
+     "Die Einreichung kann in eDesk an Mitarbeitende oder Dritte delegiert werden, die Letztverantwortung bleibt bei RC bzw. RR[1].",
+     "Beide benötigen einen eDesk-Account mit LuxTrust-Authentifizierung. Die CSSF bittet alle beaufsichtigten Unternehmen, ihn vorab sicherzustellen[1].",
+     "Details stehen im „eDesk – Authentication – User Guide“ auf der eDesk-Startseite[1]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Wer muss in der Q1-Phase melden?",
+    "a": "Unternehmen mit CSSF-Mitteilung über die vorläufige Erfüllung der Voraussetzungen für die direkte AMLA-Aufsicht. Start 15.02.2027, Frist 31.03.2027[1]."
+   },
+   {
+    "q": "Wer muss den Identifizierungsfragebogen ausfüllen?",
+    "a": "Grundsätzlich 2026 identifizierte DROE. Zahlungsinstitute, E-Geld-Institute und Kryptowerte-Dienstleister (keine Kreditinstitute) immer, unabhängig vom DROE-Status[1]."
+   },
+   {
+    "q": "Wer füllt die Erhebungen aus und was wird technisch benötigt?",
+    "a": "Der RC oder RR trägt die Verantwortung; die Einreichung kann in eDesk delegiert werden. Nötig ist ein eDesk-Account mit LuxTrust-Authentifizierung[1]."
+   },
+   {
+    "q": "Bis wann sind die Q2-Daten abzugeben?",
+    "a": "Die Frist ist der 31.05.2027 für alle Einreichungen aller Unternehmen, einschließlich SRRC-Bericht[1]."
+   }
+  ],
+  "impact": "mittel",
+  "open_points": [
+   "Die Quelle nennt keine Details zum SRRC-Bericht; ein CSSF-Update dazu soll folgen.",
+   "Welche PFS als „einige“ bzw. „die meisten“ ein- oder ausgenommen sind, ergibt sich nur aus den Verweisen auf Art. 26, 27, 28-4 LSF; eine abschließende Liste fehlt.",
+   "Die Quelle nennt keine Sanktionen oder Folgen bei verspäteter Einreichung."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Datenqualitätskontrolle für AMLA-Meldungen 2026",
+     "change": "Die AMLA Risk assessment data collection und der Identifizierungsfragebogen verlangen standardisierte Daten für 2026 im xbrl-Format nach EBA Reporting Framework 4.4 beziehungsweise in Excel, sodass Daten vor Abgabe auf Vollständigkeit und Konsistenz zu kontrollieren sind[1].",
+     "steps": [
+      "Compliance legt fest, aus welchen Quellsystemen jeder Datenpunkt für das Referenzjahr 2026 stammt, und dokumentiert die Zuordnung je Fragebogen.",
+      "Compliance führt vor dem Start am 15.02.2027 bzw. 15.04.2027 einen Probeabzug durch und gleicht die Werte mit dem Fragebogen 2025 ab.",
+      "Der RC oder RR erhält vor Einreichung ein Vier-Augen-Protokoll über die Plausibilitätsprüfung der gemeldeten Werte.",
+      "Die Interne Revision prüft stichprobenartig nach Abgabe, ob eingereichte Werte mit den Quelldaten übereinstimmen."
+     ]
+    },
+    {
+     "name": "Gruppenabdeckung des Identifizierungsfragebogens durch die DROE",
+     "change": "Die DROE muss den Fragebogen für alle Unternehmen ihrer Gruppe nach Art. 2 Abs. 1 Nr. 41 AMLR korrekt ausfüllen und trägt dafür die Verantwortung[1].",
+     "steps": [
+      "Die DROE erstellt eine Liste aller Gruppenunternehmen nach der AMLR-Definition und gleicht sie mit dem Ergebnis der Erhebung 2026 ab.",
+      "Jedes Gruppenunternehmen benennt eine Ansprechperson, die Daten bis zu einem festgelegten internen Stichtag vor dem 31.03.2027 liefert.",
+      "Die DROE dokumentiert die Vollständigkeitsprüfung je Gruppenunternehmen vor der Einreichung."
+     ]
+    },
+    {
+     "name": "Zugriffskontrolle eDesk mit LuxTrust",
+     "change": "RC, RR und Delegierte benötigen einen eDesk-Account mit LuxTrust-Authentifizierung, und die CSSF bittet um frühzeitige Sicherstellung, um Verbindungsprobleme zu vermeiden[1].",
+     "steps": [
+      "IT erfasst, welche Personen einen eDesk-Account mit LuxTrust-Zertifikat besitzen und welche Gültigkeit die Zertifikate haben.",
+      "Compliance beantragt fehlende Accounts und führt vor dem 15.02.2027 einen Anmeldetest durch.",
+      "Der RC oder RR dokumentiert Delegationen in eDesk und behält die Letztverantwortung."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Terminplanung und Einreichung der Erhebungen 2027",
+     "change": "Je nach Institutsgruppe gelten Q1 (31.03.2027) oder Q2 (31.05.2027), mit Start am 15.02.2027 bzw. 15.04.2027, und teils mehrere parallele Erhebungen[1].",
+     "steps": [
+      "Compliance stellt fest, ob eine Mitteilung der CSSF zur AMLA-Eignung vorliegt, und ordnet das Unternehmen Q1 oder Q2 zu.",
+      "Compliance erstellt einen Zeitplan mit internen Fristen vor 31.03.2027 und 31.05.2027.",
+      "Fondsmanager planen die SRRC-Abgabe zum 31.05.2027 ein und beobachten das angekündigte CSSF-Update.",
+      "Compliance archiviert Einreichungsbestätigungen aus eDesk."
+     ]
+    },
+    {
+     "name": "Bestimmung des Meldeformats und Umfangs",
+     "change": "Format und Umfang unterscheiden sich nach Institutsart: xbrl, Excel, SRRC-Bericht oder CSSF-Fragebogen[1].",
+     "steps": [
+      "Compliance ordnet das Unternehmen einer Kategorie der Quelle zu, etwa Kreditinstitut, Fondsmanager oder PFS.",
+      "Bei PFS klärt Compliance anhand der Lizenz nach Art. 26, 27 oder 28-4 LSF, ob die AMLA-Erhebung entfällt.",
+      "Das Ergebnis wird je Unternehmen als Meldematrix festgehalten."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "AML/CFT-Richtlinie und Zuständigkeitsregelung RC/RR",
+     "change": "Die Quelle stellt klar, dass die Verantwortung für die Erhebungen bei RC bzw. RR bleibt, auch wenn die Einreichung delegiert wird[1].",
+     "steps": [
+      "Compliance ergänzt die Verfahrensanweisung um die Zuständigkeit von RC/RR für die jährlichen Datenerhebungen.",
+      "Delegationen in eDesk werden schriftlich festgehalten, inklusive Name und Umfang.",
+      "Der Vorstand nimmt die aktualisierte Regelung zur Kenntnis."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "RC bzw. RR tragen die Verantwortung, koordinieren Daten und reichen ein.",
+     "workload": "hoch"
+    },
+    {
+     "name": "IT",
+     "detail": "Datenextraktion, xbrl/Excel-Erstellung, eDesk- und LuxTrust-Zugänge.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Interne Revision",
+     "detail": "Stichprobenprüfung der Datenqualität nach Abgabe.",
+     "workload": "gering"
+    },
+    {
+     "name": "Vorstand / Aufsichtsrat",
+     "detail": "Kenntnisnahme der Verantwortlichkeiten und Fristen.",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, cssf.lu",
+    "url": "https://www.cssf.lu/en/2026/12/planned-2027-aml-cft-data-collection/"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-17",
+   "model": "sonnet",
+   "source": "HTML, 1 Quelle(n), 10996 Zeichen, gekürzt auf 11097",
+   "dropped": 0,
+   "tokens": 20104
+  }
+ },
  "cssfict-2026-09-29-additional-cssf-operational-instructions-on-dora-major-ict-related-incident-repo": {
   "h1": "DORA-Vorfallmeldung: CSSF-Hinweise und ESA-Anweisungen (VO (EU) 2022/2554)",
   "seo_title": "DORA Incident Reporting: CSSF-Anweisungen 2026",
@@ -85134,6 +85468,345 @@
    "source": "HTML, 1 Quelle(n), 51052 Zeichen, gekürzt auf 51163",
    "dropped": 1,
    "tokens": 39599
+  }
+ },
+ "sanctions-2026-12-17-eu-adopts-22nd-package-of-sanctions-against-russia": {
+  "h1": "22. Sanktionspaket der EU gegen Russland: Krypto, Banken, Energie",
+  "seo_title": "22. Sanktionspaket Russland: Krypto und Banken",
+  "meta_description": "22. EU-Sanktionspaket gegen Russland: 64 weitere Finanzinstitute mit Transaktionsverbot, Krypto-Tool gegen Kirgisistan, Laufzeit 36 Monate.",
+  "lead": "Die EU-Mitgliedstaaten haben am 17.12.2026 das 22. Sanktionspaket gegen Russland angenommen. Es betrifft vor allem Banken, Zahlungs- und Krypto-Dienstleister sowie Unternehmen mit Russland-Bezug; Rechtstexte und Anwendungsbeginn stehen noch aus.",
+  "aka": [
+   "22. Russland-Sanktionspaket",
+   "22nd package of sanctions",
+   "Crypto anti-circumvention tool",
+   "Russland-Sanktionen Dezember 2026",
+   "Transaktionsverbot russische Banken"
+  ],
+  "summary": "Die Geltungsdauer aller Wirtschaftssanktionen gegen Russland wird von 12 auf 36 Monate verlängert. Neu gelistet mit Vermögenseinfrierung und Einreiseverbot werden 82 Personen und 81 Organisationen; insgesamt gibt es über 4.800 solche Listungen[1].\n\nBei den Finanzmaßnahmen kommen Transaktionsverbote für 64 weitere russische Finanzinstitute hinzu (über 160 insgesamt), einschließlich des Verbots von Finanznachrichtendiensten. Weitere sechs russische Banken werden eingefroren, vier Finanzakteure in Drittstaaten erhalten Transaktionsverbote[1].\n\nErstmals wird das Instrument gegen Umgehung im Kryptobereich aktiviert: Es gilt ein Transaktionsverbot für alle Krypto-Plattformen in Kirgisistan. Dazu kommen ein Transaktionsverbot für 19 Krypto- und Zahlungsplattformen in Russland und Drittstaaten, sieben gelistete Krypto-Mining-Unternehmen und eine geplante Liste von Wallet-Adressen[1].\n\nIm Energiesektor werden Dienstleistungen und Warenausfuhren mit Bezug zum russischen Energiesektor verboten, ebenso Einfuhr und Kauf von Raffinerieerzeugnissen aus russischem Heizöl oder Vakuumgasöl. 74 weitere Schiffe der Schattenflotte werden gelistet (über 735 insgesamt), und das Verbot maritimer Dienstleistungen erfasst in Russland versicherte Tanker[1].\n\nHandel und Sonstiges: neue Ausfuhr- und Transitverbote, eine Meldepflicht für Aluminiumoxid-Ausfuhren, 19 weitere Organisationen auf der Dual-Use-Liste, ein Verbot von Posten in Leitungsgremien russischer Unternehmen für EU-Bürger und die Aktivierung des Visaverbots für Kombattanten[1].",
+  "overview": [
+   "Die Europäische Kommission begrüßt die Annahme des 22. Sanktionspakets durch die Mitgliedstaaten. Das Paket erhöht den Druck auf Russland und verlängert die Geltungsdauer aller Wirtschaftssanktionen von 12 auf 36 Monate[1]. Schwerpunkte sind Finanz- und Kryptomaßnahmen, der Energiesektor samt Schattenflotte, Handels- und Umgehungsmaßnahmen sowie Luftfahrt, Sport, Kultur und Belarus[1].",
+   "Die Meldung ist eine Pressemitteilung der Kommission. Die Veröffentlichung im Amtsblatt wird laut Meldung bald erwartet[1]. Anwendungsbeginn, Artikel und Anhänge der Rechtsakte sind daher noch nicht bekannt. Institute können den Inhalt für die Planung nutzen, müssen aber die Rechtstexte abwarten."
+  ],
+  "facts": [
+   {
+    "label": "Datum der Meldung",
+    "value": "17.12.2026"
+   },
+   {
+    "label": "Geltungsdauer Wirtschaftssanktionen",
+    "value": "von 12 auf 36 Monate verlängert"
+   },
+   {
+    "label": "Neue Listungen",
+    "value": "82 Personen und 81 Organisationen (über 4.800 insgesamt)"
+   },
+   {
+    "label": "Transaktionsverbote Banken",
+    "value": "64 weitere russische Finanzinstitute (über 160 insgesamt)"
+   },
+   {
+    "label": "Schattenflotte",
+    "value": "74 weitere Schiffe (über 735 insgesamt)"
+   },
+   {
+    "label": "Krypto",
+    "value": "Plattformen in Kirgisistan; 19 Plattformen; 7 Mining-Unternehmen"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Banken",
+    "note": "Screening, Zahlungsverkehr, Gegenparteien",
+    "detail": "Transaktionsverbote für 64 Finanzinstitute, Einfrierung von sechs Banken und Verbot von Finanznachrichtendiensten wirken direkt auf Zahlungsverkehr und Screening.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Zahlungsdienstleister",
+    "note": "Transaktionsverbote für Plattformen",
+    "detail": "Zahlungsplattformen in Russland und Drittstaaten sowie Finanzakteure in Drittstaaten sind von Transaktionsverboten erfasst.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Krypto-Dienstleister",
+    "note": "Kirgisistan, Plattformen, Wallets",
+    "detail": "Transaktionsverbot für alle Krypto-Plattformen in Kirgisistan und 19 weitere Plattformen; Wallet-Liste soll folgen.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Versicherer",
+    "note": "Tanker, Energiebezug",
+    "detail": "Das Dienstleistungsverbot erfasst in Russland versicherte Tanker und energiebezogene Dienstleistungen.",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Allgemein",
+    "title": "Geltungsdauer von 12 auf 36 Monate",
+    "text": "Die Geltungsdauer aller Wirtschaftssanktionen wird von 12 auf 36 Monate verlängert[1]. Institute sollten ihre Planung für Sanktionsscreening und Kontrollen auf einen längeren Zeitraum ausrichten. Der genaue Rechtsrahmen steht erst mit den Rechtstexten fest."
+   },
+   {
+    "ref": "Listungen",
+    "title": "Neue Listungen von Personen und Organisationen",
+    "text": "82 Personen und 81 Organisationen werden mit Vermögenseinfrierung und Einreiseverbot belegt; die Gesamtzahl liegt über 4.800. Weitere 115 Listungen betreffen den militärisch-industriellen Komplex, darunter den Entwickler des Satellitensystems Rassvet. Neues Kriterium: Schlüsseltechnologien wie Quantencomputing. Screening-Listen müssen aktualisiert werden[1]."
+   },
+   {
+    "ref": "Finanzmaßnahmen",
+    "title": "Transaktionsverbote für russische Banken",
+    "text": "64 weitere russische Finanzinstitute erhalten ein Transaktionsverbot, insgesamt über 160. Die Maßnahme untersagt die Nutzung von Finanznachrichtendiensten. Sechs weitere russische Banken werden eingefroren. Vier Finanzakteure in Drittstaaten erhalten Transaktionsverbote, weil sie Sanktionen erheblich behindern oder an das russische SPFS-Nachrichtennetz anbinden[1]."
+   },
+   {
+    "ref": "Krypto",
+    "title": "Krypto-Instrument gegen Umgehung erstmals aktiviert",
+    "text": "Alle Krypto-Plattformen in Kirgisistan erhalten ein Transaktionsverbot, wegen systematischen und anhaltenden Versäumnisses, Krypto-Dienstleistungen und Umtausch oder Transfer zur Umgehung von EU-Sanktionen zu verhindern. Zusätzlich gilt ein Transaktionsverbot für 19 Krypto- und Zahlungsplattformen in Russland und Drittstaaten[1]."
+   },
+   {
+    "ref": "Krypto",
+    "title": "Mining-Unternehmen und Wallet-Liste",
+    "text": "Das Listungskriterium für Unternehmen, die Krypto-Infrastruktur in Russland entwickeln, wird erweitert; sieben Krypto-Mining-Unternehmen werden gelistet. Eine Liste von Wallet-Adressen im Zusammenhang mit gelisteten Personen und Organisationen soll veröffentlicht werden, um Compliance von Mitgliedstaaten und Unternehmen zu unterstützen[1]."
+   },
+   {
+    "ref": "Energie",
+    "title": "Infrastruktur, Energiedienstleistungen und Raffinerieprodukte",
+    "text": "Russische Häfen (Bukhta Sever, Petersberg Oil Terminal) und Raffinerien (Moscow, Omsk) erhalten Transaktionsverbote. Verboten sind Dienstleistungen und Warenausfuhren mit Bezug zum russischen Energiesektor sowie Einfuhr und Kauf von in Drittländern aus russischem Heizöl oder Vakuumgasöl gewonnenen Raffinerieerzeugnissen. 20 Akteure im Energiesektor werden gelistet. Die Sanktionen gegen die Raffinerie Kulevi entfallen[1]."
+   },
+   {
+    "ref": "Schattenflotte",
+    "title": "74 weitere Schiffe, Tanker, Unterstützer",
+    "text": "74 Schiffe erhalten Hafenzugangsverbot und Dienstleistungsverbot (über 735 insgesamt). Die Kriterien erfassen nun Schiffe, die raffiniertes Öl nach Russland liefern, und deren Unterstützer. 12 Unterstützer aus Russland, Chile, Komoren und VAE werden gelistet, darunter fünf Kapitäne. Das Verbot maritimer Dienstleistungen wird auf in Russland versicherte Tanker ausgeweitet. Einige Schiffe werden entlistet[1]."
+   },
+   {
+    "ref": "Handel",
+    "title": "Ausfuhr-, Transitverbote und Meldepflicht",
+    "text": "Neue Ausfuhrverbote und Beschränkungen: Drucksensoren, Festkondensatoren, Glycerin, Siliziumnitrid und -carbid, Quinylether, Nickelsuperlegierungen. Das Transitverbot über Russland wird auf energiebezogene Industriegüter ausgeweitet (z. B. Bohrrohre, Pumpen). EU-Unternehmen müssen Aluminiumoxid-Ausfuhren nach Russland melden. Zwei russische Edelmetallraffinerien werden gelistet[1]."
+   },
+   {
+    "ref": "Umgehung",
+    "title": "19 weitere Organisationen bei Dual-Use",
+    "text": "19 Organisationen kommen auf die Liste für verschärfte Ausfuhrbeschränkungen bei Dual-Use-Gütern und fortgeschrittenen Technologien: zwei in Russland, 17 in Drittstaaten (acht Türkiye, je drei Serbien und VAE, zwei Thailand, eine Indien)[1]."
+   },
+   {
+    "ref": "Luftfahrt",
+    "title": "Luftfahrtkennungen und neues Transaktionsverbot",
+    "text": "Kommerzielle Luftfahrtcodes dürfen nicht mehr an eingefrorene Luftfahrtunternehmen vergeben oder von ihnen genutzt werden; ICAO-Codes bleiben unberührt. Ein neues Transaktionsverbot trifft Stellen, die luftfahrtbezogene Maßnahmen untergraben, etwa durch Lieferung oder Reparatur von Flugzeugen[1]."
+   },
+   {
+    "ref": "Sonstiges",
+    "title": "Leitungsgremien, Visa, Sport, Kultur, Belarus",
+    "text": "Das Verbot von Posten in Leitungsgremien russischer Unternehmen gilt für politisch exponierte Personen und alle EU-Staatsangehörigen, mit verhältnismäßigen Ausnahmen. Das Visaverbot für Kombattanten tritt in Kraft. Sportmaßnahmen und Finanzierungsverbote für Sport- und Kulturverbände gelten; Belarus: drei Organisationen sowie ein Rüstungshersteller und sein Eigentümer werden gelistet[1]."
+   },
+   {
+    "ref": "Rechtsschutz",
+    "title": "Schutz von EU-Unternehmen",
+    "text": "Vier Organisationen im Zusammenhang mit Enteignungen von Tochterunternehmen von EU-Unternehmen erhalten ein Transaktionsverbot[1]. Neun Akteure wegen Verschleppung ukrainischer Kinder und zwei Organisationen wegen Getreidediebstahls werden ebenfalls erfasst[1]."
+   }
+  ],
+  "todos": [
+   "Screening-Listen und Zahlungsfilter nach Veröffentlichung der Rechtstexte um die neuen Listungen und Transaktionsverbote aktualisieren.",
+   "Krypto-Gegenparteien, Wallet-Adressen und Bezüge zu Kirgisistan auf Exposure prüfen und die angekündigte Wallet-Liste einarbeiten.",
+   "Bestehende Geschäfte mit Energie-, Schifffahrts-, Versicherungs- und Aluminiumoxid-Bezug auf neue Verbote und die Meldepflicht prüfen.",
+   "Amtsblatt-Veröffentlichung abwarten und Anwendungsbeginn sowie Übergangsfristen in der Umsetzungsplanung verankern."
+  ],
+  "timeline": [
+   {
+    "date": "23.07.2026",
+    "label": "21. Sanktionspaket",
+    "kind": "schritt",
+    "slug": "sanctions-2026-07-23-eu-adopts-21th-package-of-sanctions-against-russia"
+   },
+   {
+    "date": "25.11.2026",
+    "label": "Anhang IV VO 833/2014",
+    "kind": "schritt",
+    "slug": "sanctions-2026-11-25-verordnung-eu-2026-2632-des-rates-vom-25-november-2026-zur-aenderung-der-verordn"
+   },
+   {
+    "date": "17.12.2026",
+    "label": "22. Sanktionspaket",
+    "kind": "kern"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Einleitung und Gesamtbild",
+    "items": [
+     "Die Mitgliedstaaten haben das 22. Paket angenommen; die Geltungsdauer aller Wirtschaftssanktionen steigt von 12 auf 36 Monate[1].",
+     "82 Personen und 81 Organisationen werden mit Vermögenseinfrierung und Einreiseverbot belegt, insgesamt über 4.800[1].",
+     "Das Visaverbot für Kombattanten aus dem 21. Paket wird aktiviert; EU-Bürger dürfen keine Posten in Leitungsgremien russischer Unternehmen halten[1].",
+     "Entlistet werden Schiffe, die zur Compliance zurückkehrten, der Hafen Kulevi in Georgien und mehrere Banken in Drittstaaten[1]."
+    ]
+   },
+   {
+    "heading": "Energiemaßnahmen",
+    "items": [
+     "Transaktionsverbote für die Häfen Bukhta Sever und Petersberg Oil Terminal sowie die Raffinerien Moscow und Omsk[1].",
+     "74 Schiffe erhalten Hafenzugangs- und Dienstleistungsverbot, insgesamt über 735; Kriterien erfassen Lieferungen raffinierten Öls nach Russland[1].",
+     "12 Unterstützer aus Russland, Chile, Komoren und VAE werden gelistet, darunter fünf Kapitäne[1].",
+     "Dienstleistungs- und Ausfuhrverbot für den russischen Energiesektor; Verbot von Raffinerieerzeugnissen aus russischem Heizöl oder Vakuumgasöl; 20 Akteure gelistet[1]."
+    ]
+   },
+   {
+    "heading": "Finanzmaßnahmen",
+    "items": [
+     "Krypto-Instrument gegen Umgehung erstmals aktiviert: Transaktionsverbot für alle Krypto-Plattformen in Kirgisistan[1].",
+     "Transaktionsverbot für 19 Krypto- und Zahlungsplattformen in Russland und Drittstaaten; sieben Mining-Unternehmen gelistet[1].",
+     "Wallet-Adressliste im Zusammenhang mit Zielpersonen soll veröffentlicht werden[1].",
+     "64 russische Finanzinstitute mit Transaktionsverbot (über 160), Verbot von Finanznachrichtendiensten; sechs Banken eingefroren[1].",
+     "Vier Drittstaaten-Finanzakteure mit Transaktionsverbot wegen Sanktionsbehinderung oder SPFS-Anbindung[1]."
+    ]
+   },
+   {
+    "heading": "Militärisch-industrieller Komplex",
+    "items": [
+     "115 Listungen betreffen Rüstungsunternehmen, Direktoren und Umgehungsbeteiligte, darunter den Entwickler des Rassvet-Systems[1].",
+     "Neues Kriterium für Schlüsseltechnologien wie Quantencomputing[1]."
+    ]
+   },
+   {
+    "heading": "Handelsmaßnahmen und Umgehung",
+    "items": [
+     "Neue Ausfuhrverbote: Drucksensoren, Festkondensatoren, Glycerin, Siliziumnitrid und -carbid, Quinylether, Nickelsuperlegierungen[1].",
+     "Transitverbot über Russland auf energiebezogene Industriegüter ausgeweitet[1].",
+     "Meldepflicht für EU-Unternehmen bei Aluminiumoxid-Ausfuhren nach Russland; zwei Edelmetallraffinerien gelistet[1].",
+     "19 Organisationen auf der Dual-Use-Liste: zwei Russland, acht Türkiye, je drei Serbien und VAE, zwei Thailand, eine Indien[1]."
+    ]
+   },
+   {
+    "heading": "Luftfahrt und Rechtsschutz",
+    "items": [
+     "Kommerzielle Luftfahrtcodes dürfen nicht an eingefrorene Luftfahrtunternehmen vergeben werden; ICAO-Codes bleiben unberührt[1].",
+     "Neues Transaktionsverbot gegen Stellen, die luftfahrtbezogene Maßnahmen untergraben[1].",
+     "Vier Organisationen im Zusammenhang mit Enteignungen von Tochterunternehmen von EU-Unternehmen erhalten ein Transaktionsverbot[1]."
+    ]
+   },
+   {
+    "heading": "Weitere Maßnahmen und Belarus",
+    "items": [
+     "Sport: Keine offiziellen russischen Symbole, keine Staatsvertreter, keine Teilnahme unter russischer Flagge; nur individuelle neutrale Athleten; Finanzierung von Sportverbänden und Kulturverbänden wird unterbunden[1].",
+     "Neun Akteure wegen Verschleppung ukrainischer Kinder und zwei Organisationen wegen Getreidediebstahls werden gelistet[1].",
+     "Belarus: drei Organisationen im Verteidigungs- und Sicherheitssektor, ein Rüstungshersteller und sein Eigentümer werden gelistet; Sportmaßnahmen gelten auch dort[1]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Was ist neu im Kryptobereich?",
+    "a": "Das Instrument gegen Umgehung wird erstmals aktiviert: Transaktionsverbot für alle Krypto-Plattformen in Kirgisistan, dazu 19 Plattformen und sieben Mining-Unternehmen. Eine Wallet-Liste soll folgen[1].",
+    "impact_note": null
+   },
+   {
+    "q": "Wann gelten die Maßnahmen?",
+    "a": "Die Meldung nennt keinen Anwendungsbeginn. Die Veröffentlichung im Amtsblatt wird bald erwartet[1].",
+    "impact_note": null
+   },
+   {
+    "q": "Was bedeutet das Verbot von Finanznachrichtendiensten?",
+    "a": "Für die 64 neu erfassten russischen Finanzinstitute gilt ein Transaktionsverbot, das die Nutzung von Finanznachrichtendiensten untersagt[1].",
+    "impact_note": null
+   }
+  ],
+  "impact": "hoch",
+  "open_points": [
+   "Anwendungsbeginn, Übergangsfristen und genaue Fundstellen der Rechtsakte fehlen; das Amtsblatt wird laut Meldung bald erwartet.",
+   "Die Wallet-Adressliste ist angekündigt, aber noch nicht veröffentlicht.",
+   "Die Namen der gelisteten Banken, Plattformen und Schiffe nennt die Meldung nicht."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Sanktionsscreening gegen neue Listungen und Transaktionsverbote",
+     "change": "82 Personen, 81 Organisationen, 115 Listungen im militärisch-industriellen Komplex, 64 Finanzinstitute, 74 Schiffe und weitere Akteure kommen hinzu; Screening-Daten sind damit veraltet.",
+     "steps": [
+      "Die Compliance lädt nach Veröffentlichung im Amtsblatt alle neuen Listungen in die Screening-Systeme und dokumentiert Zeitpunkt und Version.",
+      "Der Kundenbestand wird gegen die Neulistungen abgeglichen und Treffer werden mit Vermögenseinfrierung oder Transaktionsstopp bearbeitet.",
+      "Die Compliance unterscheidet im System zwischen Vermögenseinfrierung und Transaktionsverbot, weil die Rechtsfolgen verschieden sind.",
+      "Die Ergebnisse des Abgleichs werden mit Datum und Verantwortlichem für die Revision dokumentiert."
+     ]
+    },
+    {
+     "name": "Zahlungsfilter für russische Finanzinstitute und SPFS",
+     "change": "Transaktionsverbote für 64 weitere Institute (über 160) und vier Drittstaaten-Akteure, einschließlich des Verbots von Finanznachrichtendiensten.",
+     "steps": [
+      "Der Zahlungsverkehr gleicht BIC und Namen der neu erfassten Institute mit eingehenden und ausgehenden Zahlungen ab.",
+      "Korrespondenzbanken werden auf Zahlungsketten zu den erfassten Instituten und Drittstaaten-Akteuren untersucht.",
+      "Die Filterregeln werden getestet, und Fehlalarmquoten sowie Treffer werden protokolliert."
+     ]
+    },
+    {
+     "name": "Krypto-Exposure: Kirgisistan, Plattformen und Wallets",
+     "change": "Transaktionsverbot für alle Krypto-Plattformen in Kirgisistan und 19 weitere Plattformen; Wallet-Liste soll folgen.",
+     "steps": [
+      "Krypto-Dienstleister identifizieren Kunden und Gegenparteien mit Bezug zu kirgisischen Plattformen und den 19 Plattformen.",
+      "Die Blockchain-Analyse wird um die veröffentlichte Wallet-Liste ergänzt, sobald sie vorliegt.",
+      "Treffer werden gemäß Sanktionsvorgaben blockiert und intern eskaliert."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Trade- und Exportfinanzierung mit Russland-Bezug",
+     "change": "Neue Ausfuhr- und Transitverbote, Aluminiumoxid-Meldepflicht und erweiterte Dual-Use-Liste verändern die Prüfung von Finanzierungen.",
+     "steps": [
+      "Das Trade Finance gleicht Warenlisten mit den neu verbotenen Gütern ab, etwa Drucksensoren, Festkondensatoren, Glycerin und Nickelsuperlegierungen.",
+      "Bei Aluminiumoxid-Ausfuhren weist der Prozess Kunden auf die Meldepflicht hin.",
+      "Die 19 Dual-Use-Organisationen werden als Endverwender und Gegenparteien gesperrt."
+     ]
+    },
+    {
+     "name": "Energie-, Schifffahrts- und Versicherungsgeschäft",
+     "change": "Dienstleistungsverbote für den Energiesektor, Tanker mit russischer Versicherung und 74 neue Schiffe.",
+     "steps": [
+      "Das Institut gleicht Schiffe, Versicherer und Häfen in Finanzierungen mit den neuen Listungen ab.",
+      "Verträge mit Bezug zu den Raffinerien und Häfen werden auf Transaktionsverbote geprüft."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Sanktionsrichtlinie und Arbeitsanweisungen",
+     "change": "Neue Verbotsarten (Krypto-Instrument, Luftfahrt, Leitungsgremien) und die längere Geltungsdauer erfordern Anpassungen.",
+     "steps": [
+      "Die Compliance ergänzt die Richtlinie um das Krypto-Instrument gegen Umgehung und die Transaktionsverbote für Kirgisistan.",
+      "Die Arbeitsanweisungen werden nach Veröffentlichung der Rechtstexte an Artikel und Fristen angepasst.",
+      "Der Vorstand erhält einen Bericht zum geänderten Risikoprofil."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Aktualisiert Screening, bewertet Treffer, setzt Krypto- und Wallet-Vorgaben um.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Zahlungsverkehr / Marktservice",
+     "detail": "Setzt Filterregeln für 64 Institute und Finanznachrichtendienste um.",
+     "workload": "hoch"
+    },
+    {
+     "name": "IT",
+     "detail": "Spielt Listen ein und passt Filter- und Analysesysteme an.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Rechtsabteilung",
+     "detail": "Wertet Rechtstexte aus, klärt Fristen, Ausnahmen und Leitungsgremien-Verbot.",
+     "workload": "mittel"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, finance.ec.europa.eu",
+    "url": "https://finance.ec.europa.eu/news/eu-adopts-22nd-package-sanctions-against-russia-2026-12-17-0_en"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-17",
+   "model": "sonnet",
+   "source": "HTML, 1 Quelle(n), 15894 Zeichen, gekürzt auf 16037",
+   "dropped": 0,
+   "tokens": 21573
   }
  },
  "securitisation-2026-10-22-the-commission-welcomes-the-political-agreement-reached-on-the-review-of-the-sec": {
