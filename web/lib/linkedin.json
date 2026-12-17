@@ -1,29 +1,5 @@
 {
  "posts": {
-  "2026-12-03": {
-   "window": [
-    "2026-12-02"
-   ],
-   "keys": [
-    "circular-cssf-22-821-as-amended-by-circulars-cssf-23-845-cssf-24-865-cssf-25-897",
-    "vollstaendiges-aus-fuer-bait-zum-jahresende"
-   ],
-   "hook": "Die BAIT fallen Ende 2026 ganz weg, und ab 2027 greift DORA für weitere Institute.",
-   "folge": "Die BaFin hebt die BAIT zum Jahresende 2026 auf. Institute, die noch nach BAIT arbeiten, müssen ihr IKT-Risikomanagement auf DORA ausrichten; für weitere Institute gelten DORA-Pflichten ab 01.01.2027.",
-   "cover": "BaFin: BAIT werden zum Jahresende 2026 aufgehoben",
-   "zeilen": [
-    "CSSF: Rundschreiben 22/821 zum Long Form Report durch 26/918 aktualisiert"
-   ],
-   "frage": "Wie weit ist Ihr IKT-Risikomanagement heute schon auf DORA statt auf die BAIT ausgerichtet?",
-   "top": "vollstaendiges-aus-fuer-bait-zum-jahresende",
-   "kern": {
-    "vollstaendiges-aus-fuer-bait-zum-jahresende": "Die BaFin hebt die BAIT zum Jahresende 2026 auf, DORA löst sie ab; weitere Institute fallen ab 01.01.2027 unter DORA.",
-    "circular-cssf-22-821-as-amended-by-circulars-cssf-23-845-cssf-24-865-cssf-25-897": "Die CSSF aktualisiert 22/821 zu Long Form Report und Prüferberichten, zuletzt durch 26/918; Anwendungsbeginn nennt der Auszug nicht."
-   },
-   "doppelt": [],
-   "fmt": 5,
-   "model": "google/gemini-2.5-flash"
-  },
   "2026-12-04": {
    "window": [
     "2026-12-03"
@@ -280,31 +256,42 @@
    ],
    "keys": [
     "eu-adopts-22nd-package-of-sanctions-against-russia",
+    "eugh-c-357-25-groupama-asigurari-s-a-gegen-consiliul-concurentei",
+    "eugh-c-440-24-republik-lettland-gegen-rat-der-europaeischen-union",
+    "eugh-c-773-24-a-gegen-lietuvos-bankas",
+    "eugh-c-831-24-k-j-gegen-p-s-a",
     "planned-2027-aml-cft-data-collection",
     "verordnung-eu-2026-2828-des-rates-vom-17-dezember-2026-zur-aenderung-der-verordn",
     "verordnung-eu-2026-2845-des-rates-vom-17-dezember-2026-zur-aenderung-der-verordn",
     "verordnung-eu-2026-2846-des-rates-vom-17-dezember-2026-zur-aenderung-der-verordn",
     "verordnung-zur-anpassung-bankaufsichtlicher-vorschriften-nach-einstellung-des-mi"
    ],
-   "hook": "Statt 12 nun 36 Monate: Die EU-Wirtschaftssanktionen gegen Russland gelten deutlich länger.",
-   "folge": "Das 22. Paket listet 82 Personen und 81 Organisationen und verbietet Transaktionen mit 64 weiteren russischen Finanzinstituten und Krypto-Plattformen. Screening, Zahlungsverkehr und Wallet-Prüfung sind anzupassen.",
-   "cover": "EU: 22. Russland-Sanktionspaket verabschiedet",
+   "hook": "Russland-Sanktionen laufen künftig 36 statt 12 Monate, erstmals auch gegen Krypto-Plattformen",
+   "folge": "Das 22. Paket verbietet Transaktionen mit 64 weiteren russischen Finanzinstituten und allen Krypto-Plattformen in Kirgisistan. Screening und Zahlungsverkehr müssen angepasst werden.",
+   "cover": "EU: 22. Sanktionspaket gegen Russland verabschiedet",
    "zeilen": [
-    "CSSF: AMLA-Datenerhebung 2027, Abgabe Q1 bis 31.03.2027, Q2 bis 31.05.2027",
-    "Bundesgesetzblatt: Verordnung zum Ende des Millionenkreditmeldewesens verkündet",
-    "EU-Amtsblatt: Rat ändert Verordnungen 833/2014, 269/2014 und 765/2006"
+    "Bundesgesetzblatt: Verordnung zum Ende des Millionenkreditmeldewesens veröffentlicht",
+    "CSSF: AML/CFT-Daten 2026 für AMLA, Q1-Abgabe bis 31.03.2027, Q2 bis 31.05.2027",
+    "EuGH: Wann darf eine Wertpapierfirma mit Insiderwissen legitim veräußern (C-773/24)"
    ],
-   "frage": "Wie schnell können Sie neue Listungen und Krypto-Wallet-Adressen in Ihr Screening einpflegen?",
+   "frage": "Wie schnell setzen Sie neue Sanktionslisten im Screening um, auch bei Krypto-Wallet-Adressen?",
    "top": "eu-adopts-22nd-package-of-sanctions-against-russia",
    "kern": {
-    "planned-2027-aml-cft-data-collection": "Die CSSF erhebt die AML/CFT-Daten 2026 in zwei Phasen: Q1-Abgabe bis 31.03.2027, Q2 bis 31.05.2027, Meldung über eDesk.",
-    "eu-adopts-22nd-package-of-sanctions-against-russia": "Die EU verlängert die Geltungsdauer der Wirtschaftssanktionen auf 36 Monate und verbietet Transaktionen mit 64 weiteren russischen Finanzinstituten.",
-    "verordnung-eu-2026-2846-des-rates-vom-17-dezember-2026-zur-aenderung-der-verordn": "Der Rat ändert die Verordnung (EU) Nr. 833/2014 zu den Russland-Sanktionen; die konkreten Änderungen gehen aus dem Text nicht hervor.",
-    "verordnung-eu-2026-2828-des-rates-vom-17-dezember-2026-zur-aenderung-der-verordn": "Der Rat ändert die Verordnung (EU) Nr. 269/2014 zu Russland-Sanktionen vom 17.12.2026; Details zu Listungen liegen nicht vor.",
-    "verordnung-eu-2026-2845-des-rates-vom-17-dezember-2026-zur-aenderung-der-verordn": "Der Rat ändert die Belarus-Verordnung (EG) Nr. 765/2006; zu den konkreten Änderungen enthält der Text keine Angaben.",
-    "verordnung-zur-anpassung-bankaufsichtlicher-vorschriften-nach-einstellung-des-mi": "Das BMF passt bankaufsichtliche Vorschriften an das Ende des Millionenkreditmeldewesens an; verkündet am 17.12.2026, Inhalt liegt nicht vor."
+    "planned-2027-aml-cft-data-collection": "Die CSSF erhebt die AML/CFT-Daten 2026 in zwei Phasen: Q1-Abgabe bis 31.03.2027, Q2-Abgabe bis 31.05.2027, jeweils über eDesk mit LuxTrust.",
+    "eu-adopts-22nd-package-of-sanctions-against-russia": "Die EU verlängert die Geltung der Wirtschaftssanktionen auf 36 Monate und verbietet Transaktionen mit 64 weiteren russischen Finanzinstituten.",
+    "verordnung-eu-2026-2846-des-rates-vom-17-dezember-2026-zur-aenderung-der-verordn": "Der Rat ändert die Verordnung (EU) Nr. 833/2014 zu den Russland-Sanktionen; die konkreten Änderungen nennt der vorliegende Text nicht.",
+    "verordnung-eu-2026-2828-des-rates-vom-17-dezember-2026-zur-aenderung-der-verordn": "Der Rat ändert mit Verordnung (EU) 2026/2828 vom 17.12.2026 die Listungsverordnung Nr. 269/2014; Einzelheiten zu Listungen liegen nicht vor.",
+    "verordnung-eu-2026-2845-des-rates-vom-17-dezember-2026-zur-aenderung-der-verordn": "Der Rat ändert die Belarus-Verordnung (EG) Nr. 765/2006; die konkreten Änderungen gehen aus dem vorliegenden Text nicht hervor.",
+    "eugh-c-440-24-republik-lettland-gegen-rat-der-europaeischen-union": "Der EuGH befasst sich mit Lettlands Rechtsmitteln gegen die Nichtigerklärung der Listungen von Aven und Fridman; das Ergebnis liegt nicht vor.",
+    "verordnung-zur-anpassung-bankaufsichtlicher-vorschriften-nach-einstellung-des-mi": "Verkündet am 17.12.2026: Das BMF passt bankaufsichtliche Vorschriften an das Ende des Millionenkreditmeldewesens an; Inkrafttreten ist offen.",
+    "eugh-c-357-25-groupama-asigurari-s-a-gegen-consiliul-concurentei": "Der EuGH klärt, wann der Austausch über künftige Tariferhöhungen unter Versicherern gegen das EU-Kartellverbot verstößt; die Antwort liegt noch nicht vor.",
+    "eugh-c-831-24-k-j-gegen-p-s-a": "Der EuGH prüft, ob die polnische Sanktion des unentgeltlichen Kredits bei fehlender Information zur vorzeitigen Rückzahlung verhältnismäßig ist.",
+    "eugh-c-773-24-a-gegen-lietuvos-bankas": "Der EuGH klärt, unter welchen Voraussetzungen eine Wertpapierfirma mit Insiderinformationen Wertpapiere legitim veräußern darf; Ergebnis liegt nicht vor."
    },
-   "doppelt": [],
+   "doppelt": [
+    "verordnung-eu-2026-2828-des-rates-vom-17-dezember-2026-zur-aenderung-der-verordn",
+    "verordnung-eu-2026-2846-des-rates-vom-17-dezember-2026-zur-aenderung-der-verordn"
+   ],
    "fmt": 5,
    "model": "google/gemini-2.5-flash"
   }
