@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T13:31:16Z",
+  "generated_at": "2026-12-17T18:29:15Z",
   "updates": {
     "bcbs": [
       {
@@ -1726,6 +1726,25 @@
       }
     ],
     "cssfaml": [
+      {
+        "d": "17.12.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "cssf.lu",
+        "ti": {
+          "de": "CSSF: Geplante AML/CFT-Datenerhebung 2027 (AMLA und CSSF)",
+          "en": "Planned 2027 AML/CFT Data Collection"
+        },
+        "sl": "planned-2027-aml-cft-data-collection",
+        "s": {
+          "de": "Die CSSF plant, die standardisierten AML/CFT-Daten für 2026 sowohl für die AMLA als auch für eigene Aufsichtszwecke in zwei Phasen im Jahr 2027 zu erheben. In der Q1-Phase sind die AMLA „Risk assessment data collection“ und der AMLA „Questionnaire on the identification of obliged entities“ für Unternehmen vorgesehen, die von der CSSF eine Mitteilung erhalten haben, dass sie vorläufig die Voraussetzungen für die direkte Aufsicht durch die AMLA erfüllen und damit für die periodische AMLA-Bewertung in den Anwendungsbereich fallen. Der Fragebogen zur Identifizierung der Verpflichteten ist grundsätzlich nur von Unternehmen auszufüllen, die in der Erhebung 2026 als Designated Reporting Obliged Entity (DROE) identifiziert wurden. Zahlungsinstitute, E-Geld-Institute und Kryptowerte-Dienstleister (die keine Kreditinstitute sind) müssen ihn unabhängig vom DROE-Status einreichen. Die DROE ist für das korrekte Ausfüllen für alle Unternehmen ihrer Gruppe im Sinne von Art. 2 Abs. 1 Nr. 41 der Verordnung (EU) 2024/1624 (AMLR) verantwortlich.\n\nIn der Q2-Phase wird die AMLA Risk assessment data collection für alle von der CSSF beaufsichtigten Unternehmen gestartet, ausgenommen Unternehmen, die sie bereits in der Q1-Phase ausgefüllt haben, sowie die meisten Spezialisierten Finanzsektor-Professionals (PFS). Der Fragebogen zur Identifizierung der Verpflichteten wird zudem für alle Zahlungsinstitute, E-Geld-Institute und Kryptowerte-Dienstleister (keine Kreditinstitute) gestartet, soweit nicht bereits in Q1 erledigt. Für Kreditinstitute, Wertpapierfirmen, Zahlungsinstitute, E-Geld-Institute, Kryptowerte-Dienstleister, einige PFS und Zentralverwahrer basiert das Meldeformat auf dem EBA Reporting Framework 4.4 (xbrl) und erfolgt über das eDesk-Portal. Für zugelassene Investmentfondsmanager, registrierte AIFM, Luxemburger Zweigniederlassungen von Investmentfondsmanagern, SIAG, FIAAG und Investmentfonds ohne benannten Manager erfolgt die Meldung im Excel-Format über eDesk.\n\nFür die eigene AML/CFT-Aufsicht erhebt die CSSF zusätzlich Datenpunkte: Für die zuvor genannten Fondsmanager und Fonds sind sie im jährlichen SRRC-Bericht über eDesk enthalten (Abgabe 31.05.2027, erstmals für die Erhebung 2027; weitere Informationen sollen folgen). Alle übrigen Unternehmen erhalten am 15.04.2027 einen überarbeiteten CSSF-Fragebogen über eDesk, der auf dem Fragebogen 2025 (Referenzdaten 2024) beruht und nur Datenpunkte enthält, die nicht in den AMLA-Fragebögen abgedeckt sind. Ausgefüllt werden müssen die Erhebungen vom „responsable du contrôle du respect des obligations professionnelles“ (RC) oder vom „responsable du respect des obligations professionnelles“ (RR); die Einreichung kann in eDesk an Mitarbeitende oder Dritte delegiert werden, die Verantwortung bleibt aber bei RC bzw. RR. Beide benötigen einen eDesk-Account mit LuxTrust-Authentifizierung, den die CSSF alle beaufsichtigten Unternehmen frühzeitig sicherzustellen bittet.\n\nFristen: Q1-Phase: Start am 15.02.2027, Abgabe bis 31.03.2027. Q2-Phase: Start am 15.04.2027, Abgabefrist für alle Einreichungen aller Unternehmen ist der 31.05.2027.",
+          "en": "The CSSF plans to collect the 2026 standardised AML/CFT data, both for AMLA and for its own supervisory purposes, in two phases during 2027. The Q1 phase covers the AMLA Risk assessment data collection and the AMLA Questionnaire on the identification of obliged entities for entities that have received a CSSF notification that they preliminarily meet the eligibility requirements for direct AMLA supervision and are therefore in scope of the AMLA periodic assessment. The questionnaire on the identification of obliged entities generally only needs to be completed by entities identified as Designated Reporting Obliged Entity (DROE) in the 2026 exercise. Payment institutions, electronic money institutions and crypto-asset service providers (that are not credit institutions) must submit it regardless of DROE status. The DROE is responsible for correctly completing it for all entities in its group as defined in Article 2(1)(41) of Regulation (EU) 2024/1624 (AMLR).\n\nIn the Q2 phase, the AMLA Risk assessment data collection will be launched for all entities under CSSF supervision, except entities that already completed it in Q1 and most specialised professionals of the financial sector (PFS). The questionnaire on the identification of obliged entities will also be launched for all payment institutions, electronic money institutions and crypto-asset service providers (not credit institutions), unless already completed in Q1. For credit institutions, investment firms, payment institutions, electronic money institutions, crypto-asset service providers, some PFS and central securities depositories, the reporting format is based on EBA Reporting Framework 4.4 (xbrl) and submitted via the eDesk portal. For CSSF-authorised investment fund managers, registered AIFMs, Luxembourg branches of investment fund managers, SIAG, FIAAG and investment funds without a designated manager, reporting is in Excel via eDesk.\n\nFor its own AML/CFT supervision, the CSSF collects additional data points: for the fund managers and funds just mentioned, they are included in the annual SRRC report via eDesk (due 31 May 2027, starting with the 2027 exercise; further information to follow). All other entities will receive a revised CSSF Questionnaire via eDesk on 15 April 2027, based on the 2025 Questionnaire (reference data 2024) and containing only data points not covered by the AMLA questionnaires. The data collections must be completed by the compliance officer in charge of the control of compliance with professional obligations (RC) or the person responsible for compliance with professional obligations (RR); submission may be delegated within eDesk to an employee or third party, but ultimate responsibility remains with the RC or RR. Both need an eDesk account with LuxTrust authentication, which the CSSF asks all supervised entities to secure in advance.\n\nDeadlines: Q1 phase: launch on 15 February 2027, submission by 31 March 2027. Q2 phase: launch on 15 April 2027; deadline for all submissions of all entities is 31 May 2027."
+        },
+        "url": "https://www.cssf.lu/en/2026/12/planned-2027-aml-cft-data-collection/",
+        "imp": "medium"
+      },
       {
         "d": "16.12.2026",
         "t": {
@@ -3495,6 +3514,229 @@
         "imp": "low"
       }
     ],
+    "sanctions": [
+      {
+        "d": "17.12.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "finance.ec.europa.eu",
+        "ti": {
+          "de": "22. Sanktionspaket der EU gegen Russland (Ukraine-Krieg) verabschiedet",
+          "en": "EU adopts 22nd package of sanctions against Russia"
+        },
+        "sl": "eu-adopts-22nd-package-of-sanctions-against-russia",
+        "s": {
+          "de": "Die EU-Mitgliedstaaten haben das 22. Sanktionspaket gegen Russland angenommen; die Europäische Kommission begrüßt dies. Die Geltungsdauer aller Wirtschaftssanktionen wird von 12 auf 36 Monate verlängert. Neu gelistet (Vermögenseinfrierung und Einreiseverbot) werden 82 Personen und 81 Organisationen; insgesamt gibt es nun über 4.800 Listungen. Hinzu kommen Transaktionsverbote für 64 weitere russische Finanzinstitute (insgesamt über 160), einschließlich des Verbots der Nutzung von Finanznachrichtendiensten, sowie Vermögenseinfrierungen für sechs weitere russische Banken und Transaktionsverbote für vier Finanzakteure in Drittstaaten.\n\nFür den Kryptobereich wird erstmals das Instrument gegen Umgehung (crypto anti-circumvention tool) aktiviert: Es gilt ein Transaktionsverbot für alle Krypto-Plattformen in Kirgisistan. Zudem gilt ein Transaktionsverbot für 19 Krypto- und Zahlungsplattformen in Russland und Drittstaaten, und sieben Krypto-Mining-Unternehmen in Russland werden gelistet. Eine Liste von Krypto-Wallet-Adressen im Zusammenhang mit gelisteten Personen und Organisationen soll veröffentlicht werden, um Mitgliedstaaten und Unternehmen bei der Compliance zu unterstützen.\n\nWeitere Maßnahmen betreffen den Energiesektor: Verboten werden Dienstleistungen und Warenausfuhren mit Bezug zum russischen Energiesektor sowie Einfuhr und Kauf von in Drittländern aus russischem Heizöl oder Vakuumgasöl gewonnenen Raffinerieerzeugnissen. Das Verbot maritimer Dienstleistungen wird auf in Russland versicherte Tanker ausgeweitet, 74 weitere Schiffe der Schattenflotte werden gelistet (insgesamt über 735), dazu 12 Unterstützer und 20 Akteure im Energiesektor. Ergänzend gibt es neue Ausfuhrverbote und -beschränkungen (u. a. Drucksensoren, Festkondensatoren, Glycerin, Nickelsuperlegierungen), erweiterte Transitverbote, eine Meldepflicht für EU-Unternehmen bei Aluminiumoxid-Ausfuhren nach Russland, 115 Listungen im militärisch-industriellen Komplex sowie 19 weitere Organisationen auf der Liste für verschärfte Ausfuhrbeschränkungen bei Dual-Use-Gütern. Europäer dürfen zudem keine Posten in Leitungsgremien russischer Unternehmen mehr innehaben; das Visaverbot für Kombattanten aus dem 21. Paket wird aktiviert.\n\nRelevant ist das Paket für Banken, Zahlungsdienstleister und Krypto-Dienstleister (Screening, Zahlungsverkehr, Gegenparteien und Wallet-Adressen) sowie für Unternehmen mit Bezug zu Energie, Schifffahrt, Versicherung und Handel mit Russland. Angaben zum Anwendungsbeginn und zu den Rechtstexten enthält der Auszug nicht.",
+          "en": "EU Member States have adopted the 22nd package of sanctions against Russia, which the European Commission welcomes. The duration of all economic sanctions is extended from 12 to 36 months. A further 82 individuals and 81 entities are listed (asset freeze and travel ban), bringing total designations to over 4,800. Transaction bans are added for 64 more Russian financial institutions (over 160 in total), including a ban on using financial messaging services, along with asset freezes on six further Russian banks and transaction bans on four financial operators in third countries.\n\nOn crypto, the EU activates the crypto anti-circumvention tool for the first time, imposing a transaction ban on all crypto platforms in Kyrgyzstan. A transaction ban also applies to 19 crypto and payment platforms in Russia and third countries, and seven crypto mining companies in Russia are listed. A list of crypto wallet addresses linked to listed persons and entities is to be published to support compliance by Member States and operators.\n\nFurther measures concern the energy sector: services and exports of goods related to the Russian energy sector are banned, as are the import or purchase of refined petroleum obtained in a third country from Russian fuel oil or vacuum gas oil. The maritime services ban is expanded to tankers insured in Russia, 74 more shadow fleet vessels are listed (over 735 in total), plus 12 enablers and 20 actors in the energy sector. The package also adds new export bans and restrictions (e.g. pressure sensors, fixed capacitors, glycerine, nickel superalloys), extended transit bans, a reporting obligation for EU operators exporting alumina to Russia, 115 listings in the military-industrial complex, and 19 further entities on the list subject to tighter dual-use export restrictions. Europeans may no longer hold posts in governing bodies of Russian corporations, and the visa ban on combatants introduced in the 21st package is activated.\n\nThe package is relevant for banks, payment service providers and crypto-asset service providers (screening, payments, counterparties and wallet addresses) as well as companies with links to energy, shipping, insurance and trade with Russia. The excerpt does not state the application date or the legal texts."
+        },
+        "url": "https://finance.ec.europa.eu/news/eu-adopts-22nd-package-sanctions-against-russia-2026-12-17-0_en",
+        "imp": "high"
+      },
+      {
+        "d": "14.12.2026",
+        "t": {
+          "de": "Verordnung",
+          "en": "Regulation"
+        },
+        "src": "eur-lex.europa.eu",
+        "ti": {
+          "de": "Restriktive Maßnahmen gegen Bedrohungen von außerhalb der EU (VO (GASP) 2026/2796)",
+          "en": "Restrictive measures against threats originating from outside the EU (Regulation (CFSP) 2026/2796)"
+        },
+        "sl": "verordnung-gasp-2026-2796-des-rates-vom-14-dezember-2026-ueber-restriktive-massn",
+        "s": {
+          "de": "Der Rat der EU hat die Verordnung (GASP) 2026/2796 über restriktive Maßnahmen zur Bekämpfung der ernsthaften Bedrohungen durch bestimmte organisierte Handlungen oder politische Maßnahmen veröffentlicht, die von außerhalb der Europäischen Union ausgehen. Sie trägt das Datum 14.12.2026 und wurde im Amtsblatt der EU veröffentlicht (Referenz 32026R2796). Weitere Inhalte, etwa Kreis der Betroffenen, konkrete Maßnahmen oder Anwendungsbeginn, lassen sich dem vorliegenden Text nicht entnehmen.",
+          "en": "The Council of the EU has published Regulation (CFSP) 2026/2796 concerning restrictive measures to counter serious threats posed by certain organised acts or political measures originating from outside the European Union. It is dated 14.12.2026 (reference 32026R2796). The available text does not provide further details such as the persons or entities affected, the specific measures or the date of application."
+        },
+        "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32026R2796",
+        "imp": "medium",
+        "refnum": "32026R2796"
+      },
+      {
+        "d": "07.12.2026",
+        "t": {
+          "de": "Durchführungs-VO",
+          "en": "Implementing regulation"
+        },
+        "src": "eur-lex.europa.eu",
+        "ti": {
+          "de": "Berichtigung der Durchführungsverordnung (EU) 2026/2574: Russland-Sanktionen (Ukraine)",
+          "en": "Corrigendum to Implementing Regulation (EU) 2026/2574: Russia sanctions (Ukraine)"
+        },
+        "sl": "berichtigung-der-durchfuehrungsverordnung-eu-2026-2574-des-rates-vom-16-november",
+        "s": {
+          "de": "Im Amtsblatt der EU wurde eine Berichtigung der Durchführungsverordnung (EU) 2026/2574 des Rates vom 16.11.2026 veröffentlicht. Diese Durchführungsverordnung setzt die Verordnung (EU) Nr. 269/2014 um, die restriktive Maßnahmen (Russland-Sanktionen wegen der Ukraine) gegen Handlungen vorsieht, welche die territoriale Unversehrtheit, Souveränität und Unabhängigkeit der Ukraine untergraben oder bedrohen. Der vorliegende Text enthält keine Angaben dazu, welche Stellen berichtigt wurden.\n\nZu Inhalt, Relevanz und Fristen der Berichtigung lässt sich dem Text nichts Weiteres entnehmen.",
+          "en": "A corrigendum to Council Implementing Regulation (EU) 2026/2574 of 16 November 2026 was published in the Official Journal of the EU. The implementing regulation implements Regulation (EU) No 269/2014 on restrictive measures (Russia sanctions in response to Ukraine) in respect of actions undermining or threatening the territorial integrity, sovereignty and independence of Ukraine. The text provided does not state which passages were corrected.\n\nNo further information on content, relevance or deadlines of the corrigendum can be derived from the text."
+        },
+        "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32026R2574R(01)",
+        "imp": "medium",
+        "refnum": "32026R2574R(01)"
+      },
+      {
+        "d": "25.11.2026",
+        "t": {
+          "de": "Verordnung",
+          "en": "Regulation"
+        },
+        "src": "eur-lex.europa.eu",
+        "ti": {
+          "de": "Russland-Sanktionen (Ukraine): 15 neue Einträge in Anhang IV der VO 833/2014 (VO (EU) 2026/2632)",
+          "en": "Russia sanctions (Ukraine): 15 new entries in Annex IV of Regulation 833/2014 (Regulation (EU) 2026/2632)"
+        },
+        "sl": "verordnung-eu-2026-2632-des-rates-vom-25-november-2026-zur-aenderung-der-verordn",
+        "s": {
+          "de": "Der Rat hat Anhang IV der Verordnung (EU) Nr. 833/2014 (Russland-Sanktionen wegen der Ukraine) geändert. Es werden 15 Organisationen neu aufgenommen, die zum militärisch-industriellen Komplex Russlands gehören oder diesen bzw. den Verteidigungs- und Sicherheitssektor unterstützen oder mit ihm geschäftlich verbunden sind. Die Einträge Nr. 973 bis 987 betreffen überwiegend russische Gesellschaften mit Sitz u. a. in Moskau, Sankt Petersburg, Woronesch, Kasan, Perm und Nowosibirsk. Für sie gelten strengere Ausfuhrbeschränkungen für Güter und Technologien mit doppeltem Verwendungszweck sowie für Güter und Technologien, die zur technologischen Stärkung des Verteidigungs- und Sicherheitssektors Russlands beitragen könnten. Zugleich wird die Yusha Group Co. Ltd. (Eintrag Nr. 708, ansässig in China) aus Anhang IV gestrichen.\n\nRelevant ist dies vor allem für Unternehmen mit Exportgeschäft, Handelsfinanzierung oder Zahlungsverkehr, etwa Banken mit Dokumentenakkreditiven und Exportfinanzierungen. Betroffen sind auch Zahlungsinstitute sowie Wertpapier- und Vermögensverwalter mit entsprechenden Kundenbeziehungen. Kunden- und Transaktionsscreenings sowie Sanktionslisten-Abgleiche sollten um die neuen Einträge ergänzt und der entfernte Eintrag berücksichtigt werden. Das Datum der Aufnahme in die Liste ist für alle neuen Einträge der 27.11.2026.\n\nDie Verordnung ist am 25.11.2026 ergangen und im Amtsblatt vom 26.11.2026 veröffentlicht. Sie tritt laut Text am Tag nach ihrer Veröffentlichung im Amtsblatt in Kraft und gilt unmittelbar in jedem Mitgliedstaat.",
+          "en": "The Council has amended Annex IV to Regulation (EU) No 833/2014 (Russia sanctions in response to the situation in Ukraine). Fifteen organisations are newly listed that belong to Russia's military-industrial complex, or that support it or Russia's defence and security sector or maintain commercial or other links with it. Entries 973 to 987 mainly concern Russian companies based in Moscow, Saint Petersburg, Voronezh, Kazan, Perm and Novosibirsk, among others. They are subject to stricter export restrictions for dual-use goods and technology as well as for goods and technology that could contribute to the technological enhancement of Russia's defence and security sector. At the same time, Yusha Group Co. Ltd. (entry no. 708, based in China) is removed from Annex IV.\n\nThis is particularly relevant for firms involved in export business, trade finance or payments, such as banks with letters of credit and export financing. Payment institutions as well as securities and asset managers with corresponding client relationships are also affected. Customer and transaction screening and sanctions list checks should be updated with the new entries and take the deleted entry into account. The listing date for all new entries is 27.11.2026.\n\nThe regulation was adopted on 25.11.2026 and published in the Official Journal on 26.11.2026. According to its text, it enters into force on the day following its publication in the Official Journal and is directly applicable in every Member State."
+        },
+        "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32026R2632",
+        "imp": "high",
+        "refnum": "32026R2632"
+      },
+      {
+        "d": "09.10.2026",
+        "t": {
+          "de": "Verordnung",
+          "en": "Regulation"
+        },
+        "src": "eur-lex.europa.eu",
+        "ti": {
+          "de": "Libyen-Sanktionen: Streichung der Bezugnahme auf EUNAVFOR MED IRINI (VO (EU) 2026/2259)",
+          "en": "Libya restrictive measures: deletion of references to EUNAVFOR MED IRINI (Regulation (EU) 2026/2259)"
+        },
+        "sl": "verordnung-eu-2026-2259-des-rates-vom-9-oktober-2026-zur-aenderung-der-verordnun",
+        "s": {
+          "de": "Der Rat hebt Artikel 22a der Libyen-Verordnung (EU) 2016/44 auf. Die Vorschrift nahm Bezug auf die EU-Militäroperation im Mittelmeer EUNAVFOR MED IRINI. Hintergrund ist, dass die Ermächtigung des VN-Sicherheitsrats (Resolution 2292 (2016), zuletzt verlängert durch Resolution 2804 (2025)) zur Überprüfung von Schiffen vor der libyschen Küste am 25.05.2026 endete und nicht erneut verlängert wurde. Parallel wurde der Beschluss (GASP) 2015/1333 durch den Beschluss (GASP) 2026/2242 entsprechend angepasst.\n\nDie Änderung betrifft ausschließlich die Streichung der Bezugnahmen auf IRINI. Inhaltliche Änderungen an Finanzsanktionen, Einfrierungen oder Bereitstellungsverboten sind im Text nicht enthalten. Für Finanzunternehmen ergibt sich daraus kein neuer Handlungsbedarf im Sanktions-Screening oder in den Compliance-Prozessen.\n\nDie Verordnung tritt am Tag nach ihrer Veröffentlichung im Amtsblatt (veröffentlicht am 12.10.2026) in Kraft, gilt in allen Teilen verbindlich und unmittelbar in jedem Mitgliedstaat.",
+          "en": "The Council repeals Article 22a of the Libya Regulation (EU) 2016/44. The provision referred to the EU military operation in the Mediterranean, EUNAVFOR MED IRINI. The background is that the UN Security Council authorisation (Resolution 2292 (2016), last extended by Resolution 2804 (2025)) to inspect vessels off the Libyan coast expired on 25.05.2026 and was not extended again. In parallel, Decision (CFSP) 2015/1333 was amended accordingly by Decision (CFSP) 2026/2242.\n\nThe amendment is limited to deleting the references to IRINI. The text contains no substantive changes to financial sanctions, asset freezes or prohibitions on making funds available. Financial institutions therefore face no new action items in sanctions screening or compliance processes.\n\nThe Regulation enters into force on the day after its publication in the Official Journal (published on 12.10.2026), is binding in its entirety and directly applicable in all Member States."
+        },
+        "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32026R2259",
+        "imp": "low",
+        "refnum": "32026R2259"
+      },
+      {
+        "d": "03.09.2026",
+        "t": {
+          "de": "Urteil",
+          "en": "Court decision"
+        },
+        "src": "curia.europa.eu",
+        "ti": {
+          "de": "EuGH-Urteil zu Beweisanforderungen bei Kontrolle von Unternehmen durch sanktionierte Personen (C-147/25)",
+          "en": "ECJ ruling on evidentiary requirements for control of companies by sanctioned persons (C-147/25)"
+        },
+        "sl": "judgment-of-the-court-in-case-c-147-25-inter-rao-lietuva",
+        "s": {
+          "de": "Der Europäische Gerichtshof (EuGH) hat entschieden, dass die Kontrolle einer Gesellschaft durch eine Person, die EU-restriktiven Maßnahmen unterliegt, objektiv und hinreichend gesichert nachgewiesen werden muss. Der autokratische Charakter eines politischen Regimes allein reicht nicht aus, um eine solche Kontrolle zu belegen. Nationale Behörden müssen die Kontrolle durch unmittelbare Beweise oder ein Bündel konkreter, genauer und übereinstimmender Indizien belegen.\n\nDies betrifft Finanzinstitute und andere Unternehmen, die mit Sanktionen belegte Personen oder Unternehmen identifizieren und deren Vermögenswerte einfrieren müssen. Die Entscheidung präzisiert die Anforderungen an die Beweisführung für die Kontrolle von Unternehmen im Kontext von EU-Sanktionen und betont die Notwendigkeit einer soliden faktischen Grundlage für solche Maßnahmen. Nationale Gerichte müssen die Rechtmäßigkeit von Einfrierungsmaßnahmen überprüfen, ohne jedoch die Frage einer Bedrohung der nationalen Sicherheit beurteilen zu müssen.\n\nDie Begründung für das Einfrieren von Geldern muss den Betroffenen so bald wie möglich mitgeteilt werden, um deren Recht auf gerichtlichen Rechtsschutz zu gewährleisten. Eine vorherige Anhörung oder Mitteilung ist nicht erforderlich, um die Wirksamkeit der Maßnahme nicht zu gefährden.",
+          "en": "The European Court of Justice (ECJ) has ruled that the control of a company by a person subject to EU restrictive measures must be proven objectively and with sufficient certainty. The autocratic nature of a political regime alone is not sufficient to demonstrate such control. National authorities must prove control through direct evidence or a set of concrete, precise, and consistent indications.\n\nThis affects financial institutions and other companies that need to identify sanctioned individuals or entities and freeze their assets. The decision clarifies the evidentiary requirements for proving company control in the context of EU sanctions and emphasizes the need for a solid factual basis for such measures. National courts must review the legality of asset-freezing measures but are not required to assess the question of a threat to national security.\n\nThe reasons for freezing funds must be communicated to the affected parties as soon as possible to ensure their right to judicial review. Prior hearings or notifications are not required to avoid jeopardizing the effectiveness of the measure."
+        },
+        "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2026-09/cp260116de.pdf",
+        "imp": "medium",
+        "refnum": "C-147/25"
+      },
+      {
+        "d": "11.08.2026",
+        "t": {
+          "de": "Verordnung",
+          "en": "Regulation"
+        },
+        "src": "eur-lex.europa.eu",
+        "ti": {
+          "de": "Berichtigung der Verordnung (EU) 2026/513 zu restriktiven Maßnahmen gegen Belarus (32026R0513R(01))",
+          "en": "Corrigendum to Regulation (EU) 2026/513 concerning restrictive measures against Belarus (32026R0513R(01))"
+        },
+        "sl": "berichtigung-der-verordnung-eu-2026-513-des-rates-vom-23-april-2026-zur-aenderun",
+        "s": {
+          "de": "Diese Berichtigung korrigiert einen Fehler in der Verordnung (EU) 2026/513 des Rates, die restriktive Maßnahmen gegen Belarus aufgrund seiner Beteiligung an der Aggression Russlands gegen die Ukraine festlegt. Konkret wird eine Ungenauigkeit in Anhang Nummer 6 Buchstabe c der Verordnung behoben.\n\nDie Korrektur betrifft die Zolltarifnummern für Platin in Rohform, als Halbzeug oder Pulver. Anstatt „ex 7110 Platin, in Rohform oder als Halbzeug oder Pulver, ausgenommen KN-Codes 7110 21 und 7210 29“ muss es korrekt „ex 7110 Platin, in Rohform oder als Halbzeug oder Pulver, ausgenommen KN-Codes 7110 21 und 7110 29“ heißen. Dies ist relevant für Unternehmen, die mit Platin handeln und von den Sanktionen betroffen sind.\n\nDie Berichtigung wurde am 11. August 2026 im Amtsblatt der Europäischen Union veröffentlicht und ist ab diesem Datum gültig.",
+          "en": "This corrigendum rectifies an error in Council Regulation (EU) 2026/513, which establishes restrictive measures against Belarus due to its involvement in Russia's aggression against Ukraine. Specifically, an inaccuracy in Annex No 6, letter c of the regulation is corrected.\n\nThe correction concerns the customs tariff numbers for platinum in unwrought, semi-manufactured, or powder form. Instead of “ex 7110 Platinum, in unwrought, semi-manufactured or powder form, excluding CN codes 7110 21 and 7210 29”, it should correctly read “ex 7110 Platinum, in unwrought, semi-manufactured or powder form, excluding CN codes 7110 21 and 7110 29”. This is relevant for companies trading in platinum and affected by the sanctions.\n\nThe corrigendum was published in the Official Journal of the European Union on 11 August 2026 and is valid from that date."
+        },
+        "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32026R0513R(01)",
+        "imp": "low",
+        "refnum": "32026R0513R(01)"
+      },
+      {
+        "d": "11.08.2026",
+        "t": {
+          "de": "Verordnung",
+          "en": "Regulation"
+        },
+        "src": "eur-lex.europa.eu",
+        "ti": {
+          "de": "Berichtigung der Verordnung (EU) 2026/506 zu restriktiven Maßnahmen gegen Russland (32026R0506R(03))",
+          "en": "Corrigendum to Regulation (EU) 2026/506 concerning restrictive measures against Russia (32026R0506R(03))"
+        },
+        "sl": "berichtigung-der-verordnung-eu-2026-506-des-rates-vom-23-april-2026-zur-aenderun",
+        "s": {
+          "de": "Diese Berichtigung korrigiert einen Fehler in der Verordnung (EU) 2026/506 des Rates, die restriktive Maßnahmen gegen Russland festlegt. Konkret wird eine Änderung im Anhang VI vorgenommen, der sich auf die Zolltarifnummern für Platin bezieht.\n\nDie Korrektur betrifft die Angabe der KN-Codes für Platin in Rohform, als Halbzeug oder Pulver. Statt „ausgenommen KN-Codes 7110 21 und 7210 29“ muss es nun korrekt „ausgenommen KN-Codes 7110 21 und 7110 29“ heißen. Dies ist relevant für Unternehmen, die mit Platin handeln und die Sanktionsvorschriften einhalten müssen.\n\nDie Berichtigung wurde am 11.08.2026 veröffentlicht und ist ab diesem Datum gültig.",
+          "en": "This corrigendum rectifies an error in Council Regulation (EU) 2026/506, which establishes restrictive measures against Russia. Specifically, an amendment is made to Annex VI, concerning the customs tariff numbers for platinum.\n\nThe correction pertains to the specification of CN codes for platinum in unwrought, semi-manufactured forms, or powder. Instead of “excluding CN codes 7110 21 and 7210 29”, it should now correctly read “excluding CN codes 7110 21 and 7110 29”. This is relevant for companies dealing with platinum that must comply with the sanctions regulations.\n\nThe corrigendum was published on 11.08.2026 and is effective from that date."
+        },
+        "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32026R0506R(03)",
+        "imp": "low",
+        "refnum": "32026R0506R(03)",
+        "adv": [
+          {
+            "f": "PwC Legal",
+            "ti": "Das 20. und 21. Sanktionspaket der EU gegen Russland: Eine neue Compliance-Architektur für Finanzdienstleistungsunternehmen",
+            "url": "https://legal.pwc.de/de/news/fachbeitraege/das-20-und-21-sanktionspaket-der-eu-gegen-russland-eine-neue-compliance-architektur-fuer-finanzdienstleistungsunternehmen",
+            "d": "03.08.2026"
+          }
+        ]
+      },
+      {
+        "d": "23.07.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "finance.ec.europa.eu",
+        "ti": {
+          "de": "21. Sanktionspaket der EU gegen Russland",
+          "en": "EU adopts 21st package of sanctions against Russia"
+        },
+        "sl": "eu-adopts-21th-package-of-sanctions-against-russia",
+        "s": {
+          "de": "Die Europäische Kommission hat das 21. Sanktionspaket der EU gegen Russland begrüßt, das darauf abzielt, Russlands Fähigkeit zur Finanzierung des Krieges und zur Durchführung von Angriffen auf die Ukraine weiter einzuschränken. Das Paket konzentriert sich auf die Bereiche Energie, Finanzdienstleistungen (einschließlich Krypto), Handel und den militärisch-industriellen Komplex Russlands.\n\nZu den wesentlichen Elementen gehören Anpassungen der Ölpreisobergrenze, ein Ausbau des Infrastrukturverbots auf Raffinerien und Häfen, eine Meldepflicht für den Verkauf von LNG-Tankern an Drittländer sowie die Klarstellung, dass das Verbot von LNG-Terminaldienstleistungen auch von russischen Unternehmen kontrollierte Drittlandbetreiber umfasst. Im Finanzbereich werden über 100 russische Banken einem Transaktionsverbot unterworfen, das auch die Nutzung von Finanznachrichtendiensten untersagt. Zudem werden neue Beschränkungen für Krypto-Dienstleistungen und -Plattformen eingeführt, einschließlich eines Verbots für russische Staatsangehörige, in Krypto-Dienstleistungsunternehmen tätig zu sein. Das Paket enthält auch Maßnahmen zum Rechtsschutz von EU-Betreibern gegen missbräuchliche Klagen.\n\nDas Paket erweitert Export- und Importbeschränkungen, fügt 51 Einrichtungen zur Liste der sanktionierten Unternehmen hinzu, die den militärisch-industriellen Komplex unterstützen oder Sanktionen umgehen, und listet 218 weitere Personen und Organisationen. Dies umfasst 94 Banken und Finanzinstitute sowie wichtige Akteure im russischen Bankensektor und im Krypto-Bereich. PwC Legal weist in einem Fachbeitrag darauf hin, dass die Sanktionspakete eine neue Compliance-Architektur für Finanzdienstleistungsunternehmen erfordern.",
+          "en": "The European Commission has welcomed the EU's 21st package of sanctions against Russia, aimed at further restricting Russia's ability to fund the war and carry out attacks on Ukraine. The package focuses on energy, financial services (including crypto), trade, and Russia's military-industrial complex.\n\nKey elements include adjustments to the oil price cap, an expansion of the infrastructure ban to refineries and ports, a notification obligation for LNG tanker sales to third countries, and clarification that the ban on LNG terminal services also covers third-country operators controlled by Russian companies. In the financial sector, over 100 Russian banks are subject to a transaction ban, which also prohibits the use of financial messaging services. New restrictions on crypto services and platforms are introduced, including a ban on Russian nationals owning, controlling, or serving on the boards of crypto service companies. The package also includes measures for the legal protection of EU operators against abusive lawsuits.\n\nThe package expands export and import restrictions, adds 51 entities to the list of sanctioned companies supporting the military-industrial complex or circumventing sanctions, and lists 218 additional individuals and entities. This includes 94 banks and financial institutions, as well as key players in the Russian banking and crypto sectors. PwC Legal notes in an expert article that the sanctions packages require a new compliance architecture for financial services companies."
+        },
+        "url": "https://finance.ec.europa.eu/news/eu-adopts-21th-package-sanctions-against-russia-2026-07-23_en",
+        "imp": "high",
+        "adv": [
+          {
+            "f": "PwC Legal",
+            "ti": "Das 20. und 21. Sanktionspaket der EU gegen Russland: Eine neue Compliance-Architektur für Finanzdienstleistungsunternehmen",
+            "url": "https://legal.pwc.de/de/news/fachbeitraege/das-20-und-21-sanktionspaket-der-eu-gegen-russland-eine-neue-compliance-architektur-fuer-finanzdienstleistungsunternehmen",
+            "d": "03.08.2026"
+          }
+        ]
+      },
+      {
+        "d": "23.07.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "finance.ec.europa.eu",
+        "ti": {
+          "de": "Russland-Sanktionen (Ukraine): 21. Paket mit neuen Finanz- und Krypto-Beschränkungen",
+          "en": "Russia Sanctions (Ukraine): 21st Package with New Financial and Crypto Restrictions"
+        },
+        "sl": "eu-adopts-21st-package-of-sanctions-against-russia",
+        "s": {
+          "de": "Die EU hat das 21. Sanktionspaket gegen Russland verabschiedet, das darauf abzielt, Russlands Fähigkeit zur Finanzierung des Krieges und zur Durchführung von Angriffen auf zivile Infrastruktur weiter einzuschränken. Die Maßnahmen konzentrieren sich auf die Bereiche Energie, Finanzdienstleistungen (einschließlich Krypto), Handel und den militärisch-industriellen Komplex.\n\nDas Paket enthält Anpassungen der Ölpreisobergrenze, ein Infrastrukturverbot für bestimmte russische Häfen, Flughäfen und Raffinerien sowie eine Notifizierungspflicht für den Verkauf von LNG-Tankern an Drittländer. Im Finanzsektor werden die Transaktionsverbote auf weitere Banken und Drittlandbanken ausgeweitet, und es gibt neue Beschränkungen für Krypto-Dienstleistungen und -Plattformen, einschließlich eines Verbots für russische Staatsangehörige, in Vorständen von Krypto-Dienstleistern tätig zu sein. Zudem werden Export- und Importbeschränkungen für Güter, die den militärisch-industriellen Komplex betreffen, erweitert.\n\nDas Paket listet 218 zusätzliche Personen und Organisationen, darunter 94 Banken und Finanzinstitute, die nun Vermögenssperren und Reiseverboten unterliegen. Es wurden auch 51 Unternehmen, die den militärisch-industriellen Komplex unterstützen oder Sanktionen umgehen, in die Liste aufgenommen, darunter Unternehmen aus China, der Türkei, Kirgisistan, Indien, Kasachstan und den Vereinigten Arabischen Emiraten. Für EU-Unternehmen werden rechtliche Schutzmaßnahmen gegen missbräuchliche Klagen eingeführt, die als Vergeltung für EU-Sanktionen dienen.",
+          "en": "The EU has adopted its 21st package of sanctions against Russia, aiming to further restrict Russia's ability to fund its war and carry out attacks on civilian infrastructure. The measures focus on the energy, financial services (including crypto), trade, and military-industrial complex sectors.\n\nThe package includes adjustments to the oil price cap, an infrastructure ban for certain Russian ports, airports, and refineries, and a notification obligation for LNG tanker sales to third countries. In the financial sector, transaction bans are extended to additional banks and third-country banks, and new restrictions are imposed on crypto services and platforms, including a prohibition for Russian nationals to serve on the boards of crypto service companies. Export and import restrictions for goods related to the military-industrial complex are also expanded.\n\nThe package lists 218 additional individuals and entities, including 94 banks and financial institutions, who are now subject to asset freezes and travel bans. Furthermore, 51 entities supporting the military-industrial complex or enabling sanctions circumvention have been added to the list, including entities from China, Turkey, Kyrgyzstan, India, Kazakhstan, and the United Arab Emirates. Legal protection measures for EU operators against abusive lawsuits used in retaliation for EU sanctions are also introduced."
+        },
+        "url": "https://finance.ec.europa.eu/news/eu-adopts-21st-package-sanctions-against-russia-2026-07-23_en",
+        "imp": "high",
+        "adv": [
+          {
+            "f": "PwC Legal",
+            "ti": "Das 20. und 21. Sanktionspaket der EU gegen Russland: Eine neue Compliance-Architektur für Finanzdienstleistungsunternehmen",
+            "url": "https://legal.pwc.de/de/news/fachbeitraege/das-20-und-21-sanktionspaket-der-eu-gegen-russland-eine-neue-compliance-architektur-fuer-finanzdienstleistungsunternehmen",
+            "d": "03.08.2026"
+          }
+        ]
+      }
+    ],
     "doraoversight": [
       {
         "d": "16.12.2026",
@@ -4999,210 +5241,6 @@
         "url": "https://www.esma.europa.eu/document/decision-delegating-esma-chair-refusal-registration-decisions-under-temporary-regime-small",
         "imp": "low",
         "refnum": "ESMA80-519981123-3461"
-      }
-    ],
-    "sanctions": [
-      {
-        "d": "14.12.2026",
-        "t": {
-          "de": "Verordnung",
-          "en": "Regulation"
-        },
-        "src": "eur-lex.europa.eu",
-        "ti": {
-          "de": "Restriktive Maßnahmen gegen Bedrohungen von außerhalb der EU (VO (GASP) 2026/2796)",
-          "en": "Restrictive measures against threats originating from outside the EU (Regulation (CFSP) 2026/2796)"
-        },
-        "sl": "verordnung-gasp-2026-2796-des-rates-vom-14-dezember-2026-ueber-restriktive-massn",
-        "s": {
-          "de": "Der Rat der EU hat die Verordnung (GASP) 2026/2796 über restriktive Maßnahmen zur Bekämpfung der ernsthaften Bedrohungen durch bestimmte organisierte Handlungen oder politische Maßnahmen veröffentlicht, die von außerhalb der Europäischen Union ausgehen. Sie trägt das Datum 14.12.2026 und wurde im Amtsblatt der EU veröffentlicht (Referenz 32026R2796). Weitere Inhalte, etwa Kreis der Betroffenen, konkrete Maßnahmen oder Anwendungsbeginn, lassen sich dem vorliegenden Text nicht entnehmen.",
-          "en": "The Council of the EU has published Regulation (CFSP) 2026/2796 concerning restrictive measures to counter serious threats posed by certain organised acts or political measures originating from outside the European Union. It is dated 14.12.2026 (reference 32026R2796). The available text does not provide further details such as the persons or entities affected, the specific measures or the date of application."
-        },
-        "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32026R2796",
-        "imp": "medium",
-        "refnum": "32026R2796"
-      },
-      {
-        "d": "07.12.2026",
-        "t": {
-          "de": "Durchführungs-VO",
-          "en": "Implementing regulation"
-        },
-        "src": "eur-lex.europa.eu",
-        "ti": {
-          "de": "Berichtigung der Durchführungsverordnung (EU) 2026/2574: Russland-Sanktionen (Ukraine)",
-          "en": "Corrigendum to Implementing Regulation (EU) 2026/2574: Russia sanctions (Ukraine)"
-        },
-        "sl": "berichtigung-der-durchfuehrungsverordnung-eu-2026-2574-des-rates-vom-16-november",
-        "s": {
-          "de": "Im Amtsblatt der EU wurde eine Berichtigung der Durchführungsverordnung (EU) 2026/2574 des Rates vom 16.11.2026 veröffentlicht. Diese Durchführungsverordnung setzt die Verordnung (EU) Nr. 269/2014 um, die restriktive Maßnahmen (Russland-Sanktionen wegen der Ukraine) gegen Handlungen vorsieht, welche die territoriale Unversehrtheit, Souveränität und Unabhängigkeit der Ukraine untergraben oder bedrohen. Der vorliegende Text enthält keine Angaben dazu, welche Stellen berichtigt wurden.\n\nZu Inhalt, Relevanz und Fristen der Berichtigung lässt sich dem Text nichts Weiteres entnehmen.",
-          "en": "A corrigendum to Council Implementing Regulation (EU) 2026/2574 of 16 November 2026 was published in the Official Journal of the EU. The implementing regulation implements Regulation (EU) No 269/2014 on restrictive measures (Russia sanctions in response to Ukraine) in respect of actions undermining or threatening the territorial integrity, sovereignty and independence of Ukraine. The text provided does not state which passages were corrected.\n\nNo further information on content, relevance or deadlines of the corrigendum can be derived from the text."
-        },
-        "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32026R2574R(01)",
-        "imp": "medium",
-        "refnum": "32026R2574R(01)"
-      },
-      {
-        "d": "25.11.2026",
-        "t": {
-          "de": "Verordnung",
-          "en": "Regulation"
-        },
-        "src": "eur-lex.europa.eu",
-        "ti": {
-          "de": "Russland-Sanktionen (Ukraine): 15 neue Einträge in Anhang IV der VO 833/2014 (VO (EU) 2026/2632)",
-          "en": "Russia sanctions (Ukraine): 15 new entries in Annex IV of Regulation 833/2014 (Regulation (EU) 2026/2632)"
-        },
-        "sl": "verordnung-eu-2026-2632-des-rates-vom-25-november-2026-zur-aenderung-der-verordn",
-        "s": {
-          "de": "Der Rat hat Anhang IV der Verordnung (EU) Nr. 833/2014 (Russland-Sanktionen wegen der Ukraine) geändert. Es werden 15 Organisationen neu aufgenommen, die zum militärisch-industriellen Komplex Russlands gehören oder diesen bzw. den Verteidigungs- und Sicherheitssektor unterstützen oder mit ihm geschäftlich verbunden sind. Die Einträge Nr. 973 bis 987 betreffen überwiegend russische Gesellschaften mit Sitz u. a. in Moskau, Sankt Petersburg, Woronesch, Kasan, Perm und Nowosibirsk. Für sie gelten strengere Ausfuhrbeschränkungen für Güter und Technologien mit doppeltem Verwendungszweck sowie für Güter und Technologien, die zur technologischen Stärkung des Verteidigungs- und Sicherheitssektors Russlands beitragen könnten. Zugleich wird die Yusha Group Co. Ltd. (Eintrag Nr. 708, ansässig in China) aus Anhang IV gestrichen.\n\nRelevant ist dies vor allem für Unternehmen mit Exportgeschäft, Handelsfinanzierung oder Zahlungsverkehr, etwa Banken mit Dokumentenakkreditiven und Exportfinanzierungen. Betroffen sind auch Zahlungsinstitute sowie Wertpapier- und Vermögensverwalter mit entsprechenden Kundenbeziehungen. Kunden- und Transaktionsscreenings sowie Sanktionslisten-Abgleiche sollten um die neuen Einträge ergänzt und der entfernte Eintrag berücksichtigt werden. Das Datum der Aufnahme in die Liste ist für alle neuen Einträge der 27.11.2026.\n\nDie Verordnung ist am 25.11.2026 ergangen und im Amtsblatt vom 26.11.2026 veröffentlicht. Sie tritt laut Text am Tag nach ihrer Veröffentlichung im Amtsblatt in Kraft und gilt unmittelbar in jedem Mitgliedstaat.",
-          "en": "The Council has amended Annex IV to Regulation (EU) No 833/2014 (Russia sanctions in response to the situation in Ukraine). Fifteen organisations are newly listed that belong to Russia's military-industrial complex, or that support it or Russia's defence and security sector or maintain commercial or other links with it. Entries 973 to 987 mainly concern Russian companies based in Moscow, Saint Petersburg, Voronezh, Kazan, Perm and Novosibirsk, among others. They are subject to stricter export restrictions for dual-use goods and technology as well as for goods and technology that could contribute to the technological enhancement of Russia's defence and security sector. At the same time, Yusha Group Co. Ltd. (entry no. 708, based in China) is removed from Annex IV.\n\nThis is particularly relevant for firms involved in export business, trade finance or payments, such as banks with letters of credit and export financing. Payment institutions as well as securities and asset managers with corresponding client relationships are also affected. Customer and transaction screening and sanctions list checks should be updated with the new entries and take the deleted entry into account. The listing date for all new entries is 27.11.2026.\n\nThe regulation was adopted on 25.11.2026 and published in the Official Journal on 26.11.2026. According to its text, it enters into force on the day following its publication in the Official Journal and is directly applicable in every Member State."
-        },
-        "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32026R2632",
-        "imp": "high",
-        "refnum": "32026R2632"
-      },
-      {
-        "d": "09.10.2026",
-        "t": {
-          "de": "Verordnung",
-          "en": "Regulation"
-        },
-        "src": "eur-lex.europa.eu",
-        "ti": {
-          "de": "Libyen-Sanktionen: Streichung der Bezugnahme auf EUNAVFOR MED IRINI (VO (EU) 2026/2259)",
-          "en": "Libya restrictive measures: deletion of references to EUNAVFOR MED IRINI (Regulation (EU) 2026/2259)"
-        },
-        "sl": "verordnung-eu-2026-2259-des-rates-vom-9-oktober-2026-zur-aenderung-der-verordnun",
-        "s": {
-          "de": "Der Rat hebt Artikel 22a der Libyen-Verordnung (EU) 2016/44 auf. Die Vorschrift nahm Bezug auf die EU-Militäroperation im Mittelmeer EUNAVFOR MED IRINI. Hintergrund ist, dass die Ermächtigung des VN-Sicherheitsrats (Resolution 2292 (2016), zuletzt verlängert durch Resolution 2804 (2025)) zur Überprüfung von Schiffen vor der libyschen Küste am 25.05.2026 endete und nicht erneut verlängert wurde. Parallel wurde der Beschluss (GASP) 2015/1333 durch den Beschluss (GASP) 2026/2242 entsprechend angepasst.\n\nDie Änderung betrifft ausschließlich die Streichung der Bezugnahmen auf IRINI. Inhaltliche Änderungen an Finanzsanktionen, Einfrierungen oder Bereitstellungsverboten sind im Text nicht enthalten. Für Finanzunternehmen ergibt sich daraus kein neuer Handlungsbedarf im Sanktions-Screening oder in den Compliance-Prozessen.\n\nDie Verordnung tritt am Tag nach ihrer Veröffentlichung im Amtsblatt (veröffentlicht am 12.10.2026) in Kraft, gilt in allen Teilen verbindlich und unmittelbar in jedem Mitgliedstaat.",
-          "en": "The Council repeals Article 22a of the Libya Regulation (EU) 2016/44. The provision referred to the EU military operation in the Mediterranean, EUNAVFOR MED IRINI. The background is that the UN Security Council authorisation (Resolution 2292 (2016), last extended by Resolution 2804 (2025)) to inspect vessels off the Libyan coast expired on 25.05.2026 and was not extended again. In parallel, Decision (CFSP) 2015/1333 was amended accordingly by Decision (CFSP) 2026/2242.\n\nThe amendment is limited to deleting the references to IRINI. The text contains no substantive changes to financial sanctions, asset freezes or prohibitions on making funds available. Financial institutions therefore face no new action items in sanctions screening or compliance processes.\n\nThe Regulation enters into force on the day after its publication in the Official Journal (published on 12.10.2026), is binding in its entirety and directly applicable in all Member States."
-        },
-        "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32026R2259",
-        "imp": "low",
-        "refnum": "32026R2259"
-      },
-      {
-        "d": "03.09.2026",
-        "t": {
-          "de": "Urteil",
-          "en": "Court decision"
-        },
-        "src": "curia.europa.eu",
-        "ti": {
-          "de": "EuGH-Urteil zu Beweisanforderungen bei Kontrolle von Unternehmen durch sanktionierte Personen (C-147/25)",
-          "en": "ECJ ruling on evidentiary requirements for control of companies by sanctioned persons (C-147/25)"
-        },
-        "sl": "judgment-of-the-court-in-case-c-147-25-inter-rao-lietuva",
-        "s": {
-          "de": "Der Europäische Gerichtshof (EuGH) hat entschieden, dass die Kontrolle einer Gesellschaft durch eine Person, die EU-restriktiven Maßnahmen unterliegt, objektiv und hinreichend gesichert nachgewiesen werden muss. Der autokratische Charakter eines politischen Regimes allein reicht nicht aus, um eine solche Kontrolle zu belegen. Nationale Behörden müssen die Kontrolle durch unmittelbare Beweise oder ein Bündel konkreter, genauer und übereinstimmender Indizien belegen.\n\nDies betrifft Finanzinstitute und andere Unternehmen, die mit Sanktionen belegte Personen oder Unternehmen identifizieren und deren Vermögenswerte einfrieren müssen. Die Entscheidung präzisiert die Anforderungen an die Beweisführung für die Kontrolle von Unternehmen im Kontext von EU-Sanktionen und betont die Notwendigkeit einer soliden faktischen Grundlage für solche Maßnahmen. Nationale Gerichte müssen die Rechtmäßigkeit von Einfrierungsmaßnahmen überprüfen, ohne jedoch die Frage einer Bedrohung der nationalen Sicherheit beurteilen zu müssen.\n\nDie Begründung für das Einfrieren von Geldern muss den Betroffenen so bald wie möglich mitgeteilt werden, um deren Recht auf gerichtlichen Rechtsschutz zu gewährleisten. Eine vorherige Anhörung oder Mitteilung ist nicht erforderlich, um die Wirksamkeit der Maßnahme nicht zu gefährden.",
-          "en": "The European Court of Justice (ECJ) has ruled that the control of a company by a person subject to EU restrictive measures must be proven objectively and with sufficient certainty. The autocratic nature of a political regime alone is not sufficient to demonstrate such control. National authorities must prove control through direct evidence or a set of concrete, precise, and consistent indications.\n\nThis affects financial institutions and other companies that need to identify sanctioned individuals or entities and freeze their assets. The decision clarifies the evidentiary requirements for proving company control in the context of EU sanctions and emphasizes the need for a solid factual basis for such measures. National courts must review the legality of asset-freezing measures but are not required to assess the question of a threat to national security.\n\nThe reasons for freezing funds must be communicated to the affected parties as soon as possible to ensure their right to judicial review. Prior hearings or notifications are not required to avoid jeopardizing the effectiveness of the measure."
-        },
-        "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2026-09/cp260116de.pdf",
-        "imp": "medium",
-        "refnum": "C-147/25"
-      },
-      {
-        "d": "11.08.2026",
-        "t": {
-          "de": "Verordnung",
-          "en": "Regulation"
-        },
-        "src": "eur-lex.europa.eu",
-        "ti": {
-          "de": "Berichtigung der Verordnung (EU) 2026/513 zu restriktiven Maßnahmen gegen Belarus (32026R0513R(01))",
-          "en": "Corrigendum to Regulation (EU) 2026/513 concerning restrictive measures against Belarus (32026R0513R(01))"
-        },
-        "sl": "berichtigung-der-verordnung-eu-2026-513-des-rates-vom-23-april-2026-zur-aenderun",
-        "s": {
-          "de": "Diese Berichtigung korrigiert einen Fehler in der Verordnung (EU) 2026/513 des Rates, die restriktive Maßnahmen gegen Belarus aufgrund seiner Beteiligung an der Aggression Russlands gegen die Ukraine festlegt. Konkret wird eine Ungenauigkeit in Anhang Nummer 6 Buchstabe c der Verordnung behoben.\n\nDie Korrektur betrifft die Zolltarifnummern für Platin in Rohform, als Halbzeug oder Pulver. Anstatt „ex 7110 Platin, in Rohform oder als Halbzeug oder Pulver, ausgenommen KN-Codes 7110 21 und 7210 29“ muss es korrekt „ex 7110 Platin, in Rohform oder als Halbzeug oder Pulver, ausgenommen KN-Codes 7110 21 und 7110 29“ heißen. Dies ist relevant für Unternehmen, die mit Platin handeln und von den Sanktionen betroffen sind.\n\nDie Berichtigung wurde am 11. August 2026 im Amtsblatt der Europäischen Union veröffentlicht und ist ab diesem Datum gültig.",
-          "en": "This corrigendum rectifies an error in Council Regulation (EU) 2026/513, which establishes restrictive measures against Belarus due to its involvement in Russia's aggression against Ukraine. Specifically, an inaccuracy in Annex No 6, letter c of the regulation is corrected.\n\nThe correction concerns the customs tariff numbers for platinum in unwrought, semi-manufactured, or powder form. Instead of “ex 7110 Platinum, in unwrought, semi-manufactured or powder form, excluding CN codes 7110 21 and 7210 29”, it should correctly read “ex 7110 Platinum, in unwrought, semi-manufactured or powder form, excluding CN codes 7110 21 and 7110 29”. This is relevant for companies trading in platinum and affected by the sanctions.\n\nThe corrigendum was published in the Official Journal of the European Union on 11 August 2026 and is valid from that date."
-        },
-        "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32026R0513R(01)",
-        "imp": "low",
-        "refnum": "32026R0513R(01)"
-      },
-      {
-        "d": "11.08.2026",
-        "t": {
-          "de": "Verordnung",
-          "en": "Regulation"
-        },
-        "src": "eur-lex.europa.eu",
-        "ti": {
-          "de": "Berichtigung der Verordnung (EU) 2026/506 zu restriktiven Maßnahmen gegen Russland (32026R0506R(03))",
-          "en": "Corrigendum to Regulation (EU) 2026/506 concerning restrictive measures against Russia (32026R0506R(03))"
-        },
-        "sl": "berichtigung-der-verordnung-eu-2026-506-des-rates-vom-23-april-2026-zur-aenderun",
-        "s": {
-          "de": "Diese Berichtigung korrigiert einen Fehler in der Verordnung (EU) 2026/506 des Rates, die restriktive Maßnahmen gegen Russland festlegt. Konkret wird eine Änderung im Anhang VI vorgenommen, der sich auf die Zolltarifnummern für Platin bezieht.\n\nDie Korrektur betrifft die Angabe der KN-Codes für Platin in Rohform, als Halbzeug oder Pulver. Statt „ausgenommen KN-Codes 7110 21 und 7210 29“ muss es nun korrekt „ausgenommen KN-Codes 7110 21 und 7110 29“ heißen. Dies ist relevant für Unternehmen, die mit Platin handeln und die Sanktionsvorschriften einhalten müssen.\n\nDie Berichtigung wurde am 11.08.2026 veröffentlicht und ist ab diesem Datum gültig.",
-          "en": "This corrigendum rectifies an error in Council Regulation (EU) 2026/506, which establishes restrictive measures against Russia. Specifically, an amendment is made to Annex VI, concerning the customs tariff numbers for platinum.\n\nThe correction pertains to the specification of CN codes for platinum in unwrought, semi-manufactured forms, or powder. Instead of “excluding CN codes 7110 21 and 7210 29”, it should now correctly read “excluding CN codes 7110 21 and 7110 29”. This is relevant for companies dealing with platinum that must comply with the sanctions regulations.\n\nThe corrigendum was published on 11.08.2026 and is effective from that date."
-        },
-        "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32026R0506R(03)",
-        "imp": "low",
-        "refnum": "32026R0506R(03)",
-        "adv": [
-          {
-            "f": "PwC Legal",
-            "ti": "Das 20. und 21. Sanktionspaket der EU gegen Russland: Eine neue Compliance-Architektur für Finanzdienstleistungsunternehmen",
-            "url": "https://legal.pwc.de/de/news/fachbeitraege/das-20-und-21-sanktionspaket-der-eu-gegen-russland-eine-neue-compliance-architektur-fuer-finanzdienstleistungsunternehmen",
-            "d": "03.08.2026"
-          }
-        ]
-      },
-      {
-        "d": "23.07.2026",
-        "t": {
-          "de": "Meldung",
-          "en": "News"
-        },
-        "src": "finance.ec.europa.eu",
-        "ti": {
-          "de": "21. Sanktionspaket der EU gegen Russland",
-          "en": "EU adopts 21st package of sanctions against Russia"
-        },
-        "sl": "eu-adopts-21th-package-of-sanctions-against-russia",
-        "s": {
-          "de": "Die Europäische Kommission hat das 21. Sanktionspaket der EU gegen Russland begrüßt, das darauf abzielt, Russlands Fähigkeit zur Finanzierung des Krieges und zur Durchführung von Angriffen auf die Ukraine weiter einzuschränken. Das Paket konzentriert sich auf die Bereiche Energie, Finanzdienstleistungen (einschließlich Krypto), Handel und den militärisch-industriellen Komplex Russlands.\n\nZu den wesentlichen Elementen gehören Anpassungen der Ölpreisobergrenze, ein Ausbau des Infrastrukturverbots auf Raffinerien und Häfen, eine Meldepflicht für den Verkauf von LNG-Tankern an Drittländer sowie die Klarstellung, dass das Verbot von LNG-Terminaldienstleistungen auch von russischen Unternehmen kontrollierte Drittlandbetreiber umfasst. Im Finanzbereich werden über 100 russische Banken einem Transaktionsverbot unterworfen, das auch die Nutzung von Finanznachrichtendiensten untersagt. Zudem werden neue Beschränkungen für Krypto-Dienstleistungen und -Plattformen eingeführt, einschließlich eines Verbots für russische Staatsangehörige, in Krypto-Dienstleistungsunternehmen tätig zu sein. Das Paket enthält auch Maßnahmen zum Rechtsschutz von EU-Betreibern gegen missbräuchliche Klagen.\n\nDas Paket erweitert Export- und Importbeschränkungen, fügt 51 Einrichtungen zur Liste der sanktionierten Unternehmen hinzu, die den militärisch-industriellen Komplex unterstützen oder Sanktionen umgehen, und listet 218 weitere Personen und Organisationen. Dies umfasst 94 Banken und Finanzinstitute sowie wichtige Akteure im russischen Bankensektor und im Krypto-Bereich. PwC Legal weist in einem Fachbeitrag darauf hin, dass die Sanktionspakete eine neue Compliance-Architektur für Finanzdienstleistungsunternehmen erfordern.",
-          "en": "The European Commission has welcomed the EU's 21st package of sanctions against Russia, aimed at further restricting Russia's ability to fund the war and carry out attacks on Ukraine. The package focuses on energy, financial services (including crypto), trade, and Russia's military-industrial complex.\n\nKey elements include adjustments to the oil price cap, an expansion of the infrastructure ban to refineries and ports, a notification obligation for LNG tanker sales to third countries, and clarification that the ban on LNG terminal services also covers third-country operators controlled by Russian companies. In the financial sector, over 100 Russian banks are subject to a transaction ban, which also prohibits the use of financial messaging services. New restrictions on crypto services and platforms are introduced, including a ban on Russian nationals owning, controlling, or serving on the boards of crypto service companies. The package also includes measures for the legal protection of EU operators against abusive lawsuits.\n\nThe package expands export and import restrictions, adds 51 entities to the list of sanctioned companies supporting the military-industrial complex or circumventing sanctions, and lists 218 additional individuals and entities. This includes 94 banks and financial institutions, as well as key players in the Russian banking and crypto sectors. PwC Legal notes in an expert article that the sanctions packages require a new compliance architecture for financial services companies."
-        },
-        "url": "https://finance.ec.europa.eu/news/eu-adopts-21th-package-sanctions-against-russia-2026-07-23_en",
-        "imp": "high",
-        "adv": [
-          {
-            "f": "PwC Legal",
-            "ti": "Das 20. und 21. Sanktionspaket der EU gegen Russland: Eine neue Compliance-Architektur für Finanzdienstleistungsunternehmen",
-            "url": "https://legal.pwc.de/de/news/fachbeitraege/das-20-und-21-sanktionspaket-der-eu-gegen-russland-eine-neue-compliance-architektur-fuer-finanzdienstleistungsunternehmen",
-            "d": "03.08.2026"
-          }
-        ]
-      },
-      {
-        "d": "23.07.2026",
-        "t": {
-          "de": "Meldung",
-          "en": "News"
-        },
-        "src": "finance.ec.europa.eu",
-        "ti": {
-          "de": "Russland-Sanktionen (Ukraine): 21. Paket mit neuen Finanz- und Krypto-Beschränkungen",
-          "en": "Russia Sanctions (Ukraine): 21st Package with New Financial and Crypto Restrictions"
-        },
-        "sl": "eu-adopts-21st-package-of-sanctions-against-russia",
-        "s": {
-          "de": "Die EU hat das 21. Sanktionspaket gegen Russland verabschiedet, das darauf abzielt, Russlands Fähigkeit zur Finanzierung des Krieges und zur Durchführung von Angriffen auf zivile Infrastruktur weiter einzuschränken. Die Maßnahmen konzentrieren sich auf die Bereiche Energie, Finanzdienstleistungen (einschließlich Krypto), Handel und den militärisch-industriellen Komplex.\n\nDas Paket enthält Anpassungen der Ölpreisobergrenze, ein Infrastrukturverbot für bestimmte russische Häfen, Flughäfen und Raffinerien sowie eine Notifizierungspflicht für den Verkauf von LNG-Tankern an Drittländer. Im Finanzsektor werden die Transaktionsverbote auf weitere Banken und Drittlandbanken ausgeweitet, und es gibt neue Beschränkungen für Krypto-Dienstleistungen und -Plattformen, einschließlich eines Verbots für russische Staatsangehörige, in Vorständen von Krypto-Dienstleistern tätig zu sein. Zudem werden Export- und Importbeschränkungen für Güter, die den militärisch-industriellen Komplex betreffen, erweitert.\n\nDas Paket listet 218 zusätzliche Personen und Organisationen, darunter 94 Banken und Finanzinstitute, die nun Vermögenssperren und Reiseverboten unterliegen. Es wurden auch 51 Unternehmen, die den militärisch-industriellen Komplex unterstützen oder Sanktionen umgehen, in die Liste aufgenommen, darunter Unternehmen aus China, der Türkei, Kirgisistan, Indien, Kasachstan und den Vereinigten Arabischen Emiraten. Für EU-Unternehmen werden rechtliche Schutzmaßnahmen gegen missbräuchliche Klagen eingeführt, die als Vergeltung für EU-Sanktionen dienen.",
-          "en": "The EU has adopted its 21st package of sanctions against Russia, aiming to further restrict Russia's ability to fund its war and carry out attacks on civilian infrastructure. The measures focus on the energy, financial services (including crypto), trade, and military-industrial complex sectors.\n\nThe package includes adjustments to the oil price cap, an infrastructure ban for certain Russian ports, airports, and refineries, and a notification obligation for LNG tanker sales to third countries. In the financial sector, transaction bans are extended to additional banks and third-country banks, and new restrictions are imposed on crypto services and platforms, including a prohibition for Russian nationals to serve on the boards of crypto service companies. Export and import restrictions for goods related to the military-industrial complex are also expanded.\n\nThe package lists 218 additional individuals and entities, including 94 banks and financial institutions, who are now subject to asset freezes and travel bans. Furthermore, 51 entities supporting the military-industrial complex or enabling sanctions circumvention have been added to the list, including entities from China, Turkey, Kyrgyzstan, India, Kazakhstan, and the United Arab Emirates. Legal protection measures for EU operators against abusive lawsuits used in retaliation for EU sanctions are also introduced."
-        },
-        "url": "https://finance.ec.europa.eu/news/eu-adopts-21st-package-sanctions-against-russia-2026-07-23_en",
-        "imp": "high",
-        "adv": [
-          {
-            "f": "PwC Legal",
-            "ti": "Das 20. und 21. Sanktionspaket der EU gegen Russland: Eine neue Compliance-Architektur für Finanzdienstleistungsunternehmen",
-            "url": "https://legal.pwc.de/de/news/fachbeitraege/das-20-und-21-sanktionspaket-der-eu-gegen-russland-eine-neue-compliance-architektur-fuer-finanzdienstleistungsunternehmen",
-            "d": "03.08.2026"
-          }
-        ]
       }
     ],
     "desonstige": [

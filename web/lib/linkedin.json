@@ -273,6 +273,30 @@
    "doppelt": [],
    "fmt": 5,
    "model": "google/gemini-2.5-flash"
+  },
+  "2026-12-18": {
+   "window": [
+    "2026-12-17"
+   ],
+   "keys": [
+    "eu-adopts-22nd-package-of-sanctions-against-russia",
+    "planned-2027-aml-cft-data-collection"
+   ],
+   "hook": "Russland-Sanktionen laufen künftig 36 statt 12 Monate, erstmals auch gegen Krypto-Plattformen",
+   "folge": "Das 22. Paket listet 82 Personen und 81 Organisationen neu und verbietet Transaktionen mit 64 weiteren russischen Finanzinstituten. Screening und Zahlungsverkehr müssen angepasst werden.",
+   "cover": "EU-Kommission: 22. Sanktionspaket gegen Russland",
+   "zeilen": [
+    "CSSF: AML/CFT-Daten 2027, Abgabe Q1 bis 31.03.2027, Q2 bis 31.05.2027"
+   ],
+   "frage": "Wie schnell können Sie neue Wallet-Adressen und Finanzinstitute in Ihr Sanktionsscreening einpflegen?",
+   "top": "eu-adopts-22nd-package-of-sanctions-against-russia",
+   "kern": {
+    "planned-2027-aml-cft-data-collection": "Die CSSF erhebt die AML/CFT-Daten 2026 in zwei Phasen: Q1 bis 31.03.2027, Q2 bis 31.05.2027, Meldung über eDesk mit LuxTrust-Account.",
+    "eu-adopts-22nd-package-of-sanctions-against-russia": "Die EU verlängert die Geltungsdauer der Wirtschaftssanktionen auf 36 Monate und verbietet Transaktionen mit 64 weiteren russischen Finanzinstituten."
+   },
+   "doppelt": [],
+   "fmt": 5,
+   "model": "google/gemini-2.5-flash"
   }
  }
 }
