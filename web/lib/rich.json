@@ -35356,6 +35356,301 @@
    "tokens": 16366
   }
  },
+ "crr3-2026-12-17-the-eba-finds-evidence-that-environmental-and-social-factors-affect-credit-risk": {
+  "h1": "EBA-Bericht zu Umwelt- und Sozialfaktoren im Kreditrisiko (EBA/REP/2026/27)",
+  "seo_title": "EBA-Bericht ESG-Kreditrisiko: keine Säule-1-Kapitalanforderung",
+  "meta_description": "EBA sieht Zusammenhänge zwischen ESG-Faktoren und Kreditrisiko, empfiehlt aber keine eigenen Säule-1-Kapitalanforderungen. Bericht vom 17.12.2026.",
+  "lead": "Die EBA hat am 17.12.2026 ihren Bericht nach Art. 501c Abs. 1 Buchst. c und d CRR veröffentlicht. Sie empfiehlt keine spezifischen Säule-1-Kapitalanforderungen für Umwelt- und Sozialfaktoren, sondern die weitere Integration in Risikomanagement und Aufsicht[1].",
+  "aka": [
+   "EBA ESG Säule 1 Bericht",
+   "Art. 501c CRR Bericht",
+   "EBA/REP/2026/27",
+   "ESG-Eigenkapitalunterlegung EBA",
+   "Green Supporting Factor EBA Bericht"
+  ],
+  "summary": "Die EBA findet die klarsten Zusammenhänge zwischen Umwelt- und Sozialfaktoren und internen Ratings, einige Hinweise auf Effekte bei geschätzten PDs und nur begrenzte, uneinheitliche Belege bei realisierten Ausfällen[1, 2].\n\nBei Immobilienrisiken zeigt sich ein statistisch signifikanter Zusammenhang zwischen physischem Risiko und LGD bei notleidenden Positionen, besonders bei Gewerbeimmobilien[1, 2].\n\nDa keine konsistenten Risikounterschiede über Risikofaktoren und Assetklassen hinweg belegt sind, unterstützt die EBA derzeit keine spezifischen Säule-1-Kapitalanforderungen für Umwelt- und Sozialfaktoren[1, 2].\n\nEine eigene Kapitalbehandlung könnte Risiken doppelt erfassen, soweit die Faktoren bereits in traditionellen Risikomaßen enthalten sind[2].\n\nStattdessen sollen die Faktoren schrittweise in Risikomanagement und Aufsicht integriert werden, mit Priorität auf Datenverfügbarkeit, Methodik und Aufsichtsinstrumenten. Der Bericht ist kein Rechtsakt und löst keine neuen Pflichten aus[1, 2].",
+  "overview": [
+   "Der Bericht ist der dritte und letzte nach Art. 501c Abs. 1 CRR in der Fassung der Verordnung (EU) 2024/1623 (CRR 3). Er behandelt die Buchstaben c und d: tatsächliche Risikohaltigkeit von Positionen mit Umwelt- oder Sozialbezug und die Folgen einer eigenen aufsichtlichen Behandlung für Kreditvergabe und Finanzstabilität. Vorläufer waren der Bericht zur Rolle von Umwelt- und Sozialrisiken im Aufsichtsrahmen (Oktober 2023, Buchst. e) und der Bericht zu Datenverfügbarkeit und gemeinsamer Methodik (Februar 2025, Buchst. a und b)[1, 2].",
+   "Die Analyse kombiniert Literaturauswertung, theoretische Bewertung und empirische Tests zu realisierten Ausfällen, geschätzten PDs, internen Ratings und bei Immobilien zur LGD. Sie deckt Klimafaktoren, sonstige Umweltfaktoren und Sozialfaktoren ab. Der Bericht gehört zur EBA-Kampagne „Simplifying to strengthen“. Die Datenbasis hat Grenzen: Die Stichprobe ist klein, die Portfolios haben wenige Ausfälle, und es gibt Strukturbrüche durch COVID-19[1, 2]."
+  ],
+  "facts": [
+   {
+    "label": "Dokument",
+    "value": "EBA Report EBA/REP/2026/27 mit Statistical Annex, Dezember 2026"
+   },
+   {
+    "label": "Veröffentlichung",
+    "value": "17.12.2026"
+   },
+   {
+    "label": "Rechtsgrundlage",
+    "value": "Art. 501c Abs. 1 Buchst. c und d CRR (geändert durch Verordnung (EU) 2024/1623)"
+   },
+   {
+    "label": "Kernaussage",
+    "value": "Keine spezifischen Säule-1-Kapitalanforderungen für Umwelt- und Sozialfaktoren zum jetzigen Zeitpunkt"
+   },
+   {
+    "label": "Datenbasis Unternehmen",
+    "value": "29 europäische IRB-Banken, 2 616 Schuldner (Klima), über 2 400 (Umwelt/Soziales), 2017 bis 2024"
+   },
+   {
+    "label": "Datenbasis Immobilien",
+    "value": "110 Banken aus EU/EWR, Referenzdatum Q4 2022 (Fit-for-55)"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Banken",
+    "note": "Kreditinstitute mit Kreditrisikoportfolios",
+    "detail": "Keine neue Pflicht, aber Signal: ESG-Faktoren gehören in Risikomanagement und SREP, nicht in Säule 1.",
+    "status": "teilweise"
+   },
+   {
+    "name": "IRB-Banken",
+    "note": "Interne Ratings und PD-Schätzungen",
+    "detail": "Die stärksten Zusammenhänge zeigen sich bei internen Ratings und PDs, die Modelle sind daher im Fokus.",
+    "status": "teilweise"
+   },
+   {
+    "name": "Immobilienfinanzierer",
+    "note": "RRE- und CRE-Portfolios",
+    "detail": "Physisches Risiko hängt bei notleidenden Positionen mit höherer LGD zusammen, vor allem bei CRE.",
+    "status": "teilweise"
+   },
+   {
+    "name": "Wertpapierinstitute",
+    "note": "Bericht nennt Banken und Wertpapierfirmen",
+    "detail": "Die Analyse stützt sich auf Bankdaten zu Kreditrisiken; direkte Folgen für Wertpapierinstitute sind nicht belegt.",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Art. 501c Abs. 1 Buchst. c CRR",
+    "title": "Risikohaltigkeit von ESG-Positionen",
+    "text": "Die EBA prüft, ob Positionen mit Umwelt- oder Sozialbezug anders riskant sind. Ergebnis: Keine konsistenten Risikounterschiede über Faktoren und Assetklassen. Institute sollten daraus ableiten, dass kein Kapitalaufschlag oder Abschlag aus diesem Bericht folgt[1, 2]."
+   },
+   {
+    "ref": "Kernbefunde Ausfälle und Ratings",
+    "title": "Interne Ratings, PDs, realisierte Ausfälle",
+    "text": "Stärkste und konsistenteste Zusammenhänge bestehen bei internen Ratings. Bei geschätzten PDs gibt es einige Belege, bei realisierten Ausfällen nur begrenzte und weniger konsistente. Die EBA weist darauf hin, dass Ratings und PDs ESG-Faktoren bereits enthalten können[1, 2]."
+   },
+   {
+    "ref": "Immobilien",
+    "title": "Physisches Risiko und LGD",
+    "text": "Für notleidende Immobilienpositionen zeigt sich ein statistisch signifikanter Zusammenhang zwischen physischem Risiko und LGD, besonders bei CRE. Das physische Risiko wurde über JRC-Daten auf NUTS-3-Ebene für Hochwasser, Küstenhochwasser und Erdrutsche (Score 0 bis 10) gemessen[1, 2]."
+   },
+   {
+    "ref": "Art. 501c Abs. 1 Buchst. d CRR",
+    "title": "Folgen einer eigenen Kapitalbehandlung",
+    "text": "Spezifische Kapitalanforderungen könnten zu Doppelerfassung von Risiken führen, soweit die Faktoren bereits in traditionellen Risikomaßen abgebildet sind. Die EBA unterstützt sie daher nicht[2]."
+   },
+   {
+    "ref": "Politische Schlussfolgerung",
+    "title": "Stärkung des bestehenden Rahmens",
+    "text": "Die EBA sieht die Antwort in besserer Datenverfügbarkeit und Granularität, verfeinerten Methoden, stärkeren Aufsichtsinstrumenten und weiterer Analyse, sobald sich die Evidenz entwickelt[1, 2]."
+   },
+   {
+    "ref": "Abschn. 1.2.1",
+    "title": "Datengrundlage und Grenzen",
+    "text": "Die Meldedaten reichten nicht aus, eine eigene Datenerhebung gab es nicht. Genutzt wurden GCD-, Refinitiv- und CDP-Daten. Einschränkungen: wenige IRB-Banken, viele Schuldner außerhalb der EU/EWR, Low-Default-Portfolios, Strukturbrüche um COVID-19, nur Scope 1 und 2[2]."
+   },
+   {
+    "ref": "Abschn. 1.2.2",
+    "title": "Methodik inklusive Merton-Modell",
+    "text": "Neben Regressionen (logistisch, OLS, fraktionales Probit) nutzt die EBA ein Merton-Modell mit Fünfjahreshorizont und Barrier-Erweiterung, in 1 397 (2017) bis 1 613 (2024) börsennotierten Unternehmen. Der Schock über interne Kohlenstoffpreise beruht nur auf 131 Unternehmen[2]."
+   }
+  ],
+  "todos": [
+   "Eigene ESG-Risikotreiber in PD-, LGD- und Ratingmodellen sowie im Immobilienbewertungsprozess dokumentieren und mit den Befunden des Berichts abgleichen.",
+   "Datenlücken bei Emissionen, Standortdaten und Energieausweisen (EPC) der Sicherheiten identifizieren und einen Plan zur besseren Granularität aufstellen.",
+   "Gegenüber Geschäftsleitung und Aufsicht festhalten, dass keine Säule-1-Änderung folgt, ESG-Risiken aber weiter im ICAAP und Risikomanagement zu steuern sind."
+  ],
+  "timeline": [
+   {
+    "date": "19.11.2026",
+    "label": "EZB: SREP-Ergebnisse 2026",
+    "kind": "schritt",
+    "slug": "crr3-2026-11-19-ecb-keeps-capital-requirements-broadly-stable-for-2027-focuses-its-priorities-on"
+   },
+   {
+    "date": "17.12.2026",
+    "label": "EBA-Bericht veröffentlicht",
+    "kind": "kern"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Executive summary",
+    "items": [
+     "Der Bericht erfüllt das Mandat nach Art. 501c Abs. 1 Buchst. c und d CRR in der Fassung der Verordnung (EU) 2024/1623[2].",
+     "Die Befunde liefern keine ausreichend robuste Grundlage für eine allgemeine differenzierte Behandlung unter den Mindestkapitalanforderungen[2].",
+     "Die Evidenz ist bei marktbasierten und ratingbasierten Maßen stärker als bei realisierten Ausfällen und Verlusten[2].",
+     "Spezifische Kapitalanforderungen könnten Risiken doppelt erfassen[2]."
+    ]
+   },
+   {
+    "heading": "1. Introduction",
+    "items": [
+     "Art. 501c CRR umfasst fünf Analyseaufträge (a bis e); der erste Bericht (Oktober 2023) behandelte Buchst. e, der zweite (Februar 2025) Buchst. a und b[2].",
+     "Der zweite Bericht hielt eine Standardmethodik zur Identifikation von ESG-Positionen wegen Datenmängeln für verfrüht[2].",
+     "Der dritte Bericht konzentriert sich auf Unternehmens- und Immobilienportfolios[2].",
+     "Die Klimaanalyse besteht aus Historienanalyse, Merton-Modell und Immobilienanalyse; EIOPA hat eine ähnliche, aber anders ausgerichtete Analyse für Versicherer erstellt[2].",
+     "Daten: 29 europäische IRB-Banken, 2017 bis 2024; Immobiliendaten von 110 Banken mit Stand Q4 2022[2]."
+    ]
+   },
+   {
+    "heading": "Methodik und Datengrenzen",
+    "items": [
+     "Die Modelle messen Klimafaktoren über Emissionen und Reduktionsziele, Umweltfaktoren über den Environmental Score, Soziales über Social Score sowie Einhaltung von OECD-Leitsätzen und ILO-Erklärung[2].",
+     "Kreditrisiko wird über Ausfallstatus, Übergang in den Ausfall, PD und interne Ratings gemessen[2].",
+     "Physisches Risiko wird in vier Quartilsklassen eingeteilt; Transitionsrisiko bei Immobilien über EPC-Klassen A bis G[2].",
+     "Die Annex-Modelle M1 bis M3 testen Robustheit mit Firth-Logit, Chamberlain-Mundlak und 2SRI; nur Modelle mit aussagekräftigen Ergebnissen werden gezeigt[3]."
+    ]
+   },
+   {
+    "heading": "2. Environmental factors: climate change",
+    "items": [
+     "Die Literatur zeigt, dass höhere Emissionen tendenziell mit höheren PDs, schlechteren Ratings und höheren Spreads einhergehen; Evidenz zu physischem Risiko ist dünner[2].",
+     "Bei Hypothekenportfolios zeigen Studien höhere Zahlungsrückstände nach Extremwetterereignissen und sinkende Sicherheitenwerte[2].",
+     "Vieles bleibt indirekt, da marktbasierte statt realisierter Verlustdaten genutzt werden. Die Literatur reicht nicht für eine generelle Differenzierung in Säule 1[2].",
+     "Theoretisch wirken Klimafaktoren über Schuldendienstfähigkeit (PD), Sicherheitenwerte (LGD) und Konzentrationen[2]."
+    ]
+   },
+   {
+    "heading": "3. Environmental factors beyond climate change",
+    "items": [
+     "Die Analyse nutzt deskriptive und inferenzstatistische Auswertungen mit dem Environmental Pillar Score (0 bis 100)[2, 3].",
+     "Auch hier sind die Zusammenhänge mit Ratings am deutlichsten, bei realisierten Ausfällen am schwächsten[1, 2]."
+    ]
+   },
+   {
+    "heading": "4. Social factors",
+    "items": [
+     "Untersucht werden Social Pillar Score, ILO-Erklärung und OECD-Leitsätze für multinationale Unternehmen[2, 3].",
+     "Die Evidenz ist weniger ausgereift als beim Klima; das Muster entspricht den übrigen Faktoren[2]."
+    ]
+   },
+   {
+    "heading": "5. Prudential framework and impact of adjusted treatment",
+    "items": [
+     "Der Bericht bewertet die Folgen einer eigenen aufsichtlichen Behandlung für Kreditvergabe und Finanzstabilität[2].",
+     "Ergebnis: Keine Unterstützung für spezifische Kapitalanforderungen, auch wegen Doppelerfassung[2]."
+    ]
+   },
+   {
+    "heading": "6. Conclusions",
+    "items": [
+     "Die EBA erkennt die potenzielle finanzielle Wesentlichkeit an und fordert schrittweise Integration in Risikomanagement und Aufsicht[1, 2].",
+     "Prioritäten: Datenverfügbarkeit, Methodik, Aufsichtsinstrumente und weitere Analysen[2].",
+     "Der Bericht passt zur EBA-Initiative „Simplifying to strengthen“ und zum Bericht der Task Force on Efficiency[1]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Führt der Bericht zu neuen Kapitalanforderungen?",
+    "a": "Nein. Die EBA unterstützt derzeit keine spezifischen Säule-1-Anforderungen für Umwelt- und Sozialfaktoren. Der Bericht ist kein Rechtsakt[1, 2]."
+   },
+   {
+    "q": "Wo sind die Zusammenhänge am deutlichsten?",
+    "a": "Bei internen Kreditratings. Bei PDs gibt es einige Belege, bei realisierten Ausfällen nur begrenzte und uneinheitliche[1]."
+   },
+   {
+    "q": "Welche Rolle spielt Immobilienrisiko?",
+    "a": "Für notleidende Positionen zeigt sich ein signifikanter Zusammenhang zwischen physischem Risiko und LGD, besonders bei Gewerbeimmobilien[1, 2]."
+   }
+  ],
+  "impact": "mittel",
+  "open_points": [
+   "Der Quelltext ist gekürzt; die Ergebnisse der Kapitel 2.3.2 bis 6 (u. a. Tabellen, Kapitel 5 zu Kreditvergabe-Effekten) sind nur über Zusammenfassung und Pressemitteilung belegt.",
+   "Ob und wann die Kommission oder der Gesetzgeber auf den Bericht reagiert, nennt die Quelle nicht.",
+   "Konkrete Aufsichtserwartungen zu ESG-Risiken leitet der Bericht im vorliegenden Auszug nicht ab."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "ESG-Risikotreiber in PD- und Ratingmodellen",
+     "change": "Die EBA findet die stärksten Zusammenhänge zwischen ESG-Faktoren und internen Ratings sowie PDs; Institute müssen erklären können, wie ihre Modelle diese Faktoren erfassen[1, 2].",
+     "steps": [
+      "Das Modellrisikomanagement dokumentiert, welche Umwelt- und Sozialindikatoren in Rating- und PD-Modelle einfließen.",
+      "Die Validierung vergleicht Ratingveränderungen und realisierte Ausfälle getrennt, weil die Evidenz hier auseinanderläuft.",
+      "Ergebnis ist eine Validierungsnotiz mit Befund zu Doppelerfassung und Datenlücken."
+     ]
+    },
+    {
+     "name": "Physisches Risiko in LGD und Immobilienbewertung",
+     "change": "Bei notleidenden Immobilienpositionen hängt physisches Risiko signifikant mit höherer LGD zusammen, besonders bei CRE[1, 2].",
+     "steps": [
+      "Das Kreditrisikocontrolling verknüpft Sicherheitenstandorte mit Gefahrenkarten für Hochwasser und Erdrutsch.",
+      "Die LGD-Schätzung wird für CRE-Portfolios mit hohem physischem Risiko auf Plausibilität gegen realisierte Verwertungserlöse geprüft.",
+      "Ergebnis ist eine Liste von Portfolios mit auffälligem Standortrisiko für Management und Aufsichtsdialog."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Erhebung von ESG-Daten für Kreditnehmer und Sicherheiten",
+     "change": "Die EBA nennt Datenverfügbarkeit und Granularität als Priorität, weil ihre eigene Analyse an fehlenden Daten litt[1, 2].",
+     "steps": [
+      "Das Kreditrisikomanagement erfasst Emissionen (Scope 1 und 2), Reduktionsziele, EPC-Klassen und Standort der Sicherheiten systematisch.",
+      "Ein Datenqualitätsbericht zeigt Abdeckungsquoten je Portfolio.",
+      "Ergebnis ist ein priorisierter Plan zum Schließen der größten Lücken."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Kreditrisikostrategie und ICAAP-Rahmenwerk",
+     "change": "Da keine Säule-1-Lösung folgt, bleibt die Berücksichtigung von ESG-Risiken in Risikomanagement und aufsichtlicher Beurteilung der zentrale Hebel[1, 2].",
+     "steps": [
+      "Die Risikostrategie hält fest, dass ESG-Faktoren als Treiber von Kreditrisiko im ICAAP und Stresstests behandelt werden.",
+      "Das Rahmenwerk verweist auf die Datenlücken und geplante Verbesserungen.",
+      "Ergebnis ist eine konsistente Argumentationslinie gegenüber der Aufsicht."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Beobachtet den Bericht als Regulatorik-Signal und bewertet, ob Dokumentation angepasst werden muss.",
+     "workload": "gering"
+    },
+    {
+     "name": "Produktmanagement / Fachbereiche",
+     "detail": "Kreditrisiko und Immobilienfinanzierung bewerten Modell- und Datenlücken.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Vorstand / Aufsichtsrat",
+     "detail": "Nimmt zur Kenntnis, dass keine Säule-1-Änderung folgt und Integration in Risikomanagement erwartet bleibt.",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, eba.europa.eu",
+    "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-finds-evidence-environmental-and-social-factors-affect-credit-risk-supports-using-supervisory"
+   },
+   {
+    "label": "Report on the assessment of exposures subject to environmental and social factors in prudential regulation",
+    "url": "https://www.eba.europa.eu/sites/default/files/2026-12/da3daef9-89b3-4dee-b4fb-47e025ec40c0/Report%20on%20the%20assessment%20of%20exposures%20subject%20to%20environmental%20and%20social%20factors%20in%20prudential%20regulation.pdf"
+   },
+   {
+    "label": "Annex to EBA Report on the assessment of exposures subject to environmental and social factors in prudential regulation",
+    "url": "https://www.eba.europa.eu/sites/default/files/2026-12/a592ee9c-b2f9-439a-b226-6832f00e0f73/Annex%20to%20EBA%20Report%20on%20the%20assessment%20of%20exposures%20subject%20to%20environmental%20and%20social%20factors%20in%20prudential%20regulation.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-17",
+   "model": "sonnet",
+   "source": "HTML, 3 Quelle(n), 249850 Zeichen, gekürzt auf 120995",
+   "dropped": 0,
+   "tokens": 60487
+  }
+ },
  "csdr-2025-10-14-verkuerzung-des-abwicklungszyklus-auf-t-1-im-amtsblatt-veroeffentlicht": {
   "h1": "T+1: Kürzerer Abwicklungszyklus für Wertpapiergeschäfte (VO (EU) 2025/2075)",
   "seo_title": "T+1 ab 11.10.2027: CSDR-Änderung (VO (EU) 2025/2075)",
