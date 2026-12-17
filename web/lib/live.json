@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T07:19:17Z",
+  "generated_at": "2026-12-17T12:28:41Z",
   "updates": {
     "bcbs": [
       {
@@ -1701,6 +1701,28 @@
         "url": "https://www.oak-bv.admin.ch/de/mitteilungen-m-02-2012",
         "imp": "low",
         "refnum": "M 02/2012"
+      }
+    ],
+    "ukmortgage": [
+      {
+        "d": "17.12.2026",
+        "t": {
+          "de": "Final Report",
+          "en": "Final report"
+        },
+        "src": "fca.org.uk",
+        "ti": {
+          "de": "FCA: Überprüfung der Hypothekenregeln – Unterstützung von Erstkäufern und unterversorgten Verbrauchern (PS26/30)",
+          "en": "PS26/30: Mortgage rule review – supporting first-time buyers and underserved consumers"
+        },
+        "sl": "ps26-30-mortgage-rule-review-supporting-first-time-buyers-and-underserved-consum",
+        "s": {
+          "de": "Die FCA hat mit dem Policy Statement PS26/30 ihre Hypothekenkreditregeln (MCOB) in sechs Bereichen geändert bzw. klargestellt: Interest-only-Hypotheken, Retirement-Interest-only-Hypotheken, variables oder unregelmäßiges Einkommen, Kunden mit beeinträchtigter Bonität (credit-impaired), Fremdwährungsdarlehen und Überbrückungskredite (bridging loans). Bei Interest-only-Hypotheken ändert die FCA, wann eine glaubwürdige Tilgungsstrategie (credible repayment strategy) erforderlich ist und was als solche dienen kann, und stellt ihre Erwartungen an deren Überprüfung durch die Kreditgeber klar. Bei Retirement-Interest-only-Hypotheken entfällt die Guidance zur Tragfähigkeitsprüfung bei gemeinsamen Anträgen, sodass diese wie gewöhnliche gemeinsame Hypotheken beurteilt werden.\n\nBei variablem oder unregelmäßigem Einkommen stellt die FCA klar, dass Kreditgeber regelmäßige Tilgungen auch in anderen als monatlichen Intervallen akzeptieren dürfen. Die Glossardefinition des „credit-impaired customer“ ist laut FCA eine technische Definition für das aufsichtliche Meldewesen und kein faktischer Indikator für fehlende Tragfähigkeit; sie wird nicht auf die Meldung angewendet, da SUP 16 bereits eine ähnliche Definition enthält. Bei Fremdwährungsdarlehen werden die Regeln für Hypotheken in Fremdwährung oder mit teilweise nicht in Pfund Sterling bezogenem Einkommen geändert. Bei Überbrückungskrediten umfasst die Definition künftig Laufzeiten und Verlängerungen bis zu 24 Monaten, und bei Verlängerungen entfällt die Tragfähigkeitsprüfung, sofern es sich nicht um eine Interest-roll-up-Hypothek handelt.\n\nRelevant ist das Policy Statement für Hypothekenkreditgeber und -verwalter, Hypothekenvermittler und -berater sowie Unternehmen, die die genannten Produkte anbieten oder Kunden mit variablem Einkommen oder Zahlungsschwierigkeiten in der Historie bedienen. Die Änderungen sind permissiv: Unternehmen entscheiden gemäß Geschäftsmodell und Risikoappetit, ob und wie sie die zusätzliche Flexibilität nutzen. Die Anforderungen an verantwortungsvolle Kreditvergabe und die Consumer Duty gelten unverändert fort. Auf die Konsultation (CP26/18) gingen 47 überwiegend positive Rückmeldungen ein; in den meisten Fällen setzte die FCA die Vorschläge wie konsultiert um, ergänzt um kleinere Klarstellungen im Handbook.\n\nDie geänderten Regeln treten laut FCA sofort in Kraft. Unternehmen können die Flexibilität in eigenem Tempo nutzen. Die FCA will die Auswirkungen beobachten und langfristig evaluieren.",
+          "en": "With Policy Statement PS26/30, the FCA has changed or clarified its mortgage lending rules (MCOB) in six areas: interest-only mortgages, retirement interest-only mortgages, variable or irregular income, credit-impaired customers, foreign currency loans and bridging loans. For interest-only mortgages, the FCA changes when a credible repayment strategy is required and what can serve as one, and clarifies its expectations on lenders' reviews of these strategies. For retirement interest-only mortgages, the guidance on assessing affordability for joint applications is removed, so that they are assessed in the same way as standard joint mortgages.\n\nOn variable or irregular income, the FCA clarifies that lenders may accept regular mortgage repayments on a schedule other than monthly. The glossary definition of a credit-impaired customer is, according to the FCA, a technical definition used for regulatory reporting and not a factual indicator of unaffordability; it will not be applied to the reporting return because SUP 16 already contains a similar definition. For foreign currency loans, the rules change for mortgages denominated in a foreign currency or where all or part of the income is in a currency other than sterling. For bridging loans, the definition now covers terms and extensions of up to 24 months, and the affordability assessment is removed when extending a bridging loan that is not an interest roll-up mortgage.\n\nThe Policy Statement is relevant to mortgage lenders and administrators, mortgage intermediaries and advisers, and firms offering the products mentioned or serving customers with variable incomes or a history of credit difficulties. The changes are permissive: firms decide whether and how to use the added flexibility based on their business model and risk appetite. Responsible lending and Consumer Duty requirements continue to apply. The consultation (CP26/18) received 47 broadly positive responses; in most cases the FCA implemented the proposals as consulted on, with minor additional clarifications in the Handbook.\n\nThe FCA states that the changed rules come into force immediately. Firms may use the flexibility at their own pace. The FCA will monitor the impact and evaluate effectiveness in the longer term."
+        },
+        "url": "https://www.fca.org.uk/publications/policy-statements/ps26-30-mortgage-rule-review-supporting-first-time-buyers-underserved-consumers",
+        "imp": "medium",
+        "refnum": "PS26/30"
       }
     ],
     "cssfaml": [
