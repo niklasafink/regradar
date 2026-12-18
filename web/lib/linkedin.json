@@ -204,23 +204,26 @@
     "2026-12-15"
    ],
    "keys": [
+    "bgh-8-zivilsenat-viii-zr-313-25-vom-2026-12-15",
     "six-exchange-regulation-mitteilung-nr-5-2026-zusammenspiel-zwischen-ifrs-18-und",
     "srb-finalises-operational-guidance-on-liquidity-and-funding-in-resolution",
     "the-eba-consults-on-amendments-to-rts-expanding-the-scope-of-the-methodology-for"
    ],
-   "hook": "Eine Guidance statt drei: Der SRB verlangt zur Abwicklungsliquidität keine neuen Unterlagen.",
-   "folge": "Die Guidance ersetzt drei SRB-Dokumente zu Liquiditätsbedarf, Liquiditätslage und Sicherheiten. Banken mit Abwicklungsstrategie nutzen sie ab 2027 für RPC 2027 und 2028; Einreichungen erfolgen thematisch.",
-   "cover": "SRB: Neue Guidance zu Liquidität in der Abwicklung",
+   "hook": "Bisher nur für Abwicklungseinheiten: Die EBA dehnt die P2R- und CBR-Schätzung bei MREL aus.",
+   "folge": "Die RTS-Entwürfe erweitern die Methodik auf Nicht-Abwicklungseinheiten und abweichende MREL-Perimeter. Stellungnahmen sind bis 15.03.2027 möglich; Betroffene sollten ihre MREL-Planung abgleichen.",
+   "cover": "EBA: P2R- und CBR-Schätzung bei MREL wird erweitert",
    "zeilen": [
-    "EBA: Konsultation zur MREL-Methodik für P2R und CBR, Stellungnahmen bis 15.03.2027",
-    "SIX Exchange Regulation: IFRS 18 ersetzt die RLAPM nicht, APMs separat prüfen"
+    "SRB: Eine Liquidity-Guidance ersetzt drei Dokumente, keine neuen Unterlagen",
+    "SIX Exchange Regulation: IFRS-18-MPMs ersetzen die RLAPM-Pflichten nicht",
+    "BGH: Termintreue kann wesentlich sein, auch ohne vertragliche Vereinbarung"
    ],
-   "frage": "Wie weit decken Ihre Liquiditätsberichte für die Aufsicht die Erwartungen der Abwicklungsplanung ab?",
-   "top": "srb-finalises-operational-guidance-on-liquidity-and-funding-in-resolution",
+   "frage": "Wo weicht Ihr MREL-Perimeter vom aufsichtlichen Konsolidierungskreis ab?",
+   "top": "the-eba-consults-on-amendments-to-rts-expanding-the-scope-of-the-methodology-for",
    "kern": {
-    "six-exchange-regulation-mitteilung-nr-5-2026-zusammenspiel-zwischen-ifrs-18-und": "Emittenten müssen APMs trotz IFRS 18 weiter nach der RLAPM darstellen; die MPM-Angaben nach IFRS 18 gelten für Geschäftsjahre ab 01.01.2027.",
-    "the-eba-consults-on-amendments-to-rts-expanding-the-scope-of-the-methodology-for": "Die EBA will die P2R- und CBR-Schätzmethodik für MREL auf Nicht-Abwicklungseinheiten ausweiten; Stellungnahmen sind bis 15.03.2027 möglich.",
-    "srb-finalises-operational-guidance-on-liquidity-and-funding-in-resolution": "Die SRB-Guidance bündelt drei Dokumente, führt keine neuen Unterlagen ein und gilt für Banken mit Abwicklung als Strategie; Einreichungen erfolgen thematisch."
+    "bgh-8-zivilsenat-viii-zr-313-25-vom-2026-12-15": "Der BGH hebt das OLG-Urteil zu 60,69 Mio. Euro Maskenkaufpreis auf; Termintreue kann wesentlich sein, wenn das für den Schuldner erkennbar ist.",
+    "six-exchange-regulation-mitteilung-nr-5-2026-zusammenspiel-zwischen-ifrs-18-und": "Emittenten müssen IFRS-18-MPMs ab Geschäftsjahren ab 01.01.2027 angeben; die RLAPM gilt unverändert weiter und ist separat zu prüfen.",
+    "the-eba-consults-on-amendments-to-rts-expanding-the-scope-of-the-methodology-for": "Die EBA konsultiert bis 15.03.2027 die Ausweitung der P2R- und CBR-Schätzung bei MREL auf Nicht-Abwicklungseinheiten; Anhörung am 01.02.2027.",
+    "srb-finalises-operational-guidance-on-liquidity-and-funding-in-resolution": "Die SRB-Guidance bündelt drei Dokumente für Banken mit Abwicklungsstrategie, verlangt keine neuen Unterlagen und stützt die Prioritäten für 2027 und 2028."
    },
    "doppelt": [],
    "fmt": 5,
