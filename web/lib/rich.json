@@ -5036,6 +5036,326 @@
    "tokens": 56733
   }
  },
+ "amla-2026-12-18-consultation-on-amla-guidelines-on-risk-factors": {
+  "h1": "AMLA-Konsultation: Guidelines zu Risikofaktoren (Art. 20 Abs. 3 u. a. VO 2024/1624)",
+  "seo_title": "AMLA Guidelines Risikofaktoren: Konsultation bis 19.03.2027",
+  "meta_description": "AMLA konsultiert bis 19.03.2027 Entwurf der Guidelines zu Risikofaktoren, PEPs, CASPs und Verdachtsindikatoren nach VO (EU) 2024/1624. Alle Verpflichteten.",
+  "lead": "Die AMLA hat am 18.12.2026 den Entwurf für Guidelines zu Risikofaktoren zur Konsultation gestellt, der sieben Mandate der Verordnung (EU) 2024/1624 bündelt. Stellungnahmen sind bis 19.03.2027 möglich; die Guidelines sollen die EBA-Leitlinien zu ML/TF-Risikofaktoren ablösen.",
+  "aka": [
+   "AMLA Risk Factors Guidelines",
+   "Leitlinien Risikofaktoren AMLA",
+   "Verdachtsindikatoren AMLA Guidelines",
+   "EBA ML/TF Risk Factors Nachfolger",
+   "AMLA GL Risikofaktoren Art. 69 Abs. 5"
+  ],
+  "summary": "Die AMLA bündelt sieben Mandate der Verordnung (EU) 2024/1624 in einem Entwurf für Guidelines zu Risikofaktoren: Art. 20 Abs. 3, 32 Abs. 1, 34 Abs. 5, 37 Abs. 3, 40 Abs. 2, 42 Abs. 2 und 69 Abs. 5. Sie gelten für Verpflichtete des Finanz- und Nichtfinanzsektors und schaffen erstmals einen einheitlichen Risikofaktorenrahmen auf Unionsebene[1, 2].\n\nTeil I enthält horizontale Risikovariablen und Risikofaktoren zu Kunde, Produkt/Dienstleistung/Transaktion, Vertriebskanal und Geografie. Sie fließen in die individuelle Risikoanalyse nach Art. 20 Abs. 2 ein und bestimmen den Umfang der Kundensorgfaltspflichten. Ein einzelner Risikofaktor begründet keinen Verdacht, und die Faktoren sind nicht gewichtet[2].\n\nTeil II enthält sektorspezifische Faktoren für Finanz- und Nichtfinanzsektor. Teil III behandelt gemeinnützige Organisationen (NPOs), PEPs, die Feststellung von Vermögen ab 50 Mio. EUR, Risiken außerhalb der Union und CASP-Korrespondenzbeziehungen sowie Self-hosted Addresses[2].\n\nTeil IV liefert allgemeine und typologiespezifische Indikatoren verdächtiger Aktivitäten als Hilfe für die Beurteilung nach Art. 69. Sie sollen Verdachtsmeldungen qualitativ verbessern und defensive Meldungen verringern[1, 2].\n\nDie Konsultation läuft bis 19.03.2027, 23:59 Uhr MEZ. Eine öffentliche Anhörung findet am 05.02. von 09:30 bis 12:30 Uhr MEZ statt. Nach Veröffentlichung der finalen Fassung nennt die AMLA, welche EBA-Leitlinien ersetzt werden[1, 2].",
+  "overview": [
+   "Die AMLA übernimmt von der EBA die Zuständigkeit für Leitlinien zu Risikofaktoren. Der Entwurf baut so weit wie möglich auf den EBA-Leitlinien zu ML/TF-Risikofaktoren und den Travel-Rule-Leitlinien zur Verordnung (EU) 2023/1113 auf. Anders als das EBA-Mandat umfasst das AMLA-Mandat keine Minderungsmaßnahmen; diese regeln die Verordnung (EU) 2024/1624 und delegierte Rechtsakte der Kommission. Neu ist die Ausdehnung auf den Nichtfinanzsektor[2].",
+   "Der Entwurf soll Verpflichteten ein gemeinsames Referenzsystem für die risikobasierte Anwendung der Sorgfaltspflichten geben und Aufsichtsbehörden als Maßstab dienen. Er ist zusammen mit der Verordnung und den übrigen AML/CFT-Rechtsakten zu lesen, darunter den RTS zur Kundensorgfalt nach Art. 28 Abs. 1, die AMLA am 30.09.2026 der Kommission vorgelegt hat[2]."
+  ],
+  "facts": [
+   {
+    "label": "Dokument",
+    "value": "Entwurf AMLA Guidelines on risk factors (Consultation Paper) [1, 2]"
+   },
+   {
+    "label": "Mandate",
+    "value": "Art. 20 Abs. 3, 32 Abs. 1, 34 Abs. 5, 37 Abs. 3, 40 Abs. 2, 42 Abs. 2, 69 Abs. 5 VO (EU) 2024/1624 [1]"
+   },
+   {
+    "label": "Konsultationsstart",
+    "value": "18.12.2026 [1]"
+   },
+   {
+    "label": "Konsultationsfrist",
+    "value": "19.03.2027, 23:59 Uhr MEZ [1]"
+   },
+   {
+    "label": "Öffentliche Anhörung",
+    "value": "05.02., 09:30 bis 12:30 Uhr MEZ (Jahr nicht angegeben) [1]"
+   },
+   {
+    "label": "Anwendungsbeginn",
+    "value": "offen (Platzhalter); für Verpflichtete nach Art. 3 Abs. 3 Buchst. n und o AMLR ab 10.07.2029 [2]"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Banken",
+    "note": "Kreditinstitute als Verpflichtete",
+    "detail": "Teil I, Finanzsektor-Faktoren, PEP, Risiken außerhalb der Union und Vermögen ab 50 Mio. EUR sind einschlägig. Teil IV gilt für alle Verpflichteten.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Wertpapierinstitute",
+    "note": "Finanzinstitute als Verpflichtete",
+    "detail": "Horizontale und sektorspezifische Risikofaktoren sowie Verdachtsindikatoren gelten, soweit die Dienstleistung einschlägig ist.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Krypto-Dienstleister",
+    "note": "CASPs",
+    "detail": "Zusätzlich Teil III Abschnitt 9 zu Korrespondenzbeziehungen und Self-hosted Addresses.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Zahlungsinstitute",
+    "note": "Finanzinstitute als Verpflichtete",
+    "detail": "Der Entwurf gilt für Verpflichtete des Finanzsektors; die Quelle nennt Zahlungsinstitute nicht gesondert.",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Teil I Ziff. 1 bis 7",
+    "title": "Risikovariablen je Kategorie",
+    "text": "Der Entwurf definiert Risikovariablen als Attributkategorien, Risikofaktoren als konkrete Merkmale. Kunde: Tätigkeit, Mittelherkunft, Reputation, Struktur. Produkt: Transparenz, Komplexität, Wert, Volumen, Geschwindigkeit. Vertriebskanal und Geografie haben eigene Listen. Institute müssen ihre Risikomodelle mindestens auf diese Variablen abgleichen[2]."
+   },
+   {
+    "ref": "Teil I Ziff. 8 bis 21",
+    "title": "Anwendungsgrundsätze",
+    "text": "Risikofaktoren speisen die individuelle Risikoanalyse nach Art. 20 Abs. 2. Sie sind keine Verdachtsindikatoren, nicht gewichtet und nicht abschließend. Ein hoher Faktor führt nicht automatisch zu hohem Risiko, kann aber genügen. Unbegründetes De-Risking ist zu vermeiden. Faktoren sind im laufenden Monitoring nach Art. 26 neu zu bewerten[2]."
+   },
+   {
+    "ref": "Teil I Ziff. 6",
+    "title": "Bevollmächtigte und Intermediäre",
+    "text": "Bei Vertriebskanalrisiken ist zwischen Bevollmächtigten nach Art. 20 Abs. 1 Buchst. h, die den Kunden rechtlich binden, und Intermediären als bloßen Kontaktstellen zu unterscheiden. Beide können unterschiedliche Risiken bergen[2]."
+   },
+   {
+    "ref": "Teil I Ziff. 23",
+    "title": "Erhöhende Kundenfaktoren",
+    "text": "Genannt sind u. a. PEPs, korruptionsanfällige Sektoren, sanktionsnahe Branchen, bargeldintensive Unternehmen, frühere Verdachtsmeldung (nicht allein ausschlaggebend), nachteilige Informationen, Zweifel an Angaben, nicht erklärbare Vermögensherkunft, Aufenthaltsrechte gegen Kapital, komplexe Strukturen, Inhaberaktien (Art. 79), Nominee-Gesellschafter, Vorratsgesellschaften und Briefkastenfirmen[2]."
+   },
+   {
+    "ref": "Teil I Ziff. 24",
+    "title": "Senkende Kundenfaktoren",
+    "text": "Börsennotierte Unternehmen mit Transparenzpflichten, öffentliche Stellen in korruptionsarmen Staaten, Kunden im selben Land und langjährige Kunden mit konsistentem Profil können das Risiko senken. Bei passportierten Angeboten entfällt der Lokalbezug[2]."
+   },
+   {
+    "ref": "Teil I Ziff. 26 bis 29",
+    "title": "Produkt- und Vertriebskanalfaktoren",
+    "text": "Erhöhend: Anonymität, Drittzahlungen, Überzahlungen, hohe Werte, Bargeld, Vermögen ab 50 Mio. EUR, Regularisierung unversteuerter Vermögen, neue Technologien, Anweisungen ohne Authentifizierung, Vertrieb über Agenten, Verlass auf Dritte ohne langjährige Beziehung. Senkend: Betragsdeckel, Zahlungen vom eigenen Konto bei gleichwertig beaufsichtigtem Institut, Identifizierung in Person oder per eID[2]."
+   },
+   {
+    "ref": "Teil I Ziff. 30 bis 37",
+    "title": "Geografische Faktoren",
+    "text": "Relevante Verbindungen sind u. a. Sitz, Wohnsitz, Geschäftsländer, Mittelherkunft und Warenwege. Staatsangehörigkeit oder Geburtsort allein begründen kein höheres Risiko. Erhöhend sind FATF-Listungen, Sanktionen, Korruption, Finanzgeheimnis; senkend Mitgliedstaaten und wirksame Systeme. Verbindungen sind nach Relevanz zu würdigen[2]."
+   },
+   {
+    "ref": "Teil II Ziff. 38, 39",
+    "title": "Sektorspezifische Faktoren",
+    "text": "Teil II ergänzt Teil I für den Finanzsektor (ab Ziff. 3) und den Nichtfinanzsektor (ab Ziff. 4), gegliedert nach Dienstleistungen. Gemeinsame Faktoren stehen nur in Teil I. Der Text liegt in der Quelle nur bis Ziff. 39 vor[2]."
+   },
+   {
+    "ref": "Teil III Ziff. 5 bis 9",
+    "title": "Besondere Risikosituationen",
+    "text": "Geregelt sind NPO-Risiken (Zugang erhalten statt meiden), PEP-Kriterien einschließlich naher Personen und früherer PEPs, Feststellung von 50 Mio. EUR Vermögen, Risiken außerhalb der Union samt EDD sowie CASP-Korrespondenzbeziehungen und Self-hosted Addresses[2]."
+   },
+   {
+    "ref": "Teil IV",
+    "title": "Verdachtsindikatoren",
+    "text": "Teil IV enthält horizontale Indikatoren und Indikatoren für Hochrisikoaktivitäten, nach Typologien statt nach Sektoren gegliedert. Sie unterstützen die Beurteilung nach Art. 69, auch bei Kunden mit niedrigem oder normalem Risiko. FIUs sollen sie für Feedback nutzen[1, 2]."
+   },
+   {
+    "ref": "Ziff. 3.1 und 3.2",
+    "title": "Anwendung und Ablösung",
+    "text": "Anwendungsdatum und Ausstellungsdatum sind Platzhalter. Für Verpflichtete nach Art. 3 Abs. 3 Buchst. n und o AMLR gelten die Guidelines ab 10.07.2029. Ab Anwendung ersetzen sie nach Art. 54 Abs. 5 VO (EU) 2024/1620 die EBA-Leitlinien zum gleichen Gegenstand[2]."
+   }
+  ],
+  "todos": [
+   "Stellungnahme bis 19.03.2027 prüfen und Entwurf gegen das eigene Risikomodell abgleichen.",
+   "Risikofaktorenkatalog der individuellen Risikoanalyse mit Teil I und II des Entwurfs abgleichen.",
+   "Verdachtsindikatoren aus Teil IV mit Monitoring-Szenarien und Meldeprozess abgleichen.",
+   "Teilnahme an der Anhörung am 05.02. prüfen und Anmeldung über die AMLA-Seite vornehmen."
+  ],
+  "timeline": [
+   {
+    "date": "30.09.2026",
+    "label": "AMLA-RTS Art. 28 an Kommission",
+    "kind": "schritt"
+   },
+   {
+    "date": "18.12.2026",
+    "label": "Konsultation gestartet",
+    "kind": "kern"
+   },
+   {
+    "date": "19.03.2027",
+    "label": "Konsultationsfrist",
+    "kind": "frist"
+   },
+   {
+    "date": "10.07.2029",
+    "label": "Anwendung Art. 3 Abs. 3 n, o",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "1. Compliance and reporting obligations",
+    "items": [
+     "Die Guidelines ergehen nach Art. 54 VO (EU) 2024/1620; Adressaten müssen alle Anstrengungen zur Einhaltung unternehmen[2].",
+     "Aufseher melden der AMLA, ob sie die Guidelines einhalten; Termine sind noch Platzhalter[2]."
+    ]
+   },
+   {
+    "heading": "2. Subject matter and scope",
+    "items": [
+     "Sieben Mandate sind gebündelt, dazu ein Abschnitt zu NPOs[2].",
+     "Adressaten sind Verpflichtete nach Art. 3 und ihre Aufseher; Aufseher nutzen die Guidelines bei der Prüfung interner Grundsätze nach Art. 37 Abs. 5 Buchst. c RL (EU) 2024/1640[2].",
+     "FIUs nutzen sie für Feedback zur Qualität von Verdachtsmeldungen[2]."
+    ]
+   },
+   {
+    "heading": "3. Implementation",
+    "items": [
+     "Anwendungsdatum offen; 10.07.2029 für Art. 3 Abs. 3 Buchst. n und o AMLR[2].",
+     "Ersetzung bestehender EBA-Leitlinien ab Anwendung[2]."
+    ]
+   },
+   {
+    "heading": "Part I: Horizontal risk factors",
+    "items": [
+     "Definition von Risikovariablen und Risikofaktoren sowie Kategorien Kunde, Produkt, Vertriebskanal, Geografie[2].",
+     "Anwendungsgrundsätze: keine Gewichtung, kein Verdacht allein durch Faktoren, Neubewertung im Monitoring, Vermeidung von De-Risking[2].",
+     "Listen erhöhender und senkender Faktoren je Kategorie[2]."
+    ]
+   },
+   {
+    "heading": "Part II: Sector-specific risk factors",
+    "items": [
+     "Ergänzende Faktoren für den Finanzsektor (Ziff. 3) und den Nichtfinanzsektor (Ziff. 4), gegliedert nach Dienstleistungen[2].",
+     "Nur für den eigenen Sektor einschlägige Faktoren sind zu berücksichtigen[2]."
+    ]
+   },
+   {
+    "heading": "Part III: Specific risks and higher risk situations",
+    "items": [
+     "Ziff. 5 NPOs, Ziff. 6 PEPs, Ziff. 7 Vermögen ab 50 Mio. EUR, Ziff. 8 Risiken außerhalb der Union, Ziff. 9 CASP-Korrespondenz und Self-hosted Addresses[2].",
+     "Der Quellentext enthält diese Teile nur im Inhaltsverzeichnis[2]."
+    ]
+   },
+   {
+    "heading": "Part IV: Indicators of suspicious activity or behaviours",
+    "items": [
+     "Horizontale Indikatoren zu Personen und Rechtsträgern sowie typologiespezifische Indikatoren[1, 2].",
+     "Sie unterstützen die Beurteilung nach Art. 69 und sollen defensive Meldungen verringern[2]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Bis wann kann ich Stellung nehmen?",
+    "a": "Bis 19.03.2027, 23:59 Uhr MEZ über die Schaltfläche auf der AMLA-Konsultationsseite. Spätere oder anderweitig eingereichte Beiträge werden möglicherweise nicht bearbeitet[1, 2]."
+   },
+   {
+    "q": "Sind Risikofaktoren Verdachtsindikatoren?",
+    "a": "Nein. Risikofaktoren begründen nach dem Entwurf keinen Verdacht. Verdachtsindikatoren stehen getrennt in Teil IV und können bei jeder Risikoklasse relevant sein[2]."
+   },
+   {
+    "q": "Was passiert mit den EBA-Leitlinien?",
+    "a": "Ab Anwendung der AMLA-Guidelines ersetzen sie die EBA-Leitlinien zum gleichen Gegenstand. Eine Mitteilung nennt, welche Teile ersetzt werden[2]."
+   }
+  ],
+  "impact": "mittel",
+  "open_points": [
+   "Anwendungsdatum, Ausstellungsdatum und Meldefristen der Aufseher sind im Entwurf Platzhalter.",
+   "Das Jahr der Anhörung am 05.02. nennt die Quelle nicht; der Quellentext enthält Teil II ab Ziff. 39 sowie Teile III und IV nicht im Wortlaut.",
+   "Die Rolle der BaFin bei der Umsetzung ist in der Quelle nicht belegt."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Individuelle Risikoanalyse nach Art. 20 Abs. 2",
+     "change": "Der Entwurf liefert Risikovariablen und Faktoren je Kategorie, die in die Einzelrisikoanalyse einfließen sollen, ohne feste Gewichtung[2].",
+     "steps": [
+      "Das Institut gleicht seinen Risikofaktorenkatalog mit den Listen in Teil I Ziff. 23 bis 36 ab und dokumentiert Lücken.",
+      "Die Risikoanalyse wird so gestaltet, dass kumulative Effekte und Kontext erfasst und begründet werden.",
+      "Die Faktoren werden als Risikofaktoren, nicht als Verdachtsindikatoren, im Modell geführt.",
+      "Die Ergebnisse werden der Geschäftsleitung als Anpassungsbedarf vorgelegt."
+     ]
+    },
+    {
+     "name": "Laufendes Monitoring und Neubewertung",
+     "change": "Faktoren, die erst nach Begründung der Geschäftsbeziehung sichtbar werden, sind im Monitoring nach Art. 26 neu zu bewerten[2].",
+     "steps": [
+      "Die Monitoring-Regeln werden um Auslöser für neu auftretende Risikofaktoren ergänzt.",
+      "Die Neubewertung wird im Kundenprofil nachvollziehbar dokumentiert.",
+      "Verantwortlichkeiten für die Neueinstufung werden schriftlich festgelegt."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Verdachtsfallbeurteilung nach Art. 69",
+     "change": "Teil IV liefert Indikatoren als Hilfsmittel zur Beurteilung, ob ein Verdacht eine Meldung rechtfertigt, auch bei niedrigem Risiko[1, 2].",
+     "steps": [
+      "Das Institut gleicht die Indikatoren aus Teil IV nach Veröffentlichung mit Monitoring-Szenarien ab.",
+      "Der Beurteilungsprozess dokumentiert, welche Indikatoren zur Entscheidung führten.",
+      "Die Meldequalität wird anhand der Indikatoren ausgewertet."
+     ]
+    },
+    {
+     "name": "Kundenannahme und De-Risking",
+     "change": "Risikofaktoren sollen nicht zu unbegründeter Leistungsbeschränkung führen; Staatsangehörigkeit allein begründet kein höheres Risiko[2].",
+     "steps": [
+      "Das Institut entfernt Länderbezüge, die allein auf Staatsangehörigkeit oder Geburtsort beruhen.",
+      "Ablehnungs- und Beendigungsentscheidungen werden begründet dokumentiert."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Risikobewertungs- und Kundenannahmerichtlinie",
+     "change": "Die Richtlinie muss nach Anwendungsbeginn mit den Guidelines vereinbar sein, die EBA-Leitlinien ablösen[2].",
+     "steps": [
+      "Die Rechtsabteilung gleicht die Richtlinie mit dem finalen Text ab.",
+      "Verweise auf EBA-Leitlinien werden nach der AMLA-Mitteilung ersetzt.",
+      "Die Richtlinie wird vor dem Anwendungsdatum freigegeben."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Federführung bei Stellungnahme, Risikomodell und Verdachtsindikatoren.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Rechtsabteilung",
+     "detail": "Auslegung des Entwurfs und Abgleich der Richtlinien.",
+     "workload": "mittel"
+    },
+    {
+     "name": "IT",
+     "detail": "Anpassung von Scoring und Monitoring-Szenarien.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Vorstand / Aufsichtsrat",
+     "detail": "Kenntnisnahme des Anpassungsbedarfs.",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, amla.europa.eu",
+    "url": "https://www.amla.europa.eu/policy/public-consultations/consultation-draft-guidelines-risk-factors_en"
+   },
+   {
+    "label": "Consultation paper Guidelines on risk factors",
+    "url": "https://www.amla.europa.eu/document/download/5a2e28b8-70b7-4d39-adec-dd539f02d62e_en?filename=Consultation%20paper%20Guidelines%20on%20risk%20factors.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-18",
+   "model": "sonnet",
+   "source": "HTML, 2 Quelle(n), 385751 Zeichen, gekürzt auf 74109",
+   "dropped": 0,
+   "tokens": 38907
+  }
+ },
  "atrisiko-2024-12-04-neue-fma-mindeststandards-icaap-normative-und-oekonomische-perspektive-bis-ende": {
   "h1": "FMA-Mindeststandards (ICAAP): normative und ökonomische Perspektive",
   "seo_title": "FMA-Mindeststandards ICAAP: Umsetzung bis 31.12.2026",
@@ -39695,6 +40015,361 @@
    "source": "HTML, 2 Quelle(n), 172228 Zeichen, gekürzt auf 74417",
    "dropped": 0,
    "tokens": 52502
+  }
+ },
+ "csdr-2026-12-18-consultation-paper-on-csdr-guidelines-on-csd-participants-default-rules-and-proc": {
+  "h1": "ESMA-Konsultation: CSDR-Leitlinien zu Ausfallregeln von CSD-Teilnehmern (ESMA74-2119945926-3768)",
+  "seo_title": "CSDR Leitlinien Teilnehmerausfall: ESMA-Konsultation",
+  "meta_description": "ESMA konsultiert bis 12.02.2027 die Überarbeitung der CSDR-Leitlinien zu Ausfallregeln: neue Ausfallereignisse, Tests, Simulationen alle drei Tests.",
+  "lead": "Die ESMA konsultiert bis 12.02.2027 eine Überarbeitung ihrer Leitlinien vom 08.06.2017 zu Ausfallregeln und -verfahren von CSD-Teilnehmern nach Art. 41 CSDR. Betroffen sind vor allem CSDs; Teilnehmer und andere Finanzmarktinfrastrukturen sind als Stakeholder in Tests und Überprüfungen eingebunden. Die Finalisierung ist bis Q2 2027 geplant.",
+  "aka": [
+   "CSDR Default Rules Guidelines",
+   "ESMA70-151-294 Überarbeitung",
+   "CSD participant default rules and procedures",
+   "Art. 41 CSDR Leitlinien",
+   "Teilnehmerausfall Zentralverwahrer"
+  ],
+  "summary": "Die ESMA überarbeitet ihre Leitlinien vom 08.06.2017 (ESMA70-151-294) zu den Regeln und Verfahren für den Ausfall von CSD-Teilnehmern nach Art. 41 CSDR. Anlass sind abweichende Auslegungen und Praktiken bei Tests und Überprüfungen sowie der durch CSDR Refit erweiterte Ausfallbegriff[1].\n\nNeu ist eine nicht abschließende Liste von Ausfallereignissen, die ein CSD in seinen internen Regeln festlegen kann, etwa Zahlungsunfähigkeit, Betriebsstörungen, wesentliche Vertragsverletzungen oder Sanktionen[1].\n\nBei einem Ausfall muss der CSD seiner Aufsichtsbehörde unverzüglich die zu diesem Zeitpunkt verfügbaren Informationen übermitteln und sie später ergänzen oder aktualisieren. Zusätzlich sollen Stellen, die den Cash-Leg abwickeln, über die ergriffenen Maßnahmen informiert werden[1].\n\nBei Tests soll die Stichprobe risikobasiert und ohne Mindestquoten gewählt werden. Die ESMA fragt zudem, ob vertragliche Vereinbarungen mit den ausgewählten Teilnehmern vorgeschrieben werden sollen[1].\n\nEine operative Simulation soll mindestens alle drei Tests sowie nach wesentlichen operativ relevanten Änderungen stattfinden. Die erfolgreiche Bewältigung eines echten Teilnehmerausfalls kann als operative Simulation gelten[1].\n\nStellungnahmen sind bis zum 12.02.2027 einzureichen[1].",
+  "overview": [
+   "Art. 41 CSDR verpflichtet CSDs, wirksame und klar definierte Regeln und Verfahren für den Ausfall eines oder mehrerer Teilnehmer vorzuhalten, zu veröffentlichen und regelmäßig mit Teilnehmern und anderen Stakeholdern zu testen und zu überprüfen. Die ESMA hat dazu am 08.06.2017 Leitlinien erlassen. Praxiserfahrung zeigt unterschiedliche Auslegungen, besonders bei der Einbindung von Stakeholdern sowie bei Art und Häufigkeit von Simulationen. CSDR Refit hat zudem den Ausfallbegriff in Art. 2 Abs. 1 Nr. 26 CSDR um Ereignisse erweitert, die die internen Regeln des CSD als Ausfall definieren[1].",
+   "Das Papier hat zwei Teile: Definition der Regeln und Verfahren (Abschnitt 2) sowie periodische Tests und Überprüfung (Abschnitt 3). Die ESMA will die Überarbeitung gezielt und verhältnismäßig halten, die Konsistenz mit den CPMI-IOSCO-Principles (Principle 13) wahren und prüft, ob Anpassungen für DLT-Abwicklungssysteme nach der Verordnung (EU) 2022/858 nötig sind. Die Finalisierung ist bis Q2 2027 geplant[1]."
+  ],
+  "facts": [
+   {
+    "label": "Dokument",
+    "value": "Consultation Paper ESMA74-2119945926-3768 vom 18.12.2026"
+   },
+   {
+    "label": "Frist Stellungnahmen",
+    "value": "12.02.2027, online"
+   },
+   {
+    "label": "Zu ändernde Leitlinien",
+    "value": "ESMA70-151-294 vom 08.06.2017"
+   },
+   {
+    "label": "Rechtsgrundlage",
+    "value": "Art. 41 Abs. 4 CSDR"
+   },
+   {
+    "label": "Geplante Finalisierung",
+    "value": "Q2 2027"
+   },
+   {
+    "label": "Fragen",
+    "value": "14 Fragen (Q1 bis Q14)"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Zentralverwahrer",
+    "note": "Adressat der Ausfallregeln nach Art. 41",
+    "detail": "CSDs müssen Ausfallregeln, Tests, Simulationen und Kommunikation anpassen. Die Leitlinien richten sich formal an Aufsichtsbehörden.",
+    "status": "betroffen"
+   },
+   {
+    "name": "CSD-Teilnehmer",
+    "note": "Einbindung in Tests und Überprüfung",
+    "detail": "Teilnehmer können in die Stichprobe fallen, müssen ggf. vertraglich Beteiligung zusagen und werden über Maßnahmen informiert.",
+    "status": "betroffen"
+   },
+   {
+    "name": "DLT-Betreiber",
+    "note": "Art. 41 CSDR gilt nach DLT-Pilotregime",
+    "detail": "CSDs sowie Wertpapierfirmen und Marktbetreiber mit DLT SS oder DLT TSS sind angesprochen; Anpassungsbedarf ist Gegenstand von Q1.",
+    "status": "teilweise"
+   },
+   {
+    "name": "Cash-Leg-Abwickler",
+    "note": "Neu in Informationsliste",
+    "detail": "Zentralbanken, benannte Kreditinstitute oder CSDs mit Bankdienstleistungen sollen über Maßnahmen nach einem Ausfall informiert werden.",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Ziff. 1 (Abschn. 5.1.1)",
+    "title": "Frühe Einbindung von Stakeholdern",
+    "text": "Der CSD soll relevante Stakeholder so früh wie praktisch möglich in die Entwicklung der Ausfallregeln je Wertpapierabwicklungssystem einbinden: Teilnehmer (ggf. über User Committees), andere Marktinfrastrukturen (CSDs, Cash-Leg-Abwickler, CCPs, Handelsplätze) und den Betreiber einer gemeinsamen Abwicklungsinfrastruktur. Die Regeln genehmigt das Leitungsorgan. Frage Q2.",
+    "ref_": ""
+   },
+   {
+    "ref": "Ziff. 3 (Abschn. 5.1.2)",
+    "title": "Liste möglicher Ausfallereignisse",
+    "text": "Neben der Eröffnung von Insolvenzverfahren sollen die Regeln weitere Ereignisse nennen. Vorgeschlagen sind: a) Insolvenz, Liquidation oder analoge Verfahren, b) Vergleich mit Gläubigern, c) Bestellung eines Verwalters oder Liquidators, d) Pfändung oder Vollstreckung gegen wesentliche Vermögenswerte, e) Zahlungsunfähigkeit, f) Betriebsstörung, die wesentliche Pflichten verhindert, g) Verletzung wesentlicher Vertragspflichten, h) Sanktionen oder restriktive Maßnahmen mit wesentlicher Beeinträchtigung. Die Liste ist nicht abschließend. Fragen Q3 und Q4 (Streichung von a)."
+   },
+   {
+    "ref": "Ziff. 7 und 8, Fn. 7, 8",
+    "title": "Gestufte Meldung an die Aufsicht",
+    "text": "Der CSD übermittelt der zuständigen Behörde unverzüglich die beim Bekanntwerden verfügbaren Informationen samt Quelle und wartet nicht auf Vollständigkeit. Die Angaben (Teilnehmertyp, Volumen und Wert offener Instruktionen, Transaktions- und Instrumentearten, gemeinsame Infrastruktur, Zahl der Kunden, wesentliche Risiken) dürfen gestaffelt folgen und sind bei neuen Erkenntnissen oder auf Anfrage zu ergänzen. Es entsteht kein eigenes Meldewesen. Frage Q5."
+   },
+   {
+    "ref": "Ziff. 14 (bisher 12)",
+    "title": "Cash-Leg-Abwickler in Informationsliste",
+    "text": "Zu informieren sind künftig zusätzlich Stellen, die den Cash-Leg der Wertpapiergeschäfte abwickeln, also ggf. ein CSD mit Bankdienstleistungen, ein benanntes Kreditinstitut oder eine Zentralbank. Grund ist die Sicherung der Zahlungsabwicklung und die Eindämmung von Liquiditätsdruck. Frage Q6."
+   },
+   {
+    "ref": "Ziff. 16",
+    "title": "Zeitpunkt des Ersttests neuer CSDs",
+    "text": "Ein neu zugelassener CSD soll den ersten Test durchführen, sobald Teilnehmer und Stakeholder identifiziert und eingebunden werden können und das Betriebsumfeld abbildbar ist. Ein verfrühter Test ohne Aussagekraft soll vermieden werden. Frage Q7."
+   },
+   {
+    "ref": "Ziff. 17",
+    "title": "Resolution-Behörden bei Tests",
+    "text": "Die für die betroffenen Teilnehmer zuständigen Abwicklungsbehörden können die Teilnahme an Tests beantragen. Sie sollen nicht an jedem Test beteiligt sein, sondern je nach Szenario. Tests erfolgen mindestens jährlich, nach wesentlichen Änderungen und auf Verlangen der Aufsicht. Frage Q8."
+   },
+   {
+    "ref": "Ziff. 18",
+    "title": "Risikobasierte Stichprobe ohne Mindestquoten",
+    "text": "Der CSD wählt die Stichprobe nach Größe, Volumen und Aktivität, geografischer Verteilung, Kontostrukturen und Relevanz im Szenario. Es gibt keine Mindestbeteiligung oder Abdeckung. Teilnehmer sollen, wo angemessen, über Tests rotieren, ohne notwendige Teilnehmer auszuschließen. Frage Q9."
+   },
+   {
+    "ref": "Ziff. 19",
+    "title": "Einladung, Anträge und Verträge",
+    "text": "Vor jedem Test informiert der CSD alle Teilnehmer, lädt die ausgewählten ein, prüft Teilnahmeanträge anderer und hört ggf. das User Committee an. Er soll vertragliche Vereinbarungen mit Teilnehmern und Stakeholdern schließen, um ausreichende Beteiligung zu sichern. Die ESMA fragt nach Kosten und Alternativen. Frage Q10."
+   },
+   {
+    "ref": "Ziff. 20 bis 22",
+    "title": "Simulationsübungen",
+    "text": "Die Simulation kann als Table-top, Desktop, Walkthrough oder operative Übung erfolgen, sofern sie verhältnismäßig und aussagekräftig ist. Eine operative Simulation ist mindestens alle drei Tests und bei wesentlichen, operativ relevanten Änderungen nötig. Ein erfolgreich bewältigter echter Ausfall gilt als gleichwertig, wenn danach keine wesentlichen Änderungen erfolgten. Fragen Q11 und Q12."
+   },
+   {
+    "ref": "Ziff. 24 und 25",
+    "title": "Teilnehmer in der Überprüfung",
+    "text": "Testergebnisse und geplante Änderungen gehen an Leitungsorgan, Risikoausschuss, Aufsicht und Relevant Authorities; Teilnehmer und Stakeholder erhalten mindestens eine Zusammenfassung. Bei Schwächen oder geplanten Änderungen lädt der CSD die betroffenen Beteiligten zur Mitwirkung ein, bevorzugt über bestehende Gremien. Frage Q13."
+   }
+  ],
+  "todos": [
+   "Stellungnahme zu den Fragen Q1 bis Q14 vorbereiten und bis 12.02.2027 online einreichen; vertrauliche Teile deutlich kennzeichnen.",
+   "Interne Ausfallregeln gegen die Ereignisliste (Ziff. 3 Buchst. a bis h) abgleichen und Lücken identifizieren.",
+   "Testprogramm auf Stichprobenkriterien, Rotation, vertragliche Teilnahme und operative Simulation alle drei Tests prüfen.",
+   "Meldeprozess an die Aufsicht auf gestufte Erstmeldung und Einbindung der Cash-Leg-Abwickler anpassen."
+  ],
+  "timeline": [
+   {
+    "date": "08.06.2017",
+    "label": "Leitlinien ESMA70-151-294",
+    "kind": "schritt"
+   },
+   {
+    "date": "18.12.2026",
+    "label": "Konsultationspapier",
+    "kind": "kern"
+   },
+   {
+    "date": "12.02.2027",
+    "label": "Ende der Konsultation",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Executive Summary und 1 Background",
+    "items": [
+     "Art. 41 CSDR verlangt wirksame, klar definierte und veröffentlichte Ausfallregeln, die periodisch mit Teilnehmern getestet und überprüft werden[1].",
+     "Die Leitlinien vom 08.06.2017 sollen wegen unterschiedlicher Auslegung, CSDR Refit, CPMI-IOSCO-Konsistenz (Principle 13) und DLT-Pilotregime überarbeitet werden[1].",
+     "Die Überarbeitung soll gezielt und verhältnismäßig sein; die ESMA fragt, ob Teile gestrafft werden können[1]."
+    ]
+   },
+   {
+    "heading": "2.1 Analysis",
+    "items": [
+     "Vor Refit war Ausfall die Eröffnung von Insolvenzverfahren nach Art. 2 Buchst. j Richtlinie 98/26/EG; jetzt zählen auch in internen Regeln definierte Ereignisse[1].",
+     "Die ESMA prüft mehr Flexibilität bei den Benachrichtigungen nach Ziff. 6 und 12 der bisherigen Leitlinien[1].",
+     "Art. 41 CSDR gilt nach Art. 5 und 6 des DLT-Pilotregimes auch für DLT SS und DLT TSS; Art. 41 ist nicht ausnehmbar. Q1 fragt nach Anpassungsbedarf[1]."
+    ]
+   },
+   {
+    "heading": "2.2.1 bis 2.2.3 Verfahren, Ausfalldefinition, Feststellung",
+    "items": [
+     "Frühe Stakeholder-Einbindung und Genehmigung durch das Leitungsorgan[1].",
+     "Nicht abschließende Ereignisliste mit acht Punkten, Fußnote zu SFR-Vorschlag und zu Sanktionen[1].",
+     "Ziff. 4 bis 6 (alt 3 bis 5) bleiben unverändert; Aktivierung nach Verifikation, Kanäle für Teilnehmermeldungen[1].",
+     "Gestufte Meldung an die Aufsicht und Aktualisierungspflicht[1]."
+    ]
+   },
+   {
+    "heading": "2.2.4 und 2.2.5 Maßnahmen und Umsetzung",
+    "items": [
+     "Keine Änderungen an Ziff. 9 bis 11 und 12, 13[1].",
+     "Der CSD legt fest, ob Maßnahmen automatisch oder einzelfallbezogen erfolgen, etwa Sperre neuer Instruktionen, Aussetzung nicht finaler Instruktionen oder Einsatz finanzieller Mittel samt Reihenfolge und Wiederauffüllung[1].",
+     "Zuständigkeiten, Schulung, Schlüsselpersonal, Kommunikation und Koordination bleiben zu regeln[1]."
+    ]
+   },
+   {
+    "heading": "2.2.6 Kommunikation",
+    "items": [
+     "Information von Behörde und Ausfaller, dann Relevant Authorities, ESMA, Nichtausfaller, Cash-Leg-Abwickler, Handelsplätze und CCPs, Betreiber der Infrastruktur und verbundene CSDs[1].",
+     "Personenbezogene Daten dürfen nur bei natürlichen Personen als Ausfaller enthalten sein; Verweis auf Verordnung (EU) 2016/679[1]."
+    ]
+   },
+   {
+    "heading": "3.1 Analysis (Tests und Überprüfung)",
+    "items": [
+     "Divergenzen bei Zusammensetzung der Stichprobe, Begriff der Simulation und Einbindung in die Überprüfung[1].",
+     "Unklar ist, ob der Jahrestest jährlich eine operative Simulation enthalten muss[1]."
+    ]
+   },
+   {
+    "heading": "3.2.1 Stakeholder in Tests",
+    "items": [
+     "Erstest neuer CSDs, Resolution-Behörden, risikobasierte Stichprobe, Rotation[1].",
+     "Vertragliche Vereinbarungen werden zur Diskussion gestellt, inklusive Kosten und Alternativen[1].",
+     "Parameter jedes Tests, inklusive Teilnehmertypen, Zeitzonen und Kontoarten (Omnibus, segregiert), sind vorab festzulegen[1]."
+    ]
+   },
+   {
+    "heading": "3.2.2 und 3.2.3 Simulation und Überprüfung",
+    "items": [
+     "Operative Simulation alle drei Tests und nach wesentlichen Änderungen; echter Ausfall als Äquivalent[1].",
+     "Ziff. 23 unverändert: Schwächen führen zur Anpassung der Regeln, Teilnehmer sind zu informieren[1].",
+     "Systematische Einbindung bei jeder Überprüfung wäre unverhältnismäßig; Einbindung bei Schwächen oder wesentlichen Änderungen[1]."
+    ]
+   },
+   {
+    "heading": "Annexe I bis III",
+    "items": [
+     "Anhang I listet Q1 bis Q14; Anhang II nennt das Mandat aus Art. 41 Abs. 4 CSDR[1].",
+     "Anhang III enthält den Leitlinientext; die Leitlinien richten sich an Aufsichtsbehörden und gelten ab zwei Monaten nach Veröffentlichung auf der ESMA-Website[1]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Bis wann können Stellungnahmen eingereicht werden?",
+    "a": "Bis zum 12.02.2027 online über die Konsultation. Beiträge werden veröffentlicht, außer es wird deutlich Vertraulichkeit verlangt[1]."
+   },
+   {
+    "q": "Wie oft muss ein CSD operativ simulieren?",
+    "a": "Vorgeschlagen ist eine operative Simulation mindestens alle drei Tests und nach wesentlichen operativ relevanten Änderungen[1]."
+   },
+   {
+    "q": "Gibt es Mindestquoten für die Testteilnahme?",
+    "a": "Nein. Die Stichprobe wird risikobasiert nach qualitativen und quantitativen Faktoren gewählt, ohne Mindestbeteiligung oder Abdeckung[1]."
+   },
+   {
+    "q": "Wann sollen die Leitlinien final sein?",
+    "a": "Die ESMA strebt den Abschluss bis Q2 2027 an. Der Anwendungsbeginn folgt laut Leitlinientext zwei Monate nach Veröffentlichung[1]."
+   }
+  ],
+  "impact": "mittel",
+  "open_points": [
+   "Das Dokument ist ein Entwurf; Ereignisliste, Simulationsfrequenz und Vertragspflicht können sich nach der Konsultation ändern.",
+   "Das Quelldokument ist gekürzt; Teile von Anhang III (Compliance-Abschnitt) liegen nicht vollständig vor.",
+   "Ob und in welcher Form DLT-spezifische Anpassungen kommen, ist offen (Q1)."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Abgleich der Ausfallereignisse mit Ziff. 3 Buchst. a bis h",
+     "change": "Die ESMA schlägt eine nicht abschließende Liste möglicher Ausfallereignisse vor, die CSDs in ihren internen Regeln als Ausfall definieren können, weil CSDR Refit den Ausfallbegriff über Insolvenzverfahren hinaus erweitert hat.",
+     "steps": [
+      "Die Rechtsabteilung gleicht die Ausfalldefinition in den Teilnahmebedingungen mit den acht Ereignistypen ab und dokumentiert Abweichungen.",
+      "Das Risikomanagement bewertet, ob Betriebsstörungen und Sanktionen als Ausfallereignis zum Risikoprofil des CSD passen.",
+      "Die Compliance legt fest, welche Ereignisse automatisch und welche einzelfallbezogen den Ausfallprozess auslösen.",
+      "Die Position zu Q3 und Q4 wird vor der Einreichung durch das Leitungsorgan abgestimmt."
+     ]
+    },
+    {
+     "name": "Gestufte Erstmeldung an die zuständige Behörde",
+     "change": "Der CSD soll sofort mit den verfügbaren Informationen melden und später ergänzen, statt auf vollständige Angaben zu warten.",
+     "steps": [
+      "Die Compliance erstellt eine Meldevorlage mit den sechs Angaben aus Ziff. 7 und Feldern für Quelle und Zeitpunkt.",
+      "Der Prozessverantwortliche legt Zuständigkeiten für Nachmeldungen und Aktualisierungen auf Anfrage der Behörde fest.",
+      "Das Institut testet im nächsten Ausfalltest, ob die Erstmeldung ohne vollständige Daten unverzüglich möglich ist."
+     ]
+    },
+    {
+     "name": "Testprogramm mit Stichprobe und operativer Simulation",
+     "change": "Tests brauchen eine risikobasierte Stichprobe, Rotation, Einladungsverfahren und mindestens alle drei Tests eine operative Simulation.",
+     "steps": [
+      "Das Produktmanagement legt Auswahlfaktoren (Größe, Volumen, Region, Kontostruktur, Szenarioeignung) fest und dokumentiert die Auswahl je Test.",
+      "Der Testverantwortliche plant einen Dreijahreszyklus, in dem mindestens jeder dritte Test operativ erfolgt.",
+      "Die IT bereitet eine Testumgebung mit fiktivem Ausfaller, Sperren und Stornierungen von Instruktionen vor.",
+      "Nach wesentlichen Regeländerungen wird eine zusätzliche operative Simulation eingeplant."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Kommunikation nach einem Teilnehmerausfall",
+     "change": "Der Informationskreis wird um Stellen erweitert, die den Cash-Leg abwickeln, damit Zahlungsabwicklung und Liquidität gesichert bleiben.",
+     "steps": [
+      "Das Institut identifiziert je Wertpapierabwicklungssystem die Cash-Leg-Abwickler (Zentralbank, benanntes Kreditinstitut, CSD mit Bankdienstleistungen).",
+      "Kontaktwege und Vorlagen werden ergänzt, sodass diese Stellen zusammen mit den Nichtausfallern informiert werden.",
+      "Die Datenschutzprüfung stellt sicher, dass Mitteilungen keine personenbezogenen Daten enthalten, außer der Ausfaller ist eine natürliche Person."
+     ]
+    },
+    {
+     "name": "Einladung zu Tests und Beteiligung der Teilnehmer",
+     "change": "Vor jedem Test sind alle Teilnehmer zu informieren, Anträge zu prüfen und die Teilnahme ggf. vertraglich zu sichern.",
+     "steps": [
+      "Der Test-Owner versendet vor jedem Test eine Ankündigung an alle Teilnehmer und lädt ausgewählte Teilnehmer ein.",
+      "Eingehende Teilnahmeanträge werden anhand der Auswahlfaktoren bewertet und die Entscheidung dokumentiert.",
+      "Die Rechtsabteilung prüft Vertragsklauseln und Kostenfolgen für Teilnehmer als Grundlage für Q10."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Ausfallregeln und -verfahren des CSD",
+     "change": "Die Regeln müssen frühe Stakeholder-Einbindung, erweiterte Ereignisliste, gestufte Meldung und Kommunikation an Cash-Leg-Abwickler abbilden.",
+     "steps": [
+      "Die Rechtsabteilung ergänzt Ereignisdefinition, Meldestufen und Informationsliste im Regelwerk.",
+      "Das Leitungsorgan genehmigt die überarbeiteten Regeln nach Ziff. 2.",
+      "Die geänderten Regeln werden veröffentlicht, weil Art. 41 CSDR die Offenlegung verlangt."
+     ]
+    },
+    {
+     "name": "Test- und Überprüfungskonzept",
+     "change": "Das Konzept muss Erstest-Zeitpunkt, Stichprobenlogik, Simulationsformen, Frequenz und Einbindung bei Schwächen regeln.",
+     "steps": [
+      "Die Compliance legt Formen der Simulation und die Dreitestregel schriftlich fest.",
+      "Das Konzept regelt, wann ein echter Ausfall als operative Simulation gilt und wann nicht mehr (nach wesentlichen Änderungen).",
+      "Es beschreibt die Weitergabe der Ergebnisse an Leitungsorgan, Risikoausschuss, Aufsicht und Teilnehmer."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Koordiniert Stellungnahme, Meldeprozess an die Aufsicht und Testkonzept.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Rechtsabteilung",
+     "detail": "Prüft Ereignisliste, Teilnahmebedingungen und vertragliche Vereinbarungen zur Testteilnahme.",
+     "workload": "hoch"
+    },
+    {
+     "name": "IT",
+     "detail": "Stellt Testumgebung für operative Simulationen bereit.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Vorstand / Aufsichtsrat",
+     "detail": "Genehmigt Ausfallregeln und erhält Testergebnisse.",
+     "workload": "gering"
+    },
+    {
+     "name": "Produktmanagement / Fachbereiche",
+     "detail": "Wählt Teilnehmerstichprobe und führt Tests durch.",
+     "workload": "mittel"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originaldokument (PDF)",
+    "url": "https://www.esma.europa.eu/sites/default/files/2026-12/ESMA74-2119945926-3768_Consultation_Paper_on_CSDR_Guidelines_on_CSD_participants_default_rules_and_procedures.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-18",
+   "model": "sonnet",
+   "source": "PDF, 1 Quelle(n), 87482 Zeichen, gekürzt auf 70199",
+   "dropped": 0,
+   "tokens": 38148
   }
  },
  "csrd-2026-02-26-omnibus-i-richtlinie-eu-2026-470-aendert-csrd-und-csddd": {
@@ -80123,6 +80798,324 @@
    "source": "PDF, 1 Quelle(n), 8236 Zeichen, gekürzt auf 8427",
    "dropped": 1,
    "tokens": 25657
+  }
+ },
+ "mica-2026-12-18-compliance-table-on-the-guidelines-for-the-criteria-on-the-assessment-of-knowled": {
+  "h1": "ESMA-Compliance-Tabelle zu MiCA-Leitlinien für Kenntnisse und Kompetenz (ESMA35-24871704-3058)",
+  "seo_title": "MiCA Kenntnisse und Kompetenz: ESMA Compliance-Tabelle",
+  "meta_description": "ESMA-Compliance-Tabelle vom 18.12.2026: Welche Aufsichtsbehörden die MiCA-Leitlinien zu Kenntnissen und Kompetenz einhalten. BaFin meldet Yes.",
+  "lead": "Die ESMA hat am 18.12.2026 die Compliance-Tabelle zu den MiCA-Leitlinien über die Kriterien für die Beurteilung von Kenntnissen und Kompetenz veröffentlicht. Sie zeigt für jeden EU- und EWR-EFTA-Staat, ob die zuständige Behörde die Leitlinien einhält oder einzuhalten beabsichtigt.",
+  "aka": [
+   "ESMA35-24871704-3058",
+   "Compliance-Tabelle MiCA Knowledge and Competence",
+   "MiCA Leitlinien Kenntnisse Kompetenz Compliance Table",
+   "ESMA35-24871704-2922"
+  ],
+  "summary": "Die ESMA dokumentiert in der Tabelle vom 18.12.2026, welche nationalen Behörden die MiCA-Leitlinien zur Beurteilung von Kenntnissen und Kompetenz (ESMA35-24871704-2922) einhalten oder einzuhalten beabsichtigen. Rechtsgrundlage der Meldungen ist Art. 16 Abs. 3 der Verordnung (EU) Nr. 1095/2010[1].\n\nDie Mehrheit der Behörden meldet „Yes“, darunter die BaFin (Deutschland), die FMA (Österreich), die AMF (Frankreich), die CONSOB (Italien), die CNMV (Spanien) und die AFM (Niederlande). Island, Liechtenstein und Norwegen melden als EWR-EFTA-Staaten ebenfalls „Yes“[1].\n\nVier Behörden beabsichtigen die Einhaltung nur zu einem späteren Zeitpunkt oder unter Bedingungen: Die ungarische MNB bis 31.12.2026, die Bank von Griechenland bis 30.09.2026 (nur für Emittenten von ARTs/EMTs und CASPs, die Kredit-, E-Geld- oder Zahlungsinstitute sind), die lettische Latvijas Banka nach Abschluss der Rechtsetzung und die dänische Finanstilsynet bis 01.07.2027. Zypern (CySEC und Zentralbank) will die Leitlinien umsetzen, sobald Verfahren abgeschlossen sind bzw. ein beaufsichtigtes Institut existiert[1].\n\nPolen und Rumänien sind mangels benannter zuständiger Behörde standardmäßig als nicht konform aufgeführt. Wer bis nach dem Anwendungsstichtag nur „intends to comply“ meldet, gilt als nicht konform, außer es gibt noch keine betroffene Institutsart oder das Rechtsetzungsverfahren ist eingeleitet[1].",
+  "overview": [
+   "Die Tabelle ist eine Übersicht der ESMA zu den Leitlinien über die Kriterien für die Beurteilung von Kenntnissen und Kompetenz unter MiCA (ESMA35-24871704-2922). Sie führt je Staat die zuständige Behörde, den Status (Complies oder Intends to comply) und Kommentare auf, teils mit Verweis auf die nationale Veröffentlichung der Leitlinien[1].",
+   "Für CASPs und Emittenten von ARTs/EMTs ist die Tabelle ein Indikator, in welchen Jurisdiktionen die Leitlinien bereits in der Aufsichtspraxis angewendet werden. Die Angaben stammen von den Behörden. Die ESMA übernimmt keine Verantwortung für ihre Richtigkeit[1]."
+  ],
+  "facts": [
+   {
+    "label": "Dokument",
+    "value": "Guidelines Compliance Table, ESMA35-24871704-3058, 18.12.2026"
+   },
+   {
+    "label": "Berichtete Leitlinien",
+    "value": "Kenntnisse und Kompetenz unter MiCA (ESMA35-24871704-2922)"
+   },
+   {
+    "label": "Rechtsgrundlage",
+    "value": "Art. 16 Abs. 3 Verordnung (EU) Nr. 1095/2010"
+   },
+   {
+    "label": "Deutschland",
+    "value": "BaFin: Yes"
+   },
+   {
+    "label": "Nicht konform (Standard)",
+    "value": "Polen und Rumänien, da keine zuständige Behörde benannt"
+   },
+   {
+    "label": "Spätere Einhaltung",
+    "value": "Griechenland (BoG) 30.09.2026, Ungarn 31.12.2026, Dänemark 01.07.2027"
+   }
+  ],
+  "audience": [
+   {
+    "name": "CASPs",
+    "note": "Aufsichtspraxis je Jurisdiktion",
+    "detail": "Krypto-Dienstleister sehen, ob die Behörde ihres Sitzstaats die Leitlinien zu Kenntnissen und Kompetenz bereits anwendet.",
+    "status": "betroffen"
+   },
+   {
+    "name": "ART/EMT-Emittenten",
+    "note": "Status der zuständigen Behörde",
+    "detail": "Emittenten vermögenswertereferenzierter Token und E-Geld-Token prüfen den Status ihrer Behörde, in Griechenland differenziert nach Institutsart.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Kreditinstitute",
+    "note": "Griechenland: BoG-Zuständigkeit",
+    "detail": "Kreditinstitute mit Krypto-Dienstleistungen sind von der Tabelle betroffen, soweit die Leitlinien in ihrem Sitzstaat gelten.",
+    "status": "teilweise"
+   },
+   {
+    "name": "Zahlungsinstitute",
+    "note": "E-Geld- und Zahlungsinstitute",
+    "detail": "Für in Griechenland ansässige Institute dieser Art beabsichtigt die Bank von Griechenland die Anwendung der Leitlinien.",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Tabelle, Spalte Complies",
+    "title": "Behörden mit Status Yes",
+    "text": "Yes melden Österreich (FMA), Belgien (FSMA), Bulgarien (FSC), Kroatien, Tschechien (CNB), Estland, Spanien (CNMV), Finnland (FSA), Frankreich (AMF), Deutschland (BaFin), Griechenland (HCMC), Irland (CBI), Italien (CONSOB), Litauen, Luxemburg (CSSF), Malta (MFSA), Niederlande (AFM), Portugal (CMVM), Slowakei (NBS), Slowenien (SMA) und Schweden (FI). Institute in diesen Staaten müssen mit Anwendung der Leitlinien durch die Behörde rechnen[1]."
+   },
+   {
+    "ref": "DE Deutschland",
+    "title": "BaFin meldet Yes",
+    "text": "Die BaFin ist als zuständige Behörde mit Yes eingetragen, es gibt eine Publikation. Für in Deutschland beaufsichtigte CASPs und Emittenten ist daher die Anwendung der Leitlinien in der Aufsichtspraxis zu erwarten. Institute sollten ihre Nachweise zu Kenntnissen und Kompetenz an den Leitlinien ausrichten[1]."
+   },
+   {
+    "ref": "EL Griechenland",
+    "title": "HCMC Yes, Bank von Griechenland später",
+    "text": "Die Hellenic Capital Market Commission meldet Yes. Die Bank von Griechenland beabsichtigt die Einhaltung bis 30.09.2026, wenn die regulatorischen Verfahren abgeschlossen sind. Nach Gesetz 5193/2025 ist sie nur für Emittenten von ARTs/EMTs und CASPs zuständig, die in Griechenland ansässige Kredit-, E-Geld- oder Zahlungsinstitute sind. Sie wendet die Leitlinien auf diese Gruppen an[1]."
+   },
+   {
+    "ref": "HU Ungarn",
+    "title": "MNB: Einhaltung bis 31.12.2026",
+    "text": "Die ungarische MNB beabsichtigt die Einhaltung bis 31.12.2026. Als Grund nennt sie interne Regeln, die Verfahren und Fristen für den Erlass von MNB-Regulierungsinstrumenten festlegen. Status: Intends to comply[1]."
+   },
+   {
+    "ref": "DK Dänemark",
+    "title": "Finanstilsynet: quantitativ bis 01.07.2027",
+    "text": "Die dänische Finanstilsynet beabsichtigt die Einhaltung bis 01.07.2027. Wegen nationaler Vorgaben müssen quantitative Anforderungen aus Level-3-Texten national gesetzlich veröffentlicht werden. Die Zusage gilt nur für quantitative Leitlinien. Bei den qualitativen Leitlinien ist Dänemark bereits konform und richtet seine Aufsicht danach aus[1]."
+   },
+   {
+    "ref": "LV Lettland",
+    "title": "Latvijas Banka: Umsetzung per Regulierung",
+    "text": "Die Latvijas Banka beabsichtigt die Einhaltung, sobald die nötigen gesetzgeberischen oder regulatorischen Verfahren abgeschlossen sind. Die Anforderungen sollen in die Latvijas-Banka-Regulierung Nr. 388 aufgenommen werden, welche die Vorschriften zum Kryptomarkt ergänzt (auf Lettisch verfügbar). Die Tabelle nennt dazu das Datum 14.04.2025[1]."
+   },
+   {
+    "ref": "CY Zypern",
+    "title": "CySEC und Zentralbank: Absichtserklärung",
+    "text": "Die CySEC beabsichtigt die Einhaltung, sobald die erforderlichen regulatorischen Verfahren abgeschlossen sind. Die Zentralbank von Zypern beabsichtigt sie, sobald ein relevantes Institut unter ihrer Aufsicht existiert. Beide Einträge tragen den Status Intends to comply mit Sternchen[1]."
+   },
+   {
+    "ref": "PL und RO",
+    "title": "Polen und Rumänien: nicht konform",
+    "text": "Für Polen und Rumänien vermerkt die Tabelle Non-compliance by default. Grund ist, dass der Mitgliedstaat die zuständige Behörde noch nicht benannt hat. Institute in diesen Staaten haben bis zur Benennung keine Behörde, die die Leitlinien anwendet[1]."
+   },
+   {
+    "ref": "Fußnote *",
+    "title": "Regel zu Intends to comply",
+    "text": "Wer nach dem Anwendungsstichtag weiter nur Intends to comply meldet, gilt als nicht konform. Ausnahmen: (A) Die Leitlinien betreffen Institutsarten oder Instrumente, die im Staat nicht existieren, oder (B) Verfahren zur Schaffung der nötigen nationalen Maßnahmen sind eingeleitet[1]."
+   },
+   {
+    "ref": "Fußnote **",
+    "title": "EWR-EFTA-Staaten",
+    "text": "Island (Zentralbank), Liechtenstein (FMA) und Norwegen (Finanstilsynet) melden Yes. Sie müssen Leitlinien zu Rechtsakten melden, die ins EWR-Abkommen übernommen wurden, hier die Verordnung (EU) 2023/1114[1]."
+   }
+  ],
+  "todos": [
+   "Status der für das eigene Institut zuständigen Behörde in der Tabelle ablesen und im Regulatory-Tracking dokumentieren.",
+   "Für Institute in Staaten mit Intends to comply (GR/BoG, HU, DK, LV, CY) die Zieltermine überwachen und Nachweise zu Kenntnissen und Kompetenz früh an den Leitlinien ausrichten.",
+   "Bei Gruppenstrukturen mit Einheiten in mehreren Staaten den Status je Jurisdiktion erfassen, insbesondere für Polen und Rumänien ohne benannte Behörde.",
+   "Nationale Publikationen der Behörden (Links in der Tabelle) lesen, bevor interne Vorgaben zur Eignungsbeurteilung angepasst werden."
+  ],
+  "timeline": [
+   {
+    "date": "25.08.2026",
+    "label": "Tabelle Marktmissbrauch MiCA",
+    "kind": "schritt",
+    "slug": "mica-2026-08-25-compliance-table-on-the-guidelines-on-market-abuse-under-mica"
+   },
+   {
+    "date": "30.09.2026",
+    "label": "Griechenland BoG: Zieltermin",
+    "kind": "frist"
+   },
+   {
+    "date": "24.11.2026",
+    "label": "Tabelle Eignung und Portfolio",
+    "kind": "schritt",
+    "slug": "mica-2026-11-24-compliance-table-on-mica-suitability-and-portfolio-periodic-statement-guidelines"
+   },
+   {
+    "date": "18.12.2026",
+    "label": "Tabelle Kenntnisse und Kompetenz",
+    "kind": "kern"
+   },
+   {
+    "date": "31.12.2026",
+    "label": "Ungarn MNB: Zieltermin",
+    "kind": "frist"
+   },
+   {
+    "date": "01.07.2027",
+    "label": "Dänemark: Zieltermin quantitativ",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Kopf und Gegenstand der Tabelle",
+    "items": [
+     "Die Tabelle trägt die Kennung ESMA35-24871704-3058 und das Datum 18.12.2026[1].",
+     "Sie nennt die Behörden, die die Leitlinien über die Kriterien für die Beurteilung von Kenntnissen und Kompetenz unter MiCA (ESMA35-24871704-2922) einhalten oder einzuhalten beabsichtigen[1].",
+     "Je Staat sind zuständige Behörde, Status (Complies oder Intends to comply) und Kommentare angegeben[1]."
+    ]
+   },
+   {
+    "heading": "Mitgliedstaaten mit Status Yes",
+    "items": [
+     "Yes melden AT (FMA), BE (FSMA), BG (FSC), HR, CZ (CNB), EE, ES (CNMV), FI (FSA), FR (AMF), DE (BaFin), IE (CBI), IT (CONSOB), LT, LU (CSSF), MT (MFSA), NL (AFM), PT (CMVM), SK (NBS), SI (SMA) und SE (FI)[1].",
+     "Mehrere Behörden verweisen auf Publikationen der Leitlinien, teils in mehreren Sprachen (etwa Österreich auf Englisch und Deutsch, Belgien auf Französisch und Niederländisch)[1].",
+     "Griechenland: Die HCMC meldet Yes[1]."
+    ]
+   },
+   {
+    "heading": "Mitgliedstaaten mit Intends to comply",
+    "items": [
+     "Zypern: CySEC bis zum Abschluss der regulatorischen Verfahren, Zentralbank von Zypern, sobald ein relevantes Institut unter ihrer Aufsicht existiert[1].",
+     "Dänemark: bis 01.07.2027, begrenzt auf quantitative Leitlinien. Qualitative Leitlinien erfüllt Dänemark bereits[1].",
+     "Griechenland (Bank von Griechenland): bis 30.09.2026, nur für ART/EMT-Emittenten und CASPs, die Kredit-, E-Geld- oder Zahlungsinstitute mit Sitz in Griechenland sind (Gesetz 5193/2025)[1].",
+     "Ungarn (MNB): bis 31.12.2026 nach internen Regeln zum Erlass von Regulierungsinstrumenten[1].",
+     "Lettland (Latvijas Banka): nach Abschluss der Verfahren, Einarbeitung in die Regulierung Nr. 388[1]."
+    ]
+   },
+   {
+    "heading": "Nicht konform und Fußnote zu Sternchen",
+    "items": [
+     "Polen und Rumänien: Non-compliance by default, bis der Mitgliedstaat die zuständige Behörde benennt[1].",
+     "Behörden mit Intends to comply gelten nach dem Anwendungsstichtag als nicht konform, außer die Institutsart existiert nicht (A) oder Verfahren zur Schaffung nationaler Maßnahmen sind eingeleitet (B)[1]."
+    ]
+   },
+   {
+    "heading": "EWR-EFTA-Staaten",
+    "items": [
+     "Island (Zentralbank), Liechtenstein (FMA) und Norwegen (Finanstilsynet) melden Yes[1].",
+     "Die Meldung folgt daraus, dass die Verordnung (EU) 2023/1114 in das EWR-Abkommen übernommen wurde[1]."
+    ]
+   },
+   {
+    "heading": "Hinweise",
+    "items": [
+     "Art. 16 Abs. 3 der Verordnung (EU) Nr. 1095/2010 verpflichtet die Behörden zur Mitteilung, ob sie die Leitlinien einhalten. Bei Nichteinhaltung müssen sie Gründe nennen. Die ESMA entscheidet im Einzelfall über deren Veröffentlichung[1].",
+     "Die ESMA übernimmt keine Verantwortung für die Richtigkeit der Behördenangaben. Für den aktuellen Stand ist die jeweilige Behörde zu kontaktieren[1]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Hält die BaFin die MiCA-Leitlinien zu Kenntnissen und Kompetenz ein?",
+    "a": "Ja. Die Tabelle führt die BaFin für Deutschland mit Status Yes und Verweis auf eine Publikation[1]."
+   },
+   {
+    "q": "Welche Staaten gelten als nicht konform?",
+    "a": "Polen und Rumänien stehen standardmäßig als nicht konform in der Tabelle, weil die zuständige Behörde noch nicht benannt ist[1]."
+   },
+   {
+    "q": "Was bedeutet Intends to comply mit Sternchen?",
+    "a": "Die Behörde will die Leitlinien erst nach Abschluss nationaler Verfahren einhalten. Nach dem Anwendungsstichtag zählt das als nicht konform, außer die Ausnahmen A oder B greifen[1]."
+   }
+  ],
+  "impact": "gering",
+  "open_points": [
+   "Die Tabelle nennt keinen Anwendungsstichtag der Leitlinien. Ob die Fristen von Griechenland (30.09.2026) und Ungarn (31.12.2026) eingehalten wurden, ist der Tabelle nicht zu entnehmen.",
+   "Der Inhalt der Leitlinien ESMA35-24871704-2922 selbst (Kriterien, Schwellen) ist nicht Teil der Quelle und wird hier nicht dargestellt.",
+   "Die Datumsangabe 14.04.2025 im Eintrag Lettlands ist in der Tabelle nicht erläutert."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Statusabgleich der zuständigen Behörde je Jurisdiktion",
+     "change": "Die Tabelle weist je Staat aus, ob die Behörde die Leitlinien zu Kenntnissen und Kompetenz anwendet, daher kann sich der Prüfmaßstab der Aufsicht je Sitzstaat unterscheiden[1].",
+     "steps": [
+      "Die Compliance-Funktion ordnet jede MiCA-relevante Einheit ihrer zuständigen Behörde zu und trägt deren Tabellenstatus (Yes, Intends to comply, nicht konform) in eine Übersicht ein.",
+      "Die Compliance-Funktion vermerkt bei Intends to comply den Zieltermin (30.09.2026, 31.12.2026, 01.07.2027) und die Bedingung (z. B. Abschluss von Verfahren).",
+      "Die Compliance-Funktion aktualisiert die Übersicht, sobald die ESMA eine neue Fassung der Tabelle veröffentlicht oder die Behörde einen neuen Stand meldet."
+     ]
+    },
+    {
+     "name": "Nachweis von Kenntnissen und Kompetenz der Mitarbeiter",
+     "change": "Wo die Behörde die Leitlinien anwendet (u. a. BaFin, Status Yes), ist zu erwarten, dass sie diese zur Beurteilung von Kenntnissen und Kompetenz heranzieht[1].",
+     "steps": [
+      "Die Compliance-Funktion gleicht die interne Dokumentation der Qualifikation von Mitarbeitern mit Beratungs- und Informationsaufgaben mit den Kriterien der Leitlinien ESMA35-24871704-2922 ab.",
+      "Die Compliance-Funktion dokumentiert Lücken mit Verantwortlichem und Termin.",
+      "Die Personalabteilung hält Schulungs- und Qualifikationsnachweise abrufbar vor."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Beobachtung nationaler Umsetzung in Staaten mit Intends to comply",
+     "change": "Dänemark, Griechenland (BoG), Ungarn, Lettland und Zypern setzen die Leitlinien erst später oder unter Bedingungen um. Die Anforderungen an Institute dort können sich daher noch ändern[1].",
+     "steps": [
+      "Die Rechtsabteilung verfolgt die nationalen Rechtsetzungsverfahren (z. B. Latvijas Banka Regulierung Nr. 388, dänische quantitative Anforderungen).",
+      "Die Compliance-Funktion bewertet bei Veröffentlichung der nationalen Texte, ob sich Anforderungen an Kenntnisse und Kompetenz ändern.",
+      "Die Compliance-Funktion informiert betroffene Einheiten vor dem jeweiligen Zieltermin."
+     ]
+    },
+    {
+     "name": "Onboarding und Lizenzierung in Polen und Rumänien",
+     "change": "Für Polen und Rumänien ist keine zuständige Behörde benannt, daher gilt dort Non-compliance by default[1].",
+     "steps": [
+      "Die Rechtsabteilung prüft vor Marktzutritt in Polen oder Rumänien, ob die Behörde inzwischen benannt wurde.",
+      "Das Produktmanagement stellt Zulassungs- und Expansionsplanungen unter den Vorbehalt der Behördenbenennung.",
+      "Die Compliance-Funktion dokumentiert die Entscheidung und den Stand."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Interne Vorgaben zu Eignung und Kompetenz von Mitarbeitern",
+     "change": "Interne Vorgaben sollten sich an den Leitlinien ausrichten, soweit die Behörde des Sitzstaats sie anwendet[1].",
+     "steps": [
+      "Die Compliance-Funktion vergleicht die Richtlinie zu Qualifikation und Schulung mit den Leitlinienkriterien.",
+      "Die Compliance-Funktion beantragt Anpassungen beim Vorstand, wo der Vergleich Abweichungen zeigt.",
+      "Die Personalabteilung setzt die beschlossenen Anpassungen in Schulungsplänen um."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Führt die Statusübersicht je Behörde, überwacht Zieltermine und gleicht interne Standards mit den Leitlinien ab.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Rechtsabteilung",
+     "detail": "Verfolgt nationale Umsetzungsverfahren und die Benennung zuständiger Behörden in Polen und Rumänien.",
+     "workload": "gering"
+    },
+    {
+     "name": "Personal",
+     "detail": "Stellt Qualifikations- und Schulungsnachweise bereit und passt Schulungspläne an.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Vorstand / Aufsichtsrat",
+     "detail": "Entscheidet über Anpassungen interner Vorgaben und nimmt den Aufsichtsstatus je Jurisdiktion zur Kenntnis.",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originaldokument (PDF)",
+    "url": "https://www.esma.europa.eu/sites/default/files/2026-05/ESMA35-24871704-3058_Compliance_table_on_MiCA_knowledge_and_competence_Guidelines.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-18",
+   "model": "sonnet",
+   "source": "PDF, 1 Quelle(n), 6705 Zeichen, gekürzt auf 6876",
+   "dropped": 0,
+   "tokens": 19064
   }
  },
  "mifid-2026-02-10-bafin-setzt-positionslimits-fuer-german-power-futures-und-optionen-an-der-eex-fe": {

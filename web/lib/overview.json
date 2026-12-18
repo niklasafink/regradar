@@ -8786,9 +8786,11 @@
     "due": "10.07.2026",
     "act": "AMLR",
     "package": "Auslöser, Kernmaßnahmen und Abbruchregeln der Sorgfaltsprüfung umsetzen",
-    "note": "AMLA nannte am 10.11.2026 die Risikofaktoren als Instrument in Arbeit; eine Konsultation ist nicht veröffentlicht.",
+    "note": "Die AMLA hat den Entwurf der Leitlinien zu Risikofaktoren zur Konsultation gestellt. Frist ist der 19.03.2027.",
     "url": "https://www.amla.europa.eu/document/download/c560bd93-e189-4726-a352-5d84b135c289_en?filename=20261110%20Speech%20at%20AMLP%20forum%20-%20EBM%20Petersen.pdf",
-    "docTitle": "AMLA, Rede von Exekutivdirektoriumsmitglied Petersen beim AMLP Forum vom 10.11.2026"
+    "docTitle": "AMLA, Rede von Exekutivdirektoriumsmitglied Petersen beim AMLP Forum vom 10.11.2026",
+    "status": "Konsultation",
+    "slug": "amla-2026-12-18-consultation-on-amla-guidelines-on-risk-factors"
    },
    {
     "title": "AML/CFT-Compliance bei Umsetzung der Richtlinie 2014/92/EU, auch für stark von Risikominderungspraktiken betroffene Kundenbeziehungen",
@@ -8888,7 +8890,10 @@
     "ref": "Art. 32 Abs. 1–3; Art. 34 Abs. 6",
     "due": "10.07.2027",
     "act": "AMLR",
-    "package": ""
+    "package": "",
+    "status": "Konsultation",
+    "note": "Der Entwurf behandelt auch Risiken außerhalb der Union und ist bis 19.03.2027 in Konsultation.",
+    "slug": "amla-2026-12-18-consultation-on-amla-guidelines-on-risk-factors"
    },
    {
     "title": "Feststellung und Bewertung, ob ein Kunde Vermögenswerte von mindestens 50 000 000 EUR hat (verstärkte Sorgfaltspflichten)",
@@ -8897,7 +8902,10 @@
     "ref": "Art. 34 Abs. 5",
     "due": "10.07.2027",
     "act": "AMLR",
-    "package": "Vereinfachte und verstärkte Sorgfalt samt Drittlandsrisiken steuern"
+    "package": "Vereinfachte und verstärkte Sorgfalt samt Drittlandsrisiken steuern",
+    "status": "Konsultation",
+    "note": "Der Entwurf enthält die Feststellung von Vermögen ab 50 Mio. EUR und ist bis 19.03.2027 in Konsultation.",
+    "slug": "amla-2026-12-18-consultation-on-amla-guidelines-on-risk-factors"
    },
    {
     "title": "Zusätzliche unionsweit relevante Fälle mit erhöhtem Risiko und zugehörige verstärkte Sorgfaltspflichten",
@@ -8915,7 +8923,10 @@
     "ref": "Art. 37 Abs. 3",
     "due": "10.07.2027",
     "act": "AMLR",
-    "package": "Korrespondenzbeziehungen, Kryptorisiken und anonyme Instrumente absichern"
+    "package": "Korrespondenzbeziehungen, Kryptorisiken und anonyme Instrumente absichern",
+    "status": "Konsultation",
+    "note": "Der Entwurf behandelt Krypto-Korrespondenzbeziehungen und ist bis 19.03.2027 in Konsultation.",
+    "slug": "amla-2026-12-18-consultation-on-amla-guidelines-on-risk-factors"
    },
    {
     "title": "Empfehlung an Kredit- und Finanzinstitute zu bedenklichen Drittland-Respondenzinstituten; Rücknahme bei Wegfall der Voraussetzungen",
@@ -8933,7 +8944,10 @@
     "ref": "Art. 40 Abs. 2",
     "due": "10.07.2027",
     "act": "AMLR",
-    "package": "Korrespondenzbeziehungen, Kryptorisiken und anonyme Instrumente absichern"
+    "package": "Korrespondenzbeziehungen, Kryptorisiken und anonyme Instrumente absichern",
+    "status": "Konsultation",
+    "note": "Der Entwurf behandelt selbst gehostete Adressen und ist bis 19.03.2027 in Konsultation.",
+    "slug": "amla-2026-12-18-consultation-on-amla-guidelines-on-risk-factors"
    },
    {
     "title": "PEP: Kriterien für nahestehende Personen und Risikohöhe je Kategorie, auch Risikobewertung nach Ausscheiden aus dem Amt",
@@ -8942,7 +8956,10 @@
     "ref": "Art. 42 Abs. 2",
     "due": "10.07.2027",
     "act": "AMLR",
-    "package": "PEP-Regeln und Versicherungsbegünstigte umsetzen"
+    "package": "PEP-Regeln und Versicherungsbegünstigte umsetzen",
+    "status": "Konsultation",
+    "note": "Der Entwurf enthält PEP-Kriterien und ist bis 19.03.2027 in Konsultation.",
+    "slug": "amla-2026-12-18-consultation-on-amla-guidelines-on-risk-factors"
    },
    {
     "title": "Format für Erstellung und Übermittlung der mitgliedstaatlichen Listen wichtiger öffentlicher Ämter (Kann-Befugnis)",
@@ -9039,7 +9056,10 @@
     "ref": "Art. 69 Abs. 5",
     "due": "10.07.2027",
     "act": "AMLR",
-    "package": "Verdachtsmeldungen, Schwellenmeldungen und Bargeldgrenze umsetzen"
+    "package": "Verdachtsmeldungen, Schwellenmeldungen und Bargeldgrenze umsetzen",
+    "status": "Konsultation",
+    "note": "Der Entwurf enthält die Indikatoren für verdächtige Tätigkeiten und ist bis 19.03.2027 in Konsultation.",
+    "slug": "amla-2026-12-18-consultation-on-amla-guidelines-on-risk-factors"
    },
    {
     "title": "Zentrale AML/CFT-Datenbank: Verfahren, Formate, Fristen, Umfang, Zusatzinfos, Wesentlichkeit von Verstößen, Zustimmung zur Offenlegung",
@@ -9657,6 +9677,36 @@
      "IT und Compliance stellen sicher, dass die Verantwortlichen und Delegierten eDesk-Accounts mit gültiger LuxTrust-Authentifizierung haben. Fehlende Zugänge beantragen sie vor dem 15.02.2027.",
      "Fondsmanager planen die SRRC-Abgabe zum 31.05.2027 ein und verfolgen das angekündigte CSSF-Update. Compliance hält Delegationen schriftlich fest."
     ]
+   },
+   {
+    "slug": "amla-2026-12-18-consultation-on-amla-guidelines-on-risk-factors",
+    "status": "Entwurf",
+    "package": "Auslöser, Kernmaßnahmen und Abbruchregeln der Sorgfaltsprüfung umsetzen",
+    "obligations": [
+     "Der Entwurf der AMLA-Leitlinien gliedert die Risikovariablen nach Kunde, Produkt, Dienstleistung und Transaktion, Vertriebskanal und Geografie. Jede Variable ist mit konkreten Risikofaktoren hinterlegt, die in die individuelle Risikoanalyse einfließen. Die Faktoren sind nicht gewichtet und nicht abschließend.",
+     "Ein einzelner Faktor begründet weder automatisch ein hohes Risiko noch einen Verdacht, kann aber für ein hohes Risiko genügen. Die Staatsangehörigkeit oder der Geburtsort allein begründen kein höheres geografisches Risiko. Unbegründetes De-Risking soll vermieden werden.",
+     "Faktoren, die erst nach Begründung der Geschäftsbeziehung sichtbar werden, muss das Institut in der laufenden Überwachung neu bewerten. Beim Vertrieb ist zwischen Bevollmächtigten, die den Kunden rechtlich binden, und Intermediären als bloßen Kontaktstellen zu unterscheiden.",
+     "Der Entwurf enthält sektorspezifische Faktoren für Finanz- und Nichtfinanzsektor sowie Regeln zu gemeinnützigen Organisationen, PEP, Vermögen ab 50 Mio. EUR, Drittlandsrisiken, Krypto-Korrespondenzbeziehungen und selbst gehosteten Adressen. Nach Anwendungsbeginn ersetzen die Leitlinien die EBA-Leitlinien zum selben Gegenstand."
+    ],
+    "steps": [
+     "Compliance gleicht das Risikomodell mit den Variablen und Faktoren des Entwurfs ab, dokumentiert Lücken und legt den Anpassungsbedarf der Geschäftsleitung vor.",
+     "Compliance und IT passen Scoring und Monitoring an: Neu auftretende Faktoren lösen eine dokumentierte Neubewertung des Kundenprofils aus, und Länderbezüge, die nur auf Staatsangehörigkeit oder Geburtsort beruhen, entfallen.",
+     "Die Rechtsabteilung gleicht Risikobewertungs- und Kundenannahmerichtlinie mit dem finalen Text ab. Sie ersetzt Verweise auf EBA-Leitlinien, sobald die AMLA die Ablösung mitteilt.",
+     "Compliance prüft, ob die Frist bis 19.03.2027 für eine Stellungnahme genutzt werden soll."
+    ]
+   },
+   {
+    "slug": "amla-2026-12-18-consultation-on-amla-guidelines-on-risk-factors",
+    "status": "Entwurf",
+    "package": "Verdachtsmeldungen, Schwellenmeldungen und Bargeldgrenze umsetzen",
+    "obligations": [
+     "Der Entwurf liefert erstmals allgemeine und typologiebezogene Indikatoren für verdächtige Tätigkeiten und Verhaltensweisen. Sie unterstützen die Beurteilung, ob ein Verdacht eine Meldung rechtfertigt, auch bei Kunden mit niedrigem oder normalem Risiko. Sie sind keine Risikofaktoren der Kundenrisikoanalyse.",
+     "Die Indikatoren sollen die Qualität der Verdachtsmeldungen verbessern und defensive Meldungen verringern. Die zentralen Meldestellen sollen sie für ihre Rückmeldungen nutzen."
+    ],
+    "steps": [
+     "Compliance gleicht die Monitoring-Szenarien nach Veröffentlichung der finalen Fassung mit den Indikatoren ab. IT passt die Szenarien an.",
+     "Compliance dokumentiert in jeder Verdachtsfallbeurteilung, welche Indikatoren zur Entscheidung führten, und wertet die Meldequalität anhand der Indikatoren aus."
+    ]
    }
   ],
   "processed": [
@@ -9679,7 +9729,8 @@
    "gwg-2026-12-07-commission-updates-list-of-high-risk-third-countries-in-support-of-international",
    "gwg-2026-12-10-abwarten-ist-keine-option",
    "cssfaml-2026-12-16-amla-crypto-report-assessing-ml-tf-risks-in-the-eu-crypto-assets-sector",
-   "cssfaml-2026-12-17-planned-2027-aml-cft-data-collection"
+   "cssfaml-2026-12-17-planned-2027-aml-cft-data-collection",
+   "amla-2026-12-18-consultation-on-amla-guidelines-on-risk-factors"
   ],
   "summary": [
    "Die Verordnung gilt allgemein ab dem 10.07.2027. Die Bank braucht Compliance-Manager, Geldwäschebeauftragten, ausreichende Ressourcen, eine unternehmensweite Risikobewertung und ein schriftliches, geprüftes Regelwerk. Schulungen, Mitarbeiterprüfungen, Konfliktverfahren, Hinweisgeberkanäle und gegebenenfalls Gruppenvorgaben einschließlich Drittlandseinheiten gehören dazu.",
@@ -30293,7 +30344,8 @@
    "mica-2026-11-11-fsb-recommends-tuerkiye-further-strengthens-its-regulatory-framework-for-crypto",
    "mica-2026-11-11-peer-review-of-tuerkiye",
    "mica-2026-11-19-rundschreiben-15-2026-wa",
-   "mica-2026-11-24-compliance-table-on-mica-suitability-and-portfolio-periodic-statement-guidelines"
+   "mica-2026-11-24-compliance-table-on-mica-suitability-and-portfolio-periodic-statement-guidelines",
+   "mica-2026-12-18-compliance-table-on-the-guidelines-for-the-criteria-on-the-assessment-of-knowled"
   ]
  },
  "mifid": {
