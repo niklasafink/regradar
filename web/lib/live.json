@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T23:14:09Z",
+  "generated_at": "2026-12-18T07:17:54Z",
   "updates": {
     "bcbs": [
       {
@@ -1701,6 +1701,295 @@
         "url": "https://www.oak-bv.admin.ch/de/mitteilungen-m-02-2012",
         "imp": "low",
         "refnum": "M 02/2012"
+      }
+    ],
+    "itsrep": [
+      {
+        "d": "18.12.2026",
+        "t": {
+          "de": "Gesetz",
+          "en": "Law"
+        },
+        "src": "recht.bund.de",
+        "ti": {
+          "de": "BaFin-Verordnungsanpassung nach Einstellung des Millionenkreditmeldewesens (KWG)",
+          "en": "Ordinance adapting BaFin provisions following discontinuation of the large exposure reporting regime under the KWG"
+        },
+        "sl": "verordnung-zur-anpassung-verordnungsrechtlicher-vorschriften-der-bundesanstalt-f",
+        "s": {
+          "de": "Im Bundesgesetzblatt wurde die Verordnung zur Anpassung verordnungsrechtlicher Vorschriften der BaFin nach Einstellung des Millionenkreditmeldewesens nach dem Kreditwesengesetz verkündet (BGBl. 2026 I Nr. 388, ausgefertigt am 16.12.2026, veröffentlicht am 18.12.2026). Federführend ist die Bundesanstalt für Finanzdienstleistungsaufsicht. Laut Fundstellenangabe wird ein neuer Eintrag im Fundstellennachweis (FNA 7610-2-50) angelegt; die FNA-Nummern 7610-2-40, 7610-2-42, 7610-2-47 und 7610-23-1 sind betroffen.\n\nDer vorliegende Auszug enthält nur die Metadaten der Verkündung sowie allgemeine FAQ-Hinweise zur Verkündungsplattform, nicht den Regelungstext der Verordnung. Welche Vorschriften im Einzelnen angepasst werden und ab wann die Änderungen gelten, ergibt sich daraus nicht; hierfür ist der als PDF bereitgestellte Regelungstext maßgeblich.",
+          "en": "The Ordinance adapting ordinance-level provisions of the German Federal Financial Supervisory Authority (BaFin) following the discontinuation of the large exposure reporting regime (Millionenkreditmeldewesen) under the German Banking Act was promulgated in the Federal Law Gazette (BGBl. 2026 I No. 388, executed on 16.12.2026, published on 18.12.2026). BaFin has lead responsibility. According to the citation data, a new entry is created in the index of legislation (FNA 7610-2-50); FNA numbers 7610-2-40, 7610-2-42, 7610-2-47 and 7610-23-1 are affected.\n\nThe excerpt contains only the metadata of the promulgation and general FAQ notes on the promulgation platform, not the operative text of the ordinance. It does not show which provisions are amended in detail or from when the changes apply; the operative text provided as a PDF is authoritative for this."
+        },
+        "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/388",
+        "imp": "high"
+      },
+      {
+        "d": "17.12.2026",
+        "t": {
+          "de": "Gesetz",
+          "en": "Law"
+        },
+        "src": "recht.bund.de",
+        "ti": {
+          "de": "Verordnung zur Anpassung bankaufsichtlicher Vorschriften nach Ende des Millionenkreditmeldewesens",
+          "en": "Ordinance adjusting banking supervisory provisions after discontinuation of Millionenkredit reporting under the KWG"
+        },
+        "sl": "verordnung-zur-anpassung-bankaufsichtlicher-vorschriften-nach-einstellung-des-mi",
+        "s": {
+          "de": "Im Bundesgesetzblatt wurde die Verordnung zur Anpassung bankaufsichtlicher Vorschriften nach Einstellung des Millionenkreditmeldewesens nach dem Kreditwesengesetz veröffentlicht (BGBl. 2026 I Nr. 384, Ausfertigung 10.12.2026, Veröffentlichung 17.12.2026). Federführend ist das Bundesministerium der Finanzen; als Sachgebiet ist \"Aufsichtsrechtliche Vorschriften\" angegeben. Der vorliegende Auszug enthält nur die Metadaten der Verkündung, nicht aber den Regelungstext.\n\nZu den konkreten Anpassungen, zum betroffenen Adressatenkreis und zu einem Inkrafttreten lassen sich aus dem Auszug keine Angaben entnehmen. Der Regelungstext liegt als PDF zum Download vor.",
+          "en": "The Ordinance on the adjustment of banking supervisory provisions following the discontinuation of the large exposure (Millionenkredit) reporting under the German Banking Act was published in the Federal Law Gazette (BGBl. 2026 I No. 384, executed 10.12.2026, published 17.12.2026). The Federal Ministry of Finance is the lead ministry; the subject area is given as \"supervisory provisions\". The excerpt contains only the publication metadata, not the operative text.\n\nThe excerpt gives no details on the specific adjustments, the institutions affected, or the entry into force. The operative text is available for download as a PDF."
+        },
+        "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/384",
+        "imp": "high"
+      },
+      {
+        "d": "20.11.2026",
+        "t": {
+          "de": "Q&A",
+          "en": "Q&A"
+        },
+        "src": "eba.europa.eu",
+        "ti": {
+          "de": "FINREP: Geografische Aufschlüsselung bei Geschäften mit Zweigstellen (Q&A 2026_7976)",
+          "en": "FINREP: Geographical breakdown for transactions with branches (Q&A 2026_7976)"
+        },
+        "sl": "2026-7976-finrep-template-f-20-04",
+        "s": {
+          "de": "Die EBA hat eine Frage zur geografischen Aufschlüsselung von FINREP-Meldungen (F 20.04) beantwortet, wenn Geschäfte mit einer ausländischen Zweigstelle getätigt werden. Es ging um die Frage, ob das Land der Zweigstelle oder das Land des Hauptsitzes des Mutterinstituts maßgeblich ist.\n\nGemäß der Antwort der EBA ist für die FINREP-Meldung F 20.04 das Land des Hauptsitzes der juristischen Person des Geschäftspartners maßgeblich, da eine Zweigstelle keine eigenständige juristische Einheit ist. Im genannten Beispiel einer schwedischen Bank, die Geschäfte mit einer schwedischen Zweigstelle einer dänischen Bank tätigt, ist die Exposition gegenüber Dänemark zu melden. Für die FINREP-Meldungen F 20.01 bis F 20.03 gilt hingegen der Standort der Aktivitäten, also das Land der Zweigstelle.\n\nDies ist relevant für alle Institute, die FINREP-Meldungen gemäß der CRR erstellen müssen und grenzüberschreitende Geschäfte mit Zweigstellen tätigen. Die Klarstellung hilft bei der korrekten Zuordnung von Expositionen nach geografischer Lage des Geschäftspartners.",
+          "en": "The EBA has answered a question regarding the geographical breakdown of FINREP reports (F 20.04) when doing business with a foreign branch. The question was whether the country of the branch or the country of the head office of the parent institution is decisive.\n\nAccording to the EBA's answer, for FINREP report F 20.04, the country of residence of the legal entity's head office is decisive, as a branch is not considered a separate legal entity. In the example given of a Swedish bank doing business with a Swedish branch of a Danish bank, the exposure should be reported as being to Denmark. For FINREP reports F 20.01 to F 20.03, however, the location of the activities, i.e., the country of the branch, applies.\n\nThis is relevant for all institutions that are required to submit FINREP reports under the CRR and conduct cross-border business with branches. The clarification helps in the correct allocation of exposures by geographical location of the counterparty."
+        },
+        "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2026_7976",
+        "imp": "low"
+      },
+      {
+        "d": "20.11.2026",
+        "t": {
+          "de": "Q&A",
+          "en": "Q&A"
+        },
+        "src": "eba.europa.eu",
+        "ti": {
+          "de": "FINREP: Meldung von FVOCI-Eigenkapitalinstrumenten (Q&A 2026_7978)",
+          "en": "FINREP: Reporting of FVOCI Equity Instruments (Q&A 2026_7978)"
+        },
+        "sl": "2026-7978-supervisory-reporting-finrep",
+        "s": {
+          "de": "Die EBA hat eine Frage zur Meldung von Eigenkapitalinstrumenten, die zum beizulegenden Zeitwert über das sonstige Ergebnis (FVOCI) bewertet werden, im FINREP-Meldeformular F 46.00 beantwortet. Konkret ging es um die Frage, wie die Übertragung des kumulierten sonstigen Ergebnisses (OCI) bei der Ausbuchung dieser Instrumente zu behandeln ist.\n\nDie EBA stellt klar, dass die Übertragung des kumulierten OCI bei der Ausbuchung von FVOCI-Eigenkapitalinstrumenten in der Zelle für „einbehaltene Gewinne“ (Retained earnings) im Formular F 46.00 zu melden ist. Dies soll einen harmonisierten Ansatz für die Berichterstattung fördern, auch wenn Institute in ihren öffentlichen Abschlüssen andere Darstellungen verwenden können.\n\nDiese Klarstellung ist für Kreditinstitute relevant, die FVOCI-Eigenkapitalinstrumente halten und diese im Rahmen des FINREP-Meldewesens berichten müssen. Sie präzisiert die korrekte Zuordnung von Eigenkapitalbewegungen und trägt zur Konsistenz der aufsichtsrechtlichen Meldungen bei.",
+          "en": "The EBA has answered a question regarding the reporting of equity instruments designated at fair value through other comprehensive income (FVOCI) in FINREP template F 46.00. Specifically, the question concerned how to treat the transfer of accumulated other comprehensive income (OCI) upon derecognition of these instruments.\n\nThe EBA clarifies that the transfer of accumulated OCI upon derecognition of FVOCI equity instruments should be reported in the cell corresponding to “Retained earnings” in template F 46.00. This aims to promote a harmonised approach for reporting, even though institutions may use alternative representations in their public financial statements.\n\nThis clarification is relevant for credit institutions that hold FVOCI equity instruments and are required to report them under FINREP. It specifies the correct allocation of equity movements and contributes to the consistency of supervisory reporting."
+        },
+        "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2026_7978",
+        "imp": "low"
+      },
+      {
+        "d": "20.11.2026",
+        "t": {
+          "de": "Q&A",
+          "en": "Q&A"
+        },
+        "src": "eba.europa.eu",
+        "ti": {
+          "de": "FINREP: Meldung von Verwahr- und Depotvermögen (Q&A 2026_8014)",
+          "en": "FINREP: Reporting of Assets under Custody and Depositary (Q&A 2026_8014)"
+        },
+        "sl": "2026-8014-finrep-f22-01-row-0080-column-0010-f22-02-row-0060-column-0010",
+        "s": {
+          "de": "Die EBA hat eine Q&A zur Meldung von Verwahr- und Depotvermögen in den FINREP-Templates F 22.01 und F 22.02 veröffentlicht. Sie präzisiert, welche Vermögenswerte und Dienstleistungen in diesen Templates zu berücksichtigen sind.\n\nDemnach sind alle Verwahr- und Depotdienstleistungen, die von der meldenden Institution selbst erbracht oder an Unterverwahrer delegiert werden, in den Templates F22 zu melden. Dies gilt unabhängig von der Art der zugrunde liegenden Vermögenswerte. Die EBA stellt klar, dass auch Gebühren- und Provisionserträge sowie -aufwendungen aus Finanzinstrumenten, die nicht zum beizulegenden Zeitwert über die Gewinn- und Verlustrechnung bewertet werden, in F22 zu erfassen sind, sofern sie nicht in die Berechnung des Effektivzinses einfließen.\n\nDie Q&A richtet sich an Kreditinstitute, die Verwahr- und Depotdienstleistungen erbringen. Sie bietet wichtige Klarstellungen für die korrekte FINREP-Meldung dieser Vermögenswerte und der damit verbundenen Erträge und Aufwendungen gemäß CRR und den ITS zur aufsichtsrechtlichen Berichterstattung.",
+          "en": "The EBA has published a Q&A on the reporting of assets under custody and depositary in FINREP templates F 22.01 and F 22.02. It specifies which assets and services are to be included in these templates.\n\nAccordingly, all custody and depositary services provided by the reporting institution itself or entrusted to sub-custodians must be reported in templates F22. This applies regardless of the type of underlying assets. The EBA clarifies that fee and commission income and expenses arising from financial instruments not measured at fair value through profit or loss are also to be included in F22, unless they are part of the effective interest rate calculation.\n\nThe Q&A is aimed at credit institutions that provide custody and depositary services. It provides important clarifications for the correct FINREP reporting of these assets and related income and expenses in accordance with the CRR and the ITS on supervisory reporting."
+        },
+        "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2026_8014",
+        "imp": "low"
+      },
+      {
+        "d": "06.11.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "eba.europa.eu",
+        "ti": {
+          "de": "EBA vereinfacht aufsichtsrechtliches Meldewesen und verlängert Umsetzungsfristen",
+          "en": "EBA simplifies supervisory reporting and extends implementation timelines"
+        },
+        "sl": "the-eba-outlines-next-steps-on-supervisory-reporting-simplification-and-extends",
+        "s": {
+          "de": "Die EBA verlängert nach Abschluss der Konsultation die Umsetzungsfristen für das vereinfachte aufsichtliche Meldewesen: Neue Anforderungen gelten erstmals zum Meldestichtag Dezember 2027, die Bereiche Liquidität, Asset Encumbrance, aufsichtliches Benchmarking und ESG erst ab Dezember 2028. Den Abschlussbericht zu den ITS will die EBA im Dezember 2026 vorlegen; Institute sollten ihre Umsetzungsplanung im Meldewesen daran ausrichten.\n\nZu den wesentlichen Änderungen gehören eine weitere Vereinfachung der Meldebögen, eine stärkere Proportionalität, präzisere Anweisungen, reduzierte Meldefrequenzen und eine engere Abstimmung mit den Offenlegungspflichten. Dies umfasst eine Reduzierung der Meldepflichten für Sicherheiten, Stresstests und ESG-bezogene Daten sowie die Integration von Kreditrisiko- und IFRS-9-Benchmarking-Meldungen in das aufsichtsrechtliche Meldewesen. Auch die Meldung von operationellen Verlusten wird vereinfacht und ein spezielles Modul für Stresstest-Meldungen eingeführt.\n\nDie EBA wird den Abschlussbericht zu den Entwürfen der technischen Durchführungsstandards (ITS) im Dezember 2026 veröffentlichen. Die erste Referenzperiode für neue Anforderungen wird auf Dezember 2027 verschoben, und bestimmte Meldebereiche wie Liquidität, Vermögensbelastung, aufsichtsrechtliches Benchmarking und ESG-Meldungen werden bis Dezember 2028 aufgeschoben. Im Übergangszeitraum sind bestehende Vorgaben für IFRS-18, FRTB, operationelle Risikoverluste und aufsichtsrechtliches Benchmarking weiterhin zu beachten.",
+          "en": "Following its consultation, the EBA is extending the implementation timelines for simplified supervisory reporting: new requirements will first apply from the December 2027 reference date, while liquidity, asset encumbrance, supervisory benchmarking and ESG reporting are deferred until December 2028. The EBA plans to publish the final report on the ITS in December 2026; institutions should align their reporting implementation plans accordingly.\n\nKey changes include further simplification of reporting templates, greater proportionality, clarified instructions, reduced reporting frequencies, and closer alignment with disclosure requirements. This encompasses a reduction in collateral reporting, stress testing, and ESG-related reporting, as well as the integration of credit risk and IFRS 9 benchmarking reporting into the supervisory reporting framework. Operational risk loss reporting will also be simplified, and a dedicated stress-testing reporting module will be introduced.\n\nThe EBA will publish the final report on the draft Implementing Technical Standards (ITS) package in December 2026. The first reference date for new requirements is postponed to December 2027, with selected reporting areas such as liquidity, asset encumbrance, supervisory benchmarking, and ESG reporting deferred until December 2028. During the transition period, existing requirements for IFRS-18, FRTB, operational risk losses, and supervisory benchmarking must continue to be observed."
+        },
+        "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-outlines-next-steps-supervisory-reporting-simplification-and-extends-implementation-timelines",
+        "imp": "high"
+      },
+      {
+        "d": "19.10.2026",
+        "t": {
+          "de": "Konsultation",
+          "en": "Consultation"
+        },
+        "src": "bafin.de",
+        "ti": {
+          "de": "Anpassung von Verordnungen nach Wegfall des Millionenkreditmeldewesens (Konsultation 10/2026)",
+          "en": "Adjustment of Regulations Following Discontinuation of Million Loan Reporting (Consultation 10/2026)"
+        },
+        "sl": "konsultation-10-2026-entwurf-der-verordnung-zur-anpassung-verordnungsrechtlicher",
+        "s": {
+          "de": "Dieser Konsultationsentwurf der BaFin passt verschiedene Verordnungen an, nachdem das Millionenkreditmeldewesen nach § 14 KWG zum 30. Dezember 2026 entfällt. Die Großkredit- und Millionenkreditverordnung (GroMiKV) wird aufgehoben und durch eine neue Großkreditverordnung (GroKV) ersetzt. Zudem werden weitere Verordnungen, die auf das Millionenkreditmeldewesen Bezug nehmen, geändert oder aufgehoben.\n\nDie Änderungen betreffen insbesondere Institute, die bisher Millionenkreditmeldungen abgeben mussten. Die neue GroKV regelt Ausnahmen von der Obergrenze für Großkredite nach Art. 395 Abs. 1 CRR, Beschlussfassungspflichten der Geschäftsleiter bei Großkrediten und Meldungen zu Großkrediten. Dies soll den Wegfall der bisherigen Meldepflichten und die damit verbundenen Anpassungen im Aufsichtsrecht umsetzen.\n\nDie Konsultation läuft bis zum 19.10.2026. Die Änderungen treten mit Wirkung zum 30. Dezember 2026 in Kraft, dem Zeitpunkt der Streichung der Millionenkreditmeldepflichten im KWG.",
+          "en": "This BaFin consultation draft adapts various regulations following the discontinuation of the large exposure reporting requirement under Section 14 KWG as of December 30, 2026. The Large Exposure and Million Loan Regulation (GroMiKV) will be repealed and replaced by a new Large Exposure Regulation (GroKV). In addition, other regulations referring to the large exposure reporting system will be amended or repealed.\n\nThe changes primarily affect institutions that previously had to submit large exposure reports. The new GroKV regulates exemptions from the large exposure limit according to Art. 395 (1) CRR, decision-making obligations of managing directors for large exposures, and reporting requirements for large exposures. This is intended to implement the discontinuation of the previous reporting obligations and the associated adjustments in supervisory law.\n\nThe consultation runs until October 19, 2026. The changes will come into effect on December 30, 2026, the date on which the large exposure reporting obligations in the KWG are removed."
+        },
+        "url": "https://www.bafin.de/SharedDocs/Downloads/DE/Konsultation/2026/dl_kon_10_2026_entwurf_verordnung_anpassung_vorschriften_ba.html",
+        "imp": "medium"
+      },
+      {
+        "d": "12.10.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "eba.europa.eu",
+        "ti": {
+          "de": "EBA veröffentlicht finales technisches Paket für Berichts- und Säule-3-Offenlegungsrahmen 4.4",
+          "en": "EBA releases final technical package for reporting and Pillar 3 disclosure framework 4.4"
+        },
+        "sl": "the-eba-releases-the-final-technical-package-for-release-4-4-of-its-reporting-an",
+        "s": {
+          "de": "Die EBA hat das finale technische Paket für Version 4.4 ihres Berichts- und Säule-3-Offenlegungsrahmens veröffentlicht. Dieses Paket deckt die IFRS-18-Berichterstattung, ESG-Offenlegungen gemäß Säule 3 sowie weitere technische Anpassungen ab. Ziel ist es, die Berichterstattungskosten für Institute zu senken und die Einhaltung der Vorschriften zu erleichtern.\n\nDas Paket umfasst das Data Point Model (DPM), Validierungsregeln und XBRL-Taxonomien für neue oder geänderte Anforderungen. Dazu gehören aktualisierte Offenlegungspflichten zu ESG-Risiken, Eigenkapital und Schattenbanken sowie ein neues FINREP-Modul, das die IFRS-18-Anforderungen widerspiegelt. Auch technische Anpassungen für die Abwicklungsplanung, MREL-Entscheidungen und die Offenlegung gemäß Säule 3 sind enthalten, ebenso wie Korrekturen für die Liquiditätsberichterstattung von Drittlandzweigstellen und Vorlagen für die AMLA-Risikobewertung.\n\nDies ist die erste Phase der technischen Implementierung des 4.4-Rahmens; eine zweite Phase zur Vereinfachung der aufsichtsrechtlichen Berichterstattung wird Anfang 2027 erwartet. Das Paket berücksichtigt Rückmeldungen aus der Konsultation und enthält gezielte Verfeinerungen des Glossars im Rahmen des DPM 2.0. Die EBA hat zudem eine aktualisierte Liste bekannter DPM-Probleme und FAQs veröffentlicht, um die Implementierung zu unterstützen.",
+          "en": "The EBA has released the final technical package for version 4.4 of its reporting and Pillar 3 disclosure framework. This package covers IFRS 18 reporting, Pillar 3 ESG disclosures, and other technical amendments. The aim is to reduce institutions' reporting costs and facilitate their compliance.\n\nThe package includes the Data Point Model (DPM), validation rules, and XBRL taxonomies for new or amended requirements. These include updated disclosure requirements on ESG risks, equity, and shadow banking, as well as a new FINREP module reflecting IFRS 18 requirements. Technical amendments for resolution planning, MREL decisions, and Pillar 3 disclosures are also included, along with corrections for third-country branch liquidity reporting and templates for the AMLA risk assessment. \n\nThis is the first phase of the technical implementation of the 4.4 framework; a second phase for simplifying supervisory reporting is expected in early 2027. The package incorporates feedback from the consultation and includes targeted refinements to the DPM 2.0 glossary. The EBA has also published an updated list of known DPM issues and FAQs to support implementation."
+        },
+        "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-releases-final-technical-package-release-44-its-reporting-and-pillar-3-disclosure-framework",
+        "imp": "high"
+      },
+      {
+        "d": "09.10.2026",
+        "t": {
+          "de": "Q&A",
+          "en": "Q&A"
+        },
+        "src": "eba.europa.eu",
+        "ti": {
+          "de": "EBA Q&A zu COREP-Meldung „Other Countries“ (2026_7908)",
+          "en": "EBA Q&A on COREP Reporting of 'Other Countries' (2026_7908)"
+        },
+        "sl": "2026-7908-changes-between-dpm-4-0-and-dpm-4-2-an-error-has-occurred-while-perfor",
+        "s": {
+          "de": "Die EBA hat eine Frage bezüglich der Meldung von „Other Countries“ in COREP-Berichten beantwortet, insbesondere im Kontext von DPM 4.0 und DPM 4.2. Es wurde festgestellt, dass der Code „Other Countries“ in DPM 4.2 entfernt wurde, was zu Inkonsistenzen mit den ITS-Vorgaben führt. Diese besagen, dass „Other Countries“ zu melden ist, wenn kein einzelnes Land einen Schwellenwert von 20 % der Vermögenswerte/Verbindlichkeiten überschreitet.\n\nDie EBA bestätigt, dass das Fehlen des Eintrags „Other Countries“ in DPM 4.2 ein bekanntes Problem ist. Zur Wiederherstellung der Konsistenz zwischen DPM und ITS wird die entsprechende Unterkategorie in der nächsten Version, DPM v4.4 Phase 2, angepasst. Bis zur Implementierung dieser Korrektur sollen Institute die Spalte 0190 (Land) nicht melden, wenn kein einzelnes Land mehr als 20 % der zugrunde liegenden Engagements ausmacht. Überschreitet ein einzelnes Land den 20 %-Schwellenwert, ist dieses Land weiterhin in Spalte 0190 zu melden.\n\nDiese Regelung betrifft Kreditinstitute, die COREP-Meldungen gemäß CRR erstellen. Die temporäre Anweisung der EBA bietet eine Übergangslösung, um die Meldung von Ländern zu vermeiden, die das im ITS festgelegte Kriterium nicht erfüllen. Institute sollten die Veröffentlichung von DPM v4.4 Phase 2 abwarten, um die korrigierte Codeliste und die ITS-Anweisungen vollständig umzusetzen.",
+          "en": "The EBA has answered a question regarding the reporting of 'Other Countries' in COREP reports, specifically in the context of DPM 4.0 and DPM 4.2. It was noted that the 'Other Countries' code was removed in DPM 4.2, leading to inconsistencies with ITS requirements. These state that 'Other Countries' should be reported when no single country exceeds a 20% threshold of assets/liabilities.\n\nThe EBA confirms that the omission of the 'Other Countries' item in DPM 4.2 is a known issue. To restore consistency between DPM and ITS, the relevant sub-category will be amended in the next version, DPM v4.4 Phase 2. Until this correction is implemented, institutions should not report column 0190 (Country) where no individual country represents more than 20% of the underlying exposures. If an individual country exceeds the 20% threshold, that country should continue to be reported in column 0190.\n\nThis regulation affects credit institutions preparing COREP reports under CRR. The EBA's temporary instruction provides an interim solution to avoid reporting countries that do not meet the criteria specified in the ITS. Institutions should await the release of DPM v4.4 Phase 2 to fully implement the corrected code list and ITS instructions."
+        },
+        "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2026_7908",
+        "imp": "medium"
+      },
+      {
+        "d": "14.09.2026",
+        "t": {
+          "de": "Meldung",
+          "en": "News"
+        },
+        "src": "eba.europa.eu",
+        "ti": {
+          "de": "EBA veröffentlicht aktualisierte Liste der Validierungsregeln für Meldewesen-Frameworks",
+          "en": "The EBA publishes updated list of validation rules as part of its regular quarterly reporting frameworks update"
+        },
+        "sl": "the-eba-publishes-updated-list-of-validation-rules-as-part-of-its-regular-quarte",
+        "s": {
+          "de": "Die Europäische Bankenaufsichtsbehörde (EBA) hat eine aktualisierte Liste von Validierungsregeln für ihre Meldewesen-Frameworks veröffentlicht. Diese Aktualisierung erfolgt im Rahmen des vierteljährlichen Überprüfungsprozesses und identifiziert Regeln, die aufgrund von Ungenauigkeiten oder IT-Problemen deaktiviert oder reaktiviert wurden.\n\nZusätzlich hat die EBA ein kleines Validierungsregelpaket bereitgestellt, das ein Mikro-Taxonomiepaket und Skripte für die Aktualisierung der Data Point Model (DPM)-Validierungsregeln enthält. Diese Komponenten sind ab Version 4.0 für jede Aktualisierung der Validierungsregeln erforderlich und sollen konsistente Änderungen in der Taxonomie und im DPM gewährleisten.\n\nMit der Einführung von DPM 2.0 ab Version 4.0 sind Validierungsregeln direkt in die Taxonomie und das DPM integriert. Dies soll die Konsistenz der Implementierung durch meldende Institute verbessern, die Nachvollziehbarkeit von Änderungen erhöhen und zu einem effizienteren und harmonisierten Aufsichtsreporting beitragen. Zuständige Behörden werden darauf hingewiesen, dass Daten, die gemäß den ITS und Leitlinien übermittelt werden, nicht formell gegen deaktivierte Regeln validiert werden sollten.",
+          "en": "The European Banking Authority (EBA) has published an updated list of validation rules for its reporting frameworks. This update is part of the quarterly review process and identifies rules that have been deactivated due to inaccuracies or IT-related issues, or have been reactivated.\n\nIn addition, the EBA has released a small validation rules package, which includes a micro taxonomy package and Data Point Model (DPM) validation rules update scripts. These components are required from release 4.0 onwards for each validation rules update exercise and are intended to ensure consistent amendments to the rules in both the taxonomy and the DPM.\n\nWith the introduction of DPM 2.0 from release 4.0 onwards, validation rules are now embedded directly in both the taxonomy and the DPM. This aims to improve consistency in implementation by reporting institutions, enhance traceability of changes, and contribute to a more efficient and harmonised supervisory reporting process. Competent authorities are reminded that data submitted in accordance with the ITS and Guidelines should not be formally validated against deactivated rules."
+        },
+        "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-publishes-updated-list-validation-rules-part-its-regular-quarterly-reporting-frameworks-update",
+        "imp": "medium"
+      },
+      {
+        "d": "31.07.2026",
+        "t": {
+          "de": "Konsultation",
+          "en": "Consultation"
+        },
+        "src": "eba.europa.eu",
+        "ti": {
+          "de": "Konsultation der DPM Alliance zu DPM 2.1 und Metadaten-Namenskonventionen (EBA-ECB-EIOPA)",
+          "en": "DPM Alliance Consultation on DPM 2.1 and Metadata Naming Conventions (EBA-ECB-EIOPA)"
+        },
+        "sl": "the-eba-ecb-eiopa-data-point-model-alliance-consults-on-improvements-to-their-da",
+        "s": {
+          "de": "Die „Data Point Model Alliance“ von EBA, EZB und EIOPA konsultiert Verbesserungen an ihrem Metamodell für Datenwörterbücher, um das statistische und aufsichtsrechtliche Meldewesen besser zu unterstützen. Die neue Version DPM 2.1 soll die Integration des europäischen Meldewesens über alle regulatorischen Rahmenwerke im Finanzbereich hinweg fördern.\n\nDies soll die Komplexität reduzieren, die Datenqualität verbessern und die Meldewesen-Kosten senken. Insbesondere werden erweiterte Metadaten-Versionierung eingeführt und das Metamodell zur Aufnahme logischer Datenmodelle erweitert. Zudem werden Namenskonventionen für Metadaten veröffentlicht, um die Konsistenz über verschiedene Meldewesen-Rahmenwerke hinweg zu erhöhen.\n\nDie Konsultation läuft über zwei Monate, und Kommentare können bis zum 30. September 2026 eingereicht werden.",
+          "en": "The EBA-ECB-EIOPA “Data Point Model Alliance” is consulting on improvements to its data dictionary metamodel to better support statistical and supervisory reporting. The new version, DPM 2.1, aims to facilitate the integration of European reporting across all regulatory frameworks in the financial sector.\n\nThis initiative seeks to reduce complexity, improve data quality, and lower reporting costs. Specifically, it introduces enhanced metadata versioning and extends the metamodel to host logical data models. Additionally, naming conventions for metadata are being published to enhance consistency across regulatory reporting frameworks.\n\n The consultation is open for two months, and comments can be submitted until 30 September 2026."
+        },
+        "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-ecb-eiopa-data-point-model-alliance-consults-improvements-their-data-dictionary-metamodel-better",
+        "imp": "low"
+      },
+      {
+        "d": "24.07.2026",
+        "t": {
+          "de": "ITS",
+          "en": "ITS"
+        },
+        "src": "eba.europa.eu",
+        "ti": {
+          "de": "EBA konsultiert Entwurf des technischen Pakets 4.4 für Berichts- und Offenlegungsrahmen (IFRS 18, ESG, FRTB)",
+          "en": "EBA consults on draft technical package 4.4 for reporting and disclosure framework (IFRS 18, ESG, FRTB)"
+        },
+        "sl": "the-eba-seeks-feedback-on-the-4-4-draft-technical-package-of-its-reporting-and-d",
+        "s": {
+          "de": "Die EBA hat einen Entwurf des technischen Pakets 4.4 ihres Berichts- und Offenlegungsrahmens veröffentlicht. Dieser Entwurf umfasst die Berichterstattung nach IFRS 18, die Offenlegung von ESG-Risiken gemäß Säule 3 sowie weitere technische Anpassungen. Ziel ist es, den meldepflichtigen Instituten eine frühzeitige Vorbereitung auf die bevorstehenden Änderungen zu ermöglichen.\n\nDas Paket beinhaltet Validierungsregeln, das Data Point Model (DPM) und XBRL-Taxonomien. Es führt neue Berichtspflichten ein, darunter Änderungen der ITS zu Säule-3-Offenlegungen für ESG-Risiken, Eigenkapital und Schattenbanken (erster Referenzstichtag 31.12.2026), neue IFRS-18-konforme FINREP-Vorlagen (erster Referenzstichtag 31.03.2027) und die Integration von FRTB-bezogenen Offenlegungsvorlagen in das DPM (erster Referenzstichtag 31.03.2027). Zudem sind technische Anpassungen an DPM und Taxonomie für die Abwicklungsplanung, MREL-Entscheidungen und Säule-3-Offenlegungsvorlagen (erster Referenzstichtag 31.12.2026) sowie DPM und Taxonomie für AMLA-Eignungsvorlagen (erster Referenzstichtag 31.12.2026) enthalten.\n\nInteressenträger können bis zum 24. August 2026 Rückmeldungen zum Entwurf des technischen Pakets 4.4 und dem begleitenden Glossar einreichen. Die endgültige Veröffentlichung des technischen Pakets 4.4 ist für September 2026 geplant. Diese Veröffentlichung stellt Phase 1 der Version 4.4 dar; Phase 2 (4.4.1) wird weitere Themen aus dem Konsultationspapier zur Vereinfachung des Meldewesens umfassen.",
+          "en": "The EBA has published a draft technical package for version 4.4 of its reporting and disclosure framework. This draft covers IFRS 18 reporting, Pillar 3 ESG disclosures, and other technical amendments. The aim is to enable reporting entities to prepare early for the upcoming changes.\n\nThe package includes validation rules, the Data Point Model (DPM), and XBRL taxonomies. It introduces new reporting requirements, including amendments to the ITS on Pillar 3 disclosures for ESG risks, equity, and shadow banking (first reference date 31.12.2026), new IFRS 18-aligned FINREP templates (first reference date 31.03.2027), and the integration of FRTB-related disclosure templates into the DPM (first reference date 31.03.2027). Additionally, technical amendments to DPM and taxonomy for resolution planning, MREL decisions, and Pillar 3 disclosure templates (first reference date 31.12.2026), as well as DPM and taxonomy for AMLA eligibility templates (first reference date 31.12.2026), are included.\n\nStakeholders are invited to submit feedback on the draft technical package 4.4 and the accompanying glossary by 24 August 2026. The final publication of the technical package 4.4 is scheduled for September 2026. This release represents Phase 1 of version 4.4; Phase 2 (4.4.1) will include further topics from the consultation paper on the simplification of supervisory reporting."
+        },
+        "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-seeks-feedback-44-draft-technical-package-its-reporting-and-disclosure-framework",
+        "imp": "high"
+      },
+      {
+        "d": "09.07.2026",
+        "t": {
+          "de": "ITS",
+          "en": "ITS"
+        },
+        "src": "eba.europa.eu",
+        "ti": {
+          "de": "EBA veröffentlicht finales technisches Paket für Meldewesen 4.3 (TCB-Meldungen und AMLA-Risikobewertung)",
+          "en": "EBA releases final technical package for reporting framework 4.3 (TCB reporting and AMLA risk assessment)"
+        },
+        "sl": "the-eba-releases-the-final-technical-package-for-its-4-3-reporting-framework-to",
+        "s": {
+          "de": "Die Europäische Bankenaufsichtsbehörde (EBA) hat das finale technische Paket für die Version 4.3 ihres Meldewesens veröffentlicht. Dieses Paket implementiert neue Meldepflichten für Zweigstellen aus Drittländern (Third-Country Branches, TCBs) gemäß der Eigenkapitalrichtlinie (CRD) und unterstützt die Datenerhebung der Anti-Geldwäsche-Behörde (AMLA) zur Risikobewertung.\n\nDas technische Paket umfasst Standard-Spezifikationen wie Validierungsregeln, das Data Point Model (DPM) und XBRL-Taxonomien. Es dient der Umsetzung der finalen Entwürfe der technischen Durchführungsstandards (ITS) für TCBs und der AMLA-Risikobewertung, um direkt von der AMLA beaufsichtigte Verpflichtete zu identifizieren. Zusätzlich wurde eine neue Glossary Usage Exploration-Datei veröffentlicht, um die Nutzung des Meldewesens zu vereinfachen und die Interpretation der Meldepflichten zu erleichtern.\n\nFür die Meldepflichten der TCBs ist der erste Referenzstichtag der 31. März 2027. Für die AMLA-Risikobewertung ist der erste Referenzstichtag der 31. Dezember 2026. Die EBA behält sich vor, Ende September ein gezieltes Update („Hotfix“) herauszugeben, falls dringende Klärungen oder Anpassungen erforderlich sind.",
+          "en": "The European Banking Authority (EBA) has released the final technical package for version 4.3 of its reporting framework. This package implements new reporting requirements for Third-Country Branches (TCBs) under the Capital Requirements Directive (CRD) and supports the Anti-Money Laundering Authority's (AMLA) data collection for risk assessment.\n\nThe technical package includes standard specifications such as validation rules, the Data Point Model (DPM), and XBRL taxonomies. It facilitates the implementation of the final draft Implementing Technical Standards (ITS) for TCBs and AMLA's risk assessment reporting, aimed at identifying obliged entities under AMLA's direct supervision. Additionally, a new Glossary Usage Exploration file has been published to simplify the use of the reporting framework and aid in interpreting reporting requirements.\n\nFor TCB reporting obligations, the first reference date is 31 March 2027. For AMLA risk assessment reporting, the first reference date is 31 December 2026. The EBA may issue a targeted update (\"hotfix\") at the end of September if critical clarifications or adjustments are needed."
+        },
+        "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-releases-final-technical-package-its-43-reporting-framework-support-third-country-branches",
+        "imp": "high"
+      },
+      {
+        "d": "03.07.2026",
+        "t": {
+          "de": "Q&A",
+          "en": "Q&A"
+        },
+        "src": "eba.europa.eu",
+        "ti": {
+          "de": "Sektorale Klassifizierung von UK-Kreditinstituten für FINREP-Meldungen (EBA Q&A 2026_7843)",
+          "en": "Sectoral Classification of UK Credit Institutions for FINREP Reporting (EBA Q&A 2026_7843)"
+        },
+        "sl": "sectoral-classification-of-uk-credit-institutions",
+        "s": {
+          "de": "Die EBA klärt die sektorale Klassifizierung von Kreditinstituten aus dem Vereinigten Königreich für FINREP-Meldungen. Gemäß der FINREP-Definition in Anhang V. Teil 1.42(c) der Verordnung (EU) 2024/1623 werden Kreditinstitute basierend auf ihren wirtschaftlichen Aktivitäten definiert, nicht auf ihrer Unterstellung unter die CRR/CRD-Rahmenwerke. Dies bedeutet, dass auch Institute aus Drittländern, die nicht dem CRR/CRD-Rahmen unterliegen, unter diese Definition fallen können.\n\nFür die Großkredite-Meldung (C 27.00) wird auf die FINREP-Definition in Anhang V, Teil 1, Absatz 42 verwiesen, um den Sektor des Kontrahenten zu melden. Dies erfordert eine konsistente Aufschlüsselung der Kontrahenten in beiden Meldewesen. Die Einstufung von UK-Banken als Kreditinstitute in FINREP erfolgt somit nach einem funktionalen Ansatz, unabhängig von ihrem Drittlandstatus.\n\nDie EBA betont, dass die Definition von Kreditinstituten in FINREP auf den wirtschaftlichen Aktivitäten basiert und nicht auf der Anwendung des CRR/CRD-Rahmens. Dies ermöglicht es, Drittlandinstitute, einschließlich solcher aus dem Vereinigten Königreich, als Kreditinstitute zu klassifizieren, auch wenn sie nicht den EU-Vorschriften unterliegen.",
+          "en": "The EBA clarifies the sectoral classification of UK credit institutions for FINREP reporting. According to the FINREP definition in Annex V. Part 1.42(c) of Regulation (EU) 2024/1623, credit institutions are defined based on their economic activities, not on their subjection to the CRR/CRD frameworks. This means that third-country institutions not subject to the CRR/CRD framework can also fall under this definition.\n\nFor large exposures reporting (C 27.00), reference is made to the FINREP definition in Annex V, Part 1, paragraph 42, to report the counterparty's sector. This requires a consistent breakdown of counterparties in both reporting frameworks. The classification of UK banks as credit institutions in FINREP is thus based on a functional approach, regardless of their third-country status.\n\n The EBA emphasizes that the definition of credit institutions in FINREP is based on economic activities and not on the application of the CRR/CRD framework. This allows third-country institutions, including those from the United Kingdom, to be classified as credit institutions, even if they are not subject to EU regulations."
+        },
+        "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2026_7843",
+        "imp": "low",
+        "refnum": "2026_7843"
+      },
+      {
+        "d": "15.07.2019",
+        "t": {
+          "de": "Konsultation",
+          "en": "Consultation"
+        },
+        "src": "bafin.de",
+        "ti": {
+          "de": "Konsultation 15/2019 (BA) – Änderung der Finanz- und Risikotragfähigkeitsinformationenverordnung (FinaRisikoV)",
+          "en": "Konsultation 15/2019 (BA) – Änderung der Finanz- und Risikotragfähigkeitsinformationenverordnung (FinaRisikoV)"
+        },
+        "sl": "konsultation-15-2019-ba-aenderung-der-finanz-und-risikotragfaehigkeitsinformatio",
+        "s": {
+          "de": "Die BaFin konsultiert die Dritte Verordnung zur Änderung der Finanz- und Risikotragfähigkeitsinformationenverordnung (FinaRisikoV). Ziel ist die Umsetzung zweier EBA-Leitlinien in nationales Recht.\n\nKonkret werden die FinaRisikoV um zwei neue Meldevordrucke für Informationen zum Internal Capital Adequacy Process (ICAAP) und Internal Liquidity Adequacy Assessment Process (ILAAP) erweitert. Zudem werden weitere Informationen zu Zinsschockszenarien im Rahmen der Leitlinien zum Zinsänderungsrisiko im Anlagebuch abgefragt. Die BaFin nutzt die Änderung auch zur Vereinheitlichung von Einreichungsstichtagen und zur Effizienzsteigerung des Meldeprozesses durch Aufhebung nicht mehr benötigter Meldefelder.\n\nDie Änderungen betreffen Kreditinstitute, die der Aufsicht der BaFin unterliegen und ICAAP/ILAAP-Informationen sowie Daten zum Zinsänderungsrisiko im Anlagebuch melden müssen. Die Konsultationsfrist endet am 31. August 2019.",
+          "en": "BaFin is consulting on the Third Ordinance Amending the Financial and Risk-Bearing Capacity Information Ordinance (FinaRisikoV). The aim is to implement two EBA guidelines into national law.\n\nSpecifically, the FinaRisikoV will be expanded to include two new reporting forms for information on the Internal Capital Adequacy Process (ICAAP) and Internal Liquidity Adequacy Assessment Process (ILAAP). Furthermore, additional information on interest rate shock scenarios will be requested as part of the guidelines on interest rate risk in the banking book. BaFin is also using this amendment to standardize submission deadlines and to improve the efficiency of the reporting process by removing reporting fields that are no longer required.\n\nThese changes affect credit institutions subject to BaFin supervision that are required to report ICAAP/ILAAP information and data on interest rate risk in the banking book. The consultation period ends on August 31, 2019."
+        },
+        "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Konsultation/2019/kon_15_19_BA_FinaRisikoV.html",
+        "imp": "medium",
+        "refnum": "Konsultation 15/2019"
       }
     ],
     "ukmortgage": [
@@ -3815,276 +4104,6 @@
             "d": "03.08.2026"
           }
         ]
-      }
-    ],
-    "itsrep": [
-      {
-        "d": "17.12.2026",
-        "t": {
-          "de": "Gesetz",
-          "en": "Law"
-        },
-        "src": "recht.bund.de",
-        "ti": {
-          "de": "Verordnung zur Anpassung bankaufsichtlicher Vorschriften nach Ende des Millionenkreditmeldewesens",
-          "en": "Ordinance adjusting banking supervisory provisions after discontinuation of Millionenkredit reporting under the KWG"
-        },
-        "sl": "verordnung-zur-anpassung-bankaufsichtlicher-vorschriften-nach-einstellung-des-mi",
-        "s": {
-          "de": "Im Bundesgesetzblatt wurde die Verordnung zur Anpassung bankaufsichtlicher Vorschriften nach Einstellung des Millionenkreditmeldewesens nach dem Kreditwesengesetz veröffentlicht (BGBl. 2026 I Nr. 384, Ausfertigung 10.12.2026, Veröffentlichung 17.12.2026). Federführend ist das Bundesministerium der Finanzen; als Sachgebiet ist \"Aufsichtsrechtliche Vorschriften\" angegeben. Der vorliegende Auszug enthält nur die Metadaten der Verkündung, nicht aber den Regelungstext.\n\nZu den konkreten Anpassungen, zum betroffenen Adressatenkreis und zu einem Inkrafttreten lassen sich aus dem Auszug keine Angaben entnehmen. Der Regelungstext liegt als PDF zum Download vor.",
-          "en": "The Ordinance on the adjustment of banking supervisory provisions following the discontinuation of the large exposure (Millionenkredit) reporting under the German Banking Act was published in the Federal Law Gazette (BGBl. 2026 I No. 384, executed 10.12.2026, published 17.12.2026). The Federal Ministry of Finance is the lead ministry; the subject area is given as \"supervisory provisions\". The excerpt contains only the publication metadata, not the operative text.\n\nThe excerpt gives no details on the specific adjustments, the institutions affected, or the entry into force. The operative text is available for download as a PDF."
-        },
-        "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/384",
-        "imp": "high"
-      },
-      {
-        "d": "20.11.2026",
-        "t": {
-          "de": "Q&A",
-          "en": "Q&A"
-        },
-        "src": "eba.europa.eu",
-        "ti": {
-          "de": "FINREP: Geografische Aufschlüsselung bei Geschäften mit Zweigstellen (Q&A 2026_7976)",
-          "en": "FINREP: Geographical breakdown for transactions with branches (Q&A 2026_7976)"
-        },
-        "sl": "2026-7976-finrep-template-f-20-04",
-        "s": {
-          "de": "Die EBA hat eine Frage zur geografischen Aufschlüsselung von FINREP-Meldungen (F 20.04) beantwortet, wenn Geschäfte mit einer ausländischen Zweigstelle getätigt werden. Es ging um die Frage, ob das Land der Zweigstelle oder das Land des Hauptsitzes des Mutterinstituts maßgeblich ist.\n\nGemäß der Antwort der EBA ist für die FINREP-Meldung F 20.04 das Land des Hauptsitzes der juristischen Person des Geschäftspartners maßgeblich, da eine Zweigstelle keine eigenständige juristische Einheit ist. Im genannten Beispiel einer schwedischen Bank, die Geschäfte mit einer schwedischen Zweigstelle einer dänischen Bank tätigt, ist die Exposition gegenüber Dänemark zu melden. Für die FINREP-Meldungen F 20.01 bis F 20.03 gilt hingegen der Standort der Aktivitäten, also das Land der Zweigstelle.\n\nDies ist relevant für alle Institute, die FINREP-Meldungen gemäß der CRR erstellen müssen und grenzüberschreitende Geschäfte mit Zweigstellen tätigen. Die Klarstellung hilft bei der korrekten Zuordnung von Expositionen nach geografischer Lage des Geschäftspartners.",
-          "en": "The EBA has answered a question regarding the geographical breakdown of FINREP reports (F 20.04) when doing business with a foreign branch. The question was whether the country of the branch or the country of the head office of the parent institution is decisive.\n\nAccording to the EBA's answer, for FINREP report F 20.04, the country of residence of the legal entity's head office is decisive, as a branch is not considered a separate legal entity. In the example given of a Swedish bank doing business with a Swedish branch of a Danish bank, the exposure should be reported as being to Denmark. For FINREP reports F 20.01 to F 20.03, however, the location of the activities, i.e., the country of the branch, applies.\n\nThis is relevant for all institutions that are required to submit FINREP reports under the CRR and conduct cross-border business with branches. The clarification helps in the correct allocation of exposures by geographical location of the counterparty."
-        },
-        "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2026_7976",
-        "imp": "low"
-      },
-      {
-        "d": "20.11.2026",
-        "t": {
-          "de": "Q&A",
-          "en": "Q&A"
-        },
-        "src": "eba.europa.eu",
-        "ti": {
-          "de": "FINREP: Meldung von FVOCI-Eigenkapitalinstrumenten (Q&A 2026_7978)",
-          "en": "FINREP: Reporting of FVOCI Equity Instruments (Q&A 2026_7978)"
-        },
-        "sl": "2026-7978-supervisory-reporting-finrep",
-        "s": {
-          "de": "Die EBA hat eine Frage zur Meldung von Eigenkapitalinstrumenten, die zum beizulegenden Zeitwert über das sonstige Ergebnis (FVOCI) bewertet werden, im FINREP-Meldeformular F 46.00 beantwortet. Konkret ging es um die Frage, wie die Übertragung des kumulierten sonstigen Ergebnisses (OCI) bei der Ausbuchung dieser Instrumente zu behandeln ist.\n\nDie EBA stellt klar, dass die Übertragung des kumulierten OCI bei der Ausbuchung von FVOCI-Eigenkapitalinstrumenten in der Zelle für „einbehaltene Gewinne“ (Retained earnings) im Formular F 46.00 zu melden ist. Dies soll einen harmonisierten Ansatz für die Berichterstattung fördern, auch wenn Institute in ihren öffentlichen Abschlüssen andere Darstellungen verwenden können.\n\nDiese Klarstellung ist für Kreditinstitute relevant, die FVOCI-Eigenkapitalinstrumente halten und diese im Rahmen des FINREP-Meldewesens berichten müssen. Sie präzisiert die korrekte Zuordnung von Eigenkapitalbewegungen und trägt zur Konsistenz der aufsichtsrechtlichen Meldungen bei.",
-          "en": "The EBA has answered a question regarding the reporting of equity instruments designated at fair value through other comprehensive income (FVOCI) in FINREP template F 46.00. Specifically, the question concerned how to treat the transfer of accumulated other comprehensive income (OCI) upon derecognition of these instruments.\n\nThe EBA clarifies that the transfer of accumulated OCI upon derecognition of FVOCI equity instruments should be reported in the cell corresponding to “Retained earnings” in template F 46.00. This aims to promote a harmonised approach for reporting, even though institutions may use alternative representations in their public financial statements.\n\nThis clarification is relevant for credit institutions that hold FVOCI equity instruments and are required to report them under FINREP. It specifies the correct allocation of equity movements and contributes to the consistency of supervisory reporting."
-        },
-        "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2026_7978",
-        "imp": "low"
-      },
-      {
-        "d": "20.11.2026",
-        "t": {
-          "de": "Q&A",
-          "en": "Q&A"
-        },
-        "src": "eba.europa.eu",
-        "ti": {
-          "de": "FINREP: Meldung von Verwahr- und Depotvermögen (Q&A 2026_8014)",
-          "en": "FINREP: Reporting of Assets under Custody and Depositary (Q&A 2026_8014)"
-        },
-        "sl": "2026-8014-finrep-f22-01-row-0080-column-0010-f22-02-row-0060-column-0010",
-        "s": {
-          "de": "Die EBA hat eine Q&A zur Meldung von Verwahr- und Depotvermögen in den FINREP-Templates F 22.01 und F 22.02 veröffentlicht. Sie präzisiert, welche Vermögenswerte und Dienstleistungen in diesen Templates zu berücksichtigen sind.\n\nDemnach sind alle Verwahr- und Depotdienstleistungen, die von der meldenden Institution selbst erbracht oder an Unterverwahrer delegiert werden, in den Templates F22 zu melden. Dies gilt unabhängig von der Art der zugrunde liegenden Vermögenswerte. Die EBA stellt klar, dass auch Gebühren- und Provisionserträge sowie -aufwendungen aus Finanzinstrumenten, die nicht zum beizulegenden Zeitwert über die Gewinn- und Verlustrechnung bewertet werden, in F22 zu erfassen sind, sofern sie nicht in die Berechnung des Effektivzinses einfließen.\n\nDie Q&A richtet sich an Kreditinstitute, die Verwahr- und Depotdienstleistungen erbringen. Sie bietet wichtige Klarstellungen für die korrekte FINREP-Meldung dieser Vermögenswerte und der damit verbundenen Erträge und Aufwendungen gemäß CRR und den ITS zur aufsichtsrechtlichen Berichterstattung.",
-          "en": "The EBA has published a Q&A on the reporting of assets under custody and depositary in FINREP templates F 22.01 and F 22.02. It specifies which assets and services are to be included in these templates.\n\nAccordingly, all custody and depositary services provided by the reporting institution itself or entrusted to sub-custodians must be reported in templates F22. This applies regardless of the type of underlying assets. The EBA clarifies that fee and commission income and expenses arising from financial instruments not measured at fair value through profit or loss are also to be included in F22, unless they are part of the effective interest rate calculation.\n\nThe Q&A is aimed at credit institutions that provide custody and depositary services. It provides important clarifications for the correct FINREP reporting of these assets and related income and expenses in accordance with the CRR and the ITS on supervisory reporting."
-        },
-        "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2026_8014",
-        "imp": "low"
-      },
-      {
-        "d": "06.11.2026",
-        "t": {
-          "de": "Meldung",
-          "en": "News"
-        },
-        "src": "eba.europa.eu",
-        "ti": {
-          "de": "EBA vereinfacht aufsichtsrechtliches Meldewesen und verlängert Umsetzungsfristen",
-          "en": "EBA simplifies supervisory reporting and extends implementation timelines"
-        },
-        "sl": "the-eba-outlines-next-steps-on-supervisory-reporting-simplification-and-extends",
-        "s": {
-          "de": "Die EBA verlängert nach Abschluss der Konsultation die Umsetzungsfristen für das vereinfachte aufsichtliche Meldewesen: Neue Anforderungen gelten erstmals zum Meldestichtag Dezember 2027, die Bereiche Liquidität, Asset Encumbrance, aufsichtliches Benchmarking und ESG erst ab Dezember 2028. Den Abschlussbericht zu den ITS will die EBA im Dezember 2026 vorlegen; Institute sollten ihre Umsetzungsplanung im Meldewesen daran ausrichten.\n\nZu den wesentlichen Änderungen gehören eine weitere Vereinfachung der Meldebögen, eine stärkere Proportionalität, präzisere Anweisungen, reduzierte Meldefrequenzen und eine engere Abstimmung mit den Offenlegungspflichten. Dies umfasst eine Reduzierung der Meldepflichten für Sicherheiten, Stresstests und ESG-bezogene Daten sowie die Integration von Kreditrisiko- und IFRS-9-Benchmarking-Meldungen in das aufsichtsrechtliche Meldewesen. Auch die Meldung von operationellen Verlusten wird vereinfacht und ein spezielles Modul für Stresstest-Meldungen eingeführt.\n\nDie EBA wird den Abschlussbericht zu den Entwürfen der technischen Durchführungsstandards (ITS) im Dezember 2026 veröffentlichen. Die erste Referenzperiode für neue Anforderungen wird auf Dezember 2027 verschoben, und bestimmte Meldebereiche wie Liquidität, Vermögensbelastung, aufsichtsrechtliches Benchmarking und ESG-Meldungen werden bis Dezember 2028 aufgeschoben. Im Übergangszeitraum sind bestehende Vorgaben für IFRS-18, FRTB, operationelle Risikoverluste und aufsichtsrechtliches Benchmarking weiterhin zu beachten.",
-          "en": "Following its consultation, the EBA is extending the implementation timelines for simplified supervisory reporting: new requirements will first apply from the December 2027 reference date, while liquidity, asset encumbrance, supervisory benchmarking and ESG reporting are deferred until December 2028. The EBA plans to publish the final report on the ITS in December 2026; institutions should align their reporting implementation plans accordingly.\n\nKey changes include further simplification of reporting templates, greater proportionality, clarified instructions, reduced reporting frequencies, and closer alignment with disclosure requirements. This encompasses a reduction in collateral reporting, stress testing, and ESG-related reporting, as well as the integration of credit risk and IFRS 9 benchmarking reporting into the supervisory reporting framework. Operational risk loss reporting will also be simplified, and a dedicated stress-testing reporting module will be introduced.\n\nThe EBA will publish the final report on the draft Implementing Technical Standards (ITS) package in December 2026. The first reference date for new requirements is postponed to December 2027, with selected reporting areas such as liquidity, asset encumbrance, supervisory benchmarking, and ESG reporting deferred until December 2028. During the transition period, existing requirements for IFRS-18, FRTB, operational risk losses, and supervisory benchmarking must continue to be observed."
-        },
-        "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-outlines-next-steps-supervisory-reporting-simplification-and-extends-implementation-timelines",
-        "imp": "high"
-      },
-      {
-        "d": "19.10.2026",
-        "t": {
-          "de": "Konsultation",
-          "en": "Consultation"
-        },
-        "src": "bafin.de",
-        "ti": {
-          "de": "Anpassung von Verordnungen nach Wegfall des Millionenkreditmeldewesens (Konsultation 10/2026)",
-          "en": "Adjustment of Regulations Following Discontinuation of Million Loan Reporting (Consultation 10/2026)"
-        },
-        "sl": "konsultation-10-2026-entwurf-der-verordnung-zur-anpassung-verordnungsrechtlicher",
-        "s": {
-          "de": "Dieser Konsultationsentwurf der BaFin passt verschiedene Verordnungen an, nachdem das Millionenkreditmeldewesen nach § 14 KWG zum 30. Dezember 2026 entfällt. Die Großkredit- und Millionenkreditverordnung (GroMiKV) wird aufgehoben und durch eine neue Großkreditverordnung (GroKV) ersetzt. Zudem werden weitere Verordnungen, die auf das Millionenkreditmeldewesen Bezug nehmen, geändert oder aufgehoben.\n\nDie Änderungen betreffen insbesondere Institute, die bisher Millionenkreditmeldungen abgeben mussten. Die neue GroKV regelt Ausnahmen von der Obergrenze für Großkredite nach Art. 395 Abs. 1 CRR, Beschlussfassungspflichten der Geschäftsleiter bei Großkrediten und Meldungen zu Großkrediten. Dies soll den Wegfall der bisherigen Meldepflichten und die damit verbundenen Anpassungen im Aufsichtsrecht umsetzen.\n\nDie Konsultation läuft bis zum 19.10.2026. Die Änderungen treten mit Wirkung zum 30. Dezember 2026 in Kraft, dem Zeitpunkt der Streichung der Millionenkreditmeldepflichten im KWG.",
-          "en": "This BaFin consultation draft adapts various regulations following the discontinuation of the large exposure reporting requirement under Section 14 KWG as of December 30, 2026. The Large Exposure and Million Loan Regulation (GroMiKV) will be repealed and replaced by a new Large Exposure Regulation (GroKV). In addition, other regulations referring to the large exposure reporting system will be amended or repealed.\n\nThe changes primarily affect institutions that previously had to submit large exposure reports. The new GroKV regulates exemptions from the large exposure limit according to Art. 395 (1) CRR, decision-making obligations of managing directors for large exposures, and reporting requirements for large exposures. This is intended to implement the discontinuation of the previous reporting obligations and the associated adjustments in supervisory law.\n\nThe consultation runs until October 19, 2026. The changes will come into effect on December 30, 2026, the date on which the large exposure reporting obligations in the KWG are removed."
-        },
-        "url": "https://www.bafin.de/SharedDocs/Downloads/DE/Konsultation/2026/dl_kon_10_2026_entwurf_verordnung_anpassung_vorschriften_ba.html",
-        "imp": "medium"
-      },
-      {
-        "d": "12.10.2026",
-        "t": {
-          "de": "Meldung",
-          "en": "News"
-        },
-        "src": "eba.europa.eu",
-        "ti": {
-          "de": "EBA veröffentlicht finales technisches Paket für Berichts- und Säule-3-Offenlegungsrahmen 4.4",
-          "en": "EBA releases final technical package for reporting and Pillar 3 disclosure framework 4.4"
-        },
-        "sl": "the-eba-releases-the-final-technical-package-for-release-4-4-of-its-reporting-an",
-        "s": {
-          "de": "Die EBA hat das finale technische Paket für Version 4.4 ihres Berichts- und Säule-3-Offenlegungsrahmens veröffentlicht. Dieses Paket deckt die IFRS-18-Berichterstattung, ESG-Offenlegungen gemäß Säule 3 sowie weitere technische Anpassungen ab. Ziel ist es, die Berichterstattungskosten für Institute zu senken und die Einhaltung der Vorschriften zu erleichtern.\n\nDas Paket umfasst das Data Point Model (DPM), Validierungsregeln und XBRL-Taxonomien für neue oder geänderte Anforderungen. Dazu gehören aktualisierte Offenlegungspflichten zu ESG-Risiken, Eigenkapital und Schattenbanken sowie ein neues FINREP-Modul, das die IFRS-18-Anforderungen widerspiegelt. Auch technische Anpassungen für die Abwicklungsplanung, MREL-Entscheidungen und die Offenlegung gemäß Säule 3 sind enthalten, ebenso wie Korrekturen für die Liquiditätsberichterstattung von Drittlandzweigstellen und Vorlagen für die AMLA-Risikobewertung.\n\nDies ist die erste Phase der technischen Implementierung des 4.4-Rahmens; eine zweite Phase zur Vereinfachung der aufsichtsrechtlichen Berichterstattung wird Anfang 2027 erwartet. Das Paket berücksichtigt Rückmeldungen aus der Konsultation und enthält gezielte Verfeinerungen des Glossars im Rahmen des DPM 2.0. Die EBA hat zudem eine aktualisierte Liste bekannter DPM-Probleme und FAQs veröffentlicht, um die Implementierung zu unterstützen.",
-          "en": "The EBA has released the final technical package for version 4.4 of its reporting and Pillar 3 disclosure framework. This package covers IFRS 18 reporting, Pillar 3 ESG disclosures, and other technical amendments. The aim is to reduce institutions' reporting costs and facilitate their compliance.\n\nThe package includes the Data Point Model (DPM), validation rules, and XBRL taxonomies for new or amended requirements. These include updated disclosure requirements on ESG risks, equity, and shadow banking, as well as a new FINREP module reflecting IFRS 18 requirements. Technical amendments for resolution planning, MREL decisions, and Pillar 3 disclosures are also included, along with corrections for third-country branch liquidity reporting and templates for the AMLA risk assessment. \n\nThis is the first phase of the technical implementation of the 4.4 framework; a second phase for simplifying supervisory reporting is expected in early 2027. The package incorporates feedback from the consultation and includes targeted refinements to the DPM 2.0 glossary. The EBA has also published an updated list of known DPM issues and FAQs to support implementation."
-        },
-        "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-releases-final-technical-package-release-44-its-reporting-and-pillar-3-disclosure-framework",
-        "imp": "high"
-      },
-      {
-        "d": "09.10.2026",
-        "t": {
-          "de": "Q&A",
-          "en": "Q&A"
-        },
-        "src": "eba.europa.eu",
-        "ti": {
-          "de": "EBA Q&A zu COREP-Meldung „Other Countries“ (2026_7908)",
-          "en": "EBA Q&A on COREP Reporting of 'Other Countries' (2026_7908)"
-        },
-        "sl": "2026-7908-changes-between-dpm-4-0-and-dpm-4-2-an-error-has-occurred-while-perfor",
-        "s": {
-          "de": "Die EBA hat eine Frage bezüglich der Meldung von „Other Countries“ in COREP-Berichten beantwortet, insbesondere im Kontext von DPM 4.0 und DPM 4.2. Es wurde festgestellt, dass der Code „Other Countries“ in DPM 4.2 entfernt wurde, was zu Inkonsistenzen mit den ITS-Vorgaben führt. Diese besagen, dass „Other Countries“ zu melden ist, wenn kein einzelnes Land einen Schwellenwert von 20 % der Vermögenswerte/Verbindlichkeiten überschreitet.\n\nDie EBA bestätigt, dass das Fehlen des Eintrags „Other Countries“ in DPM 4.2 ein bekanntes Problem ist. Zur Wiederherstellung der Konsistenz zwischen DPM und ITS wird die entsprechende Unterkategorie in der nächsten Version, DPM v4.4 Phase 2, angepasst. Bis zur Implementierung dieser Korrektur sollen Institute die Spalte 0190 (Land) nicht melden, wenn kein einzelnes Land mehr als 20 % der zugrunde liegenden Engagements ausmacht. Überschreitet ein einzelnes Land den 20 %-Schwellenwert, ist dieses Land weiterhin in Spalte 0190 zu melden.\n\nDiese Regelung betrifft Kreditinstitute, die COREP-Meldungen gemäß CRR erstellen. Die temporäre Anweisung der EBA bietet eine Übergangslösung, um die Meldung von Ländern zu vermeiden, die das im ITS festgelegte Kriterium nicht erfüllen. Institute sollten die Veröffentlichung von DPM v4.4 Phase 2 abwarten, um die korrigierte Codeliste und die ITS-Anweisungen vollständig umzusetzen.",
-          "en": "The EBA has answered a question regarding the reporting of 'Other Countries' in COREP reports, specifically in the context of DPM 4.0 and DPM 4.2. It was noted that the 'Other Countries' code was removed in DPM 4.2, leading to inconsistencies with ITS requirements. These state that 'Other Countries' should be reported when no single country exceeds a 20% threshold of assets/liabilities.\n\nThe EBA confirms that the omission of the 'Other Countries' item in DPM 4.2 is a known issue. To restore consistency between DPM and ITS, the relevant sub-category will be amended in the next version, DPM v4.4 Phase 2. Until this correction is implemented, institutions should not report column 0190 (Country) where no individual country represents more than 20% of the underlying exposures. If an individual country exceeds the 20% threshold, that country should continue to be reported in column 0190.\n\nThis regulation affects credit institutions preparing COREP reports under CRR. The EBA's temporary instruction provides an interim solution to avoid reporting countries that do not meet the criteria specified in the ITS. Institutions should await the release of DPM v4.4 Phase 2 to fully implement the corrected code list and ITS instructions."
-        },
-        "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2026_7908",
-        "imp": "medium"
-      },
-      {
-        "d": "14.09.2026",
-        "t": {
-          "de": "Meldung",
-          "en": "News"
-        },
-        "src": "eba.europa.eu",
-        "ti": {
-          "de": "EBA veröffentlicht aktualisierte Liste der Validierungsregeln für Meldewesen-Frameworks",
-          "en": "The EBA publishes updated list of validation rules as part of its regular quarterly reporting frameworks update"
-        },
-        "sl": "the-eba-publishes-updated-list-of-validation-rules-as-part-of-its-regular-quarte",
-        "s": {
-          "de": "Die Europäische Bankenaufsichtsbehörde (EBA) hat eine aktualisierte Liste von Validierungsregeln für ihre Meldewesen-Frameworks veröffentlicht. Diese Aktualisierung erfolgt im Rahmen des vierteljährlichen Überprüfungsprozesses und identifiziert Regeln, die aufgrund von Ungenauigkeiten oder IT-Problemen deaktiviert oder reaktiviert wurden.\n\nZusätzlich hat die EBA ein kleines Validierungsregelpaket bereitgestellt, das ein Mikro-Taxonomiepaket und Skripte für die Aktualisierung der Data Point Model (DPM)-Validierungsregeln enthält. Diese Komponenten sind ab Version 4.0 für jede Aktualisierung der Validierungsregeln erforderlich und sollen konsistente Änderungen in der Taxonomie und im DPM gewährleisten.\n\nMit der Einführung von DPM 2.0 ab Version 4.0 sind Validierungsregeln direkt in die Taxonomie und das DPM integriert. Dies soll die Konsistenz der Implementierung durch meldende Institute verbessern, die Nachvollziehbarkeit von Änderungen erhöhen und zu einem effizienteren und harmonisierten Aufsichtsreporting beitragen. Zuständige Behörden werden darauf hingewiesen, dass Daten, die gemäß den ITS und Leitlinien übermittelt werden, nicht formell gegen deaktivierte Regeln validiert werden sollten.",
-          "en": "The European Banking Authority (EBA) has published an updated list of validation rules for its reporting frameworks. This update is part of the quarterly review process and identifies rules that have been deactivated due to inaccuracies or IT-related issues, or have been reactivated.\n\nIn addition, the EBA has released a small validation rules package, which includes a micro taxonomy package and Data Point Model (DPM) validation rules update scripts. These components are required from release 4.0 onwards for each validation rules update exercise and are intended to ensure consistent amendments to the rules in both the taxonomy and the DPM.\n\nWith the introduction of DPM 2.0 from release 4.0 onwards, validation rules are now embedded directly in both the taxonomy and the DPM. This aims to improve consistency in implementation by reporting institutions, enhance traceability of changes, and contribute to a more efficient and harmonised supervisory reporting process. Competent authorities are reminded that data submitted in accordance with the ITS and Guidelines should not be formally validated against deactivated rules."
-        },
-        "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-publishes-updated-list-validation-rules-part-its-regular-quarterly-reporting-frameworks-update",
-        "imp": "medium"
-      },
-      {
-        "d": "31.07.2026",
-        "t": {
-          "de": "Konsultation",
-          "en": "Consultation"
-        },
-        "src": "eba.europa.eu",
-        "ti": {
-          "de": "Konsultation der DPM Alliance zu DPM 2.1 und Metadaten-Namenskonventionen (EBA-ECB-EIOPA)",
-          "en": "DPM Alliance Consultation on DPM 2.1 and Metadata Naming Conventions (EBA-ECB-EIOPA)"
-        },
-        "sl": "the-eba-ecb-eiopa-data-point-model-alliance-consults-on-improvements-to-their-da",
-        "s": {
-          "de": "Die „Data Point Model Alliance“ von EBA, EZB und EIOPA konsultiert Verbesserungen an ihrem Metamodell für Datenwörterbücher, um das statistische und aufsichtsrechtliche Meldewesen besser zu unterstützen. Die neue Version DPM 2.1 soll die Integration des europäischen Meldewesens über alle regulatorischen Rahmenwerke im Finanzbereich hinweg fördern.\n\nDies soll die Komplexität reduzieren, die Datenqualität verbessern und die Meldewesen-Kosten senken. Insbesondere werden erweiterte Metadaten-Versionierung eingeführt und das Metamodell zur Aufnahme logischer Datenmodelle erweitert. Zudem werden Namenskonventionen für Metadaten veröffentlicht, um die Konsistenz über verschiedene Meldewesen-Rahmenwerke hinweg zu erhöhen.\n\nDie Konsultation läuft über zwei Monate, und Kommentare können bis zum 30. September 2026 eingereicht werden.",
-          "en": "The EBA-ECB-EIOPA “Data Point Model Alliance” is consulting on improvements to its data dictionary metamodel to better support statistical and supervisory reporting. The new version, DPM 2.1, aims to facilitate the integration of European reporting across all regulatory frameworks in the financial sector.\n\nThis initiative seeks to reduce complexity, improve data quality, and lower reporting costs. Specifically, it introduces enhanced metadata versioning and extends the metamodel to host logical data models. Additionally, naming conventions for metadata are being published to enhance consistency across regulatory reporting frameworks.\n\n The consultation is open for two months, and comments can be submitted until 30 September 2026."
-        },
-        "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-ecb-eiopa-data-point-model-alliance-consults-improvements-their-data-dictionary-metamodel-better",
-        "imp": "low"
-      },
-      {
-        "d": "24.07.2026",
-        "t": {
-          "de": "ITS",
-          "en": "ITS"
-        },
-        "src": "eba.europa.eu",
-        "ti": {
-          "de": "EBA konsultiert Entwurf des technischen Pakets 4.4 für Berichts- und Offenlegungsrahmen (IFRS 18, ESG, FRTB)",
-          "en": "EBA consults on draft technical package 4.4 for reporting and disclosure framework (IFRS 18, ESG, FRTB)"
-        },
-        "sl": "the-eba-seeks-feedback-on-the-4-4-draft-technical-package-of-its-reporting-and-d",
-        "s": {
-          "de": "Die EBA hat einen Entwurf des technischen Pakets 4.4 ihres Berichts- und Offenlegungsrahmens veröffentlicht. Dieser Entwurf umfasst die Berichterstattung nach IFRS 18, die Offenlegung von ESG-Risiken gemäß Säule 3 sowie weitere technische Anpassungen. Ziel ist es, den meldepflichtigen Instituten eine frühzeitige Vorbereitung auf die bevorstehenden Änderungen zu ermöglichen.\n\nDas Paket beinhaltet Validierungsregeln, das Data Point Model (DPM) und XBRL-Taxonomien. Es führt neue Berichtspflichten ein, darunter Änderungen der ITS zu Säule-3-Offenlegungen für ESG-Risiken, Eigenkapital und Schattenbanken (erster Referenzstichtag 31.12.2026), neue IFRS-18-konforme FINREP-Vorlagen (erster Referenzstichtag 31.03.2027) und die Integration von FRTB-bezogenen Offenlegungsvorlagen in das DPM (erster Referenzstichtag 31.03.2027). Zudem sind technische Anpassungen an DPM und Taxonomie für die Abwicklungsplanung, MREL-Entscheidungen und Säule-3-Offenlegungsvorlagen (erster Referenzstichtag 31.12.2026) sowie DPM und Taxonomie für AMLA-Eignungsvorlagen (erster Referenzstichtag 31.12.2026) enthalten.\n\nInteressenträger können bis zum 24. August 2026 Rückmeldungen zum Entwurf des technischen Pakets 4.4 und dem begleitenden Glossar einreichen. Die endgültige Veröffentlichung des technischen Pakets 4.4 ist für September 2026 geplant. Diese Veröffentlichung stellt Phase 1 der Version 4.4 dar; Phase 2 (4.4.1) wird weitere Themen aus dem Konsultationspapier zur Vereinfachung des Meldewesens umfassen.",
-          "en": "The EBA has published a draft technical package for version 4.4 of its reporting and disclosure framework. This draft covers IFRS 18 reporting, Pillar 3 ESG disclosures, and other technical amendments. The aim is to enable reporting entities to prepare early for the upcoming changes.\n\nThe package includes validation rules, the Data Point Model (DPM), and XBRL taxonomies. It introduces new reporting requirements, including amendments to the ITS on Pillar 3 disclosures for ESG risks, equity, and shadow banking (first reference date 31.12.2026), new IFRS 18-aligned FINREP templates (first reference date 31.03.2027), and the integration of FRTB-related disclosure templates into the DPM (first reference date 31.03.2027). Additionally, technical amendments to DPM and taxonomy for resolution planning, MREL decisions, and Pillar 3 disclosure templates (first reference date 31.12.2026), as well as DPM and taxonomy for AMLA eligibility templates (first reference date 31.12.2026), are included.\n\nStakeholders are invited to submit feedback on the draft technical package 4.4 and the accompanying glossary by 24 August 2026. The final publication of the technical package 4.4 is scheduled for September 2026. This release represents Phase 1 of version 4.4; Phase 2 (4.4.1) will include further topics from the consultation paper on the simplification of supervisory reporting."
-        },
-        "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-seeks-feedback-44-draft-technical-package-its-reporting-and-disclosure-framework",
-        "imp": "high"
-      },
-      {
-        "d": "09.07.2026",
-        "t": {
-          "de": "ITS",
-          "en": "ITS"
-        },
-        "src": "eba.europa.eu",
-        "ti": {
-          "de": "EBA veröffentlicht finales technisches Paket für Meldewesen 4.3 (TCB-Meldungen und AMLA-Risikobewertung)",
-          "en": "EBA releases final technical package for reporting framework 4.3 (TCB reporting and AMLA risk assessment)"
-        },
-        "sl": "the-eba-releases-the-final-technical-package-for-its-4-3-reporting-framework-to",
-        "s": {
-          "de": "Die Europäische Bankenaufsichtsbehörde (EBA) hat das finale technische Paket für die Version 4.3 ihres Meldewesens veröffentlicht. Dieses Paket implementiert neue Meldepflichten für Zweigstellen aus Drittländern (Third-Country Branches, TCBs) gemäß der Eigenkapitalrichtlinie (CRD) und unterstützt die Datenerhebung der Anti-Geldwäsche-Behörde (AMLA) zur Risikobewertung.\n\nDas technische Paket umfasst Standard-Spezifikationen wie Validierungsregeln, das Data Point Model (DPM) und XBRL-Taxonomien. Es dient der Umsetzung der finalen Entwürfe der technischen Durchführungsstandards (ITS) für TCBs und der AMLA-Risikobewertung, um direkt von der AMLA beaufsichtigte Verpflichtete zu identifizieren. Zusätzlich wurde eine neue Glossary Usage Exploration-Datei veröffentlicht, um die Nutzung des Meldewesens zu vereinfachen und die Interpretation der Meldepflichten zu erleichtern.\n\nFür die Meldepflichten der TCBs ist der erste Referenzstichtag der 31. März 2027. Für die AMLA-Risikobewertung ist der erste Referenzstichtag der 31. Dezember 2026. Die EBA behält sich vor, Ende September ein gezieltes Update („Hotfix“) herauszugeben, falls dringende Klärungen oder Anpassungen erforderlich sind.",
-          "en": "The European Banking Authority (EBA) has released the final technical package for version 4.3 of its reporting framework. This package implements new reporting requirements for Third-Country Branches (TCBs) under the Capital Requirements Directive (CRD) and supports the Anti-Money Laundering Authority's (AMLA) data collection for risk assessment.\n\nThe technical package includes standard specifications such as validation rules, the Data Point Model (DPM), and XBRL taxonomies. It facilitates the implementation of the final draft Implementing Technical Standards (ITS) for TCBs and AMLA's risk assessment reporting, aimed at identifying obliged entities under AMLA's direct supervision. Additionally, a new Glossary Usage Exploration file has been published to simplify the use of the reporting framework and aid in interpreting reporting requirements.\n\nFor TCB reporting obligations, the first reference date is 31 March 2027. For AMLA risk assessment reporting, the first reference date is 31 December 2026. The EBA may issue a targeted update (\"hotfix\") at the end of September if critical clarifications or adjustments are needed."
-        },
-        "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-releases-final-technical-package-its-43-reporting-framework-support-third-country-branches",
-        "imp": "high"
-      },
-      {
-        "d": "03.07.2026",
-        "t": {
-          "de": "Q&A",
-          "en": "Q&A"
-        },
-        "src": "eba.europa.eu",
-        "ti": {
-          "de": "Sektorale Klassifizierung von UK-Kreditinstituten für FINREP-Meldungen (EBA Q&A 2026_7843)",
-          "en": "Sectoral Classification of UK Credit Institutions for FINREP Reporting (EBA Q&A 2026_7843)"
-        },
-        "sl": "sectoral-classification-of-uk-credit-institutions",
-        "s": {
-          "de": "Die EBA klärt die sektorale Klassifizierung von Kreditinstituten aus dem Vereinigten Königreich für FINREP-Meldungen. Gemäß der FINREP-Definition in Anhang V. Teil 1.42(c) der Verordnung (EU) 2024/1623 werden Kreditinstitute basierend auf ihren wirtschaftlichen Aktivitäten definiert, nicht auf ihrer Unterstellung unter die CRR/CRD-Rahmenwerke. Dies bedeutet, dass auch Institute aus Drittländern, die nicht dem CRR/CRD-Rahmen unterliegen, unter diese Definition fallen können.\n\nFür die Großkredite-Meldung (C 27.00) wird auf die FINREP-Definition in Anhang V, Teil 1, Absatz 42 verwiesen, um den Sektor des Kontrahenten zu melden. Dies erfordert eine konsistente Aufschlüsselung der Kontrahenten in beiden Meldewesen. Die Einstufung von UK-Banken als Kreditinstitute in FINREP erfolgt somit nach einem funktionalen Ansatz, unabhängig von ihrem Drittlandstatus.\n\nDie EBA betont, dass die Definition von Kreditinstituten in FINREP auf den wirtschaftlichen Aktivitäten basiert und nicht auf der Anwendung des CRR/CRD-Rahmens. Dies ermöglicht es, Drittlandinstitute, einschließlich solcher aus dem Vereinigten Königreich, als Kreditinstitute zu klassifizieren, auch wenn sie nicht den EU-Vorschriften unterliegen.",
-          "en": "The EBA clarifies the sectoral classification of UK credit institutions for FINREP reporting. According to the FINREP definition in Annex V. Part 1.42(c) of Regulation (EU) 2024/1623, credit institutions are defined based on their economic activities, not on their subjection to the CRR/CRD frameworks. This means that third-country institutions not subject to the CRR/CRD framework can also fall under this definition.\n\nFor large exposures reporting (C 27.00), reference is made to the FINREP definition in Annex V, Part 1, paragraph 42, to report the counterparty's sector. This requires a consistent breakdown of counterparties in both reporting frameworks. The classification of UK banks as credit institutions in FINREP is thus based on a functional approach, regardless of their third-country status.\n\n The EBA emphasizes that the definition of credit institutions in FINREP is based on economic activities and not on the application of the CRR/CRD framework. This allows third-country institutions, including those from the United Kingdom, to be classified as credit institutions, even if they are not subject to EU regulations."
-        },
-        "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2026_7843",
-        "imp": "low",
-        "refnum": "2026_7843"
-      },
-      {
-        "d": "15.07.2019",
-        "t": {
-          "de": "Konsultation",
-          "en": "Consultation"
-        },
-        "src": "bafin.de",
-        "ti": {
-          "de": "Konsultation 15/2019 (BA) – Änderung der Finanz- und Risikotragfähigkeitsinformationenverordnung (FinaRisikoV)",
-          "en": "Konsultation 15/2019 (BA) – Änderung der Finanz- und Risikotragfähigkeitsinformationenverordnung (FinaRisikoV)"
-        },
-        "sl": "konsultation-15-2019-ba-aenderung-der-finanz-und-risikotragfaehigkeitsinformatio",
-        "s": {
-          "de": "Die BaFin konsultiert die Dritte Verordnung zur Änderung der Finanz- und Risikotragfähigkeitsinformationenverordnung (FinaRisikoV). Ziel ist die Umsetzung zweier EBA-Leitlinien in nationales Recht.\n\nKonkret werden die FinaRisikoV um zwei neue Meldevordrucke für Informationen zum Internal Capital Adequacy Process (ICAAP) und Internal Liquidity Adequacy Assessment Process (ILAAP) erweitert. Zudem werden weitere Informationen zu Zinsschockszenarien im Rahmen der Leitlinien zum Zinsänderungsrisiko im Anlagebuch abgefragt. Die BaFin nutzt die Änderung auch zur Vereinheitlichung von Einreichungsstichtagen und zur Effizienzsteigerung des Meldeprozesses durch Aufhebung nicht mehr benötigter Meldefelder.\n\nDie Änderungen betreffen Kreditinstitute, die der Aufsicht der BaFin unterliegen und ICAAP/ILAAP-Informationen sowie Daten zum Zinsänderungsrisiko im Anlagebuch melden müssen. Die Konsultationsfrist endet am 31. August 2019.",
-          "en": "BaFin is consulting on the Third Ordinance Amending the Financial and Risk-Bearing Capacity Information Ordinance (FinaRisikoV). The aim is to implement two EBA guidelines into national law.\n\nSpecifically, the FinaRisikoV will be expanded to include two new reporting forms for information on the Internal Capital Adequacy Process (ICAAP) and Internal Liquidity Adequacy Assessment Process (ILAAP). Furthermore, additional information on interest rate shock scenarios will be requested as part of the guidelines on interest rate risk in the banking book. BaFin is also using this amendment to standardize submission deadlines and to improve the efficiency of the reporting process by removing reporting fields that are no longer required.\n\nThese changes affect credit institutions subject to BaFin supervision that are required to report ICAAP/ILAAP information and data on interest rate risk in the banking book. The consultation period ends on August 31, 2019."
-        },
-        "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Konsultation/2019/kon_15_19_BA_FinaRisikoV.html",
-        "imp": "medium",
-        "refnum": "Konsultation 15/2019"
       }
     ],
     "sonstige": [
