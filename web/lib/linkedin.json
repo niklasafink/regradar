@@ -273,6 +273,50 @@
    ],
    "fmt": 5,
    "model": "google/gemini-2.5-flash"
+  },
+  "2026-12-21": {
+   "window": [
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "keys": [
+    "2025-7457-application-of-psd2-provisions-to-the-issuance-and-redemption-of-elect",
+    "bankprodukte-im-privatkundengeschaeft-bafin-uebernimmt-eba-leitlinien",
+    "compliance-table-on-the-guidelines-for-the-criteria-on-the-assessment-of-knowled",
+    "consultation-on-amla-guidelines-on-risk-factors",
+    "consultation-paper-on-csdr-guidelines-on-csd-participants-default-rules-and-proc",
+    "esma-consults-on-strengthening-csd-default-management",
+    "neue-private-altersvorsorge-volle-foerderung-auch-bei-vertragsabschluss-im-laufe",
+    "verordnung-zur-anpassung-verordnungsrechtlicher-vorschriften-der-bundesanstalt-f",
+    "wahrscheinlichkeitstafeln-fuer-die-krankenversicherung-2025-gemaess-159-vag"
+   ],
+   "hook": "Kein neues Rundschreiben mehr: Die BaFin wendet die EBA-Leitlinien zu Bankprodukten direkt an.",
+   "folge": "Ab 11.01.2027 wendet die BaFin die angepassten Leitlinien an, Rundschreiben 08/2023 entfällt. Hersteller und Vertreiber von Privatkundenprodukten sollten ihre Produktprozesse, v. a. bei ESG-Produkten, abgleichen.",
+   "cover": "BaFin: Übernahme der EBA-Leitlinien zu Bankprodukten",
+   "zeilen": [
+    "Bundesgesetzblatt: BaFin-Verordnung nach Ende des Millionenkreditmeldewesens verkündet",
+    "ESMA: CSDR-Ausfallregeln für CSD-Teilnehmer, Konsultation bis 12.02.2027",
+    "AMLA: Konsultation zu Risikofaktoren-Guidelines bis 19.03.2027"
+   ],
+   "frage": "Wie prüfen Sie heute bei ESG-Produkten im Privatkundengeschäft das Greenwashing-Risiko?",
+   "top": "bankprodukte-im-privatkundengeschaeft-bafin-uebernimmt-eba-leitlinien",
+   "kern": {
+    "consultation-on-amla-guidelines-on-risk-factors": "Die AMLA konsultiert Guidelines zu ML/TF-Risikofaktoren und Verdachtsindikatoren; Stellungnahmen sind bis 19.03.2027 möglich.",
+    "verordnung-zur-anpassung-verordnungsrechtlicher-vorschriften-der-bundesanstalt-f": "Die Verordnung wurde am 18.12.2026 verkündet; aus den Metadaten geht nicht hervor, welche Vorschriften ab wann angepasst werden.",
+    "bankprodukte-im-privatkundengeschaeft-bafin-uebernimmt-eba-leitlinien": "Die BaFin wendet die angepassten EBA-Leitlinien zu Bankprodukten im Privatkundengeschäft ab 11.01.2027 an und hebt Rundschreiben 08/2023 auf.",
+    "neue-private-altersvorsorge-volle-foerderung-auch-bei-vertragsabschluss-im-laufe": "Die volle Förderung 2027 hängt nicht vom Vertragsabschluss am 1. Januar ab; die BaFin sieht Werbung mit Zeitdruck kritisch.",
+    "consultation-paper-on-csdr-guidelines-on-csd-participants-default-rules-and-proc": "Die ESMA will ihre Leitlinien zu Ausfallregeln für CSD-Teilnehmer überarbeiten; Stellungnahmen sind bis 12.02.2027 möglich.",
+    "compliance-table-on-the-guidelines-for-the-criteria-on-the-assessment-of-knowled": "Laut ESMA-Tabelle halten u. a. die BaFin die MiCA-Leitlinien zu Kenntnissen und Kompetenz ein; Polen und Rumänien gelten als nicht konform.",
+    "wahrscheinlichkeitstafeln-fuer-die-krankenversicherung-2025-gemaess-159-vag": "Die BaFin veröffentlicht die Wahrscheinlichkeitstafeln 2025 mit Grundkopfschäden und Profilen auf Basis der Beobachtungsjahre 2023 bis 2025.",
+    "2025-7457-application-of-psd2-provisions-to-the-issuance-and-redemption-of-elect": "Inhaber von E-Geld-Token können jederzeit zum Nennwert und gebührenfrei den Rücktausch verlangen; ein Vertrag mit dem Emittenten ist nicht nötig.",
+    "esma-consults-on-strengthening-csd-default-management": "Die ESMA schlägt eine Liste von Ausfallereignissen, bessere Kommunikation und gestärkte Tests vor; Stellungnahmen sind bis 12.02.2027 möglich."
+   },
+   "doppelt": [
+    "esma-consults-on-strengthening-csd-default-management"
+   ],
+   "fmt": 5,
+   "model": "google/gemini-2.5-flash"
   }
  }
 }
