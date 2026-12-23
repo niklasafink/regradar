@@ -1,63 +1,5 @@
 {
  "posts": {
-  "2026-12-08": {
-   "window": [
-    "2026-12-07"
-   ],
-   "keys": [
-    "aenderung-der-versicherungsunternehmen-hoechstzinssatzverordnung-bgbl-ii-nr-361",
-    "bafin-veroeffentlicht-aufsichtsmitteilung-zu-quantencomputing",
-    "berichtigung-der-durchfuehrungsverordnung-eu-2026-2574-des-rates-vom-16-november",
-    "commission-updates-list-of-high-risk-third-countries-in-support-of-international",
-    "the-eba-publishes-roadmap-for-the-delivery-of-its-mandates-under-the-revised-ban",
-    "verbraucherdarlehen-bafin-verkuendet-aenderungsverordnung-zur-sachkunde"
-   ],
-   "hook": "Heute verschlüsselt, morgen lesbar: Die BaFin verlangt bis 30.06.2027 eine Quanten-Roadmap.",
-   "folge": "Die BaFin erwartet von DORA-pflichtigen Unternehmen bis 30.06.2027 eine vom Leitungsorgan genehmigte Roadmap zur Post-Quanten-Kryptografie. Die kryptografische Inventur, auch bei Dienstleistern, sollte jetzt starten.",
-   "cover": "BaFin: Roadmap zur Post-Quanten-Kryptografie bis 2027",
-   "zeilen": [
-    "EU-Kommission: Irak, Kuwait, Papua-Neuguinea neu auf Hochrisiko-Liste, fünf gestrichen",
-    "BaFin: Sachkunde-Nachweis gilt seit 24.11.2026 auch für Allgemein-Verbraucherdarlehen",
-    "EBA: BRRD3-Fahrplan, erster RTS zu Kapitalpuffern bis 11.05.2027"
-   ],
-   "frage": "Wie weit ist bei Ihnen die Inventur der eingesetzten Kryptografie, auch bei IKT-Dienstleistern?",
-   "top": "bafin-veroeffentlicht-aufsichtsmitteilung-zu-quantencomputing",
-   "kern": {
-    "bafin-veroeffentlicht-aufsichtsmitteilung-zu-quantencomputing": "DORA-pflichtige Unternehmen brauchen bis 30.06.2027 eine genehmigte Roadmap zur Post-Quanten-Kryptografie, kritische Systeme migrieren bis Ende 2030.",
-    "verbraucherdarlehen-bafin-verkuendet-aenderungsverordnung-zur-sachkunde": "Kreditinstitute müssen seit 24.11.2026 die Sachkunde ihrer Mitarbeiter auch für Allgemein-Verbraucherdarlehen nachweisen, nicht nur für Immobiliardarlehen.",
-    "the-eba-publishes-roadmap-for-the-delivery-of-its-mandates-under-the-revised-ban": "Die EBA liefert ihre sieben BRRD3-Mandate in vier Stapeln, der erste RTS zur Schätzung der Kapitalpufferanforderung ist bis 11.05.2027 fällig.",
-    "commission-updates-list-of-high-risk-third-countries-in-support-of-international": "Irak, Kuwait und Papua-Neuguinea kommen auf die Hochrisikoliste, fünf Staaten entfallen; Geltung 20 Tage nach Veröffentlichung im Amtsblatt.",
-    "aenderung-der-versicherungsunternehmen-hoechstzinssatzverordnung-bgbl-ii-nr-361": "Österreich: Die geänderte Regelung zur Mindesthöhe der Zinszusatzrückstellung tritt am 15.12.2026 in Kraft; inhaltliche Änderungen nennt der Auszug nicht.",
-    "berichtigung-der-durchfuehrungsverordnung-eu-2026-2574-des-rates-vom-16-november": "Im Amtsblatt erscheint eine Berichtigung der Durchführungsverordnung (EU) 2026/2574 zu den Russland-Sanktionen; welche Stellen betroffen sind, nennt der Text nicht."
-   },
-   "doppelt": [],
-   "fmt": 5,
-   "model": "google/gemini-2.5-flash"
-  },
-  "2026-12-09": {
-   "window": [
-    "2026-12-08"
-   ],
-   "keys": [
-    "liquidity-targeted-review-of-the-principles-for-sound-liquidity-risk-management",
-    "mar-guidelines-on-delay-in-the-disclosure-of-inside-information"
-   ],
-   "hook": "P2R und P2G als Insiderinformation: ESMA klärt, wann Emittenten Meldungen aufschieben dürfen",
-   "folge": "Die Leitlinien gelten ab 08.12.2026. Emittenten, auch Kreditinstitute, müssen ihren Prozess für den Aufschub nach Art. 17 MAR und die Einordnung von P2R und P2G daran ausrichten.",
-   "cover": "ESMA: Leitlinien zum Aufschub von Insiderinformationen",
-   "zeilen": [
-    "BCBS: Konsultation zu Liquiditätsprinzipien, Frist bis 08.03.2027"
-   ],
-   "frage": "Wer entscheidet bei Ihnen, ob P2R oder P2G eine Insiderinformation ist, und wie schnell?",
-   "top": "mar-guidelines-on-delay-in-the-disclosure-of-inside-information",
-   "kern": {
-    "mar-guidelines-on-delay-in-the-disclosure-of-inside-information": "Die ESMA-Leitlinien listen berechtigte Interessen für den Aufschub von Insiderinformationen und ordnen P2R/P2G ein; Geltung ab 08.12.2026.",
-    "liquidity-targeted-review-of-the-principles-for-sound-liquidity-risk-management": "Der Basler Ausschuss konsultiert eine gezielte Überprüfung seiner Liquiditätsprinzipien; Stellungnahmen sind bis 08.03.2027 möglich."
-   },
-   "doppelt": [],
-   "fmt": 5,
-   "model": "google/gemini-2.5-flash"
-  },
   "2026-12-10": {
    "window": [
     "2026-12-09"
@@ -315,6 +257,126 @@
    "doppelt": [
     "esma-consults-on-strengthening-csd-default-management"
    ],
+   "fmt": 5,
+   "model": "google/gemini-2.5-flash"
+  },
+  "2026-12-22": {
+   "window": [
+    "2026-12-21"
+   ],
+   "keys": [
+    "aenderung-der-crr-begleitverordnung-2021-bgbl-ii-nr-373-2026",
+    "aenderung-der-kapitalpuffer-verordnung-2025-bgbl-ii-nr-374-2026",
+    "anhoerung-zum-erlass-einer-allgemeinverfuegung-betreffend-die-kapitalanlageberic",
+    "circular-cssf-26-921",
+    "consultation-paper-on-the-resolution-college-functioning-and-content-of-resoluti",
+    "esma-consults-on-simpler-rules-for-ccp-resolution-colleges-and-resolution-plans",
+    "esma-publishes-updated-guidance-on-mifir-transparency-requirements",
+    "kleine-versicherer-und-pensionskassen-aktualisierung-der-kapitalanlageberichtspf",
+    "mmf-stress-test-parameters-now-available"
+   ],
+   "hook": "Ab 2027 nur noch XBRL: BaFin plant neue Kapitalanlagemeldung für kleine Versicherer.",
+   "folge": "Der Entwurf ersetzt die Sammelverfügung vom 19.03.2025 und sieht fünf Formulare vor, vierteljährlich bis Ende des Folgemonats. Stellungnahmen sind bis zum 20.01.2027 möglich.",
+   "cover": "BaFin: XBRL-Meldung für kleine Versicherer ab 2027",
+   "zeilen": [
+    "FMA: Geschäftsanteile 2027, Vorabgenehmigung bis 1 vH des harten Kernkapitals",
+    "ESMA: MMF-Stresstest-Parameter 2026 künftig auf eigener Webseite",
+    "ESMA: Konsultation zu CCP-Abwicklungsplänen bis zum 19.02.2027"
+   ],
+   "frage": "Wie weit ist Ihr Haus bei der Umstellung der Kapitalanlageberichte auf XBRL?",
+   "top": "kleine-versicherer-und-pensionskassen-aktualisierung-der-kapitalanlageberichtspf",
+   "kern": {
+    "kleine-versicherer-und-pensionskassen-aktualisierung-der-kapitalanlageberichtspf": "Die BaFin will kleine Versicherer und Pensionskassen ab 2027 per Allgemeinverfügung auf XBRL und fünf Formulare umstellen; Stellungnahmen bis 20.01.2027.",
+    "anhoerung-zum-erlass-einer-allgemeinverfuegung-betreffend-die-kapitalanlageberic": "Die Anhörung betrifft dieselbe Allgemeinverfügung: fünf Formulare, vierteljährliche Einreichung bis Ende des Folgemonats, Stellungnahmen bis 20.01.2027.",
+    "esma-publishes-updated-guidance-on-mifir-transparency-requirements": "Die ESMA bündelt im aktualisierten Manual die Transparenzvorgaben, neu mit Hinweisen zu Derivaten, Equity Consolidated Tape und CTP-Daten.",
+    "mmf-stress-test-parameters-now-available": "Die Stresstest-Parameter für Geldmarktfonds stehen künftig auf einer ESMA-Webseite; bis zwei Monate nach den Übersetzungen gelten noch die Parameter 2025.",
+    "esma-consults-on-simpler-rules-for-ccp-resolution-colleges-and-resolution-plans": "ESMA will zwei RTS zu CCP-Abwicklungskollegien und -plänen vereinfachen; Stellungnahmen sind bis zum 19.02.2027 möglich.",
+    "consultation-paper-on-the-resolution-college-functioning-and-content-of-resoluti": "ESMA will die RTS zu Abwicklungskollegien und Abwicklungsplänen für CCPs straffen; Stellungnahmen sind bis zum 19.02.2027 möglich.",
+    "circular-cssf-26-921": "Die CSSF hebt das Rundschreiben 24/854 zum AML/CFT Summary Report im Fondssektor auf; Gründe und Nachfolgeregelung nennt der Auszug nicht.",
+    "aenderung-der-kapitalpuffer-verordnung-2025-bgbl-ii-nr-374-2026": "Die FMA senkt in der KP-V 2025 mehrere Pufferquoten, etwa von 1 % auf 0,75 % und 0,5 %, und passt den Institutsnamen der Raiffeisenlandesbank NÖ-Wien an.",
+    "aenderung-der-crr-begleitverordnung-2021-bgbl-ii-nr-373-2026": "Die FMA schreibt die Vorabgenehmigung für die Rückzahlung gekündigter Geschäftsanteile auf 2027 fort; Grenze ist 1 vH des harten Kernkapitals."
+   },
+   "doppelt": [
+    "anhoerung-zum-erlass-einer-allgemeinverfuegung-betreffend-die-kapitalanlageberic",
+    "consultation-paper-on-the-resolution-college-functioning-and-content-of-resoluti"
+   ],
+   "fmt": 5,
+   "model": "google/gemini-2.5-flash"
+  },
+  "2026-12-23": {
+   "window": [
+    "2026-12-22"
+   ],
+   "keys": [
+    "abschaffung-millionenkreditmeldewesen-verordnungen-angepasst",
+    "aenderung-der-fma-incoming-plattformverordnung-bgbl-ii-nr-376-2026",
+    "aenderung-der-mindestinhalts-veroeffentlichungs-und-sprachenverordnung-2019-bgbl",
+    "amendment-of-circulars-cssf-21-789-and-cssf-21-790-relating-to-the-self-assessme",
+    "anhang-1-zum-2027-meldebogen-liability-data-report-insolvenzrangfolge-stand-01-0",
+    "berichtigung-des-durchfuehrungsbeschlusses-gasp-2026-2839-des-rates-vom-18-dezem",
+    "eu-t-1-coordination-committee-summary-of-conclusions-december-2026",
+    "faqs-anzeigen-auslagerungen-2026-pdf",
+    "follow-up-on-modified-audit-opinions-issued-by-the-approved-statutory-auditors-i",
+    "hoechstverlustraten-eba-veroeffentlicht-aggregierte-verlustdaten",
+    "loi-du-18-decembre-2026-portant-modification-de-la-loi-modifiee-du-12-juillet-20",
+    "the-eba-consults-on-streamlining-the-prior-permission-process-for-reducing-own-f",
+    "the-eba-publishes-amended-guidelines-on-limits-on-exposures-to-shadow-banking-en"
+   ],
+   "hook": "Millionenkreditmeldung entfällt zum 30.12.2026, die Großkreditregeln gelten weitgehend fort.",
+   "folge": "Das Standortfördergesetz streicht die Millionenkreditmeldung zum 30.12.2026. Die BaFin ersetzt die Groß- und Millionenkreditverordnung durch eine fast unveränderte Großkreditverordnung; Meldeprozesse und Verweise anpassen.",
+   "cover": "BaFin: Millionenkreditmeldung wird abgeschafft",
+   "zeilen": [
+    "CSSF: Separate Report für IFMs und UCIs künftig alle drei Jahre statt jährlich",
+    "EBA: Schattenbank-Leitlinien gelten ab 01.04.2027, Schwelle von 0,25 % nun am Tier 1",
+    "BaFin: Anhang 1 zum Liability Data Report 2027 mit 14 Insolvenzrängen"
+   ],
+   "frage": "Welche Meldeprozesse müssen Sie nach Wegfall der Millionenkreditmeldung anpassen?",
+   "top": "abschaffung-millionenkreditmeldewesen-verordnungen-angepasst",
+   "kern": {
+    "hoechstverlustraten-eba-veroeffentlicht-aggregierte-verlustdaten": "Die EBA veröffentlicht jährlich aggregierte Verlustdaten zu Immobilienkrediten je nationalem EWR-Markt; Banken prüfen damit die Höchstverlustraten selbst.",
+    "anhang-1-zum-2027-meldebogen-liability-data-report-insolvenzrangfolge-stand-01-0": "Die BaFin legt für den Liability Data Report 2027 (Stand 01.01.2027) 14 Insolvenzränge fest, nach denen Institute ihre Verbindlichkeiten zuordnen.",
+    "the-eba-consults-on-streamlining-the-prior-permission-process-for-reducing-own-f": "Die EBA will die Erlaubnis zur Reduzierung von Eigenmitteln straffen; Stellungnahmen sind bis 19.03.2027 möglich, die Anhörung ist am 23.02.2027.",
+    "aenderung-der-mindestinhalts-veroeffentlichungs-und-sprachenverordnung-2019-bgbl": "Die FMA erweitert in der MVSV 2019 einen Verweis auf die Prospektverordnung und fasst eine Vorschrift neu; Inkrafttreten und Inhalt der Neufassung sind offen.",
+    "aenderung-der-fma-incoming-plattformverordnung-bgbl-ii-nr-376-2026": "Die FMA aktualisiert Gesetzesverweise der Incoming-Plattformverordnung und fasst die Pflichten nach InvFG 2011 und ImmoInvFG neu; Inkrafttreten offen.",
+    "berichtigung-des-durchfuehrungsbeschlusses-gasp-2026-2839-des-rates-vom-18-dezem": "Korrigiert wird nur der Titel von 2026/2839: Durchführungsverordnung (EU) statt Durchführungsbeschluss (GASP); die Kongo-Maßnahmen bleiben unverändert.",
+    "abschaffung-millionenkreditmeldewesen-verordnungen-angepasst": "Die Millionenkreditmeldung entfällt für Institute zum 30.12.2026; die neue Großkreditverordnung der BaFin gilt inhaltlich nahezu unverändert fort.",
+    "faqs-anzeigen-auslagerungen-2026-pdf": "Die BaFin erläutert in 25 Seiten FAQ, wie Auslagerungen und IKT-Dienstleistungen über das MVP-Fachverfahren anzuzeigen sind; Fristen nennt der Auszug nicht.",
+    "the-eba-publishes-amended-guidelines-on-limits-on-exposures-to-shadow-banking-en": "Die geänderten EBA-Leitlinien gelten ab 01.04.2027; die 0,25-%-Schwelle für Schattenbank-Risikopositionen bemisst sich dann am Tier-1-Kapital.",
+    "eu-t-1-coordination-committee-summary-of-conclusions-december-2026": "T2S-Änderungen für T+1 liegen für den 12.06.2027 im Plan; ESMA und nationale Aufseher wollen Allocations und Confirmations datenbasiert überwachen.",
+    "amendment-of-circulars-cssf-21-789-and-cssf-21-790-relating-to-the-self-assessme": "Luxemburgische IFMs reichen den Separate Report bei Geschäftsjahren nach dem 01.01.2027 alle drei Jahre ein, UCIs ab Geschäftsjahresende 31.01.2027.",
+    "follow-up-on-modified-audit-opinions-issued-by-the-approved-statutory-auditors-i": "Die CSSF hat ihre Hinweise zu modifizierten Prüfungsurteilen bei OGA am 22.12.2026 aktualisiert; der Auszug nennt keine konkreten Änderungen.",
+    "loi-du-18-decembre-2026-portant-modification-de-la-loi-modifiee-du-12-juillet-20": "Luxemburg hat am 18.12.2026 ein Gesetz zur Änderung des AIFM-Gesetzes von 2013 veröffentlicht; Inhalt und Fristen nennt der Text nicht."
+   },
+   "doppelt": [
+    "follow-up-on-modified-audit-opinions-issued-by-the-approved-statutory-auditors-i"
+   ],
+   "fmt": 5,
+   "model": "google/gemini-2.5-flash"
+  },
+  "2026-12-24": {
+   "window": [
+    "2026-12-23"
+   ],
+   "keys": [
+    "aenderung-des-sanktionengesetzes-2024-des-aussenwirtschaftsgesetzes-2011-des-str",
+    "schneller-durch-die-zuverlaessigkeitspruefung-neue-ausfuellhilfen-der-bafin",
+    "the-eba-proposes-targeted-simplification-of-the-eu-credit-risk-framework-to-enha"
+   ],
+   "hook": "Österreich verschärft die Strafen bei Sanktionsverstößen, teils schon bei grober Fahrlässigkeit.",
+   "folge": "BGBl. I Nr. 109/2026 ergänzt das SanktG 2024 um gerichtliche Straftatbestände, u. a. zu Vermögenswerten und deren Meldung. Sanktionsprozesse, Meldewege und Hinweisgebersystem sind darauf abzugleichen.",
+   "cover": "Österreich: Strengere Strafen bei Sanktionsverstößen",
+   "zeilen": [
+    "EBA: Fünf Berichte zur Vereinfachung des Kreditrisikorahmens, u. a. Slotting-RTS",
+    "Bafin: Ausfüllhilfen für Führungszeugnis und Gewerbezentralregister, digital ans BfJ"
+   ],
+   "frage": "Wie stellen Sie sicher, dass Ihr Sanktionsscreening auch grob fahrlässige Verstöße verhindert?",
+   "top": "aenderung-des-sanktionengesetzes-2024-des-aussenwirtschaftsgesetzes-2011-des-str",
+   "kern": {
+    "aenderung-des-sanktionengesetzes-2024-des-aussenwirtschaftsgesetzes-2011-des-str": "Österreich ergänzt das SanktG 2024 um gerichtliche Straftatbestände, u. a. zu Vermögenswerten, Meldepflichten und grober Fahrlässigkeit.",
+    "the-eba-proposes-targeted-simplification-of-the-eu-credit-risk-framework-to-enha": "Die EBA empfiehlt der Kommission in fünf Berichten Erleichterungen für Spezialfinanzierungen, SFTs und Leasing; verbindlich erst nach Rechtsakt.",
+    "schneller-durch-die-zuverlaessigkeitspruefung-neue-ausfuellhilfen-der-bafin": "Die Bafin bietet Anleitungen zum digitalen Antrag beim BfJ für Führungszeugnis und Gewerbezentralregisterauszug, was die Zuverlässigkeitsprüfung verkürzt."
+   },
+   "doppelt": [],
    "fmt": 5,
    "model": "google/gemini-2.5-flash"
   }
