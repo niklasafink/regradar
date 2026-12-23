@@ -36268,6 +36268,338 @@
    "tokens": 60487
   }
  },
+ "crr3-2026-12-23-the-eba-proposes-targeted-simplification-of-the-eu-credit-risk-framework-to-enha": {
+  "h1": "EBA-Berichte zur Vereinfachung des Kreditrisikorahmens (EBA/REP/2026/29, EBA/RTS/2026/10)",
+  "seo_title": "EBA Vereinfachung Kreditrisikorahmen: fünf Berichte",
+  "meta_description": "EBA legt fünf Berichte zu Spezialfinanzierungen, SFTs und Leasing vor: niedrigere LGD-Floors, Slotting-RTS, ISF-Wegfall. Empfehlungen an die Kommission.",
+  "lead": "Die EBA hat am 23.12.2026 fünf Berichte mit Empfehlungen zur Vereinfachung des EU-Kreditrisikorahmens veröffentlicht, darunter Entwürfe für RTS zum Slotting Approach. Sie betreffen Institute mit Spezialfinanzierungen, SFTs und Leasing im IRB-Ansatz; die Vorschläge wirken erst nach Übernahme durch die Kommission.",
+  "aka": [
+   "EBA Slotting Approach RTS",
+   "LGD-Input-Floors Spezialfinanzierung",
+   "Art. 495b CRR Bericht",
+   "Änderung Delegierte Verordnung 2021/598",
+   "Infrastructure Supporting Factor Abschaffung"
+  ],
+  "summary": "Die EBA empfiehlt der Kommission, die LGD-Input-Floors für hochwertige Projektfinanzierungen (PF) und Objektfinanzierungen (OF) zu senken. Für PF soll ein einheitlicher Floor von 15 % gelten, für OF mit sonstigen physischen Sicherheiten sinkt der besicherte Floor von 15 % auf 10 %, jeweils nur bei Erfüllung der HQPF- bzw. HQOF-Kriterien. Für Rohstofffinanzierung (CF) und IPRE bleiben die Floors unverändert[1, 2].\n\nWeitere Empfehlungen im Bericht zu Spezialfinanzierungen: Der Infrastructure Supporting Factor (Art. 501a CRR, Faktor 0,75) soll entfallen, die HQPF-Behandlung bleibt. Die F-IRB-LGD-Werte, die Volatilitätsanpassungen von 40 % und der Standardansatz bleiben unverändert. Das Slotting soll nicht als Standardansatz für den Output Floor gelten. Die Basel-Option bevorzugter Risikogewichte soll genutzt und Finanzsicherheiten sollen im Slotting anerkannt werden[2].\n\nDie RTS ändern die Delegierte Verordnung (EU) 2021/598. Der Final Report enthält die Anpassung an die Kategorien PF, IPRE, OF und CF, ESG-Aspekte in den Bewertungskriterien und neue Dokumentationspflichten für Overrides und Validierung[3].\n\nIm Slotting entfällt die 5-%-Untergrenze für Faktorgewichte, wenn der Faktor nachweislich nicht oder weniger als 5 % zur Risikodifferenzierung beiträgt. Dann müssen die betroffenen Positionen in Kategorie 1 oder 2 liegen. Fehlen Informationen, gilt Kategorie 4. Bei mehreren nicht voll erfüllten Teilkriterien zählt das am schlechtesten erfüllte[3].\n\nFür die RTS schlägt die EBA eine Umsetzungsfrist von einem Jahr nach Veröffentlichung im Amtsblatt vor. Die EBA erwartet für das 1. Quartal 2027 das Bankenpaket der Kommission. Zusätzlich kündigt sie vier IRB-Produkte an[1, 3].\n\nBei SFTs empfiehlt die EBA gezielte Verbesserungen der Behandlung nach Art. 506f bei unveränderter Kalibrierung. Die Mindest-Haircut-Floors nach Art. 519d sollen derzeit nicht in der EU umgesetzt werden. Für Leasing (Art. 495c Abs. 2) empfiehlt sie eine einfachere Anerkennung von Leasinggegenständen als IRB-Sicherheit[1].",
+  "overview": [
+   "Die EBA legt fünf Berichte zu Spezialfinanzierungen, Wertpapierfinanzierungsgeschäften (SFTs) und Leasing vor. Sie geben der Kommission evidenzbasierte Empfehlungen für mögliche Gesetzesänderungen. Ziele sind weniger Komplexität, bessere Risikosensitivität und die Wahrung der Stabilität im Einklang mit internationalen Standards[1].",
+   "Der Bericht zu Spezialfinanzierungen (EBA/REP/2026/29) beruht auf dem Mandat nach Art. 495b Abs. 2 CRR und enthält acht Empfehlungen. Der Final Report EBA/RTS/2026/10 enthält Entwürfe zur Änderung der Delegierten Verordnung (EU) 2021/598 nach Art. 153 Abs. 9 CRR. Die Berichte zu SFTs, Haircut-Floors und Leasing lagen als PDF vor, wurden aber hier nur über die Pressemitteilung ausgewertet[1, 2, 3]."
+  ],
+  "facts": [
+   {
+    "label": "Veröffentlichung",
+    "value": "23.12.2026"
+   },
+   {
+    "label": "Berichtskennung",
+    "value": "EBA/REP/2026/29 (Spezialfinanzierung), EBA/RTS/2026/10 (Slotting-RTS)"
+   },
+   {
+    "label": "Rechtsgrundlagen",
+    "value": "Art. 495b Abs. 2, Art. 153 Abs. 9, Art. 506f, Art. 519d, Art. 495c Abs. 2 CRR"
+   },
+   {
+    "label": "Neue LGD-Floors (Empfehlung)",
+    "value": "PF einheitlich 15 %, OF besichert 10 % (nur HQPF/HQOF)"
+   },
+   {
+    "label": "Umsetzung RTS (Vorschlag)",
+    "value": "1 Jahr nach Veröffentlichung im Amtsblatt"
+   },
+   {
+    "label": "Nächster Schritt",
+    "value": "Bankenpaket der Kommission, erwartet Q1 2027"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Banken (IRB)",
+    "note": "Spezialfinanzierungen im A-IRB, F-IRB, Slotting",
+    "detail": "Betroffen sind LGD-Floors, Slotting-Kriterien, ISF-Wegfall und Dokumentationspflichten. 85 % der SLE-Exposures liegen im IRB-Ansatz.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Banken (SA)",
+    "note": "Standardansatz bei Spezialfinanzierungen",
+    "detail": "Der Bericht empfiehlt keine Änderung des Standardansatzes für SLE. Relevant bleibt der Output Floor.",
+    "status": "teilweise"
+   },
+   {
+    "name": "Leasing und SFT",
+    "note": "Leasinggeber, Repo- und Wertpapierleihe-Geschäft",
+    "detail": "Empfehlungen zur Sicherheitenanerkennung bei Leasing und zur SFT-Behandlung nach Art. 506f. Inhalt der Berichte nur über die Pressemitteilung belegt.",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Bericht SL, Empf. 3",
+    "title": "LGD-Input-Floors für PF und OF senken",
+    "text": "Aktuell gelten 25 % für den unbesicherten Teil, 15 % für sonstige physische Sicherheiten und 10 % für Immobilien. Neu: PF erhält einen einheitlichen Floor von 15 %, OF mit sonstigen physischen Sicherheiten einen besicherten Floor von 10 % statt 15 %. Voraussetzung ist die Erfüllung der HQPF- bzw. HQOF-Kriterien im Standardansatz (Art. 495b Abs. 3). CF und IPRE bleiben unverändert[2]."
+   },
+   {
+    "ref": "Bericht SL, Empf. 1",
+    "title": "Infrastructure Supporting Factor streichen",
+    "text": "Der ISF (Faktor 0,75, Art. 501a Abs. 1 Buchst. a CRR) soll entfallen, die HQPF-Behandlung bleibt. Im IRB-Ansatz führt das zu höheren RWEA bei Exposures, die bisher vom ISF profitieren. Der ISF weicht von Basel ab und überlappt mit HQPF[2]."
+   },
+   {
+    "ref": "Bericht SL, Empf. 2, 4",
+    "title": "F-IRB-LGD und Volatilitätsanpassungen unverändert",
+    "text": "Die F-IRB-LGD-Werte für SLE bleiben unverändert, um Anreize für den A-IRB zu erhalten. Alternativ erwähnt der Bericht 35 % für PF statt 40 %. Die Volatilitätsanpassung von 40 % bleibt, da die Daten keine Fehlkalibrierung zeigen[2]."
+   },
+   {
+    "ref": "Bericht SL, Empf. 5 bis 8",
+    "title": "Standardansatz und Slotting im SL-Bericht",
+    "text": "Der Standardansatz für SLE bleibt unverändert, das Slotting wird nicht als Standardansatz für den Output Floor anerkannt. Die Basel-Option bevorzugter Risikogewichte soll umgesetzt werden. Finanzsicherheiten sollen im Slotting über dieselbe Methode wie im Standardansatz anerkannt werden[2]."
+   },
+   {
+    "ref": "RTS Art. 2 Abs. 2 CDR 2021/598",
+    "title": "Wegfall der 5-%-Untergrenze für Faktorgewichte",
+    "text": "Bisher galt für jeden Faktor ein Gewicht von mindestens 5 % (Obergrenze 60 %). Neu kann die Untergrenze entfallen, wenn das Institut gegenüber der Aufsicht nachweist, dass der Faktor nicht oder weniger als 5 % zur Risikodifferenzierung beiträgt. Die betroffenen Positionen müssen dann Kategorie 1 oder 2 erhalten. Empirische Evidenz ist vorrangig, regelmäßige Überprüfung nach Art. 169 Abs. 2 CRR erwartet[3]."
+   },
+   {
+    "ref": "RTS Art. 3, Art. 4 CDR 2021/598",
+    "title": "Kategoriezuordnung bei Teilkriterien und fehlenden Daten",
+    "text": "Bei mehreren Teilkriterien zählt das am schlechtesten erfüllte. Fehlen Informationen, gilt Kategorie 4 als Residualkategorie (Art. 171 Abs. 2 CRR), nur für die Zuordnung, nicht für die Modellentwicklung. Bei identischen Kriterien darf die beste Kategorie gewählt werden, konservativere Wahl bleibt möglich[3]."
+   },
+   {
+    "ref": "RTS Art. 3 Abs. 5, 6",
+    "title": "UFCP und ESG-Risikotreiber",
+    "text": "Unfunded credit protection wird nur in dem Kriterium berücksichtigt, das das Institut je Exposure-Typ als relevantestes ansieht, nicht zusätzlich als weiterer Risikotreiber. Institute dürfen alternativ nach Kapitel 4 CRR anerkennen. Wesentliche ESG-Risikotreiber, die nicht in den Anhängen stehen, sind als zusätzlicher Risikotreiber nach Art. 3 Abs. 3 zu berücksichtigen[3]."
+   },
+   {
+    "ref": "RTS Art. 6 CDR 2021/598",
+    "title": "Dokumentation von Overrides und Validierung",
+    "text": "Overrides sind ausdrücklich zu dokumentieren. Je Exposure-Typ sind die Validierung der Zuordnungsmethodik (mit Fokus auf Cashflow-Projektionen) und die Aggregationsmethodik von Teilfaktor bis Faktor zu dokumentieren. Erwartet werden Challenger-Analysen zu menschlichem Ermessen, Aggregationslogik, Monotonie und Konzentrationen[3]."
+   },
+   {
+    "ref": "RTS Anhänge I bis IV",
+    "title": "Neue und geänderte Teilfaktoren",
+    "text": "Neu sind u. a. Position in der Verlustkaskade bei Securitisation-Merkmalen, Marktpreisvolatilität (CF), Wiederverkaufswert zu Schuldenwert (IPRE), Korruptionsrisiko (CPI-basiert) und Transportrisiko. Das DSCR wird ohne Balloon-Zahlungen definiert, der LTV-Teilfaktor ersetzt den Advance Ratio. Der Teilfaktor Finanzstruktur wird zu Refinanzierungsrisiko[3]."
+   },
+   {
+    "ref": "Pressemitteilung",
+    "title": "SFT, Haircut-Floors und Leasing",
+    "text": "SFTs: gezielte Verbesserungen nach Art. 506f für Konsistenz und operative Flexibilität, auch mit Blick auf den Output Floor, Gesamtkalibrierung unverändert. Haircut-Floors (Art. 519d): nicht umsetzen, SFT-Leverage beobachten. Leasing (Art. 495c Abs. 2): einfachere Anerkennung von Leasinggegenständen als Sicherheit im IRB, keine Rekalibrierung[1]."
+   }
+  ],
+  "todos": [
+   "LGD-Floor-Betroffenheit der PF- und OF-Portfolios ermitteln und prüfen, welche Exposures HQPF- bzw. HQOF-Kriterien erfüllen.",
+   "Effekt eines ISF-Wegfalls auf RWEA und Kapitalquoten im IRB-Ansatz simulieren.",
+   "Slotting-Methodik gegen RTS-Entwurf abgleichen: Kategorie 4 bei fehlenden Daten, Teilkriterien, UFCP, ESG, Override- und Validierungsdokumentation.",
+   "Bankenpaket der Kommission (Q1 2027) und Veröffentlichung der RTS im Amtsblatt beobachten."
+  ],
+  "timeline": [
+   {
+    "date": "23.12.2026",
+    "label": "EBA: fünf Berichte, Slotting-RTS",
+    "kind": "kern"
+   },
+   {
+    "date": "31.12.2027",
+    "label": "Ende LGD-Floor-Übergang 50 %",
+    "kind": "frist"
+   },
+   {
+    "date": "31.12.2032",
+    "label": "Ende 80-%-RW Übergang OF",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Bericht Spezialfinanzierungen: Überblick und Regelung (Kap. 1, 2)",
+    "items": [
+     "Spezialfinanzierungen machen 4,5 % des Kreditrisikovolumens aus (EUR 1.076 Mrd.), rund 85 % im IRB-Ansatz[2].",
+     "Drei Viertel konzentrieren sich auf Deutschland, Frankreich und die Niederlande[2].",
+     "Der ISF soll entfallen; HQPF bleibt erhalten (Empfehlung 1). Alternativen: Integration in HQPF oder Status quo[2]."
+    ]
+   },
+   {
+    "heading": "Bericht Spezialfinanzierungen: IRB-Parameter (Kap. 3)",
+    "items": [
+     "F-IRB-LGD unverändert (Empfehlung 2)[2].",
+     "Floors: 55 % der Exposures liegen 2029 unter dem Floor, bei 50 % Übergangsfaktor noch 23 %[2].",
+     "Bottom-up-Analyse ergibt Mindest-LGD von etwa 12 % bis 15 %; deshalb nur gezielte Senkung für PF und OF (Empfehlung 3)[2].",
+     "Volatilitätsanpassungen bleiben (Empfehlung 4)[2]."
+    ]
+   },
+   {
+    "heading": "Bericht Spezialfinanzierungen: Standardansatz und Slotting (Kap. 4, 5)",
+    "items": [
+     "Keine Änderung des Standardansatzes; Slotting nicht als Standardansatz für den Output Floor (Empfehlungen 5, 6)[2].",
+     "Umsetzung der Basel-Option bevorzugter Risikogewichte und Anerkennung von Finanzsicherheiten im Slotting (Empfehlungen 7, 8)[2]."
+    ]
+   },
+   {
+    "heading": "Final Report Slotting-RTS: Hintergrund und Ausrichtung (Kap. 1, 2.1, 2.2)",
+    "items": [
+     "Mandat nach Art. 153 Abs. 9 CRR wurde durch CRR3 erneuert; Ziele sind Klarstellung, Flexibilität und Anpassung an CRR3-Terminologie[3].",
+     "Art. 1 der Verordnung wird auf PF, IPRE, OF und CF ausgerichtet; Overrides bei ADC-Exposures sind zu dokumentieren[3].",
+     "UFCP wird nur im relevantesten Kriterium je Exposure-Typ berücksichtigt[3]."
+    ]
+   },
+   {
+    "heading": "Final Report: ESG und Dokumentation (Kap. 2.3, 2.4)",
+    "items": [
+     "Umweltrisiken fließen v. a. in die Stressanalyse ein, ferner in Cashflow-Prognose, Lage, Versicherung und Transportrisiko[3].",
+     "Soziale Aspekte gehören zum Teilfaktor Force Majeure, Governance zu Transaktions- und Sponsor-Bewertung sowie Korruptionsrisiko[3].",
+     "Override- und Validierungsdokumentation wird in Art. 6 verankert[3]."
+    ]
+   },
+   {
+    "heading": "Final Report: Faktorgewicht und Zuordnung (Kap. 2.5, 2.6)",
+    "items": [
+     "Untergrenze von 5 % entfällt unter Nachweis; Kategorie 1 oder 2 erforderlich[3].",
+     "Teilfaktoren dürfen ausnahmsweise entfallen, wenn für alle Exposures des Typs irrelevant[3].",
+     "Kategorie 4 als Auffangkategorie; kein fester DSCR-Schwellenwert[3]."
+    ]
+   },
+   {
+    "heading": "Final Report: Neue Risikotreiber, Anhänge, nicht erfasste Themen (Kap. 2.7 bis 2.9)",
+    "items": [
+     "Neu: Verlustkaskade bei tranchierten Exposures, Marktpreisvolatilität (CF), Wiederverkaufswert (IPRE), Baugenehmigungen (PF)[3].",
+     "LTV-Bewertung verlangt aktuelle, unabhängige, konservative Bewertung[3].",
+     "Nicht in den RTS: Mindestrisikogewichte, vollständige Basel-Option 50 %/70 %, FCP-Anerkennung; diese stehen im Bericht nach Art. 495b[3]."
+    ]
+   },
+   {
+    "heading": "Weitere Berichte und nächste Schritte",
+    "items": [
+     "SFT-Behandlung, Haircut-Floors und Leasing sind nur über die Pressemitteilung belegt[1].",
+     "Angekündigt: finale CCF-Leitlinien sowie Konsultationen zu RTS Bewertungsmethodik, konsolidierten IRB-Leitlinien und Permanent Partial Use[1]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Gelten die niedrigeren LGD-Floors schon?",
+    "a": "Nein. Es sind Empfehlungen an die Kommission. Sie wirken erst nach einer Gesetzesänderung der CRR[1, 2]."
+   },
+   {
+    "q": "Wann gelten die geänderten Slotting-RTS?",
+    "a": "Die RTS gehen zur Billigung an die Kommission, dann Prüfung durch Parlament und Rat. Die EBA schlägt eine Umsetzungsfrist von einem Jahr nach Veröffentlichung vor[3]."
+   },
+   {
+    "q": "Was passiert bei fehlenden Informationen im Slotting?",
+    "a": "Der Teilfaktor wird Kategorie 4 zugeordnet (Art. 171 Abs. 2 CRR). Für die Modellentwicklung ist die Konservativität zu entfernen[3]."
+   }
+  ],
+  "impact": "mittel",
+  "open_points": [
+   "Inhalt der Berichte zu SFTs (Art. 506f), Haircut-Floors (Art. 519d) und Leasing (Art. 495c Abs. 2) ist nur aus der Pressemitteilung belegt, die PDFs lagen nicht vor.",
+   "Der Bericht zu Spezialfinanzierungen lag gekürzt vor; Kapitel 3.3 bis 5 und Anhänge sind nur über Inhaltsverzeichnis und Executive Summary erfasst.",
+   "Der konkrete RTS-Rechtstext und der Geltungsbeginn stehen noch aus; die Anhänge der RTS lagen nicht vollständig vor."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Anwendung der LGD-Input-Floors für PF und OF",
+     "change": "Die EBA empfiehlt für PF einen einheitlichen Floor von 15 % und für OF mit sonstigen physischen Sicherheiten einen besicherten Floor von 10 %, jeweils nur bei Erfüllung der HQPF- bzw. HQOF-Kriterien. Heute gelten 25 % unbesichert und 15 % besichert.",
+     "steps": [
+      "Die Risikocontrolling-Einheit berechnet je PF- und OF-Exposure, ob die HQPF- bzw. HQOF-Kriterien erfüllt sind, und legt eine Liste der Berechtigten vor.",
+      "Das Institut simuliert die RWEA-Wirkung des 15-%-Floors für PF und des 10-%-Floors für OF gegenüber dem aktuellen Stand.",
+      "Die Kontrolle der Floor-Anwendung wird so vorbereitet, dass zwischen HQ- und Nicht-HQ-Exposures unterschieden werden kann."
+     ]
+    },
+    {
+     "name": "Slotting-Zuordnung und Faktorgewichte",
+     "change": "Die RTS erlauben den Wegfall der 5-%-Untergrenze bei nachgewiesenem fehlendem Beitrag zur Risikodifferenzierung und verlangen dann Kategorie 1 oder 2. Fehlende Informationen führen zu Kategorie 4.",
+     "steps": [
+      "Das Institut prüft je Exposure-Typ, ob ein Faktor (z. B. politisches und rechtliches Umfeld bei Einländer-Portfolios) empirisch nicht zur Differenzierung beiträgt, und dokumentiert den Nachweis.",
+      "Die Zuordnungslogik wird so angepasst, dass bei fehlenden Daten automatisch Kategorie 4 vergeben wird.",
+      "Die Regeln für das am schlechtesten erfüllte Teilkriterium werden im Rating-Tool umgesetzt."
+     ]
+    },
+    {
+     "name": "Validierung und Override-Dokumentation im Slotting",
+     "change": "Art. 6 der Delegierten Verordnung verlangt neu die Dokumentation von Overrides, der Validierung je Exposure-Typ und der Aggregationsmethodik.",
+     "steps": [
+      "Die Validierungseinheit führt Challenger-Analysen zu menschlichem Ermessen, Aggregationslogik, Monotonie und Konzentrationen durch.",
+      "Overrides werden mit Begründung je Exposure erfasst.",
+      "Die Aggregationsmethodik von Teilfaktor bis Faktor wird je Exposure-Typ schriftlich festgehalten."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Bewertung von Spezialfinanzierungen nach Slotting-Kriterien",
+     "change": "Neue Teilfaktoren (z. B. Korruptionsrisiko, Wiederverkaufswert, Transportrisiko, Verlustkaskade) und ESG-Bezüge ändern die Bewertungsunterlagen. DSCR wird ohne Balloon-Zahlungen berechnet.",
+     "steps": [
+      "Das Fachteam gleicht die Bewertungsbögen mit den neuen Teilfaktoren aus den Anhängen I bis IV ab.",
+      "Die Stressanalyse wird um Umweltrisikotreiber und Zinsrisiko erweitert.",
+      "Die DSCR-Berechnung wird ohne Balloon-Zahlungen umgestellt und die LTV-Bewertung gegen die Anforderungen aus den EBA-Leitlinien zur Kreditvergabe geprüft."
+     ]
+    },
+    {
+     "name": "Kapitalplanung bei Wegfall des ISF",
+     "change": "Ein Wegfall des Faktors 0,75 erhöht die RWEA im IRB-Ansatz für Exposures, die bisher vom ISF profitieren.",
+     "steps": [
+      "Die Kapitalplanung bildet ein Szenario ohne ISF ab.",
+      "Das Institut bewertet die Folgen für Preisgestaltung und Konditionen bei Infrastruktur-PF."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Methodendokumentation Slotting und IRB-Rahmenwerk",
+     "change": "Die RTS erfordern Anpassungen der Dokumentation zu Zuordnung, Override, Validierung, UFCP-Behandlung und ESG-Risikotreibern.",
+     "steps": [
+      "Die Methodendokumentation wird um die Regeln zur Kategorie 4, zu Teilkriterien und zur UFCP-Berücksichtigung ergänzt.",
+      "Die Richtlinie legt fest, wie wesentliche ESG-Risikotreiber als zusätzliche Risikotreiber behandelt werden.",
+      "Eine Umsetzungsplanung orientiert sich an der vorgeschlagenen Einjahresfrist nach Veröffentlichung im Amtsblatt."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Regulatorische Beobachtung des Verfahrens und Einordnung der Empfehlungen.",
+     "workload": "gering"
+    },
+    {
+     "name": "Produktmanagement / Fachbereiche",
+     "detail": "Strukturierte Finanzierung, Risikocontrolling und Modellentwicklung passen Slotting-Kriterien und LGD-Parameter an.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Interne Revision",
+     "detail": "Prüfung der Slotting-Methodik, Override- und Validierungsdokumentation.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Vorstand / Aufsichtsrat",
+     "detail": "Bewertung der Kapitalwirkung von ISF-Wegfall und niedrigeren LGD-Floors.",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, eba.europa.eu",
+    "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-proposes-targeted-simplification-eu-credit-risk-framework-enhance-efficiency-and-risk"
+   },
+   {
+    "label": "Report on specialised lending",
+    "url": "https://www.eba.europa.eu/sites/default/files/2026-12/c0febe52-58f0-4c5a-a790-0786d23047b8/Report%20on%20specialised%20lending.pdf"
+   },
+   {
+    "label": "Final report on draft amending RTS on the Slotting Approach",
+    "url": "https://www.eba.europa.eu/sites/default/files/2026-12/191b8a44-be39-4035-9c3a-e909dcfeb55a/Final%20report%20on%20draft%20amending%20RTS%20on%20the%20Slotting%20Approach.pdf"
+   },
+   {
+    "label": "Rechtsakt 2013/575, zitierte Artikel (EUR-Lex)",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R0575"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-24",
+   "model": "sonnet",
+   "source": "HTML, 4 Quelle(n), 372264 Zeichen, gekürzt auf 158878",
+   "dropped": 0,
+   "tokens": 70343
+  }
+ },
  "csdr-2025-10-14-verkuerzung-des-abwicklungszyklus-auf-t-1-im-amtsblatt-veroeffentlicht": {
   "h1": "T+1: Kürzerer Abwicklungszyklus für Wertpapiergeschäfte (VO (EU) 2025/2075)",
   "seo_title": "T+1 ab 11.10.2027: CSDR-Änderung (VO (EU) 2025/2075)",
@@ -51846,6 +52178,202 @@
    "source": "HTML, 1 Quelle(n), 2206 Zeichen, gekürzt auf 2372",
    "dropped": 0,
    "tokens": 12837
+  }
+ },
+ "desonstige-2026-12-23-schneller-durch-die-zuverlaessigkeitspruefung-neue-ausfuellhilfen-der-bafin": {
+  "h1": "Bafin-Ausfüllhilfen für Führungszeugnis und Gewerbezentralregisterauszug",
+  "seo_title": "Bafin Ausfüllhilfen Führungszeugnis Zuverlässigkeitsprüfung",
+  "meta_description": "Bafin veröffentlicht zwei Anleitungen zur Beantragung von Führungszeugnis und Gewerbezentralregisterauszug beim BfJ für die Zuverlässigkeitsprüfung.",
+  "lead": "Die Bafin hat am 23.12.2026 zwei Schritt-für-Schritt-Anleitungen für Führungszeugnisse und Gewerbezentralregisterauszüge veröffentlicht. Sie richten sich an Unternehmen, deren Führungspersonen die Bafin auf Zuverlässigkeit prüft.",
+  "aka": [
+   "Ausfüllhilfe Führungszeugnis Bafin",
+   "Gewerbezentralregisterauszug Bafin",
+   "Zuverlässigkeitsprüfung Geschäftsleiter",
+   "Führungszeugnis Bundesamt für Justiz Bafin",
+   "Registerauskunft digital Bafin"
+  ],
+  "summary": "Die Bafin hat zwei Schritt-für-Schritt-Anleitungen erstellt, die die Beantragung von Führungszeugnissen und Gewerbezentralregisterauszügen vereinfachen[1].\n\nBeide Dokumente werden für die gesetzliche Zuverlässigkeitsprüfung von Führungspersonen in Unternehmen benötigt[1].\n\nDie Anträge stellen die Betroffenen direkt beim Bundesamt für Justiz (BfJ). Bei Einhaltung bestimmter Formalia sendet das BfJ die Registerauskünfte digital direkt an die Bafin[1].\n\nDie Bafin bittet darum, den digitalen Antrag zu nutzen, weil er die Zuverlässigkeitsprüfung deutlich verkürzt[1].",
+  "overview": [
+   "Die Bafin hat am 23.12.2026 zwei Anleitungen veröffentlicht, die die Beantragung von Führungszeugnissen und Gewerbezentralregisterauszügen erleichtern sollen. Beide Dokumente sind Bestandteil der gesetzlichen Zuverlässigkeitsprüfung von Führungspersonen in Unternehmen[1].",
+   "Die Anträge gehen direkt an das Bundesamt für Justiz (BfJ). Hält der Antrag bestimmte Formalia ein, übermittelt das BfJ die Registerauskünfte digital direkt an die Bafin. Die Bafin bittet ausdrücklich um Nutzung des digitalen Antrags, weil er den Prüfprozess deutlich verkürzt[1]. Die Meldung enthält keine neuen materiellen Pflichten, sondern praktische Hilfen zum Verfahren. Welche Formalia im Einzelnen gelten, nennt die Meldung nicht; sie stehen in den Anleitungen selbst."
+  ],
+  "facts": [
+   {
+    "label": "Veröffentlichung",
+    "value": "23.12.2026"
+   },
+   {
+    "label": "Herausgeber",
+    "value": "Bafin"
+   },
+   {
+    "label": "Dokumente",
+    "value": "Zwei Schritt-für-Schritt-Anleitungen (Führungszeugnis, Gewerbezentralregisterauszug)"
+   },
+   {
+    "label": "Antragsstelle",
+    "value": "Bundesamt für Justiz (BfJ)"
+   },
+   {
+    "label": "Übermittlung",
+    "value": "Digital direkt vom BfJ an die Bafin, bei Einhaltung bestimmter Formalia"
+   },
+   {
+    "label": "Zweck",
+    "value": "Gesetzliche Zuverlässigkeitsprüfung von Führungspersonen"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Banken",
+    "note": "Führungspersonen unterliegen der Prüfung",
+    "detail": "Soweit Geschäftsleiter oder andere Führungspersonen von der Bafin auf Zuverlässigkeit geprüft werden, sind die Anleitungen nützlich.",
+    "status": "teilweise"
+   },
+   {
+    "name": "Wertpapierinstitute",
+    "note": "Bei Zuverlässigkeitsprüfung durch die Bafin",
+    "detail": "Die Meldung nennt keine Institutsgruppen; sie gilt für Unternehmen mit Führungspersonen, die der Bafin-Prüfung unterliegen.",
+    "status": "teilweise"
+   },
+   {
+    "name": "Versicherer",
+    "note": "Bei Zuverlässigkeitsprüfung durch die Bafin",
+    "detail": "Die Meldung nennt keine Institutsgruppen; maßgeblich ist, ob Führungspersonen der Bafin-Prüfung unterliegen.",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Bafin-Meldung vom 23.12.2026",
+    "title": "Zwei neue Schritt-für-Schritt-Anleitungen",
+    "text": "Die Bafin stellt je eine Anleitung für die Beantragung von Führungszeugnissen und Gewerbezentralregisterauszügen bereit. Sie sollen den Antrag vereinfachen. Institute sollten sie an betroffene Führungspersonen weitergeben[1]."
+   },
+   {
+    "ref": "",
+    "title": "Antrag direkt beim BfJ",
+    "text": "Die Anträge werden direkt beim Bundesamt für Justiz gestellt, nicht über die Bafin. Betroffene Personen müssen die Anträge daher selbst oder über das Unternehmen beim BfJ einreichen[1]."
+   },
+   {
+    "ref": "",
+    "title": "Digitale Direktübermittlung an die Bafin",
+    "text": "Bei Einhaltung bestimmter Formalia sendet das BfJ die Registerauskünfte direkt digital an die Bafin. Welche Formalia gelten, regeln die Anleitungen. Wer sie verfehlt, riskiert nach der Meldung eine längere Prüfung[1]."
+   },
+   {
+    "ref": "",
+    "title": "Bitte um Nutzung des digitalen Antrags",
+    "text": "Die Bafin bittet darum, den digitalen Antrag zu nutzen, weil er den Prozess der Zuverlässigkeitsprüfung deutlich verkürzt. Es handelt sich um eine Bitte, nicht um eine neue Rechtspflicht[1]."
+   }
+  ],
+  "todos": [
+   "Die beiden Bafin-Anleitungen von bafin.de abrufen und an Führungspersonen im Zuverlässigkeitsverfahren verteilen.",
+   "Interne Checkliste für Anträge beim BfJ anlegen, die die in den Anleitungen genannten Formalia für die digitale Übermittlung an die Bafin abbildet.",
+   "Laufende und anstehende Bestellungen von Führungspersonen daraufhin durchsehen, ob der digitale Antrag genutzt werden kann."
+  ],
+  "timeline": [
+   {
+    "date": "23.12.2026",
+    "label": "Bafin veröffentlicht Ausfüllhilfen",
+    "kind": "kern"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Anlass und Inhalt der Meldung",
+    "items": [
+     "Die Bafin hat zwei Schritt-für-Schritt-Anleitungen für Führungszeugnisse und Gewerbezentralregisterauszüge erstellt[1].",
+     "Beide Dokumente werden für die gesetzliche Zuverlässigkeitsprüfung von Führungspersonen in Unternehmen benötigt[1]."
+    ]
+   },
+   {
+    "heading": "Verfahren beim Bundesamt für Justiz",
+    "items": [
+     "Die Anträge erfolgen direkt beim BfJ[1].",
+     "Bei Einhaltung bestimmter Formalia sendet das BfJ die Registerauskünfte direkt digital an die Bafin[1]."
+    ]
+   },
+   {
+    "heading": "Bitte der Bafin",
+    "items": [
+     "Die Bafin bittet, den digitalen Antrag zu nutzen[1].",
+     "Der digitale Weg verkürzt den Prozess der Zuverlässigkeitsprüfung deutlich[1]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Wo beantrage ich Führungszeugnis und Gewerbezentralregisterauszug?",
+    "a": "Die Anträge werden direkt beim Bundesamt für Justiz gestellt[1]."
+   },
+   {
+    "q": "Welchen Vorteil hat der digitale Antrag?",
+    "a": "Bei Einhaltung bestimmter Formalia übermittelt das BfJ die Auskünfte digital direkt an die Bafin. Das verkürzt die Prüfung deutlich[1]."
+   },
+   {
+    "q": "Ist die Nutzung des digitalen Antrags verpflichtend?",
+    "a": "Die Bafin bittet darum, den digitalen Antrag zu nutzen. Eine Pflicht nennt die Meldung nicht[1]."
+   }
+  ],
+  "impact": "mittel",
+  "open_points": [
+   "Die Meldung nennt die konkreten Formalia für die digitale Direktübermittlung nicht; sie stehen in den Anleitungen, die der Quelltext nicht wiedergibt.",
+   "Die Meldung nennt weder die Rechtsgrundlage der Zuverlässigkeitsprüfung noch betroffene Institutsgruppen im Einzelnen.",
+   "Die Meldung nennt keine Fristen oder Bearbeitungszeiten."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Vollständigkeitskontrolle der Unterlagen zur Zuverlässigkeitsprüfung",
+     "change": "Die Bafin bittet um digitale Anträge beim BfJ, damit die Registerauskünfte direkt bei ihr eingehen und die Prüfung kürzer wird. Dafür müssen bestimmte Formalia eingehalten sein[1].",
+     "steps": [
+      "Compliance legt eine Checkliste an, die die Formalia aus den beiden Bafin-Anleitungen für Führungszeugnis und Gewerbezentralregisterauszug abbildet.",
+      "Vor jeder Antragstellung bestätigt der zuständige Mitarbeiter anhand der Checkliste, dass die Formalia erfüllt sind.",
+      "Compliance dokumentiert je Führungsperson, ob die digitale Übermittlung an die Bafin erfolgt ist."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Beantragung von Führungszeugnis und Gewerbezentralregisterauszug bei Bestellung von Führungspersonen",
+     "change": "Der Antrag läuft direkt über das BfJ, das die Auskünfte bei Einhaltung der Formalia digital an die Bafin sendet. Der Prozess sollte darauf ausgerichtet werden[1].",
+     "steps": [
+      "Compliance nimmt den Antragsschritt beim BfJ mit Verweis auf die Bafin-Anleitungen in den Bestellungsprozess auf.",
+      "Compliance informiert betroffene Führungspersonen frühzeitig über die Bitte der Bafin, den digitalen Antrag zu nutzen.",
+      "Compliance verfolgt den Eingang der Auskünfte bei der Bafin und hält den Status je Person fest."
+     ]
+    }
+   ],
+   "policies": [],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Steuert die Antragstellung und gibt die Anleitungen an Führungspersonen weiter.",
+     "workload": "gering"
+    },
+    {
+     "name": "Personal",
+     "detail": "Unterstützt Führungspersonen bei der Beschaffung der Registerauskünfte, soweit zuständig.",
+     "workload": "gering"
+    },
+    {
+     "name": "Vorstand / Aufsichtsrat",
+     "detail": "Betroffene Führungspersonen stellen die Anträge und sollten die Formalia einhalten.",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, bafin.de",
+    "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Meldung/2026/meldung_2026_12_23_ausfuellhilfen-fuehrungszeugnisse.html"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-24",
+   "model": "sonnet",
+   "source": "HTML, 1 Quelle(n), 1461 Zeichen, gekürzt auf 1620",
+   "dropped": 0,
+   "tokens": 11284
   }
  },
  "dgsd-2026-11-16-eba-supports-further-progress-on-the-banking-union-including-on-deposit-insuranc": {
@@ -127364,6 +127892,584 @@
    "source": "HTML, 1 Quelle(n), 5827 Zeichen, gekürzt auf 5926",
    "dropped": 0,
    "tokens": 15217
+  }
+ },
+ "uksanctions-2026-12-23-ofsi-general-licence-int-2026-11801274": {
+  "h1": "OFSI-Allgemeinlizenz für Insolvenzzahlungen Persia International Bank (INT/2026/11801274)",
+  "seo_title": "OFSI Allgemeinlizenz Persia International Bank Plc",
+  "meta_description": "OFSI erlaubt Zahlungen und Handlungen in den Insolvenzverfahren der Persia International Bank Plc bis 22.12.2031. Auflagen, Meldung in 14 Tagen, 6 Jahre Aufbewahrung.",
+  "lead": "Das britische OFSI hat am 23.12.2026 die Allgemeine Lizenz INT/2026/11801274 nach Regulation 40 der Iran Regulations erteilt. Sie erlaubt Insolvenzverwaltern, britischen Tochtergesellschaften und anderen Personen Zahlungen und Handlungen in den Insolvenzverfahren der Persia International Bank Plc und gilt bis 22.12.2031.",
+  "aka": [
+   "General Licence INT/2026/11801274",
+   "Persia International Bank Insolvenzlizenz",
+   "OFSI Iran Insolvency General Licence",
+   "Iran Sanctions Insolvenz Allgemeinlizenz",
+   "Persia International Bank Plc Lizenz"
+  ],
+  "summary": "Das OFSI hat am 23.12.2026 die Allgemeine Lizenz INT/2026/11801274 nach Regulation 40 der Iran (Sanctions) (Nuclear) (EU Exit) Regulations 2019 erteilt. Sie nimmt Handlungen, die sonst gegen die Verbote der Regulations 12 bis 17 und 17c verstoßen würden, insoweit aus, als sie zur Umsetzung der Erlaubnisse nötig sind[2].\n\nErlaubt sind Zahlungen und sonstige Handlungen im Zusammenhang mit den Insolvenzverfahren der UK Subsidiaries, also der Persia International Bank Plc und ihrer britischen Tochtergesellschaften, vor und nach Verfahrenseröffnung. Das gilt für jede Person, ausdrücklich auch für Insolvenzverwalter und UK Subsidiaries. Eine Relevant Institution darf solche Zahlungen verarbeiten[2].\n\nBedingungen: Mittel dürfen designierten Personen (DP) nur zufließen, wenn sie auf ein Frozen Account gehen und wirtschaftliche Ressourcen im Vereinigten Königreich eingefroren werden. Zahlungen an Personen mit Bezug zum Iran sind ausgeschlossen, Barzahlungen ebenfalls[2].\n\nPflichten: Wer zahlt, muss HM Treasury binnen 14 Tagen nach der ersten Zahlung schriftlich informieren und aktuelle Kontaktdaten liefern. Unterlagen sind mindestens 6 Jahre aufzubewahren[2].\n\nDie Lizenz gilt ab 23.12.2026 und läuft am 22.12.2031 um 23:59 Uhr ab. HM Treasury kann sie jederzeit ändern, widerrufen oder aussetzen[2].",
+  "overview": [
+   "Die Allgemeine Lizenz INT/2026/11801274 ist auf Grundlage von Regulation 40 der Iran (Sanctions) (Nuclear) (EU Exit) Regulations 2019 ergangen. Das OFSI nutzt dafür seine Befugnis nach dem Sanctions and Anti-Money Laundering Act 2018[2, 3]. Sie schafft eine sanktionsrechtliche Grundlage für Zahlungen und Handlungen in Insolvenzverfahren der Persia International Bank Plc und ihrer britischen Tochtergesellschaften[1, 2].",
+   "Für Institute zählt, dass die Erlaubnis an Bedingungen, eine Meldepflicht und eine Aufbewahrungspflicht geknüpft ist. Die Lizenz deckt keine Handlung, bei der der Handelnde weiß oder begründet vermutet, dass Mittel unter Verstoß gegen die Iran Regulations behandelt werden[2]. Das Meldeverfahren bedeutet keine Prüfung durch HM Treasury, ob eine Handlung tatsächlich erlaubt ist[2]."
+  ],
+  "facts": [
+   {
+    "label": "Kennung",
+    "value": "General Licence INT/2026/11801274"
+   },
+   {
+    "label": "Rechtsgrundlage",
+    "value": "Regulation 40 Iran (Sanctions) (Nuclear) (EU Exit) Regulations 2019"
+   },
+   {
+    "label": "Erteilt am",
+    "value": "23.12.2026"
+   },
+   {
+    "label": "Gültig bis",
+    "value": "22.12.2031, 23:59 Uhr"
+   },
+   {
+    "label": "Meldefrist",
+    "value": "14 Tage nach der ersten Zahlung"
+   },
+   {
+    "label": "Aufbewahrung",
+    "value": "mindestens 6 Jahre"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Banken",
+    "note": "als Relevant Institution Zahlungen verarbeiten",
+    "detail": "Institute mit Part 4A FSMA Erlaubnis dürfen lizenzkonforme Zahlungen verarbeiten und müssen Frozen Account Vorgaben beachten.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Zahlungsinstitute",
+    "note": "Erlaubnis nach Payment Services Regulations",
+    "detail": "Nach Part 2 der Payment Services Regulations zugelassene oder registrierte Personen zählen zu den Relevant Institutions.",
+    "status": "betroffen"
+   },
+   {
+    "name": "E-Geld-Institute",
+    "note": "Erlaubnis nach Electronic Money Regulations",
+    "detail": "Nach Part 2 der Electronic Money Regulations zugelassene oder registrierte Personen zählen zu den Relevant Institutions.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Marktinfrastrukturen",
+    "note": "Clearing, CCP, CSD, Zahlungssysteme",
+    "detail": "Anerkannte Clearinghäuser, CCPs, CSDs sowie Betreiber und Dienstleister anerkannter Zahlungssysteme fallen unter Relevant Institution.",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Ziff. 1, 2",
+    "title": "Rechtsgrundlage und Ausnahmewirkung",
+    "text": "Die Lizenz ergeht nach Regulation 40 der Iran Regulations. Handlungen, die gegen die Verbote der Regulations 12 bis 17 und 17c verstoßen würden, sind ausgenommen, soweit das zur Umsetzung der Erlaubnisse erforderlich ist. Institute müssen Zahlungen daher am Lizenzumfang messen[2].",
+    "ref_note": ""
+   },
+   {
+    "ref": "Ziff. 4.1",
+    "title": "Erlaubnis für Personen",
+    "text": "Jede Person, ausdrücklich Insolvenzverwalter und UK Subsidiaries, darf Zahlungen leisten, empfangen oder verarbeiten und sonstige Handlungen im Zusammenhang mit den Insolvenzverfahren vornehmen, vor wie nach deren Beginn[2]."
+   },
+   {
+    "ref": "Ziff. 4.2",
+    "title": "Erlaubnis für Relevant Institutions",
+    "text": "Eine Relevant Institution darf Zahlungen verarbeiten, die nach den Erlaubnissen der Lizenz erfolgen. Dazu gehören Inhaber einer Part 4A Erlaubnis, Zahlungs- und E-Geld-Institute, anerkannte Clearinghäuser, CCPs und CSDs sowie Betreiber und Dienstleister anerkannter Zahlungssysteme[2]."
+   },
+   {
+    "ref": "Ziff. 3",
+    "title": "Definition Insolvency Proceedings",
+    "text": "Erfasst sind Verfahren nach dem Insolvency Act 1986 und dem Banking Act 2009: Zahlungsaussetzung, Moratorium, Abwicklung, Auflösung, Administration, Reorganisation, Vergleiche mit Gläubigern und Verwertung von Sicherheiten bei den UK Subsidiaries. Eingeschlossen sind Zwangsliquidationen, Verfahren nach dem Companies Act 2014 (Irland), analoge Verfahren in jeder Jurisdiktion und Bankinsolvenzverfahren nach Part 2 Banking Act 2009[2]."
+   },
+   {
+    "ref": "Ziff. 3",
+    "title": "Definition UK Subsidiary und Insolvency Practitioner",
+    "text": "UK Subsidiary ist die Persia International Bank Plc und jede im Vereinigten Königreich gegründete Einheit, die direkt oder indirekt von ihr gehalten oder kontrolliert wird. Insolvency Practitioner ist jeder gerichtlich bestellte Liquidator, vorläufige Liquidator, Receiver, Administrator, Monitor, Compulsory Manager oder vergleichbare Amtsinhaber[2]."
+   },
+   {
+    "ref": "Ziff. 5",
+    "title": "Bedingung für designierte Personen",
+    "text": "Mittel dürfen einer DP (nach Regulation 5 designierte Person und von ihr gehaltene oder kontrollierte Einheiten) nur zufließen, wenn sie auf ein Frozen Account überwiesen werden. Wirtschaftliche Ressourcen müssen im Vereinigten Königreich eingefroren werden. Ein Frozen Account ist ein britisches Konto bei einer Relevant Institution[2]."
+   },
+   {
+    "ref": "Ziff. 6, 7",
+    "title": "Iran-Bezug und Bargeld",
+    "text": "Mittel dürfen nicht an Personen gehen, die im Iran sitzen, dort ansässig, gegründet oder domiziliert sind. Barzahlungen sind nicht erlaubt[2]."
+   },
+   {
+    "ref": "Ziff. 8, 8.1",
+    "title": "Meldepflicht",
+    "text": "Wer nach der Lizenz zahlt, muss HM Treasury schriftlich, auch per E-Mail an ofsi@hmtreasury.gov.uk, über die lizenzierte Tätigkeit informieren und aktuelle Kontaktdaten angeben, und zwar binnen 14 Tagen nach der ersten Zahlung. Die Meldung ist keine Bestätigung der Zulässigkeit[2]."
+   },
+   {
+    "ref": "Ziff. 9",
+    "title": "Aufbewahrung",
+    "text": "Wer nach der Lizenz handelt, einschließlich Zahlungen oder physischer Verbringung von Barvermögen zur Verwahrung, muss genaue, vollständige und lesbare Aufzeichnungen mindestens 6 Jahre führen, in Papier oder elektronisch[2]."
+   },
+   {
+    "ref": "Ziff. 10 bis 13",
+    "title": "Schranken, Datenschutz, Laufzeit",
+    "text": "Nicht gedeckt ist eine Handlung, bei der der Handelnde weiß oder begründet vermutet, dass sie zu einem Verstoß gegen die Iran Regulations führt. Gemeldete Daten werden nur nach UK GDPR und Data Protection Act 2018 offengelegt. Die Lizenz gilt vom 23.12.2026 bis 22.12.2031, 23:59 Uhr; HM Treasury kann sie jederzeit ändern, widerrufen oder aussetzen[2]."
+   }
+  ],
+  "todos": [
+   "Prüfen, ob das Institut Zahlungen im Zusammenhang mit Insolvenzverfahren der Persia International Bank Plc oder ihrer UK Subsidiaries verarbeitet, und Lizenzbezug im Sanktionsscreening hinterlegen.",
+   "Frozen Account Verfahren für Zahlungen an designierte Personen sowie Sperren für Iran-Bezug und Barzahlungen einrichten.",
+   "Meldung an HM Treasury binnen 14 Tagen nach der ersten Zahlung und 6 Jahre Aufbewahrung organisatorisch sicherstellen.",
+   "Lizenzende 22.12.2031 sowie Änderungs-, Widerrufs- und Aussetzungsrisiko im Monitoring führen."
+  ],
+  "timeline": [
+   {
+    "date": "23.12.2026",
+    "label": "Lizenz erteilt, in Kraft",
+    "kind": "kern"
+   },
+   {
+    "date": "22.12.2031",
+    "label": "Lizenz läuft ab (23:59 Uhr)",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Ziff. 1 und 2: Grundlage und Ausnahme",
+    "items": [
+     "Die Lizenz wird nach Regulation 40 der Iran Regulations erteilt[2].",
+     "Handlungen, die gegen die Verbote der Regulations 12 bis 17 und 17c verstoßen würden, sind insoweit ausgenommen, wie es zur Umsetzung der Erlaubnisse erforderlich ist[2]."
+    ]
+   },
+   {
+    "heading": "Ziff. 3: Definitionen",
+    "items": [
+     "UK Subsidiary, Insolvency Practitioner und Insolvency Proceedings sind weit gefasst und schließen analoge Verfahren in jeder Jurisdiktion ein[2].",
+     "DP umfasst nach Regulation 5 designierte Personen und von ihnen gehaltene oder kontrollierte Einheiten[2].",
+     "Frozen Account ist ein britisches Konto bei einer Relevant Institution, das eine designierte Person hält oder kontrolliert[2].",
+     "Relevant Institution umfasst Part 4A FSMA Erlaubnisinhaber, Zahlungs- und E-Geld-Institute, anerkannte Clearinghäuser, CCPs, CSDs und Zahlungssystembetreiber oder Dienstleister[2]."
+    ]
+   },
+   {
+    "heading": "Ziff. 4: Erlaubnisse",
+    "items": [
+     "Personen dürfen Zahlungen und sonstige Handlungen in den Insolvenzverfahren vornehmen, vor und nach Eröffnung[2].",
+     "Relevant Institutions dürfen lizenzkonforme Zahlungen verarbeiten[2]."
+    ]
+   },
+   {
+    "heading": "Ziff. 5 bis 7: Bedingungen",
+    "items": [
+     "Mittel an DP nur auf ein Frozen Account, wirtschaftliche Ressourcen nur eingefroren im Vereinigten Königreich[2].",
+     "Keine Mittel an Personen mit Iran-Bezug (Sitz, Ansässigkeit, Gründung, Domizil)[2].",
+     "Keine Barzahlungen[2]."
+    ]
+   },
+   {
+    "heading": "Ziff. 8 und 9: Meldung und Aufzeichnungen",
+    "items": [
+     "Schriftliche Meldung an HM Treasury mit Kontaktdaten binnen 14 Tagen nach der ersten Zahlung[2].",
+     "Aufbewahrung der Aufzeichnungen mindestens 6 Jahre[2].",
+     "Die Meldung bestätigt nicht die Zulässigkeit der Handlung[2]."
+    ]
+   },
+   {
+    "heading": "Ziff. 10 bis 13: Allgemeines",
+    "items": [
+     "Keine Deckung bei Wissen oder begründetem Verdacht eines Verstoßes gegen die Iran Regulations[2].",
+     "Datenweitergabe nur nach UK GDPR und Data Protection Act 2018[2].",
+     "Geltung vom 23.12.2026 bis 22.12.2031, 23:59 Uhr; Änderung, Widerruf oder Aussetzung jederzeit möglich[2]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Wer darf die Lizenz nutzen?",
+    "a": "Jede Person, ausdrücklich Insolvenzverwalter und UK Subsidiaries, für Zahlungen und Handlungen in den Insolvenzverfahren. Relevant Institutions dürfen solche Zahlungen verarbeiten[2]."
+   },
+   {
+    "q": "Welche Fristen gelten?",
+    "a": "Meldung an HM Treasury binnen 14 Tagen nach der ersten Zahlung, Aufbewahrung 6 Jahre, Lizenz bis 22.12.2031, 23:59 Uhr[2]."
+   },
+   {
+    "q": "Sind Barzahlungen oder Zahlungen in den Iran erlaubt?",
+    "a": "Nein. Barzahlungen und Mittel an Personen mit Iran-Bezug sind ausgeschlossen. Zahlungen an DP nur auf ein Frozen Account[2]."
+   }
+  ],
+  "impact": "mittel",
+  "open_points": [
+   "Die Quelle nennt keine Insolvenzverfahren, Verwalter oder Verfahrensdaten im Einzelnen; der Anlass der Lizenz ist nicht dargelegt.",
+   "Ob und wie Institute außerhalb des Vereinigten Königreichs betroffen sind, ergibt sich aus der Quelle nicht."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Zahlungsfreigabe unter General Licence INT/2026/11801274",
+     "change": "Zahlungen im Zusammenhang mit den Insolvenzverfahren der Persia International Bank Plc dürfen nur unter den Bedingungen der Ziff. 5 bis 7 verarbeitet werden, weil die Lizenz die Verbote der Iran Regulations nur insoweit aufhebt.",
+     "steps": [
+      "Das Sanktionsscreening erhält eine Regel, die Zahlungen mit Bezug zu den Insolvenzverfahren der UK Subsidiaries erkennt und zur manuellen Prüfung stellt.",
+      "Die Prüfung dokumentiert je Zahlung, ob Zahlungsempfänger eine DP ist oder Iran-Bezug hat und ob Barzahlung vorliegt.",
+      "Bei DP als Empfänger wird die Zahlung nur freigegeben, wenn das Zielkonto ein britisches Frozen Account bei einer Relevant Institution ist.",
+      "Das Ergebnis der Prüfung wird revisionssicher mit Verweis auf INT/2026/11801274 abgelegt."
+     ]
+    },
+    {
+     "name": "Prüfung des Wissens oder Verdachts nach Ziff. 10",
+     "change": "Die Lizenz deckt keine Handlung, bei der Wissen oder begründeter Verdacht auf einen Verstoß gegen die Iran Regulations besteht.",
+     "steps": [
+      "Compliance legt Kriterien fest, wann ein begründeter Verdacht vorliegt, etwa Hinweise auf Iran-Bezug des Begünstigten.",
+      "Mitarbeiter eskalieren Verdachtsfälle vor Ausführung an Compliance.",
+      "Compliance dokumentiert die Entscheidung und ihre Begründung."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Meldung an HM Treasury nach der ersten Zahlung",
+     "change": "Wer nach der Lizenz zahlt, muss binnen 14 Tagen nach der ersten Zahlung schriftlich informieren und Kontaktdaten liefern.",
+     "steps": [
+      "Der Prozessverantwortliche stellt fest, ob das Institut selbst Zahlender im Sinne der Ziff. 8 ist, und hält das Datum der ersten Zahlung fest.",
+      "Eine Meldevorlage mit Lizenznummer und aktuellen Kontaktdaten wird vorbereitet.",
+      "Die Meldung geht binnen 14 Tagen an ofsi@hmtreasury.gov.uk, der Versandnachweis wird abgelegt."
+     ]
+    },
+    {
+     "name": "Aufbewahrung der Lizenzunterlagen",
+     "change": "Aufzeichnungen über lizenzierte Tätigkeiten sind mindestens 6 Jahre genau, vollständig und lesbar vorzuhalten.",
+     "steps": [
+      "Die Archivierung wird für Zahlungen unter dieser Lizenz mit einer Aufbewahrungsfrist von mindestens 6 Jahren gekennzeichnet.",
+      "Die Dokumentation umfasst Zahlungsdaten, Prüfergebnisse und Meldung.",
+      "Die Lesbarkeit wird regelmäßig stichprobenartig geprüft."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Sanktionsrichtlinie und Lizenzverzeichnis",
+     "change": "Die neue Allgemeine Lizenz mit Laufzeit bis 22.12.2031 ist in das Verzeichnis genutzter Lizenzen aufzunehmen, weil sie jederzeit geändert, widerrufen oder ausgesetzt werden kann.",
+     "steps": [
+      "Compliance ergänzt das Lizenzverzeichnis um Kennung, Geltungszeitraum, Bedingungen und Pflichten.",
+      "Die Richtlinie regelt Verantwortlichkeiten für Meldung und Aufbewahrung.",
+      "Ein Monitoring auf Änderungen, Widerruf oder Aussetzung durch HM Treasury wird festgelegt."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Setzt Screeningregeln, Lizenzverzeichnis, Meldung und Verdachtsprüfung um.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Zahlungsverkehr / Marktservice",
+     "detail": "Verarbeitet Zahlungen, setzt Frozen Account und Barzahlungsverbot operativ um.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Rechtsabteilung",
+     "detail": "Klärt Reichweite der Lizenz und Rolle des Instituts als Relevant Institution.",
+     "workload": "gering"
+    },
+    {
+     "name": "IT",
+     "detail": "Konfiguriert Filterregeln und Archivierung.",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, gov.uk",
+    "url": "https://www.gov.uk/government/publications/ofsi-general-licence-int202611801274"
+   },
+   {
+    "label": "General Licence -INT-2026-11801274- 23.12.26",
+    "url": "https://assets.publishing.service.gov.uk/media/6b2bc21fced9b24e634cd418/General_Licence_-INT-2026-11801274-_23.12.26.pdf"
+   },
+   {
+    "label": "Publication Notice Document - General licence - INT-2026-11801274-23.12.26",
+    "url": "https://assets.publishing.service.gov.uk/media/6b2bc231cca583e1904cd3f6/Publication_Notice_Document_-_General_licence_-_INT-2026-11801274-23.12.26.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-24",
+   "model": "sonnet",
+   "source": "HTML, 3 Quelle(n), 14351 Zeichen, gekürzt auf 14872",
+   "dropped": 0,
+   "tokens": 18958
+  }
+ },
+ "uksanctions-2026-12-23-statutory-guidance-global-human-rights-and-ihl-sanctions-guidance": {
+  "h1": "Globale Menschenrechts- und IHL-Sanktionen: Statutory Guidance (Regulations 2026)",
+  "seo_title": "UK Global Human Rights und IHL Sanktionen Guidance",
+  "meta_description": "OFSI und FCDO veröffentlichen am 23.12.2026 die Statutory Guidance zum UK-Sanktionsregime für Menschenrechte und IHL: Asset Freeze, Travel Ban.",
+  "lead": "OFSI und das FCDO haben am 23.12.2026 die gesetzliche Leitlinie zum Sanktionsregime für globale Menschenrechte und humanitäres Völkerrecht (IHL) samt Kurzübersicht veröffentlicht. Das Regime richtet sich ausschließlich gegen designierte Personen und gilt für Institute, die dem UK-Sanktionsrecht unterliegen.",
+  "aka": [
+   "Global Human Rights Sanctions UK",
+   "IHL Sanctions Regime",
+   "Global Human Rights and IHL Sanctions Regulations 2026",
+   "UK Menschenrechtssanktionen",
+   "OFSI Statutory Guidance Menschenrechte"
+  ],
+  "summary": "OFSI und das Foreign, Commonwealth & Development Office haben am 23.12.2026 die Statutory Guidance zum Sanktionsregime für globale Menschenrechte und humanitäres Völkerrecht veröffentlicht, ergänzt um eine Kurzübersicht zu Zweck, Anwendungsbereich und Verboten[1].\n\nGrundlage sind die Global Human Rights and International Humanitarian Law (IHL) Sanctions Regulations 2026 und bestimmte weitere Verordnungen, die laut Quelle in Kraft sind[1].\n\nDas Regime beschränkt sich auf Sanktionen gegen designierte Personen. Wer designiert ist und welche Sanktionen gegen ihn gelten, ergibt sich aus der UK Sanctions List; designiert sein können Einzelpersonen, Unternehmen und Organisationen[1].\n\nMögliche Maßnahmen sind das Einfrieren von Vermögenswerten, das Verbot, designierten Personen oder zu ihrem Nutzen Gelder oder wirtschaftliche Ressourcen zur Verfügung zu stellen, Director Disqualification und ein Einreiseverbot (Travel Ban)[1].\n\nSanktionen auf Waren und Dienstleistungen gibt es unter diesem Regime nicht. Die Kurzübersicht ist nicht abschließend und ersetzt weder die Leitlinie noch die Verordnungen[1].",
+  "overview": [
+   "Die Veröffentlichung besteht aus der gesetzlichen Leitlinie (Statutory Guidance) zum Global Human Rights and IHL Sanctions Regime und einer Kurzübersicht auf GOV.UK. Herausgeber sind das FCDO und OFSI. Die Kurzübersicht fasst Zweck, Anwendungsbereich und Verbote des Regimes zusammen[1].",
+   "Für Institute zählt der Zuschnitt des Regimes: Es erfasst nur designierte Personen, keine Waren und Dienstleistungen. Die Leitlinie listet die möglichen Sanktionen im Detail auf. Die Kurzübersicht nennt davon Vermögenseinfrierung, Bereitstellungsverbot, Director Disqualification und Einreiseverbot. Der Quelltext der Leitlinie selbst liegt nicht vor, daher beruht diese Seite auf der Kurzübersicht[1]."
+  ],
+  "facts": [
+   {
+    "label": "Veröffentlicht",
+    "value": "23.12.2026"
+   },
+   {
+    "label": "Herausgeber",
+    "value": "FCDO und OFSI"
+   },
+   {
+    "label": "Dokumenttyp",
+    "value": "Statutory Guidance mit Kurzübersicht"
+   },
+   {
+    "label": "Rechtsgrundlage",
+    "value": "Global Human Rights and IHL Sanctions Regulations 2026 und weitere Verordnungen"
+   },
+   {
+    "label": "Reichweite",
+    "value": "Nur designierte Personen"
+   },
+   {
+    "label": "Waren und Dienstleistungen",
+    "value": "Keine Sanktionen"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Banken",
+    "note": "Screening und Einfrierung",
+    "detail": "Kunden und Transaktionen gegen die UK Sanctions List abgleichen, Vermögenswerte designierter Personen einfrieren, Bereitstellung unterbinden.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Wertpapierinstitute",
+    "note": "Screening und Einfrierung",
+    "detail": "Designierte Personen im Kunden- und Depotbestand erkennen und Vermögenswerte einfrieren, soweit UK-Sanktionsrecht gilt.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Zahlungsinstitute",
+    "note": "Zahlungen an designierte Personen",
+    "detail": "Zahlungen von und zugunsten designierter Personen stoppen, soweit UK-Sanktionsrecht gilt.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Versicherer",
+    "note": "Bereitstellungsverbot",
+    "detail": "Leistungen und Zahlungen an designierte Personen oder zu deren Gunsten sind vom Verbot der Bereitstellung erfasst, soweit UK-Recht gilt.",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Kurzübersicht, Summary",
+    "title": "Regime nur gegen designierte Personen",
+    "text": "Das Regime ist auf Sanktionen gegen designierte Personen beschränkt[1]. Institute müssen daher keine Waren- oder Dienstleistungsbeschränkungen umsetzen, sondern designierte Personen identifizieren und die gegen sie verhängten Maßnahmen anwenden. Maßgeblich ist die UK Sanctions List.",
+    "kind": "x"
+   },
+   {
+    "ref": "Designated persons",
+    "title": "Designierte Personen und UK Sanctions List",
+    "text": "Die UK Sanctions List nennt, wer unter dem Regime designiert ist und welche Sanktionen auf ihn angewendet wurden. Designiert sein können Einzelpersonen, Unternehmen oder Organisationen. Institute müssen deshalb nicht nur natürliche Personen, sondern auch Gesellschaften und Organisationen in das Screening einbeziehen[1]."
+   },
+   {
+    "ref": "Designated persons",
+    "title": "Vermögenseinfrierung",
+    "text": "Zu den Sanktionen zählt ein Asset Freeze auf Gelder und andere Vermögenswerte der designierten Person. Institute müssen betroffene Konten und Vermögenswerte identifizieren und sperren. Die Details der Pflichten ergeben sich aus der Leitlinie und den Verordnungen[1]."
+   },
+   {
+    "ref": "Designated persons",
+    "title": "Bereitstellungsverbot",
+    "text": "Verboten ist, designierten Personen oder zu ihren Gunsten Gelder oder wirtschaftliche Ressourcen zur Verfügung zu stellen. Das erfasst auch Zahlungen und Leistungen, die einer designierten Person mittelbar zugutekommen. Institute müssen Transaktionen darauf ausrichten[1]."
+   },
+   {
+    "ref": "Designated persons",
+    "title": "Director Disqualification",
+    "text": "Als weitere Maßnahme nennt die Leitlinie die Director Disqualification gegen designierte Personen. Institute sollten bei Organbesetzungen und Geschäftsleiterprüfungen im Kundenumfeld darauf achten[1]."
+   },
+   {
+    "ref": "Designated persons",
+    "title": "Einreiseverbot (Travel Ban)",
+    "text": "Die Leitlinie nennt zudem ein Einreiseverbot als immigration sanction. Es betrifft die Person selbst und ist für Institute vor allem bei der Bewertung von Kundenbeziehungen relevant[1]."
+   },
+   {
+    "ref": "Sanctioned goods and services",
+    "title": "Keine Waren- und Dienstleistungssanktionen",
+    "text": "Unter diesem Regime gelten keine Sanktionen in Bezug auf Waren und Dienstleistungen[1]. Handels- und Dienstleistungsfinanzierungen sind daher nur insoweit betroffen, als eine designierte Person beteiligt ist."
+   },
+   {
+    "ref": "Details",
+    "title": "Status der Kurzübersicht",
+    "text": "Die Kurzübersicht ist nicht abschließend und ersetzt weder die Leitlinie noch die Verordnungen[1]. Institute müssen für verbindliche Pflichten auf die Verordnungen und die Statutory Guidance abstellen."
+   }
+  ],
+  "todos": [
+   "Prüfen, ob die UK Sanctions List mit den Einträgen zum Global Human Rights and IHL Regime im Screening-Tool hinterlegt ist und aktuell abgerufen wird.",
+   "Statutory Guidance und Global Human Rights and IHL Sanctions Regulations 2026 lesen und mit den internen Sanktionsarbeitsanweisungen abgleichen.",
+   "Verfahren für Einfrierung und Bereitstellungsverbot dokumentieren, inklusive Meldewege und Zuständigkeiten."
+  ],
+  "timeline": [
+   {
+    "date": "16.12.2026",
+    "label": "Libyen-Sanktionen Leitfaden",
+    "kind": "schritt",
+    "slug": "uksanctions-2026-12-16-statutory-guidance-libya-sanctions-guidance"
+   },
+   {
+    "date": "23.12.2026",
+    "label": "Statutory Guidance veröffentlicht",
+    "kind": "kern"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Einordnung der Veröffentlichung",
+    "items": [
+     "FCDO und OFSI veröffentlichen die Statutory Guidance zum Global Human Rights and IHL Sanctions Regime samt Kurzübersicht[1].",
+     "Veröffentlichungsdatum ist der 23.12.2026[1].",
+     "Die Global Human Rights and IHL Sanctions Regulations 2026 und weitere Verordnungen sind laut Text in Kraft[1]."
+    ]
+   },
+   {
+    "heading": "Summary: Anwendungsbereich",
+    "items": [
+     "Das Regime beschränkt sich auf Sanktionen gegen designierte Personen[1].",
+     "Die Kurzübersicht ist nicht abschließend und kein Ersatz für Leitlinie oder Verordnungen[1]."
+    ]
+   },
+   {
+    "heading": "Designated persons",
+    "items": [
+     "Die UK Sanctions List zeigt, wer designiert ist und welche Sanktionen gelten[1].",
+     "Designiert sein können Einzelpersonen, Unternehmen oder Organisationen[1].",
+     "Mögliche Sanktionen sind Asset Freeze, Bereitstellungsverbot, Director Disqualification und Travel Ban[1]."
+    ]
+   },
+   {
+    "heading": "Sanctioned goods and services",
+    "items": [
+     "Unter dem Regime gelten keine Sanktionen in Bezug auf Waren und Dienstleistungen[1].",
+     "Beschränkungen ergeben sich nur aus Maßnahmen gegen designierte Personen[1]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Wer ist vom Regime betroffen?",
+    "a": "Betroffen sind die in der UK Sanctions List designierten Personen, also Einzelpersonen, Unternehmen oder Organisationen. Institute müssen sie erkennen und die Maßnahmen anwenden[1]."
+   },
+   {
+    "q": "Gibt es Waren- oder Dienstleistungssanktionen?",
+    "a": "Nein. Unter diesem Regime gelten keine Sanktionen in Bezug auf Waren und Dienstleistungen[1]."
+   },
+   {
+    "q": "Ersetzt die Kurzübersicht die Leitlinie?",
+    "a": "Nein. Sie ist nicht abschließend und ersetzt weder die Statutory Guidance noch die Verordnungen[1]."
+   }
+  ],
+  "impact": "hoch",
+  "open_points": [
+   "Der Volltext der Statutory Guidance liegt nicht vor; die Seite beruht nur auf der Kurzübersicht.",
+   "Inkrafttretensdatum der Regulations 2026 und Meldepflichten gegenüber OFSI sind in der Quelle nicht genannt.",
+   "Namen und Zahl der designierten Personen sind nicht Teil der Quelle."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Screening gegen die UK Sanctions List",
+     "change": "Designierte Personen unter dem Global Human Rights und IHL Regime sind in der UK Sanctions List geführt; Institute müssen sie im Kunden- und Transaktionsscreening erkennen, weil Asset Freeze und Bereitstellungsverbot an die Designierung anknüpfen.",
+     "steps": [
+      "Die Compliance stellt sicher, dass die Sanktionslistenquelle im Screening-System die UK Sanctions List samt Einträgen dieses Regimes enthält.",
+      "Die IT dokumentiert Aktualisierungsintervall und Importprotokoll der Liste und weist nach, dass neue Designierungen zeitnah geladen werden.",
+      "Die Compliance testet mit Stichproben bekannter designierter Einzelpersonen, Unternehmen und Organisationen, ob Treffer erzeugt werden.",
+      "Das Ergebnis wird als Testprotokoll mit Datum und Verantwortlichem abgelegt."
+     ]
+    },
+    {
+     "name": "Einfrierung von Vermögenswerten",
+     "change": "Der Asset Freeze betrifft Gelder und andere Vermögenswerte designierter Personen; Konten und Positionen müssen bei Treffer gesperrt werden.",
+     "steps": [
+      "Die Compliance legt fest, wer bei bestätigtem Treffer die Sperrung auslöst und innerhalb welcher Frist.",
+      "Die IT richtet Sperrvermerke ein, die Verfügungen und Zahlungen auf betroffenen Konten und Depots blockieren.",
+      "Die Compliance dokumentiert jede Sperrung mit Treffergrundlage und Zeitpunkt."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Zahlungs- und Transaktionsfreigabe",
+     "change": "Das Verbot, designierten Personen oder zu ihren Gunsten Gelder oder wirtschaftliche Ressourcen bereitzustellen, wirkt unmittelbar auf Zahlungen und Leistungen.",
+     "steps": [
+      "Der Zahlungsverkehr gleicht Auftraggeber, Begünstigte und erkennbar wirtschaftlich Begünstigte mit der UK Sanctions List ab.",
+      "Treffer werden angehalten und an die Compliance zur Bewertung weitergeleitet.",
+      "Die Compliance entscheidet über Freigabe oder Sperrung und hält die Begründung schriftlich fest."
+     ]
+    },
+    {
+     "name": "Onboarding und Kundenüberprüfung",
+     "change": "Designierte Personen können Einzelpersonen, Unternehmen oder Organisationen sein; auch Eigentümer- und Kontrollstrukturen sind relevant.",
+     "steps": [
+      "Der Vertrieb erhebt bei Unternehmenskunden Angaben zu Eigentümern und Kontrollpersonen vollständig.",
+      "Die Compliance gleicht diese Personen mit der UK Sanctions List ab.",
+      "Treffer führen zu Ablehnung oder Eskalation mit dokumentierter Entscheidung."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Sanktionsrichtlinie und Arbeitsanweisungen",
+     "change": "Die Richtlinie muss das Global Human Rights und IHL Regime mit Asset Freeze, Bereitstellungsverbot, Director Disqualification und Travel Ban als zu beachtende Maßnahmen abbilden.",
+     "steps": [
+      "Die Rechtsabteilung gleicht die Richtlinie mit der Statutory Guidance und den Regulations 2026 ab.",
+      "Die Compliance ergänzt das Regime in der Liste der angewandten Sanktionsregime.",
+      "Der Vorstand genehmigt die aktualisierte Fassung und das Datum der Gültigkeit wird vermerkt."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Verantwortet Screening, Trefferbewertung, Sperrungen und Anpassung der Richtlinie.",
+     "workload": "mittel"
+    },
+    {
+     "name": "IT",
+     "detail": "Stellt Listenimport und Sperrfunktionen im Screening- und Kernbankensystem sicher.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Zahlungsverkehr / Marktservice",
+     "detail": "Wendet Zahlungsfilter an und stoppt Transaktionen mit Bezug zu designierten Personen.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Rechtsabteilung",
+     "detail": "Wertet Leitlinie und Verordnungen aus und bewertet Einzelfälle.",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, gov.uk",
+    "url": "https://www.gov.uk/government/publications/global-human-rights-and-ihl-sanctions-guidance"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-24",
+   "model": "sonnet",
+   "source": "HTML, 1 Quelle(n), 2775 Zeichen, gekürzt auf 2896",
+   "dropped": 0,
+   "tokens": 13037
   }
  },
  "uksddt-2026-01-20-sddt-endgueltiges-vereinfachtes-kapitalregime-ab-01-01-2027-ps4-26": {
