@@ -9707,6 +9707,22 @@
      "Compliance gleicht die Monitoring-Szenarien nach Veröffentlichung der finalen Fassung mit den Indikatoren ab. IT passt die Szenarien an.",
      "Compliance dokumentiert in jeder Verdachtsfallbeurteilung, welche Indikatoren zur Entscheidung führten, und wertet die Meldequalität anhand der Indikatoren aus."
     ]
+   },
+   {
+    "slug": "cssfaml-2026-12-21-circular-cssf-26-921",
+    "status": "final",
+    "package": "Jahresbericht zur Geldwäscheprävention an die CSSF (SRRC)",
+    "obligations": [
+     "Luxemburger Fondsmanager, registrierte AIFMs, Luxemburger Zweigniederlassungen ausländischer Fondsmanager und beaufsichtigte Luxemburger Fonds erstellen den Jahresbericht SRRC zum Stichtag 31. Dezember. Sie reichen ihn bis zum 31. Mai über eDesk ein. Das gilt für Geschäftsjahre, die am oder nach dem 31.12.2026 enden.",
+     "Die bisherige Frist von fünf Monaten nach Abschluss des Jahresabschlusses der jeweiligen Einheit entfällt, ebenso die Zusatzfrist für den Abschluss zum 31.12.2023. Auch Einheiten mit abweichendem Geschäftsjahr melden nun einheitlich bis zum 31. Mai.",
+     "Fonds, die eine Luxemburger Verwaltungsgesellschaft benannt haben, die den Bericht einreicht, reichen selbst nichts ein.",
+     "Der Responsable du Respect bleibt für die Einreichung letztverantwortlich. Er darf die technische Einreichung an einen eDesk-Nutzer mit der Rolle „AML/CFT responsible“ delegieren. Die Delegation muss schriftlich dokumentiert sein und der CSSF auf Anforderung vorliegen."
+    ],
+    "steps": [
+     "Compliance stellt Fristenkalender und Prozessplan auf den Stichtag 31. Dezember und den Einreichungstermin 31. Mai um. Sie legt interne Abgabetermine für die Datenlieferanten fest, damit die Freigabe rechtzeitig vor dem 31. Mai erfolgt.",
+     "Der Responsable du Respect prüft, ob für jeden eDesk-Nutzer, der einreicht, eine schriftliche Delegation vorliegt. Compliance legt die Dokumente so ab, dass sie der CSSF auf Anforderung sofort vorliegen.",
+     "Compliance stellt für jeden Fonds fest, ob eine Verwaltungsgesellschaft den Bericht einreicht, und dokumentiert das Ergebnis. Die Rechtsabteilung ersetzt in den internen Richtlinien alle Verweise auf das aufgehobene Rundschreiben 24/854."
+    ]
    }
   ],
   "processed": [
@@ -9730,7 +9746,8 @@
    "gwg-2026-12-10-abwarten-ist-keine-option",
    "cssfaml-2026-12-16-amla-crypto-report-assessing-ml-tf-risks-in-the-eu-crypto-assets-sector",
    "cssfaml-2026-12-17-planned-2027-aml-cft-data-collection",
-   "amla-2026-12-18-consultation-on-amla-guidelines-on-risk-factors"
+   "amla-2026-12-18-consultation-on-amla-guidelines-on-risk-factors",
+   "cssfaml-2026-12-21-circular-cssf-26-921"
   ],
   "summary": [
    "Die Verordnung gilt allgemein ab dem 10.07.2027. Die Bank braucht Compliance-Manager, Geldwäschebeauftragten, ausreichende Ressourcen, eine unternehmensweite Risikobewertung und ein schriftliches, geprüftes Regelwerk. Schulungen, Mitarbeiterprüfungen, Konfliktverfahren, Hinweisgeberkanäle und gegebenenfalls Gruppenvorgaben einschließlich Drittlandseinheiten gehören dazu.",
@@ -21710,7 +21727,8 @@
    "emir-2026-10-20-final-report-on-the-regulatory-standards-on-the-requirements-for-post-trade-risk",
    "emir-2026-10-29-amending-regulatory-technical-standards-on-certain-margin-requirements-applicabl",
    "emir-2026-12-11-esma-seeks-market-input-to-assess-the-effectiveness-of-the-active-account-requir",
-   "emir-2026-12-11-call-for-evidence-for-supporting-the-assessment-of-the-effectiveness-of-the-acti"
+   "emir-2026-12-11-call-for-evidence-for-supporting-the-assessment-of-the-effectiveness-of-the-acti",
+   "emir-2026-12-21-consultation-paper-on-the-resolution-college-functioning-and-content-of-resoluti"
   ],
   "departments": [
    {
@@ -34739,7 +34757,8 @@
   "stand": "03.12.2026",
   "processed": [
    "mifid-2026-02-10-bafin-setzt-positionslimits-fuer-german-power-futures-und-optionen-an-der-eex-fe",
-   "mifid-2026-10-15-esma-updates-its-manual-on-transparency-with-new-guidance-for-otc-derivatives-an"
+   "mifid-2026-10-15-esma-updates-its-manual-on-transparency-with-new-guidance-for-otc-derivatives-an",
+   "mifid-2026-12-21-esma-publishes-updated-guidance-on-mifir-transparency-requirements"
   ],
   "departments": [
    {
@@ -34808,7 +34827,8 @@
     "article": 59,
     "reason": "Zulassung von Datenbereitstellungsdiensten, kein passendes Paket, für Bank nur als APA/ARM relevant"
    }
-  ]
+  ],
+  "additions": []
  },
  "nis2": {
   "summary": [
