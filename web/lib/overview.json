@@ -17584,7 +17584,8 @@
   "processed": [
    "dsgvo-2026-09-21-edpb-harmonises-fining-methodology-and-adopts-final-dsa-gdpr-guidelines",
    "dsgvo-2026-09-21-guidelines-04-2026-on-the-application-of-the-power-to-impose-administrative-fine",
-   "dsgvo-2026-12-09-eug-t-8-24-meta-platforms-ireland-ltd-v-european-data-protection-board"
+   "dsgvo-2026-12-09-eug-t-8-24-meta-platforms-ireland-ltd-v-european-data-protection-board",
+   "dsgvode-2026-12-17-bgh-1-zivilsenat-i-zr-5-26-vom-2026-12-17"
   ],
   "departments": [
    {
@@ -17766,7 +17767,25 @@
     "reason": ""
    }
   ],
-  "additions": []
+  "additions": [
+   {
+    "slug": "dsgvode-2026-12-17-bgh-1-zivilsenat-i-zr-5-26-vom-2026-12-17",
+    "status": "final",
+    "package": "Cookie-Einwilligung und Drittanbieter-Haftung",
+    "obligations": [
+     "Cookies und die darüber erzeugten Daten zu weiteren Webseitenbesuchen gelten als Informationen, für die das TDDDG eine Einwilligung verlangt. Die Einwilligungspflicht erfasst damit auch die erhobenen Nutzungsdaten, nicht nur das Cookie selbst.",
+     "Auch Drittanbieter, die Webseitenbetreibern Software zur Cookie-Speicherung bereitstellen, sind Adressaten dieser Pflicht. Die Bank kann sich nicht allein auf den Anbieter berufen, und der Anbieter nicht allein auf den Betreiber.",
+     "Ein Verstoß kann zivilrechtlich Unterlassungs- und Schadensersatzansprüche auslösen, im Verfahren waren es 100 € Schadensersatz. Cookies sind damit auch ein Haftungsrisiko gegenüber Privatpersonen, nicht nur ein aufsichtsrechtliches Thema.",
+     "Wer als Täter oder Störer haftet, hängt von der Tatherrschaft und den Ursachenbeiträgen ab. Entscheidend ist außerdem, ob technische oder rechtliche Maßnahmen für eine informierte Einwilligung dem Anbieter oder nur dem Betreiber möglich und zumutbar sind. Der BGH hat die Sache zur neuen Prüfung zurückverwiesen, die Haftungsverteilung ist daher im Einzelfall noch offen."
+    ],
+    "steps": [
+     "Die IT erfasst alle Webseiten und Apps mit eingebundenen Drittanbieter-Tools und den gesetzten Cookies. Datenschutz ordnet jedes Tool einem Zweck zu und prüft, ob eine Einwilligung nötig ist.",
+     "Die IT testet regelmäßig, ob nicht notwendige Cookies vor der Einwilligung gesetzt werden. Datenschutz prüft, ob das Einwilligungsbanner über alle eingebundenen Drittanbieter informiert.",
+     "Einkauf und Rechtsabteilung legen in Verträgen mit Cookie-Anbietern schriftlich fest, wer die Einwilligung einholt und wer unterstützt. Sie nehmen Freistellungs- und Unterstützungsklauseln auf.",
+     "Die Rechtsabteilung richtet ein Verfahren für Abmahnungen und Klagen zu Cookies ein und beobachtet das weitere Verfahren vor dem OLG Frankfurt am Main. Bei berechtigten Vorwürfen deaktiviert die IT die betroffenen Tools bis zur Klärung."
+    ]
+   }
+  ]
  },
  "emir": {
   "summary": [
