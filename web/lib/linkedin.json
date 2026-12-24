@@ -1,39 +1,5 @@
 {
  "posts": {
-  "2026-12-10": {
-   "window": [
-    "2026-12-09"
-   ],
-   "keys": [
-    "berichtigung-der-delegierten-verordnung-2026-1563-der-kommission-vom-3-juli-2026",
-    "eug-t-57-24-cooeperatieve-rabobank-u-a-v-european-commission",
-    "eug-t-8-24-meta-platforms-ireland-ltd-v-european-data-protection-board",
-    "praesentation-dora-in-der-praxis-erkennung-und-behebung-von-anomalien-ikt-bezoge",
-    "praesentation-dora-in-der-praxis-typische-feststellungen-und-wege-zu-mehr-resili",
-    "praesentation-quantum-computing-wie-bereitet-sich-der-finanzsektor-vor"
-   ],
-   "hook": "Keine neue Regel, aber feste Termine: Die BaFin steuert den PQC-Umstieg über DORA.",
-   "folge": "Die BaFin erwartet eine erste PQC-Roadmap bis 30.06.2027, die vollständige Krypto-Inventur bis Ende 2028 und migrierte kritische Systeme bis Ende 2030. Das Leitungsorgan muss die Roadmap genehmigen.",
-   "cover": "BaFin: PQC-Umstieg läuft über den DORA-Rahmen",
-   "zeilen": [
-    "BaFin: DORA-Prüfungen zeigen Mängel in allen ausgewählten Prüffeldern",
-    "BaFin: Erkennung von Anomalien und Schwachstellen oft zersplittert, Fristen zu lang",
-    "EuG: Urteil T-57/24 zu Kartell bei Anleihen, Rabobank gegen Kommission"
-   ],
-   "frage": "Ist Ihr Krypto-Inventar so vollständig, dass Sie quantenanfällige Verfahren heute priorisieren könnten?",
-   "top": "praesentation-quantum-computing-wie-bereitet-sich-der-finanzsektor-vor",
-   "kern": {
-    "praesentation-dora-in-der-praxis-typische-feststellungen-und-wege-zu-mehr-resili": "BaFin nennt typische DORA-Mängel, u. a. bei MFA, Segmentierung und RTO/RPO; kritische oder wichtige Funktionen sind Pflichtteil von IKT-Prüfungen.",
-    "praesentation-dora-in-der-praxis-erkennung-und-behebung-von-anomalien-ikt-bezoge": "BaFin erwartet für Anomalien, Vorfälle und Schwachstellen einen Follow-up-Prozess mit Fristen, Eskalation und dokumentierter Risikoakzeptanz.",
-    "berichtigung-der-delegierten-verordnung-2026-1563-der-kommission-vom-3-juli-2026": "Das Amtsblatt veröffentlicht eine Berichtigung zur ESRS-Vereinfachung (VO 2026/1563); die berichtigten Stellen nennt die Meldung nicht.",
-    "praesentation-quantum-computing-wie-bereitet-sich-der-finanzsektor-vor": "Die BaFin erwartet eine PQC-Roadmap bis 30.06.2027, Inventur bis Ende 2028 und migrierte kritische Systeme bis Ende 2030, gesteuert über DORA.",
-    "eug-t-57-24-cooeperatieve-rabobank-u-a-v-european-commission": "Das EuG entschied über Rabobanks Klage gegen den Kartellvorwurf bei Anleihen und die Geldbuße; der Ausgang geht aus dem Text nicht hervor.",
-    "eug-t-8-24-meta-platforms-ireland-ltd-v-european-data-protection-board": "Das EuG entschied über Metas Klage gegen einen EDSA-Dringlichkeitsbeschluss zur Rechtmäßigkeit der Datenverarbeitung; Tenor liegt nicht vor."
-   },
-   "doppelt": [],
-   "fmt": 5,
-   "model": "google/gemini-2.5-flash"
-  },
   "2026-12-11": {
    "window": [
     "2026-12-10"
