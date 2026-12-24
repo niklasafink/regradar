@@ -815,6 +815,12 @@ class MappingReview20261130(unittest.TestCase):
             ("Circular CSSF 22/805 Revised EBA Guidelines on outsourcing arrangements", "cssf", "cssf18698"),
         ])
 
+    def test_cssf_amla_crypto_report_not_luxembourg(self):
+        self.check([
+            ("AMLA Crypto Report: Assessing ML/TF risks in the EU crypto-assets sector", "cssf", None),
+            ("FAQ regarding the AML/CFT Market Entry Form (Funds and IFMs)", "cssf", "cssfaml"),
+        ])
+
     def test_switzerland(self):
         self.check([
             ("FINMA-Aufsichtsmitteilung 05/2020: Meldepflicht von Cyber-Attacken gemäss Art. 29 Abs. 2 FINMAG", "finma_docs", "chict"),

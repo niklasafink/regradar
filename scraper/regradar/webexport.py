@@ -591,6 +591,9 @@ SOURCE_RULES = {
         ("cssfucits", r"kiid|key investor information|simplified prospectus|packaged retail|"
                       r"material change to an open-ended|14/591"),
         ("cssfmanco", r"remuneration polic"),
+        # QA-Prüfung 24.12.2026: Der EU-weite AMLA-Krypto-Bericht auf cssf.lu ist
+        # kein luxemburgisches Recht; er gehört zur AMLA-Quelle, nicht zu cssfaml.
+        (None, r"amla crypto report"),
         ("cssfaml", r"\bamla\b|obliged entities|transfers of funds|2015/847"),
         # Weiterleitungen internationaler/europäischer AML-Standards (FATF, EBA)
         # sind kein luxemburgisches Recht und entfallen.
