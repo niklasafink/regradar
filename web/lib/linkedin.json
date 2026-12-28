@@ -110,9 +110,9 @@
    "keys": [
     "bgh-1-zivilsenat-i-zr-5-26-vom-2026-12-17",
     "eu-adopts-22nd-package-of-sanctions-against-russia",
-    "eugh-c-357-25-groupama-asigurari-s-a-gegen-consiliul-concurentei",
+    "eugh-c-357-25-groupama-asigurari-s-a-v-consiliul-concurentei",
     "eugh-c-440-24-republik-lettland-gegen-petr-aven-und-mikhail-fridman",
-    "eugh-c-773-24-a-bankas",
+    "eugh-c-773-24-a-v-lietuvos-bankas",
     "eugh-c-831-24-k-j-gegen-p-s-a",
     "planned-2027-aml-cft-data-collection",
     "verordnung-eu-2026-2828-des-rates-vom-17-dezember-2026-zur-aenderung-der-verordn",
@@ -120,29 +120,28 @@
     "verordnung-eu-2026-2846-des-rates-vom-17-dezember-2026-zur-aenderung-der-verordn",
     "verordnung-zur-anpassung-bankaufsichtlicher-vorschriften-nach-einstellung-des-mi"
    ],
-   "hook": "Das 22. Russland-Paket trifft 64 weitere Finanzinstitute und erstmals Krypto-Plattformen",
-   "folge": "Transaktionsverbote gelten für 64 russische Finanzinstitute, 19 Krypto- und Zahlungsplattformen und alle Krypto-Plattformen in Kirgisistan. Screening, Zahlungsverkehr und Wallet-Prüfung müssen angepasst werden.",
+   "hook": "Russland-Sanktionen gelten statt 12 nun 36 Monate, dazu Verbote für 64 weitere Finanzinstitute",
+   "folge": "Transaktionsverbote für 64 weitere russische Finanzinstitute und alle Krypto-Plattformen in Kirgisistan: Screening und Zahlungsverkehr anpassen. Der Anwendungsbeginn ist noch offen.",
    "cover": "EU: 22. Russland-Sanktionspaket verabschiedet",
    "zeilen": [
-    "Bundesgesetzblatt: Verordnung nach Ende des Millionenkreditmeldewesens veröffentlicht",
-    "CSSF: AML/CFT-Daten 2027, Abgabe Q1 bis 31.03.2027, Q2 bis 31.05.2027",
-    "EuGH: Lettland ficht Nichtigerklärung der Aven- und Fridman-Sanktionen an"
+    "Bundesgesetzblatt: Verordnung zum Ende des Millionenkreditmeldewesens verkündet",
+    "CSSF: AML/CFT-Daten 2027, Abgabe bis 31.03.2027 (Q1) bzw. 31.05.2027 (Q2)",
+    "EuGH: Wann Wertpapierfirmen bei Insiderwissen legitim veräußern dürfen"
    ],
-   "frage": "Wie prüfen Sie heute Krypto-Wallet-Adressen von Kunden gegen Sanktionslisten?",
+   "frage": "Wie schnell setzen Sie neue Sanktionslistungen heute in Screening und Zahlungsverkehr um?",
    "top": "eu-adopts-22nd-package-of-sanctions-against-russia",
    "kern": {
-    "eugh-c-357-25-groupama-asigurari-s-a-gegen-consiliul-concurentei": "Der EuGH prüft, ob der Austausch von Tariferhöhungsabsichten in Verbandssitzungen und per Presseankündigung bei Kfz-Haftpflichtversicherern gegen Art. 101 AEUV verstößt.",
-    "eu-adopts-22nd-package-of-sanctions-against-russia": "Das 22. Paket verlängert die Geltungsdauer der Wirtschaftssanktionen auf 36 Monate und verbietet Transaktionen mit 64 weiteren russischen Finanzinstituten und Krypto-Plattformen.",
-    "verordnung-eu-2026-2846-des-rates-vom-17-dezember-2026-zur-aenderung-der-verordn": "Der Rat ändert die Verordnung (EU) Nr. 833/2014 zu den Russland-Sanktionen; der vorliegende Text nennt nur Titel und Kennung, nicht die Änderungen.",
-    "verordnung-eu-2026-2828-des-rates-vom-17-dezember-2026-zur-aenderung-der-verordn": "Der Rat ändert die Verordnung (EU) Nr. 269/2014 zu den Russland-Sanktionen; welche Listungen betroffen sind, geht aus dem vorliegenden Text nicht hervor.",
-    "verordnung-eu-2026-2845-des-rates-vom-17-dezember-2026-zur-aenderung-der-verordn": "Der Rat ändert die Belarus-Verordnung (EG) Nr. 765/2006; der vorliegende Text enthält nur den Titel, die konkreten Änderungen sind nicht erkennbar.",
-    "eugh-c-440-24-republik-lettland-gegen-petr-aven-und-mikhail-fridman": "Lettland will, unterstützt von Estland und Litauen, die Aufhebung der Urteile, die die Russland-Sanktionen gegen Aven und Fridman für nichtig erklärten; das Ergebnis steht noch aus.",
-    "verordnung-zur-anpassung-bankaufsichtlicher-vorschriften-nach-einstellung-des-mi": "Das Bundesfinanzministerium passt bankaufsichtliche Vorschriften an das Ende des Millionenkreditmeldewesens an; der Regelungstext liegt als PDF vor, Inkrafttreten unklar.",
-    "planted-2027-aml-cft-data-collection": "Die CSSF erhebt die AML/CFT-Daten 2026 in zwei Phasen 2027: Q1 ab 15.02.2027 bis 31.03.2027, Q2 ab 15.04.2027 mit Abgabe bis 31.05.2027.",
-    "planned-2027-aml-cft-data-collection": "Die CSSF erhebt die AML/CFT-Daten 2026 in zwei Phasen 2027: Q1 ab 15.02.2027 bis 31.03.2027, Q2 ab 15.04.2027 mit Abgabe bis 31.05.2027.",
-    "eugh-c-831-24-k-j-gegen-p-s-a": "Der EuGH befasst sich mit dem „unentgeltlichen Kredit“ als Sanktion, wenn der Kreditvertrag unzureichend über die vorzeitige Rückzahlung informiert; das Ergebnis liegt im Auszug nicht vor.",
-    "eugh-c-773-24-a-bankas": "Der EuGH klärt, unter welchen Voraussetzungen eine Wertpapierfirma, die im Besitz von Insiderinformationen Wertpapiere veräußert, sich auf die Ausnahme für legitime Handlungen berufen kann.",
-    "bgh-1-zivilsenat-i-zr-5-26-vom-2026-12-17": "Der BGH sieht auch Drittanbieter von Cookie-Software als Adressaten von § 25 TDDDG; ihre Haftung hängt von Tatherrschaft und zumutbaren Einwilligungsmaßnahmen ab."
+    "eu-adopts-22nd-package-of-sanctions-against-russia": "Der Rat verlängert die Geltungsdauer der Wirtschaftssanktionen von 12 auf 36 Monate und listet 82 Personen, 81 Organisationen sowie Krypto-Plattformen neu.",
+    "verordnung-eu-2026-2846-des-rates-vom-17-dezember-2026-zur-aenderung-der-verordn": "Die Verordnung ändert die Russland-Sanktionen nach Verordnung 833/2014; der vorliegende Text nennt keine konkreten Änderungen.",
+    "verordnung-eu-2026-2828-des-rates-vom-17-dezember-2026-zur-aenderung-der-verordn": "Die Verordnung ändert die Listungsverordnung 269/2014 zu den Russland-Sanktionen; konkrete Listungen gehen aus dem Text nicht hervor.",
+    "verordnung-eu-2026-2845-des-rates-vom-17-dezember-2026-zur-aenderung-der-verordn": "Der Rat ändert die Belarus-Sanktionen wegen der Beteiligung an Russlands Angriff auf die Ukraine; der Text nennt keine konkreten Änderungen.",
+    "eugh-c-440-24-republik-lettland-gegen-petr-aven-und-mikhail-fridman": "Lettland will die Urteile aufheben lassen, die die Listung von Aven und Fridman für nichtig erklärten; der Auszug enthält noch keine Entscheidung.",
+    "eugh-c-357-25-groupama-asigurari-s-a-v-consiliul-concurentei": "Der EuGH prüft, ob der Austausch über geplante Tariferhöhungen in Verband und Presse ein Kartell ist; die Antwort steht im Auszug noch nicht.",
+    "verordnung-zur-anpassung-bankaufsichtlicher-vorschriften-nach-einstellung-des-mi": "Das Bundesgesetzblatt veröffentlicht die Verordnung zur Anpassung bankaufsichtlicher Vorschriften; Regelungstext und Inkrafttreten fehlen im Auszug.",
+    "planned-2027-aml-cft-data-collection": "Die CSSF erhebt die AML/CFT-Daten 2026 in zwei Phasen: Abgabe bis 31.03.2027 (Q1) bzw. bis 31.05.2027 (Q2), je nach Unternehmen.",
+    "eugh-c-831-24-k-j-gegen-p-s-a": "Der EuGH klärt, ob fehlende Angaben zur vorzeitigen Rückzahlung den unentgeltlichen Kredit als Sanktion rechtfertigen; das Ergebnis steht nicht im Auszug.",
+    "eugh-c-773-24-a-v-lietuvos-bankas": "Der EuGH klärt, wann eine Wertpapierfirma beim Verkauf mit Insiderwissen legitim handelt und wer das beweisen muss; Antworten fehlen im Auszug.",
+    "bgh-1-zivilsenat-i-zr-5-26-vom-2026-12-17": "Drittanbieter von Cookie-Software unterliegen der Einwilligungspflicht und können auf Unterlassung und Schadensersatz haften; das OLG prüft die Tatherrschaft neu."
    },
    "doppelt": [
     "verordnung-eu-2026-2828-des-rates-vom-17-dezember-2026-zur-aenderung-der-verordn",
