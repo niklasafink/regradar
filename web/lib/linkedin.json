@@ -314,6 +314,30 @@
    "doppelt": [],
    "fmt": 5,
    "model": "google/gemini-2.5-flash"
+  },
+  "2026-12-29": {
+   "window": [
+    "2026-12-28"
+   ],
+   "keys": [
+    "berichtigung-der-verordnung-eu-2022-1904-des-rates-vom-6-oktober-2022-zur-aender",
+    "berichtigung-der-verordnung-eu-2022-576-des-rates-vom-8-april-2022-zur-aenderung"
+   ],
+   "hook": "Russland-Sanktionen berichtigt, doch die Veröffentlichung nennt die geänderten Stellen nicht.",
+   "folge": "Im Amtsblatt erschien eine Berichtigung der VO (EU) 2022/1904 zu den Russland-Sanktionen. Da die betroffenen Stellen nicht genannt sind, gleichen Sie Ihre Prüfregeln mit dem Volltext ab.",
+   "cover": "EU-Amtsblatt: Berichtigung zu Russland-Sanktionen",
+   "zeilen": [
+    "EU-Amtsblatt: Berichtigung der VO (EU) 2022/576, Stellen nicht benannt"
+   ],
+   "frage": "Wie stellen Sie sicher, dass Berichtigungen von Sanktionsverordnungen in Ihre Prüfregeln einfließen?",
+   "top": "berichtigung-der-verordnung-eu-2022-1904-des-rates-vom-6-oktober-2022-zur-aender",
+   "kern": {
+    "berichtigung-der-verordnung-eu-2022-1904-des-rates-vom-6-oktober-2022-zur-aender": "Das Amtsblatt veröffentlicht eine Berichtigung der VO (EU) 2022/1904 zur Änderung der VO (EU) Nr. 833/2014; die berichtigten Stellen nennt der Text nicht.",
+    "berichtigung-der-verordnung-eu-2022-576-des-rates-vom-8-april-2022-zur-aenderung": "Das Amtsblatt veröffentlicht eine Berichtigung der VO (EU) 2022/576, die die VO (EU) Nr. 833/2014 änderte; berichtigte Stellen werden nicht genannt."
+   },
+   "doppelt": [],
+   "fmt": 5,
+   "model": "google/gemini-2.5-flash"
   }
  }
 }
