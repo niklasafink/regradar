@@ -138057,6 +138057,742 @@
    "tokens": 13037
   }
  },
+ "uksanctions-2026-12-29-maritime-services-ban-and-oil-price-cap-licences-and-reporting-forms": {
+  "h1": "Maritime Services Ban und Oil Price Cap: Lizenzen und Meldeformulare (OFSI)",
+  "seo_title": "Oil Price Cap UK: Allgemeinlizenz und Meldeformulare",
+  "meta_description": "OFSI aktualisiert Sammelseite zum Oil Price Cap: Preisobergrenze 44,10 USD je Barrel Rohöl, Attestation, Meldepflichten, Aufbewahrung 4 Jahre.",
+  "lead": "Das OFSI hat am 29.12.2026 seine Sammelseite zum britischen Verbot maritimer Dienstleistungen und zur Ausnahme für die Ölpreisobergrenze aktualisiert. Sie bündelt Leitlinie, Allgemeinlizenzen, Meldeformulare und Coalition-Hinweise für Unternehmen im Geschäft mit russischem Öl, darunter Banken.",
+  "aka": [
+   "Oil Price Cap UK",
+   "Maritime Services Ban",
+   "OFSI Preisobergrenze Russland Öl",
+   "Allgemeinlizenz INT/2024/4423849",
+   "Attestation Oil Price Cap"
+  ],
+  "summary": "Die Sammelseite bündelt die Branchenleitlinie, vier Allgemeinlizenzen, Publication Notices, Meldeformulare und den Coalition-Hinweis zum Verbot maritimer Dienstleistungen und zur Ausnahme für die Ölpreisobergrenze. Das letzte Update datiert vom 29.12.2026[1].\n\nDie Allgemeinlizenz Oil Price Cap (INT/2024/4423849) erlaubt Lieferung, maritime Dienstleistungen und Zahlungsabwicklung nur, wenn der Preis je Barrel höchstens der Obergrenze entspricht. Im Stand der Änderung vom 15.01.2026 liegt sie für Rohöl bei USD 44,10 für Verträge ab dem 31.01.2026; für frühere Verträge mit Entladung vor dem 16.04.2026 gilt USD 47,60[3].\n\nDie Lizenz teilt Dienstleister in Tier 1, 2, 3A und 3B ein. Je nach Stufe müssen sie vor Vertragsbeginn oder Beladung eine Attestation einholen oder liefern und Kostenaufstellungen (Itemised Ancillary Costs) vorhalten[3].\n\nTier 1 muss Verträge binnen 40 Tagen an HM Treasury melden. Tier 2, 3A und 3B müssen binnen 60 Tagen die Meldung des Tier 1 bestätigen lassen und andernfalls selbst melden und ihre Leistungen zurückziehen. Unterlagen sind 4 Jahre über das Ende des Erstellungsjahres hinaus aufzubewahren[3].\n\nDer Hinweis der Price Cap Coalition vom 21.10.2024 empfiehlt unter anderem P&I-Versicherung, IACS-Klassifizierung, AIS-Nutzung, Kostenaufschlüsselung, Due Diligence, Meldung auffälliger Schiffe und Schulungen. Er ist rechtlich eine Best-Practice-Empfehlung[2].",
+  "overview": [
+   "Die Seite des OFSI und von HM Treasury ist ein Sammelpunkt für alle Dokumente zum britischen Verbot maritimer Dienstleistungen und zur Ausnahme für die Ölpreisobergrenze. Sie wurde am 04.12.2022 erstmals veröffentlicht und zuletzt am 29.12.2026 aktualisiert[1]. Sie enthält die Branchenleitlinie, den Hinweis der Price Cap Coalition, die Allgemeinlizenz Oil Price Cap, drei weitere Allgemeinlizenzen, die Publication Notices, Meldeformulare, das Online-Formular für Verdachtsmeldungen und ein Advisory zu gefälschten Ursprungszeugnissen[1].",
+   "Inhaltlich steckt der größte Teil der Pflichten in der Allgemeinlizenz INT/2024/4423849. Sie wurde nach Regulation 64 der Russia (Sanctions) (EU Exit) Regulations 2019 erteilt, gilt seit dem 19.02.2024 unbefristet und wurde zuletzt am 15.01.2026 geändert[3]. Sie nimmt Handlungen von den Verboten in Regulation 46Z9B bis 46Z9D aus, soweit Preisobergrenze, Attestation, Aufbewahrung und Meldung eingehalten werden[3]. Welche Änderungen das Seitenupdate vom 29.12.2026 konkret enthält, nennt der Auszug nicht."
+  ],
+  "facts": [
+   {
+    "label": "Zentrale Lizenz",
+    "value": "Allgemeinlizenz Oil Price Cap INT/2024/4423849, gültig seit 19.02.2024, zuletzt geändert am 15.01.2026"
+   },
+   {
+    "label": "Preisobergrenze Rohöl",
+    "value": "USD 44,10 je Barrel für Verträge ab 31.01.2026; USD 47,60 für ältere Verträge mit Entladung vor 16.04.2026"
+   },
+   {
+    "label": "Meldefrist Tier 1",
+    "value": "40 Tage ab Vertragsbeginn an HM Treasury"
+   },
+   {
+    "label": "Meldefrist Tier 2, 3A, 3B",
+    "value": "60 Tage ab Vertragsbeginn mit dem Tier 1"
+   },
+   {
+    "label": "Aufbewahrung",
+    "value": "4 Jahre über das Ende des Erstellungsjahres hinaus"
+   },
+   {
+    "label": "Rechtsgrundlage",
+    "value": "Russia (Sanctions) (EU Exit) Regulations 2019, Regulation 64 und 46Z9B bis 46Z9D"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Banken",
+    "note": "Korrespondenzbanking, Handelsfinanzierung",
+    "detail": "Als Relevant Institution dürfen Banken Zahlungen abwickeln; bei Handelsfinanzierung gelten sie als Tier 2 mit Attestation- und Meldepflichten.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Zahlungsinstitute",
+    "note": "Zahlungs- und E-Geld-Institute",
+    "detail": "Nach PSR 2017 oder EMR 2011 zugelassene Institute zählen zu den Relevant Institutions und fallen unter die Zahlungsabwicklung.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Versicherer",
+    "note": "P&I, Fracht, Rückversicherung",
+    "detail": "Cargo-, Kasko- und P&I-Versicherer sowie Makler gelten als Tier 3A, Rückversicherer als Tier 3B.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Wertpapierfirmen",
+    "note": "Derivate- und Futures-Handel",
+    "detail": "Für den Handel mit Derivaten und Futures besteht eine eigene Allgemeinlizenz (INT/2023/30742680).",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Lizenz INT/2024/4423849, Price Cap",
+    "title": "Preisobergrenze für Rohöl (HS 2709)",
+    "text": "Nach dem Stand der Änderung vom 15.01.2026 gilt für Verträge mit Wirksamkeit ab 23:01 am 31.01.2026 eine Grenze von USD 44,10 je Barrel. Für Verträge davor mit Entladung vor 22:59 am 16.04.2026 gilt USD 47,60. Die Vorfassung nannte USD 60 und USD 47,60 mit Stichtagen 02.09.2025 und 17.10.2025. Die Lesart stützt sich auf die Änderungsmarkierungen im Text; Institute gleichen laufende Verträge und Preisprüfungen mit den neuen Werten ab[3]."
+   },
+   {
+    "ref": "Lizenz INT/2024/4423849, Price Cap",
+    "title": "Obergrenzen für Ölprodukte (HS 2710)",
+    "text": "Für die Codes der Gruppe „Premium to Crude“ (u. a. 2710 12 31 bis 2710 19 48, 2710 19 71, 2710 20 11 bis 2710 20 19) gilt USD 100 je Barrel. Für alle übrigen 2710-Codes („Discount to Crude“) gilt USD 45. Institute müssen den HS-Code der Ware kennen, um die richtige Grenze anzuwenden[3]."
+   },
+   {
+    "ref": "Abs. 18",
+    "title": "Frist für Kostenaufstellung auf 30 Tage",
+    "text": "Ein Tier-2-Dienstleister muss von Tier-1- oder Tier-2-Gegenparteien die Itemised Ancillary Costs Information binnen 30 statt bisher 28 Tagen nach Anforderung verlangen. Vertragsklauseln mit der alten Frist sind anzupassen. Tier 3A hat dieselbe 30-Tage-Frist (Abs. 22)[3]."
+   },
+   {
+    "ref": "Abs. 3 bis 7",
+    "title": "Reichweite der Erlaubnis und Ausschlüsse",
+    "text": "Erlaubt sind Lieferung von russischem Öl per Schiff, maritime Dienstleistungen und Zahlungsabwicklung durch Relevant Institutions nur bei Preis höchstens an der Grenze. Ausgeschlossen sind Designated Persons und Specified Ships. Maßgeblich ist der Preis der Most Recent Transaction. Der Import nach UK ist nicht erfasst. Eine Preisänderung gilt ab dem Tag der Lizenzänderung (Abs. 6)[3]."
+   },
+   {
+    "ref": "Abs. 9 bis 12",
+    "title": "Pflichten Tier 1",
+    "text": "Tier 1 liefert gegenüber Tier 1 oder Tier 2 die Attestation vor Beladung oder Vertragsbeginn, je nachdem, was früher liegt, bei mehreren Voyages für jede einzelne. Gegenüber Tier 3A ist sie vor Vertragsbeginn nötig, weitere Attestations binnen 30 Tagen nach Beladung. Gegenüber Tier 3B ist sie vor Vertragsbeginn nötig. Kostenaufstellungen je Voyage sind vorzuhalten und binnen 30 Tagen weiterzugeben[3]."
+   },
+   {
+    "ref": "Abs. 13 bis 18",
+    "title": "Pflichten Tier 2",
+    "text": "Tier 2 fordert von Tier 1 die Attestation vor Beladung oder Vertragsbeginn an und führt den Vertrag nicht aus, wenn Tier 1 nicht binnen 5 Arbeitstagen liefert. Gegenüber Tier 2 und Tier 3B liefert es Attestations vor Beladung bzw. Vertragsbeginn, gegenüber Tier 3A vor Vertragsbeginn. Kostenaufstellungen mit unmittelbarem Zugriff sind 30 Tage lang abrufbar zu halten[3]."
+   },
+   {
+    "ref": "Abs. 19 bis 25",
+    "title": "Pflichten Tier 3A, 3B und übrige Beteiligte",
+    "text": "Tier 3A und 3B fordern vor Vertragsbeginn eine Attestation an und stellen sie auf Verlangen aus. Tier 3A verlangt zusätzliche Attestations je Voyage binnen 30 Tagen nach Beladung per Vertragsklausel. Jeder Empfänger prüft die Zuverlässigkeit der Attestation per Due Diligence. Sonstige Beteiligte holen eine vertragliche Zusage ein, auf Anforderung eine Attestation zu liefern. Verstöße gegen Bedingungen sind strafbar (Abs. 26)[3]."
+   },
+   {
+    "ref": "Abs. 27 bis 29",
+    "title": "Aufbewahrung",
+    "text": "Involved Persons führen vollständige Aufzeichnungen in englischer Sprache: Tätigkeit, Waren oder Mittel, Vertragsdaten, Wert und Menge, Kostenaufstellung, Namen und Adressen von Beteiligten, Empfänger und Endnutzer sowie Attestation-Kopien. Tier 3A und 3B dürfen bei Versicherungen die jährliche Überprüfung nutzen. Die Frist beträgt 4 Jahre über das Ende des Erstellungsjahres hinaus[3]."
+   },
+   {
+    "ref": "Abs. 30 bis 34",
+    "title": "Meldepflichten an HM Treasury",
+    "text": "Tier 1 meldet jeden Vertrag binnen 40 Tagen, mehrere Verträge innerhalb von 30 Tagen dürfen gebündelt werden. Tier 2, 3A und 3B lassen sich binnen 60 Tagen die Meldung bestätigen, melden sonst selbst und ziehen ihre Leistungen zurück. Bei einem Nicht-UK-Tier-1 genügt die Mitteilung der Vertragsdetails binnen 60 Tagen. Tier 1 meldet Änderungen binnen 30 Tagen[3]."
+   },
+   {
+    "ref": "Coalition-Advisory 21.10.2024",
+    "title": "Empfehlungen 1 bis 11",
+    "text": "Der aktualisierte Hinweis fügt die Empfehlungen 8 bis 11 hinzu: Flaggen- und Hafenstaatpflichten, Überwachung von Tankerverkäufen, Meidung sanktionierter Parteien sowie Schulung und Markttransparenz. Die Empfehlungen 1 bis 7 betreffen P&I-Versicherung, IACS-Klassifizierung, AIS, Ship-to-Ship-Transfers, Kostenaufschlüsselung, Due Diligence und Meldung. Es sind Best Practices, keine Rechtspflichten[2]."
+   },
+   {
+    "ref": "Sammelseite",
+    "title": "Weitere Lizenzen und Formulare",
+    "text": "Neben der Hauptlizenz gibt es Allgemeinlizenzen für Korrespondenzbanking und Zahlungsabwicklung (INT/2022/2470056), Handel mit Derivaten und Futures (INT/2023/30742680) und Exempt Projects and Countries (INT/2022/2470156). Formulare: Tier-1-Reporting, Tier-2/3-Meldungen, Attestation-Muster, Einzellizenzantrag, Notfallmeldung, Verdachtsmeldung und Advisory zu gefälschten Ursprungszeugnissen[1]."
+   }
+  ],
+  "todos": [
+   "Preisgrenzen von USD 44,10 und USD 47,60 sowie die HS-Code-Zuordnung (USD 100 bzw. 45) in Preisprüfung und Vertragsdatenbank mit dem Stand der Lizenzänderung vom 15.01.2026 abgleichen.",
+   "Attestation-Vorlagen und Vertragsklauseln auf die Fristen je Tier und die 30-Tage-Frist der Kostenaufstellung (Abs. 18) umstellen.",
+   "Meldekalender mit 40, 60 und 30 Tagen einrichten und Bestätigungen der Tier-1-Meldung nachhalten.",
+   "Aufbewahrung der Unterlagen für 4 Jahre über das Jahresende hinaus sicherstellen und Coalition-Red-Flags in Screening und Schulung aufnehmen."
+  ],
+  "timeline": [
+   {
+    "date": "19.02.2024",
+    "label": "Lizenz INT/2024/4423849 gilt",
+    "kind": "schritt"
+   },
+   {
+    "date": "21.10.2024",
+    "label": "Coalition-Advisory aktualisiert",
+    "kind": "schritt"
+   },
+   {
+    "date": "15.01.2026",
+    "label": "Lizenzänderung Preisobergrenze",
+    "kind": "schritt"
+   },
+   {
+    "date": "31.01.2026",
+    "label": "Neue Grenze USD 44,10",
+    "kind": "schritt"
+   },
+   {
+    "date": "16.04.2026",
+    "label": "Entladefrist USD 47,60",
+    "kind": "frist"
+   },
+   {
+    "date": "29.12.2026",
+    "label": "Sammelseite aktualisiert",
+    "kind": "kern"
+   },
+   {
+    "date": "29.12.2026",
+    "label": "Exempt-Projects-Lizenz verlängert",
+    "kind": "schritt",
+    "slug": "uksanctions-2026-12-29-ofsi-general-licence-int-2025-5635700"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Sammelseite des OFSI und HM Treasury",
+    "items": [
+     "Die Seite führt Branchenleitlinie, Online-Formular für Verdachtsmeldungen und ein Advisory zu gefälschten Ursprungszeugnissen auf[1].",
+     "Weitere Dokumente sind der Coalition-Hinweis, die Allgemeinlizenz Oil Price Cap und Publication Notices für vier Lizenznummern[1].",
+     "Drei Formulare betreffen Tier-1-Reporting sowie Tier-2/3-Meldungen zum Nicht-UK-Tier-1 und zur fehlenden Compliance-Bestätigung[1].",
+     "Hinzu kommen Lizenzen für Korrespondenzbanking, Derivate und Futures sowie Exempt Projects and Countries[1]."
+    ]
+   },
+   {
+    "heading": "Allgemeinlizenz Oil Price Cap: Grundlage und Definitionen",
+    "items": [
+     "Die Lizenz stützt sich auf Regulation 64 der Russia Regulations und nimmt Handlungen von Regulation 46Z9B bis 46Z9D aus[3].",
+     "Die Attestation belegt oder bestätigt, dass der Preis höchstens der Obergrenze entspricht, oder dass das Öl unter einer Lizenz erworben wurde[3].",
+     "Ohne Muster muss sie Namen, Adressen, Datum, Unterschrift, Vertragsdetails und eine Aussage zu Preis oder Lizenz enthalten[3].",
+     "Relevant Institutions sind u. a. Firmen mit Erlaubnis nach Part 4A FSMA, Zahlungs- und E-Geld-Institute, Clearinghäuser, CSDs und Zahlungssystembetreiber[3]."
+    ]
+   },
+   {
+    "heading": "Preisobergrenze und Erlaubnis",
+    "items": [
+     "Rohöl: USD 47,60 für ältere Verträge mit Entladung vor 16.04.2026, USD 44,10 für Verträge ab 31.01.2026[3].",
+     "Premium to Crude: USD 100; Discount to Crude: USD 45[3].",
+     "Maßgeblich ist der Preis bei der Most Recent Transaction, also von der Beladung bis zur Zollabfertigung im Drittstaat[3].",
+     "Ship-to-Ship-Transfers zählen als zwei Voyages und gehören zur Lieferung per Schiff[3]."
+    ]
+   },
+   {
+    "heading": "Bedingungen je Tier",
+    "items": [
+     "Tier 1 kennt oder erreicht den Preis, Tier 2 hat Zugang über Kunden, etwa Handelsfinanzierer[3].",
+     "Tier 3A sind u. a. Cargo-, Kasko- und P&I-Versicherer und Reeder; Tier 3B sind Rückversicherer und allgemeine Finanzierer[3].",
+     "Die Attestation-Zeitpunkte variieren zwischen vor Beladung, vor Vertragsbeginn und 30 Tagen nach Beladung[3].",
+     "Tier 2 darf nicht fortfahren, wenn Tier 1 nicht binnen 5 Arbeitstagen liefert[3]."
+    ]
+   },
+   {
+    "heading": "Aufbewahrung und Meldung",
+    "items": [
+     "Aufzeichnungen sind in englischer Sprache 4 Jahre über das Jahresende hinaus zu halten[3].",
+     "Tier 1 meldet binnen 40 Tagen und Änderungen binnen 30 Tagen[3].",
+     "Tier 2, 3A und 3B bestätigen binnen 60 Tagen die Meldung oder melden selbst und ziehen Leistungen zurück[3].",
+     "Bei Nicht-UK-Tier-1 genügt die Mitteilung der Vertragsdetails; bei laufenden Leistungen wird periodisch wiederholt[3]."
+    ]
+   },
+   {
+    "heading": "Allgemeine Bestimmungen der Lizenz",
+    "items": [
+     "Nicht erlaubt ist, was der Handelnde als Verstoß kennt oder vermuten muss[3].",
+     "Daten werden nur nach UK GDPR und Data Protection Act 2018 an Dritte weitergegeben[3].",
+     "Die Lizenz gilt seit 19.02.2024 unbefristet, HM Treasury kann sie ändern, widerrufen oder aussetzen[3].",
+     "Änderungen erfolgten am 08.03.2024, 24.05.2024, 29.01.2025, 13.02.2025, 18.07.2025 und 15.01.2026[3]."
+    ]
+   },
+   {
+    "heading": "Price Cap Coalition Advisory vom 21.10.2024",
+    "items": [
+     "Der Hinweis richtet sich an Branchenakteure und Staaten und soll Umgehung und Schattenflotte begrenzen[2].",
+     "Empfehlungen 1 bis 4: angemessen kapitalisierte P&I-Versicherung, IACS-Klassifizierung, durchgehendes AIS (ggf. mit LRIT), Prüfung von Ship-to-Ship-Transfers[2].",
+     "Empfehlungen 5 und 6: Fracht- und Nebenkosten getrennt und marktüblich ausweisen, Due Diligence bei Umflaggung, Namens- und Eignerwechseln[2].",
+     "Empfehlungen 7 bis 11: Meldung, Flaggenstaat-Pflichten, Tankerverkäufe mit Prüfung wirtschaftlich Berechtigter, Sanktionsscreening, Schulungen[2]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Wie hoch ist die Preisobergrenze für Rohöl?",
+    "a": "Nach der Änderung vom 15.01.2026 gilt USD 44,10 je Barrel für Verträge ab 31.01.2026. Für frühere Verträge mit Entladung vor 16.04.2026 gilt USD 47,60[3]."
+   },
+   {
+    "q": "Wie lange müssen Unterlagen aufbewahrt werden?",
+    "a": "Aufzeichnungen nach Abs. 27 sind 4 Jahre über das Ende des Kalenderjahres hinaus aufzubewahren, in dem sie erstellt wurden[3]."
+   },
+   {
+    "q": "Wann muss gemeldet werden?",
+    "a": "Tier 1 meldet binnen 40 Tagen nach Vertragsbeginn. Tier 2, 3A und 3B müssen binnen 60 Tagen die Meldung des Tier 1 bestätigen lassen oder selbst melden[3]."
+   },
+   {
+    "q": "Ist der Coalition-Hinweis verbindlich?",
+    "a": "Nein, er nennt Best Practices, die Akteure nach Rolle und Risiko übernehmen sollen. Verbindlich sind die Lizenzbedingungen[2, 3]."
+   }
+  ],
+  "impact": "mittel",
+  "open_points": [
+   "Der Auszug nennt nicht, was das Update vom 29.12.2026 inhaltlich ändert; die Lizenztexte stammen vom Stand 15.01.2026.",
+   "Die Preisangaben stützen sich auf Änderungsmarkierungen im Lizenztext und sind teils uneindeutig (z. B. „23.01“); die Originalfassung ist maßgeblich.",
+   "Lizenznummern weichen ab (INT/2023/30742680 und INT/2023/3074680; INT/2022/2469656 beim Tier-1-Formular); Branchenleitlinie und weitere Lizenzen liegen nicht im Wortlaut vor."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Preisprüfung gegen die Obergrenze je Vertrag und Ware",
+     "change": "Die Grenze hängt vom Vertragsdatum, vom Entladetermin und vom HS-Code ab (USD 44,10, 47,60, 100 oder 45). Die Lizenz deckt nichts ab, was über der Grenze liegt (Abs. 7)[3].",
+     "steps": [
+      "Compliance legt je Finanzierung oder Zahlung das Vertragsdatum mit Uhrzeit und den voraussichtlichen Entladetermin fest und wählt daraus die Grenze.",
+      "Das Institut ordnet den HS-Code (2709 oder 2710) zu und wendet bei 2710 die Grenze Premium oder Discount to Crude an.",
+      "Bei Preisen über der Grenze stoppt die Fachabteilung die Leistung und dokumentiert die Entscheidung.",
+      "Der Preis wird bei der Most Recent Transaction ermittelt und im Vorgang abgelegt."
+     ]
+    },
+    {
+     "name": "Prüfung der Attestation",
+     "change": "Jeder Empfänger muss vor Vertragsbeginn per Due Diligence Zuverlässigkeit und Richtigkeit der Attestation beurteilen (Abs. 24)[3].",
+     "steps": [
+      "Compliance prüft Pflichtinhalte (Parteien, Datum, Unterschrift, Vertragsbezug, Aussage zum Preis oder zur Lizenz).",
+      "Bei Lizenzkauf wird die Lizenzkopie an die unterschriebene Attestation angehängt.",
+      "Auffälligkeiten (Umgehungsmuster, gefälschte Ursprungszeugnisse) werden eskaliert und im Vorgang dokumentiert."
+     ]
+    },
+    {
+     "name": "Meldekalender nach Tier-Stufe",
+     "change": "Fristen von 40, 60 und 30 Tagen laufen ab Vertragsbeginn. Fehlt die Bestätigung des Tier 1 binnen 60 Tagen, muss das Institut melden und die Leistung zurückziehen (Abs. 30 bis 34)[3].",
+     "steps": [
+      "Compliance legt je Vertrag den Tag der Wirksamkeit fest und setzt Wiedervorlagen für 40, 60 und 30 Tage.",
+      "Die Bestätigung des Tier 1 wird angefordert und im Vorgang abgelegt.",
+      "Bei fehlender Bestätigung reicht das Institut das passende Formular ein und beendet die Leistung."
+     ]
+    },
+    {
+     "name": "Sanktionsscreening von Schiffen und Parteien",
+     "change": "Die Lizenz schließt Designated Persons und Specified Ships aus. Die Coalition empfiehlt zusätzlich proaktive Prüfung auf Beziehungen zu sanktionierten Parteien[2, 3].",
+     "steps": [
+      "Compliance gleicht Gegenparteien, Reeder und Schiffe mit den Sanktionslisten ab.",
+      "Umbenennungen, Umflaggungen und Eignerwechsel lösen eine erweiterte Prüfung aus.",
+      "Treffer führen zum Stopp der Leistung und zur Meldung an die Behörde."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Handelsfinanzierung und Zahlungsabwicklung für Rohöl und Ölprodukte",
+     "change": "Banken als Tier 2 oder Relevant Institution dürfen nur bei eingehaltener Grenze und vorliegender Attestation finanzieren und zahlen (Abs. 3, 13)[3].",
+     "steps": [
+      "Die Fachabteilung fordert die Attestation vor Beladung oder Vertragsbeginn an.",
+      "Die Zahlungsfreigabe wird an die vorliegende Attestation geknüpft.",
+      "Liefert der Tier 1 nicht binnen 5 Arbeitstagen, wird der Vertrag nicht ausgeführt."
+     ]
+    },
+    {
+     "name": "Einholung von Kostenaufstellungen",
+     "change": "Tier 2 und 3A müssen Itemised Ancillary Costs Information binnen 30 Tagen nach Anforderung verlangen und weitergeben (Abs. 17, 18, 22)[3].",
+     "steps": [
+      "Das Institut baut die Anforderung in Standardverträge und Abläufe ein.",
+      "Eingehende Aufstellungen werden je Voyage abgelegt und auf Plausibilität geprüft.",
+      "Fristen werden überwacht."
+     ]
+    },
+    {
+     "name": "Umgang mit Verdachtsfällen",
+     "change": "Verdachtsfälle können über das Online-Formular gemeldet werden[1].",
+     "steps": [
+      "Compliance legt eine Eskalationsstrecke für Hinweise zu Preis, Herkunft oder Ursprungszeugnissen an.",
+      "Die Entscheidung über die Meldung wird dokumentiert."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Sanktions- und Embargo-Richtlinie",
+     "change": "Die Richtlinie muss die Tier-Einordnung, Preisgrenzen, Attestation, Melde- und Aufbewahrungspflichten aus der Lizenz abbilden[3].",
+     "steps": [
+      "Die Rechtsabteilung ordnet die Geschäftsarten des Instituts den Tier-Stufen zu.",
+      "Die Richtlinie wird um Prüf-, Melde- und Rückzugsregeln ergänzt.",
+      "Der Vorstand nimmt die geänderte Fassung ab."
+     ]
+    },
+    {
+     "name": "Aufbewahrungs- und Dokumentationsrichtlinie",
+     "change": "Aufzeichnungen nach Abs. 27 sind in englischer Sprache 4 Jahre über das Jahresende hinaus zu halten[3].",
+     "steps": [
+      "Das Institut nimmt den Datenkatalog nach Abs. 27 in die Richtlinie auf.",
+      "Die Aufbewahrungsfrist wird im Archiv konfiguriert.",
+      "Die Revision prüft stichprobenartig die Vollständigkeit."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Steuert Preisprüfung, Attestation-Review, Meldungen und Screening.",
+     "workload": "hoch"
+    },
+    {
+     "name": "Zahlungsverkehr / Marktservice",
+     "detail": "Setzt Zahlungsfreigaben und Stopps bei Preis über der Grenze um.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Rechtsabteilung",
+     "detail": "Passt Vertragsklauseln für Attestation und Kostenaufstellung an.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Produktmanagement / Fachbereiche",
+     "detail": "Holt Attestations ein und bewertet Preise in der Handelsfinanzierung.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Interne Revision",
+     "detail": "Prüft Fristen, Aufbewahrung und Dokumentation.",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, gov.uk",
+    "url": "https://www.gov.uk/government/publications/russian-oil-services-ban"
+   },
+   {
+    "label": "20241021 price cap advisory",
+    "url": "https://assets.publishing.service.gov.uk/media/6717abc438149ce9d09e3821/20241021_price_cap_advisory.pdf"
+   },
+   {
+    "label": "Oil Price Cap - INT.2024.4423849 -  General Licence - Amendment of 15 January 2026",
+    "url": "https://assets.publishing.service.gov.uk/media/6968c82e3f43dfed1544b091/Oil_Price_Cap_-_INT.2024.4423849_-__General_Licence_-_Amendment_of_15_January_2026.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-29",
+   "model": "sonnet",
+   "source": "HTML, 3 Quelle(n), 62504 Zeichen, gekürzt auf 52181",
+   "dropped": 0,
+   "tokens": 37027
+  }
+ },
+ "uksanctions-2026-12-29-ofsi-general-licence-int-2025-5635700": {
+  "h1": "OFSI-Allgemeinlizenz Russian Oil Exempt Projects verlängert (INT/2025/5635700)",
+  "seo_title": "OFSI Allgemeinlizenz INT/2025/5635700 verlängert",
+  "meta_description": "OFSI verlängert am 29.12.2026 die Allgemeinlizenz INT/2025/5635700: Sakhalin-2 bis 30.06.2027, weitere Ölprojekte bis 14.10.2027.",
+  "lead": "OFSI hat am 29.12.2026 die Allgemeinlizenz INT/2025/5635700 zu den Russian Oil Exempt Projects geändert und die Sakhalin-2-Ausnahme verlängert. Die Lizenz gilt seit 10.01.2025 und betrifft alle Personen und Institute im Vereinigten Königreich, die Zahlungen im Zusammenhang mit den gelisteten Projekten abwickeln.",
+  "aka": [
+   "OFSI General Licence INT/2025/5635700",
+   "Russian Oil Exempt Projects",
+   "Sakhalin-2 Allgemeinlizenz",
+   "Russia Regulations Regulation 64 Lizenz",
+   "UK Sanktionen Öl-Ausnahmelizenz"
+  ],
+  "summary": "Die Sakhalin-2-Ausnahme der Lizenz INT/2025/5635700 wurde am 29.12.2026 erneut verlängert. Laut Schedule 1 endet sie für Sakhalin-2 am 30.06.2027; für alle übrigen Projekte gilt als Ablaufdatum der 14.10.2027[2, 3].\n\nDie Lizenz nach Regulation 64 der Russia (Sanctions) (EU Exit) Regulations 2019 stellt Handlungen von den Verboten der Regulations 11 bis 17A frei, soweit sie zur Umsetzung der Erlaubnisse nötig sind. Erlaubt sind Geschäftstätigkeit und Zahlungen mit der Relevant Subsidiary und mit Dritten, sofern sie die Exempt Projects betreffen[2].\n\nDie Liste der Exempt Projects wuchs seit 2025: Sakhalin-2, dann Caspian Pipeline Consortium, TengizChevroil, Shah Deniz, South Caucasus Pipeline, Azerbaijan Gas Supply Company, Karachaganak, Zohr, Druzhba Pipeline und Kurdistan Export Pipeline. Jedes Projekt hat ein eigenes Anwendungs- und Ablaufdatum[2, 3].\n\nDie Relevant Subsidiary umfasst Gazpromneft-Sakhalin LLC sowie Unternehmen im direkten oder indirekten Eigentum oder unter Kontrolle von PJSC LUKOIL, PJSC Rosneft und PJSC Transneft. Seit 17.12.2025 sind auch Aktionärsrechte und Zahlungen im Umfang der Registerführung erlaubt, wenn der Share Registrar eine Designated Person ist; Aktienverkäufe bleiben ausgeschlossen[2, 3].\n\nWer die Lizenz nutzt, muss Aufzeichnungen mindestens 6 Jahre aufbewahren. HM Treasury kann die Lizenz jederzeit ändern, widerrufen oder aussetzen[2].",
+  "overview": [
+   "Die Allgemeinlizenz INT/2025/5635700 wurde am 10.01.2025 von OFSI auf Grundlage von Regulation 64 der Russia Regulations erlassen. Sie erlaubt die Fortführung von Geschäftstätigkeit mit der Relevant Subsidiary, soweit sie sich auf die Exempt Projects bezieht[1, 3]. Seit der Erstveröffentlichung wurde sie mehrfach geändert, zuletzt am 29.12.2026 durch eine Verlängerung der Sakhalin-2-Ausnahme[1, 3].",
+   "Die Lizenz richtet sich an jede Person, die keine Designated Person ist, sowie an Relevant UK Institutions, die Zahlungen verarbeiten. Für Compliance-Officer ist maßgeblich, dass die Erlaubnis nur innerhalb der projektbezogenen Zeiträume von Schedule 1 gilt und an Aufzeichnungspflichten geknüpft ist[2]. Die Publication Notice verweist Nutzer ausdrücklich auf das Lizenzdokument für Definitionen, Erlaubnisse und Nutzungsbedingungen[3]."
+  ],
+  "facts": [
+   {
+    "label": "Kennung",
+    "value": "INT/2025/5635700, Russian Oil Exempt Projects"
+   },
+   {
+    "label": "Rechtsgrundlage",
+    "value": "Regulation 64 der Russia (Sanctions) (EU Exit) Regulations 2019"
+   },
+   {
+    "label": "Erstveröffentlichung",
+    "value": "10.01.2025"
+   },
+   {
+    "label": "Letzte Änderung",
+    "value": "29.12.2026 (Verlängerung der Sakhalin-2-Ausnahme)"
+   },
+   {
+    "label": "Ablauf Sakhalin-2",
+    "value": "30.06.2027"
+   },
+   {
+    "label": "Ablauf übrige Projekte",
+    "value": "14.10.2027"
+   }
+  ],
+  "audience": [
+   {
+    "name": "Banken",
+    "note": "Zahlungsabwicklung für Exempt Projects",
+    "detail": "Banken mit Part-4A-Erlaubnis sind Relevant UK Institutions und dürfen Zahlungen nach Ziff. 4.1 verarbeiten. Sie müssen Aufzeichnungen führen.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Zahlungsinstitute",
+    "note": "Authorised oder registered nach PSR 2017",
+    "detail": "Zahlungs- und E-Geld-Institute nach Part 2 der Payment Services Regulations bzw. Electronic Money Regulations zählen zu den Relevant UK Institutions.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Marktinfrastruktur",
+    "note": "CCP, CSD, Zahlungssystembetreiber",
+    "detail": "Anerkannte Clearinghäuser, CSDs und Betreiber anerkannter Zahlungssysteme sind als Relevant UK Institutions erfasst.",
+    "status": "betroffen"
+   },
+   {
+    "name": "Unternehmen",
+    "note": "Beteiligte an den Exempt Projects",
+    "detail": "Jede Person, die keine Designated Person ist, darf Geschäfte und Zahlungen im Umfang der Lizenz fortführen. Dazu gehören Investoren und Vertragspartner.",
+    "status": "teilweise"
+   }
+  ],
+  "changes": [
+   {
+    "ref": "Lizenz, Update 29.12.2026",
+    "title": "Verlängerung der Sakhalin-2-Ausnahme",
+    "text": "Die Publication Notice nennt für den 29.12.2026 eine Verlängerung der Sakhalin-2-Ausnahme. Schedule 1 weist für Sakhalin-2 die Anwendung ab 10.01.2025 und den Ablauf am 30.06.2027 aus. Institute sollten ihre Fristenführung auf dieses Enddatum umstellen. Welches Ablaufdatum vorher galt, nennt die Quelle nicht[2, 3]."
+   },
+   {
+    "ref": "Schedule 1, Spalte 3",
+    "title": "Ablaufdatum 14.10.2027 für alle anderen Projekte",
+    "text": "Für Caspian Pipeline Consortium, TengizChevroil, Shah Deniz, South Caucasus Pipeline, Azerbaijan Gas Supply Company, Karachaganak, Zohr, Druzhba Pipeline und Kurdistan Export Pipeline gilt als Date of Expiration der 14.10.2027. Nach Ziff. 4.5 sind Geschäfte nach Ziff. 4.1 nur vom Date of Application bis zum Date of Expiration einschließlich erlaubt[2]."
+   },
+   {
+    "ref": "Update 15.10.2025",
+    "title": "Erweiterung um Lukoil und Rosneft, sechs neue Projekte",
+    "text": "Die Relevant Subsidiary umfasst seitdem Unternehmen im direkten oder indirekten Eigentum oder unter Kontrolle von PJSC LUKOIL und PJSC Rosneft nach deren UK-Designierung. Neu in Schedule 1 kamen Caspian Pipeline Consortium, TengizChevroil, Shah Deniz, South Caucasus Pipeline, Azerbaijan Gas Supply Company und Karachaganak, jeweils mit Anwendung ab 15.10.2025[1, 2, 3]."
+   },
+   {
+    "ref": "Update 17.12.2025",
+    "title": "Zohr und Share-Registrar-Regel",
+    "text": "Zohr wurde ab 17.12.2025 aufgenommen. Zusätzlich erlaubt Ziff. 4.2 Geschäftstätigkeit und die Ausübung von Aktionärsrechten, wenn der Share Registrar eine Designated Person ist. Genannt sind Verwaltungsgebühren für Registerdienste (4.2.1) und der Empfang von Dividenden, die über einen solchen Registrar abgewickelt wurden (4.2.2)[2, 3]."
+   },
+   {
+    "ref": "Ziff. 4.3",
+    "title": "Kein Verkauf von Anteilen",
+    "text": "Ziff. 4.2 erlaubt ausdrücklich nicht den Verkauf von Anteilen an Exempt-Project-Unternehmen oder von diesen ausgegebener Anteile. Institute müssen Aufträge zu solchen Verkäufen ausschließen oder gesondert lizenzrechtlich prüfen[2]."
+   },
+   {
+    "ref": "Update 24.02.2026",
+    "title": "PJSC Transneft und Druzhba Pipeline",
+    "text": "Die Relevant Subsidiary wurde um Unternehmen im Eigentum oder unter Kontrolle von PJSC Transneft ergänzt, nach deren UK-Designierung. Die Druzhba Pipeline kam mit Anwendung ab 24.02.2026 in Schedule 1. Dieses Projekt fehlt in der bisherigen Seitenzusammenfassung[2, 3]."
+   },
+   {
+    "ref": "Update 31.07.2026 bzw. 06.08.2026",
+    "title": "Kurdistan Export Pipeline",
+    "text": "Die Kurdistan Export Pipeline wurde in Schedule 1 aufgenommen. Das Lizenzdokument und die Publication Notice nennen den 31.07.2026 als Datum der Änderung bzw. Anwendung, die gov.uk-Seite verzeichnet das Update unter dem 06.08.2026. Für die Fristenprüfung gilt Schedule 1 mit 31.07.2026[1, 2, 3]."
+   },
+   {
+    "ref": "Update 01.10.2026",
+    "title": "Weitere Änderung und Verlängerung",
+    "text": "Am 01.10.2026 wurden Lizenz und Publication Notice geändert. Die Publication Notice nennt für diesen Tag eine Verlängerung der Sakhalin-2-Ausnahme. Gleiches gilt für den 27.06.2025[1, 3]."
+   },
+   {
+    "ref": "Ziff. 5",
+    "title": "Aufbewahrung von Aufzeichnungen",
+    "text": "Die Relevant Subsidiary, jede Person und jede Relevant UK Institution, die eine erlaubte oder angeblich erlaubte Tätigkeit ausführt, muss genaue, vollständige und lesbare Aufzeichnungen auf Papier oder elektronisch mindestens 6 Jahre führen[2]."
+   }
+  ],
+  "todos": [
+   "Fristenkalender anlegen: Sakhalin-2 bis 30.06.2027, alle übrigen Exempt Projects bis 14.10.2027, und Zahlungen nach diesen Daten blockieren.",
+   "Zahlungsfilter und Sanktionsscreening so anpassen, dass Zahlungen nur bei klarem Bezug zu einem Exempt Project und innerhalb von Date of Application und Date of Expiration freigegeben werden.",
+   "Aufbewahrung der Dokumentation zu jeder auf die Lizenz gestützten Zahlung für mindestens 6 Jahre sicherstellen.",
+   "Aufträge zum Verkauf von Anteilen an Exempt-Project-Unternehmen ausschließen oder gesondert prüfen, da Ziff. 4.3 sie nicht abdeckt."
+  ],
+  "timeline": [
+   {
+    "date": "10.01.2025",
+    "label": "Lizenz erstmals erlassen",
+    "kind": "schritt"
+   },
+   {
+    "date": "15.10.2025",
+    "label": "Lukoil, Rosneft, sechs Projekte",
+    "kind": "schritt"
+   },
+   {
+    "date": "17.12.2025",
+    "label": "Zohr, Share-Registrar-Regel",
+    "kind": "schritt"
+   },
+   {
+    "date": "24.02.2026",
+    "label": "Transneft, Druzhba Pipeline",
+    "kind": "schritt"
+   },
+   {
+    "date": "31.07.2026",
+    "label": "Kurdistan Export Pipeline",
+    "kind": "schritt"
+   },
+   {
+    "date": "29.12.2026",
+    "label": "Sakhalin-2-Ausnahme verlängert",
+    "kind": "kern"
+   },
+   {
+    "date": "30.06.2027",
+    "label": "Ablauf Sakhalin-2",
+    "kind": "frist"
+   },
+   {
+    "date": "14.10.2027",
+    "label": "Ablauf übrige Projekte",
+    "kind": "frist"
+   }
+  ],
+  "outline": [
+   {
+    "heading": "Ziff. 1 und 2: Rechtsgrundlage und Wirkung",
+    "items": [
+     "Die Lizenz ergeht nach Regulation 64 der Russia (Sanctions) (EU Exit) Regulations 2019[2].",
+     "Handlungen, die sonst gegen Regulations 11 bis 17A verstoßen würden, sind ausgenommen, soweit sie zur Umsetzung der Erlaubnisse nötig sind[2]."
+    ]
+   },
+   {
+    "heading": "Ziff. 3: Begriffsbestimmungen",
+    "items": [
+     "Relevant Subsidiary: Gazpromneft-Sakhalin LLC sowie Unternehmen im direkten oder indirekten Eigentum oder unter Kontrolle von Gazpromneft-Sakhalin, PJSC LUKOIL, PJSC Rosneft und PJSC Transneft im Sinne von Regulation 7[2].",
+     "Exempt Projects, Date of Application und Date of Expiration ergeben sich aus den Spalten 1 bis 3 von Schedule 1[2].",
+     "Person ist jede natürliche oder juristische Person außer einer Designated Person. Designated Person ist, wer nach Regulation 5 benannt ist oder von einer solchen Person besessen oder kontrolliert wird[2].",
+     "Relevant UK Institution: Inhaber einer Part-4A-Erlaubnis nach FSMA 2000, nach Part 2 der Payment Services Regulations oder Electronic Money Regulations zugelassene oder registrierte Personen, anerkannte Clearinghäuser, CCPs und CSDs nach s.285 FSMA sowie Betreiber anerkannter Zahlungssysteme nach Part 5 des Banking Act 2009[2]."
+    ]
+   },
+   {
+    "heading": "Ziff. 4: Erlaubnisse",
+    "items": [
+     "Ziff. 4.1: Geschäftstätigkeit mit der Relevant Subsidiary im Umfang der Exempt Projects, einschließlich Zahlungen an und von ihr sowie an und von Dritten aus neuen oder bestehenden Verträgen, sofern sie die Exempt Projects betreffen[2].",
+     "Ziff. 4.2: Geschäftstätigkeit und Aktionärsrechte, wenn der Share Registrar eine Designated Person ist, einschließlich Verwaltungsgebühren und Dividenden[2].",
+     "Ziff. 4.3: Kein Verkauf von Anteilen an Exempt-Project-Unternehmen[2].",
+     "Ziff. 4.4: Relevant UK Institutions dürfen Zahlungen nach Ziff. 4.1 verarbeiten[2].",
+     "Ziff. 4.5: Geschäfte nach Ziff. 4.1 nur vom Date of Application bis zum Date of Expiration jeweils einschließlich[2]."
+    ]
+   },
+   {
+    "heading": "Ziff. 5: Aufzeichnungspflichten",
+    "items": [
+     "Relevant Subsidiary, Personen und Relevant UK Institutions müssen Aufzeichnungen über erlaubte Tätigkeiten mindestens 6 Jahre führen, genau, vollständig und lesbar[2]."
+    ]
+   },
+   {
+    "heading": "Ziff. 6 bis 9: Allgemeines",
+    "items": [
+     "Die Erlaubnisse decken keine Handlung, die gegen andere Teile der Russia Regulations verstößt, außer sie ist durch diese oder eine andere Lizenz gedeckt[2].",
+     "Informationen an HM Treasury werden nur nach UK GDPR und Data Protection Act 2018 an Dritte weitergegeben[2].",
+     "Die Lizenz gilt ab 10.01.2025. HM Treasury kann sie jederzeit ändern, widerrufen oder aussetzen[2]."
+    ]
+   },
+   {
+    "heading": "Schedule 1: Exempt Projects und Zeiträume",
+    "items": [
+     "Sakhalin-2: 10.01.2025 bis 30.06.2027[2].",
+     "Caspian Pipeline Consortium, TengizChevroil, Shah Deniz, South Caucasus Pipeline, Azerbaijan Gas Supply Company, Karachaganak: je 15.10.2025 bis 14.10.2027[2].",
+     "Zohr: 17.12.2025 bis 14.10.2027. Druzhba Pipeline: 24.02.2026 bis 14.10.2027. Kurdistan Export Pipeline: 31.07.2026 bis 14.10.2027[2]."
+    ]
+   },
+   {
+    "heading": "Publication Notice",
+    "items": [
+     "Die Notice erinnert an die Befugnis von OFSI nach dem Sanctions and Anti-Money Laundering Act 2018 und verweist Nutzer für Details auf die Lizenz[3].",
+     "Sie listet die Änderungen vom 27.06.2025 bis 29.12.2026 auf. Verlängerungen der Sakhalin-2-Ausnahme erfolgten am 27.06.2025, 01.10.2026 und 29.12.2026[3]."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Bis wann gilt die Lizenz für Sakhalin-2?",
+    "a": "Nach Schedule 1 läuft die Sakhalin-2-Ausnahme bis einschließlich 30.06.2027. Anwendung ab 10.01.2025[2]."
+   },
+   {
+    "q": "Gilt die Lizenz auch für den Verkauf von Anteilen?",
+    "a": "Nein. Ziff. 4.3 schließt den Verkauf von Anteilen an Exempt-Project-Unternehmen ausdrücklich aus[2]."
+   },
+   {
+    "q": "Wie lange müssen Aufzeichnungen aufbewahrt werden?",
+    "a": "Mindestens 6 Jahre, genau, vollständig und lesbar, auf Papier oder elektronisch (Ziff. 5)[2]."
+   }
+  ],
+  "impact": "mittel",
+  "open_points": [
+   "Das Datum der Aufnahme der Kurdistan Export Pipeline weicht ab: gov.uk nennt 06.08.2026, Lizenz und Publication Notice nennen 31.07.2026.",
+   "Die Publication Notice definiert die Relevant Subsidiary nur mit Gazpromneft-Sakhalin LLC, die Lizenz selbst zusätzlich mit Lukoil, Rosneft und Transneft. Maßgeblich ist die Lizenz.",
+   "Das frühere Ablaufdatum der Sakhalin-2-Ausnahme vor der Verlängerung nennt die Quelle nicht."
+  ],
+  "impact_analysis": {
+   "controls": [
+    {
+     "name": "Zahlungsfreigabe für Exempt-Project-Zahlungen",
+     "change": "Zahlungen an oder von der Relevant Subsidiary oder Dritten sind nach Ziff. 4.1 nur erlaubt, wenn sie ein Exempt Project betreffen und innerhalb des Zeitraums von Schedule 1 liegen.",
+     "steps": [
+      "Die Zahlungsverkehrskontrolle erfasst pro Zahlung das zugeordnete Exempt Project und prüft den Bezug anhand von Vertrag oder Zahlungszweck.",
+      "Die Fachabteilung hinterlegt im Screening-System für jedes Projekt Date of Application und Date of Expiration aus Schedule 1.",
+      "Zahlungen mit Wertstellung nach 30.06.2027 (Sakhalin-2) oder 14.10.2027 (übrige) werden automatisch zur manuellen Prüfung gestoppt.",
+      "Ergebnis ist ein Freigabenachweis je Zahlung mit Projektzuordnung und Lizenzbezug."
+     ]
+    },
+    {
+     "name": "Ausschluss von Anteilsverkäufen",
+     "change": "Ziff. 4.3 stellt klar, dass die Share-Registrar-Erlaubnis keinen Verkauf von Anteilen an Exempt-Project-Unternehmen deckt.",
+     "steps": [
+      "Wertpapier- und Depotabteilungen identifizieren Aufträge zu Anteilen an Exempt-Project-Unternehmen.",
+      "Verkaufsaufträge werden gesperrt und der Compliance zur Einzelfallprüfung vorgelegt.",
+      "Die Sperrregel wird dokumentiert und im Kontrollplan verankert."
+     ]
+    }
+   ],
+   "processes": [
+    {
+     "name": "Abwicklung von Dividenden und Registergebühren",
+     "change": "Seit 17.12.2025 sind Verwaltungsgebühren für Registerdienste und Dividenden über einen Share Registrar erlaubt, der Designated Person ist.",
+     "steps": [
+      "Die Wertpapierabwicklung kennzeichnet Registrare, die Designated Person sind, und ordnet sie dem betroffenen Exempt Project zu.",
+      "Dividendeneingänge und Gebührenzahlungen werden nur freigegeben, wenn der Bezug zu einem Exempt Project belegt ist.",
+      "Der Prozessverantwortliche archiviert die Belege mindestens 6 Jahre."
+     ]
+    },
+    {
+     "name": "Aufbewahrung der Lizenzdokumentation",
+     "change": "Ziff. 5 verlangt für jede erlaubte oder angeblich erlaubte Tätigkeit Aufzeichnungen über mindestens 6 Jahre.",
+     "steps": [
+      "Compliance legt fest, welche Unterlagen je Zahlung aufzubewahren sind, etwa Vertrag, Zahlungsdaten und Projektzuordnung.",
+      "Die IT stellt Aufbewahrung in lesbarer Form für 6 Jahre sicher.",
+      "Die Interne Revision prüft stichprobenartig die Vollständigkeit."
+     ]
+    }
+   ],
+   "policies": [
+    {
+     "name": "Sanktionsrichtlinie UK Russland",
+     "change": "Die Richtlinie muss die Lizenz INT/2025/5635700 mit Projektliste, Fristen und Ausschlüssen abbilden.",
+     "steps": [
+      "Compliance nimmt die Projekte aus Schedule 1 mit Zeiträumen in die Richtlinie auf.",
+      "Der Verweis auf Ziff. 4.3 und Ziff. 9 (Widerruf jederzeit möglich) wird ergänzt.",
+      "Die Richtlinie wird bei jeder neuen Änderung der Lizenz aktualisiert."
+     ]
+    }
+   ],
+   "departments": [
+    {
+     "name": "Compliance / Geldwäscheprävention",
+     "detail": "Überwacht Fristen und Projektliste, entscheidet Einzelfälle und pflegt die Richtlinie.",
+     "workload": "mittel"
+    },
+    {
+     "name": "Zahlungsverkehr / Marktservice",
+     "detail": "Setzt Freigabeprüfung und Projektzuordnung bei Zahlungen um.",
+     "workload": "mittel"
+    },
+    {
+     "name": "IT",
+     "detail": "Hinterlegt Fristen im Screening und sichert die Aufbewahrung für 6 Jahre.",
+     "workload": "gering"
+    },
+    {
+     "name": "Interne Revision",
+     "detail": "Prüft die Einhaltung der Lizenzgrenzen und der Dokumentation.",
+     "workload": "gering"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "label": "Originalmeldung, gov.uk",
+    "url": "https://www.gov.uk/government/publications/ofsi-general-licence-int20255635700"
+   },
+   {
+    "label": "GL December 2026 INT.2025.5635700",
+    "url": "https://assets.publishing.service.gov.uk/media/6b338944a446f42aadd3dc7d/GL_December_2026_INT.2025.5635700.pdf"
+   },
+   {
+    "label": "PN December 2026 INT.2025.5635700",
+    "url": "https://assets.publishing.service.gov.uk/media/6b33894de3205dbf74fe2897/PN_December_2026_INT.2025.5635700.pdf"
+   }
+  ],
+  "meta": {
+   "generated": "2026-12-29",
+   "model": "sonnet",
+   "source": "HTML, 3 Quelle(n), 15400 Zeichen, gekürzt auf 15816",
+   "dropped": 0,
+   "tokens": 22331
+  }
+ },
  "uksddt-2026-01-20-sddt-endgueltiges-vereinfachtes-kapitalregime-ab-01-01-2027-ps4-26": {
   "h1": "SDDT: endgültiges vereinfachtes Kapitalregime (PRA PS4/26)",
   "seo_title": "SDDT Kapitalregime PRA PS4/26: Final ab 01.01.2027",
