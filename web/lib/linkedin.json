@@ -311,6 +311,26 @@
    "doppelt": [],
    "fmt": 5,
    "model": "google/gemini-2.5-flash"
+  },
+  "2026-12-30": {
+   "window": [
+    "2026-12-29"
+   ],
+   "keys": [
+    "aufsichtsmitteilung-13-2026-va-zustimmung-des-treuhaenders-fuer-das-sicherungsve"
+   ],
+   "hook": "Erst verkaufen, dann genehmigen: BaFin lässt nachträgliche Treuhänder-Zustimmung zu.",
+   "folge": "Vom 01.01.2027 bis 10.10.2027 genügt bei Sicherungsvermögenswerten eine nachträgliche TH-Genehmigung, wenn Sperrvermerk und Bedeckung stehen. Der Treuhänder prüft binnen 24 Stunden nach Handelsschluss.",
+   "cover": "BaFin: Nachträgliche Treuhänder-Zustimmung bei T+1",
+   "zeilen": [],
+   "frage": "Kann Ihr Treuhänder Verfügungen über Sicherungsvermögen binnen 24 Stunden nach Handelsschluss prüfen?",
+   "top": "aufsichtsmitteilung-13-2026-va-zustimmung-des-treuhaenders-fuer-das-sicherungsve",
+   "kern": {
+    "aufsichtsmitteilung-13-2026-va-zustimmung-des-treuhaenders-fuer-das-sicherungsve": "Versicherer dürfen vom 01.01.2027 bis 10.10.2027 die Treuhänder-Zustimmung nachholen, mit Sperrvermerk und Prüfung binnen 24 Stunden nach Handelsschluss."
+   },
+   "doppelt": [],
+   "fmt": 5,
+   "model": "google/gemini-2.5-flash"
   }
  }
 }
